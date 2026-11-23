@@ -1,0 +1,49 @@
+{
+  "secao": "informatica/calc-formulas-referencias",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4162285",
+      "gabarito": "D",
+      "comentario": "A questão pede a fórmula que dá erro ou resultado errado ao multiplicar A1 por B1 no Calc. A resposta é a D, =MULTI(A1*B1): MULTI não é nome de função do Calc, e o programa não reconhece a fórmula, exibindo erro de nome em vez do resultado. As outras três funcionam. Em =A1*B1, o asterisco é o operador de multiplicação, a forma mais direta. Em =MULT(A1;B1), a função de produto recebe os dois valores separados por ponto e vírgula e os multiplica. A alternativa C usa a outra grafia da função de produto, aceita pelo programa conforme a banca. Lembre que, em funções, os argumentos vêm separados por ponto e vírgula; um operador dentro do parêntese não substitui o nome correto da função.",
+      "alternativas": {
+        "A": "Incorreta. =A1*B1 multiplica corretamente as duas células com o operador asterisco.",
+        "B": "Incorreta. =MULT(A1;B1) usa a função de produto com os dois argumentos e devolve a multiplicação correta.",
+        "C": "Incorreta. =PRODUTO(A1;B1) foi considerada forma válida de multiplicar as duas células; não é a fórmula com erro.",
+        "D": "Correta. MULTI não existe no Calc; a fórmula não é reconhecida e gera erro em vez do produto."
+      },
+      "trecho": "informatica/a07/s02"
+    },
+    {
+      "id": "tec_3536066",
+      "gabarito": "D",
+      "comentario": "A questão julga quatro afirmações sobre o Calc 7. A primeira é verdadeira: a Tabela Dinâmica (menu Inserir ou Dados) resume e organiza grandes bases, agrupando e totalizando os dados. A segunda é falsa: o Calc tem o Assistente de Funções, aberto pelo botão fx da barra de fórmulas ou pelo atalho Ctrl + F2, que lista as funções por categoria e ajuda a preencher os argumentos. A terceira é verdadeira: um arquivo do Calc pode ter várias planilhas, mostradas em abas na parte de baixo da janela. A quarta é falsa: uma mesma fórmula pode misturar referências relativas (A1), absolutas ($A$1) e mistas ($A1 ou A$1), como em =A1*$B$1. A sequência é V, F, V, F.",
+      "alternativas": {
+        "A": "Incorreta. considera verdadeira a quarta afirmação, mas o Calc permite misturar referências relativas e absolutas na mesma fórmula.",
+        "B": "Incorreta. considera verdadeira a segunda afirmação, mas o Calc tem Assistente de Funções (Ctrl + F2), e falsa a terceira, que é verdadeira.",
+        "C": "Incorreta. marca como falsa a primeira afirmação, mas a Tabela Dinâmica do Calc resume grandes quantidades de dados.",
+        "D": "Correta. V, F, V, F. Há Tabela Dinâmica e várias planilhas por arquivo; há Assistente de Funções e é possível misturar referências.",
+        "E": "Incorreta. inverte tudo; nega a Tabela Dinâmica e as várias planilhas, que existem, e aceita as duas afirmações falsas."
+      },
+      "trecho": "informatica/a07/s02"
+    },
+    {
+      "id": "tec_2853237",
+      "gabarito": "D",
+      "comentario": "A questão pede a fórmula que subtrai, do valor de B8, a soma de B10 a B14. Monta-se assim: o sinal de igual abre a fórmula; B8 é o valor inicial; o hífen é o operador de subtração; e SOMA(B10:B14) calcula o total do intervalo. O resultado é =B8-SOMA(B10:B14). Dois pontos que a questão cobra: o intervalo contínuo é indicado por dois-pontos (B10:B14 significa de B10 até B14) e a função recebe o intervalo dentro dos parênteses. Como a multiplicação, a divisão e as funções são calculadas antes da subtração, o Calc primeiro soma B10 a B14 e só depois subtrai o total de B8.",
+      "alternativas": {
+        "A": "Incorreta. os dois-pontos depois de B8 não formam operação, e B10-B14 dentro de SOMA subtrairia duas células em vez de indicar o intervalo.",
+        "B": "Incorreta. DIV não soma o intervalo; a soma de B10 a B14 exige a função SOMA.",
+        "C": "Incorreta. a barra vertical não indica intervalo no Calc; o operador de intervalo são os dois-pontos.",
+        "D": "Correta. =B8-SOMA(B10:B14) soma o intervalo de B10 a B14 e subtrai o total do valor de B8.",
+        "E": "Incorreta. a expressão inverte as células, não tem operador entre B14 e SOMA e não é uma fórmula válida."
+      },
+      "trecho": "informatica/a07/s02"
+    }
+  ]
+}

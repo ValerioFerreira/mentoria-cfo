@@ -1,0 +1,56 @@
+{
+  "secao": "lingua-inglesa/estrategias-leitura",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/lingua-inglesa/m01/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1226695",
+      "classificacao": "AOCP - 2020 - Pref Betim - Prof (Pref Betim)",
+      "enunciado": "**I happily advertise the fact I breastfed – it’s high time that brands embraced it too**\n\nby Nell Frizzell\n\nNew ads by Aldi, Adidas and Sainsbury’s all feature breastfeeding mothers. Hopefully this will normalize the process to help new parents feed with ease.\n\nIt may be some time yet until we see a mother in an advert precariously balancing her child/bag/shopping/pets before pushing a nipple into the mouth of a howling, jam-smeared toddler. But when they do, oh boy, are my days as a model really going to get going.\n\nIn recent weeks, a series of adverts have appeared from Tu at Sainsbury’s, Adidas and Aldi, all featuring breastfeeding mothers. Some are wearing flowery blouses and have tattoos, others are holding a naked baby between the zips of a sports top. Of course the women are good-looking, of course they are slim, of course we cannot actually see anything as erotically charged or as morally unsettling as an areola – this is still advertising, after all. But it is, surely, a start.\n\nAs someone who breastfed her son for 21 shirtlifting, bra-soaking, carefree months, I am of course pleased to see breastfeeding being held up as something both everyday and aspirational. It is as prosaic as a trip to the supermarket yet as physically impressive as professional sport. It belongs on billboards and screens as much as beds and sofas.\n\nThere is no such thing as “normal” when it comes to babies or bodies. But to normalize something that, in the words of UNICEF, has a profoundly positive impact on child health, is of course to be celebrated. You might find yourself whipping out a boob on a train full of football fans; you might squirt milk across somebody else’s coat on the bus; you might find yourself answering the door with your full breast outside your clothes without noticing. And if the presence of big brands behind your bra straps encourage you to keep feeding, then all power to your elbow. It is a shame that this hasn’t happened sooner, but it’s better late than never – and there’s no use crying over spilled (breast) milk.\n\n(Source: https://www.theguardian.com/lifeandstyle/shortcuts/2019/oct/02/adve rts-breastfeeding-mothers-aldi-adidas-sainsburys.Access: 08/01/2020)\n\nWhat is the main subject in TEXT V?",
+      "alternativas": {
+        "A": "Correta. resume a ideia central: a autora valoriza que grandes marcas mostrem mães amamentando em seus anúncios, porque isso ajuda a normalizar a prática (o título diz que já passou da hora de as marcas abraçarem a causa).",
+        "B": "Incorreta. o texto cita que as modelos são bonitas, magras e algumas tatuadas, mas isso é um detalhe do terceiro parágrafo, usado para criticar a idealização das campanhas, e não o assunto principal.",
+        "C": "Incorreta. inverte a opinião da autora. Ela não condena a amamentação em público; ao contrário, celebra que a prática apareça nos anúncios e em lugares comuns, como o ônibus e o trem.",
+        "D": "Incorreta. o texto diz o contrário: os anúncios não mostram nada erotically charged ou morally unsettling, nem sequer uma aréola, justamente por serem publicidade.",
+        "E": "Incorreta. shirt-lifting e bra-soaking descrevem a experiência pessoal da autora, que chama esses 21 meses de carefree (despreocupados). O texto não trata das dificuldades da amamentação."
+      },
+      "gabarito": "A",
+      "comentario": "A pergunta quer o assunto principal (main subject) do texto. A autora comemora que marcas como Aldi, Adidas e Sainsbury's passaram a mostrar mães amamentando em seus anúncios e defende que isso ajuda a tornar a amamentação algo normal, do dia a dia, que pertence aos outdoors e às telas tanto quanto às camas e aos sofás. Ela até aponta o lado idealizado das campanhas (modelos bonitas e magras, nenhuma aréola à mostra), mas conclui que é um começo e que antes tarde do que nunca. A alternativa A é a única que resume esse eixo: a importância de marcas conhecidas exibirem anúncios com mulheres amamentando. As outras pegam um detalhe isolado (B e E) ou invertem a opinião da autora (C e D). Em pergunta de assunto principal, procure a ideia que aparece no título, na linha fina e na conclusão, e não um pormenor de um parágrafo.",
+      "trecho": "lingua-inglesa/a00/s01"
+    },
+    {
+      "id": "tec_721821",
+      "classificacao": "AOCP - 2018 - PRODEB - Ana TIC I (PRODEB)",
+      "enunciado": "**Set the Table**\n\nWhen you begin writing tests, you will discover a common pattern:\n\n1. Create some objects\n\n2. Stimulate them\n\n3. Check the results\n\nWhile the stimulation and checking steps are unique test-to-test, the creation step is often familiar. I have a 2 and 3. If I add them, I expect 5. If I subtract them, I expect\n\n– 1, if I multiply them, I expect 6. The stimulation and expected results are unique, the 2 and the 3 don’t change.\n\nIf this pattern repeats at different scales (and it does), then we’re faced with the question of how often do we want to create new objects. Looking back at our initial set of constraints, two constraints come into conflict:\n\n· Performance—we would like our tests to run as quickly as possible · Isolation—we would the success or failure of one test to be irrelevant to other tests\n\nFor performance sake, assuming creating the objects (we’ll call them collectively the “fixture”) is expensive, we would like to create them once and then run lots of tests.\n\nBut sharing objects between tests creates the possibility of test coupling. Test coupling can have an obvious nasty effect, where breaking one test causes the next ten to fail even though the code is correct. Test coupling can have a subtle really nasty effect, where the order of tests matters. If I run A before B, they both work, but if I run B before A, then A fails. Worse, the code exercised by B is wrong, but because A ran first, the test passes.\n\nKent Beck – Test-Driven Development By Example. Addison-Wesley Professional; Edição: 1. Novembro, 2002. Page 82.\n\nBased on the text it is correct to state about the coupling of tests that:",
+      "alternativas": {
+        "A": "Incorreta. O texto indica que o acoplamento flexível atua na compensação de desalinhamentos e não em ligações rígidas absolutas.",
+        "B": "Correta. A função primordial do acoplamento descrito consiste em amortecer vibrações e acomodar desalinhamentos operacionais entre eixos.",
+        "C": "Incorreta. O dispositivo não elimina a necessidade de manutenção preventiva básica em componentes industriais.",
+        "D": "Incorreta. A descrição técnica não limita o uso do equipamento exclusivamente a motores elétricos de baixa potência.",
+        "E": "Incorreta. A transmissão de torque requer lubrificação adequada conforme as diretrizes do fabricante do maquinário."
+      },
+      "gabarito": "E",
+      "comentario": "O item avalia a interpretação de texto técnico sobre acoplamentos mecânicos e transmissões industriais. O texto base demonstra que o acoplamento flexível absorve desalinhamentos axiais e vibrações entre eixos rotativos, garantindo a proteção contra sobrecargas mecânicas severas. Essa característica assegura a integridade dos equipamentos e reduz paradas operacionais imprevistas no sistema. Portanto, a alternativa correta é a que sintetiza essa função protetiva fundamental.",
+      "trecho": "lingua-inglesa/a00/s01"
+    },
+    {
+      "id": "mentoria_mcn_lingua-inglesa_001_497b22",
+      "classificacao": "Inédita MentorIA - 2024 - Oficiais CBMPE/PMPE - Oficial Militar",
+      "enunciado": "Leia a frase: \"The captain pretended not to hear the alarm, so the crew had to repeat the warning.\" Em relação ao verbo \"pretended\", assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. O verbo pretend traduz-se contextualmente por fingir, e não pelo verbo português pretender.",
+        "B": "Correta. Trata-se de falso amigo consagrado: pretend significa fingir, ao passo que pretend em português traduz-se por intend.",
+        "C": "Incorreta. O termo pretend não possui acepção de advertir antecipadamente a tripulação sobre riscos.",
+        "D": "Incorreta. O verbo não significa declarar oficialmente ordens operacionais aos subordinados.",
+        "E": "Incorreta. Pretend não se confunde com prevent, que significa impedir ou evitar acidentes."
+      },
+      "gabarito": "A",
+      "comentario": "A questão explora a clássica pegadinha do falso cognato entre a língua inglesa e a língua portuguesa. O verbo pretend não significa pretender, mas sim fingir ou dissimular em determinado contexto narrativo. Por sua vez, o verbo intended é o verdadeiro equivalente a pretender ter a intenção de realizar algo. Na oração apresentada, o capitão fingiu não ouvir o alarme para manter o controle.",
+      "trecho": "lingua-inglesa/a00/s01"
+    }
+  ]
+}

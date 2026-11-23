@@ -1,0 +1,113 @@
+{
+  "secao": "matematica/variacao-percentual",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/matematica/m03/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2631959",
+      "ordem": 13,
+      "enunciado": "Um reservatório com capacidade inicial igual a 100000 litros de água está totalmente cheio. Abrindo uma torneira desse reservatório, a capacidade do reservatório decresce 2% a cada minuto. Dessa forma, a capacidade desse mesmo reservatório 10 minutos após a torneira ser aberta será igual a",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "D",
+      "comentario": "A questão pede o volume do reservatório 10 minutos depois de aberta a torneira, com queda de 2% a cada minuto. Cada perda de 2% incide sobre o volume do minuto anterior, então a cada minuto resta 98% do que havia: multiplica-se por 0,98. Após 1 minuto: 100.000 × 0,98. Após 2 minutos: 100.000 × 0,98 × 0,98 = 100.000 × 0,98². Seguindo o padrão, após 10 minutos o volume é 100.000 × 0,98¹⁰. É um decrescimento exponencial: o fator é 1 menos a taxa (0,98) e o expoente é o número de minutos (10).",
+      "alternativas": {
+        "A": "Incorreta. Usa o fator 0,02, que seria guardar só 2% da água a cada minuto; o que resta a cada minuto é 98%, fator 0,98.",
+        "B": "Incorreta. O fator 0,98 está certo, mas o expoente deve ser 10, o número de minutos, e não 8.",
+        "C": "Incorreta. Erra o fator (0,02 em vez de 0,98) e o expoente (8 em vez de 10).",
+        "D": "Correta. A cada minuto resta 98% da água do minuto anterior; depois de 10 minutos, 100.000 × 0,98¹⁰.",
+        "E": "Incorreta. O fator 1,02 representa aumento de 2% por minuto, e o reservatório está esvaziando."
+      },
+      "banca": "AOCP",
+      "ano": 2022,
+      "orgao": "IFF",
+      "trecho": "matematica/a05/s03"
+    },
+    {
+      "id": "tec_4055016",
+      "ordem": 14,
+      "enunciado": "O valor A era 22 e passou a ser 15,95. O valor B era 410 e passou a ser 241,08.\n\nQual é a diferença entre a taxa de redução do valor B e a taxa de redução do valor A?",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "D",
+      "comentario": "A redução percentual de A foi (22 - 15,95) / 22 = 6,05 / 22 = 27,5%. A redução percentual de B foi (410 - 241,08) / 410 = 168,92 / 410 = 41,2%. A diferença entre as taxas de redução de B e A é dada por 41,2% - 27,5% = 13,7% exatos.",
+      "alternativas": {
+        "A": "Incorreta. 32% não corresponde à diferença entre 41,2% e 27,5%.",
+        "B": "Incorreta. 26,4% não é a diferença entre as taxas; B caiu 41,2% e A caiu 27,5%, diferença de 13,7%.",
+        "C": "Incorreta. 18,2% não corresponde à diferença; 41,2% − 27,5% = 13,7%.",
+        "D": "Correta. A redução de B foi de 41,2% e a de A foi de 27,5%, cuja diferença é 13,7%.",
+        "E": "Incorreta. 9,5% fica abaixo da diferença real entre as taxas, 41,2% − 27,5% = 13,7%."
+      },
+      "banca": "VUNESP",
+      "ano": 2026,
+      "orgao": "UNESP",
+      "trecho": "matematica/a05/s03"
+    },
+    {
+      "id": "tec_3584139",
+      "ordem": 15,
+      "enunciado": "Certa loja de materiais de construção vende cada saco de cimento por 30 reais. Como havia muitos sacos no estoque a loja anunciou a seguinte promoção na compra de sacos de cimento:\n\n“25% de desconto no que exceder a 4 sacos”\n\nValter aproveitou a promoção para comprar os 12 sacos de cimento que necessitava para sua obra em casa.\n\nNessa compra, Valter pagou um total de",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "Valter comprou 12 sacos de cimento para sua obra. Os primeiros 4 sacos custam o preço normal: 4 · 30 = R$ 120. Os 8 sacos excedentes recebem 25% de desconto, custando 30 · 0,75 = R$ 22,50 cada: 8 · 22,50 = R$ 180. O total pago na compra foi 120 + 180 = R$ 300.",
+      "alternativas": {
+        "A": "Incorreta. R$ 270 aplicaria 25% de desconto sobre todos os 12 sacos adquiridos.",
+        "B": "Incorreta. 285 reais sairia de cobrar preço cheio em só 2 sacos e dar desconto em 10; o desconto vale para os 8 sacos que passam de 4.",
+        "C": "Correta. Os 4 sacos normais (R$ 120) mais os 8 com desconto (R$ 180) totalizam R$ 300.",
+        "D": "Incorreta. 315 reais corresponde a dar desconto em apenas 6 sacos; são 8 os sacos que excedem os 4 primeiros.",
+        "E": "Incorreta. R$ 330 reflete desconto em apenas metade dos sacos excedentes."
+      },
+      "banca": "FGV",
+      "ano": 2025,
+      "orgao": "Pref SJC",
+      "trecho": "matematica/a05/s03"
+    },
+    {
+      "id": "tec_3683688",
+      "ordem": 16,
+      "enunciado": "O preço de certo produto foi ajustado três vezes, de forma que, após a última alteração, o preço do produto era 13,6% menor que o original. Considerando que o produto sofreu um aumento de 20% e um desconto de 10%, é possível afirmar que o produto também sofreu",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "O preço final é 13,6% menor que o inicial, com fator acumulado 1 - 0,136 = 0,864. Os dois primeiros ajustes foram +20% e -10%, com fatores 1,20 e 0,90 (produto 1,08). O terceiro fator f cumpre 1,08 · f = 0,864, donde f = 0,80, indicando desconto de 20,0% exatos.",
+      "alternativas": {
+        "A": "Incorreta. Com desconto de 6,6% (fator 0,934), o resultado seria 1,08 × 0,934 ≈ 1,009, preço acima do original.",
+        "B": "Incorreta. Um aumento adicional elevaria ainda mais o preço em vez de reduzir.",
+        "C": "Correta. O produto dos fatores exige f = 0,864 / 1,08 = 0,80, revelando um desconto de 20,0%.",
+        "D": "Incorreta. Com desconto de 21,6% (fator 0,784), 1,08 × 0,784 ≈ 0,847, redução de cerca de 15,3%, e não de 13,6%.",
+        "E": "Incorreta. Desconto de 3,6% produziria fator 0,964, incompatível com o resultado final."
+      },
+      "banca": "CEBRASPE (CESPE)",
+      "ano": 2025,
+      "orgao": "TCE MS",
+      "trecho": "matematica/a05/s03"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_4125075",
+      "banca": "AMAUC",
+      "motivo": "Liquidação simples de loja comercial, sem explorar a profundidade de variações sucessivas.",
+      "trecho": "matematica/a05/s03"
+    },
+    {
+      "id": "tec_2897651",
+      "banca": "SELECON",
+      "motivo": "Recuperação salarial direta já coberta com maior rigor na questão da VUNESP.",
+      "trecho": "matematica/a05/s03"
+    },
+    {
+      "id": "tec_3140709",
+      "banca": "VUNESP",
+      "motivo": "Comparação salarial de cargos com redação extensa e pouca densidade de cálculo percentual acumulado.",
+      "trecho": "matematica/a05/s03"
+    },
+    {
+      "id": "tec_3141092",
+      "banca": "VUNESP",
+      "motivo": "Problema focado em jornada de trabalho de padeiro, desviando do perfil de certames da segurança pública.",
+      "trecho": "matematica/a05/s03"
+    }
+  ]
+}

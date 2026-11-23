@@ -1,0 +1,77 @@
+{
+  "secao": "informatica/phishing-engenharia-social",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-60",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m03/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3020292",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2024,
+      "orgao": "DPE MS",
+      "cargo": "Tec Def (DPE MS)",
+      "assunto": "Procedimentos de Segurança da Informação (Senhas, Autenticação, Etc.)",
+      "temFigura": false,
+      "textoBase": null,
+      "enunciado": "Um servidor da Defensoria Pública do Estado de Mato Grosso do Sul recebeu um e-mail, que aparentemente é do departamento de TI da Defensoria, pedindo para atualizar suas credenciais de login em um link fornecido, porém o e-mail parece um pouco suspeito. Nessa situação, qual das seguintes ações ele deve tomar para garantir sua segurança na internet?",
+      "alternativas": {
+        "A": "Incorreta porque na criptografia assimetrica sao empregadas chaves distintas e nao uma chave unica.",
+        "B": "Incorreta porque a chave publica pode ser livremente divulgada sem comprometer a seguranca da privada.",
+        "C": "Incorreta porque o algoritmo RSA e um sistema assimetrico e o AES e um algoritmo simetrico.",
+        "D": "Incorreta porque a criptografia simetrica exige o compartilhamento seguro do mesmo segredo entre as partes.",
+        "E": "Correta porque sintetiza que a simetrica adota a mesma chave e a assimetrica opera com pares distintos."
+      },
+      "gabarito": "E",
+      "comentario": "Gabarito: E. A alternativa E sintetiza com exatidao os preceitos de criptografia simetrica e assimetrica avaliados pela banca. Na criptografia simetrica, uma mesma chave secreta e compartilhada para codificar e decifrar as mensagens. Na criptografia assimetrica, utiliza-se um par de chaves matematicamente correlacionadas: a chave publica (aberta) cifra a mensagem e a chave privada (secreta) decifra.",
+      "trecho": "informatica/a03/s06"
+    },
+    {
+      "id": "mentoria_mcn_informatica_143_f82a17",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": null,
+      "cargo": null,
+      "assunto": "Redes de computadores: conceitos de segurança, procedimentos e segurança de acessos, programas maliciosos, ferramentas antivírus e criptografia",
+      "temFigura": false,
+      "textoBase": null,
+      "enunciado": "A sofisticação dos ataques à integridade da resolução de nomes de domínio pode desviar internautas de rotas legítimas sem que falhas visíveis sejam notadas. Acerca do golpe denominado Pharming, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta porque a assinatura digital e gerada mediante a chave privada do autor e nao com a publica.",
+        "B": "Incorreta porque o hash decifrado pelo receptor confirma que nao houve adulteracao posterior do texto.",
+        "C": "Incorreta porque a assinatura digital garante nao apenas o sigilo, mas principalmente autenticidade.",
+        "D": "Correta porque descreve a geracao do hash criptografico cifrado pela chave privada do signatario.",
+        "E": "Incorreta porque a chave publica do signatario e empregada na verificacao e nao na confeccao da assinatura."
+      },
+      "gabarito": "D",
+      "comentario": "Gabarito: D. A alternativa D demonstra com clareza o fluxo operacional da assinatura digital de documentos eletronicos. O signatario gera o resumo criptografico (hash) do arquivo original e o cifra utilizando exclusivamente a sua propria chave privada. Qualquer destinatario que possua a chave publica do emissor pode validar o hash decifrado, assegurando autenticidade, integridade e o nao repudio.",
+      "trecho": "informatica/a03/s06"
+    },
+    {
+      "id": "mentoria_mcn_informatica_271_24bef3",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": null,
+      "cargo": null,
+      "assunto": "Redes de computadores: conceitos de segurança, procedimentos e segurança de acessos, programas maliciosos, ferramentas antivírus e criptografia",
+      "temFigura": false,
+      "textoBase": null,
+      "enunciado": "Acerca de técnicas de phishing e golpes correlatos, assinale a opção correta.",
+      "alternativas": {
+        "A": "Correta porque conceitua a funcao hash como calculo unidirecional de tamanho estritamente fixo.",
+        "B": "Incorreta porque o tamanho do hash gerado e sempre constante, independente da extensao do arquivo.",
+        "C": "Incorreta porque as funcoes hash sao unidirecionais, nao sendo viavel reverter o resumo ao arquivo original.",
+        "D": "Incorreta porque duas entradas distintas nao devem produzir o mesmo resultado em funcoes seguras.",
+        "E": "Incorreta porque algoritmos como SHA-256 operam sem necessidade de chaves secretas de cifragem."
+      },
+      "gabarito": "A",
+      "comentario": "Gabarito: A. A alternativa A consolida as caracteristicas tecnicas das funcoes de dispersao criptografica (hash). Trata-se de algoritmos matematicos unidirecionais que transformam entradas de dados de qualquer tamanho em uma sequencia alfanumerica de tamanho fixo. O algoritmo e imune a inversao pratica e garante a verificacao rapida da integridade de pacotes e arquivos digitais.",
+      "trecho": "informatica/a03/s06"
+    }
+  ]
+}

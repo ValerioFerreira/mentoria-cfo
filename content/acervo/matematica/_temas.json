@@ -1,0 +1,99 @@
+{
+  "disciplina": "matematica",
+  "versao": 1,
+  "_comment": "Taxonomia do acervo (curada à mão). Ver content/acervo/quimica/_temas.json para o significado dos campos. externos = itens de edital da matéria cobertos por seções de outra disciplina (não entram nos PDFs desta).",
+  "externos": {
+    "geral:1.10": "estatistica", "geral:3.1": "estatistica", "geral:3.2": "estatistica", "geral:3.3": "estatistica", "geral:3.4": "estatistica"
+  },
+  "descartes": [],
+  "temas": [
+    {"slug": "numeros-e-operacoes", "titulo": "Números e operações", "secoes": ["conjuntos-numericos", "operacoes-fundamentais", "divisibilidade-mmc-mdc", "fracoes", "dizimas-periodicas", "potenciacao-radiciacao", "potencias-de-dez-notacao-cientifica", "expressoes-numericas-problemas"]},
+    {"slug": "algebra-elementar", "titulo": "Álgebra elementar: expressões, equações e inequações", "secoes": ["expressoes-algebricas-produtos-notaveis", "equacao-1-grau-sistemas", "equacao-2-grau", "inequacoes"]},
+    {"slug": "proporcionalidade", "titulo": "Razão, proporção e porcentagem", "secoes": ["razao-proporcao", "divisao-proporcional", "escalas", "velocidade-media-vazao", "regra-de-tres", "porcentagem", "aumentos-descontos", "variacao-percentual"]},
+    {"slug": "matematica-financeira", "titulo": "Matemática financeira", "secoes": ["juros-conceitos-regimes", "juros-simples", "juros-compostos", "taxas-nominal-efetiva-equivalente", "convencoes-exponencial-linear"]},
+    {"slug": "medidas", "titulo": "Grandezas e unidades de medida", "secoes": ["unidades-de-medida", "medidas-de-tempo"]},
+    {"slug": "funcoes", "titulo": "Funções", "secoes": ["funcoes-conceitos", "funcoes-classificacao-composta-inversa", "funcao-afim", "funcao-constante-identidade-linear", "funcao-afim-sinal", "funcao-quadratica", "funcao-quadratica-raizes", "funcao-quadratica-sinal", "funcao-quadratica-vertice", "funcoes-polinomiais-racionais", "funcao-exponencial", "logaritmos", "funcao-logaritmica"]},
+    {"slug": "sequencias", "titulo": "Sequências e progressões", "secoes": ["sequencias-numericas", "progressao-aritmetica", "progressao-geometrica"]},
+    {"slug": "geometria-plana", "titulo": "Geometria plana", "secoes": ["geometria-ponto-reta-angulos", "circunferencia-circulo", "triangulos-congruencia-semelhanca", "tales-area-triangulo", "triangulo-retangulo-pitagoras", "pontos-notaveis-triangulo", "quadrilateros-poligonos", "inscricao-circunscricao-poligonos", "simetrias"]},
+    {"slug": "geometria-espacial", "titulo": "Geometria espacial", "secoes": ["poliedros-prismas", "piramides", "corpos-redondos", "inscricao-circunscricao-solidos"]},
+    {"slug": "geometria-analitica", "titulo": "Geometria analítica", "secoes": ["geometria-analitica-ponto-reta", "geometria-analitica-circunferencia"]},
+    {"slug": "trigonometria", "titulo": "Trigonometria", "secoes": ["razoes-trigonometricas", "ciclo-trigonometrico", "leis-senos-cossenos", "identidades-trigonometricas", "equacoes-trigonometricas", "inequacoes-trigonometricas", "funcoes-trigonometricas"]}
+  ],
+  "secoes": {
+    "conjuntos-numericos": {"titulo": "Conjuntos numéricos", "base": [{"aula": "matematica/a00", "paginas": "5-13"}], "edital": ["geral:1.1", "pcpe:1"], "origem": [{"trecho": "matematica/a00/s01", "partes": "todas"}, {"trecho": "matematica/a00/s02", "partes": ["Conjunto dos Números Complexos (ℂ)", "Fechamento das Operações Algébricas", "Exercícios Práticos e Questões Comentadas"]}]},
+    "operacoes-fundamentais": {"titulo": "Operações fundamentais: adição, subtração, multiplicação e divisão", "base": [{"aula": "matematica/a01", "paginas": "3-19"}, {"aula": "matematica/a00", "paginas": "13-21"}], "edital": ["geral:1.1", "pcpe:1"], "origem": [{"trecho": "matematica/a01/s01", "partes": "todas"}, {"trecho": "matematica/a01/s02", "partes": ["Multiplicação: Conceito, Algoritmo e Produtos Parciais", "Propriedades Formais da Multiplicação", "Divisão Euclidiana e Relação Fundamental do Resto", "Algoritmo da Divisão na Chave e Zeros Intermediários", "Exercícios Práticos e Questões Comentadas"]}, {"trecho": "matematica/a00/s02", "partes": ["Operações Envolvendo Teoria dos Conjuntos"]}]},
+    "divisibilidade-mmc-mdc": {"titulo": "Divisibilidade, números primos, MMC e MDC", "base": [{"aula": "matematica/a01", "paginas": "16-20"}, {"aula": "matematica/a03", "paginas": "5-8"}, {"complemento": "mat-complementos-edital.md", "parte": "3. Divisibilidade, fatoração, MDC e MMC (item 1.3)"}], "edital": ["geral:1.3", "geral:1.4"], "origem": [{"trecho": "matematica/a01/s02", "partes": ["Critérios Práticos de Divisibilidade"]}, {"trecho": "matematica/a03/s01", "partes": ["Múltiplos, números primos e divisibilidade", "Determinação do Mínimo Múltiplo Comum (MMC)"]}]},
+    "fracoes": {"titulo": "Frações e problemas com frações", "base": [{"aula": "matematica/a03", "paginas": "8-32"}], "edital": ["geral:1.1", "pcpe:3"], "origem": [{"trecho": "matematica/a03/s01", "partes": ["Estrutura, classificação e equivalência de frações", "Frações irredutíveis e simplificação contínua", "Operações de adição e subtração de frações", "Resolução guiada de problema contextualizado"]}, {"trecho": "matematica/a03/s02", "partes": "todas"}, {"trecho": "matematica/a03/s03", "partes": ["Modelagem algébrica de problemas com frações e saldos"]}]},
+    "dizimas-periodicas": {"titulo": "Dízimas periódicas e fração geratriz", "base": [{"aula": "matematica/a03", "paginas": "33-37"}], "edital": ["geral:1.1"], "origem": [{"trecho": "matematica/a03/s03", "partes": ["Dízimas periódicas puras e frações geratrizes", "Dízimas periódicas mistas e método prático", "Operações combinadas e soma de dízimas periódicas", "Resolução guiada de problema contextualizado"]}]},
+    "potenciacao-radiciacao": {"titulo": "Potenciação, radiciação e racionalização", "base": [{"aula": "matematica/a01", "paginas": "21-33"}], "edital": ["geral:1.1"], "origem": [{"trecho": "matematica/a01/s03", "partes": "todas"}]},
+    "potencias-de-dez-notacao-cientifica": {"titulo": "Potências de dez e notação científica", "base": [{"aula": "matematica/a02", "paginas": "6-9"}], "edital": ["geral:1.1", "geral:2.2"], "origem": [{"trecho": "matematica/a02/s01", "partes": ["Potências de dez e propriedades operatórias", "Notação científica e normalização"]}]},
+    "expressoes-numericas-problemas": {"titulo": "Expressões numéricas e situações-problema", "base": [{"aula": "matematica/a01", "paginas": "34-43"}], "edital": ["geral:1.1", "pcpe:15"], "origem": [{"trecho": "matematica/a01/s04", "partes": ["Modelagem Aritmética de Situações-Problema", "Expressões Numéricas e Hierarquia Operatória"]}]},
+
+    "expressoes-algebricas-produtos-notaveis": {"titulo": "Expressões algébricas, produtos notáveis e fatoração", "base": [{"aula": "matematica/a01", "paginas": "40-50"}], "edital": ["geral:1.4", "geral:4.4"], "origem": [{"trecho": "matematica/a01/s04", "partes": ["Expressões Algébricas e Redução de Termos Semelhantes", "Produtos Notáveis Fundamentais e Identidades Algébricas", "Técnicas Fundamentais de Fatoração Algébrica", "Exercício Resolvido Integrado"]}]},
+    "equacao-1-grau-sistemas": {"titulo": "Equação do 1º grau e sistemas de equações", "base": [{"aula": "matematica/a08", "paginas": "3-12"}, {"complemento": "mat-geometria-analitica.md", "parte": "8. Sistemas de equações lineares e a interpretação geométrica"}], "edital": ["geral:4.8", "geral:5.5", "pcpe:4", "pcpe:5"]},
+    "equacao-2-grau": {"titulo": "Equação do 2º grau e relações de Girard", "base": [{"aula": "matematica/a08", "paginas": "13-31"}], "edital": ["geral:4.8", "pcpe:4"]},
+    "inequacoes": {"titulo": "Inequações do 1º e do 2º grau e inequação-quociente", "base": [{"aula": "matematica/a08", "paginas": "32-53"}], "edital": ["geral:1.2", "geral:4.8", "geral:4.5", "pcpe:4"]},
+
+    "razao-proporcao": {"titulo": "Razão e proporção", "base": [{"aula": "matematica/a03", "paginas": "40-50"}], "edital": ["geral:1.5", "pcpe:3"], "origem": [{"trecho": "matematica/a03/s04", "partes": "todas"}]},
+    "divisao-proporcional": {"titulo": "Divisão proporcional", "base": [{"complemento": "mat-divisao-proporcional.md", "parte": "2. Divisão diretamente proporcional"}, {"complemento": "mat-complementos-edital.md", "parte": "4. Divisão proporcional (item 1.8)"}], "edital": ["pcpe:3.1"], "origem": [{"trecho": "matematica/c03/s01", "partes": "todas"}]},
+    "escalas": {"titulo": "Escalas", "base": [{"aula": "matematica/a03", "paginas": "51-52"}], "edital": ["geral:1.5", "geral:2.2"], "origem": [{"trecho": "matematica/a03/s05", "partes": ["Escala numérica e proporcionalidade geométrica", "Escalas de área e de volume"]}]},
+    "velocidade-media-vazao": {"titulo": "Velocidade média e vazão", "base": [{"aula": "matematica/a03", "paginas": "53-65"}], "edital": ["geral:1.5", "geral:1.8"], "origem": [{"trecho": "matematica/a03/s05", "partes": ["Velocidade média e conversão entre unidades cinemáticas", "Modelagem de perseguições e travessia de túneis", "Vazão volumétrica e trabalho conjunto", "Reservatórios com enchimento e esvaziamento concorrente", "Resoluções guiadas de problemas contextualizados"]}]},
+    "regra-de-tres": {"titulo": "Regra de três simples e composta", "base": [{"aula": "matematica/a04", "paginas": "3-9"}], "edital": ["geral:1.8", "pcpe:3.2"], "origem": [{"trecho": "matematica/a04/s01", "partes": "todas"}]},
+    "porcentagem": {"titulo": "Porcentagem: conceito e cálculo", "base": [{"aula": "matematica/a05", "paginas": "3-15"}], "edital": ["geral:1.6", "pcpe:3.3"], "origem": [{"trecho": "matematica/a05/s01", "partes": "todas"}]},
+    "aumentos-descontos": {"titulo": "Aumentos e descontos sucessivos", "base": [{"aula": "matematica/a05", "paginas": "16-23"}], "edital": ["geral:1.6", "pcpe:3.3"], "origem": [{"trecho": "matematica/a05/s02", "partes": "todas"}]},
+    "variacao-percentual": {"titulo": "Variação percentual e variação acumulada", "base": [{"aula": "matematica/a05", "paginas": "24-34"}], "edital": ["geral:1.6", "pcpe:3.3"], "origem": [{"trecho": "matematica/a05/s03", "partes": "todas"}]},
+
+    "juros-conceitos-regimes": {"titulo": "Juros: elementos e regimes de capitalização", "base": [{"aula": "matematica/a06", "paginas": "3-21"}], "edital": ["geral:1.7"], "origem": [{"trecho": "matematica/a06/s01", "partes": "todas"}, {"trecho": "matematica/a06/s02", "partes": "todas"}]},
+    "juros-simples": {"titulo": "Juros simples, taxas proporcionais e juros exatos", "base": [{"aula": "matematica/a06", "paginas": "22-49"}], "edital": ["geral:1.7"], "origem": [{"trecho": "matematica/a06/s03", "partes": "todas"}, {"trecho": "matematica/a06/s04", "partes": "todas"}]},
+    "juros-compostos": {"titulo": "Juros compostos", "base": [{"aula": "matematica/a07", "paginas": "3-14"}], "edital": ["geral:1.7"]},
+    "taxas-nominal-efetiva-equivalente": {"titulo": "Taxas nominal, efetiva e equivalente", "base": [{"aula": "matematica/a07", "paginas": "15-34"}], "edital": ["geral:1.7"]},
+    "convencoes-exponencial-linear": {"titulo": "Convenções exponencial e linear", "base": [{"aula": "matematica/a07", "paginas": "35-50"}], "edital": ["geral:1.7"]},
+
+    "unidades-de-medida": {"titulo": "Unidades de comprimento, massa, capacidade, área e volume", "base": [{"aula": "matematica/a02", "paginas": "10-21"}], "edital": ["geral:2.2", "pcpe:2"], "origem": [{"trecho": "matematica/a02/s01", "partes": ["Prefixos do Sistema Internacional de Unidades", "Grandezas lineares: comprimento, massa e capacidade", "Resolução de problema contextualizado"]}, {"trecho": "matematica/a02/s02", "partes": ["Unidades de área e medidas agrárias", "Unidades de volume e equivalência com capacidade", "Correspondência entre capacidade, volume e massa"]}]},
+    "medidas-de-tempo": {"titulo": "Medidas de tempo", "base": [{"aula": "matematica/a02", "paginas": "22-25"}], "edital": ["geral:2.2", "pcpe:2"], "origem": [{"trecho": "matematica/a02/s02", "partes": ["Unidades de tempo e aritmética sexagesimal", "Horas decimais e conversões fracionárias", "Resolução guiada de problema contextualizado"]}]},
+
+    "funcoes-conceitos": {"titulo": "Plano cartesiano, relações e conceito de função", "base": [{"aula": "matematica/a09", "paginas": "3-30"}], "edital": ["geral:5.1", "geral:4.1", "geral:4.5", "pcpe:6"]},
+    "funcoes-classificacao-composta-inversa": {"titulo": "Funções injetora, sobrejetora, bijetora, par, ímpar, composta e inversa", "base": [{"aula": "matematica/a09", "paginas": "31-50"}], "edital": ["geral:4.1", "pcpe:6"]},
+    "funcao-afim": {"titulo": "Função afim: definição, gráfico e coeficientes", "base": [{"aula": "matematica/a10", "paginas": "3-31"}], "edital": ["geral:4.2", "geral:4.4", "geral:5.2", "pcpe:6"]},
+    "funcao-constante-identidade-linear": {"titulo": "Função constante, identidade e linear", "base": [{"aula": "matematica/a10", "paginas": "32-44"}], "edital": ["geral:4.2", "pcpe:6"]},
+    "funcao-afim-sinal": {"titulo": "Estudo do sinal da função afim", "base": [{"aula": "matematica/a10", "paginas": "45-55"}], "edital": ["geral:4.2", "pcpe:6"]},
+    "funcao-quadratica": {"titulo": "Função quadrática: definição, gráfico e coeficientes", "base": [{"aula": "matematica/a11", "paginas": "3-27"}], "edital": ["geral:4.3", "geral:4.4", "pcpe:6"]},
+    "funcao-quadratica-raizes": {"titulo": "Raízes e discriminante da função quadrática", "base": [{"aula": "matematica/a11", "paginas": "28-37"}], "edital": ["geral:4.3", "pcpe:6"]},
+    "funcao-quadratica-sinal": {"titulo": "Estudo do sinal da função quadrática", "base": [{"aula": "matematica/a11", "paginas": "38-48"}], "edital": ["geral:4.3", "pcpe:6"]},
+    "funcao-quadratica-vertice": {"titulo": "Vértice, máximo e mínimo da função quadrática", "base": [{"aula": "matematica/a11", "paginas": "49-64"}], "edital": ["geral:4.3", "pcpe:6"]},
+    "funcoes-polinomiais-racionais": {"titulo": "Funções polinomiais de grau maior que 2 e funções racionais", "base": [{"complemento": "mat-complementos-edital.md", "parte": "5. Funções polinomiais de grau 3 ou mais (item 4.4)"}, {"complemento": "mat-complementos-edital.md", "parte": "6. Funções racionais (item 4.5)"}], "edital": ["geral:4.4", "geral:4.5"]},
+    "funcao-exponencial": {"titulo": "Função exponencial", "base": [{"aula": "matematica/a12", "paginas": "5-23"}, {"complemento": "mat-complementos-edital.md", "parte": "7. Equações e inequações exponenciais (itens 4.6 e 4.8)"}], "edital": ["geral:4.6"]},
+    "logaritmos": {"titulo": "Logaritmos: definição, propriedades e mudança de base", "base": [{"aula": "matematica/a13", "paginas": "4-26"}], "edital": ["geral:4.7"]},
+    "funcao-logaritmica": {"titulo": "Função logarítmica", "base": [{"aula": "matematica/a13", "paginas": "27-45"}], "edital": ["geral:4.7"]},
+
+    "sequencias-numericas": {"titulo": "Sequências numéricas", "base": [{"aula": "matematica/a14", "paginas": "3-9"}], "edital": ["geral:1.9", "pcpe:8"]},
+    "progressao-aritmetica": {"titulo": "Progressão aritmética", "base": [{"aula": "matematica/a14", "paginas": "10-20"}], "edital": ["geral:1.9", "pcpe:8"]},
+    "progressao-geometrica": {"titulo": "Progressão geométrica", "base": [{"aula": "matematica/a14", "paginas": "21-36"}], "edital": ["geral:1.9", "pcpe:8"]},
+
+    "geometria-ponto-reta-angulos": {"titulo": "Noções primitivas, posições de retas e ângulos", "base": [{"aula": "matematica/a15", "paginas": "3-14"}, {"complemento": "mat-complementos-edital.md", "parte": "2. Posições de retas (no plano e no espaço) — item 2.5"}], "edital": ["geral:2.4", "geral:2.5", "pcpe:15"]},
+    "circunferencia-circulo": {"titulo": "Circunferência e círculo", "base": [{"aula": "matematica/a15", "paginas": "15-26"}], "edital": ["geral:2.10", "geral:2.3", "pcpe:15"]},
+    "triangulos-congruencia-semelhanca": {"titulo": "Triângulos: classificação, congruência e semelhança", "base": [{"aula": "matematica/a15", "paginas": "27-37"}], "edital": ["geral:2.1", "geral:2.7", "pcpe:15"]},
+    "tales-area-triangulo": {"titulo": "Teorema de Tales e área do triângulo", "base": [{"aula": "matematica/a15", "paginas": "38-41"}], "edital": ["geral:2.8", "geral:2.3", "pcpe:15"]},
+    "triangulo-retangulo-pitagoras": {"titulo": "Triângulo retângulo: teorema de Pitágoras e relações métricas", "base": [{"aula": "matematica/a15", "paginas": "42-51"}], "edital": ["geral:2.9", "geral:2.11", "pcpe:15"]},
+    "pontos-notaveis-triangulo": {"titulo": "Pontos notáveis do triângulo", "base": [{"aula": "matematica/a15", "paginas": "52-62"}], "edital": ["geral:2.1", "pcpe:15"]},
+    "quadrilateros-poligonos": {"titulo": "Quadriláteros e polígonos", "base": [{"aula": "matematica/a15", "paginas": "63-76"}], "edital": ["geral:2.1", "geral:2.3", "pcpe:15"]},
+    "inscricao-circunscricao-poligonos": {"titulo": "Inscrição e circunscrição de polígonos", "base": [{"aula": "matematica/a15", "paginas": "77-87"}], "edital": ["geral:2.10", "geral:2.3", "pcpe:15"]},
+    "simetrias": {"titulo": "Simetrias de figuras planas e espaciais", "base": [{"complemento": "mat-complementos-edital.md", "parte": "1. Simetrias de figuras planas e espaciais (item 2.6)"}], "edital": ["geral:2.6"]},
+
+    "poliedros-prismas": {"titulo": "Poliedros, relação de Euler e prismas", "base": [{"aula": "matematica/a16", "paginas": "3-17"}], "edital": ["geral:2.1", "geral:2.3"]},
+    "piramides": {"titulo": "Princípio de Cavalieri, pirâmides e troncos de pirâmide", "base": [{"aula": "matematica/a16", "paginas": "18-28"}], "edital": ["geral:2.1", "geral:2.3"]},
+    "corpos-redondos": {"titulo": "Cilindro, cone e esfera", "base": [{"aula": "matematica/a16", "paginas": "29-42"}], "edital": ["geral:2.1", "geral:2.3"]},
+    "inscricao-circunscricao-solidos": {"titulo": "Inscrição e circunscrição de sólidos", "base": [{"aula": "matematica/a16", "paginas": "43-56"}], "edital": ["geral:2.3"]},
+
+    "geometria-analitica-ponto-reta": {"titulo": "Geometria analítica: ponto, reta, paralelismo e perpendicularidade", "base": [{"complemento": "mat-geometria-analitica.md", "parte": "2. Distância entre dois pontos, ponto médio e baricentro"}, {"complemento": "mat-geometria-analitica.md", "parte": "4. Equações da reta"}, {"complemento": "mat-geometria-analitica.md", "parte": "5. Posição relativa de duas retas, paralelismo e perpendicularidade"}, {"complemento": "mat-geometria-analitica.md", "parte": "6. Distância de ponto a reta"}], "edital": ["geral:5.2", "geral:5.4"]},
+    "geometria-analitica-circunferencia": {"titulo": "Geometria analítica: circunferência", "base": [{"complemento": "mat-geometria-analitica.md", "parte": "7. Circunferência"}], "edital": ["geral:5.3"]},
+
+    "razoes-trigonometricas": {"titulo": "Razões trigonométricas no triângulo retângulo", "base": [{"aula": "matematica/a17", "paginas": "8-20"}], "edital": ["geral:2.4", "geral:2.11"]},
+    "ciclo-trigonometrico": {"titulo": "Ciclo trigonométrico e redução ao primeiro quadrante", "base": [{"aula": "matematica/a17", "paginas": "21-43"}], "edital": ["geral:4.9"]},
+    "leis-senos-cossenos": {"titulo": "Leis dos senos e dos cossenos", "base": [{"aula": "matematica/a17", "paginas": "44-48"}], "edital": ["geral:2.9"]},
+    "identidades-trigonometricas": {"titulo": "Identidades trigonométricas", "base": [{"aula": "matematica/a17", "paginas": "49-73"}], "edital": ["geral:4.9"]},
+    "equacoes-trigonometricas": {"titulo": "Equações trigonométricas", "base": [{"aula": "matematica/a17", "paginas": "75-92"}], "edital": ["geral:4.8"]},
+    "inequacoes-trigonometricas": {"titulo": "Inequações trigonométricas", "base": [{"aula": "matematica/a17", "paginas": "95-124"}], "edital": ["geral:4.8"]},
+    "funcoes-trigonometricas": {"titulo": "Funções trigonométricas", "base": [{"aula": "matematica/a17", "paginas": "128-152"}], "edital": ["geral:4.10"]}
+  }
+}

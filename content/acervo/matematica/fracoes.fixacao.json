@@ -1,0 +1,115 @@
+{
+  "secao": "matematica/fracoes",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/matematica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4263547",
+      "banca": "SELECON",
+      "ano": 2026,
+      "orgao": "Pref Araças",
+      "enunciado": "Um gestor de projetos de uma empresa de tecnologia organiza três equipes de desenvolvimento. A equipe A realiza entregas a cada 6 dias corridos; a equipe B, a cada 8 dias corridos; e a equipe C, a cada 12 dias corridos. Se, hoje, todas as equipes realizaram entregas simultaneamente, o número mínimo de dias para que esse evento ocorra novamente é:",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "B",
+      "comentario": "Para determinar o intervalo mínimo em dias para que eventos cíclicos coincidam novamente, calcula-se o Mínimo Múltiplo Comum (MMC) entre os períodos de entrega: 6 dias, 8 dias e 12 dias. Decompondo em fatores primos, tem-se 6 = 2 · 3, 8 = 2³ e 12 = 2² · 3. O produto dos fatores de maior expoente fornece 2³ · 3 = 24 dias.",
+      "alternativas": {
+        "A": "Incorreta. 12 é múltiplo de 6 e de 12, mas não de 8; a equipe B não entrega no 12º dia.",
+        "B": "Correta. O MMC entre 6, 8 e 12 é exatamente 24 dias corridos.",
+        "C": "Incorreta. Representa um múltiplo comum posterior, mas não o intervalo mínimo.",
+        "D": "Incorreta. Múltiplo comum afastado que não atende ao menor prazo solicitado."
+      },
+      "trecho": "matematica/a03/s01"
+    },
+    {
+      "id": "mentoria_mcn_matematica_013_e806e5",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": null,
+      "enunciado": "Três viaturas policiais partem juntas de um mesmo posto às 6h da manhã para realizar rondas. A primeira viatura retorna ao posto a cada 40 minutos, a segunda a cada 50 minutos e a terceira a cada 60 minutos. Com base nessa situação hipotética, assinale a opção que indica após quantos minutos as três viaturas retornarão juntas ao posto pela primeira vez.",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "O encontro simultâneo de três viaturas que cumprem rondas periódicas de 40, 50 e 60 minutos exige o cálculo do MMC entre esses intervalos temporais. Decompondo simultaneamente em primos, obtém-se 2³ · 3 · 5² = 600 minutos, o que equivale a 10 horas completas. Partindo às 6h da manhã, o próximo encontro conjunto dar-se-á às 16h.",
+      "alternativas": {
+        "A": "Incorreta, pois 6 horas não permite o retorno simultâneo da viatura de 50 minutos.",
+        "B": "Incorreta, pois 8 horas não atende à divisibilidade por 40 e 50 simultaneamente.",
+        "C": "Correta, pois somando 10 horas de ciclo ao horário inicial das 6h obtém-se 16h.",
+        "D": "Incorreta, extrapola o menor intervalo comum necessário para a coincidência das rondas.",
+        "E": "Incorreta, representa o dobro do tempo mínimo de sincronização entre as viaturas."
+      },
+      "trecho": "matematica/a03/s01"
+    },
+    {
+      "id": "mentoria_mcn_matematica_014_a1f3a4",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": null,
+      "enunciado": "Ao simplificar a fração 84 / 120 até a sua forma irredutível a / b, um estudante obteve dois números naturais a e b primos entre si. Em relação a essa fração irredutível, assinale a opção correta.",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "A",
+      "comentario": "Para simplificar a fração 84/120 até a forma irredutível a/b, calcula-se o Maior Divisor Comum (MDC) entre os termos. Como MDC(84, 120) = 12, dividem-se numerador e denominador por 12, obtendo-se a fração 7/10. Sendo 7 e 10 coprimos, os termos são a = 7 e b = 10, cuja soma resulta em 7 + 10 = 17.",
+      "alternativas": {
+        "A": "Correta, pois a forma irredutível é 7/10, cuja soma de numerador e denominador resulta em 17.",
+        "B": "Incorreta, resultante de falha na divisão de um dos termos por fatores primos comuns.",
+        "C": "Incorreta, decorrente de simplificação incompleta sem atingir termos coprimos.",
+        "D": "Incorreta, soma referente a frações equivalentes que ainda admitem divisores comuns.",
+        "E": "Incorreta, valor referente à soma de termos intermediários não reduzidos."
+      },
+      "trecho": "matematica/a03/s01"
+    },
+    {
+      "id": "tec_4111446",
+      "banca": "Instituto Consulplan",
+      "ano": 2026,
+      "orgao": "Pref Ji-Paraná",
+      "enunciado": "Considere que um lote de vacinas contra a Influenza chegou à secretaria municipal de saúde e passou por três etapas de distribuição e uso programado. Na primeira etapa, a equipe de imunização separou metade das doses recebidas mais 20 doses para o posto de saúde central. Na segunda etapa, do restante que sobrou, foram separadas a metade mais 15 doses para as equipes de vacinação volante nas escolas municipais. Por fim, na terceira etapa, sobraram exatamente 45 doses, que foram direcionadas do atendimento de livre demanda na própria secretaria. Com base exclusivamente nessas informações, o número total de doses de vacinas que o lote inicial continha quando chegou à secretaria municipal de saúde é:",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "B",
+      "comentario": "O frasco continha 120 mL. No 1º dia, a criança tomou 1/4 do total: (1/4) · 120 = 30 mL, restando 90 mL no recipiente. No 2º dia, tomou 2/5 do conteúdo restante: (2/5) · 90 = 36 mL. Subtraindo as doses consumidas do volume que havia no frasco (90 - 36), apuram-se 54 mL restantes.",
+      "alternativas": {
+        "A": "Incorreta, aplicando equivocadamente a segunda fração sobre a capacidade total do frasco.",
+        "B": "Correta, pois restaram 90 mL após o primeiro dia e 54 mL ao final do segundo dia.",
+        "C": "Incorreta, erro na dedução do volume ministrado na segunda etapa de tratamento.",
+        "D": "Incorreta, subestimando o consumo diário de xarope estabelecido no enunciado."
+      },
+      "trecho": "matematica/a03/s02"
+    },
+    {
+      "id": "tec_4239460",
+      "banca": "FCPC",
+      "ano": 2026,
+      "orgao": "Pref Aracati",
+      "enunciado": "Um reservatório de água, inicialmente cheio, teve um terço de sua capacidade total esvaziada para manutenção no primeiro dia de trabalho. No segundo dia, devido a um vazamento inesperado, o reservatório perdeu 25% do volume de água que ainda restava nele. Sabendo que, após esses dois eventos, o reservatório continha exatamente 12.000 litros de água, qual é a capacidade total máxima desse reservatório?",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "Sendo C a capacidade total, no primeiro dia o reservatório perdeu 1/3 C, restando 2/3 C. No segundo dia, perdeu 25% (1/4) do volume remanescente: (1/4) · (2/3 C) = 1/6 C. O volume final restante equivale a 2/3 C - 1/6 C = 3/6 C = 1/2 C. Igualando 1/2 C = 12.000 litros, conclui-se que C = 24.000 litros.",
+      "alternativas": {
+        "A": "Incorreta, valor insuficiente decorrente de cálculo equivocado sobre o percentual de perda.",
+        "B": "Incorreta, fruto de aproximação imprópria ao dividir frações com denominadores desiguais.",
+        "C": "Correta, pois o saldo final de 12.000 litros representa exatamente a metade da capacidade de 24.000 L.",
+        "D": "Incorreta, superestimativa da perda de água ocorrida durante a manutenção."
+      },
+      "trecho": "matematica/a03/s02"
+    },
+    {
+      "id": "tec_3909595",
+      "banca": "Ibest",
+      "ano": 2024,
+      "orgao": "Pref Cristalina",
+      "enunciado": "Andreia comprou 800 salsichas para preparar cachorros-quentes em sua lanchonete durante um evento que se estendeu por um dia inteiro. Durante o evento, ela utilizou 1/5 dessas salsichas pela manhã, 1/4 no período da tarde e 3/8 à noite. Restaram ao final do evento",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "A",
+      "comentario": "Todas as frações se referem ao total de 800 salsichas. Manhã: 1/5 × 800 = 160. Tarde: 1/4 × 800 = 200. Noite: 3/8 × 800 = 300. Foram usadas 160 + 200 + 300 = 660 salsichas, e restaram 800 − 660 = 140. Outra forma: somando as frações com denominador 40, 8/40 + 10/40 + 15/40 = 33/40 do total foram usados; sobram 7/40, e 7/40 × 800 = 140 salsichas.",
+      "alternativas": {
+        "A": "Correta. O consumo acumulado de 660 unidades deixa saldo remanescente de 140 salsichas.",
+        "B": "Incorreta. 200 é o que se usou à tarde (1/4 de 800); o que restou é 7/40 de 800 = 140.",
+        "C": "Incorreta. 260 não fecha; o consumo foi 160 + 200 + 300 = 660, e 800 − 660 = 140.",
+        "D": "Incorreta. 320 seria 2/5 do total; como 33/40 foram usados, restam 7/40 × 800 = 140."
+      },
+      "trecho": "matematica/a03/s02"
+    }
+  ]
+}

@@ -36,7 +36,50 @@ const isPcpeVolume = (id: string) => PCPE_SUBJECTS.some((s) => id.startsWith(s.e
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL || "" }) });
 
+// Acervo de seções (22/11/2026): --secao <disc>/<slug> exporta as candidatas da Fixação de uma seção, a partir dos trechos
+// do planejador que ela cobre (content/acervo/_secoes.json, gerado por pipeline/acervo_fila.py --gerar). AOCP e Cebraspe
+// valem igualmente (a seção serve a qualquer concurso); sem figura antes; mais recentes primeiro; inéditas por último.
+async function exportSecao(sid: string) {
+  const idxPath = resolve(ROOT, "content", "acervo", "_secoes.json");
+  if (!existsSync(idxPath)) throw new Error("rode antes: python pipeline/acervo_fila.py --gerar");
+  const sec = (JSON.parse(readFileSync(idxPath, "utf8")) as { secoes: Record<string, { titulo: string; trechos: string[] }> }).secoes[sid];
+  if (!sec) throw new Error(`seção ${sid} não está no índice do acervo`);
+  const max = Number(arg("--max") ?? 12);
+  const qs = await db.question.findMany({
+    where: { segmentId: { in: sec.trechos }, status: "APPROVED" },
+    include: { options: { orderBy: { label: "asc" } } },
+    orderBy: [{ ano: "desc" }, { id: "asc" }],
+  });
+  const rows = qs.map((q) => ({
+    id: q.id,
+    trecho: q.segmentId,
+    tipo: q.kind,
+    banca: q.banca,
+    ano: q.ano,
+    orgao: q.orgao,
+    cargo: q.cargo,
+    assunto: q.tecAssunto ?? q.topic,
+    temFigura: /\/q-img\//.test(q.statement + (q.support ?? "") + q.options.map((o) => o.text).join(" ")),
+    textoBase: q.support,
+    enunciado: q.statement,
+    alternativas: q.options.map((o) => ({ letra: o.label, texto: o.text })),
+    gabarito: q.kind === "CERTO_ERRADO" ? (q.options.find((o) => o.isCorrect)?.text.trim().toUpperCase().startsWith("C") ? "C" : "E") : q.options.find((o) => o.isCorrect)?.label,
+  }));
+  const rank = (r: (typeof rows)[number]) =>
+    (r.banca.includes("AOCP") || r.banca.toUpperCase().includes("CEBRASPE") ? 0 : r.banca === "Inédita MentorIA" ? 2 : 1) * 10 + (r.temFigura ? 1 : 0);
+  const picked = rows.sort((a, b) => rank(a) - rank(b) || (b.ano ?? 0) - (a.ano ?? 0)).slice(0, max);
+  const outDir = resolve(ROOT, "pipeline", ".cache", "acervo", "questoes");
+  mkdirSync(outDir, { recursive: true });
+  const base = resolve(outDir, sid.replace("/", "__"));
+  writeFileSync(base + ".json", JSON.stringify({ secao: sid, titulo: sec.titulo, exportadoEm: new Date().toISOString(), noBanco: rows.length, total: picked.length, questoes: picked }, null, 1));
+  const ids = new Set(picked.map((r) => r.id));
+  writeFileSync(base + ".ref.json", JSON.stringify(Object.fromEntries(qs.filter((q) => ids.has(q.id)).map((q) => [q.id, q.explanation ?? ""]))));
+  console.log(`${sid}: ${picked.length} candidatas de ${rows.length} no banco (trechos ${sec.trechos.join(", ")}) -> ${base}.json`);
+}
+
 async function main() {
+  const secao = arg("--secao");
+  if (secao) return exportSecao(secao);
   const volume = arg("--volume");
   const wave = arg("--wave");
   const subject = arg("--subject");

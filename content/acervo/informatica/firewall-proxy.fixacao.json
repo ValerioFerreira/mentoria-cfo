@@ -1,0 +1,98 @@
+{
+  "secao": "informatica/firewall-proxy",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_informatica_061_e4d846",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar e Policial",
+      "enunciado": "O policiamento de tráfego perimetral e a imposição de barreiras lógicas entre redes de diferentes níveis de confiança representam a essência técnica dos firewalls. Em relação à definição e às formas de implementação de um firewall corporativo, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. O firewall controla tráfego de rede e não substitui procedimentos de backup nem programas antivírus locais.",
+        "B": "Incorreta. O firewall pode ser construído inteiramente em software ou em hardware dedicado com arquitetura proprietária.",
+        "C": "Incorreta. A análise e desinfecção de arquivos executáveis infectados é competência primordial dos antivírus.",
+        "D": "Incorreta. O firewall atua sobre as camadas lógicas de telecomunicações e não sobre circuitos elétricos de alimentação.",
+        "E": "Correta. O firewall admite implementação exclusivamente em software, em hardware especializado ou em soluções integradas híbridas."
+      },
+      "gabarito": "E",
+      "comentario": "Um firewall é uma barreira de segurança perimetral encarregada de regular, registrar e policiar o fluxo de dados entre redes com diferentes graus de confiança. O mecanismo pode ser implementado exclusivamente em software instalado no sistema operacional, em equipamentos dedicados de hardware (appliances) ou de maneira híbrida. Ele atua preventivamente controlando portas lógicas e conexões. A alternativa correta é a letra E.",
+      "trecho": "informatica/a04/s03"
+    },
+    {
+      "id": "mentoria_mcn_informatica_062_7419c9",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar e Policial",
+      "enunciado": "A política de segurança perimetral configurada em um firewall dita o comportamento padrão do dispositivo diante de conexões desconhecidas ou não catalogadas. A respeito do modo operacional restritivo (baseado em lista branca), assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. A postura de permitir tudo por padrão e vedar o proibido caracteriza o modo permissivo de lista negra.",
+        "B": "Incorreta. O modo restritivo é amplamente adotado e recomendado em órgãos públicos e instituições de segurança.",
+        "C": "Incorreta. O modo restritivo é tecnicamente o mais seguro de todos, pois restringe ao mínimo a superfície de ataque da rede.",
+        "D": "Incorreta. A configuração do modo restritivo baseia-se diretamente em regras cadastradas em listas de controle de acesso.",
+        "E": "Correta. O modo restritivo baseia-se na premissa de que tudo o que não for expressamente permitido deve ser bloqueado por padrão."
+      },
+      "gabarito": "E",
+      "comentario": "A doutrina de segurança estabelece dois modos fundamentais de operação para firewalls: restritivo e permissivo. O modo restritivo (baseado em lista branca) adota a premissa de bloquear compulsoriamente todo o tráfego de rede por padrão, autorizando de maneira pontual somente as conexões e serviços expressamente liberados pelo administrador. É o modo mais seguro do ponto de vista corporativo. A alternativa correta é a letra E.",
+      "trecho": "informatica/a04/s03"
+    },
+    {
+      "id": "mentoria_mcn_informatica_063_695bed",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar e Policial",
+      "enunciado": "Em estações de trabalho individuais e computadores corporativos portáteis, soluções defensivas locais atuam para blindar o dispositivo contra explorações externas. No que tange às funcionalidades de um firewall pessoal, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. A conversão de páginas em formatos de documentos estáticos não faz parte das atribuições de um firewall.",
+        "B": "Incorreta. A desinfecção de arquivos criptografados por sequestradores digitais compete a ferramentas forenses e de backup.",
+        "C": "Incorreta. O firewall atua nas camadas de rede e transporte lógico, não interferindo na transmissão física de radiofrequência.",
+        "D": "Incorreta. O gerenciamento de histórico de navegação e favoritos é responsabilidade exclusiva dos navegadores de internet.",
+        "E": "Correta. O firewall de host monitora portas locais, bloqueando acessos indevidos e conexões ilegítimas disparadas por backdoors."
+      },
+      "gabarito": "E",
+      "comentario": "O firewall de host (firewall pessoal) é uma solução de software instalada no computador individual do usuário final. Ele monitora continuamente as portas lógicas da máquina, bloqueando tentativas externas de exploração de vulnerabilidades e impedindo que cavalos de Troia ou backdoors já instalados enviem dados clandestinos para servidores de invasores na Internet. A alternativa correta é a letra E.",
+      "trecho": "informatica/a04/s03"
+    },
+    {
+      "id": "tec_1931739",
+      "classificacao": "AOCP - 2021 - PC-PA - Escrivão de Polícia Civil",
+      "enunciado": "Como é chamado o dispositivo responsável por interceptar e gerenciar o tráfego de dados em uma ou mais redes?",
+      "alternativas": {
+        "A": "Correta. O firewall é o dispositivo encarregado de interceptar, regular e policiar o fluxo de dados em uma ou mais redes.",
+        "B": "Incorreta. O hub é um repetidor físico de camada 1 que replica pacotes indistintamente para todas as suas portas conectadas.",
+        "C": "Incorreta. O conversor óptico converte sinais luminosos de fibra em pulsos elétricos para cabos metálicos de rede.",
+        "D": "Incorreta. O adaptador Ethernet é a placa de interface de rede que viabiliza a conexão física do computador ao meio de transmissão.",
+        "E": "Incorreta. O servidor MAPI gerencia protocolos de mensageria e caixas de correio eletrônico em redes corporativas."
+      },
+      "gabarito": "A",
+      "comentario": "No ecossistema de redes de computadores, o dispositivo encarregado de atuar como ponto de controle perimetral, interceptando, monitorando e gerenciando o tráfego de dados entre diferentes domínios e redes, é denominado Firewall. Ele atua conforme uma política de segurança para permitir ou barrar conexões. Os demais itens citados são periféricos de interconexão física ou de correio. A resposta correta é a letra A.",
+      "trecho": "informatica/a04/s04"
+    },
+    {
+      "id": "tec_503580",
+      "classificacao": "AOCP - 2017 - CODERN - Técnico de Segurança do Trabalho",
+      "enunciado": "Considerando os conhecimentos em Informática, julgue, como Certo (C) ou Errado (E), o item a seguir.\n\nUma das funções de um firewall é cuidar da segurança de um computador, por meio de checagens periódicas, em busca de arquivos maliciosos.",
+      "alternativas": {
+        "C": "Incorreta. A assertiva é falsa porque a varredura em busca de arquivos infectados é competência de ferramentas antivírus.",
+        "E": "Correta. O item está errado porque a busca periódica por arquivos maliciosos em disco é atribuição exclusiva do antivírus."
+      },
+      "gabarito": "E",
+      "comentario": "A afirmação examinada está incorreta. A função de realizar varreduras e checagens periódicas nos arquivos gravados no disco em busca de pragas virtuais pertence aos programas antivírus e antimalware. O firewall tem como atribuição policiar e filtrar o tráfego de pacotes e conexões de rede em trânsito, não realizando escaneamento de arquivos em repouso. O gabarito oficial da assertiva é Errado (E).",
+      "trecho": "informatica/a04/s04"
+    },
+    {
+      "id": "mentoria_mcn_informatica_154_26bae2",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar e Policial",
+      "enunciado": "A evolução dos dispositivos de controle de tráfego perimetral permitiu que regras de segurança considerassem a dinâmica das conexões em andamento. No que diz respeito ao Firewall com inspeção de estado de sessão (Stateful), assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. A inspeção isolada de pacotes sem guardar memória da sessão caracteriza a filtragem estática (stateless).",
+        "B": "Correta. O firewall stateful mantém uma tabela de estados na memória RAM, liberando o retorno de conexões legítimas.",
+        "C": "Incorreta. O filtro stateful opera principalmente nas camadas de rede e transporte, não se restringindo à camada física.",
+        "D": "Incorreta. O mecanismo stateful dispensa portas abertas permanentemente, abrindo acessos de forma dinâmica e temporária.",
+        "E": "Incorreta. O firewall atua no policiamento de conexões de dados e não desempenha papel de servidor de páginas web."
+      },
+      "gabarito": "B",
+      "comentario": "O Filtro de Estado de Sessão (Stateful Packet Inspection) introduziu o monitoramento contextual dinâmico nas comunicações de rede. Ele mantém uma Tabela de Estados de Conexões ativas na memória RAM. Ao constatar que um pacote de retorno provém de uma conexão legítima iniciada internamente por um cliente autorizado, o firewall libera sua passagem sem exigir portas permanentes abertas. A resposta correta é a letra B.",
+      "trecho": "informatica/a04/s04"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "secao": "informatica/excel-funcoes-pesquisa",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2254172",
+      "gabarito": "C",
+      "comentario": "A questão cobra a ordem de precedência matemática que rege as operações aritméticas no Microsoft Excel. Na ausência de parênteses delimitadores, as multiplicações e divisões possuem prioridade hierárquica absoluta sobre adições e subtrações, sendo calculadas sequencialmente da esquerda para a direita. Na expressão =3+2*4/2, primeiro resolve-se a multiplicação 2*4 (resultando em 8), em seguida executa-se a divisão 8/2 (resultando em 4) e, finalmente, soma-se 3+4, culminando no valor final 7.",
+      "alternativas": {
+        "A": "Incorreta. O cálculo das operações com números positivos não resulta em anulação nula.",
+        "B": "Incorreta. Somar primeiro a adição 3+2 violaria a precedência obrigatória de cálculo.",
+        "C": "Correta. Resolvendo multiplicação e divisão antes da adição chegamos exatamente ao resultado sete.",
+        "D": "Incorreta. O valor 10 decorre de equívoco no sequenciamento dos operadores matemáticos.",
+        "E": "Incorreta. O número 22 ignora totalmente as regras de hierarquia aritmética do software."
+      },
+      "trecho": "informatica/a06/s08"
+    },
+    {
+      "id": "tec_1900924",
+      "gabarito": "D",
+      "comentario": "A questão pede o valor de A3 que faz a fórmula resultar em 5. Dois pontos resolvem: o cifrão e a ordem das operações. O cifrão em A$3 só trava a linha quando a fórmula é copiada; o valor lido continua sendo o de A3. Quanto à ordem, o Excel calcula primeiro a potência (o operador ^), depois multiplicação e divisão, e por último soma e subtração. Assim, 3^3 vale 3³ = 27 e 10/5 vale 2. Chamando A3 de x, a fórmula vira 27x − 10x + 2 − 10x − 6x. Juntando os termos com x: 27 − 10 − 10 − 6 = 1, e sobra x + 2. Para o resultado ser 5, x + 2 = 5, logo x = 3. Conferindo: 27 × 3 − 30 + 2 − 30 − 18 = 81 − 78 + 2 = 5.",
+      "alternativas": {
+        "A": "Incorreta. Se A3 contivesse o valor 0 a equação resultaria apenas no termo independente 2.",
+        "B": "Incorreta. Com o valor 1 em A3 o resultado final da fórmula seria igual a 3.",
+        "C": "Incorreta. Com o valor 2 em A3 a resolução da expressão culminaria no valor 4.",
+        "D": "Correta. Substituindo A3 por 3 temos 1*3 + 2, resultando no valor exato de 5.",
+        "E": "Incorreta. Atribuir 5 à célula A3 produziria como resultado da fórmula o valor 7."
+      },
+      "trecho": "informatica/a06/s08"
+    },
+    {
+      "id": "tec_616376",
+      "gabarito": "A",
+      "comentario": "A função PROCV (Pesquisa Vertical) constitui uma das ferramentas de consulta mais clássicas do ambiente Microsoft Excel. O seu mecanismo operacional impõe uma limitação arquitetural estrita: o valor de pesquisa informado no primeiro argumento deve situar-se obrigatoriamente na primeira coluna localizada à esquerda da tabela de dados selecionada. Uma vez localizado o valor correspondente nessa coluna inicial, a função percorre a mesma linha e resgata a informação da coluna cujo número de índice foi especificado.",
+      "alternativas": {
+        "A": "Correta. PROCV busca obrigatoriamente na primeira coluna à esquerda do intervalo delimitado.",
+        "B": "Incorreta. Buscar em linhas é atribuição da função PROCH e não do comando PROCV.",
+        "C": "Incorreta. A função não inicia a sua varredura pela última coluna do intervalo.",
+        "D": "Incorreta. A pesquisa vertical percorre colunas e não a última linha da matriz.",
+        "E": "Incorreta. A sintaxe tradicional do PROCV veda buscas estruturadas da direita para a esquerda."
+      },
+      "trecho": "informatica/a06/s08"
+    }
+  ]
+}

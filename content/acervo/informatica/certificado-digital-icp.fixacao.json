@@ -1,0 +1,50 @@
+{
+  "secao": "informatica/certificado-digital-icp",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_informatica_031_b17519",
+      "gabarito": "C",
+      "comentario": "O certificado digital no padrão ITU-T X.509 funciona como uma carteira de identidade eletrônica, atestando publicamente a titularidade de uma chave pública. Ele contém os dados cadastrais do dono, o período de validade, o algoritmo adotado e a assinatura da Autoridade Certificadora. A chave privada do titular nunca é inserida no corpo do certificado.",
+      "alternativas": {
+        "A": "Incorreta porque o certificado digital não incorpora a chave privada do proprietário.",
+        "B": "Incorreta pois o padrão X.509 não se restringe a criptografia simétrica de chaves secretas.",
+        "C": "Esta alternativa define com perfeição a estrutura e os dados do certificado digital X.509.",
+        "D": "Incorreta porque a assinatura digital da AC é elemento obrigatório de fé pública do documento.",
+        "E": "Incorreta por afirmar que certificados digitais dispensam prazos de validade temporal."
+      },
+      "trecho": "informatica/a02/s06"
+    },
+    {
+      "id": "mentoria_mcn_informatica_032_740a3d",
+      "gabarito": "E",
+      "comentario": "A ICP-Brasil foi estabelecida pela MP 2.200-2/2001 sob arquitetura hierárquica estrita. O vértice superior da cadeia é a Autoridade Certificadora Raiz (AC-Raiz), operada institucionalmente pelo Instituto Nacional de Tecnologia da Informação (ITI). A AC-Raiz não emite certificados para cidadãos comuns, emitindo apenas para as Autoridades Certificadoras subordinadas credenciadas.",
+      "alternativas": {
+        "A": "Incorreta porque o ITI opera exclusivamente a AC-Raiz no topo hierárquico da estrutura.",
+        "B": "Incorreta pois a AC-Raiz não fornece atendimento presencial nem emite certificados a civis.",
+        "C": "Incorreta porque a Autoridade de Registro não possui autoridade para emitir ACs de nível um.",
+        "D": "Incorreta por afirmar que a cadeia de certificação brasileira adota uma malha descentralizada.",
+        "E": "Esta opção caracteriza com fidelidade a competência e o papel institucional do ITI na AC-Raiz."
+      },
+      "trecho": "informatica/a02/s06"
+    },
+    {
+      "id": "mentoria_mcn_informatica_033_7619b4",
+      "gabarito": "C",
+      "comentario": "Os certificados do tipo A1 e do tipo A3 diferenciam-se essencialmente pelo meio de armazenamento da chave privada e pelo prazo de validade. O certificado A1 guarda a chave em arquivo de software no computador, com validade de 1 ano. O certificado A3 armazena a chave em hardware seguro (token USB ou smartcard), com validade de até 5 anos.",
+      "alternativas": {
+        "A": "Incorreta porque o certificado A1 possui validade máxima de 1 ano e reside em software.",
+        "B": "Incorreta pois o token criptográfico de hardware é característica típica do certificado A3.",
+        "C": "Esta assertiva resume adequadamente as diferenças técnicas e temporais entre A1 e A3.",
+        "D": "Incorreta porque a chave privada do tipo A3 é inexportável do chip criptográfico dedicado.",
+        "E": "Incorreta por inverter os prazos regulamentares entre as duas modalidades de certificado."
+      },
+      "trecho": "informatica/a02/s06"
+    }
+  ]
+}

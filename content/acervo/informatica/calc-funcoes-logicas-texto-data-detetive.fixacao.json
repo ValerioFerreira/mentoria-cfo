@@ -1,0 +1,50 @@
+{
+  "secao": "informatica/calc-funcoes-logicas-texto-data-detetive",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2097193",
+      "gabarito": "D",
+      "comentario": "No LibreOffice Calc, o Assistente de Funções é aberto pelo atalho Ctrl + F2 ou pelo botão fx, ao lado da barra de fórmulas (também pelo menu Inserir > Função). A janela lista as funções por categoria (financeiras, lógicas, matemáticas, texto), mostra a descrição de cada uma e traz um campo para cada argumento, com o resultado parcial calculado enquanto o usuário preenche. Vale guardar dois atalhos vizinhos, que costumam ser trocados com ele: F2 sozinho entra no modo de edição da célula ativa, e F5 abre o Navegador, que lista planilhas, nomes e objetos do arquivo.",
+      "alternativas": {
+        "A": "Incorreta. Ctrl + F5 não abre o Assistente de Funções; o atalho correto é Ctrl + F2.",
+        "B": "Incorreta. Alt + F3 não abre o Assistente de Funções do Calc.",
+        "C": "Incorreta. Ctrl + Alt + F4 não está ligado ao Assistente de Funções.",
+        "D": "Correta. Ctrl + F2 abre o Assistente de Funções, o mesmo que o botão fx da barra de fórmulas.",
+        "E": "Incorreta. Alt + F6 não está ligado à abertura do Assistente de Funções."
+      },
+      "trecho": "informatica/a07/s05"
+    },
+    {
+      "id": "tec_2608836",
+      "gabarito": "C",
+      "comentario": "No LibreOffice Calc, a combinação Ctrl + Shift + 4 aplica às células selecionadas o formato de Moeda, com o símbolo monetário da configuração regional (no Brasil, R$), separador de milhar e duas casas decimais. Uma forma de lembrar é que, no teclado americano, o 4 é a tecla do cifrão. Os atalhos vizinhos seguem a mesma lógica: Ctrl + Shift + 5 aplica Porcentagem, Ctrl + Shift + 3 aplica Data, Ctrl + Shift + 1 aplica número com duas casas decimais e Ctrl + Shift + 6 volta ao formato Padrão. Para formatar a coluna inteira, basta clicar na letra da coluna antes de usar o atalho.",
+      "alternativas": {
+        "A": "Incorreta. Ctrl + Alt + F2 não aplica formato de moeda no Calc.",
+        "B": "Incorreta. Alt + F6 não altera o formato dos números.",
+        "C": "Correta. Ctrl + Shift + 4 aplica o formato Moeda às células selecionadas.",
+        "D": "Incorreta. a combinação com Alt e Shift não é o atalho de moeda; o atalho usa Ctrl + Shift + 4.",
+        "E": "Incorreta. Ctrl + Shift + F3 não aplica formato monetário às células."
+      },
+      "trecho": "informatica/a07/s05"
+    },
+    {
+      "id": "tec_673818",
+      "gabarito": "B",
+      "comentario": "A questão pede a função do Calc que devolve o último caractere ou os últimos caracteres de um texto. Essa é a função DIREITA, com a sintaxe DIREITA(texto; número de caracteres). Por exemplo, DIREITA(“Recife”;3) devolve “ife”; sem o segundo argumento, devolve só o último caractere. Ela forma um trio com ESQUERDA, que pega os primeiros caracteres, e EXT.TEXTO, que pega caracteres do meio a partir de uma posição. É útil para extrair, por exemplo, os dígitos finais de um código ou a extensão de um nome de arquivo. CONCATENAR faz o caminho inverso, juntando textos, e as demais alternativas não são funções do Calc.",
+      "alternativas": {
+        "A": "Incorreta. DIR.TEXT não existe no Calc; a função que pega os caracteres finais é DIREITA.",
+        "B": "Correta. DIREITA devolve o último ou os últimos caracteres de um texto, conforme a quantidade pedida.",
+        "C": "Incorreta. CORTAT não é função do Calc.",
+        "D": "Incorreta. FIM.SE não é função de texto do Calc.",
+        "E": "Incorreta. CONCATENAR junta vários textos em um só; não extrai caracteres do final."
+      },
+      "trecho": "informatica/a07/s05"
+    }
+  ]
+}

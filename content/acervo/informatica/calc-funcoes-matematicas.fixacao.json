@@ -1,0 +1,50 @@
+{
+  "secao": "informatica/calc-funcoes-matematicas",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2567917",
+      "gabarito": "A",
+      "comentario": "A questão usa os nomes das funções em inglês, que o Calc também reconhece. A soma dos quadrados é calculada por SUMSQ, chamada SOMAQUAD na versão em português. A função eleva cada número ao quadrado e soma os resultados: SUMSQ(2;3;4) = 2² + 3² + 4² = 4 + 9 + 16 = 29. As demais funções têm outro papel: SUM é a SOMA comum, sem elevar ao quadrado; SQRT é a RAIZ, que calcula a raiz quadrada; AVERAGE é a MÉDIA aritmética; e COUNT é a CONT.NÚM, que conta quantas células têm números. Para lembrar: SUM vem de soma, SQ de square (quadrado).",
+      "alternativas": {
+        "A": "Correta. SUMSQ (SOMAQUAD em português) eleva cada número ao quadrado e soma os resultados.",
+        "B": "Incorreta. SUM é a função SOMA; soma os valores sem elevá-los ao quadrado.",
+        "C": "Incorreta. SQRT é a função RAIZ; calcula a raiz quadrada de um número.",
+        "D": "Incorreta. AVERAGE é a função MÉDIA; calcula a média aritmética dos valores.",
+        "E": "Incorreta. COUNT é a função CONT.NÚM; conta as células que contêm números."
+      },
+      "trecho": "informatica/a07/s03"
+    },
+    {
+      "id": "tec_1717306",
+      "gabarito": "A",
+      "comentario": "A questão pede a função do Calc que arredonda um número para cima até o múltiplo de significância mais próximo. Essa é a função TETO. Ela recebe o número e a significância: TETO(23;5) devolve 25, o próximo múltiplo de 5 acima de 23, e TETO(41;10) devolve 50. É útil para calcular embalagens, lotes ou caixas inteiras: se cada caixa leva 12 unidades e o pedido é de 50, TETO(50;12) indica 60 unidades, ou seja, cinco caixas. O oposto é a função que arredonda para baixo até o múltiplo (em inglês, FLOOR). Já ARRED arredonda pelo número de casas decimais, para cima ou para baixo conforme o algarismo seguinte.",
+      "alternativas": {
+        "A": "Correta. TETO arredonda o número para cima até o múltiplo de significância mais próximo, como TETO(23;5) = 25.",
+        "B": "Incorreta. ARRED arredonda pelo número de casas decimais, para cima ou para baixo, sem usar múltiplo de significância.",
+        "C": "Incorreta. FLOOR é o nome em inglês da função que arredonda para baixo até o múltiplo, o oposto do que se pede.",
+        "D": "Incorreta. UP não é nome de função de arredondamento no Calc.",
+        "E": "Incorreta. CORRIGIR não é função de arredondamento por múltiplo de significância no Calc."
+      },
+      "trecho": "informatica/a07/s03"
+    },
+    {
+      "id": "tec_1223914",
+      "gabarito": "C",
+      "comentario": "A questão pede a fórmula que devolve o valor absoluto do número em A1. Valor absoluto, ou módulo, é o número sem o sinal: o absoluto de −7 é 7, e o de 7 continua 7. No Calc, essa é a função ABS, e a fórmula é =ABS(A1). As funções não diferenciam maiúsculas de minúsculas, por isso =abs(A1) também funciona, e o programa converte o nome para maiúsculas ao confirmar. Ela é útil, por exemplo, para medir a diferença entre dois valores sem se importar com qual é maior: =ABS(A1-B1). As outras alternativas usam nomes que não são funções do Calc ou que vêm de linguagens de programação.",
+      "alternativas": {
+        "A": "Incorreta. conv não é função do Calc; não existe função com esse nome para valor absoluto.",
+        "B": "Incorreta. val não é função do Calc; o valor absoluto é obtido com ABS.",
+        "C": "Correta. =abs(A1) devolve o valor absoluto de A1, isto é, o número sem o sinal.",
+        "D": "Incorreta. return é palavra de linguagens de programação, não função de planilha.",
+        "E": "Incorreta. dispose é termo de programação, ligado à liberação de recursos, e não função do Calc."
+      },
+      "trecho": "informatica/a07/s03"
+    }
+  ]
+}

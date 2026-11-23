@@ -1,0 +1,49 @@
+{
+  "secao": "informatica/excel-funcoes-matematicas-estatisticas",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4045955",
+      "gabarito": "D",
+      "comentario": "A questão aborda a aplicação da função mais elementar do Microsoft Excel para a totalização contínua de valores numéricos em intervalos verticais. Para calcular automaticamente o montante das despesas dispostas entre as células A1 e A5 e registrar o total na célula A6, a sintaxe padrão exige o comando de soma contínua expresso como =SOMA(A1:A5). O caractere de dois-pontos estabelece um intervalo contínuo englobando todas as células desde a coordenada inicial até o limite final, somando os respectivos conteúdos de forma agregada e dinâmica.",
+      "alternativas": {
+        "A": "Incorreta. A função MÉDIA divide o total pela quantidade de itens em vez de somar.",
+        "B": "Incorreta. CONT.NÚM apenas quantifica quantas células possuem dados numéricos gravados.",
+        "C": "Incorreta. A adição direta A1+A5 soma apenas as duas extremidades, ignorando o miolo.",
+        "D": "Correta. A função SOMA(A1:A5) totaliza todas as células contíguas de A1 até A5.",
+        "E": "Incorreta. A função MULT realiza a multiplicação sucessiva dos termos em vez da soma."
+      },
+      "trecho": "informatica/a06/s07"
+    },
+    {
+      "id": "tec_4162283",
+      "gabarito": "A",
+      "comentario": "O examinador avalia o conhecimento dos operadores de referência sintática fundamentais do Microsoft Excel. Na linguagem de fórmulas do aplicativo, a definição de intervalos contínuos de células requer compulsoriamente a utilização do caractere de dois-pontos (:). Ao digitar um underline entre as coordenadas (B2_B8), o interpretador sintático não reconhece a referência como um intervalo espacial válido e falha na execução do cálculo, sendo indispensável retificar a fórmula para =SOMA(B2:B8).",
+      "alternativas": {
+        "A": "Correta. Intervalos contínuos exigem o caractere dois-pontos no lugar do sublinhado.",
+        "B": "Incorreta. A função clássica SOMA permanece como padrão universal no Excel 365.",
+        "C": "Incorreta. Símbolos gregos não fazem parte da sintaxe de digitação de fórmulas.",
+        "D": "Incorreta. O Excel é insensível ao uso de caracteres maiúsculos ou minúsculos em fórmulas."
+      },
+      "trecho": "informatica/a06/s07"
+    },
+    {
+      "id": "tec_3301832",
+      "gabarito": "C",
+      "comentario": "Em planilhas de gestão de despesas e custos operacionais, a consolidação de parcelas em uma coluna contínua de registros é realizada pela função nativa SOMA. Para acumular todas as despesas listadas na coluna B desde a linha 2 até a linha 10, a regra de sintaxe determina o emprego da fórmula =SOMA(B2:B10). Funções como SOMAR, TOTAL ou ADICIONAR não existem no vocabulário nativo de comandos em língua portuguesa do software, resultando no erro #NOME? se digitadas.",
+      "alternativas": {
+        "A": "Incorreta. Indicar apenas as referências sem uma função matemática não totaliza valores.",
+        "B": "Incorreta. O nome do comando nativo no software é SOMA e não o verbo somar.",
+        "C": "Correta. A fórmula =SOMA(B2:B10) calcula a soma aritmética contínua do intervalo indicado.",
+        "D": "Incorreta. A palavra TOTAL não é reconhecida como comando de cálculo no aplicativo.",
+        "E": "Incorreta. O termo ADICIONAR não constitui função válida nas planilhas do Microsoft Excel."
+      },
+      "trecho": "informatica/a06/s07"
+    }
+  ]
+}

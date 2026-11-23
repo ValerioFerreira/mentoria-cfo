@@ -1,0 +1,50 @@
+{
+  "secao": "informatica/autenticacao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_508384",
+      "gabarito": "D",
+      "comentario": "A formulação de senhas robustas exige a combinação diversificada de caracteres e o cumprimento de tamanho mínimo. Sequências de teclado e padrões contíguos (como 'qwerty', '123456' ou 'asdfgh') são imediatamente exploradas por ataques de dicionário e de força bruta. O usuário deve priorizar senhas longas, caracteres alfanuméricos randômicos e símbolos especiais para evitar invasões.",
+      "alternativas": {
+        "A": "Incorreta porque a inserção de números aleatórios eleva significativamente a força da credencial.",
+        "B": "Incorreta pois realizar substituições leet melhora a entropia perante listas de palavras comuns.",
+        "C": "Incorreta porque a extensão de caracteres é o fator isolado mais determinante contra ataques.",
+        "D": "Gabarito oficial: sequências de teclas no teclado facilitam ataques e jamais devem ser usadas.",
+        "E": "Incorreta porque a mescla de maiúsculas, minúsculas e pontuação é expressamente recomendada."
+      },
+      "trecho": "informatica/a02/s04"
+    },
+    {
+      "id": "mentoria_mcn_informatica_125_6f2d10",
+      "gabarito": "C",
+      "comentario": "O algoritmo AES (Advanced Encryption Standard) é o padrão mundial simétrico adotado em substituição ao antigo DES. Ele opera sobre blocos padronizados de 128 bits e suporta chaves de 128, 192 e 256 bits. O AES apresenta altíssimo desempenho computacional e resistência inquestionável contra ataques analíticos, consolidando-se em comunicações governamentais seguras.",
+      "alternativas": {
+        "A": "Incorreta porque o AES é uma cifra simétrica de blocos, e não um protocolo assimétrico de chaves.",
+        "B": "Incorreta pois o tamanho de bloco do AES é estritamente fixado em 128 bits para todas as chaves.",
+        "C": "Esta opção define corretamente o padrão AES como cifra simétrica de alto desempenho.",
+        "D": "Incorreta porque o AES não utiliza chaves assimétricas de fatoração prima como o RSA.",
+        "E": "Incorreta por classificar o AES como algoritmo obsoleto em vias de descontinuação."
+      },
+      "trecho": "informatica/a02/s04"
+    },
+    {
+      "id": "mentoria_mcn_informatica_126_442aae",
+      "gabarito": "C",
+      "comentario": "A autenticação forte apoia-se na exigência simultânea de dois ou mais fatores de naturezas distintas. A doutrina classifica os métodos em: o que você sabe (conhecimento mental), o que você tem (posse material) e o que você é (inerência biométrica). A combinação de senha alfanumérica com leitura biométrica impede invasões decorrentes de vazamento prévio de credenciais.",
+      "alternativas": {
+        "A": "Incorreta porque utilizar duas senhas numéricas apenas duplica o mesmo fator de conhecimento.",
+        "B": "Incorreta pois uma pergunta secreta continua pertencendo à categoria de conhecimento mental.",
+        "C": "Esta proposição exemplifica com precisão a junção de conhecimento e inerência corporal.",
+        "D": "Incorreta porque a biometria isolada não constitui autenticação em múltiplos fatores.",
+        "E": "Incorreta por afirmar que tokens de hardware eliminam a utilidade do fator senha."
+      },
+      "trecho": "informatica/a02/s04"
+    }
+  ]
+}

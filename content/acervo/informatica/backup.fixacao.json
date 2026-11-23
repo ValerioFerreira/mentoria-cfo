@@ -1,0 +1,56 @@
+{
+  "secao": "informatica/backup",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_607301",
+      "classificacao": "AOCP - 2018 - SUSIPE-PA - Assistente de Informática",
+      "enunciado": "Uma forma de evitar falhas em arquivos é utilizar um sistema, no qual haja dois HDs, e o segundo armazene uma cópia atualizada do conteúdo do primeiro.\n\nAssinale a alternativa que apresenta essa tecnologia.",
+      "alternativas": {
+        "A": "Incorreta. Partições ocultas apenas omitem volumes do sistema operacional, sem prover replicação contínua de segurança.",
+        "B": "Incorreta. O backup em nuvem realiza cópias remotas através da internet e não pelo pareamento físico de dois discos rígidos.",
+        "C": "Correta. O arranjo RAID 1 (espelhamento) utiliza dois discos rígidos idênticos, gravando dados simultaneamente em ambos.",
+        "D": "Incorreta. Um HD externo simples é um periférico de conexão avulsa e não um arranjo automático de tolerância a falhas.",
+        "E": "Incorreta. A recuperação do sistema restaura arquivos essenciais de sistema, sem atuar no espelhamento físico em tempo real."
+      },
+      "gabarito": "C",
+      "comentario": "A arquitetura computacional que utiliza dois discos rígidos físicos onde o segundo equipamento armazena uma duplicata idêntica e em tempo real do primeiro disco rígido é o RAID 1 (espelhamento ou mirroring). Essa tecnologia assegura tolerância física a falhas: caso o disco primário sofra colapso elétrico ou mecânico, o sistema continua funcionando pelo espelho. A resposta correta da questão é a letra C.",
+      "trecho": "informatica/a05/s01"
+    },
+    {
+      "id": "tec_1425514",
+      "classificacao": "AOCP - 2013 - EBSERH HUPAA-UFAL - Assistente Administrativo",
+      "enunciado": "Um usuário deseja fazer uma cópia somente dos arquivos que foram criados ou modificados desde a última cópia que ele fez. Na informática, qual é o nome dessa cópia que o usuário precisa fazer?",
+      "alternativas": {
+        "A": "Correta. O backup incremental copia exclusivamente os arquivos criados ou modificados desde a última cópia realizada.",
+        "B": "Incorreta. O backup normal copia todos os arquivos selecionados, estejam ou não modificados recentemente na máquina.",
+        "C": "Incorreta. O backup de cópia grava todos os arquivos selecionados sem desmarcar a flag de arquivamento dos arquivos.",
+        "D": "Incorreta. O backup diário baseia-se exclusivamente na data do calendário e não no intervalo desde a última cópia de segurança.",
+        "E": "Incorreta. A expressão backup mensal refere-se à periodicidade cronológica da rotina e não a uma modalidade técnica de gravação."
+      },
+      "gabarito": "A",
+      "comentario": "A modalidade técnica de backup que realiza a cópia exclusivamente dos arquivos que foram criados ou sofreram alterações desde o último procedimento de cópia realizado (seja ele completo ou incremental) é denominada Backup Incremental. Ele desmarca o atributo de arquivamento após a gravação, garantindo que o próximo incremental processe apenas as novidades. Portanto, a alternativa correta é a letra A.",
+      "trecho": "informatica/a05/s01"
+    },
+    {
+      "id": "mentoria_mcn_informatica_158_61400f",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar e Policial",
+      "enunciado": "A preservação da memória corporativa e a resiliência contra desastres dependem de políticas regulares de realização de cópias de segurança de dados. Com relação ao Backup Completo (ou Total), assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. O backup completo processa toda a base selecionada e não se restringe a alterações ocorridas nas últimas horas.",
+        "B": "Correta. O backup completo grava todos os arquivos selecionados e desmarca o atributo de arquivamento dos dados processados.",
+        "C": "Incorreta. Procedimentos de cópia de segurança exigem o armazenamento persistente em mídias não voláteis e seguras.",
+        "D": "Incorreta. O backup completo serve como alicerce fundamental para a execução subsequente de rotinas incrementais e diferenciais.",
+        "E": "Incorreta. Por copiar todos os dados da base, o backup completo é o mais demorado e o que mais consome armazenamento."
+      },
+      "gabarito": "B",
+      "comentario": "O backup completo (também designado como normal, total ou full) é a base de qualquer política de salvaguarda. Ele copia absolutamente todos os arquivos selecionados pelo administrador, independentemente do estado anterior da flag de arquivamento, e desmarca o atributo A ao final da gravação. É a modalidade que propicia a restauração mais rápida e segura em caso de desastre. A resposta correta é a letra B.",
+      "trecho": "informatica/a05/s01"
+    }
+  ]
+}

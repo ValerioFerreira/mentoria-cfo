@@ -1,0 +1,68 @@
+{
+  "secao": "informatica/excel-versoes",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m05/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4013899",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2026,
+      "orgao": "IF CE",
+      "cargo": "Cont (IF CE)",
+      "enunciado": "Uma equipe do IFCE está automatizando, no Excel, uma regra de fórmula simples para concessão de desconto em compras. A regra da fórmula é:\n\n“Conceder desconto quando a compra for à vista ou tiver valor acima de R$ 10.000”.\n\nPara representar essa estrutura de decisão em uma única fórmula, qual função lógica do Excel é a mais adequada?",
+      "gabarito": "B",
+      "comentario": "A questão aborda a modelagem lógica condicional no Microsoft Excel para aplicação de regras de negócio. O problema exige conceder um desconto quando pelo menos uma de duas condições for atendida: a compra ser realizada à vista ou possuir montante superior a dez mil reais. No cálculo proposicional e nas rotinas do Excel, a disjunção lógica inclusiva é desempenhada pela função OU. Essa função avalia múltiplos testes lógicos e retorna VERDADEIRO se pelo menos um dos argumentos for verdadeiro, retornando FALSO unicamente se todos os testes resultarem negativos. As funções PROCV e PROCH executam buscas verticais e horizontais em matrizes, enquanto a função SOMA realiza adição numérica pura.",
+      "alternativas": {
+        "A": "Incorreta. A função E executa uma conjunção lógica rígida, exigindo que todos os testes sejam simultaneamente verdadeiros para retornar VERDADEIRO.",
+        "B": "Correta. A função OU representa com exatidão a disjunção inclusiva necessária para validar compras à vista ou com valor acima de dez mil reais.",
+        "C": "Incorreta. A função PROCV destina-se à pesquisa vertical de valores em tabelas, não exercendo funções de avaliação lógica booleana.",
+        "D": "Incorreta. A função PROCH opera pesquisas em sentido horizontal nas linhas de uma tabela, não atuando como operador lógico condicional.",
+        "E": "Incorreta. A função SOMA é uma rotina puramente matemática de adição contínua de valores numéricos, desprovida de validação de testes lógicos."
+      },
+      "trecho": "informatica/a06/s01"
+    },
+    {
+      "id": "tec_4031695",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2026,
+      "orgao": "IF CE",
+      "cargo": "Tec (IF CE)",
+      "enunciado": "Um técnico de laboratório de gastronomia precisa utilizar uma planilha eletrônica para registrar o consumo semanal de ingredientes utilizados nas aulas práticas. A planilha apresenta as seguintes colunas: Ingrediente; Quantidade utilizada (kg); Custo por kg (R$); e Custo total (R$). O técnico precisa calcular automaticamente o custo total de cada ingrediente. Assinale a alternativa que apresenta a fórmula mais adequada a ser utilizada na planilha.",
+      "gabarito": "B",
+      "comentario": "A questão cobra a escolha adequada de ferramentas do Excel para automação de rotinas de controle de estoque. Para registrar e automatizar sequências de ações repetitivas, como atualização de inventário e emissão de alertas, o Excel dispõe de macros gravadas em código VBA. Macros consolidam cliques e comandos em um único gatilho acionável pelo usuário. Além disso, a formatação condicional permite destacar automaticamente células com estoque crítico por meio de cores de destaque, e a validação de dados restringe entradas incorretas. As opções com PowerPoint, Access ou fórmulas matemáticas isoladas não atendem ao escopo integrado demandado.",
+      "alternativas": {
+        "A": "Incorreta. A ferramenta Solver e tabelas dinâmicas servem para otimização e consolidação de dados, mas não constituem a ferramenta primordial de gravação de rotinas.",
+        "B": "Incorreta. O aplicativo PowerPoint destina-se a apresentações gráficas visuais de slides, não possuindo funções nativas para controle operacional de estoques.",
+        "C": "Correta. A criação e execução de macros em conjunto com validação e formatação condicional automatizam fluxos repetitivos com perfeita aderência ao problema.",
+        "D": "Incorreta. A migração para o Access trata de banco de dados relacional e não explora os recursos de automação interna do próprio editor de planilhas.",
+        "E": "Incorreta. Fórmulas de estatística descritiva apenas computam indicadores numéricos, sendo incapazes de disparar automação de rotinas operacionais completas."
+      },
+      "trecho": "informatica/a06/s01"
+    },
+    {
+      "id": "tec_4077009",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2025,
+      "orgao": "IF PB",
+      "cargo": "Ass Alu (IF PB)",
+      "enunciado": "No fechamento mensal da folha de pagamento do IFPB, a Diretoria de Administração, Planejamento e Finanças (DAPF) elaborou uma planilha no Microsoft Excel 365 contendo as colunas: Nome, Cargo, Status, Valor e Data de Pagamento. Para definir o orçamento total dos servidores que estão de férias, o responsável precisa calcular automaticamente o somatório da coluna “Valor” apenas das linhas em que o campo “Status” esteja preenchido com “Férias”, sem utilizar filtros manuais.\n\nCom base nessa situação, qual função do Excel deve ser utilizada para realizar o cálculo corretamente?",
+      "gabarito": "B",
+      "comentario": "A questão pede a função que soma a coluna Valor só nas linhas em que a coluna Status traz “Férias”, sem filtro manual. Essa é a soma condicional, feita pela função SOMASE. Ela recebe três argumentos: o intervalo onde o critério será testado, o critério e o intervalo cujos valores serão somados. Se Status está na coluna C e Valor na coluna D, a fórmula fica =SOMASE(C:C;“Férias”;D:D): o Excel percorre a coluna C, encontra as linhas com “Férias” e soma apenas os valores correspondentes da coluna D. Quando há mais de um critério (por exemplo, Férias e um cargo específico), usa-se SOMASES. A função SOMA somaria a coluna inteira, sem distinguir quem está de férias; MÉDIASE também aplica um critério, mas devolve a média, e não o total pedido.",
+      "alternativas": {
+        "A": "Incorreta. SOMA adiciona todos os valores do intervalo, sem testar condição; somaria o pagamento de todos os servidores, e não só dos que estão de férias.",
+        "B": "Correta. SOMASE soma apenas os valores das linhas que atendem ao critério, aqui o Status igual a “Férias”, sem precisar filtrar a planilha.",
+        "C": "Incorreta. PROCV procura um valor na primeira coluna de uma tabela e devolve um dado da mesma linha; não soma várias linhas.",
+        "D": "Incorreta. MÉDIASE aplica o mesmo tipo de critério, mas calcula a média dos valores selecionados, e não o total do orçamento.",
+        "E": "Incorreta. CONCATENAR junta textos de várias células em um só texto; não faz cálculo numérico."
+      },
+      "trecho": "informatica/a06/s01"
+    }
+  ]
+}

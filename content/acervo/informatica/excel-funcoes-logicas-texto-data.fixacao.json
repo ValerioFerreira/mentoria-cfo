@@ -1,0 +1,50 @@
+{
+  "secao": "informatica/excel-funcoes-logicas-texto-data",
+  "status": "DEVOLVIDO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4014288",
+      "gabarito": "A",
+      "comentario": "Em tarefas de higienização de dados oriundos de exportações de sistemas legados ou arquivos de texto puro, é comum que palavras cheguem com espaçamentos desnecessários no início, no fim ou no meio das frases. A função ARRUMAR do Microsoft Excel foi desenvolvida especificamente para resolver esse problema. Ela remove todos os espaços em branco excedentes de uma cadeia de texto, preservando rigorosamente apenas os espaços simples convencionais entre as palavras para manter a legibilidade.",
+      "alternativas": {
+        "A": "Correta. ARRUMAR expurga espaços excedentes mantendo apenas espaços simples entre termos.",
+        "B": "Incorreta. CARACT retorna o caractere associado ao código numérico correspondente.",
+        "C": "Incorreta. CONCAT agrupa diversas cadeias textuais sem remover espaços internos.",
+        "D": "Incorreta. DIVIDIRTEXTO segmenta uma frase em várias células com base em delimitadores.",
+        "E": "Incorreta. UNICODE devolve o número inteiro correspondente ao primeiro caractere do texto."
+      },
+      "trecho": "informatica/a06/s09"
+    },
+    {
+      "id": "tec_3558723",
+      "gabarito": "B",
+      "comentario": "A questão pede a descrição da função LUCRO do Excel 365, uma função financeira. LUCRO retorna o rendimento (a taxa de retorno anual) de um título que paga juros periódicos, como os títulos com cupom semestral. Seus argumentos principais são a data de liquidação, o vencimento, a taxa do cupom, o preço do título, o valor de resgate e a frequência dos pagamentos. As outras descrições pertencem a funções diferentes, que a questão coloca como distratores. Remover espaços sobrando é o papel de ARRUMAR. Juntar uma lista ou intervalo de textos é o papel de CONCAT. O rendimento anual de um título com deságio, como uma letra do tesouro, é calculado por LUCRODESC, que serve para títulos sem juros periódicos, vendidos abaixo do valor de face. O coeficiente de correlação entre dois conjuntos de dados é calculado por CORREL. Atenção ao nome: LUCRO aqui não tem nada a ver com receita menos despesa.",
+      "alternativas": {
+        "A": "Incorreta. remover espaços extras, deixando só um espaço entre as palavras, é a descrição da função ARRUMAR.",
+        "B": "Correta. LUCRO calcula o rendimento de um título que paga juros periódicos, a partir de preço, cupom, datas e valor de resgate.",
+        "C": "Incorreta. concatenar uma lista ou intervalo de textos é a descrição da função CONCAT.",
+        "D": "Incorreta. o rendimento anual de um título com deságio, sem juros periódicos, é calculado por LUCRODESC, e não por LUCRO.",
+        "E": "Incorreta. o coeficiente de correlação entre dois conjuntos de dados é calculado pela função CORREL, uma função estatística."
+      },
+      "trecho": "informatica/a06/s09"
+    },
+    {
+      "id": "tec_4075086",
+      "gabarito": "D",
+      "comentario": "A questão julga quatro afirmações sobre a função DATA do Excel 365, e todas são verdadeiras. Primeira: o Excel guarda cada data como um número de série, que conta os dias; por isso é possível subtrair duas datas e obter o número de dias entre elas. Segunda: no sistema de datas padrão do Windows, o número de série 1 corresponde a 01/01/1900, e cada dia seguinte soma 1. Terceira: DATA aceita mês fora do intervalo de 1 a 12 e faz o ajuste sozinha; =DATA(2025;14;1) devolve 01/02/2026, porque o mês 14 é o segundo mês do ano seguinte (o mesmo vale para dias além do fim do mês). Quarta: a ordem dos argumentos é =DATA(ano;mês;dia), separados por ponto e vírgula na versão em português. A sequência é V, V, V, V.",
+      "alternativas": {
+        "A": "Incorreta. marca como falsa a segunda afirmação, mas o número de série 1 é mesmo 01/01/1900 no sistema de datas padrão.",
+        "B": "Incorreta. nega que as datas sejam números de série e que o número 1 seja 01/01/1900; as duas afirmações são verdadeiras.",
+        "C": "Incorreta. marca como falsa a terceira afirmação, mas DATA ajusta meses acima de 12 para o ano seguinte.",
+        "D": "Correta. V, V, V, V. Datas são números de série, o 1 é 01/01/1900, meses excedentes passam para o ano seguinte e a ordem é ano, mês, dia.",
+        "E": "Incorreta. marca como falsas três afirmações verdadeiras, inclusive a ordem ano; mês; dia dos argumentos."
+      },
+      "trecho": "informatica/a06/s09"
+    }
+  ]
+}

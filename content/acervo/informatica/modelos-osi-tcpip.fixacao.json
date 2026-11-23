@@ -1,0 +1,52 @@
+{
+  "secao": "informatica/modelos-osi-tcpip",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/informatica/m01/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1151382",
+      "enunciado": "Preencha a lacuna e assinale a alternativa **correta.**\n\nO ______ é uma aplicação que funciona sobre o protocolo TCP e pode ser utilizada para copiar arquivos entre máquinas ligadas à Internet.",
+      "gabarito": "B",
+      "comentario": "Resolução comentada: O sistema DNS (Domain Name System) atua na camada de aplicação para traduzir nomes de domínio mnemônicos em endereços IP numéricos compreensíveis pelos roteadores. O DNS organiza-se em árvore hierárquica (raiz, TLDs, domínios e subdomínios). Para consultas cotidianas rápidas, utiliza prioritariamente o protocolo UDP na porta 53, garantindo baixíssima latência na navegação. A alternativa indicada pelo gabarito traz a definição formal correta desse serviço.",
+      "alternativas": {
+        "A": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "B": "Alternativa correta. Corresponde rigorosamente aos padrões da arquitetura TCP/IP e aos princípios de transporte de pacotes.",
+        "C": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "D": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP."
+      },
+      "trecho": "informatica/a00/s03"
+    },
+    {
+      "id": "mentoria_mcn_informatica_110_80fb39",
+      "enunciado": "A compreensão do funcionamento dos protocolos de comunicação em rede apoia-se em modelos estruturados em camadas que definem responsabilidades operacionais. Acerca do Modelo de Referência OSI/ISO de sete camadas, assinale a opção correta.",
+      "gabarito": "D",
+      "comentario": "Resolução comentada: O protocolo DHCP automatiza a configuração dinâmica de computadores em redes locais TCP/IP. Ele opera segundo o modelo cliente-servidor por meio das quatro fases do processo DORA: Discover (descoberta), Offer (oferta), Request (solicitação) e Acknowledge (reconhecimento). O DHCP entrega IP temporário, máscara de rede, gateway e servidores DNS, operando sobre UDP nas portas 67 e 68. O gabarito reflete essa sequência estruturada.",
+      "alternativas": {
+        "A": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "B": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "C": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "D": "Alternativa correta. Corresponde rigorosamente aos padrões da arquitetura TCP/IP e aos princípios de transporte de pacotes.",
+        "E": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP."
+      },
+      "trecho": "informatica/a00/s03"
+    },
+    {
+      "id": "mentoria_mcn_informatica_111_8b5d95",
+      "enunciado": "Na pilha de protocolos TCP/IP, a camada de rede (ou camada de Internet) desempenha um papel fulcral na interconexão e tráfego de dados entre sistemas heterogêneos. Em relação às funções do protocolo IP (Internet Protocol), assinale a opção correta.",
+      "gabarito": "B",
+      "comentario": "Resolução comentada: O protocolo FTP é dedicado à transferência de arquivos e distingue-se por utilizar duas conexões TCP distintas. A porta 21 estabelece o canal de controle permanente para comandos e autenticação. A porta 20 (no modo ativo) ou portas dinâmicas (no modo passivo PASV) viabilizam a transferência efetiva dos bytes de arquivos. No modo passivo, é o cliente quem inicia o canal de dados, contornando firewalls e NATs com eficiência.",
+      "alternativas": {
+        "A": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "B": "Alternativa correta. Corresponde rigorosamente aos padrões da arquitetura TCP/IP e aos princípios de transporte de pacotes.",
+        "C": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "D": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
+        "E": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP."
+      },
+      "trecho": "informatica/a00/s03"
+    }
+  ]
+}
