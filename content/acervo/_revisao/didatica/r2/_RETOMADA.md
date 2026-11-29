@@ -1,6 +1,6 @@
 # Guia de Retomada Exata — Auditoria Didática Rodada 2 (`r2`)
 
-- **Último checkpoint gravado e validado**: `2026-11-28 18:52:34`
+- **Último checkpoint gravado e validado**: `2026-11-28 22:31:41`
 - **Progresso global**: **194 / 821 seções (23.6%)** · **541 links verificados** · **361 achados em `r2/achados.csv`**
 - **Distribuição atual de achados em `r2/achados.csv`**: `DIDATICA`: 13, `ERRO`: 61, `FIXACAO`: 82, `FORMA`: 70, `LACUNA`: 135
 
