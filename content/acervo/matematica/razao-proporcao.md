@@ -8,13 +8,13 @@ edital: ["geral:1.5", "pcpe:3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a03"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "matematica/a03/s04", "partes": "todas"}]
 blocos: [{"titulo": "Conceito de razão e o papel da ordem dos termos", "trecho": "matematica/a03/s04"}, {"titulo": "Comparação entre partes e a razão com o conjunto total", "trecho": "matematica/a03/s04"}, {"titulo": "Proporções e a propriedade fundamental dos meios e extremos", "trecho": "matematica/a03/s04"}, {"titulo": "Propriedades da soma e da diferença em divisões proporcionais", "trecho": "matematica/a03/s04"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "matematica/a03/s04"}]
 ---
-O estudo das razões e proporções e da divisão proporcional constitui um dos eixos mais cobrados nos concursos públicos. No planejamento operacional, a proporcionalidade é empregada para distribuir contingentes entre delegacias e batalhões, dimensionar linhas de suprimento de água e calcular índices criminais e taxas de atendimento.
+O estudo das razões e proporções e da divisão proporcional constitui um dos eixos mais cobrados nos concursos públicos. No planejamento operacional, a proporcionalidade é empregada para distribuir contingentes entre delegacias e setores, dimensionar linhas de suprimento de água e calcular índices criminais e taxas de atendimento.
 
 Dominar as propriedades fundamentais das proporções e da multiplicação cruzada permite simplificar equações complexas e evitar armadilhas comuns criadas pela inversão da ordem dos termos comparados. Nesta seção, estudaremos a definição estrutural de razão, a distinção entre razão parte/parte e parte/total, a propriedade fundamental que iguala o produto dos meios ao produto dos extremos e as técnicas de divisão proporcional pela soma e diferença de termos.
 
@@ -28,7 +28,7 @@ Dominar as propriedades fundamentais das proporções e da multiplicação cruza
 
 Na matemática elementar, a razão entre dois números reais A e B (com B diferente de zero) é definida formalmente como o quociente da divisão de A por B, representada pelas notações A/B, A : B ou pela expressão verbal "A está para B". O termo superior A recebe a denominação técnica de antecedente, enquanto o termo inferior B é chamado de consequente.
 
-A ordem dos elementos na razão é um aspecto de observância mandatória, pois alterar as posições inverte completamente o significado quantitativo da relação. Se em um posto de triagem há 10 adultos e 5 criancas, a razão entre adultos e criancas expressa-se por 10/5 = 2, indicando que existem duas vezes mais adultos do que criancas. Se a pergunta inverter a ordem, a razão será 5/10 = 0,5. Da mesma forma, se em um pelotão há 156 militares entre homens e mulheres, e a razão de homens para mulheres é de 5 para 7, a análise comparativa entre as partes esclarece a composição do efetivo. No Brasil, pesquisas sobre fakenews e sobre pessoas com deficiencia empregam razões com antecedentes e consequentes bem definidos para medir proporções populacionais com exatidão sem cometer algum desvio de amostragem.
+A ordem dos elementos na razão é um aspecto de observância mandatória, pois alterar as posições inverte completamente o significado quantitativo da relação. Se em um posto de triagem há 10 adultos e 5 criancas, a razão entre adultos e criancas expressa-se por 10/5 = 2, indicando que existem duas vezes mais adultos do que criancas. Se a pergunta inverter a ordem, a razão será 5/10 = 0,5. Da mesma forma, se em um grupo há 156 servidores entre homens e mulheres, e a razão de homens para mulheres é de 5 para 7, a análise comparativa entre as partes esclarece a composição do efetivo. No Brasil, pesquisas sobre fakenews e sobre pessoas com deficiencia empregam razões com antecedentes e consequentes bem definidos para medir proporções populacionais com exatidão sem cometer algum desvio de amostragem.
 
 ```mermaid Estrutura de uma razão matemática
 flowchart LR
@@ -112,7 +112,7 @@ Como k = 1, iguala-se (x + 1)/10 = 1, obtendo x + 1 = 10 e x = 9, resolvendo a e
 Examinemos um cenário contextualizado de aplicação de proporções em concursos.
 
 > [!resolvido]
-> **Questão contextualizada:** O Comando Geral do Corpo de Bombeiros Militar de Pernambuco decidiu descentralizar um lote de 180 novos equipamentos de proteção respiratória autônoma (EPR) entre três grupamentos operacionais: Grupamento Metropolitano, Grupamento da Zona da Mata e Grupamento do Sertão. A partilha deve ser rigorosamente proporcional ao número de ocorrências atendidas no último trimestre, que foram representadas pelos índices 2, 3 e 5, respectivamente. Quantos equipamentos de proteção respiratória a mais o Grupamento do Sertão receberá em relação ao Grupamento Metropolitano?
+> **Questão contextualizada:** A Diretoria-Geral da Defesa Civil descentralizar um lote de 180 novos equipamentos de proteção respiratória autônoma (EPR) entre três grupamentos operacionais: Grupamento Metropolitano, Grupamento da Zona da Mata e Grupamento do Sertão. A partilha deve ser rigorosamente proporcional ao número de ocorrências atendidas no último trimestre, que foram representadas pelos índices 2, 3 e 5, respectivamente. Quantos equipamentos de proteção respiratória a mais o Grupamento do Sertão receberá em relação ao Grupamento Metropolitano?
 >
 > **Resolução passo a passo:**
 > 1. *Definição das grandezas e dos índices:*

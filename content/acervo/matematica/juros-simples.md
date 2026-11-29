@@ -6,9 +6,9 @@ materias: ["matematica"]
 base: [{"aula": "matematica/a06", "paginas": "22-49"}]
 edital: ["geral:1.7"]
 prerequisitos: []
-status: "PRONTO_PARA_REVISAO"
+status: "APROVADO"
 autor: "AGENTE-MATC-85"
-fontes: ["material-base: matematica/a06"]
+fontes: ["Assaf Neto, Alexandre. Matemática Financeira e suas Aplicações. São Paulo: Atlas.", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
 costura: "pendente"
 origem: [{"trecho": "matematica/a06/s03", "partes": "todas"}, {"trecho": "matematica/a06/s04", "partes": "todas"}]
@@ -116,31 +116,31 @@ t = [(M / C) - 1] / i
 
 Nas operações cotidianas, a representação gráfica de um **fluxo** de caixa auxilia na visualização das entradas e saídas de recursos ao longo do tempo. As entradas de caixa são desenhadas como setas verticais para cima, e as saídas representam desembolsos apontados para baixo.
 
-Considere a situação prática de João, que contraiu uma dívida bancária para quitar despesas operacionais. A obrigação financeira previa pagamento integral no quinto mês após a contratação. Se a dívida original era de R＄ 4.000,00 e a taxa acertada foi de 2,5% ao mês (taxa unitária 0,025), o montante da dívida paga ao final do quinto período é apurado pela fórmula linear:
+Considere a situação prática de João, que contraiu uma dívida bancária para quitar despesas operacionais. A obrigação financeira previa pagamento integral no quinto mês após a contratação. Se a dívida original era de R$ 4.000,00 e a taxa acertada foi de 2,5% ao mês (taxa unitária 0,025), o montante da dívida paga ao final do quinto período é apurado pela fórmula linear:
 
-M = C · (1 + i · t) = 4.000 · (1 + 0,025 · 5) = 4.000 · (1 + 0,125) = 4.000 · 1,125 = R＄ 4.500,00.
+M = C · (1 + i · t) = 4.000 · (1 + 0,025 · 5) = 4.000 · (1 + 0,125) = 4.000 · 1,125 = R$ 4.500,00.
 
-O valor dos juros adicionados totalizou R＄ 500,00. Esse modelo demonstra como o fluxo temporal impacta o saldo devedor até sua liquidação.
+O valor dos juros adicionados totalizou R$ 500,00. Esse modelo demonstra como o fluxo temporal impacta o saldo devedor até sua liquidação.
 
 ```mermaid Representação de Fluxo de Caixa Simples
 flowchart LR
-    A["Mês 0: Entrada de Capital C = R＄ 4.000,00"] --> B["Mês 1 a 4: Período de Fruição do Crédito"]
-    B --> C["Quinto Mês: Saída de Montante M = R＄ 4.500,00"]
+    A["Mês 0: Entrada de Capital C = R$ 4.000,00"] --> B["Mês 1 a 4: Período de Fruição do Crédito"]
+    B --> C["Quinto Mês: Saída de Montante M = R$ 4.500,00"]
 ```
 
-Em outro caso clássico, Marlene comprou um equipamento que custava à vista R＄ 2.400,00. Como não possuía o total imediato, ela deu uma entrada de R＄ 800,00 e financiou o restante para quitação em 4 meses com juros simples de 3% ao mês.
-- O capital financiado por Marlene não foi o valor total do equipamento, mas o saldo devedor restante: C = 2.400 - 800 = R＄ 1.600,00.
-- Os juros gerados foram J = 1.600 · 0,03 · 4 = R＄ 192,00.
-- O montante final pago por Marlene no encerramento da dívida correspondeu a M = 1.600 + 192 = R＄ 1.792,00.
+Em outro caso clássico, Marlene comprou um equipamento que custava à vista R$ 2.400,00. Como não possuía o total imediato, ela deu uma entrada de R$ 800,00 e financiou o restante para quitação em 4 meses com juros simples de 3% ao mês.
+- O capital financiado por Marlene não foi o valor total do equipamento, mas o saldo devedor restante: C = 2.400 - 800 = R$ 1.600,00.
+- Os juros gerados foram J = 1.600 · 0,03 · 4 = R$ 192,00.
+- O montante final pago por Marlene no encerramento da dívida correspondeu a M = 1.600 + 192 = R$ 1.792,00.
 
-Também no comércio de veículos, Josué adquiriu uma motocicleta usada. O veículo custava R＄ 8.000,00 à vista. Josué pagou R＄ 3.000,00 de entrada e assumiu uma promissória com vencimento após 6 meses. O credor aplicou taxa simples de 4,5% ao mês (0,045).
-- O saldo financiado por Josué foi C = 8.000 - 3.000 = R＄ 5.000,00.
-- Os juros computados valeram J = 5.000 · 0,045 · 6 = R＄ 1.350,00.
-- A promissória paga no sexto mês totalizou M = 5.000 + 1.350 = R＄ 6.350,00.
+Também no comércio de veículos, Josué adquiriu uma motocicleta usada. O veículo custava R$ 8.000,00 à vista. Josué pagou R$ 3.000,00 de entrada e assumiu uma promissória com vencimento após 6 meses. O credor aplicou taxa simples de 4,5% ao mês (0,045).
+- O saldo financiado por Josué foi C = 8.000 - 3.000 = R$ 5.000,00.
+- Os juros computados valeram J = 5.000 · 0,045 · 6 = R$ 1.350,00.
+- A promissória paga no sexto mês totalizou M = 5.000 + 1.350 = R$ 6.350,00.
 
-Também no crédito ao servidor público, o empréstimo consignado é contratado para superar dificuldades orçamentárias imediatas. Ao sacar o dinheiro na instituição financeira, os juros fixos incidem sobre o saldo tomado. Se um militar contrai R＄ 4.000,00 consignado à taxa mensal de 0,06 (6%), os encargos continuarão incidindo proporcionalmente até a quitação, gerando parcelas mensais previsíveis. O valor da prestação deduzida em folha reflete a amortização do principal somada ao juro do período.
+Também no crédito ao servidor público, o empréstimo consignado é contratado para superar dificuldades orçamentárias imediatas. Ao sacar o dinheiro na instituição financeira, os juros fixos incidem sobre o saldo tomado. Se um servidor contrai R$ 4.000,00 consignado à taxa mensal de 0,06 (6%), os encargos continuarão incidindo proporcionalmente até a quitação, gerando parcelas mensais previsíveis. O valor da prestação deduzida em folha reflete a amortização do principal somada ao juro do período.
 
-Em outro caso prático de prova, um militar tomou um capital inicial de R＄ 2.800,00 emprestado. Após 4 meses à taxa simples de 2,4% ao mês, os juros gerados foram J = 2.800 · 0,024 · 4 = R＄ 268,80, e o montante resultante somou R＄ 3.068,80. Se o capital fosse R＄ 2.000,00 à taxa de 3,4% ao mês por 4 meses, os juros seriam J = 2.000 · 0,034 · 4 = R＄ 272,00.
+Em outro caso prático de prova, um servidor tomou um capital inicial de R$ 2.800,00 emprestado. Após 4 meses à taxa simples de 2,4% ao mês, os juros gerados foram J = 2.800 · 0,024 · 4 = R$ 268,80, e o montante resultante somou R$ 3.068,80. Se o capital fosse R$ 2.000,00 à taxa de 3,4% ao mês por 4 meses, os juros seriam J = 2.000 · 0,034 · 4 = R$ 272,00.
 
 > [!bizu]
 > **Dívida Paga com Entrada**
@@ -174,15 +174,15 @@ flowchart LR
 
 > [!pegadinha]
 > **Independência do Valor Inicial na Duplicação**
-> O tempo necessário para duplicar um capital em juros simples independe do valor monetário inicial aplicado. Seja um capital de R＄ 10,00 ou de R＄ 1.000.000,00, o prazo para duplicação à taxa de 5% ao mês será sempre t = 1 / 0,05 = 20 meses.
+> O tempo necessário para duplicar um capital em juros simples independe do valor monetário inicial aplicado. Seja um capital de R$ 10,00 ou de R$ 1.000.000,00, o prazo para duplicação à taxa de 5% ao mês será sempre t = 1 / 0,05 = 20 meses.
 
 ### Cálculo de taxas implícitas em compras a prazo
-Outro modelo recorrente envolve compras comerciais com entrada e parcela futura. Uma mercadoria que custava R＄ 1.000,00 à vista pode ser adquirida com entrada de R＄ 400,00 e uma parcela única de R＄ 700,00 após 30 dias.
-- O capital financiado não é o preço total da mercadoria, mas sim a diferença que restou após o pagamento da entrada: C = 1.000 - 400 = R＄ 600,00.
-- O valor pago no futuro foi R＄ 700,00, gerando juros de J = 700 - 600 = R＄ 100,00.
+Outro modelo recorrente envolve compras comerciais com entrada e parcela futura. Uma mercadoria que custava R$ 1.000,00 à vista pode ser adquirida com entrada de R$ 400,00 e uma parcela única de R$ 700,00 após 30 dias.
+- O capital financiado não é o preço total da mercadoria, mas sim a diferença que restou após o pagamento da entrada: C = 1.000 - 400 = R$ 600,00.
+- O valor pago no futuro foi R$ 700,00, gerando juros de J = 700 - 600 = R$ 100,00.
 - A taxa implícita é calculada sobre o saldo financiado:
 i = J / (C · t) = 100 / (600 · 1) = 1 / 6 = 0,1667 = 16,67% ao mês.
-Calcular a taxa sobre os R＄ 1.000,00 totais é o erro mais comum cometido pelos candidatos descuidados.
+Calcular a taxa sobre os R$ 1.000,00 totais é o erro mais comum cometido pelos candidatos descuidados.
 
 > [!esquema]
 > **Passo a Passo na Compra com Entrada**
@@ -192,11 +192,11 @@ Calcular a taxa sobre os R＄ 1.000,00 totais é o erro mais comum cometido pelo
 
 > [!resolvido]
 > **Exercício Resolvido: Aplicação Completa de Juros Simples**
-> O comando de um batalhão de bombeiros aplicou uma verba indenizatória de R＄ 50.000,00 em um fundo remunerado à taxa de juros simples de 15% ao ano. Ao final de determinado período, o montante total resgatado foi de R＄ 56.250,00. Determine: (1) o valor dos juros gerados; (2) o prazo da aplicação em meses; e (3) o tempo que seria necessário para que esse mesmo capital dobrasse de valor à mesma taxa anual.
+> A direção de um órgão público aplicou uma verba indenizatória de R$ 50.000,00 em um fundo remunerado à taxa de juros simples de 15% ao ano. Ao final de determinado período, o montante total resgatado foi de R$ 56.250,00. Determine: (1) o valor dos juros gerados; (2) o prazo da aplicação em meses; e (3) o tempo que seria necessário para que esse mesmo capital dobrasse de valor à mesma taxa anual.
 >
 > **Resolução passo a passo:**
 > 1. *Cálculo dos juros gerados:*
->    J = M - C = 56.250 - 50.000 = R＄ 6.250,00.
+>    J = M - C = 56.250 - 50.000 = R$ 6.250,00.
 > 2. *Cálculo do prazo da aplicação:*
 >    Utiliza-se a fórmula do tempo: t = J / (C · i).
 >    A taxa unitária anual vale i = 15% / 100 = 0,15 ao ano.
@@ -208,7 +208,7 @@ Calcular a taxa sobre os R＄ 1.000,00 totais é o erro mais comum cometido pelo
 >    t_dobro = 1 / i = 1 / 0,15 = 100 / 15 = 20 / 3 anos = 6,666... anos.
 >    Convertendo para meses: t = (20 / 3) · 12 = 20 · 4 = 80 meses (ou 6 anos e 8 meses).
 >
-> **Conclusão:** Os juros foram de R＄ 6.250,00, a aplicação durou 10 meses e seriam necessários 80 meses para o capital dobrar.
+> **Conclusão:** Os juros foram de R$ 6.250,00, a aplicação durou 10 meses e seriam necessários 80 meses para o capital dobrar.
 
 ## O conceito de taxas proporcionais em juros simples
 
@@ -251,7 +251,7 @@ Dessa linearidade direta decorrem as conversões usuais do mercado financeiro e 
 
 Quando uma operação financeira é contratada por um prazo estipulado em dias, surge a necessidade de compatibilizar a taxa (normalmente anual ou mensal) com a contagem dos dias. Existem duas convenções matemáticas clássicas para tratar o denominador temporal:
 
-### 1. Juros Comerciais ou Ordinários
+### Juros comerciais ou ordinários
 Na convenção dos **Juros Comerciais**, adota-se uma simplificação padronizada pelo costume mercantil e bancário:
 - O mês comercial é considerado tendo sempre **30 dias**, independentemente de ser fevereiro ou março.
 - O ano comercial é considerado tendo sempre **360 dias** (12 meses comerciais de 30 dias).
@@ -268,7 +268,7 @@ flowchart TD
     A --> D["Denominador Temporal: d / 360"]
 ```
 
-### 2. Juros Exatos
+### Juros exatos
 Na convenção dos **Juros Exatos**, utiliza-se a contagem real e rigorosa dos dias do calendário civil:
 - O número de dias de cada mês segue o calendário astronômico (janeiro com 31 dias, fevereiro com 28 ou 29 dias, etc.).
 - O ano civil padrão possui **365 dias** (ou 366 dias se for ano bissexto).
@@ -336,30 +336,30 @@ Dessa proporcionalidade derivam duas fórmulas de conversão direta muito úteis
 
 > [!esquema]
 > **Conversão Rápida sem Recalcular do Zero**
-> Se você calculou os juros exatos e obteve R＄ 720,00, os juros comerciais valem imediatamente:
-> J_c = (73 / 72) · 720 = 73 · 10 = R＄ 730,00.
+> Se você calculou os juros exatos e obteve R$ 720,00, os juros comerciais valem imediatamente:
+> J_c = (73 / 72) · 720 = 73 · 10 = R$ 730,00.
 > O cálculo é instantâneo e poupa minutos preciosos de prova.
 
 > [!resolvido]
 > **Exercício Resolvido: Comparação Prática de Juros Comerciais e Exatos**
-> Uma corporação de bombeiros efetuou a compra de materiais operacionais no valor de R＄ 73.000,00, com pagamento pactuado para 120 dias, à taxa de juros simples de 18% ao ano. Determine: (1) o valor dos juros comerciais gerados; (2) o valor dos juros exatos considerando o ano civil não bissexto de 365 dias; e (3) a diferença em reais entre os dois valores.
+> Uma instituição de servidores efetuou a compra de materiais operacionais no valor de R$ 73.000,00, com pagamento pactuado para 120 dias, à taxa de juros simples de 18% ao ano. Determine: (1) o valor dos juros comerciais gerados; (2) o valor dos juros exatos considerando o ano civil não bissexto de 365 dias; e (3) a diferença em reais entre os dois valores.
 >
 > **Resolução passo a passo:**
 > 1. *Cálculo dos juros comerciais:*
 >    A taxa unitária anual vale i = 18% / 100 = 0,18 ao ano.
 >    O prazo comercial em anos é t_c = 120 / 360 = 1 / 3 de ano.
->    J_c = C · i · t_c = 73.000 · 0,18 · (120 / 360) = 73.000 · 0,06 = R＄ 4.380,00.
+>    J_c = C · i · t_c = 73.000 · 0,18 · (120 / 360) = 73.000 · 0,06 = R$ 4.380,00.
 > 2. *Cálculo dos juros exatos:*
 >    O prazo exato em anos é t_e = 120 / 365 de ano.
 >    J_e = C · i · t_e = 73.000 · 0,18 · (120 / 365) = (73.000 / 365) · 0,18 · 120.
 >    Como 73.000 / 365 = 200, temos:
->    J_e = 200 · 0,18 · 120 = 36 · 120 = R＄ 4.320,00.
+>    J_e = 200 · 0,18 · 120 = 36 · 120 = R$ 4.320,00.
 > 3. *Conferência pela razão teórica:*
 >    Verificando a razão: J_c / J_e = 4.380 / 4.320 = 73 / 72. O resultado confirma a teoria com exatidão.
 > 4. *Diferença entre os juros:*
->    Diferença = J_c - J_e = 4.380,00 - 4.320,00 = R＄ 60,00.
+>    Diferença = J_c - J_e = 4.380,00 - 4.320,00 = R$ 60,00.
 >
-> **Conclusão:** Os juros comerciais totalizam R＄ 4.380,00, os juros exatos somam R＄ 4.320,00, e a diferença em favor do credor comercial é de R＄ 60,00.
+> **Conclusão:** Os juros comerciais totalizam R$ 4.380,00, os juros exatos somam R$ 4.320,00, e a diferença em favor do credor comercial é de R$ 60,00.
 
 ## Mapa da seção
 

@@ -1,0 +1,68 @@
+{
+  "secao": "informatica/excel-funcoes-financeiras",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-03",
+  "notas": "",
+  "questoes": [
+    {
+      "id": "tec_1932364",
+      "gabarito": "E",
+      "comentario": "A função que devolve o número de períodos de um investimento ou empréstimo com parcelas constantes e taxa fixa é NPER. Sua estrutura é =NPER(taxa; pgto; vp; vf; tipo). Para saber em quantos meses depósitos de 200 reais formam uma reserva, informa-se a taxa mensal, o depósito com sinal negativo e o valor futuro desejado.",
+      "alternativas": {
+        "A": "Errada: PERIN não é a função usada para o número de pagamentos de uma série constante.",
+        "B": "Errada: SEERRO substitui o resultado quando uma fórmula gera erro.",
+        "C": "Errada: DPD é função de banco de dados ligada a desvio-padrão, sem relação com prazos financeiros.",
+        "D": "Errada: JUROSACUM calcula juros acumulados de um título, e não o número de períodos.",
+        "E": "Correta: NPER devolve o número de períodos com pagamentos e taxa constantes."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_173_187654",
+      "gabarito": "A",
+      "comentario": "PGTO calcula a parcela fixa de um empréstimo com taxa constante e pagamentos regulares. A estrutura é =PGTO(taxa; nper; vp; vf; tipo). Em =PGTO(1%; 12; 6000), o resultado é a prestação mensal, com sinal negativo, porque representa dinheiro que sai. Taxa e número de parcelas devem usar a mesma unidade de tempo.",
+      "alternativas": {
+        "A": "Correta: descreve o cálculo da parcela periódica com juros e pagamentos constantes.",
+        "B": "Errada: contar anos bissextos não é papel de função financeira.",
+        "C": "Errada: nenhuma função do Excel exclui dívidas ou débitos de quem quer que seja.",
+        "D": "Errada: a forma de pagamento não interfere no cálculo.",
+        "E": "Errada: a função não calcula raiz nem conta colunas."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_170_063bd0",
+      "gabarito": "A",
+      "comentario": "VF calcula o valor futuro, ou montante, de uma operação com taxa fixa por período e pagamentos constantes, podendo incluir um valor inicial. A estrutura é =VF(taxa; nper; pgto; vp; tipo). Depósitos entram com sinal negativo, e o saldo a resgatar sai positivo. Por exemplo, =VF(1%; 12; -100) projeta o saldo após um ano de depósitos mensais.",
+      "alternativas": {
+        "A": "Correta: projeta o montante com pagamentos constantes e taxa fixa.",
+        "B": "Errada: a função não faz desconto comercial de financiamentos.",
+        "C": "Errada: a taxa pode ser qualquer valor percentual, sem restrição a números primos.",
+        "D": "Errada: contar dias úteis é tarefa de funções de data.",
+        "E": "Errada: a função considera os pagamentos periódicos e os juros compostos."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_171_35e38f",
+      "gabarito": "A",
+      "comentario": "VP é o valor presente: quanto vale hoje uma série de pagamentos futuros, descontada a uma taxa constante. A estrutura é =VP(taxa; nper; pgto; vf; tipo). Se alguém vai receber parcelas, o resultado aparece negativo, pois corresponde ao que seria desembolsado hoje para obter aquele fluxo. A taxa precisa estar no mesmo período das parcelas.",
+      "alternativas": {
+        "A": "Correta: devolve o valor atual de pagamentos futuros a uma taxa periódica constante.",
+        "B": "Errada: depreciação é calculada por outras funções.",
+        "C": "Errada: a função não depende de situação judicial de contas.",
+        "D": "Errada: a função não soma dados de declaração de impostos.",
+        "E": "Errada: o modelo supõe parcelas constantes, e não valores aleatórios."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_277_079108",
+      "gabarito": "D",
+      "comentario": "O VP de uma série de pagamentos é o pagamento multiplicado pelo fator de desconto, com sinal invertido. Com pagamento de 1000, taxa de 8% e cinco períodos, o produto é 1000 por 3,9927, cerca de 3.992,71. Como os pagamentos foram informados positivos, a função devolve o valor negativo: aproximadamente -3.992,71.",
+      "alternativas": {
+        "A": "Errada: o módulo está certo, mas o sinal deve ser oposto ao do pagamento informado.",
+        "B": "Errada: 5.000 é a soma das parcelas sem desconto de juros.",
+        "C": "Errada: esse valor não resulta do fator de desconto dado no enunciado.",
+        "D": "Correta: 1000 vezes 3,9927, com sinal negativo.",
+        "E": "Errada: esse número não corresponde ao desconto das cinco parcelas."
+      }
+    }
+  ]
+}

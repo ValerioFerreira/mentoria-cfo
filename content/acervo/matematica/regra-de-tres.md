@@ -8,7 +8,7 @@ edital: ["geral:1.8", "pcpe:3.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-82"
-fontes: ["material-base: matematica/a04"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "matematica/a04/s01", "partes": "todas"}]
@@ -49,7 +49,7 @@ flowchart TD
 > O teste do dobro: Para saber o sentido da relação, pergunte: "Se dobrarmos a primeira grandeza, a segunda dobra ou cai pela metade?" Dobra: direta. Cai pela metade: inversa.
 
 > [!pegadinha]
-> Multiplicar em cruz relações inversas: Multiplicar em cruz relações de estoque ou tempo gera respostas absurdas. Se 6 bombeiros realizam um serviço em 10 horas, mais bombeiros gastarão menos tempo (6 · 10 = 15 · t, resultando em 4 horas). Multiplicar em cruz geraria 25 horas, resultado incoerente.
+> Multiplicar em cruz relações inversas: Multiplicar em cruz relações de estoque ou tempo gera respostas absurdas. Se 6 servidores realizam um serviço em 10 horas, mais servidores gastarão menos tempo (6 · 10 = 15 · t, resultando em 4 horas). Multiplicar em cruz geraria 25 horas, resultado incoerente.
 
 ## A estrutura da regra de três composta
 

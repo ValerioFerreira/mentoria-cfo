@@ -77,9 +77,46 @@ async function exportSecao(sid: string) {
   console.log(`${sid}: ${picked.length} candidatas de ${rows.length} no banco (trechos ${sec.trechos.join(", ")}) -> ${base}.json`);
 }
 
+// --acervo-pdf (26/11/2026): dados de todas as questões do banco citadas nas Fixações do acervo
+// (content/acervo/<disc>/*.fixacao.json), para o motor dos PDFs (pipeline/material_pdf/acervo.py). Inclui o status:
+// questão que deixou de estar APPROVED faz o motor recusar o PDF.
+async function exportAcervoPdf() {
+  const acervo = resolve(ROOT, "content", "acervo");
+  const ids = new Set<string>();
+  for (const d of readdirSync(acervo, { withFileTypes: true }).filter((e) => e.isDirectory() && !e.name.startsWith("_"))) {
+    for (const f of readdirSync(resolve(acervo, d.name)).filter((x) => x.endsWith(".fixacao.json"))) {
+      const fx = JSON.parse(readFileSync(resolve(acervo, d.name, f), "utf8")) as { questoes?: { id: string }[] };
+      for (const q of fx.questoes ?? []) ids.add(q.id);
+    }
+  }
+  const qs = await db.question.findMany({ where: { id: { in: [...ids] } }, include: { options: { orderBy: { label: "asc" } } } });
+  const rows = qs.map((q) => ({
+    id: q.id,
+    status: q.status,
+    tipo: q.kind,
+    banca: q.banca,
+    ano: q.ano,
+    orgao: q.orgao,
+    temFigura: /\/q-img\//.test(q.statement + (q.support ?? "") + q.options.map((o) => o.text).join(" ")),
+    textoBase: q.support,
+    enunciado: q.statement,
+    alternativas: q.options.map((o) => ({ letra: o.label, texto: o.text })),
+    gabarito: q.kind === "CERTO_ERRADO" ? (q.options.find((o) => o.isCorrect)?.text.trim().toUpperCase().startsWith("C") ? "C" : "E") : q.options.find((o) => o.isCorrect)?.label,
+  }));
+  const outDir = resolve(ROOT, "pipeline", ".cache", "acervo", "questoes");
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(resolve(outDir, "_pdf.json"), JSON.stringify({ exportadoEm: new Date().toISOString(), pedidas: ids.size, questoes: rows }, null, 1));
+  const missing = [...ids].filter((id) => !qs.some((q) => q.id === id));
+  const notApproved = rows.filter((r) => r.status !== "APPROVED").map((r) => `${r.id} (${r.status})`);
+  console.log(`${rows.length} de ${ids.size} questões exportadas; ausentes do banco: ${missing.length}; não aprovadas: ${notApproved.length}`);
+  if (missing.length) console.log("ausentes:", missing.slice(0, 50).join(", "));
+  if (notApproved.length) console.log("não aprovadas:", notApproved.slice(0, 80).join(", "));
+}
+
 async function main() {
   const secao = arg("--secao");
   if (secao) return exportSecao(secao);
+  if (process.argv.includes("--acervo-pdf")) return exportAcervoPdf();
   const volume = arg("--volume");
   const wave = arg("--wave");
   const subject = arg("--subject");

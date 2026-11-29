@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 13 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-25.
+
+1. Fonte "Apostila teórica Aula 09" removida; `fontes` traz páginas da RAE.
+2. Exemplos próprios.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: costura concluída; objetivo preenchido; texto ampliado com paradigmas completos, gatilhos do subjuntivo, si condicional, ênclise e próclise; exercícios próprios no lugar das questões antigas; Fixação refeita (8 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: paradigma do presente do subjuntivo, irregulares (sea, vaya, haya, sepa, esté, dé), demais tempos (-ra/-se a partir do perfeito, futuro arcaico), gatilhos (creer x no creer, quizás, si sem presente do subjuntivo), imperativo afirmativo e negativo por pessoa, oito irregulares de tú, ênclise/próclise, levantémonos/sentaos/idos, le→se, e os dois itens resolvidos (gabaritos C e A conferem) conferidos; formas corretas. Parecer antigo atendido. Corrigido: na tabela em português 'hubiera o hubiese saltado' → 'hubiera ou hubiese saltado'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 8 questões resolvidas, gabaritos conferem.

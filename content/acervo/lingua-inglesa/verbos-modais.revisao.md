@@ -41,3 +41,14 @@ Lido: "Para fixar" de metade dos capítulos e exercícios resolvidos por amostra
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 6 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: seção reescrita; retiradas frases soltas montadas com vocabulário sem sentido, percentuais de probabilidade e coluna "Espanhol/Inglês"; acrescentados would, will e shall, used to, modais no passado e quadro final.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: regras de forma dos modais e contrações, must (obrigação, mustn't = proibição, dedução, can't na dedução negativa, must have), can/could (habilidade, was able to, permissão, possibilidade), may/might/could, escala de certeza, should/ought to, have to x mustn't x don't have to, would, will/shall, used to, need/dare (needn't have x didn't need to), had better, modais no passado e exercícios conferidos; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões AOCP resolvidas, gabaritos conferem. Sem correções.

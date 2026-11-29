@@ -1,418 +1,369 @@
 ---
 id: "matematica/operacoes-fundamentais"
 titulo: "Operações fundamentais: adição, subtração, multiplicação e divisão"
-objetivo: "Resolver situações-problema práticas de controle financeiro e orçamentário."
+objetivo: "Efetuar as quatro operações com naturais, inteiros e decimais e resolver problemas com divisão com resto e conjuntos."
 materias: ["matematica"]
 base: [{"aula": "matematica/a01", "paginas": "3-19"}, {"aula": "matematica/a00", "paginas": "13-21"}]
 edital: ["geral:1.1", "pcpe:1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-76"
-fontes: ["Apostila teórica Aula 01 — MentorIA — consultado em 2026-11-01", "Apostila teórica Aula 00 — MentorIA — consultado em 2026-11-01"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-11"
+fontes: ["OpenStax, College Algebra 2e, 1.1 Real Numbers: Algebra Essentials — https://openstax.org/books/college-algebra-2e/pages/1-1-real-numbers-algebra-essentials — consultado em 2026-11-25"]
+notas: "Seção reescrita (texto anterior repetia exemplos do material-base e tinha trechos confusos); títulos ## dos blocos mantidos. Operações com conjuntos também aparecem, de passagem, na seção de conjuntos numéricos."
+costura: "feita"
 origem: [{"trecho": "matematica/a01/s01", "partes": "todas"}, {"trecho": "matematica/a01/s02", "partes": ["Multiplicação: Conceito, Algoritmo e Produtos Parciais", "Propriedades Formais da Multiplicação", "Divisão Euclidiana e Relação Fundamental do Resto", "Algoritmo da Divisão na Chave e Zeros Intermediários", "Exercícios Práticos e Questões Comentadas"]}, {"trecho": "matematica/a00/s02", "partes": ["Operações Envolvendo Teoria dos Conjuntos"]}]
 blocos: [{"titulo": "Sistema de Numeração Decimal: Ordens e Classes", "trecho": "matematica/a01/s01"}, {"titulo": "Adição: Propriedades e Algoritmo com Transporte", "trecho": "matematica/a01/s01"}, {"titulo": "Subtração: Algoritmo de Reagrupamento e Cuidados", "trecho": "matematica/a01/s01"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "matematica/a01/s01"}, {"titulo": "Multiplicação: Conceito, Algoritmo e Produtos Parciais", "trecho": "matematica/a01/s02"}, {"titulo": "Propriedades Formais da Multiplicação", "trecho": "matematica/a01/s02"}, {"titulo": "Divisão Euclidiana e Relação Fundamental do Resto", "trecho": "matematica/a01/s02"}, {"titulo": "Algoritmo da Divisão na Chave e Zeros Intermediários", "trecho": "matematica/a01/s02"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "matematica/a01/s02"}, {"titulo": "Operações Envolvendo Teoria dos Conjuntos", "trecho": "matematica/a00/s02"}]
 ---
-O domínio das quatro operações aritméticas básicas constitui a base de todo o raciocínio quantitativo. Em atividades policiais e de bombeiros militares, o cálculo mental rápido e seguro é exigido na apuração de contingentes. É indispensável na mensuração de despesas operacionais e cálculo de dosimetrias de resgate.
+As quatro operações são a base de qualquer cálculo: somar efetivos, descontar despesas, calcular o consumo de uma frota ou repartir equipamentos entre equipes. As provas as cobram dentro de problemas escritos, em que é preciso escolher a operação certa, e também de forma direta, pelas propriedades.
 
-Nesta seção, estudaremos o sistema de numeração decimal posicional, as propriedades da adição e o algoritmo da conta armada. Em seguida, analisaremos a mecânica da subtração por reagrupamento, o alinhamento de números decimais e a modelagem matemática de situações cotidianas. Esses fundamentos são cobrados pelas bancas em questões de raciocínio aritmético.
+Nesta seção você revê o sistema de numeração decimal e os algoritmos de adição, subtração, multiplicação e divisão, com números naturais, inteiros e decimais. Estuda também as propriedades de cada operação, a relação entre dividendo, divisor, quociente e resto e as operações entre conjuntos.
 
 > [!objetivos]
-> - Compreender a organização do sistema posicional decimal em classes e ordens numéricas.
-> - Dominar o algoritmo da adição armada com transporte e suas propriedades fundamentais.
-> - Aplicar o algoritmo da subtração com reagrupamento de ordens vizinhas.
-> - Executar operações de soma e subtração envolvendo números decimais com alinhamento de vírgula.
-> - Resolver situações-problema práticas de controle financeiro e orçamentário.
+> - Ler e decompor números segundo ordens e classes do sistema decimal.
+> - Efetuar adição, subtração, multiplicação e divisão com naturais, inteiros e decimais.
+> - Aplicar as propriedades das operações para simplificar cálculos.
+> - Usar a relação D = d · q + r em problemas de divisão com resto.
+> - Resolver problemas de união, interseção, diferença e complementar de conjuntos.
 
 ## Sistema de Numeração Decimal: Ordens e Classes
 
-O sistema numérico adotado é o decimal posicional. Ele utiliza a base dez e dez algarismos fundamentais: 0, 1, 2, 3, 4, 5, 6, 7, 8 e 9. O valor de cada algarismo depende da ordem que ele ocupa no número:
+Usamos o **sistema decimal posicional**. Há dez algarismos (0 a 9), e o valor de cada um depende da posição que ocupa. Em 7.307, o primeiro 7 vale sete milhares e o último vale sete unidades.
 
-- **Ordens Numéricas**: cada posição ocupada por um algarismo, contada da direita para a esquerda, corresponde a uma ordem decimal:
-  - 1ª Ordem: Unidades simples (peso 1).
-  - 2ª Ordem: Dezenas simples (peso 10).
-  - 3ª Ordem: Centenas simples (peso 100).
-  - 4ª Ordem: Unidades de milhar (peso 1.000).
-  - 5ª Ordem: Dezenas de milhar (peso 10.000).
-  - 6ª Ordem: Centenas de milhar (peso 100.000).
+Cada posição é uma **ordem**, contada da direita para a esquerda. Cada grupo de três ordens forma uma **classe**. A tabela a seguir mostra as seis primeiras ordens usando o número 482.915.
 
-Cada grupo de três ordens forma uma **classe numérica**. A decomposição posicional permite recompor números com facilidade. Por exemplo: 10.000 + 900 + 70 + 3 = 10.973. Para esse efeito, usamos o valor posicional de cada dígito.
+| Ordem | Nome | Algarismo em 482.915 | Valor |
+| --- | --- | --- | --- |
+| 1ª | unidades | 5 | 5 |
+| 2ª | dezenas | 1 | 10 |
+| 3ª | centenas | 9 | 900 |
+| 4ª | unidades de milhar | 2 | 2.000 |
+| 5ª | dezenas de milhar | 8 | 80.000 |
+| 6ª | centenas de milhar | 4 | 400.000 |
 
-```mermaid Estrutura de Ordens e Classes Posicionais
+A soma dos valores recompõe o número: 400.000 + 80.000 + 2.000 + 900 + 10 + 5 = 482.915. Essa escrita se chama **decomposição posicional**.
+
+Cada algarismo tem um **valor absoluto** (ele mesmo) e um **valor relativo** (o valor na posição). No número 482.915, o algarismo 8 tem valor absoluto 8 e valor relativo 80.000.
+
+Nos decimais, as ordens continuam à direita da vírgula: décimos (0,1), centésimos (0,01) e milésimos (0,001). Assim, 3,047 é 3 unidades, 0 décimos, 4 centésimos e 7 milésimos.
+
+```mermaid Estrutura de ordens e classes
 flowchart LR
-    NUM["Numero: 145.257"] --> C_MIL["Classe dos Milhares:<br>1 Centena de Milhar (100.000)<br>4 Dezenas de Milhar (40.000)<br>5 Unidades de Milhar (5.000)"]
-    NUM --> C_SIMP["Classe das Unidades Simples:<br>2 Centenas (200)<br>5 Dezenas (50)<br>7 Unidades (7)"]
+  N["482.915"] --> M["Classe dos milhares: 482"]
+  N --> U["Classe das unidades: 915"]
+  M --> M1["4 centenas, 8 dezenas, 2 unidades"]
+  U --> U1["9 centenas, 1 dezena, 5 unidades"]
 ```
 
----
+> [!pegadinha]
+> A questão pode pedir o **menor** número com certa quantidade de algarismos diferentes. O primeiro algarismo não pode ser zero. Com três algarismos distintos, o menor é 102, e não 012.
 
 ## Adição: Propriedades e Algoritmo com Transporte
 
-A adição é a operação matemática básica que reúne quantidades em um total. Os valores somados chamam-se **parcelas**, e o resultado chama-se **soma**:
+A **adição** reúne quantidades. Os números somados são as **parcelas** e o resultado é a **soma**. Em 35 + 18 = 53, as parcelas são 35 e 18.
 
-### Propriedades da Adição
-1. **Comutatividade**: a ordem das parcelas não altera a soma (`a + b = b + a`). Exemplo: 7 + 3 = 3 + 7 = 10.
-2. **Associatividade**: o agrupamento das parcelas pode mudar sem afetar a soma (`(a + b) + c = a + (b + c)`).
-3. **Elemento Neutro**: o zero é o elemento neutro da adição (`a + 0 = a`).
-4. **Fechamento**: a soma de dois naturais, inteiros, racionais ou reais resulta em elemento do mesmo conjunto.
+### Propriedades
 
-### Algoritmo da Conta Armada
-Ao armar a adição verticalmente, alinhamos as colunas. Começamos pelas unidades simples:
-- Se a soma da coluna atingir dez ou mais, escreve-se a unidade e transporta-se a dezena para a coluna esquerda ("vai um").
-- Com decimais, alinhamos as vírgulas e completamos com zeros à direita se necessário. Imagine somar maçãs ou valores de compras: 120 + 13,25 vira 120,00 + 13,25 = 133,25.
+- **Comutativa**: trocar a ordem das parcelas não muda a soma. Exemplo: 14 + 29 = 29 + 14 = 43.
+- **Associativa**: mudar o agrupamento não muda a soma. Exemplo: (17 + 3) + 25 = 17 + (3 + 25) = 45.
+- **Elemento neutro**: o zero. Para todo número a, vale a + 0 = a.
+- **Fechamento**: a soma de dois naturais, inteiros, racionais ou reais continua no mesmo conjunto.
+
+A comutativa e a associativa permitem escolher a ordem mais cômoda. Em 47 + 68 + 53, some primeiro 47 + 53 = 100 e depois 68, o que dá 168.
+
+### Algoritmo da conta armada
+
+Coloque unidade embaixo de unidade, dezena embaixo de dezena e, nos decimais, **vírgula embaixo de vírgula**. Some da direita para a esquerda. Quando a coluna chega a dez ou mais, escreva o algarismo das unidades e **transporte** a dezena para a coluna seguinte.
+
+Para somar 3.768 + 954: nas unidades, 8 + 4 = 12, escreve-se 2 e vai 1. Nas dezenas, 6 + 5 + 1 = 12, escreve-se 2 e vai 1. Nas centenas, 7 + 9 + 1 = 17, escreve-se 7 e vai 1. Nos milhares, 3 + 1 = 4. A soma é 4.722.
+
+Com decimais, complete com zeros para igualar as casas: 18,4 + 7,265 vira 18,400 + 7,265 = 25,665.
+
+### Paridade e conjuntos numéricos
+
+Um inteiro é **par** quando é divisível por 2 (forma 2k) e **ímpar** quando deixa resto 1 (forma 2k + 1). A tabela a seguir mostra o que acontece nas operações.
+
+| Operação | par e par | ímpar e ímpar | par e ímpar |
+| --- | --- | --- | --- |
+| Soma ou diferença | par | par | ímpar |
+| Produto | par | ímpar | par |
+
+Assim, 8 + 6 = 14, 7 + 5 = 12 e 8 + 5 = 13. A soma de uma quantidade ímpar de números ímpares é ímpar, como em 3 + 5 + 7 = 15.
+
+O fechamento muda quando entram os irracionais. A soma de dois irracionais pode ser racional: (5 + √2) + (5 − √2) = 10. Já um racional somado a um irracional é sempre irracional, como em 2 + √3.
+
+### Adição de inteiros e a regra dos sinais
+
+Com números negativos, valem duas regras:
+
+1. **Sinais iguais**: some os valores absolutos e mantenha o sinal. Exemplo: (−12) + (−9) = −21.
+2. **Sinais diferentes**: subtraia o menor valor absoluto do maior e use o sinal do número de maior valor absoluto. Exemplo: (+15) + (−40) = −25.
+
+O **oposto** (ou simétrico) de a é −a, e a soma dos dois é zero. O **módulo** |a| é a distância de a até o zero, sempre não negativa: |−7| = 7.
 
 > [!exemplo]
-> **Ponto de Atenção das Páginas 4 e 5 (Adição Armada)**:
-> No cálculo de `2450 + 731`: começamos pelas unidades (0 + 1 = 1); dezenas (5 + 3 = 8); centenas (4 + 7 = 11, escreve-se 1 e transporta-se 1); milhares (2 + 1 = 3). O total obtido é 3.181.
-
-```mermaid Algoritmo da Adicao com Transporte
-flowchart TD
-    ALINHA["Alinhar Colunas Posicionais:<br>Unidade sob unidade, virgula sob virgula"] --> SOMA_COL["Comecamos pelas unidades a direita"]
-    SOMA_COL --> TESTE{"Soma da coluna e ≥ 10?"}
-    TESTE -->|Sim| TRANSP["Escreve digito da unidade<br>Transporta a dezena para a esquerda"]
-    TESTE -->|Nao| DIRETO["Escreve o valor na coluna"]
-    TRANSP & DIRETO --> PROX["Avanca para a proxima coluna"]
-```
-
----
+> Um reservatório de uma base está com saldo de −350 litros em relação ao nível de referência. Entram 500 litros. O novo saldo é (−350) + 500 = +150 litros: como os sinais diferem, subtraímos 350 de 500 e vale o sinal do maior.
 
 ## Subtração: Algoritmo de Reagrupamento e Cuidados
 
-A subtração retira uma quantidade de outra. Na operação `a - b = c`:
-- `a` é o **minuendo** e `b` é o **subtraendo**. O resultado `c` é o **resto** ou **diferença**.
-- A subtração não é comutativa nem associativa. A ordem dos números altera o resultado.
+A **subtração** retira uma quantidade de outra ou mede a diferença entre duas. Em a − b = c, **a** é o **minuendo**, **b** é o **subtraendo** e **c** é a **diferença** (ou resto). A relação c + b = a serve de prova real.
 
-### Reagrupamento Posicional
-Quando o algarismo do minuendo é menor que o do subtraendo, pegamos emprestado da ordem vizinha:
-- Uma unidade da coluna esquerda transforma-se em dez unidades na coluna atual.
-- Em 152 - 35: nas unidades, 2 é menor que 5. Pegamos 1 dezena do 5 (vira 4). O 2 vira 12, e 12 - 5 = 7. Nas dezenas, 4 - 3 = 1. Nas centenas, 1 - 0 = 1. Resultado: 117.
+A subtração **não é comutativa**: 9 − 4 = 5, mas 4 − 9 = −5. Também **não é associativa**: (20 − 8) − 3 = 9, enquanto 20 − (8 − 3) = 15. O zero só é neutro à direita: a − 0 = a, mas 0 − a = −a.
+
+### Reagrupamento
+
+Quando o algarismo de cima é menor que o de baixo, tomamos uma unidade da ordem à esquerda. Ela vale dez na ordem atual.
+
+Em 4.213 − 1.857: nas unidades, 3 é menor que 7, então pegamos 1 dezena e fazemos 13 − 7 = 6. Nas dezenas sobrou 0, menor que 5: pegamos 1 centena e fazemos 10 − 5 = 5. Nas centenas sobrou 1, menor que 8: pegamos 1 milhar e fazemos 11 − 8 = 3. Nos milhares, 3 − 1 = 2. A diferença é 2.356. Prova: 2.356 + 1.857 = 4.213.
+
+### Subtrair é somar o oposto
+
+Com inteiros, transforme toda subtração em adição: a − b = a + (−b). Assim, 6 − (−4) = 6 + 4 = 10, e (−8) − 5 = −8 + (−5) = −13.
+
+Antes de um parêntese, o sinal negativo troca o sinal de **todos** os termos: 30 − (12 − 5 + 2) = 30 − 12 + 5 − 2 = 21.
 
 > [!resolvido]
-> **Exercício Resolvido: Controle Orçamentário com Decimais**:
-> Um oficial tem dotação de R$ 35,80 mil e precisa pagar três faturas: R$ 6,30 mil, R$ 14,20 mil e R$ 0,13 mil. Calcule o saldo restante passo a passo.
-> 
-> **Resolução passo a passo:**
-> 1. Primeiro reunimos todas as despesas em uma soma única:
->    `Despesas = 6,30 + 14,20 + 0,13 = 20,63` mil reais.
-> 2. Agora subtraímos o total das despesas da dotação inicial:
->    `Saldo = 35,80 - 20,63`
-> 3. Na coluna dos centésimos: 0 é menor que 3. Pegamos 1 décimo do 8 (que vira 7), tornando os centésimos 10. Fazemos `10 - 3 = 7`.
-> 4. Na coluna dos décimos: 7 - 6 = 1.
-> 5. Na coluna das unidades: 5 - 0 = 5.
-> 6. Na coluna das dezenas: 3 - 2 = 1.
-> O saldo final restante é exatamente R$ 15,17 mil (15.170 reais): pouco mais de 40% da dotação continua disponível, sem déficit.
+> **Enunciado**: uma seção tem R$ 48,50 mil para o trimestre. Pagou R$ 9,75 mil de combustível, R$ 12,40 mil de manutenção e R$ 0,85 mil de material de limpeza. Quanto resta?
+>
+> 1. Reúna as despesas: 9,75 + 12,40 + 0,85 = 23,00 mil reais.
+> 2. Subtraia do total: 48,50 − 23,00 = 25,50 mil reais.
+> 3. Prova: 25,50 + 23,00 = 48,50.
+>
+> **Resposta**: restam R$ 25,50 mil (R$ 25.500).
 
-```mermaid Metodo Eficiente para Multiplas Subtracoes
-flowchart TD
-    DADOS["Deducao Multipla: A - B - C - D"]
-    DADOS --> SOMA_SUB["Passo 1: Somar todos os subtraendos (B + C + D = Total_Gasto)"]
-    SOMA_SUB --> SUB_FINAL["Passo 2: Subtracao unica: A - Total_Gasto = Saldo"]
-    SUB_FINAL --> RES["Minimiza erros de reagrupamento sucessivo"]
+Quando há várias retiradas, somar primeiro os subtraendos reduz o número de reagrupamentos. O esquema a seguir resume a abordagem.
+
+```mermaid Saldo com varias despesas
+flowchart LR
+  A["Total disponível"] --> C["Saldo = total − soma das despesas"]
+  B["Somar todas as despesas"] --> C
+  C --> D["Prova: saldo + despesas = total"]
 ```
-
-> [!bizu]
-> **Situação Cotidiana Financeira**: imagine que um militar ganhou remuneração de R$ 3.000 e já possuía R$ 100 na conta. O saldo totalizou R$ 3.100. Ao comprar um celular por R$ 1.500, restaram R$ 1.600. Ao entregar metade ao filho, restaram R$ 800. O encadeamento de somas e subtrações resolve o problema com rapidez.
-
----
 
 ## Exercícios Práticos e Questões Comentadas
 
-### Questão 1
-Um bombeiro recebeu R$ 3.000 de remuneração e possuía R$ 100 na conta corrente. Comprou um equipamento por R$ 1.500 e transferiu metade do saldo restante para a poupança. O valor final remanescente na conta corrente foi:
-A) R$ 800
-B) R$ 750
-C) R$ 1.600
-D) R$ 1.550
-E) R$ 900
+Os exercícios a seguir treinam decomposição, sinais e leitura de problema. Resolva antes de ver a resposta.
 
-**Gabarito: A**
+**1. Saldo encadeado.** Em uma conta há R$ 250. Entram R$ 1.900 de salário, saem R$ 720 de aluguel e metade do que sobrar vai para a poupança. Com o salário, o saldo é 250 + 1.900 = 2.150. Depois do aluguel, 2.150 − 720 = 1.430. A metade vale 715, e é esse valor que permanece na conta: **R$ 715**.
 
-**Comentário detalhado:**
-Calculando o saldo:
-1. Saldo inicial com salário: 100 + 3.000 = 3.100 reais.
-2. Desconto da compra: 3.100 - 1.500 = 1.600 reais.
-3. Metade do saldo remanescente: 1.600 / 2 = 800 reais.
-O valor restante na conta é 800 reais. A opção correta é a A.
-
----
-
-### Questão 2
-Sobre as propriedades das operações fundamentais, assinale a opção correta:
-A) A subtração de números naturais é uma operação fechada.
-B) A adição goza da propriedade comutativa no conjunto dos inteiros.
-C) O número zero é elemento neutro bilateral da subtração.
-D) A ordem das parcelas altera a soma na adição de números reais.
-E) Subtrair um número de si mesmo resulta sempre na unidade.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-A adição é comutativa em todos os conjuntos numéricos (`a + b = b + a`). A opção A erra porque 3 - 5 não é natural; a C erra porque 0 - x = -x; a D erra porque a adição é comutativa; e a E erra porque `a - a = 0`. A resposta correta é a B.
-
----
-
-### Questão 3 (Inédita)
-No sistema decimal, o número 354.892 possui o algarismo 5 ocupando a:
-A) 4ª ordem, correspondente à unidade de milhar.
-B) 5ª ordem, correspondente à dezena de milhar.
-C) 3ª ordem, correspondente à centena simples.
-D) 6ª ordem, correspondente à centena de milhar.
-E) 2ª ordem, correspondente à dezena simples.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-Contando as ordens da direita para a esquerda: 2 (unidade), 9 (dezena), 8 (centena), 4 (unidade de milhar), 5 (dezena de milhar) e 3 (centena de milhar). O algarismo 5 ocupa a 5ª ordem. A resposta correta é a B.
-
----
+**2. Sinais.** Calcule (−18) + 25 − (−7) − 30. Troque cada subtração pela soma do oposto: −18 + 25 + 7 − 30. Os positivos somam 32 e os negativos somam −48. O resultado é 32 − 48 = **−16**.
 
 ## Multiplicação: Conceito, Algoritmo e Produtos Parciais
 
-A multiplicação é a forma compacta de calcular a soma de parcelas iguais. Em uma operação indicada por `a · b = p`:
-- Os termos `a` e `b` são chamados de **fatores** (ou multiplicando e multiplicador).
-- O resultado final obtido `p` é denominado **produto**.
-- Por exemplo, a expressão 5 · 7 representa a adição do número 5 por sete vezes consecutivas: 5 + 5 + 5 + 5 + 5 + 5 + 5 = 35.
+Multiplicar é somar parcelas iguais de modo curto. Em a · b = p, **a** e **b** são os **fatores** e **p** é o **produto**. Assim, 6 · 8 = 8 + 8 + 8 + 8 + 8 + 8 = 48.
 
-### Algoritmo da Multiplicação Armada
-Quando multiplicamos números com múltiplos algarismos, armamos a conta verticalmente. Multiplica-se cada algarismo do multiplicador por todos os algarismos do multiplicando, partindo da direita:
-- Cada linha abaixo da conta registra um **produto parcial**.
-- Ao avançar para a ordem das dezenas do multiplicador, o produto parcial correspondente deve ser deslocado uma casa para a esquerda. Esse deslocamento preserva o valor posicional, pois multiplicar por uma dezena equivale a multiplicar por dez.
-- Ao final, somam-se todos os produtos parciais alinhados para encontrar o produto total.
-- Exemplo prático: no cálculo de `731 · 12`, multiplica-se 731 por 2 unidades, gerando o primeiro produto parcial 1.462. Em seguida, multiplica-se 731 por 1 dezena (10), gerando 7.310 (deslocado uma casa à esquerda). A soma 1.462 + 7.310 resulta no produto final 8.772.
+Muitos problemas de contagem são multiplicações. Doze prateleiras com 15 capacetes cada somam 12 · 15 = 180 capacetes. Um pátio com 9 fileiras de 14 vagas tem 9 · 14 = 126 vagas.
 
-```mermaid Mecanismo dos Produtos Parciais na Multiplicacao
+### Algoritmo armado e produtos parciais
+
+Multiplique cada algarismo do segundo fator por todo o primeiro, começando pela direita. Cada linha é um **produto parcial**. A linha da dezena é deslocada uma casa à esquerda, porque vale dez vezes mais. A da centena é deslocada duas casas.
+
+Para 426 · 34: o produto por 4 unidades é 1.704. O produto por 3 dezenas é 12.780. A soma é 1.704 + 12.780 = 14.484.
+
+```mermaid Produtos parciais de 426 vezes 34
 flowchart TD
-    CONTA["Multiplicacao: 731 x 12"]
-    CONTA --> PARC1["1º Produto Parcial: 731 x 2 = 1.462 (Unidades)"]
-    CONTA --> PARC2["2º Produto Parcial: 731 x 10 = 7.310 (Dezena deslocada)"]
-    PARC1 & PARC2 --> SOMA["Soma dos Parciais: 1.462 + 7.310 = 8.772"]
+  C["426 × 34"] --> P1["426 × 4 = 1.704"]
+  C --> P2["426 × 30 = 12.780"]
+  P1 --> S["1.704 + 12.780 = 14.484"]
+  P2 --> S
 ```
 
----
+### Decimais e sinais
+
+Nos decimais, multiplique como se não houvesse vírgula e depois conte as casas dos dois fatores. Em 2,4 · 0,35: 24 · 35 = 840; há 1 + 2 = 3 casas; o resultado é 0,840, ou seja, 0,84.
+
+A tabela a seguir reúne o jogo de sinais, válido para multiplicação e divisão.
+
+| Operandos | Resultado | Exemplo |
+| --- | --- | --- |
+| positivo e positivo | positivo | (+6) · (+7) = +42 |
+| negativo e negativo | positivo | (−6) · (−7) = +42 |
+| positivo e negativo | negativo | (+6) · (−7) = −42 |
+| negativo e positivo | negativo | (−45) ÷ (+9) = −5 |
+
+Com vários fatores, conte os negativos. Quantidade **par** de fatores negativos dá produto positivo; quantidade **ímpar** dá negativo. Um único fator zero anula o produto.
+
+> [!bizu]
+> Multiplicar por 10, 100 ou 1.000 desloca a vírgula uma, duas ou três casas para a **direita**; dividir desloca para a **esquerda**. Exemplo: 4,075 · 100 = 407,5 e 4,075 ÷ 10 = 0,4075.
+
+### Cálculo mental
+
+Quebrar um fator em partes facilita a conta. Para 25 · 36, faça 25 · 4 · 9 = 100 · 9 = 900. Para 19 · 45, faça (20 − 1) · 45 = 900 − 45 = 855. Multiplicar por 5 é multiplicar por 10 e dividir por 2: 68 · 5 = 680 ÷ 2 = 340.
 
 ## Propriedades Formais da Multiplicação
 
-A multiplicação desfruta de propriedades estruturais que simplificam expressões complexas:
+A tabela a seguir resume as propriedades que simplificam expressões.
 
-1. **Comutatividade**: a ordem dos fatores não altera o produto (`a · b = b · a`). Exemplo: 6 · 8 = 8 · 6 = 48.
-2. **Associatividade**: o agrupamento dos fatores pode ser modificado livremente sem alterar o resultado (`(a · b) · c = a · (b · c)`). Exemplo: (2 · 5) · 7 = 10 · 7 = 70, e 2 · (5 · 7) = 2 · 35 = 70.
-3. **Elemento Neutro**: o número **1** é o elemento neutro multiplicativo. Multiplicar qualquer número por 1 preserva seu valor (`a · 1 = 1 · a = a`).
-4. **Elemento Absorvente**: o número **zero** anula qualquer multiplicação. O produto de qualquer número real por zero é sempre zero (`a · 0 = 0 · a = 0`).
-5. **Propriedade Distributiva**: a multiplicação é distributiva em relação à adição e à subtração: `a · (b + c) = a·b + a·c` e `a · (b - c) = a·b - a·c`. No sentido inverso, essa propriedade autoriza a colocar termos comuns em evidência: 2 + 2x = 2(1 + x).
-6. **Inverso Multiplicativo**: para qualquer número real `x ≠ 0`, existe o elemento inverso `1/x` tal que `x · (1/x) = 1`.
+| Propriedade | Regra | Exemplo |
+| --- | --- | --- |
+| Comutativa | a · b = b · a | 7 · 12 = 12 · 7 = 84 |
+| Associativa | (a · b) · c = a · (b · c) | (2 · 5) · 13 = 2 · (5 · 13) = 130 |
+| Elemento neutro | a · 1 = a | 91 · 1 = 91 |
+| Elemento absorvente | a · 0 = 0 | 5.382 · 0 = 0 |
+| Distributiva | a · (b + c) = a·b + a·c | 8 · (50 + 3) = 400 + 24 = 424 |
+| Inverso | a · (1/a) = 1, com a ≠ 0 | 4 · (1/4) = 1 |
 
-No cálculo manual armado em coluna, cada etapa exige atenção: multiplicamos cada casa e subimos a reserva para a ordem vizinha, registrando o algarismo embaixo na respectiva coluna. O domínio da tabuada garante rapidez e precisão para que o candidato não cometa deslizes em contas extensas. Não se preocupe se a operação envolver fatores grandes: o procedimento ordenado por coluna evita que o cálculo fique desorganizado ou ultrapassa as margens do papel de rascunho.
+A **distributiva** também vale na subtração: a · (b − c) = a·b − a·c. Lida ao contrário, ela permite colocar um fator comum em evidência. Em 37 · 64 + 37 · 36, escreva 37 · (64 + 36) = 37 · 100 = 3.700.
 
-```mermaid Propriedades Fundamentais da Multiplicacao
-flowchart LR
-    PROP["Propriedades do Produto"]
-    PROP --> COM["Comutativa: a · b = b · a"]
-    PROP --> ASS["Associativa: (a·b)·c = a·(b·c)"]
-    PROP --> NEU["Elemento Neutro: a · 1 = a"]
-    PROP --> ABS["Elemento Absorvente: a · 0 = 0"]
-    PROP --> DIST["Distributiva: a(b+c) = ab + ac"]
-```
-
-> [!bizu]
-> **Multiplicação Rápida por Potências de Dez**: para multiplicar qualquer número por 10, 100 ou 1.000, basta deslocar a vírgula para a direita tantas casas decimais quantos forem os zeros da potência. Exemplo: 14,25 · 10 = 142,5; 3,8 · 100 = 380.
-
----
+> [!pegadinha]
+> O elemento neutro da adição é o 0; o da multiplicação é o 1. O zero é o elemento **absorvente** da multiplicação. Uma alternativa que troque esses papéis está errada.
 
 ## Divisão Euclidiana e Relação Fundamental do Resto
 
-A divisão reparte uma quantidade em partes iguais ou determina quantas vezes um divisor cabe em um dividendo. Na aritmética inteira, essa operação é regida pelo algoritmo euclidiano:
+A **divisão** reparte uma quantidade em partes iguais ou conta quantas vezes um número cabe em outro. Nos números inteiros, ela produz quociente e resto.
 
-### Termos e Relação Fundamental
-Em qualquer divisão de números inteiros:
-- `D`: **Dividendo** (o total a ser repartido).
-- `d`: **Divisor** (a quantidade de partes, sendo `d ≠ 0`).
-- `q`: **Quociente** (o resultado da divisão).
-- `r`: **Resto** (a sobra que não pôde ser dividida).
+- **D** é o **dividendo**, o total a repartir.
+- **d** é o **divisor**, com d ≠ 0.
+- **q** é o **quociente**.
+- **r** é o **resto**, o que sobra.
 
-A **Identidade Fundamental da Divisão** estabelece a equação:
-**`D = d · q + r`**, sob a condição obrigatória de que **`0 ≤ r < d`** (o resto é maior ou igual a zero e estritamente menor que o divisor).
+A relação fundamental é:
 
-- **Divisão Exata**: ocorre quando o resto é nulo (`r = 0`). Nesse caso, `D = d · q`, e diz-se que `D` é divisível por `d`.
-- **Divisão Não Exata (Inexata)**: ocorre quando o resto é positivo (`r > 0`). O maior resto possível em uma divisão inteira por um divisor `d` é dado por `d - 1`.
+    D = d · q + r,  com 0 ≤ r < d
 
-```mermaid Elementos da Divisao Euclidiana
-flowchart TD
-    DIVISOR["Divisao Euclidiana: D = d · q + r"]
-    DIVISOR --> COND["Restricao Obrigatoria:<br>0 ≤ r < d (O resto e estritamente menor que o divisor)"]
-    DIVISOR --> EXATA["Resto r = 0 -> Divisao Exata (D e divisivel por d)"]
-    DIVISOR --> INEX["Resto r > 0 -> Divisao Inexata (Resto maximo possivel: d - 1)"]
+A condição 0 ≤ r < d vale para divisor positivo. Se o resto chegar ao divisor, o quociente ainda pode aumentar. Por isso, o **maior resto possível** é d − 1.
+
+Se r = 0, a divisão é **exata**, e dizemos que D é divisível por d. Se r > 0, é **não exata**. Em 100 ÷ 8, o quociente é 12 e o resto é 4, pois 8 · 12 + 4 = 100.
+
+```mermaid Relação entre os termos da divisão
+flowchart LR
+  D["Dividendo"] --- E["D = d · q + r"]
+  E --> C["0 ≤ r < d"]
+  C --> X["r = 0: exata"]
+  C --> N["r > 0: não exata"]
 ```
 
 > [!resolvido]
-> **Exercício Resolvido: Relação Fundamental do Resto Passo a Passo**:
-> Ao dividir o número 719 por um número natural desconhecido `a`, obteve-se quociente 79 e resto 8. Determine o valor do divisor `a` e confira a condição do resto.
-> 
-> **Resolução passo a passo:**
-> 1. Aplicamos a relação fundamental da divisão inteira:
->    `D = d · q + r`
-> 2. Substituímos os dados conhecidos do problema:
->    `719 = a · 79 + 8`
-> 3. Subtraímos o resto 8 de ambos os membros da igualdade:
->    `719 - 8 = 79a`
->    `711 = 79a`
-> 4. Isolamos o divisor `a` realizando a divisão:
->    `a = 711 / 79 = 9`.
-> 5. Verificação da restrição do resto:
->    O resto fornecido foi 8, e o divisor encontrado foi 9. Como 8 < 9 (resto menor que o divisor), a condição de existência `0 ≤ r < d` foi perfeitamente atendida.
-> Portanto, o divisor procurado é 9.
+> **Enunciado**: um número, dividido por 23, deixa quociente 41 e o maior resto possível. Que número é esse?
+>
+> 1. O maior resto é 23 − 1 = 22.
+> 2. D = 23 · 41 + 22.
+> 3. 23 · 41 = 943, e 943 + 22 = 965.
+>
+> **Resposta**: 965.
 
----
+> [!resolvido]
+> **Enunciado**: 857 foi dividido por um natural d, com quociente 31 e resto 20. Encontre d.
+>
+> 1. 857 = 31 · d + 20.
+> 2. 31 · d = 837, logo d = 837 ÷ 31 = 27.
+> 3. Confira a condição: 20 < 27, portanto a divisão é válida.
+>
+> **Resposta**: d = 27.
+
+### Restos em problemas
+
+O resto muitas vezes é a pergunta. Se 250 litros de água são envasados em galões de 20 litros, enchem-se 12 galões e sobram 10 litros. Já para transportar 250 pessoas em ônibus de 40 lugares, são necessários **7** ônibus: o quociente é 6 e o resto 10 exige mais um veículo.
+
+O resto também resolve ciclos. Se hoje é segunda-feira, daqui a 100 dias o dia da semana depende de 100 ÷ 7 = 14, resto 2. Avançam-se dois dias: quarta-feira.
 
 ## Algoritmo da Divisão na Chave e Zeros Intermediários
 
-O algoritmo tradicional da divisão na chave processa os algarismos da esquerda para a direita, dividindo sucessivos blocos numéricos pelo divisor:
+Na divisão armada, trabalhamos da esquerda para a direita. Separamos o primeiro bloco do dividendo que seja maior ou igual ao divisor, achamos quantas vezes ele cabe, subtraímos e **baixamos** o algarismo seguinte.
 
-### Cuidados com Zeros no Quociente
-Um dos erros mais comuns em provas ocorre quando, após descer um algarismo do dividendo, o novo bloco formado continua menor que o divisor. Nessa situação, é **estritamente obrigatório registrar o algarismo zero no quociente** antes de descer o algarismo subsequente:
+Quando o bloco formado depois de baixar um algarismo for menor que o divisor, é obrigatório escrever **0 no quociente** antes de baixar o próximo. Veja a divisão de 6.312 por 21.
 
-- Exemplo clássico da página 19 da fonte: efetue a divisão de `14563` (14.563) por `18`. Se imaginarmos um carregamento de 14563 maçãs para distribuir em cinco ou dezoito caixas:
-  1. O bloco inicial 14 é menor que 18. Toma-se o bloco 145.
-  2. O maior múltiplo é 8, pois 8 · 18 = 144. Resto: 145 - 144 = 1.
-  3. Em seguida descemos o algarismo 6, formando o número 16.
-  4. Como 16 é menor que 18, o divisor não cabe nele. Registra-se **0 no quociente**.
-  5. Logo após descemos o algarismo seguinte 3, formando 163.
-  6. 9 · 18 = 162. Resto: 163 - 162 = 1.
-  7. O quociente obtido é exatamente **809**, com resto **1**, podendo encerrar a divisão inteira.
-  8. Prova real de conferência: 18 · 809 + 1 = 14.562 + 1 = 14563.
+1. O bloco 63 contém o 21 três vezes: 63 − 63 = 0. Escreve-se 3.
+2. Baixa-se o 1. O bloco 1 é menor que 21: escreve-se **0**.
+3. Baixa-se o 2, formando 12. Ainda menor que 21: escreve-se **0**.
+4. Não há mais algarismos. O quociente é 300 e o resto é 12.
+
+Prova real: 21 · 300 + 12 = 6.312.
 
 > [!pegadinha]
-> **Esquecimento do Zero no Quociente**: o aluno desatento esquece de registrar o zero ao descer o algarismo e acha 89 como resposta em vez de 809. As bancas de concurso colocam propositalmente essa alternativa errada para punir quem negligencia o valor posicional no algoritmo.
+> Esquecer um zero intermediário muda totalmente o resultado. No exemplo, quem escreve 3 ou 30 no quociente erra por uma ou duas ordens. Estime antes: 6.312 ÷ 21 é perto de 300.
 
----
+### Divisão com decimais
+
+Para dividir decimais, multiplique dividendo e divisor pela mesma potência de 10, até o divisor ficar inteiro. O quociente não muda. Em 7,2 ÷ 0,16, faça 720 ÷ 16 = 45.
+
+Se o resto não for zero e o problema pedir casas decimais, acrescente zeros e continue: 25 ÷ 8 = 3,125.
+
+A divisão **não é comutativa** nem associativa, e **dividir por zero é indefinido**. Já 0 ÷ 5 = 0.
 
 ## Exercícios Práticos e Questões Comentadas
 
-### Questão 1
-Em uma divisão euclidiana de números naturais, o divisor é 15 e o quociente é 24. Sabendo que o resto dessa divisão é o maior valor possível, o dividendo dessa operação é igual a:
-A) 360
-B) 374
-C) 375
-D) 369
-E) 384
+**1. Caixas completas.** Um depósito recebeu 4.500 pilhas para caixas de 36. A divisão 4.500 ÷ 36 tem quociente 125 e resto 0, pois 36 · 125 = 4.500. Formam-se **125 caixas**, sem sobra.
 
-**Gabarito: B**
+**2. Custo em etapas.** São 6 turmas de 38 alunos, e cada aluno recebe 3 apostilas de R$ 14,50. Há 6 · 38 = 228 alunos e 228 · 3 = 684 apostilas. O custo é 684 · 14,50 = **R$ 9.918,00**.
 
-**Comentário detalhado:**
-Avaliando os dados pela relação fundamental:
-1. `D = d · q + r`.
-2. O divisor é `d = 15`. O maior resto possível em uma divisão inteira por 15 é `r = d - 1 = 15 - 1 = 14`.
-3. Calculando o dividendo:
-   `D = 15 · 24 + 14`
-   `15 · 24 = 360`
-   `D = 360 + 14 = 374`.
-Portanto, a resposta correta é a alternativa B.
-
----
-
-### Questão 2
-Assinale o número de seis dígitos que é divisível simultaneamente por 2, 3 e 5:
-A) 124.515
-B) 314.520
-C) 421.302
-D) 512.435
-E) 601.214
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-Para ser divisível por 2 e por 5 simultaneamente, o número deve terminar compulsoriamente no algarismo 0. Isso elimina as opções A, C, D e E. Verificando o número 314.520 para divisibilidade por 3: a soma de seus algarismos é 3 + 1 + 4 + 5 + 2 + 0 = 15. Como 15 é múltiplo de 3, o número 314.520 é divisível por 2, 3 e 5. A alternativa correta é a B.
-
----
-
-### Questão 3 (Inédita)
-Um oficial de logística precisa distribuir 14.563 cartuchos de munição entre 18 pelotões operacionais em partes rigorosamente iguais. Ao término da partilha, a quantidade recebida por cada pelotão e o número de cartuchos que sobraram na reserva foram, respectivamente:
-A) 89 cartuchos e sobra de 1 cartucho.
-B) 809 cartuchos e sobra de 1 cartucho.
-C) 808 cartuchos e sobra de 19 cartuchos.
-D) 819 cartuchos e sobra de zero cartucho.
-E) 800 cartuchos e sobra de 563 cartuchos.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-Efetuando a divisão inteira de 14.563 por 18 pelo algoritmo da chave:
-`14.563 / 18 = 809`, com resto 1 (pois 18 · 809 = 14.562, restando 1).
-Cada pelotão recebeu 809 cartuchos e sobrou exatamente 1 cartucho na reserva. A opção correta é a B.
-
----
+> [!resolvido]
+> **Enunciado**: o produto de três números inteiros consecutivos é zero e a soma deles é 3. Quais são?
+>
+> 1. Produto nulo exige que um deles seja zero.
+> 2. Chame-os n − 1, n e n + 1. A soma é 3n = 3, logo n = 1.
+> 3. Os números são 0, 1 e 2, com produto 0.
+>
+> **Resposta**: 0, 1 e 2.
 
 ## Operações Envolvendo Teoria dos Conjuntos
 
-As operações entre conjuntos permitem manipular agrupamentos numéricos e solucionar problemas de contagem:
+Um **conjunto** é uma coleção de elementos. Indicamos que x pertence a A por x ∈ A. As operações entre conjuntos aparecem em problemas de contagem.
 
-### União de Conjuntos (`A ∪ B`)
-A união reúne todos os elementos que pertencem ao conjunto `A` ou ao conjunto `B` (ou a ambos). Um elemento que esteja repetido nos dois conjuntos é contabilizado apenas uma vez na listagem final:
-- Notação formal: `A ∪ B = {x | x ∈ A ou x ∈ B}`.
-- Propriedade: o número de elementos da união é dado por `n(A ∪ B) = n(A) + n(B) - n(A ∩ B)`.
+- **União** (A ∪ B): elementos que estão em A **ou** em B, ou em ambos, sem repetição.
+- **Interseção** (A ∩ B): elementos que estão em A **e** em B. Se não há nenhum, os conjuntos são **disjuntos** (A ∩ B = ∅).
+- **Diferença** (A − B): elementos de A que **não** estão em B. Em geral, A − B ≠ B − A.
+- **Complementar**: se A está contido em U, o complementar de A em U é U − A.
 
-### Interseção de Conjuntos (`A ∩ B`)
-A interseção seleciona com exclusividade os elementos comuns que pertencem simultaneamente ao conjunto `A` e ao conjunto `B`:
-- Notação formal: `A ∩ B = {x | x ∈ A e x ∈ B}`.
-- Se dois conjuntos não possuem nenhum elemento compartilhado, eles são denominados **conjuntos disjuntos** e sua interseção é vazia (`A ∩ B = ∅`). É o caso de `ℚ ∩ I = ∅`.
+Para contar elementos de dois conjuntos finitos, use:
 
-### Diferença de Conjuntos (`A - B`)
-A diferença reúne todos os elementos que pertencem exclusivamente ao primeiro conjunto `A` e que não pertencem ao segundo conjunto `B`:
-- Notação formal: `A - B = {x | x ∈ A e x ∉ B}`.
-- A ordem dos conjuntos altera totalmente o resultado: `A - B` é diferente de `B - A`.
+    n(A ∪ B) = n(A) + n(B) − n(A ∩ B)
 
-### Complementar de um Conjunto
-O complementar de `A` em relação a um conjunto universo `B` (indicado por `C_B^A`) só é definido quando `A` é um subconjunto de `B` (`A ⊂ B`):
-- O complementar consiste simplesmente nos elementos que faltam para `A` se igualar a `B`, isto é, `B - A`.
+Subtrai-se a interseção porque ela foi contada duas vezes. Para três conjuntos:
 
-```mermaid Operacoes Fundamentais de Conjuntos
-flowchart LR
-    OP_CONJ["Operacoes com Conjuntos"]
-    OP_CONJ --> UNI["Uniao (A ∪ B): Elementos de A ou de B"]
-    OP_CONJ --> INTER["Intersecao (A ∩ B): Elementos comuns de A e B"]
-    OP_CONJ --> DIF["Diferenca (A - B): Elementos exclusivos de A"]
-    OP_CONJ --> COMPL["Complementar: B - A (quando A ⊂ B)"]
+    n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A∩B) − n(A∩C) − n(B∩C) + n(A∩B∩C)
+
+```svg Diagrama de Venn de dois conjuntos
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="230" cy="130" r="100" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="370" cy="130" r="100" fill="none" stroke="#d4301f" stroke-width="3"/>
+  <text x="140" y="40" font-family="Public Sans, Arial, sans-serif" font-size="16" fill="#2563eb">A</text>
+  <text x="450" y="40" font-family="Public Sans, Arial, sans-serif" font-size="16" fill="#d4301f">B</text>
+  <text x="170" y="135" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">só A</text>
+  <text x="285" y="135" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">A ∩ B</text>
+  <text x="400" y="135" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">só B</text>
+</svg>
 ```
 
-> [!resolvido]
-> **Exercício Resolvido: Operações com Conjuntos Passo a Passo**:
-> Sejam os conjuntos numéricos `A = {1, 2, 3, 4, 5}` e `B = {3, 4, 5, 6, 7}`. Determine `A ∪ B`, `A ∩ B`, `A - B` e a quantidade de elementos de cada resultado.
-> 
-> **Resolução passo a passo:**
-> 1. Para a União (`A ∪ B`), agrupamos todos os elementos sem duplicar os repetidos:
->    `A ∪ B = {1, 2, 3, 4, 5, 6, 7}`. Total: 7 elementos.
-> 2. Para a Interseção (`A ∩ B`), isolamos os elementos que aparecem em ambos os conjuntos:
->    Os números presentes em A e B são 3, 4 e 5.
->    `A ∩ B = {3, 4, 5}`. Total: 3 elementos.
-> 3. Verificação da fórmula da união:
->    `n(A ∪ B) = n(A) + n(B) - n(A ∩ B)`
->    `7 = 5 + 5 - 3 = 7` (identidade confirmada).
-> 4. Para a Diferença (`A - B`), tomamos os elementos de A retirando aqueles que também estão em B:
->    Os elementos 3, 4 e 5 são removidos de A.
->    `A - B = {1, 2}`. Total: 2 elementos.
+O desenho mostra as três regiões. Preencha sempre a **interseção primeiro** e calcule as demais por subtração.
 
----
+> [!resolvido]
+> **Enunciado**: em uma unidade com 90 servidores, 52 fizeram o curso de resgate, 40 o de primeiros socorros e 18 fizeram os dois. Quantos não fizeram nenhum?
+>
+> 1. Só resgate: 52 − 18 = 34. Só primeiros socorros: 40 − 18 = 22.
+> 2. Ao menos um: 34 + 18 + 22 = 74.
+> 3. Nenhum: 90 − 74 = 16.
+>
+> **Resposta**: 16 servidores.
+
+> [!resolvido]
+> **Enunciado**: com U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {2, 4, 6, 8} e B = {1, 2, 3, 4}, determine A ∪ B, A ∩ B, A − B e o complementar de A.
+>
+> 1. A ∪ B = {1, 2, 3, 4, 6, 8}, com 6 elementos.
+> 2. A ∩ B = {2, 4}.
+> 3. Conferência: 4 + 4 − 2 = 6.
+> 4. A − B = {6, 8}. O complementar de A em U é {1, 3, 5, 7}.
+>
+> **Resposta**: os quatro conjuntos acima.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual da seção
-flowchart TD
-    M_OP_BAS["Operacoes Fundamentais I"]
-    M_OP_BAS --> M_SIST["Sistema Decimal: Ordens e Classes posicionais (peso 10^k)"]
-    M_OP_BAS --> M_AD["Adicao: Parcelas e Soma, Comutativa, Associativa e Transporte"]
-    M_OP_BAS --> M_SUB["Subtracao: Minuendo e Subtraendo, Reagrupamento de ordens"]
-    M_OP_BAS --> M_DEC["Decimais: Alinhamento obrigatorio pela virgula"]
-```
+A tabela resume cada operação, seus termos e o cuidado principal.
 
----
+| Operação | Termos | Propriedades | Cuidado |
+| --- | --- | --- | --- |
+| Adição | parcelas, soma | comutativa, associativa, neutro 0 | alinhar a vírgula |
+| Subtração | minuendo, subtraendo, diferença | não comutativa | sinal antes do parêntese |
+| Multiplicação | fatores, produto | comutativa, associativa, distributiva, neutro 1 | jogo de sinais |
+| Divisão | dividendo, divisor, quociente, resto | D = d·q + r | 0 ≤ r < d; não divide por zero |
+| Conjuntos | união, interseção, diferença | n(A∪B) = n(A) + n(B) − n(A∩B) | começar pela interseção |
 
 ### Para fixar
 
-- **Sistema decimal**: posicional; cada ordem avança em potências de dez da direita para a esquerda.
-- **Decomposição numérica**: o valor do dígito depende da ordem que ele ocupa no número.
-- **Propriedades da adição**: a soma é comutativa, associativa e possui elemento neutro zero.
-- **Transporte na adição**: quando a soma atinge dez ou mais, transfere-se a dezena para a coluna esquerda.
-- **Termos da subtração**: `a - b = c`, onde `a` é minuendo, `b` é subtraendo e `c` é resto ou diferença.
-- **Não comutatividade**: a subtração não é comutativa nem associativa.
-- **Reagrupamento**: uma unidade da ordem superior transforma-se em dez unidades na ordem inferior.
-- **Operações com decimais**: o alinhamento da vírgula é estritamente obrigatório.
+- No sistema decimal, o valor de um algarismo depende da ordem que ele ocupa.
+- Adição e multiplicação são comutativas e associativas; subtração e divisão não.
+- O elemento neutro da adição é 0, o da multiplicação é 1, e o 0 anula qualquer produto.
+- Na multiplicação e na divisão, sinais iguais dão positivo e sinais diferentes dão negativo.
+- Na divisão inteira, D = d · q + r, com 0 ≤ r < d, e o maior resto possível é d − 1.
+- Na divisão armada, bloco menor que o divisor exige zero no quociente.
+- Dividir por zero é indefinido.
+- Na união de dois conjuntos, a interseção é subtraída uma vez.

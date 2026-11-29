@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 28 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Oficiais CBMPE e PMPE" (7 capítulos; fica a gramática da RAE)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-24
+1. Remissões ao material-base (parecer m03, item 1): nenhuma; `fontes` com os verbetes "el" e "porcentajes" do DPD, abertos nesta correção.
+2. Exemplos (item 2): exemplos, texto de prática e exercício próprios.
+3. Validação (item 3): ver validador; ficou em RASCUNHO por um único ERRO de cobertura da fonte (0.38), explicado em notas.
+Outras correções: saiu o parágrafo em português com palavras soltas em espanhol (enchimento sem sentido) e a análise do texto anterior; exceções reescritas conforme o DPD (la árbitra, siglas de núcleo átono, ama/aya, topônimos); porcentagens deixaram de ser apresentadas como "el = exato, un = estimativa" rígido; acrescentado o tópico de unos/unas como aproximação, que faltava; objetivo reescrito.
+
+## Parecer do revisor — 2026-11-26 — APROVADO (seção)
+
+Lido inteiro; regras do DPD conferidas. Cobertura baixa aceita (termos ausentes são vocabulário dos textos longos da fonte). Revisor esclareceu 'toda el área'.

@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "informatica/a01/s02", "partes": "todas"}]
 blocos: [{"titulo": "Conceito e Aplicações da Extranet", "trecho": "informatica/a01/s02"}, {"titulo": "Redes Privadas Virtuais (VPN)", "trecho": "informatica/a01/s02"}, {"titulo": "Principais Protocolos de Tunelamento VPN", "trecho": "informatica/a01/s02"}, {"titulo": "Modalidades Estruturais de VPN: Site-to-Site e Client-to-Site", "trecho": "informatica/a01/s02"}]
 ---
-A cooperação interagências exige comunicação segura além dos muros físicos dos quartéis. Fornecedores de suprimentos e agentes em operações remotas precisam acessar sistemas corporativos. Essa troca de dados não pode comprometer o núcleo fechado da Intranet. Para atender a essa demanda, a engenharia de redes desenvolveu a Extranet. Também criou os túneis criptografados de VPN. Nesta seção, você estudará a Extranet e os protocolos de tunelamento.
+A cooperação interagências exige comunicação segura além dos muros físicos dos escritórios. Fornecedores de suprimentos e agentes em operações remotas precisam acessar sistemas corporativos. Essa troca de dados não pode comprometer o núcleo fechado da Intranet. Para atender a essa demanda, a engenharia de redes desenvolveu a Extranet. Também criou os túneis criptografados de VPN. Nesta seção, você estudará a Extranet e os protocolos de tunelamento.
 
 > [!objetivos]
 > Ao concluir esta seção, você será capaz de:
@@ -50,21 +50,22 @@ flowchart LR
 
 Para eliminar qualquer margem de confusão nas provas de concurso, examine a tabela de cenários da segurança pública:
 
-- **Cenário 1 (Intranet Local)**: O capitão de bombeiros está fisicamente dentro do quartel e abre o portal interno para lançar a escala de serviço dos soldados. Ele está utilizando a **Intranet**.
+- **Cenário 1 (Intranet Local)**: O chefe de funcionários está fisicamente dentro do escritório e abre o portal interno para lançar a escala de serviço dos funcionários. Ele está utilizando a **Intranet**.
 - **Cenário 2 (Intranet Remota via VPN)**: O delegado de polícia está em sua residência e precisa despachar um inquérito sigiloso no sistema interno da Polícia Civil. Ele estabelece uma conexão VPN criptografada e acessa o sistema como se estivesse no seu gabinete. Ele está utilizando a **Intranet por acesso remoto**.
-- **Cenário 3 (Extranet Corporativa)**: O gerente da distribuidora privada de combustível acessa um portal corporativo do Estado para emitir a autorização de abastecimento das viaturas da PMPE. Ele não é militar, mas possui credencial de fornecedor contratado. Ele está utilizando a **Extranet**.
+- **Cenário 3 (Extranet Corporativa)**: O gerente da distribuidora privada de combustível acessa um portal corporativo do Estado para emitir a autorização de abastecimento das viaturas do órgão. Ele não é servidor público, mas possui credencial de fornecedor contratado. Ele está utilizando a **Extranet**.
 - **Cenário 4 (Internet Aberta)**: O cidadão comum acessa o site oficial da Secretaria de Defesa Social para consultar o endereço de uma delegacia ou registrar um boletim de ocorrência de extravio de documentos. Ele está utilizando a **Internet**.
 
 | Usuário em Ação | Local Físico | Sistema Solicitado | Classificação Técnica do Ambiente |
 |---|---|---|---|
-| Servidor da Corporação | Dentro do Quartel | Folha de pagamento interna | **Intranet** |
-| Servidor da Corporação | Em viagem ou domicílio | Sistema interno via túnel VPN | **Intranet Remota** |
+| Servidor da Instituição | Dentro do Escritório | Folha de pagamento interna | **Intranet** |
+| Servidor da Instituição | Em viagem ou domicílio | Sistema interno via túnel VPN | **Intranet Remota** |
 | Fornecedor Credenciado | Sede da Empresa Parceira | Módulo de entrega de suprimentos | **Extranet** |
 | Cidadão Comum | Em seu smartphone | Portal de notícias do Governo | **Internet Pública** |
+
 *Tabela 1: Confronto de cenários de acesso a redes institucionais.*
 
 > [!pegadinha]
-> Se um servidor público conecta-se de sua casa ao sistema interno da delegacia por meio de uma VPN, ele não está acessando a Extranet. Ele continua acessando a **Intranet** da corporação, porém de maneira remota. A Extranet destina-se a parceiros, fornecedores e clientes externos autorizados, e não aos servidores do próprio órgão.
+> Se um servidor público conecta-se de sua casa ao sistema interno da delegacia por meio de uma VPN, ele não está acessando a Extranet. Ele continua acessando a **Intranet** da instituição, porém de maneira remota. A Extranet destina-se a parceiros, fornecedores e clientes externos autorizados, e não aos servidores do próprio órgão.
 
 ## Redes Privadas Virtuais (VPN)
 
@@ -78,7 +79,7 @@ flowchart LR
     subgraph Publica["Internet Pública Insegura"]
         GW1 ==>|Túnel Criptografado e Protegido| GW2["Roteador VPN (Destino)"]
     end
-    GW2 --> B["Rede do Quartel Central"]
+    GW2 --> B["Rede do Escritório Central"]
 ```
 
 Uma conexão VPN implementa três pilares obrigatórios da segurança cibernética:
@@ -158,8 +159,8 @@ O IKE utiliza a camada de transporte **UDP na porta 500**. Caso o enlace atraves
 
 ```mermaid Fluxo de negociacao em duas fases do protocolo IKE
 flowchart LR
-    GW1["Gateway VPN (Origem)"] <-->|Fase 1: Canal Seguro IKE (Porta 500 UDP)| GW2["Gateway VPN (Destino)"]
-    GW1 <-->|Fase 2: Associação de Segurança (SAs) e Túneis ESP| GW2
+    GW1["Gateway VPN (Origem)"] <-->|"Fase 1: Canal Seguro IKE (Porta 500 UDP)"| GW2["Gateway VPN (Destino)"]
+    GW1 <-->|"Fase 2: Associação de Segurança (SAs) e Túneis ESP"| GW2
 ```
 
 > [!bizu]
@@ -182,7 +183,7 @@ Nessa modalidade, a VPN interliga duas redes locais inteiras distantes através 
 
 Características da VPN Site-to-Site:
 
-- O túnel é estabelecido permanentemente entre os roteadores de borda (gateways) de cada localidade (exemplo: entre o roteador da Diretoria Geral no Recife e o roteador do Batalhão Regional de Petrolina).
+- O túnel é estabelecido permanentemente entre os roteadores de borda (gateways) de cada localidade (exemplo: entre o roteador da Diretoria Geral no Recife e o roteador do Setor Regional de Petrolina).
 - Os computadores, impressoras e servidores locais de ambas as pontas comunicam-se entre si de maneira totalmente transparente. Os usuários não precisam instalar nenhum software cliente de VPN nem efetuar conexões manuais. O tráfego entra no túnel automaticamente ao ser despachado pelo roteador local.
 
 ### VPN Client-to-Site (Remote Access)
@@ -193,8 +194,8 @@ Características da VPN Client-to-Site:
 
 - O policial instala um programa cliente de VPN em seu notebook ou smartphone funcional.
 - Ao abrir o aplicativo, o operador digita suas credenciais de usuário, senha e token de autenticação de dois fatores.
-- O software cria uma interface de rede virtual no sistema operacional e estabelece um túnel criptografado direto com o servidor de VPN da corporação.
-- O dispositivo passa a comportar-se logicamente como se estivesse fisicamente conectado aos switches internos do quartel, recebendo um endereço IP privado da rede corporativa.
+- O software cria uma interface de rede virtual no sistema operacional e estabelece um túnel criptografado direto com o servidor de VPN da instituição.
+- O dispositivo passa a comportar-se logicamente como se estivesse fisicamente conectado aos switches internos do escritório, recebendo um endereço IP privado da rede corporativa.
 
 ```mermaid Comparativo estrutural entre VPN Site to Site e Client to Site
 flowchart TD
@@ -218,6 +219,7 @@ flowchart TD
 | **Instalação no Host** | Nenhuma instalação necessária nas máquinas finais | Exige software ou configuração de VPN no computador do usuário |
 | **Transparência** | Totalmente transparente aos usuários locais | O usuário precisa iniciar a conexão e autenticar-se |
 | **Aplicação Típica** | Interligação contínua entre matriz e filiais regionais | Trabalho remoto de policiais, viaturas e agentes em campo |
+
 *Tabela 2: Síntese comparativa entre as arquiteturas de VPN.*
 
 ## Mapa da seção
@@ -250,4 +252,4 @@ flowchart TD
 - O protocolo IPsec opera na camada de rede (Camada 3) nos modos Transporte (apenas carga cifrada) e Túnel (pacote completo cifrado).
 - O módulo ESP do IPsec garante confidencialidade, autenticidade e integridade, enquanto o módulo AH não realiza criptografia.
 - A VPN Site-to-Site interliga redes locais inteiras de forma contínua e transparente por meio de roteadores de borda.
-- A VPN Client-to-Site conecta dispositivos remotos individuais ao servidor central da corporação mediante autenticação em software cliente.
+- A VPN Client-to-Site conecta dispositivos remotos individuais ao servidor central da instituição mediante autenticação em software cliente.

@@ -1,0 +1,65 @@
+{
+  "secao": "matematica/geometria-analitica-circunferencia",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-13",
+  "notas": "Só 1 das 24 candidatas do trecho trata de circunferência no plano cartesiano (filtro por 'circunfer', 'centro' e 'raio'): duas inéditas. O validador acusa o limite de 25% de inéditas porque conta candidatas de outros assuntos.",
+  "questoes": [
+    {
+      "id": "tec_4219471",
+      "gabarito": "C",
+      "comentario": "A circunferência é (x − 2)² + (y − 2)² = 4. A reta por (0, −1) e (6, 2) tem inclinação 3/6 = 1/2 e equação y = x/2 − 1. Substituindo, (x − 2)² + (x/2 − 3)² = 4, que equivale a 1,25x² − 7x + 9 = 0. As raízes são 2 e 3,6. A primeira dá o ponto (2, 0), no eixo das abscissas. A segunda dá y = 3,6/2 − 1 = 0,8.",
+      "alternativas": {
+        "A": "Errada: o intervalo entre 0,3 e 0,5 não contém a ordenada obtida.",
+        "B": "Errada: o intervalo até 0,7 fica abaixo do valor 0,8.",
+        "C": "Correta: a ordenada do segundo ponto, 0,8, está nesse intervalo.",
+        "D": "Errada: o intervalo começa em 0,9, acima de 0,8.",
+        "E": "Errada: o intervalo acima de 1,1 supera a ordenada encontrada."
+      }
+    }
+  ],
+  "ineditas": [
+    {
+      "id": "mentoria_acervo_matematica_geometria_analitica_circunferencia_01",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "enunciado": "A circunferência de equação x² + y² − 10x + 4y + 13 = 0 tem centro e raio, respectivamente, iguais a",
+      "alternativas_texto": {
+        "A": "(−5, 2) e 4",
+        "B": "(5, −2) e 4",
+        "C": "(5, −2) e 16",
+        "D": "(10, −4) e 4",
+        "E": "(−5, 2) e 16"
+      },
+      "gabarito": "B",
+      "comentario": "Na equação geral, o centro é (−D/2, −E/2) e o quadrado do raio é D²/4 + E²/4 − F. Com D = −10, E = 4 e F = 13, o centro é (5, −2) e r² = 25 + 4 − 13 = 16. Logo o raio é 4. Completando quadrados chega-se a (x − 5)² + (y + 2)² = 16.",
+      "alternativas": {
+        "A": "Errada: os sinais das coordenadas do centro estão trocados.",
+        "B": "Correta: o centro é (5, menos 2) e a raiz de 16 é 4.",
+        "C": "Errada: 16 é o quadrado do raio, e não o raio.",
+        "D": "Errada: faltou dividir os coeficientes lineares por dois.",
+        "E": "Errada: troca os sinais do centro e usa o quadrado do raio."
+      }
+    },
+    {
+      "id": "mentoria_acervo_matematica_geometria_analitica_circunferencia_02",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "enunciado": "Em relação à circunferência x² + y² = 18, a reta x + y − 6 = 0 é",
+      "alternativas_texto": {
+        "A": "exterior, sem ponto comum",
+        "B": "secante, passando pelo centro",
+        "C": "secante, sem passar pelo centro",
+        "D": "tangente, no ponto (3, 3)",
+        "E": "tangente, no ponto (6, 0)"
+      },
+      "gabarito": "D",
+      "comentario": "O centro é a origem e o raio é a raiz de 18, igual a 3√2. A distância do centro à reta é |0 + 0 − 6| / √2 = 6/√2 = 3√2. Como a distância é igual ao raio, a reta é tangente. O ponto de contato fica sobre a perpendicular pela origem, a reta y = x, o que dá (3, 3).",
+      "alternativas": {
+        "A": "Errada: a distância não supera o raio, portanto há ponto comum.",
+        "B": "Errada: a reta não passa pela origem, pois zero menos seis não anula.",
+        "C": "Errada: secante exigiria distância menor que o raio.",
+        "D": "Correta: distância igual ao raio e contato no ponto de coordenadas três.",
+        "E": "Errada: o ponto (6, 0) está fora da circunferência de raio quatro e pouco."
+      }
+    }
+  ],
+  "descartes": []
+}

@@ -1,21 +1,26 @@
 ---
 id: "quimica/geometria-polaridade"
 titulo: "Geometria molecular e polaridade"
-objetivo: ""
+objetivo: "Prever a geometria molecular pela teoria RPECV e decidir se a molécula é polar ou apolar."
 materias: ["quimica"]
 base: [{"aula": "quimica/a04", "paginas": "25-40"}]
 edital: ["geral:1.4a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-83"
-fontes: ["material-base: quimica/a04"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "quimica/a04/s03", "partes": ["Limites da teoria do octeto e a mecânica quântica", "O modelo de repulsão de pares eletrônicos da camada de valência (RPECV)", "Classificação sistemática das geometrias moleculares", "Polaridade molecular e momento dipolar resultante", "Forças de London (dipolo induzido)"]}]
 blocos: [{"titulo": "Limites da teoria do octeto e a mecânica quântica", "trecho": "quimica/a04/s03"}, {"titulo": "O modelo de repulsão de pares eletrônicos da camada de valência (RPECV)", "trecho": "quimica/a04/s03"}, {"titulo": "Classificação sistemática das geometrias moleculares", "trecho": "quimica/a04/s03"}, {"titulo": "Polaridade molecular e momento dipolar resultante", "trecho": "quimica/a04/s03"}, {"titulo": "Forças de London (dipolo induzido)", "trecho": "quimica/a04/s03"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+A forma de uma molécula decide se ela é polar, e a polaridade decide como ela interage com as outras. A teoria da repulsão dos pares eletrônicos permite prever essa forma contando as nuvens de elétrons em torno do átomo central. As questões pedem a geometria de uma espécie, o ângulo de ligação e a polaridade resultante.
 
+> [!objetivos]
+> - Contar ligantes e pares livres do átomo central.
+> - Prever a geometria molecular e o ângulo com a notação AXₘEₙ.
+> - Determinar a polaridade pela soma dos vetores de momento dipolar.
+> - Explicar as forças de London em moléculas apolares.
 ## Limites da teoria do octeto e a mecânica quântica
 
 A teoria do octeto baseou-se na estabilidade dos gases nobres. Porém, pela mecânica quântica, a estabilização não depende só do número 8 na camada externa. A organização dos orbitais atômicos e a energia dos elétrons determinam a estabilidade real das espécies.
@@ -66,7 +71,7 @@ Pares isolados no átomo central empurram as ligações adjacentes e comprimem o
 
 ## Classificação sistemática das geometrias moleculares
 
-Pela IUPAC, usamos a notação geral AX_m E_n para descrever as espécies químicas:
+Na teoria RPECV, usa-se a notação geral AXₘEₙ para descrever as espécies químicas:
 - **A:** átomo central da molécula.
 - **X:** átomos terminais ligados ao centro (quantidade m de ligantes).
 - **E:** pares de elétrons livres no centro (quantidade n de pares não ligantes).
@@ -229,4 +234,24 @@ No flúor e cloro, a nuvem é pequena e as forças de London são fracas (gases)
 > Cristais de iodo (I₂) e gelo seco (CO₂) são mantidos por forças de London.
 > Como essas atrações são fracas, eles sublimam com facilidade à pressão ambiente, passando direto de sólido a gás.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+| Nuvens | Pares livres | Geometria | Exemplo |
+| --- | --- | --- | --- |
+| 2 | 0 | Linear | CO₂ |
+| 3 | 0 | Trigonal plana | BF₃ |
+| 3 | 1 | Angular | SO₂ |
+| 4 | 0 | Tetraédrica | CH₄ |
+| 4 | 1 | Piramidal | NH₃ |
+| 4 | 2 | Angular | H₂O |
+| 5 | 0 | Bipiramidal trigonal | PCl₅ |
+| 6 | 0 | Octaédrica | SF₆ |
+
+### Para fixar
+
+- Ligações duplas e triplas contam como uma nuvem só.
+- Pares livres no centro fecham os ângulos: 109,5° no CH₄, 107° no NH₃, 104,5° na H₂O.
+- CO₂ é linear e apolar; H₂O é angular e polar.
+- Molécula com ligações polares pode ser apolar se os vetores se anulam.
+- Geometria simétrica com ligantes iguais e sem pares livres no centro indica molécula apolar.
+- Moléculas apolares interagem por forças de London.

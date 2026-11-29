@@ -68,10 +68,23 @@ class Volume:
     chapters: list[Chapter] = field(default_factory=list)
     questions: list[Question] = field(default_factory=list)
     statuses: dict[str, str] = field(default_factory=dict)
+    kind: str = "volume"  # "volume" (material por volume) | "acervo" (PDF de um grande tema montado de seções)
+    updated_iso: str | None = None  # data da última alteração (acervo: a revisão mais recente das seções)
 
     @property
     def label(self) -> str:
-        return f"Volume {self.number:02d}"
+        return self.title if self.kind == "acervo" else f"Volume {self.number:02d}"
+
+    @property
+    def words(self) -> dict[str, str]:
+        """Vocabulário impresso: o PDF do acervo fala em seções e não tem número de volume."""
+        if self.kind == "acervo":
+            return {"cap": "seção", "Cap": "Seção", "caps": "seções", "do_cap": "da seção", "no_cap": "Nesta seção",
+                    "ao_cap": "Ao final da seção", "cada_cap": "Cada seção", "cap_abbr": "Seção", "do_vol": "do material",
+                    "este_vol": "este material", "au": "", "concluiu": f"o material de {self.subject_name}"}
+        return {"cap": "capítulo", "Cap": "Capítulo", "caps": "capítulos", "do_cap": "do capítulo", "no_cap": "Neste capítulo",
+                "ao_cap": "Ao final do capítulo", "cada_cap": "Cada capítulo", "cap_abbr": "Cap.", "do_vol": "do volume",
+                "este_vol": "este volume", "au": self.label, "concluiu": f"o {self.label} de {self.subject_name}"}
 
     @property
     def approved(self) -> bool:

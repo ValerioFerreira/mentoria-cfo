@@ -8,7 +8,7 @@ edital: ["geral:7.3", "pcpe:2.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a10"]
+fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s05", "partes": "todas"}]
@@ -160,7 +160,7 @@ Durante a execução de apresentações críticas, o orador dispõe de teclas de
 
 > [!resolvido]
 > **Exercício Resolvido: Padronização Corporativa e Apresentação**
-> O comandante de um batalhão exige que todas as apresentações das seções contenham o brasão oficial da corporação no canto superior direito de todos os slides de conteúdo, sem que os operadores precisem colar a imagem manualmente em cada tela. Além disso, na reunião de oficiais, o apresentador precisará pausar a exibição projetando uma tela preta enquanto explica um ponto sigiloso. Como atender a essas exigências técnicas?
+> O gerente de um setor exige que todas as apresentações das seções contenham o brasão oficial da instituição no canto superior direito de todos os slides de conteúdo, sem que os operadores precisem colar a imagem manualmente em cada tela. Além disso, na reunião de oficiais, o apresentador precisará pausar a exibição projetando uma tela preta enquanto explica um ponto sigiloso. Como atender a essas exigências técnicas?
 >
 > **Resolução passo a passo:**
 > 1. *Inserção obrigatória do brasão em todas as telas:* deve-se acessar o **Slide Mestre** (na Guia Exibir) e colar o brasão no slide mestre principal. A imagem será herdada automaticamente por todos os slides da apresentação.

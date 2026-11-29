@@ -1,15 +1,15 @@
 ---
 id: "lingua-espanhola/adjetivos-apocope-grau"
 titulo: "Posição do adjetivo, apócope e graus de comparação"
-objetivo: "Identificar as formas comparativas e superlativas sintéticas irregulares consagradas pela norma culta."
+objetivo: "Usar a posição do adjetivo, a apócope e os graus de comparação e superlativo em espanhol."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a07", "paginas": "19-30"}]
 edital: ["geral:3.3"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-65"
-fontes: ["Nueva Gramática de la Lengua Española - RAE", "Gramática Descriptiva de la Lengua Española - Bosque e Demonte"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-MATC-65, AGENTE-ESCRITA-07"
+fontes: ["RAE e ASALE, Diccionario panhispánico de dudas, verbete santo — https://www.rae.es/dpd/santo — consultado em 2026-11-25"]
+notas: "Regras de gênero e número são só relembradas (lingua-espanhola/adjetivos-determinativos-flexao). Em fonte oficial só foi conferida a apócope de santo; as demais regras de apócope e os graus seguem a gramática normativa usual e pedem conferência do revisor."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-espanhola/a07/s02", "partes": "todas"}]
 blocos: [{"titulo": "Concordância e Posição Sintática do Adjetivo", "trecho": "lingua-espanhola/a07/s02"}, {"titulo": "O Fenômeno da Apócope", "trecho": "lingua-espanhola/a07/s02"}, {"titulo": "Graus de Comparação dos Adjetivos", "trecho": "lingua-espanhola/a07/s02"}]
@@ -28,9 +28,9 @@ Compreender a dinâmica da apócope e a estruturação dos graus comparativos ca
 
 A regra geral determina que o adjetivo concorde em gênero e número com o substantivo (*coche bonito, silla bonita, hijos pequeños*). Quando o adjetivo qualifica múltiplos núcleos de gêneros distintos, o masculino plural prevalece na construção (*casas y coches nuevos*).
 
-Na estrutura da oração, o adjetivo ocupa posição pós-nominal ou pré-nominal. A colocação posposta é a mais comum na linguagem informativa. Adjetivos que indicam forma, cor e nacionalidade situam-se sempre após o substantivo (*queso francés, mesa cuadrada, gato negro*).
+Na estrutura da oração, o adjetivo ocupa posição pós-nominal ou pré-nominal. A colocação posposta é a mais comum na linguagem informativa. Adjetivos que indicam forma, cor e nacionalidade vêm, na linguagem comum, depois do substantivo (*queso francés, mesa cuadrada, gato negro*).
 
-Quando o adjetivo é anteposto ao substantivo, ele assume valor explicativo ou enfático. Em determinados vocábulos, a mudança de posição altera profundamente o significado da oração:
+Quando o adjetivo vem antes do substantivo, ele assume valor explicativo ou de ênfase. Em determinados vocábulos, a mudança de posição altera profundamente o significado da oração:
 
 | Adjetivo | Posição Pós-nominal (Sentido Objetivo) | Posição Pré-nominal (Sentido Subjetivo/Figurado) |
 | :--- | :--- | :--- |
@@ -39,7 +39,7 @@ Quando o adjetivo é anteposto ao substantivo, ele assume valor explicativo ou e
 | **Grande** | *un hombre grande* (homem de elevada estatura física) | *un gran hombre* (homem notável, ilustre, virtuoso) |
 | **Nuevo** | *un coche nuevo* (carro recém-fabricado, zero km) | *un nuevo coche* (outro carro, mais um veículo adquirido) |
 | **Simple** | *un hombre simple* (indivíduo humilde ou simplório) | *un simple hombre* (mero ser humano, homem comum) |
-| **Único** | *un hijo único* (filho que não possui irmãos) | *el único hijo que vino* (o filho singular que compareceu) |
+| **Único** | *un hijo único* (filho que não possui irmãos) | *el único hijo que vino* (só um dos filhos compareceu) |
 
 > [!bizu]
 > Observe a diferença estilística: o adjetivo posposto tem função restritiva e objetiva. Já o adjetivo anteposto agrega juízo de valor afetivo ou ênfase expressiva do autor da frase.
@@ -67,7 +67,7 @@ Os seguintes adjetivos perdem a terminação quando antecedem imediatamente um s
 - **Malo → Mal:** *un mal juego, un mal momento, un mal ejemplo*.
 - **Primero → Primer:** *el primer puesto, el primer oficial*.
 - **Tercero → Tercer:** *el tercer piso, el tercer capítulo*.
-- **Uno → Un:** *un soldado, un bombero*.
+- **Uno → Un:** *un estudiante, un socorrista*.
 - **Alguno → Algún:** *algún motivo, algún testigo* (recebe acento gráfico por virar oxítona em -n).
 - **Ninguno → Ningún:** *ningún problema, ningún indicio* (recebe acento gráfico).
 
@@ -77,7 +77,9 @@ Determinados adjetivos sofrem apócope diante de qualquer substantivo no singula
 - **Grande → Gran:** *un gran parque, una gran mujer, una gran victoria, un gran oficial*.
 - **Cualquiera → Cualquier:** *cualquier hombre, cualquier mujer, cualquier situación*.
 
-A palavra *ciento* sofre apócope e converte-se em *cien* diante de um substantivo. O mesmo ocorre diante de numeral multiplicador (*cien personas, cien bomberos, cien mil dólares*). Todavia, mantém-se a forma plena *ciento* se vier precedida por dezenas (*ciento veinte soldados*).
+A palavra *ciento* passa a *cien* antes de um substantivo e antes de *mil* e *millones*: *cien personas*, *cien mil habitantes*. Quando é seguida de dezenas ou unidades, mantém a forma plena: *ciento veinte estudiantes*.
+
+Três outras formas curtas aparecem muito. Os possessivos *mío*, *tuyo* e *suyo* viram *mi*, *tu* e *su* antes do nome (*el casco mío*, *mi casco*). *Mucho* vira *muy* antes de adjetivo ou advérbio (*muy atento*). *Tanto* vira *tan* na mesma posição (*tan rápido*).
 
 ### Apócope do Vocábulo Santo
 
@@ -101,23 +103,35 @@ Os adjetivos flexionam-se em intensidade e estabelecem relações comparativas e
 O comparativo divide-se em três modalidades fundamentais:
 
 1. **Comparativo de superioridade:** Estrutura-se com o quantificador *más... que*:
-   - *El oficial es más rápido que el recruta.*
+   - *El oficial es más rápido que el recluta.*
    - *Esta ruta es más segura que aquella carretera.*
    - Diante de numerais afirmativos, emprega-se a preposição *de*: *la brigada rescató a más de veinte personas*.
 2. **Comparativo de inferioridade:** Forma-se com o quantificador *menos... que*:
    - *Este método es menos arriesgado que el anterior.*
-   - *El procedimiento es menos complejo que la norma antiga.*
+   - *El procedimiento es menos complejo que la norma antigua.*
 3. **Comparativo de igualdade:** Constrói-se por meio de três fórmulas distintas:
    - *Tan + adjetivo/advérbio + como:* *Pablo es tan alto como José*.
-   - *Tanto/tanta/tantos/tantas + substantivo + como:* *el coronel tiene tanta experiencia como el general*.
+   - *Tanto/tanta/tantos/tantas + substantivo + como:* *el doctor tiene tanta experiencia como el profesor*.
    - *Igual de + adjetivo + que:* *esta unidad es igual de eficiente que aquella*.
 
 ### Grau Superlativo
 
 O superlativo expressa a qualidade no seu nível máximo e divide-se em:
-- **Superlativo relativo:** Delimita a qualidade em relação a um grupo: *el más valiente de la tropa, la menos costosa de las opciones*.
+- **Superlativo relativo:** Delimita a qualidade em relação a um grupo: *el más valiente de la brigada, la menos costosa de las opciones*.
 - **Superlativo absoluto analítico:** Emprega advérbios intensificadores (*muy, sumamente, extremadamente, altamente*): *muy inteligente, sumamente cuidadoso*.
 - **Superlativo absoluto sintético:** Forma-se com os sufixos *-ísimo* ou *-érrimo*: *altísimo, bellísima, amabilísimo, antiquísimo, paupérrimo, celebérrimo, libérrimo*.
+
+O sufixo pede ajustes de grafia. A tabela mostra os mais frequentes.
+
+| Adjetivo | Superlativo | Mudança |
+| --- | --- | --- |
+| *rico* | *riquísimo* | *c* vira *qu* |
+| *largo* | *larguísimo* | *g* vira *gu* |
+| *feliz* | *felicísimo* | *z* vira *c* |
+| *fácil* | *facilísimo* | o acento some |
+| *amable* | *amabilísimo* | *-ble* vira *-bil-* |
+
+Não combine *muy* com *-ísimo*: *muy riquísimo* é erro.
 
 ### Comparativos e Superlativos Orgânicos Irregulares
 
@@ -133,7 +147,7 @@ Determinados adjetivos possuem formas comparativas e superlativas sintéticas pr
 | **Bajo** | *inferior* | *ínfimo* | baixo → inferior → ínfimo |
 
 > [!atencao]
-> As formas orgânicas *mejor, peor, mayor* e *menor* já contêm o valor comparativo intrínseco. Constitui erro gramatical grave antepor o advérbio *más* a essas palavras (*diga "mejor", jamais "más mejor"*).
+> As formas *mejor*, *peor*, *mayor* e *menor* já trazem a ideia de comparação: diga *mejor*, e nunca *más mejor*. Para tamanho, também se usa *más grande* e *más pequeño*, enquanto *mayor* e *menor* falam com frequência de idade (*mi hermana mayor*).
 
 ## Mapa da seção
 
@@ -152,9 +166,9 @@ flowchart TD
 
 - O adjetivo concorda em gênero e número; diante de substantivos de gêneros mistos, prevalece o masculino plural.
 - A posição do adjetivo altera o sentido: *mujer pobre* (sem recursos) versus *pobre mujer* (infeliz).
-- Gentílicos, cores e formas situam-se normalmente após o substantivo.
 - A apócope elimina sons finais: *bueno → buen*, *malo → mal*, *primero → primer* antes de nomes masculinos singulares.
 - O adjetivo *grande* reduz-se a *gran* diante de nomes masculinos ou femininos no singular (*un gran hombre, una gran mujer*).
 - O vocábulo *santo* apocopa-se em *san*, salvo diante de nomes iniciados por *Do-* ou *To-* (*Santo Domingo*).
 - O comparativo de igualdade emprega *tan... como* para adjetivos e *tanto... como* para substantivos.
-- Formas sintéticas orgânicas como *mejor, peor, mayor* e *menor* nunca devem vir acompanhadas de *más*.
+- *Mejor*, *peor*, *mayor* e *menor* não vêm acompanhados de *más*.
+- *Riquísimo*, *larguísimo* e *felicísimo* mostram os ajustes de grafia do superlativo.

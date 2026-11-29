@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 8 frases reescritas (direcionamento), 5 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Concursos" (6 capítulos; ficam as obras da RAE e de Bosque e Demonte)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-25
+1. Remissões ao material-base (parecer m04, item 1): nenhuma no texto; `fontes` com o verbete "plural" do DPD, aberto nesta correção.
+2. Exemplos (item 2): exemplos próprios.
+3. Validação (item 3): 0 erros; status PRONTO_PARA_REVISAO.
+Outras correções: costura concluída (abertura, objetivos, Mapa e Para fixar apenas desta seção; os trechos da matéria-prima sobre gênero não foram usados porque pertencem a outras seções); acrescentados -x, mudanças de acento, mudança de sílaba tônica e plural dos compostos; tabela única de terminações.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: tabela de plural (vogal átona, tônicas -á/-é/-ó e -í/-ú com variantes, consoante, -z/-ces, -s/-x agudas ou monossílabas x invariáveis), mudanças de acento (canciones, exámenes) e de sílaba tônica (regímenes, caracteres, especímenes), plural dos compostos e classes semânticas/estruturais com coletivos conferidos com o DPD ('plural'); exemplos corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.

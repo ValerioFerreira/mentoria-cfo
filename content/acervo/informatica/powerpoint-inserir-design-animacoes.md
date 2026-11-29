@@ -8,7 +8,7 @@ edital: ["geral:7.3", "pcpe:2.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a10"]
+fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s04", "partes": "todas"}]
@@ -177,7 +177,7 @@ flowchart TD
 
 > [!resolvido]
 > **Exercício Resolvido: Configuração de Animação e Transição**
-> Um instrutor dos bombeiros precisa preparar uma instrução com regras estritas: (1) ao passar do slide 2 para o slide 3, deve ocorrer um efeito gradual em tela cheia com duração de dois segundos; (2) no slide 3, uma imagem deve surgir de baixo para cima somente após o instrutor clicar no mouse; e (3) a mesma imagem deve piscar em seguida para chamar a atenção dos alunos. Quais recursos e comandos o instrutor deve configurar?
+> Um instrutor dos funcionários precisa preparar uma instrução com regras estritas: (1) ao passar do slide 2 para o slide 3, deve ocorrer um efeito gradual em tela cheia com duração de dois segundos; (2) no slide 3, uma imagem deve surgir de baixo para cima somente após o instrutor clicar no mouse; e (3) a mesma imagem deve piscar em seguida para chamar a atenção dos alunos. Quais recursos e comandos o instrutor deve configurar?
 >
 > **Resolução passo a passo:**
 > 1. *Efeito entre os slides 2 e 3:* trata-se de uma **Transição**, configurada na Guia Transições, selecionando o efeito desejado e definindo a Duração em 2,00 segundos.

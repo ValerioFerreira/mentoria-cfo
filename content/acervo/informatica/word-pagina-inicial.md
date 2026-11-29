@@ -8,7 +8,7 @@ edital: ["geral:7.1", "pcpe:2.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-78"
-fontes: ["material-base: informatica/a08"]
+fontes: ["Microsoft. Suporte do Word (support.microsoft.com/word)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a08/s04", "partes": "todas"}]

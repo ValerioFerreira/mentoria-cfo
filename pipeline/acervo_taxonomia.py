@@ -168,7 +168,7 @@ def check(disc: str) -> tuple[list[str], list[str], dict]:
             errs.append(f"{owner}: origem {trecho} sem capítulo escrito")
             return
         if partes == "todas":
-            partes = c["heads"]
+            partes = list(dict.fromkeys(c["heads"]))  # capítulo com versões repetidas: subtítulo igual conta uma vez
         for h in partes:
             if h not in c["heads"]:
                 errs.append(f"{owner}: '{h}' não é subtítulo de {trecho}")

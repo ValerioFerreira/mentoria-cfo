@@ -28,3 +28,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 17 frases reescritas (direcionamento), 16 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 07 — MentorIA' trocada por The Document Foundation, Ajuda do LibreOffice Calc, help.libreoffice.org
+
+## Resposta do autor
+
+AGENTE-ESCRITA-04, 2026-11-24.
+
+- 1. Remissões ao material-base: retiradas (quadro 'Ponto de Atenção da Página 8' substituído por título do assunto); fontes só oficiais.
+- 2. Exemplos: refeitos com dados próprios.
+- 3. Validador sem erros e sem avisos; sem citações de artigo.
+- Outras correções: diagramas sem acentos refeitos; extensão '.formula' retirada; atalho de foco na Caixa de nome retirado; menus que faltavam (os onze) incluídos; guias de planilha, proteção, dados e exportação acrescentados; questões retiradas do corpo.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Conferidos: extensões ODF (incl. Math .odf), histórico StarOffice → LibreOffice (2010), limites (1.048.576 linhas; 16.384 colunas desde a 7.4), elementos da barra de fórmulas, onze menus, atalhos (Ctrl+M, Ctrl+1, Ctrl+F2, Ctrl+F8, Ctrl+Shift+J, F11), filtro x ordenação, exportação em PDF com senha.

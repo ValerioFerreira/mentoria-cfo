@@ -1,7 +1,7 @@
 {
   "secao": "informatica/calc-funcoes-logicas-texto-data-detetive",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-04",
   "notas": "",
   "origemFixacao": [
     "content/material/informatica/m07/fixacao.json"
@@ -12,11 +12,11 @@
       "gabarito": "D",
       "comentario": "No LibreOffice Calc, o Assistente de Funções é aberto pelo atalho Ctrl + F2 ou pelo botão fx, ao lado da barra de fórmulas (também pelo menu Inserir > Função). A janela lista as funções por categoria (financeiras, lógicas, matemáticas, texto), mostra a descrição de cada uma e traz um campo para cada argumento, com o resultado parcial calculado enquanto o usuário preenche. Vale guardar dois atalhos vizinhos, que costumam ser trocados com ele: F2 sozinho entra no modo de edição da célula ativa, e F5 abre o Navegador, que lista planilhas, nomes e objetos do arquivo.",
       "alternativas": {
-        "A": "Incorreta. Ctrl + F5 não abre o Assistente de Funções; o atalho correto é Ctrl + F2.",
-        "B": "Incorreta. Alt + F3 não abre o Assistente de Funções do Calc.",
-        "C": "Incorreta. Ctrl + Alt + F4 não está ligado ao Assistente de Funções.",
-        "D": "Correta. Ctrl + F2 abre o Assistente de Funções, o mesmo que o botão fx da barra de fórmulas.",
-        "E": "Incorreta. Alt + F6 não está ligado à abertura do Assistente de Funções."
+        "A": "Errada: Ctrl + F5 não abre o Assistente de Funções; o atalho correto é Ctrl + F2.",
+        "B": "Errada: Alt + F3 não abre o Assistente de Funções do Calc.",
+        "C": "Errada: Ctrl + Alt + F4 não está ligado ao Assistente de Funções.",
+        "D": "Correta: Ctrl + F2 abre o Assistente de Funções, o mesmo que o botão fx da barra de fórmulas.",
+        "E": "Errada: Alt + F6 não está ligado à abertura do Assistente de Funções."
       },
       "trecho": "informatica/a07/s05"
     },
@@ -25,11 +25,11 @@
       "gabarito": "C",
       "comentario": "No LibreOffice Calc, a combinação Ctrl + Shift + 4 aplica às células selecionadas o formato de Moeda, com o símbolo monetário da configuração regional (no Brasil, R$), separador de milhar e duas casas decimais. Uma forma de lembrar é que, no teclado americano, o 4 é a tecla do cifrão. Os atalhos vizinhos seguem a mesma lógica: Ctrl + Shift + 5 aplica Porcentagem, Ctrl + Shift + 3 aplica Data, Ctrl + Shift + 1 aplica número com duas casas decimais e Ctrl + Shift + 6 volta ao formato Padrão. Para formatar a coluna inteira, basta clicar na letra da coluna antes de usar o atalho.",
       "alternativas": {
-        "A": "Incorreta. Ctrl + Alt + F2 não aplica formato de moeda no Calc.",
-        "B": "Incorreta. Alt + F6 não altera o formato dos números.",
-        "C": "Correta. Ctrl + Shift + 4 aplica o formato Moeda às células selecionadas.",
-        "D": "Incorreta. a combinação com Alt e Shift não é o atalho de moeda; o atalho usa Ctrl + Shift + 4.",
-        "E": "Incorreta. Ctrl + Shift + F3 não aplica formato monetário às células."
+        "A": "Errada: Ctrl + Alt + F2 não aplica formato de moeda no Calc.",
+        "B": "Errada: Alt + F6 não altera o formato dos números.",
+        "C": "Correta: Ctrl + Shift + 4 aplica o formato Moeda às células selecionadas.",
+        "D": "Errada: a combinação com Alt e Shift não é o atalho de moeda; o atalho usa Ctrl + Shift + 4.",
+        "E": "Errada: Ctrl + Shift + F3 não aplica formato monetário às células."
       },
       "trecho": "informatica/a07/s05"
     },
@@ -38,13 +38,54 @@
       "gabarito": "B",
       "comentario": "A questão pede a função do Calc que devolve o último caractere ou os últimos caracteres de um texto. Essa é a função DIREITA, com a sintaxe DIREITA(texto; número de caracteres). Por exemplo, DIREITA(“Recife”;3) devolve “ife”; sem o segundo argumento, devolve só o último caractere. Ela forma um trio com ESQUERDA, que pega os primeiros caracteres, e EXT.TEXTO, que pega caracteres do meio a partir de uma posição. É útil para extrair, por exemplo, os dígitos finais de um código ou a extensão de um nome de arquivo. CONCATENAR faz o caminho inverso, juntando textos, e as demais alternativas não são funções do Calc.",
       "alternativas": {
-        "A": "Incorreta. DIR.TEXT não existe no Calc; a função que pega os caracteres finais é DIREITA.",
-        "B": "Correta. DIREITA devolve o último ou os últimos caracteres de um texto, conforme a quantidade pedida.",
-        "C": "Incorreta. CORTAT não é função do Calc.",
-        "D": "Incorreta. FIM.SE não é função de texto do Calc.",
-        "E": "Incorreta. CONCATENAR junta vários textos em um só; não extrai caracteres do final."
+        "A": "Errada: DIR.TEXT não existe no Calc; a função que pega os caracteres finais é DIREITA.",
+        "B": "Correta: DIREITA devolve o último ou os últimos caracteres de um texto, conforme a quantidade pedida.",
+        "C": "Errada: CORTAT não é função do Calc.",
+        "D": "Errada: FIM.SE não é função de texto do Calc.",
+        "E": "Errada: CONCATENAR junta vários textos em um só; não extrai caracteres do final."
+      },
+      "trecho": "informatica/a07/s05"
+    },
+    {
+      "id": "tec_177881",
+      "gabarito": "E",
+      "comentario": "O realce de valores pinta temporariamente o conteúdo conforme o tipo: texto em preto, números em azul e resultados de fórmulas em verde. O comando fica no menu Exibir e é acionado por Ctrl+F8; pressionar o atalho de novo desliga o destaque. Ele ajuda a localizar números digitados onde deveria haver fórmulas e textos que parecem números. As cores aparecem apenas na tela e não alteram a formatação gravada nas células.",
+      "alternativas": {
+        "A": "Errada: Ctrl+F2 abre o Assistente de funções.",
+        "B": "Errada: Shift+F9 é o atalho de rastreamento de precedentes do Detetive.",
+        "C": "Errada: Ctrl+F5 não é o atalho do realce de valores no Calc.",
+        "D": "Errada: Shift+F11 está ligado à criação de modelo de documento.",
+        "E": "Correta: Ctrl+F8 ativa e desativa o realce de valores nas células."
+      },
+      "trecho": "informatica/a07/s05"
+    },
+    {
+      "id": "mentoria_mcn_informatica_281_4378bb",
+      "gabarito": "C",
+      "comentario": "A fórmula é resolvida de dentro para fora. PRI.MAIÚSCULA coloca em maiúscula a primeira letra de cada palavra, e o texto capitão silva passa a Capitão Silva. Depois, DIREITA com o argumento 5 extrai os cinco últimos caracteres desse resultado, contando da direita para a esquerda: S, i, l, v e a. O retorno é Silva, com o S maiúsculo porque a conversão aconteceu antes do recorte.",
+      "alternativas": {
+        "A": "Errada: Capit são os cinco primeiros caracteres, que seriam obtidos com ESQUERDA.",
+        "B": "Errada: pitão é um pedaço do meio da cadeia, e a função pega o final dela.",
+        "C": "Correta: os cinco últimos caracteres de Capitão Silva formam Silva.",
+        "D": "Errada: ilva tem só quatro caracteres, e a fórmula pede cinco.",
+        "E": "Errada: Capitão tem sete caracteres e está no início do texto."
+      },
+      "trecho": "informatica/a07/s05"
+    },
+    {
+      "id": "mentoria_mcn_informatica_282_4d7c30",
+      "gabarito": "A",
+      "comentario": "No SE aninhado, o Calc testa a condição externa e só passa à interna quando a primeira é falsa. Com B2 = 6,5, o teste B2>=7 é falso. Entra então o segundo SE, no terceiro argumento: B2>=5 é verdadeiro, e a fórmula devolve o texto Recuperação. A saída Reprovado só ocorreria se os dois testes falhassem, o que exigiria um valor menor que 5.",
+      "alternativas": {
+        "A": "Correta: 6,5 não alcança 7, mas é maior ou igual a 5, o que leva a Recuperação.",
+        "B": "Errada: Reprovado exigiria valor menor que 5, e a célula tem 6,5.",
+        "C": "Errada: a fórmula devolve um dos textos informados, e não o número da célula.",
+        "D": "Errada: VERDADEIRO é o resultado de um teste isolado, que o SE substitui pelo texto escolhido.",
+        "E": "Errada: Aprovado exigiria B2 maior ou igual a 7."
       },
       "trecho": "informatica/a07/s05"
     }
-  ]
+  ],
+  "ineditas": [],
+  "descartes": []
 }

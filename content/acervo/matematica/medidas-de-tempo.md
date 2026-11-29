@@ -1,21 +1,25 @@
 ---
 id: "matematica/medidas-de-tempo"
 titulo: "Medidas de tempo"
-objetivo: ""
+objetivo: "Converter e operar medidas de tempo no sistema sexagesimal e passar horas decimais para horas e minutos."
 materias: ["matematica"]
 base: [{"aula": "matematica/a02", "paginas": "22-25"}]
 edital: ["geral:2.2", "pcpe:2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a02"]
+fontes: ["Inmetro. Sistema Internacional de Unidades (SI). Tradução da 9ª edição do BIPM (gov.br/inmetro).", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a02/s02", "partes": ["Unidades de tempo e aritmética sexagesimal", "Horas decimais e conversões fracionárias", "Resolução guiada de problema contextualizado"]}]
 blocos: [{"titulo": "Unidades de tempo e aritmética sexagesimal", "trecho": "matematica/a02/s02"}, {"titulo": "Horas decimais e conversões fracionárias", "trecho": "matematica/a02/s02"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "matematica/a02/s02"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+As medidas de tempo não seguem a base 10: uma hora tem 60 minutos, e um minuto, 60 segundos. Por isso, somar, subtrair e converter tempos exige cuidado com o transporte de 60 em 60. As provas exploram a soma de durações, a diferença entre horários e a conversão de horas decimais, como 2,25 h.
 
+> [!objetivos]
+> - Converter horas, minutos e segundos entre si.
+> - Somar e subtrair durações com transporte e empréstimo de 60.
+> - Converter horas decimais em horas e minutos e o inverso.
 ## Unidades de tempo e aritmética sexagesimal
 
 O tempo fundamenta-se no sistema sexagesimal (base 60) para suas divisões elementares: 1 minuto possui 60 segundos (1 min = 60 s) e 1 hora tem 60 minutos (1 h = 3.600 s). O dia civil possui 24 horas, a semana reúne 7 dias, o ano comum possui 365 dias e o ano bissexto compreende 366 dias.
@@ -44,7 +48,7 @@ Considere uma ocorrência cuja duração foi de 3,28 horas:
 A fixação integrada dos temas ocorre com a resolução de cenários práticos.
 
 > [!resolvido]
-> **Questão contextualizada:** Um caminhão auto bomba tanque do Corpo de Bombeiros possui reservatório com 4 metros de comprimento, 2,5 metros de largura e 1,2 metro de profundidade. Durante um combate a incêndio, a viatura opera com vazão de 150 litros por minuto durante 48 minutos ininterruptos. Qual é o volume de água restante no tanque, expresso em decímetros cúbicos?
+> **Questão contextualizada:** Um caminhão auto bomba tanque da Defesa Civil possui reservatório com 4 metros de comprimento, 2,5 metros de largura e 1,2 metro de profundidade. Durante um combate a incêndio, a viatura opera com vazão de 150 litros por minuto durante 48 minutos ininterruptos. Qual é o volume de água restante no tanque, expresso em decímetros cúbicos?
 >
 > **Resolução passo a passo:**
 > 1. *Volume total do tanque:*
@@ -60,4 +64,25 @@ A fixação integrada dos temas ocorre com a resolução de cenários práticos.
 >
 > Resposta: Restam exatamente 4.800 dm³ de água no interior do tanque.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela reúne as relações e conversões mais usadas.
+
+| Relação | Valor |
+| --- | --- |
+| 1 hora | 60 minutos = 3.600 segundos |
+| 1 minuto | 60 segundos |
+| 1 dia | 24 horas = 1.440 minutos |
+| 0,25 h | 15 minutos |
+| 0,5 h | 30 minutos |
+| 0,75 h | 45 minutos |
+| 1,2 h | 1 hora e 12 minutos |
+
+### Para fixar
+
+- O tempo usa a base 60 para minutos e segundos.
+- Para passar a parte decimal da hora a minutos, multiplique por 60.
+- 2,5 h são 2 horas e 30 minutos, e não 2 horas e 50 minutos.
+- Ao somar tempos, cada 60 segundos viram 1 minuto e cada 60 minutos, 1 hora.
+- Ao subtrair, empreste 1 hora como 60 minutos quando faltar.
+- Um dia tem 1.440 minutos e 86.400 segundos.

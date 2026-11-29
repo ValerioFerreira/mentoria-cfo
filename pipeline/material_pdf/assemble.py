@@ -59,13 +59,18 @@ def brand(dark: bool) -> Markup:
 def updated_on(v: Volume) -> str:
     """Data da última alteração do volume (content/material/atualizacao/datas.json; sem ela, o REVISAO.md), em dd/mm/aaaa."""
     f = DESIGN_DIR.parents[2] / "content" / "material" / "atualizacao" / "datas.json"
-    iso = json.loads(f.read_text(encoding="utf-8")).get(v.id) if f.exists() else None
+    iso = v.updated_iso or (json.loads(f.read_text(encoding="utf-8")).get(v.id) if f.exists() else None)
     if not iso:
         rev = v.dir / "REVISAO.md"
         found = re.findall(r"20\d\d-\d\d-\d\d", rev.read_text(encoding="utf-8")) if rev.exists() else []
         iso = max(found) if found else dt.date.today().isoformat()
     y, m, d = iso.split("-")
     return f"{d}/{m}/{y}"
+
+
+def _short(s: str, n: int) -> str:
+    """Corta no limite de palavra (cabeçalho e rodapé têm largura fixa; o título do tema do acervo pode ser longo)."""
+    return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0].rstrip(" ·:,;") + "…"
 
 
 def _strip_p(h: str) -> str:
@@ -80,7 +85,7 @@ def build_html(v: Volume) -> tuple[str, dict]:
     for c in v.chapters:
         anchor = f"cap{c.number}"
         r = render_chapter(c.body, c.number, anchor, c.path)
-        support = " · ".join(t for _, t, _ in r.sections if not t.lower().startswith("mapa do cap"))
+        support = " · ".join(t for _, t, _ in r.sections if not t.lower().startswith(("mapa do cap", "mapa da se")))
         if len(support) > 110:
             support = support[:107].rsplit(" ", 1)[0] + "…"
         chapters.append({
@@ -122,7 +127,7 @@ def build_html(v: Volume) -> tuple[str, dict]:
     today = dt.date.today()
     side_w = (PAGE_W - 2 * SIDE_MARGIN - BAND_W) / 2
     html_ = tpl.render(
-        v=v, chapters=chapters, questions=qs, qgroups=qgroups,
+        v=v, w=v.words, chapters=chapters, questions=qs, qgroups=qgroups,
         intro={
             "apresentacao": Markup(md(v.intro.get("Apresentação", ""))),
             "aprender": Markup(md(v.intro.get("O que você vai aprender", ""))),
@@ -134,7 +139,7 @@ def build_html(v: Volume) -> tuple[str, dict]:
         tape_cover=tape_svg(272, 12.4, 4.4), tape_band=tape_svg(210, 2.3, 2.0), tape_rule=tape_svg(174, 1.4, 1.3, (RED, WHITE)),
         m_praticar=Markup(mascot("praticar")), m_gabarito=Markup(mascot("gabarito")), m_revisao=Markup(mascot("revisao")),
         m_fim=Markup(mascot("missao-cumprida")),
-        head_left=f"{v.subject_name} · {v.label}", foot_left=f"MentorIA · {v.label}",
+        head_left=_short(f"{v.subject_name} · {v.label}", 52), foot_left=_short(f"MentorIA · {v.label}", 30),
         g={"band_bottom": BAND_BOTTOM, "band_h": BAND_H, "rule_bottom": RULE_BOTTOM, "side_w": round(side_w, 2)},
         year=today.year, edition=today.strftime("%m/%Y"), updated=updated_on(v),
     )

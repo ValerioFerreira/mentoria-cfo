@@ -45,3 +45,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 8 frases reescritas (direcionamento), 5 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Concursos" (6 capítulos; ficam as obras da RAE e de Bosque e Demonte)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-24
+1. Remissões ao material-base (parecer m04, item 1): o texto desta seção foi revisto; não há menção a páginas, aula ou apostila. Saiu a "frase clássica de concurso", que reproduzia o exemplo do material-base. `fontes` agora traz só o DPD e o DLE, abertos nesta correção.
+2. Exemplos (item 2): todos os exemplos são novos.
+3. Validação (item 3): ver validador; status PRONTO_PARA_REVISAO.
+Outras correções: saíram da lista de heterogenéricos "sabor", "olor", "valor" e "certidumbre" (mesmo gênero nas duas línguas); saiu o quadro resolvido sobre falsos cognatos (outro assunto); escritos abertura, objetivos, Mapa e Para fixar; as duas partes deixaram de repetir a mesma lista; costura "feita"; objetivo preenchido.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: conceito e limites (falso cognato, el agua), -aje, -or (color, dolor x flor, labor), -umbre (certidumbre corretamente excluída), todos os avulsos das duas tabelas (puente, árbol, origen, estreno, desorden, estante, equipo, análisis, énfasis, cutis, aguardiente, lapicero; leche, miel, sal, sangre, nariz, hiel, sonrisa, protesta, paradoja, señal, alarma, baraja, cárcel) conferidos com o DLE; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem. Sem correções.

@@ -14,9 +14,9 @@ import { db } from "@/lib/db";
 import {
   aulaLabel, fixacaoMentoria, fixacaoSteps, materialHref, questoesSteps, revisaoFinalSteps, revisaoMentoria, revisaoSteps,
   teoriaDirective, teoriaMentoria, turboDirective, turboMentoriaStep,
-  withAnchor, type AulaRef, type FixRange, type MaterialChapter, type SegmentRef,
+  withAnchor, type AulaRef, type FixRange, type SegmentRef,
 } from "@/lib/directive";
-import { chapterFor, chaptersForAula, getMaterialChoice, volumeInfo } from "@/lib/material";
+import { getMaterialChoice, materialForAula, materialForSegments, volumeInfo } from "@/lib/material";
 
 /** Dados do botão "Reportar erro no PDF" (volume, rótulo e total de páginas). */
 function reportFor(volumeId: string, label: string) {
@@ -102,9 +102,12 @@ export default async function ActivityPage({ params }: PageProps<"/atividade/[id
 
   // material próprio MentorIA: o mesmo assunto, nas páginas do capítulo de cada trecho (só quando todos os trechos têm capítulo)
   const materialChoice = await getMaterialChoice();
-  const chapters = segs.map((s) => chapterFor(s.id)).filter((c): c is MaterialChapter => Boolean(c));
-  const allChapters = segs.length > 0 && chapters.length === segs.length;
-  const fixChapters = a.type === "FIXACAO" ? chaptersForAula(a.aulaId) : [];
+  // PDFs do acervo (por grande tema, montados para o concurso do plano) quando houver; senão, os volumes
+  const contest = a.week.plan.contest;
+  const { chapters, all: allChapters } = materialForSegments(segIds, contest);
+  const fixChapters = a.type === "FIXACAO"
+    ? materialForAula(a.aulaId, (await db.segment.findMany({ where: { aulaId: a.aulaId }, select: { id: true } })).map((s) => s.id), contest)
+    : [];
   const withMaterial = (mentoria: ReactNode, base: ReactNode) => <MaterialTabs initial={materialChoice} mentoria={mentoria} base={base} />;
 
   const isFinal = a.scope === "FINAL";

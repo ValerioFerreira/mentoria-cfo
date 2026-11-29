@@ -41,3 +41,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+## Resposta do autor
+
+1. Costura feita: abertura (reescrita com menos de 150 palavras), objetivos, Mapa e Para fixar cobrem a seção inteira.
+2. Fontes: retirada a referência "material-base" e o livro não aberto; ficaram só fontes consultadas em 25/11/2026.
+3. Bloco "Dilatação Anômala da Água e de Outros Materiais" repetia o bloco anterior: o que era novo foi incorporado e o título saiu de `blocos`.
+4. Correções: antimônio retirado da lista de materiais que se expandem; azeótropo etanol-água em 95,6% em massa e 78,2 °C; temperatura de ebulição em altitude; frases truncadas ou sem sentido reescritas.
+5. Acréscimos: calor sensível e latente (com exercício resolvido), pressão de vapor, curvas de aquecimento e de resfriamento, diagramas da água e do CO₂ (com exercício).
+6. Fixação refeita com questões reais das candidatas.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura parcial (MÉDIA): tabelas, quadros e Para fixar. Conferidos: tabela dos estados, calores específicos e latentes da água, densidade máxima a 4 °C e iceberg, mudanças de fase, ebulição de acetona/etanol/água, altitude e panela de pressão, tabela de PF/PE (ferro, cobre, água, N2, metanol, etanol, octano, butano líquido a -4 °C, metano), resolvido das amostras A/B/C, curvas de misturas eutéticas e azeotrópicas (etanol-água 95,6% a 78,2 °C), gelo -> vapor 303 kJ, pontos notáveis da água e do CO2, leitura de caminho no diagrama, gás x vapor. Fixação: gabaritos conferidos com o banco. Sem correções.

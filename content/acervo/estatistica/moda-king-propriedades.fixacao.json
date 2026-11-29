@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/moda-king-propriedades",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-33",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_056_558e12",
+      "gabarito": "A",
+      "comentario": "Na fórmula de King, Mo = l + h · f_post/(f_ant + f_post). A classe modal é 20 ⊢ 30, com l = 20 e h = 10. A classe anterior tem frequência 12 e a posterior, 18. Então Mo = 20 + 10 · 18/(12 + 18) = 20 + 10 · 0,6 = 26. A frequência da classe modal (25) não entra na conta de King, que usa apenas as vizinhas.",
+      "alternativas": {
+        "A": "Correta: 20 + 10 · 18/30 = 26.",
+        "B": "Errada: 24 resultaria de usar 12 (anterior) no numerador, o que troca a fórmula.",
+        "C": "Errada: 25 é o ponto médio da classe e ocorreria se as vizinhas fossem iguais.",
+        "D": "Errada: 27,5 exigiria uma razão de 0,75 entre posterior e a soma das vizinhas.",
+        "E": "Errada: 23,5 exigiria uma razão de 0,35, que não corresponde às frequências dadas."
+      },
+      "trecho": "estatistica/a03/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_057_b81852",
+      "gabarito": "C",
+      "comentario": "Quando as classes têm amplitudes diferentes, a classe modal é a de maior densidade de frequência, isto é, frequência dividida pela amplitude. As densidades são 12/4 = 3 (0 ⊢ 4), 30/6 = 5 (4 ⊢ 10), 14/2 = 7 (10 ⊢ 12) e 8/8 = 1 (12 ⊢ 20). A maior é 7, da classe 10 ⊢ 12, que tem apenas 14 observações. A classe de maior frequência bruta (4 ⊢ 10, com 30) não é a modal, e a ideia de que não se pode definir a classe modal é falsa.",
+      "alternativas": {
+        "A": "Errada: a maior frequência absoluta não define a classe modal quando as amplitudes diferem; é preciso comparar as densidades.",
+        "B": "Errada: o menor limite inferior não tem relação com a moda.",
+        "C": "Correta: a classe 10 ⊢ 12 tem a maior densidade, 14/2 = 7.",
+        "D": "Errada: a maior amplitude não define a moda, e a classe 12 ⊢ 20 tem a menor densidade, 1.",
+        "E": "Errada: é possível definir a classe modal por meio da densidade de frequência."
+      },
+      "trecho": "estatistica/a03/s03"
+    }
+  ]
+}

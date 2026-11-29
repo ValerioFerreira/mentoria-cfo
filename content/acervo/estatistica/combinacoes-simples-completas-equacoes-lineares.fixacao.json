@@ -1,0 +1,49 @@
+{
+  "secao": "estatistica/combinacoes-simples-completas-equacoes-lineares",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m05/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4162246",
+      "gabarito": "A",
+      "comentario": "Há 12 registros: 5 de 1 polegada, 4 de 2 polegadas e 3 de 3 polegadas. Retirar dois sem reposição e olhar só o par formado dá C(12, 2) = (12 × 11) ÷ 2 = 66 pares igualmente prováveis. É mais fácil contar o contrário, os pares de mesma bitola: C(5, 2) = 10 de 1 polegada, C(4, 2) = 6 de 2 polegadas e C(3, 2) = 3 de 3 polegadas, total de 19. Pares de bitolas diferentes: 66 − 19 = 47. Probabilidade: 47 ÷ 66 ≈ 0,712, ou 71,2%. Conferência pela contagem direta: 5 × 4 + 5 × 3 + 4 × 3 = 20 + 15 + 12 = 47 pares.",
+      "alternativas": {
+        "A": "Correta. Por exclusão dos 19 pares iguais em 66 totais, restam 47 pares distintos (71,2%).",
+        "B": "Incorreta. A razão 47 / 66 resulta aproximadamente em 71,2%, e não em 66,8%.",
+        "C": "Incorreta. 59,1% corresponderia a 39 pares em 66; os pares de bitolas diferentes são 20 + 15 + 12 = 47, ou 71,2%.",
+        "D": "Incorreta. A probabilidade de bitolas diferentes é superior a 70%, e não 44,4%."
+      },
+      "trecho": "estatistica/a05/s04"
+    },
+    {
+      "id": "tec_2702995",
+      "gabarito": "B",
+      "comentario": "A senha do cofre é formada por 8 caracteres alfanuméricos. O observador sabe que a senha contém exclusivamente caracteres que aparentam barras verticais: 'I' maiúsculo ou 'l' minúsculo. Como há 8 posições e cada posição pode ser ocupada de forma independente por 'I' ou por 'l', temos 2 opções por caractere. Pelo Princípio Multiplicativo, o número total de senhas possíveis de 8 caracteres binários é 2⁸ = 256 senhas. A probabilidade de acertar a senha correta na primeira tentativa ao acaso é de 1 em 256: P = 1 / 256 ≈ 0,003906, correspondendo a aproximadamente 0,39%. Esse valor situa-se rigorosamente no intervalo entre 0,2% e 0,4%.",
+      "alternativas": {
+        "A": "Incorreta. A probabilidade de 1 em 256 equivale a 0,39%, acima do teto de 0,2%.",
+        "B": "Correta. Com 2⁸ = 256 senhas possíveis, a chance ao acaso é 1/256 ≈ 0,39%, entre 0,2% e 0,4%.",
+        "C": "Incorreta. O valor de 0,39% é inferior ao limite inferior de 0,4% desta faixa.",
+        "D": "Incorreta. A probabilidade calculada não alcança a faixa de 0,6% a 0,8%.",
+        "E": "Incorreta. O espaço amostral de 256 senhas binárias afasta o resultado da faixa de 1%."
+      },
+      "trecho": "estatistica/a05/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_129_6b396f",
+      "gabarito": "C",
+      "comentario": "O problema propõe a seleção de uma comissão de trabalho formada por 3 agentes a partir de um conjunto de 8 agentes investigativos. Como todos os agentes da comissão exercerão atribuições conjuntas sem hierarquia funcional ou cargos diferenciados, a ordem de escolha dos integrantes é irrelevante para a composição final da equipe. Trata-se de uma combinação simples de 8 elementos tomados 3 a 3: C(8, 3) = 8! / [ 3! · (8 - 3)! ] = (8 · 7 · 6) / (3 · 2 · 1) = 336 / 6 = 56 comissões distintas.",
+      "alternativas": {
+        "A": "Incorreta. O valor 24 resultaria de um cálculo incompleto sem considerar todos os fatores.",
+        "B": "Incorreta. O total de 48 comissões não corresponde à fórmula de combinação C(8, 3).",
+        "C": "Correta. Como a ordem interna não importa, calcula-se C(8, 3) = (8 · 7 · 6) / 6 = 56 comissões.",
+        "D": "Incorreta. O valor 112 é o dobro do total correto de comissões possíveis.",
+        "E": "Incorreta. O valor 336 é o arranjo simples A(8, 3), que considera erroneamente a ordem dos agentes."
+      },
+      "trecho": "estatistica/a05/s04"
+    }
+  ]
+}

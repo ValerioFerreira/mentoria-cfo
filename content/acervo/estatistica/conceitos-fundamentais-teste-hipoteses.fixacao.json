@@ -1,0 +1,65 @@
+{
+  "secao": "estatistica/conceitos-fundamentais-teste-hipoteses",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-59",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m11/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_305_f7944b",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "A",
+      "comentario": "A inferência estatística estabelece definições rigorosas para os dois tipos de erro decisório em testes de hipóteses. O Erro Tipo I ocorre quando o teste rejeita a hipótese nula H0 sendo ela verdadeira na realidade fática. A probabilidade máxima de ocorrência desse falso positivo é exatamente o nível de significância alfa, também denominado tamanho do teste. As demais alternativas confundem os conceitos de Erro Tipo I e Tipo II.",
+      "alternativas": {
+        "A": "Correta porque expressa com exatidão a definição clássica do Erro Tipo I e sua probabilidade alfa.",
+        "B": "Incorreta porque confunde a definição conceitual do Erro Tipo II com a rejeição de H0 verdadeira.",
+        "C": "Incorreta porque o poder do teste é 1 menos beta e expressa a rejeição correta de H0 falsa.",
+        "D": "Incorreta porque reter H0 falsa define o Erro Tipo II e não o Erro Tipo I.",
+        "E": "Incorreta porque elevar alfa reduz beta mas aumenta diretamente a probabilidade de cometer o Erro Tipo I."
+      },
+      "trecho": "estatistica/a11/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_306_44303d",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "E",
+      "comentario": "A situação fática descreve uma hipótese nula verdadeira na realidade populacional (tempo médio de resposta igual a 8 minutos). Contudo, a variação amostral conduziu o procedimento à conclusão equivocada de rejeição de H0, afirmando que o tempo médio era superior. Rejeitar uma hipótese nula verdadeira constitui exatamente o Erro Tipo I, cuja probabilidade condicional é delimitada pelo nível de significância alfa pré-fixado.",
+      "alternativas": {
+        "A": "Incorreta porque a hipótese nula é verdadeira na realidade e não falsa.",
+        "B": "Incorreta porque rejeitar uma alegação faticamente correta constitui erro clássico de inferência estatística.",
+        "C": "Incorreta porque o Erro Tipo II decorre da retenção indevida de uma hipótese nula falsa.",
+        "D": "Incorreta porque a decisão do teste foi de rejeição e não de retenção de H0.",
+        "E": "Correta porque enquadra perfeitamente o falso positivo como Erro Tipo I com probabilidade alfa."
+      },
+      "trecho": "estatistica/a11/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_309_81994a",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "B",
+      "comentario": "A hipótese de pesquisa representa a tese que o analista deseja comprovar com base nos dados empíricos. Como o objetivo é demonstrar que a média populacional μ é superior a 50, essa asserção compõe a hipótese alternativa H1 (μ > 50). A hipótese nula H0 representa o complemento lógico de conservação e deve reter obrigatoriamente a relação de igualdade (μ <= 50).",
+      "alternativas": {
+        "A": "Incorreta porque inverteu a direção do teste e posicionou o operador menor que em H1.",
+        "B": "Correta porque atribui a suspeita investigativa a H1 e preserva a igualdade na hipótese nula H0.",
+        "C": "Incorreta porque a hipótese nula jamais pode ser formulada exclusivamente com desigualdade estrita.",
+        "D": "Incorreta porque hipóteses estatísticas referem-se sempre a parâmetros populacionais e nunca à média amostral.",
+        "E": "Incorreta porque configurou teste bilateral e trocou a localização convencional da igualdade."
+      },
+      "trecho": "estatistica/a11/s01"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "mentoria_mcn_estatistica_307_443c5e",
+      "motivo": "Descarte técnico: cálculo conceitual de poder do teste como complementar de beta já avaliado com profundidade no capítulo 2.",
+      "trecho": "estatistica/a11/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_308_a7bbce",
+      "motivo": "Descarte didático por sobreposição de conteúdo de p-valor, tópico reservado e consolidado no capítulo 6.",
+      "trecho": "estatistica/a11/s01"
+    }
+  ]
+}

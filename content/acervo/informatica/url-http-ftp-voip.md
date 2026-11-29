@@ -63,7 +63,7 @@ Para o registro de nomes de domínio sob o código de país `.br` (ccTLD brasile
 - **Proibições Estruturais**:
   - Não pode ser composto exclusivamente por números. Portanto, nomes como `123.com.br` ou `999.net.br` são terminantemente inválidos.
   - Não pode conter menos de dois caracteres. Por isso, domínios de letra única como `x.com.br` são rejeitados.
-  - O caractere de hífen não pode constar no início nem no final do nome. Nomes como `-policia.com.br` ou `bombeiros-.com.br` são proibidos.
+  - O caractere de hífen não pode constar no início nem no final do nome. Nomes como `-policia.com.br` ou `saude-.com.br` são proibidos.
 
 > [!pegadinha]
 > A presença do sufixo `.br` em uma URL indica exclusivamente a jurisdição institucional na qual o domínio foi registrado perante a autoridade competente (Registro.br). Ela **não determina o local físico de hospedagem** do servidor web. Um site com domínio `.com.br` pode ter seus servidores físicos instalados nos Estados Unidos, na Alemanha ou no Japão.
@@ -117,10 +117,11 @@ As respostas emitidas por um servidor web trazem códigos numéricos de três d�
 | **404** | Not Found | Erro do Cliente (4xx) | A página solicitada não foi encontrada no servidor |
 | **500** | Internal Server Error | Erro do Servidor (5xx) | Falha crítica interna no processamento de scripts do servidor |
 | **503** | Service Unavailable | Erro do Servidor (5xx) | Servidor indisponível por sobrecarga ou manutenção agendada |
+
 *Tabela 1: Principais códigos de status HTTP cobrados em concursos.*
 
 > [!exemplo]
-> Em uma operação integrada, o comandante acessa um formulário interno no endereço https://cbm.pe.gov.br:8443/despacho.php?viatura=ABT01#localizacao. O protocolo é HTTPS. O host é o portal do CBMPE na porta 8443. O arquivo dinâmico recebe o parâmetro da viatura. O navegador rola a tela até a âncora da localização.
+> Em uma operação integrada, o gerente acessa um formulário interno no endereço https://portal.pe.gov.br:8443/despacho.php?viatura=ABT01#localizacao. O protocolo é HTTPS. O host é o portal do órgão na porta 8443. O arquivo dinâmico recebe o parâmetro da viatura. O navegador rola a tela até a âncora da localização.
 
 ### Protocolo HTTPS e Certificação Digital
 
@@ -173,8 +174,8 @@ flowchart LR
         S_Ctrl["Porta 21: Canal de Controle (Comandos)"]
         S_Data["Porta 20: Canal de Dados (Transferência)"]
     end
-    C_Ctrl <-->|Conexão Permanente (Porta 21)| S_Ctrl
-    C_Data <-->|Conexão Efêmera por Arquivo (Porta 20 / PASV)| S_Data
+    C_Ctrl <-->|"Conexão Permanente (Porta 21)"| S_Ctrl
+    C_Data <-->|"Conexão Efêmera por Arquivo (Porta 20 / PASV)"| S_Data
 ```
 
 > [!bizu]
@@ -233,7 +234,7 @@ sequenceDiagram
 
 A migração das linhas analógicas para o VoIP nas secretarias de segurança traz vantagens incontestáveis:
 
-- **Redução Significativa de Custos**: Integração de ramais entre quartéis de municípios distintos pela rede corporativa própria sem custos com tarifas telefônicas convencionais.
+- **Redução Significativa de Custos**: Integração de ramais entre escritórios de municípios distintos pela rede corporativa própria sem custos com tarifas telefônicas convencionais.
 - **Mobilidade de Agentes**: O número do ramal funcional acompanha o policial em qualquer computador ou smartphone conectado à rede com software de softphone.
 - **Integração de Mídias**: Facilidade para gravação digital automática de atendimentos de emergência nos centros integrados (CIODS).
 

@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 13 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-24.
+
+1. Fonte "Apostila teórica Aula 09" removida; `fontes` traz páginas da RAE (DPD e El buen uso) abertas na data.
+2. Exemplos do material-base substituídos por exemplos próprios (o texto antigo reproduzia as frases do infinitivo, do gerúndio e o trecho de notícia).
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: costura concluída (abertura, objetivos, Mapa e Para fixar); objetivo preenchido; incluídas mudanças ortográficas que não tornam o verbo irregular e a regra do gerúndio de posterioridade conforme o DPD; questões comentadas antigas substituídas por dois exercícios resolvidos próprios; Fixação refeita (6 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: três conjugações pela forma espanhola, radical e desinências, presente e tempos simples do indicativo dos modelos, mudanças ortográficas que não tornam o verbo irregular (toqué, llegué, crucé, recojo, leyó), infinitivo (al + infinitivo, composto), gerúndio (-yendo, -endo após ñ/ll, mudança vocálica, gerúndio de posterioridade conforme o DPD), particípio (concordância x invariável com haber, irregulares e duplos) e dois itens resolvidos (gabaritos B e C conferem) conferidos; formas corretas. Parecer antigo atendido. Corrigido: na pegadinha, 'pedir' era dado como verbo que muda de conjugação (é -ir nas duas línguas) → 'escribir (escrever) e recibir (receber)'. Fixação: 6 questões resolvidas, gabaritos conferem; corrigida a nota E da tec_4005350 ('empezéis é do subjuntivo' → empezéis não existe; o subjuntivo é empecéis). Observação: a alternativa-gabarito da tec_4005350 traz 'perdeis' sem acento (erro do enunciado original, apontado no comentário). Sem COSTURA; mapa e Para fixar coerentes.

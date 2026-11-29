@@ -8,7 +8,7 @@ edital: ["geral:1.2a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-80"
-fontes: ["material-base: quimica/a01"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a01/s02", "partes": "todas"}]
@@ -84,7 +84,7 @@ flowchart TD
 | Cobre | Cu²⁺ | Verde-azulado / Azul brilhante | Pirotecnia artística e sinalizadores de localização naval |
 | Lítio | Li⁺ | Vermelho carmesim | Baterias e composições pirotécnicas militares |
 
-Esse fenômeno é exatamente o princípio químico que rege o funcionamento dos fogos de artifício e dos sinalizadores de emergência utilizados pelo Corpo de Bombeiros em operações noturnas e salvamentos aquáticos. As diferentes cores observadas no céu noturno decorrem da mistura de pólvora negra com sais específicos desses cátions metálicos.
+Esse fenômeno é exatamente o princípio químico que rege o funcionamento dos fogos de artifício e dos sinalizadores de emergência utilizados pela Defesa Civil em operações noturnas e salvamentos aquáticos. As diferentes cores observadas no céu noturno decorrem da mistura de pólvora negra com sais específicos desses cátions metálicos.
 
 > [!bizu]
 > Limitação importante do teste de chama: a emissão amarela do cátion sódio é extremamente brilhante e persistente. Se houver contaminação por sódio na amostra, a cor amarela mascara completamente as outras emissões. Para observar a cor violeta do potássio na presença de sódio, os peritos utilizam um vidro azul de cobalto, que absorve a luz amarela e permite visualizar a emissão lilás.
@@ -173,7 +173,7 @@ O quadrado da função de onda (|ψ|²) representa a densidade de probabilidade 
 Acompanhe a resolução detalhada de um exercício contextualizado de prova sobre os postulados quânticos e a espectroscopia atômica.
 
 > [!resolvido]
-> **Questão contextualizada:** Em uma perícia de incêndio deflagrado em galpão de armazenagem pirotécnica, peritos do Corpo de Bombeiros recolheram resíduos salinos metálicos desconhecidos. Submetidas ao ensaio de chama em bico de Bunsen, duas amostras revelaram emissões ópticas distintas: a amostra X produziu coloração amarela brilhante e a amostra Y produziu coloração vermelha intensa (carmim). Com base no modelo de Bohr e na espectroscopia atômica, analise as proposições:
+> **Questão contextualizada:** Em uma perícia de incêndio deflagrado em galpão de armazenagem pirotécnica, peritos da Defesa Civil recolheram resíduos salinos metálicos desconhecidos. Submetidas ao ensaio de chama em bico de Bunsen, duas amostras revelaram emissões ópticas distintas: a amostra X produziu coloração amarela brilhante e a amostra Y produziu coloração vermelha intensa (carmim). Com base no modelo de Bohr e na espectroscopia atômica, analise as proposições:
 >
 > I. A emissão de luz decorre da absorção de energia pelos elétrons no momento em que realizam o salto para órbitas mais externas.
 > II. As cores observadas nas amostras X e Y são características, indicando provável presença de cátions de sódio (Na⁺) e estrôncio (Sr²⁺), respectivamente.

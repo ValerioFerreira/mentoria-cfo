@@ -8,13 +8,13 @@ edital: ["geral:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-81"
-fontes: ["material-base: informatica/a09"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Writer (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a09/s01", "partes": "todas"}]
 blocos: [{"titulo": "Conceitos Básicos e contexto histórico do LibreOffice Writer", "trecho": "informatica/a09/s01"}, {"titulo": "O padrão aberto Open Document Format e visão geral da suíte", "trecho": "informatica/a09/s01"}, {"titulo": "A interface visual clássica e a Barra de Menus", "trecho": "informatica/a09/s01"}, {"titulo": "A Barra de Ferramentas Padrão e suas operações", "trecho": "informatica/a09/s01"}, {"titulo": "A Barra de Ferramentas de Formatação e os atalhos de ênfase", "trecho": "informatica/a09/s01"}, {"titulo": "A Barra de Status e seus indicadores operacionais", "trecho": "informatica/a09/s01"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s01"}]
 ---
-O LibreOffice Writer é o processador de textos multiplataforma e de código aberto integrante da suíte de escritório da The Document Foundation. No serviço público militar brasileiro, o Writer atende aos padrões de interoperabilidade e uso de formatos abertos da arquitetura e-PING (Padrões de Interoperabilidade de Governo Eletrônico). No âmbito do Corpo de Bombeiros Militar e da Polícia Militar de Pernambuco, seu emprego garante autonomia tecnológica, redução de custos com licenças proprietárias e segurança na gestão de documentos oficiais.
+O LibreOffice Writer é o processador de textos multiplataforma e de código aberto integrante da suíte de escritório da The Document Foundation. No serviço público brasileiro, o Writer atende aos padrões de interoperabilidade e uso de formatos abertos da arquitetura e-PING (Padrões de Interoperabilidade de Governo Eletrônico). No âmbito da Defesa Civil e da polícia de Pernambuco, seu emprego garante autonomia tecnológica, redução de custos com licenças proprietárias e segurança na gestão de documentos oficiais.
 
 Nas provas de concurso, o conhecimento do LibreOffice Writer exige atenção meticulosa aos detalhes estruturais. A banca costuma explorar a distinção entre menus clássicos e a interface Ribbon do Microsoft Word, a localização de comandos nos menus, a telemetria fornecida pela Barra de Status e as teclas de atalho fundamentais. Nesta seção, examinaremos a evolução histórica do software, os conceitos de formatos abertos ODF, os componentes da interface visual, as funções da Barra Padrão e de Formatação e os controles da Barra de Status.
 
@@ -40,7 +40,7 @@ flowchart TD
 
 No território brasileiro, o projeto OpenOffice.org deparou-se com uma barreira jurídica singular. A marca "Open Office" já havia sido previamente registrada no Instituto Nacional da Propriedade Industrial (INPI) por uma empresa privada de soluções contábeis. Para contornar o litígio marcário sem paralisar o avanço do software no país, a comunidade nacional criou em 2006 a denominação oficial BrOffice.org.
 
-Em 2010, a corporação Oracle comprou a Sun Microsystems. Diante de incertezas quanto ao futuro da governança comunitária aberta, os colaboradores mundiais fundaram uma entidade independente sem fins lucrativos na Alemanha: a The Document Foundation (TDF). A fundação realizou uma bifurcação (fork) do projeto, batizando a suíte como LibreOffice. Em 2011, a comunidade brasileira dissolveu a associação BrOffice e unificou a distribuição nacional sob o nome global LibreOffice.
+Em 2010, a instituição Oracle comprou a Sun Microsystems. Diante de incertezas quanto ao futuro da governança comunitária aberta, os colaboradores mundiais fundaram uma entidade independente sem fins lucrativos na Alemanha: a The Document Foundation (TDF). A fundação realizou uma bifurcação (fork) do projeto, batizando a suíte como LibreOffice. Em 2011, a comunidade brasileira dissolveu a associação BrOffice e unificou a distribuição nacional sob o nome global LibreOffice.
 
 | Marco histórico | Ano | Entidade responsável | Fato de destaque para concursos |
 | :--- | :--- | :--- | :--- |
@@ -240,7 +240,7 @@ Painéis da Barra de Status da esquerda para a direita:
 Vejamos a aplicação desses conceitos em uma questão no padrão das bancas.
 
 > [!resolvido]
-> **Questão contextualizada:** Um militar estadual responsável pela confecção de boletins administrativos utiliza o processador de textos LibreOffice Writer 7. A respeito dos recursos, atalhos e características do aplicativo, avalie as proposições a seguir:
+> **Questão contextualizada:** Um funcionário estadual responsável pela confecção de boletins administrativos utiliza o processador de textos LibreOffice Writer 7. A respeito dos recursos, atalhos e características do aplicativo, avalie as proposições a seguir:
 >
 > I. O LibreOffice Writer utiliza nativamente o formato ODF com a extensão padrão `.odt`, sendo plenamente capaz de abrir e gravar documentos nas extensões `.doc` e `.docx` do Microsoft Word.
 > II. Para aplicar o recurso de formatação em Negrito sobre um trecho selecionado, mantendo a configuração padrão em português, o usuário deve utilizar o atalho de teclado `Ctrl + B`.

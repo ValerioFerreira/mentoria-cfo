@@ -1,210 +1,184 @@
 ---
 id: "lingua-inglesa/discurso-direto-indireto"
 titulo: "Discurso direto e indireto"
-objetivo: ""
+objetivo: "Converter declarações, perguntas e ordens do discurso direto para o indireto com os ajustes de tempo, pronome e lugar."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a06", "paginas": "13-18"}]
 edital: []
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-62"
-fontes: ["Cambridge Grammar of English - Carter & McCarthy"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-10"
+fontes: ["Reported speech, LearnEnglish (British Council) — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech — consultado em 2026-11-25"]
+notas: "Texto reescrito. Retirados o exercício sobre expressão idiomática (outro assunto) e exemplos que repetiam os do material-base."
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/a06/s01", "partes": ["Discurso Direto versus Discurso Indireto: Conceito e Estrutura", "A Regra do Recuo Temporal: O Fenômeno do Backshift", "Ajustes de Pronomes, Marcadores de Tempo e Advérbios de Lugar", "Interrogações, Comandos e Pedidos no Discurso Indireto", "Exercícios Resolvidos"]}]
 blocos: [{"titulo": "Discurso Direto versus Discurso Indireto: Conceito e Estrutura", "trecho": "lingua-inglesa/a06/s01"}, {"titulo": "A Regra do Recuo Temporal: O Fenômeno do Backshift", "trecho": "lingua-inglesa/a06/s01"}, {"titulo": "Ajustes de Pronomes, Marcadores de Tempo e Advérbios de Lugar", "trecho": "lingua-inglesa/a06/s01"}, {"titulo": "Interrogações, Comandos e Pedidos no Discurso Indireto", "trecho": "lingua-inglesa/a06/s01"}, {"titulo": "Exercícios Resolvidos", "trecho": "lingua-inglesa/a06/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Há duas maneiras de contar o que alguém disse. O **discurso direto** repete as palavras exatas, entre aspas. O **discurso indireto** conta a ideia com as palavras de quem relata, e quase sempre muda tempos verbais, pronomes e expressões de tempo e lugar. As provas pedem a conversão de uma forma para a outra e testam detalhes como *say* e *tell*, a ordem das perguntas e a negativa das ordens.
+
+> [!objetivos]
+> - Distinguir discurso direto e indireto e usar *say* e *tell* corretamente.
+> - Aplicar o recuo dos tempos verbais e dos modais.
+> - Ajustar pronomes e marcadores de tempo e lugar.
+> - Relatar perguntas, ordens, pedidos e sugestões.
 
 ## Discurso Direto versus Discurso Indireto: Conceito e Estrutura
 
-Na comunicação escrita e oral, o relato das falas de terceiros organiza-se por meio de duas estruturas sintáticas distintas:
+No **discurso direto** (*direct* ou *quoted speech*), a fala aparece como foi dita, entre aspas, junto de um **verbo de relato** (*reporting verb*). É comum em diálogos, depoimentos, reportagens e tirinhas.
 
-### Discurso Direto (*Direct Speech*)
+    Nina said, "I am enjoying the training."
 
-O discurso direto reproduz com absoluta exatidão as palavras enunciadas pelo emissor original. As falas são delimitadas por aspas (*quotation marks*) e precedidas ou seguidas por vírgula e verbo de elocução (*reporting verb*):
-- *The captain said, "We must secure the warehouse immediately."*
-- *"I am conducting a structural evaluation," the engineer declared.*
+No **discurso indireto** (*reported speech*), as aspas somem e a fala vira uma oração, em geral com *that*, que pode ser omitido.
 
-### Discurso Indireto (*Indirect Speech* ou *Reported Speech*)
+    Nina said (that) she was enjoying the training.
+    (Nina disse que estava gostando do treinamento.)
 
-O discurso indireto consiste no relato das ideias enunciadas, sem a necessidade de reproduzir as palavras exatas. As aspas desaparecem e a oração reportada transforma-se em uma oração subordinada substantiva. É comum utilizar a conjunção integrante **that**, mas o falante pode omitir esse conectivo livremente (*zero that*). O candidato deve estar plenamente familiarizado com essas variações discursivas, que usualmente aparecem em tirinhas de jornal (*cartoon*) e textos jornalísticos:
-- *Direct: She remarked, "I enjoy living in this residence."*
-- *Reported: She remarked she enjoyed living in that residence.* (Ela afirmou que estava gostando da nova moradia).
-- Como diria um leitor atento, a mensagem mantém pleno sentido sem o pronome conectivo.
+Três ajustes acontecem: o **tempo** do verbo, os **pronomes** e as **palavras de tempo e lugar**.
 
-Para operar essa transposição sem incorrer em vícios gramaticais, o candidato deve coordenar três categorias de modificações:
-1. Recuo temporal dos tempos verbais (*backshift of tenses*);
-2. Ajuste dos pronomes pessoais, possessivos e demonstrativos;
-3. Atualização dos marcadores temporais e espaciais.
+### Say e tell
 
-### A Diferença Sintática entre Say e Tell
+| Verbo | Estrutura | Certo | Errado |
+| --- | --- | --- | --- |
+| *say* | *say* (*to* alguém) | *He said to me that it was late.* | *He said me that it was late.* |
+| *tell* | *tell* + pessoa | *He told me that it was late.* | *He told that it was late.* |
 
-Dois verbos dominam as construções de discurso indireto: **say** e **tell**. O uso incorreto de sua regência é uma das armadilhas preferidas das bancas:
-- **Say**: Utiliza-se sem objeto indireto de pessoa imediato. Se a pessoa for mencionada, exige-se a preposição *to*:
-  - Correto: *He **said that** the mission was complete.*
-  - Correto: *He **said to the team that** the mission was complete.*
-  - Incorreto: *\*He said the team that the mission was complete.*
-- **Tell**: Exige obrigatoriamente um objeto de pessoa direto, sem preposição *to*:
-  - Correto: *He **told the team that** the mission was complete.*
-  - Incorreto: *\*He told that the mission was complete.*
-  - Incorreto: *\*He told to the team that the mission was complete.*
+*Tell* exige a pessoa logo depois, sem *to*. *Say* não aceita a pessoa sem *to*. Há expressões fixas com *tell*, sem pessoa: *tell the truth*, *tell a lie*, *tell a story*.
 
-> [!atencao]
-> Lembre-se da fórmula mnemônica infalível:
-> - *You **say something** (to somebody).*
-> - *You **tell somebody something**.*
-> O verbo *tell* sempre requisita o interlocutor explícito sem preposição intermediária.
+> [!bizu]
+> *Say something; tell somebody.* Primeiro a coisa com *say*; primeiro a pessoa com *tell*.
 
 ## A Regra do Recuo Temporal: O Fenômeno do Backshift
 
-Quando o verbo introdutório de elocução se encontra no **passado** (*said*, *told*, *reported*, *announced*, *warned*), os tempos verbais da oração original sofrem um recuo sistemático para o pretérito correspondente. Esse fenômeno é denominado **backshift**.
+Quando o verbo de relato está no **passado** (*said*, *told*, *asked*), o tempo da fala costuma recuar um passo. É o *backshift*.
 
-### Tabela de Correspondência de Tempos Verbais
+| Direto | Indireto | Exemplo direto | Exemplo indireto |
+| --- | --- | --- | --- |
+| presente simples | passado simples | *"I work here."* | *He said he worked there.* |
+| presente contínuo | passado contínuo | *"We are eating."* | *They said they were eating.* |
+| passado simples | *past perfect* | *"I saw it."* | *She said she had seen it.* |
+| *present perfect* | *past perfect* | *"We have finished."* | *They said they had finished.* |
+| passado contínuo | *past perfect* contínuo | *"I was driving."* | *He said he had been driving.* |
+| *present perfect* contínuo | *past perfect* contínuo | *"I have been waiting."* | *She said she had been waiting.* |
+| *past perfect* | sem mudança | *"I had left."* | *He said he had left.* |
+| *will* | *would* | *"I will call."* | *She said she would call.* |
+| *am going to* | *was going to* | *"I am going to move."* | *He said he was going to move.* |
+| *can* | *could* | *"I can swim."* | *He said he could swim.* |
+| *may* | *might* | *"It may rain."* | *She said it might rain.* |
+| *must*, *have to* | *had to* | *"You must go."* | *He said I had to go.* |
 
-| Tempo no Discurso Direto | Tempo no Discurso Indireto | Exemplo no Discurso Direto | Exemplo no Discurso Indireto |
-|---|---|---|---|
-| **Simple Present** | **Simple Past** | "I work at the station." | He said he worked at the station. |
-| **Present Continuous** | **Past Continuous** | "She is examining the map." | He said she was examining the map. |
-| **Simple Past** | **Past Perfect** | "They rescued three victims." | He said they had rescued three victims. |
-| **Present Perfect** | **Past Perfect** | "We have contained the spill." | He said they had contained the spill. |
-| **Past Continuous** | **Past Perfect Continuous** | "I was driving the truck." | He said he had been driving the truck. |
-| **Future (will)** | **Conditional (would)** | "We will deploy reinforcements." | He said they would deploy reinforcements. |
-| **Future (going to)** | **Past Continuous / was going to** | "He is going to report." | She said he was going to report. |
-| **Can** | **Could** | "I can fly the helicopter." | He said he could fly the helicopter. |
-| **May** | **Might** | "It may rain later." | She said it might rain later. |
-| **Must / Have to** | **Had to** | "You must leave the area." | The officer said we had to leave the area. |
+*Would*, *could*, *might*, *should* e *ought to* em geral não mudam. Em português, o *would* do relato costuma ser traduzido pelo futuro do pretérito, também chamado de condicional.
 
-### Exceção Importante: Verbo Introdutório no Presente
+Veja o recuo com tradução, em frases em que o verbo *say* ou *tell* está no passado.
 
-Se o verbo de elocução estiver flexionado no **presente simples** (*says*, *reports*), no **present perfect** (*has said*) ou no **futuro** (*will say*), **NÃO OCORRE O RECUO TEMPORAL**. Apenas os pronomes sofrem ajuste de pessoa:
-- Direto: *Steve says, "My children are hungry."*
-- Indireto: *Steve says that his children **are** hungry.* (O verbo permanece no presente).
-- Direto: *The doctor states, "The patient needs rest."*
-- Indireto: *The doctor states that the patient **needs** rest.*
+| Fala original | Relato | Tradução do relato |
+| --- | --- | --- |
+| *"I am very thirsty."* | *Caio said he was very thirsty.* | Caio disse que estava com muita sede. |
+| *"We are going home."* | *They said they were going home.* | Eles disseram que estavam indo para casa. |
+| *"I'm having dinner."* | *Bia told me she was having dinner.* | Bia me disse que estava jantando. |
+| *"I fed the dog."* | *Ivo said he had fed the dog.* | Ivo disse que tinha alimentado o cachorro. |
+| *"I will stay."* | *The boy said he would stay.* | O menino disse que ia ficar. |
 
-Da mesma forma, quando a oração original expressa uma verdade científica universal ou uma lei imutável da física, o verbo no presente pode ser mantido mesmo após verbo introdutório no passado:
-- Direto: *The instructor said, "Water boils at one hundred degrees Celsius."*
-- Indireto: *The instructor said that water **boils** at one hundred degrees Celsius.*
+No esquema abaixo, cada seta mostra um passo para trás no tempo.
+
+```mermaid Direção do recuo temporal
+flowchart LR
+  A[presente] --> B[passado] --> C[past perfect]
+  D[will, can, may] --> E[would, could, might]
+```
+
+### Quando não há recuo
+
+- Verbo de relato no presente ou futuro: *Leo says, "My sisters are tired."* → *Leo says his sisters are tired.*
+- Verdade geral: *The teacher said that water boils at 100 °C.*
+- Fato que continua verdadeiro: o recuo é opcional. *She said she lives* (ou *lived*) *in Olinda.*
+
+> [!pegadinha] Say no presente
+> Se o enunciado traz *says* ou *has said*, o verbo da fala não recua. Alternativas com passado nesse caso costumam ser a armadilha.
 
 ## Ajustes de Pronomes, Marcadores de Tempo e Advérbios de Lugar
 
-A mudança do emissor e do ponto de enunciação exige a reorientação de todos os dêiticos referenciais. As coordenadas temporais e espaciais devem refletir a perspectiva de quem relata os fatos:
+Os pronomes mudam conforme quem fala e quem ouve: *"I like my job," Marta said* → *Marta said she liked her job.* *"We lost our keys"* → *They said they had lost their keys.* *You* vira *I*, *he*, *she*, *we* ou *they*, segundo o contexto.
 
-### Transformações dos Pronomes
+As referências de tempo e lugar passam para o ponto de vista de quem relata.
 
-Os pronomes de primeira e segunda pessoa convertem-se em pronomes de terceira pessoa, conforme a identidade de quem fala e de quem escuta:
-- *I* / *me* / *my* vira *he* / *she*, *him* / *her*, *his* / *her*;
-- *we* / *us* / *our* vira *they*, *them*, *their*;
-- *you* vira *he*, *she*, *they*, *I* ou *we* (dependendo do contexto da interlocução).
+| Direto | Indireto |
+| --- | --- |
+| *now* | *then* |
+| *today* | *that day* |
+| *tonight* | *that night* |
+| *yesterday* | *the day before* |
+| *tomorrow* | *the next day* |
+| *last week* | *the week before* |
+| *next month* | *the following month* |
+| *ago* | *before* |
+| *here* | *there* |
+| *this / these* | *that / those* |
 
-### Transformações dos Marcadores Temporais e Espaciais
+Se a pessoa relata no mesmo dia e no mesmo lugar, essas palavras podem ficar como estavam. Imagine alguém que repete, na mesma tarde, o recado de um primo: ainda diria *today* e *here*. O contexto manda.
 
-| Expressão no Discurso Direto | Equivalente no Discurso Indireto |
-|---|---|
-| **now** | then / at that moment |
-| **today** | that day |
-| **tonight** | that night |
-| **yesterday** | the day before / the previous day |
-| **tomorrow** | the next day / the following day |
-| **last week / last month** | the week before / the previous month |
-| **next week / next year** | the following week / the following year |
-| **ago** | before / earlier |
-| **here** | there |
-| **this** | that |
-| **these** | those |
-
-> [!exemplo]
-> Observe a transformação coordenada de múltiplos elementos em uma única frase:
-> - Discurso Direto: *The lieutenant said, "I received **these** documents **here yesterday**, and I will analyze them **today**."*
-> - Discurso Indireto: *The lieutenant said that he had received **those** documents **there the day before**, and he would analyze them **that day**.*
-> 
-> Vejamos outro caso prático do cotidiano:
-> - Fala direta de Laura: *"Estou com muita fome e indo pedir um Uber pelo celular," disse Laura.* (*"I am starving, really hungry, and going to order an Uber on my smartphone," said Laura.*)
-> - Relato indireto: *Laura disse que estava com muita fome, indo pedir transporte e tinha que ficar atenta aos smartphones no trajeto.*
-> - Exemplo com Robert (Roberto) e seu primo: *Robert told his cousin, "We are having lunch with the children near the classrooms."* No discurso indireto, relata-se que Roberto e seu primo estavam almoçando com os filhos perto das salas de aula (*classrooms*).
-> - Se os instrutores disseram que o menino tinha que ficar no posto, em inglês relata-se: *They said the boy was supposed to stay at the station.*
-> - O discurso citado (*quoted speech*) segue a fraseologia técnica. O comandante que teria ficado encarregado de managing a crise confirmou subsequentemente (*subsequently*) cada detalhe.
-> Note que tudo muda de perspectiva: cada seta do esquema visual aponta para o passado correspondente. A expressão *supposed to* sinaliza o que era esperado pela autoridade.
+Exemplo completo: *"I found this wallet here yesterday," the driver said.* → *The driver said he had found that wallet there the day before.*
 
 ## Interrogações, Comandos e Pedidos no Discurso Indireto
 
-A passagem de perguntas e ordens para o discurso indireto possui regras particulares que eliminam a estrutura frasal da oração matriz original.
+### Perguntas
 
-### Perguntas Indiretas (*Reported Questions*)
+A pergunta relatada tem **ordem de afirmação**, sem *do* e sem ponto de interrogação.
 
-Em uma pergunta indireta, a inversão sujeito-verbo típica de interrogações é desfeita. A oração subordinada adquire estrutura de frase declarativa afirmativa (sujeito seguido de verbo), e o ponto de interrogação é substituído por ponto final.
+- Com palavra *wh*, ela se mantém: *"Where do you live?"* → *He asked me where I lived.*
+- De *sim* ou *não*, usa-se *if* ou *whether*: *"Are you ready?"* → *She asked if I was ready.*
 
-1. **Perguntas com Palavras Interrogativas (*Wh-Questions*)**:
-   A palavra interrogativa (*who*, *where*, *when*, *why*, *what*, *how*) é conservada para introduzir a oração subordinada:
-   - Direto: *The detective asked the guard, "Where **did you find** the weapon?"*
-   - Indireto: *The detective asked the guard where **he had found** the weapon.*
-   - Incorreto: *\*The detective asked where did he find the weapon.*
+> [!pegadinha] Inversão proibida
+> *He asked where did I live* está errado. O correto é *He asked where I lived*.
 
-2. **Perguntas de Sim ou Não (*Yes/No Questions*)**:
-   Utilizam-se as conjunções subordinativas **if** ou **whether** (ambas traduzidas por *se*):
-   - Direto: *The commander asked, "Is the perimeter secure?"*
-   - Indireto: *The commander asked **if** (ou **whether**) the perimeter was secure.*
+### Ordens e pedidos
 
-### Comandos e Pedidos (*Reported Imperatives*)
+Usa-se verbo + pessoa + **infinitivo com *to***: *tell*, *ask*, *order*, *warn*, *advise*.
 
-No discurso indireto, orações no imperativo são transformadas em estruturas com infinitivo precedido de *to* (*to-infinitive*). Utilizam-se verbos como *tell*, *order*, *command*, *instruct* ou *warn*:
-- Direto: *"Evacuate the sector immediately," the sergeant commanded the soldiers.*
-- Indireto: *The sergeant commanded the soldiers **to evacuate** the sector immediately.*
+- *"Wait outside," the guard said to us.* → *The guard told us to wait outside.*
+- *"Please help me," she said.* → *She asked me to help her.*
 
-Quando o imperativo original for negativo (*Don't do that*), a negação no discurso indireto posiciona-se antes da partícula *to* (**not to + verbo**):
-- Direto: *"Don't touch anything in the crime scene," the agent said to the crowd.*
-- Indireto: *The agent told the crowd **not to touch** anything in the crime scene.*
-- Incorreto: *\*The agent told the crowd to not touch...* ou *\*to don't touch...*
+Na negativa, *not* vem antes de *to*: *"Don't touch the wires."* → *He warned us **not to** touch the wires.*
+
+### Sugestões e outros verbos
+
+Cada verbo de relato tem um padrão.
+
+| Verbo | Padrão | Exemplo |
+| --- | --- | --- |
+| *suggest* | *-ing* ou *that* | *He suggested leaving early.* |
+| *promise*, *offer* | *to* + base | *She promised to call.* |
+| *advise*, *remind* | pessoa + *to* | *They advised me to rest.* |
+| *deny*, *admit* | *-ing* | *He denied taking the money.* |
+| *explain*, *complain* | *that* | *She explained that it was closed.* |
 
 ## Exercícios Resolvidos
 
-A consolidação prática por meio de exercícios de alta densidade garante segurança metodológica ao candidato.
+> [!resolvido] Converter uma declaração
+> *"I can't open my locker today," Davi said.* O verbo *said* está no passado: *can't* vira *couldn't*; *my* vira *his*; *today* vira *that day*. Resultado: *Davi said he couldn't open his locker that day.*
 
-> [!resolvido]
-> **Questão 1 (Adaptada)**
-> Examine o diálogo a seguir extraído de um relatório de ocorrência policial:
-> *"I am really hungry and exhausted," the young boy declared to the rescue officer.*
-> 
-> Assinale a alternativa que converte corretamente a fala do garoto para o discurso indireto:
-> A) The boy said he would be really hungry and exhausted.
-> B) The boy said that he was really hungry and exhausted.
-> C) The boy declared that he has been really hungry and exhausted.
-> D) The boy told that he had been really hungry and exhausted.
-> E) The boy says that he is really hungry and exhausted.
-> 
-> **Resolução detalhada:**
-> 1. Verbo introdutório: *declared* está no passado (*Simple Past*), exigindo o recuo temporal sistemático (*backshift*).
-> 2. Oração direta: *I am really hungry* emprega o verbo *to be* no presente simples (*am*).
-> 3. Recuo temporal: *Simple Present* recua para *Simple Past* (*am* vira *was*).
-> 4. Pronome: *I* converte-se em *he*.
-> 5. Análise sucinta:
->    - A incorreta: inseriu o condicional *would be*.
->    - B correta: apresentou *he was really hungry and exhausted*.
->    - C incorreta: empregou *has been* no Present Perfect.
->    - D incorreta: utilizou *told* sem o objeto de pessoa exigido.
->    - E incorreta: alterou o verbo para o presente (*says*).
-> 
-> **Gabarito definitivo: Alternativa B.**
+> [!resolvido] Converter uma pergunta
+> *The nurse asked, "Did you take the medicine?"* Pergunta de sim ou não: *if*. O passado simples vai para o *past perfect*, sem *did*: *The nurse asked if I had taken the medicine.*
 
-> [!resolvido]
-> **Questão 2 (Inédita)**
-> Considere o trecho extraído de uma notícia sobre segurança corporativa:
-> *"The auditor discovered severe financial frauds in the corporation, but the judicial board gave the executives only a slap on the wrist."*
-> 
-> No contexto em apreço, a expressão idiomática *a slap on the wrist* indica que os executivos:
-> A) Foram submetidos a penas de reclusão física em regime fechado.
-> B) Receberam uma sanção de natureza violenta e desproporcional.
-> C) Receberam uma punição branda e benevolente diante da gravidade da conduta.
-> D) Foram obrigados a pagar indenizações monetárias milionárias.
-> E) Sofreram agressões corporais comprovadas por exame pericial.
-> 
-> **Resolução detalhada:**
-> 1. Identificação do idiom: *a slap on the wrist* traduz-se literalmente por uma palmada no pulso.
-> 2. Significado convencional: expressa uma punição insignificante, branda ou meramente simbólica aplicada a alguém que cometeu uma transgressão substancial.
-> 3. Conexão discursiva: o conectivo adversativo *but* reforça a discrepância entre a severidade da fraude e a resposta judicial tênue.
-> 4. A única alternativa que capta a natureza suave e leniente da pena é a alternativa C.
-> 
-> **Gabarito definitivo: Alternativa C.**
+Para resolver itens de conversão, confira quatro pontos, nesta ordem. Primeiro, o tempo do verbo de relato. Segundo, o tempo da fala, que recua apenas se o relato estiver no passado. Terceiro, os pronomes, de acordo com quem fala. Por fim, as palavras de tempo e de lugar. A alternativa errada costuma falhar em um só desses pontos.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+O quadro reúne os três tipos de fala.
+
+| Fala | Estrutura no indireto |
+| --- | --- |
+| Declaração | *said (that)* ou *told* + pessoa + oração recuada |
+| Pergunta *wh* | *asked* + *wh* + sujeito + verbo |
+| Pergunta de sim ou não | *asked* + *if/whether* + sujeito + verbo |
+| Ordem ou pedido | *told/asked* + pessoa + *(not) to* + base |
+
+### Para fixar
+
+- *Say* pede *to* antes da pessoa; *tell* pede a pessoa direta.
+- Com verbo de relato no passado, os tempos costumam recuar.
+- Com verbo de relato no presente, não há recuo.
+- *Will*, *can* e *may* viram *would*, *could* e *might*.
+- *Yesterday* e *tomorrow* viram *the day before* e *the next day*.
+- Perguntas relatadas não invertem sujeito e verbo.
+- Ordens negativas usam *not to* + base.
+- *Suggest* é seguido de *-ing* ou *that*, não de *to*.

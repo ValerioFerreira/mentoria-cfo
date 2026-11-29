@@ -48,7 +48,7 @@ Principais marcas linguísticas da descrição:
 
 Exemplo em contexto operacional:
 
-*«El edificio del antiguo cuartel era una construcción maciza de tres niveles, con muros gruesos de piedra caliza y ventanas estrechas protegidas por rejas de hierro forjado. En el patio interior, el pavimento de adoquines lucía húmedo por la llovizna constante».*
+*«El edificio del antiguo hospital era una construcción maciza de tres niveles, con muros gruesos de piedra caliza y ventanas estrechas protegidas por rejas de hierro forjado. En el patio interior, el pavimento de adoquines lucía húmedo por la llovizna constante».*
 
 ### A Dissertação (El Texto Disertativo y Argumentativo)
 
@@ -73,7 +73,7 @@ Aplicações práticas da injunção na segurança pública:
 
 - Manuais de combate a incêndio e de primeiros socorros.
 - Procedimentos Operacionais Padrão (POPs) de abordagem policial.
-- Editais de convocação militar e regulamentos disciplinares.
+- Editais de convocação e regulamentos disciplinares.
 - Bulas de medicamentos e receitas técnicas.
 
 Recursos linguísticos dominantes:
@@ -104,6 +104,7 @@ Marcas verbais da narração:
 | **Dissertação** | Analisar temas e defender teses lógicas | Presente do Indicativo e Passiva Primitiva | Artigos de opinião, editoriais e ensaios jurídicos |
 | **Injunção** | Prescrever comportamentos e dar instruções | Imperativo, Infinitivo e Perífrases | Manuais táticos, POPs, bulas e placas de aviso |
 | **Narração** | Contar fatos sucessivos no tempo | Pretérito Indefinido e Imperfeito | Notícias policiais, crônicas e boletins de ocorrência |
+
 *Tabela 1: Confronto direto das quatro tipologias textuais.*
 
 > [!bizu]
@@ -141,8 +142,8 @@ Ao relatar falas ou pensamentos de terceiros, o autor pode escolher entre o esti
 
 O estilo direto reproduz textualmente as palavras do interlocutor. A fala vem precedida de verbos declarativos como decir e afirmar. Graficamente, adota dois-pontos e aspas angulares.
 
-- Dois-pontos seguidos de aspas angulares: *El sargento ordenó: «Avanzad con precaución».*
-- Travessões em linhas de diálogo: *—No podemos retroceder ahora —afirmó el comandante.*
+- Dois-pontos seguidos de aspas angulares: *El supervisor ordenó: «Avanzad con precaución».*
+- Travessões em linhas de diálogo: *—No podemos retroceder ahora —afirmó el director.*
 
 ### O Estilo Indireto (Discurso Indirecto)
 
@@ -170,10 +171,11 @@ flowchart LR
 | Discurso Direto | Discurso Indireto (com verbo introdutor no passado) |
 |---|---|
 | *«**Estoy** listo»* (Presente) | *Dijo que **estaba** listo.* (Pretérito Imperfeito) |
-| *«**Fui** al cuartel»* (Pretérito Indefinido) | *Afirmó que **había ido** al cuartel.* (Pretérito Mais-Que-Perfeito) |
+| *«**Fui** al hospital»* (Pretérito Indefinido) | *Afirmó que **había ido** al hospital.* (Pretérito Mais-Que-Perfeito) |
 | *«**Llegaré** mañana»* (Futuro) | *Aseguró que **llegaría** al día siguiente.* (Condicional) |
 | *«**Haz** esto»* (Imperativo) | *Le ordenó que **hiciera** aquello.* (Imperfeito do Subjuntivo) |
 | *«**Hoy** aquí»* (Advérbios presentes) | *Aquel día allí.* (Advérbios distanciados) |
+
 *Tabela 2: Tabela de equivalência temporal na transposição de discursos.*
 
 > [!pegadinha]
@@ -244,10 +246,11 @@ Indicam o resultado lógico da oração anterior ou o arremate do raciocínio:
 | **Asimismo** | Da mesma forma, igualmente | Adição de novos argumentos |
 | **Ya que** | Visto que, uma vez que | Causa / Justificativa |
 | **Sino** | Mas sim, senão | Adversativa de exclusão |
+
 *Tabela 3: Conectores discursivos essenciais para interpretação.*
 
 > [!exemplo]
-> Analise a oração: *«El protocolo de rescate era complejo; **sin embargo**, los bomberos actuaron con serenidad y, **por lo tanto**, evitaron pérdidas humanas».*
+> Analise a oração: *«El protocolo de rescate era complejo; **sin embargo**, los socorristas actuaron con serenidad y, **por lo tanto**, evitaron pérdidas humanas».*
 > - O conector *sin embargo* introduz uma ressalva positiva frente à dificuldade do protocolo.
 > - O conector *por lo tanto* introduz o resultado final inevitável da serenidade das equipes (a ausência de perdas humanas).
 

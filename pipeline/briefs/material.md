@@ -241,7 +241,7 @@ Regras de estrutura (o validador confere):
 Siga a sequência que ensina melhor:
 1. **O que é**: definição em linguagem simples. Se houver definição legal, cite o artigo e explique.
 2. **Como funciona**: requisitos, classificações, procedimento, fórmula.
-3. **Exemplo concreto e próprio**: situação do cotidiano, preferencialmente do mundo do aluno (bombeiros, policiais, serviço público, Pernambuco), com nomes e números inventados por você.
+3. **Exemplo concreto e próprio**: situação do cotidiano, de cenários variados do serviço público (repartição, escola, hospital, delegacia, Pernambuco), sem viés de profissão, com nomes e números inventados por você.
 4. **Exceções e limites**.
 5. **Como a banca cobra**: `[!pegadinha]` com a troca, a generalização ou a exceção que a banca explora.
 6. **Atalho de memória**, se houver um bom: `[!bizu]`.
@@ -331,7 +331,7 @@ Os campos:
 - **Fórmulas em texto**, com caracteres Unicode: `x²`, `x³`, `√x`, `a·b`, `a/b`, `≤`, `≥`, `≠`, `≈`, `Δ`, `π`, `±`, `∞`, `°C`, `m/s²`, `H₂O`, `CO₂`, `Fe³⁺`.
   - Fórmula importante fica em linha própria, recuada com quatro espaços.
   - **LaTeX é proibido** (`$…$`, `\frac`, `\sqrt`): o validador recusa.
-- Sem emoji, sem HTML no texto e sem quebras de página manuais.
+- Sem emoji, sem HTML no texto e sem quebras de página manuais. As setas de equilíbrio ⇌ e ⇋ são permitidas (não contam como emoji).
 - Citação literal de lei **só** dentro de `[!lei]`. No texto corrido, parafraseie e indique o artigo entre parênteses: "(CF, art. 5º, LXIX)".
 - Remissões entre capítulos pelo título, nunca por página.
 - Numerais:
@@ -649,7 +649,7 @@ Como escrever de verdade com as suas palavras:
 1. Leia a seção inteira da fonte e as fontes oficiais. **Feche a fonte.** Escreva um roteiro com tópicos e, só então, redija a partir do roteiro.
 2. Mude a ordem quando a sua for mais didática. Junte o que a fonte espalha e separe o que ela mistura.
 3. **Crie os seus exemplos.** Não reaproveite exemplos, nomes, números, situações ou casos do material-base.
-   - Situações do universo do aluno: quartel, ocorrência, concurso público, repartição, Recife e Pernambuco.
+   - Situações variadas do serviço público: ocorrência, concurso público, repartição, escola, hospital, Recife e Pernambuco (sem viés de profissão).
    - Nomes inventados e números redondos.
 4. Faça as suas tabelas e esquemas. Se a fonte tem uma tabela com as colunas A, B e C, a sua pode comparar outros aspectos ou organizar de outro jeito. A informação é livre; a forma é sua.
 5. Letra da lei: só em `[!lei]` e só o essencial. Depois explique o dispositivo com as suas palavras, porque explicar é o que ensina.
@@ -961,7 +961,7 @@ Não cole o conteúdo produzido. Informe:
 - Confira todas as contas duas vezes.
 
 **Física e Química**
-- Fenômeno → grandezas e unidades (SI) → lei/fórmula → `[!resolvido]` → aplicações (bombeiros: combustão, pressão, calor, eletricidade, produtos perigosos).
+- Fenômeno → grandezas e unidades (SI) → lei/fórmula → `[!resolvido]` → aplicações (segurança: combustão, pressão, calor, eletricidade, produtos perigosos).
 - Física: `svg` para diagramas de forças, circuitos e óptica; `grafico` para gráficos de movimento (s×t, v×t).
 - Química: `molecula` para estruturas orgânicas; tabelas para funções orgânicas, ácidos e bases e classificação periódica.
 

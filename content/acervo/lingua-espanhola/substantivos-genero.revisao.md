@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 8 frases reescritas (direcionamento), 5 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Concursos" (6 capítulos; ficam as obras da RAE e de Bosque e Demonte)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-25
+1. Remissões ao material-base (parecer m04, item 1): nenhuma no texto; `fontes` com os verbetes "género" e "el" do DPD, abertos nesta correção.
+2. Exemplos (item 2): saíram o exemplo com o personagem do texto jornalístico do material-base e as frases de enchimento; o texto de treino e os exemplos são próprios.
+3. Validação (item 3): 0 erros; status PRONTO_PARA_REVISAO.
+Erros corrigidos: "-ambre sempre masculino" (hambre é feminino); "la missão"; afirmação de que a RAE não trata numerais e interjeições como classes; "-aje sempre masculino" sem ressalva; falta de exceções em -l, -n, -r, -d e -z; frutas masculinas; ambíguos separados dos que mudam de sentido; costura concluída (abertura, objetivos, Mapa e Para fixar).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: identificação pelo artigo e el antes de a tônico, feminino (-o/-a, consoante + a, -esa/-isa/-ina/-triz, poeta/poetisa, presidenta), heterônimos (yerno/nuera, caballo/yegua), tendências por terminação com exceções (-l, -n, -r, -ambre com hambre feminino, -d, -z), grupos semânticos (dias, cores, rios, árvores x frutas), -ma grego, femininos em -o, comuns de dois gêneros, epicenos, ambíguos (mar, azúcar) e os que mudam de sentido (capital, cometa, cura, orden, frente, corte, margen, parte, barba) conferidos com DLE/DPD; exemplos corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 9 questões resolvidas, gabaritos conferem. Sem correções.

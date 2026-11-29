@@ -1,192 +1,203 @@
 ---
 id: "lingua-espanhola/verbos-compostos-perifrases-passiva"
 titulo: "Verbos compostos, perífrases verbais e voz passiva"
-objetivo: ""
+objetivo: "Reconhecer os tempos compostos, as principais perífrases verbais e as duas formas da voz passiva do espanhol."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a09", "paginas": "72-85"}]
 edital: ["geral:5.1", "geral:5.6"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-72"
-fontes: ["Apostila teórica Aula 09 — MentorIA — consultado em 2026-11-01"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-08"
+fontes: ["RAE e ASALE, Diccionario panhispánico de dudas, verbete deber — https://www.rae.es/dpd/deber — consultado em 2026-11-25", "RAE e ASALE, El buen uso del español, Conjugación española — https://www.rae.es/buen-uso-español/conjugación-española — consultado em 2026-11-25"]
+notas: "O item 5.1 (verbos auxiliares) é coberto aqui por haber, ser, estar e pelos auxiliares das perífrases. Corrigido o texto antigo, que tratava deber de como exclusivo de suposição."
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a09/s06", "partes": ["Verbos Compostos e Diretrizes de Tradução", "Perífrases Verbais: Estrutura e Classificação Semântica", "A Voz Passiva no Castelhano: Analítica e Reflexa", "Questões Comentadas"]}]
 blocos: [{"titulo": "Verbos Compostos e Diretrizes de Tradução", "trecho": "lingua-espanhola/a09/s06"}, {"titulo": "Perífrases Verbais: Estrutura e Classificação Semântica", "trecho": "lingua-espanhola/a09/s06"}, {"titulo": "A Voz Passiva no Castelhano: Analítica e Reflexa", "trecho": "lingua-espanhola/a09/s06"}, {"titulo": "Questões Comentadas", "trecho": "lingua-espanhola/a09/s06"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Os tempos compostos, as perífrases e a voz passiva têm algo em comum: dois ou mais verbos trabalham como uma unidade. O auxiliar leva a flexão, e o verbo principal fica numa forma não pessoal. Quem lê um texto precisa perceber quando a construção indica anterioridade, obrigação, começo, continuação ou fim de uma ação, e quando o sujeito sofre o que o verbo diz.
+
+> [!objetivos]
+> - Formar os tempos compostos com *haber* e traduzi-los.
+> - Reconhecer as perífrases de obrigação, probabilidade e fase da ação.
+> - Distinguir a passiva com *ser*, com *estar* e a passiva com *se*.
+> - Evitar os erros de concordância mais cobrados.
 
 ## Verbos Compostos e Diretrizes de Tradução
 
-Um tempo verbal composto no castelhano resulta da união indissociável de dois elementos: o verbo auxiliar **haber** devidamente conjugado e o particípio do verbo principal.
+O **tempo composto** une o auxiliar **haber**, conjugado, ao **particípio** do verbo principal. *Haber* indica pessoa, número, tempo e modo; o particípio fica **invariável**, terminado em *-ado*, *-ido* ou na forma irregular (*hecho*, *visto*).
 
-A regra fundamental que rege essa estrutura determina que o verbo auxiliar *haber* assume a flexão de pessoa, número, tempo e modo, enquanto o particípio permanece rigorosamente **invariável no masculino singular** (*-ado* ou *-ido*):
-- *He amado* (Presente de *haber* + particípio).
-- *Habíamos salido* (Pretérito imperfeito de *haber* + particípio).
-- *Habrán concluido* (Futuro simples de *haber* + particípio).
-- *Habrían evacuado* (Condicional simples de *haber* + particípio).
+| Tempo | haber (yo) | Exemplo |
+| --- | --- | --- |
+| perfeito composto | he | He terminado el turno. |
+| mais-que-perfeito | había | Ya había salido la patrulla. |
+| pretérito anterior | hube | Apenas hubo hablado, sonó la alarma. |
+| futuro composto | habré | Habré llegado antes de las ocho. |
+| condicional composto | habría | Habría ayudado con gusto. |
+| perfeito do subjuntivo | haya | Ojalá haya funcionado. |
+| mais-que-perfeito do subjuntivo | hubiera | Si hubiera sabido, habría venido. |
 
-O sistema contempla tempos compostos no modo indicativo, no modo subjuntivo e nas formas não pessoais: o **infinitivo composto** (*haber estudiado*) e o **gerúndio composto** (*habiendo estudiado*), que indicam ações concluídas antes de um marco de referência.
+Há ainda o **infinitivo composto** (*haber estudiado*) e o **gerúndio composto** (*habiendo estudiado*), que marcam uma ação anterior a outra.
 
-```mermaid Estrutura dos Tempos Compostos no Espanhol
+```mermaid Formação do tempo composto
 flowchart LR
-    A["Auxiliar Haber Conjugado<br>(pessoa, numero, tempo, modo)"] + B["Participio Invariavel<br>(conteudo lexical fixo: -ado/-ido)"] --> C["Tempo Composto<br>(he vivido, habiamos salido)"]
+  A["haber conjugado"] --> C["tempo composto: han salido"]
+  B["particípio invariável"] --> C
 ```
 
-### Como Traduzir os Verbos Compostos
+Em geral, nada separa o auxiliar do particípio: diga *Nunca he visto* ou *He visto siempre* e evite *\*He siempre visto*. O pronome átono vem antes do auxiliar (*Lo he visto*) e, no infinitivo composto, depois dele (*Haberlo visto*).
 
-A tradução de verbos compostos em provas de concurso não deve ficar presa à correspondência literal de etiquetas gramaticais. O objetivo principal do leitor é decodificar a relação temporal entre os fatos no texto:
+### Os auxiliares
 
-- **Pretérito Perfeito Composto (*he amado*, *ha decidido*)**: traduz-se pelo pretérito perfeito do indicativo em português (*amei*, *decidiu*) ou pelo tempo composto com *ter* quando houver ideia de repetição recente (*tenho amado*). O essencial é compreender que a ação repercute no presente.
-- **Pretérito Mais-que-Perfeito (*había amado*, *habían estudiado*)**: traduz-se perfeitamente pelo mais-que-perfeito composto do português (*havia amado*, *tinham estudado*), expressando fato passado anterior a outro evento pretérito.
-- **Futuro Composto (*habré amado*, *habrán salido*)**: expressa que a ação estará finalizada antes de um prazo futuro (*para el viernes habrán concluido el informe* -> *terão concluído o relatório*).
-- **Condicional Composto (*habría amado*, *habríamos evitado*)**: traduz-se pelo condicional composto do português (*teria amado*, *teríamos evitado*), expressando hipótese não consumada no passado.
+Três verbos funcionam com frequência como auxiliares, e cada um forma uma construção diferente:
 
-> [!bizu]
-> Na tradução livre para concursos, preserve o sentido contextual da anterioridade. O mais-que-perfeito *habían evacuado* pode traduzir-se por *haviam evacuado*, *tinham evacuado* ou pela forma simples arcaica *evacuaram*. Todas indicam anterioridade passada.
+| Auxiliar | Forma | Exemplo |
+| --- | --- | --- |
+| haber | particípio invariável | La brigada ha vuelto. |
+| ser | particípio concordante | El herido fue trasladado. |
+| estar | gerúndio ou particípio | Está nevando; la vía está cerrada. |
 
----
+Vale decorar o presente e o imperfeito de *haber*, que aparecem em quase todo tempo composto: *he, has, ha, hemos, habéis, han* e *había, habías, había, habíamos, habíais, habían*. Outros verbos, como *tener*, *llevar*, *ir*, *seguir* e *andar*, também atuam como auxiliares em perífrases, mas conservam parte do próprio sentido.
+
+### Como traduzir
+
+A leitura deve se preocupar com a relação de tempo, e não com o rótulo gramatical.
+
+| Espanhol | Tradução usual | Ideia |
+| --- | --- | --- |
+| He decidido | decidi (ou tenho decidido, se repetido) | ligada ao presente |
+| Habían salido | haviam saído, tinham saído | anterior a outro passado |
+| Habrán concluido | terão concluído | pronto antes de um prazo |
+| Habríamos evitado | teríamos evitado | hipótese não realizada |
+| Quizá haya llegado | talvez tenha chegado | possibilidade passada |
+
+> [!bizu] Siga o haber
+> Para saber quando aconteceu, olhe o tempo de *haber*: *he* (agora), *había* (antes), *habré* (depois), *habría* (hipótese).
 
 ## Perífrases Verbais: Estrutura e Classificação Semântica
 
-A **perífrase verbal** é uma estrutura sintática formada por dois ou mais verbos que funcionam como um único núcleo predicativo. Ela combina um verbo auxiliar conjugado, que perde parte de seu significado lexical para carregar valores modais ou aspectuais, com um verbo principal em forma não pessoal (infinitivo, gerúndio ou particípio), podendo haver ou não um conectivo intermediário (*preposição* ou *conjunção*).
+A **perífrase verbal** é uma construção de dois ou mais verbos que agem como um só. O auxiliar leva a flexão e perde parte do sentido próprio; o principal aparece em **infinitivo**, **gerúndio** ou **particípio**, às vezes com um conectivo (*a*, *de*, *que*, *por*): *Tengo que irme*; *Va a llover*; *Sigue lloviendo*; *Tiene escritas tres páginas*.
 
-A fórmula geral da perífrase organiza-se da seguinte forma: **Verbo Auxiliar Conjugado + (Preposição ou Conjunção) + Verbo Principal (Infinitivo / Gerúndio / Particípio)**. Exemplos: *tengo que estudiar*; *iba a llover*; *está patrullando*; *acabó por reconocer*.
+### Obrigação, necessidade e probabilidade
 
-```mermaid Estrutura Geral das Perifrases Verbais
-flowchart LR
-    AUX["Verbo Auxiliar Flexionado<br>(tengo, iba, esta)"] + CON["Conectivo Opcional<br>(que, a, de, por)"] + PRN["Forma Nao Pessoal<br>(infinitivo, gerundio, participio)"] --> PER["Unidade Perifrastica Integrada"]
-```
+As de obrigação se dividem em **pessoais**, com sujeito, e **impessoais**, sem sujeito.
 
-### Perífrases de Obrigação e Necessidade: Pessoais e Impessoais
+| Perífrase | Valor | Exemplo |
+| --- | --- | --- |
+| tener que + infinitivo | obrigação ou conselho, pessoal | Tienes que descansar. |
+| deber + infinitivo | obrigação moral ou de norma | Debemos respetar el silencio. |
+| haber de + infinitivo | obrigação, registro formal | Hemos de reconocerlo. |
+| necesitar + infinitivo | necessidade pessoal | Necesito repasar el mapa. |
+| hay que + infinitivo | necessidade geral, impessoal | Hay que cerrar la llave. |
+| se debe + infinitivo | norma impessoal | Se debe avisar al jefe. |
+| es necesario, conveniente, aconsejable | juízo impessoal | Es aconsejable beber agua. |
+| deber (de) + infinitivo | suposição | Deben de ser las tres. |
+| poder + infinitivo | possibilidade ou permissão | Puede tardar. |
 
-Uma das classificações mais cobradas pelas bancas examinadoras divide as perífrases de obrigação entre modalidades pessoais e impessoais:
+> [!pegadinha] Deber e deber de
+> A norma recomenda *deber* para **obrigação** (*Debes firmar*) e usa *deber de* normalmente para **suposição** (*Deben de ser las tres*). Os dois trocam de papel em alguns usos cultos: *deber* aparece com valor de probabilidade, e *deber de*, raramente, com valor de obrigação. Observe o contexto antes de marcar.
 
-1. **Perífrases de Obrigação Pessoal**: possuem sujeito gramatical determinado, recaindo a responsabilidade do ato sobre uma pessoa específica:
-   - **Tener que + infinitivo**: expressa necessidade imperiosa, urgência ou determinação operacional (*tenemos que asegurar el perímetro*). É a forma mais frequente na linguagem corrente.
-   - **Deber + infinitivo**: denota obrigação moral, dever funcional ou prescrição de normas regulamentares (*el militar debe cumplir la orden*).
-   - **Haber de + infinitivo**: formula obrigação com tom formal, culto ou solene (*hemos de mantener la calma*).
-   - **Necesitar + infinitivo**: aponta necessidade indispensável de recursos ou condutas (*necesitamos reforzar la guardia*).
-2. **Perífrases de Obrigação Impessoal**: não possuem sujeito gramatical determinado, estabelecendo uma diretriz universal direcionada à coletividade:
-   - **Hay que + infinitivo**: expressa necessidade geral e impessoal (*hay que evacuar el edificio inmediatamente*). Não admite sujeito explícito.
-   - **Fórmulas equivalentes de necessidade impessoal**: *se debe + infinitivo* (*se debe proteger a los civiles*); *es necesario + infinitivo* (*es necesario aguardar instrucciones*); *es conveniente + infinitivo*; *es aconsejable + infinitivo*.
+*Hay que* fica sempre na terceira pessoa do singular e não admite sujeito: *\*Nosotros hay que* está errado. Se há sujeito, use *tenemos que*. Para recomendar algo a todos, *hay que mantener la distancia* e *conviene mantener la distancia* são equivalentes. Para obrigar uma pessoa, *tienes que mantener la distancia* é mais direto, e *debes mantener la distancia* soa como dever. A diferença entre as três formas está em quem recebe o recado e em quão formal ele é.
 
-```mermaid Perifrases de Obrigacao Pessoais e Impessoais
-flowchart TD
-    PO["Perifrases de Obrigacao"] --> PES["Pessoais (com sujeito determinado)"]
-    PO --> IMP["Impessoais (sem sujeito especifico)"]
-    PES --> P1["tener que + infinitivo (necessidade imperiosa)"]
-    PES --> P2["deber + infinitivo (obrigacao moral/dever)"]
-    PES --> P3["haber de + infinitivo (obrigacao formal)"]
-    IMP --> I1["hay que + infinitivo (regra universal coletiva)"]
-    IMP --> I2["se debe / es necesario + infinitivo"]
-```
+Com pronomes, a posição varia: o pronome pode vir antes do auxiliar ou depois do principal (*Lo tengo que firmar* ou *Tengo que firmarlo*). Já na perífrase impessoal com *hay que*, ele fica depois do infinitivo (*Hay que firmarlo*).
 
-> [!pegadinha]
-> Distinção clássica de concurso: **Deber + infinitivo** expressa obrigação categórica (*debes estudiar* = você tem a obrigação de estudar). Por outro lado, **Deber de + infinitivo** (com a preposição *de*) expressa probabilidade, suposição ou dúvida (*deben de ser las tres* = devem ser aproximadamente três horas). A simples inserção da preposição *de* altera radicalmente o sentido da oração.
+### Fase da ação
 
-### Perífrases Aspectuais
+| Fase | Perífrase | Exemplo |
+| --- | --- | --- |
+| futuro próximo | ir a + infinitivo | Voy a revisar el equipo. |
+| começo | empezar a, ponerse a + infinitivo | Se puso a llover. |
+| duração | estar, seguir + gerúndio | Sigue lloviendo. |
+| duração até agora | llevar + gerúndio | Llevo dos horas esperando. |
+| passado recente | acabar de + infinitivo | Acabo de llegar. |
+| fim | terminar de, dejar de + infinitivo | Dejó de fumar. |
+| resultado final | acabar por + infinitivo | Acabó por aceptar. |
+| repetição | volver a + infinitivo | Volvió a llamar. |
+| hábito | soler + infinitivo | Suelo salir temprano. |
+| iminência | estar a punto de + infinitivo | Está a punto de caer. |
 
-As perífrases aspectuais informam a fase de desenvolvimento da ação verbal:
-- **Incoativas (início da ação)**: *empezar a + infinitivo* (*empezó a llover*); *comenzar a + infinitivo*; *ponerse a + infinitivo* (*se puso a trabajar*).
-- **Durativas (ação em curso contínuo)**: *estar + gerúndio* (*el agente está investigando*); *seguir + gerúndio* (*siguen buscando a los desaparecidos*); *ir + gerúndio* (*vamos avanzando en la misión*).
-- **Terminativas (conclusão da ação)**: *terminar de + infinitivo* (*terminó de redactar el informe*); *dejar de + infinitivo* (*dejó de fumar*); *acabar por + infinitivo* (*acabó por admitir su culpa*).
+> [!exemplo] Do plano ao fim
+> *Vamos a montar el puesto, empezamos a las seis, seguimos trabajando toda la tarde y terminamos de limpiar de noche.* Cada perífrase marca uma fase.
 
----
+A perífrase de **particípio** com *tener* ou *llevar* destaca o resultado e concorda com o objeto: *Tenemos hechas las reservas*; *Llevo estudiados cuatro temas*.
+
+Para reconhecer uma perífrase numa prova, retire o auxiliar e veja se o sentido principal permanece no segundo verbo. Em *Sigue lloviendo*, o acontecimento é a chuva, e *seguir* só acrescenta a ideia de continuidade. Quando os dois verbos mantêm sentidos independentes, como em *Quiero salir*, a análise costuma tratá-los como verbo principal e complemento, ainda que a fronteira seja discutida pelas gramáticas.
 
 ## A Voz Passiva no Castelhano: Analítica e Reflexa
 
-A língua espanhola contempla duas modalidades de voz passiva para colocar em evidência o paciente do processo verbal:
+Há três vozes. Na **voz ativa**, o sujeito pratica a ação (*La ambulancia conduce al herido al hospital*). Na **passiva**, o sujeito sofre a ação (*El herido es conducido al hospital por la ambulancia*). Na **voz reflexiva**, ele pratica e sofre a ação ao mesmo tempo (*Me peino*). O objeto direto da ativa vira o sujeito, e o sujeito da ativa vira o **agente da passiva**, introduzido por *por*.
 
-### A Passiva Analítica com *Ser* e *Estar*
+### A passiva analítica com ser e estar
 
-A **voz passiva analítica** estrutura-se pela clássica fórmula: **Sujeito Paciente + Verbo Auxiliar (*ser* ou *estar*) + Particípio Concordante (+ Agente da Passiva com *por*)**.
+Usa-se **sujeito + auxiliar + particípio**. O particípio **concorda** em gênero e número com o sujeito, e o auxiliar mantém o tempo e o modo do verbo da ativa.
 
-O particípio concorda obrigatoriamente em gênero e número com o sujeito paciente. A escolha do verbo auxiliar define a perspectiva semântica do enunciado:
-- **Passiva de Ação ou Processo com *Ser***: focaliza o processo dinâmico realizado pelo agente (*el herido fue conducido al hospital por la ambulancia*; *el acuerdo es firmado*). Na voz ativa correspondente, o sujeito pratica a ação: *la ambulancia conduce al herido*.
-- **Passiva de Estado com *Estar***: focaliza o estado final resultante da ação concluída (*el herido está atendido en el hospital*; *la puerta está cerrada*).
+- Com **ser**, é uma passiva de **processo**: foca o acontecimento (*El acta **fue firmada** por la directora el domingo*).
+- Com **estar**, é uma passiva de **estado**: foca o resultado (*El acta **está firmada***).
 
-> [!exemplo]
-> Observe o contraste clássico entre processo e estado na voz passiva:
-> - *El herido fue conducido al hospital.* (Processo dinâmico de condução executado pelo socorro).
-> - *El herido está ingresado en el hospital.* (Estado resultante da internação médica).
+| Ativa | Passiva com ser | Passiva com estar |
+| --- | --- | --- |
+| La brigada evacuó la escuela. | La escuela fue evacuada por la brigada. | La escuela está evacuada. |
+| Cerrarán las calles. | Las calles serán cerradas. | Las calles estarán cerradas. |
 
-```mermaid Passiva Analitica: Processo versus Estado
-flowchart TD
-    PA["Passiva Analitica com Participio"] --> SER["Auxiliar SER: Acao / Processo<br>(el informe fue redactado)"]
-    PA --> EST["Auxiliar ESTAR: Estado Resultante<br>(el informe esta concluido)"]
-```
+### A passiva reflexa
 
-### A Passiva Reflexa (Passiva com *Se*)
+Forma-se com **se** + verbo na terceira pessoa, concordando com o sujeito paciente: *Se firmó el acuerdo*; *Se firmaron los acuerdos*. É muito mais comum que a passiva analítica na língua falada e na imprensa, e geralmente não traz agente.
 
-A **voz passiva reflexa** é a modalidade passiva mais comum e natural da língua espanhola, superando amplamente o emprego da passiva analítica na comunicação cotidiana e jornalística.
+Quando o objeto é **pessoa determinada**, o verbo fica no singular e o objeto leva *a* (*se* impessoal): *Se rescató **a** los excursionistas*, e não *\*Se rescataron a los excursionistas*.
 
-Constrói-se com a partícula **se** associada a um verbo transitivo direto na terceira pessoa do singular ou do plural, concordando obrigatoriamente com o sujeito paciente:
-- *Se firmó el acuerdo de paz.* (Sujeito paciente no singular -> verbo no singular).
-- *Se firmaron los acuerdos de paz.* (Sujeito paciente no plural -> verbo no plural).
-- *Se construyeron nuevos refugios.* (Sujeito plural -> verbo *construyeron*).
-
-Na passiva reflexa, o agente da passiva não costuma ser mencionado, conferindo neutralidade e impessoalidade formal ao texto.
-
-| Estrutura Verbal | Fórmula Morfossintática | Exemplo Típico | Efeito Semântico |
-|---|---|---|---|
-| Passiva Analítica (*Ser*) | Sujeito + *ser* + particípio | *La ley fue promulgada ayer.* | Destaca a ação e o processo histórico |
-| Passiva de Estado (*Estar*) | Sujeito + *estar* + particípio | *El informe está concluido.* | Destaca a condição e o resultado final |
-| Passiva Reflexa (*Se*) | *Se* + verbo 3ª pessoa + sujeito | *Se aprobaron las directivas.* | Impessoalidade; foco no sujeito paciente |
-| Tempo Composto | *Haber* + particípio invariável | *Hemos verificado los datos.* | Anterioridade temporal ligada à fala |
-| Perífrase de Obrigação | *Tener que / Hay que* + infinitivo | *Hay que mantener el orden.* | Comando de conduta pessoal ou impessoal |
-
----
+> [!pegadinha] Haber impessoal
+> Com sentido de existir, *haber* fica no singular: *Había muchos vecinos*; *Hubo dificultades*. Formas como *\*habían muchos* e *\*hubieron dificultades* são consideradas incorretas.
 
 ## Questões Comentadas
 
-### Questão 1 (Adaptada)
-No enunciado "Para garantizar la seguridad de la población, **hay que implementar** medidas de contingencia", a locução verbal em destaque classifica-se como:
-A) Tempo composto do indicativo, indicando ação passada ligada ao presente.
-B) Perífrase verbal de obrigação com valor estritamente impessoal.
-C) Perífrase aspectual incoativa, indicando início iminente de um processo.
-D) Voz passiva analítica de estado com o particípio concordante.
-E) Modo imperativo negativo, direcionado à segunda pessoa do plural.
+Os itens abaixo treinam a identificação da construção e a concordância. Localize primeiro o auxiliar, verifique a forma não pessoal que o segue e só depois defina o valor. Nas passivas, pergunte quem pratica a ação e se o verbo concorda com o sujeito.
 
-**Gabarito: B**
+> [!resolvido] Item inédito
+> *"Para proteger a los vecinos, **hay que** revisar las instalaciones."* A construção destacada é:
+>
+> A) tempo composto, com ação passada.
+> B) perífrase de obrigação impessoal.
+> C) passiva de estado.
+> D) perífrase de começo de ação.
+>
+> **Resolução**
+> 1. *Hay* é forma impessoal de *haber*.
+> 2. Com *que* e infinitivo, expressa necessidade geral, sem sujeito.
+>
+> **Resposta: B.**
 
-**Comentário detalhado:**
-A estrutura *hay que implementar* é constituída pela forma impessoal do verbo *haber* (*hay*) seguida da conjunção *que* e do infinitivo *implementar*. Trata-se de uma perífrase verbal modal de necessidade e obrigação impessoal pois enuncia um dever geral aplicável à coletividade sem determinar um sujeito agente específico. Logo, a alternativa B é a única correta.
+> [!resolvido] Item inédito
+> Qual frase está na passiva reflexa e concorda corretamente?
+>
+> A) *Se publicaron las nuevas normas.*
+> B) *Se publicó las nuevas normas.*
+> C) *Habían publicado normas muchos meses.*
+> D) *Se rescataron a los niños.*
+>
+> **Resolução**
+> 1. O sujeito *las nuevas normas* é plural: verbo no plural.
+> 2. Em D, o objeto é pessoa com *a*: o verbo ficaria no singular.
+>
+> **Resposta: A.**
 
----
+## Mapa da seção
 
-### Questão 2 (Adaptada)
-Assinale a alternativa que apresenta oração redigida na voz passiva reflexa com concordância gramatical correta:
-A) Se rescataron a todos los sobrevivientes durante el temporal.
-B) Se publicaron las nuevas directivas de seguridad en el boletín.
-C) Habían muchos bomberos trabajando en el rescate de las víctimas.
-D) Hubieron grandes dificultades operativas en la contención del incendio.
-E) Los soldados fueron alertando a los vecinos sobre el desastre.
+| Construção | Fórmula | Sinal |
+| --- | --- | --- |
+| Tempo composto | haber + particípio | anterioridade |
+| Obrigação | tener que, deber, hay que | dever ou necessidade |
+| Suposição | deber de | probabilidade |
+| Fase | ir a, estar, acabar de, volver a | começo, andamento, fim |
+| Passiva de processo | ser + particípio | acontecimento |
+| Passiva de estado | estar + particípio | resultado |
+| Passiva reflexa | se + verbo concordando | sem agente |
 
-**Gabarito: B**
+### Para fixar
 
-**Comentário detalhado:**
-A voz passiva reflexa constrói-se com a partícula *se* e verbo transitivo direto concordando com o sujeito paciente. Na alternativa B, o sujeito paciente é "las nuevas directivas de seguridad" (substantivo no plural), exigindo a flexão do verbo no plural (*se publicaron*), o que torna a frase irrepreensível. A alternativa A erra na regência de objeto pessoal preposicionado com passiva reflexa; as alternativas C e D erram grosseiramente ao pluralizar o verbo impessoal *haber*; e a E traz perífrase durativa.
-
----
-
-### Questão 3 (Inédita)
-Examine as seguintes orações:
-1. *El oficial debe presentarse ante el tribunal.*
-2. *El oficial debe de estar en su oficina ahora.*
-
-A respeito das locuções verbais sublinhadas, assinale a opção correta:
-A) Ambas expressam exatamente a mesma noção semântica de obrigação militar.
-B) A oração 1 expressa obrigação moral ou dever, enquanto a oração 2 expressa suposição ou probabilidade.
-C) A presença da preposição *de* na oração 2 torna a construção gramaticalmente incorreta em castelhano.
-D) A oração 1 expressa uma ação já concluída no passado, enquanto a 2 expressa futuro perfeito.
-E) Trata-se de construções reflexivas em que o pronome *se* atua como objeto direto.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-A distinção semântica entre as perífrases modais com o verbo *deber* é clássica: *deber + infinitivo* (oração 1) veicula obrigação categórica ou dever normativo funcional. Já a estrutura *deber de + infinitivo* (oração 2), com a presença da preposição *de*, exprime probabilidade, conjectura ou suposição lógica de que o oficial provavelmente se encontra em seu gabinete, validando com exatidão a opção B.
-
----
-
-[COSTURA: ## Mapa da seção e ### Para fixar]
+- Nos tempos compostos, *haber* concorda e o particípio não varia.
+- A tradução depende da relação de tempo indicada por *haber*.
+- *Hay que* é impessoal; *tener que* e *deber* têm sujeito.
+- *Deber* indica sobretudo obrigação; *deber de*, sobretudo suposição.
+- *Estar* e *seguir* + gerúndio indicam continuidade.
+- Passiva com *ser* focaliza o processo; com *estar*, o estado.
+- Na passiva reflexa, o verbo concorda com o sujeito paciente.
+- *Haber* com sentido de existir fica no singular.

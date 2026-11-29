@@ -1,7 +1,7 @@
 ---
 id: "lingua-inglesa/oracoes-adverbiais"
 titulo: "Orações adverbiais"
-objetivo: ""
+objetivo: "Reconhecer os conectivos das orações adverbiais e usá-los com a estrutura gramatical correta."
 materias: ["lingua-inglesa"]
 base: [{"complemento": "ing-estruturas-complementares.md", "parte": "1. Orações adverbiais (adverbial clauses)"}]
 edital: ["geral:3.11"]
@@ -10,23 +10,20 @@ status: "APROVADO"
 autor: "AGENTE-MATC-70"
 fontes: ["Gramática Pedagógica da Língua Inglesa — MentorIA — consultado em 2026-11-01"]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/c01/s01", "partes": ["Orações adverbiais (adverbial clauses)"]}]
-blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingua-inglesa/c01/s01"}]
+blocos: [{"titulo": "Tempo (time)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Lugar (place)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Razão ou causa (reason)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Modo (manner)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Contraste ou concessão (contrast)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Finalidade (purpose)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Resultado (result)", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Quadro-resumo das adverbiais", "trecho": "lingua-inglesa/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+As orações adverbiais dizem quando, onde, por que, como, apesar de quê, para quê e com que resultado algo acontece. Em textos de prova, os conectivos que as introduzem são a chave da argumentação. As questões pedem o sentido de um conectivo, um sinônimo para ele ou a estrutura que vem depois dele.
 
-## Orações adverbiais (adverbial clauses)
-
-
-
-### Tempo (time)
-
-
+> [!objetivos]
+> - Classificar os conectivos por ideia: tempo, lugar, causa, modo, contraste, finalidade e resultado.
+> - Usar o presente, e não *will*, depois de conectivos de tempo.
+> - Distinguir conectivos seguidos de oração dos seguidos de substantivo.
+> - Diferenciar *so* de *such* e *in case* de *if*.
+## Tempo (time)
 
 **Conectivos:** *when* (quando), *while* (enquanto), *as* (à medida que), *before* (antes de), *after* (depois de), *since* (desde que), *until/till* (até que), *as soon as* (assim que), *once* (assim que, depois que), *whenever* (sempre que), *by the time* (quando… já), *the moment* (no momento em que).
-
-
 
 - ***When** I arrived, the firefighters were already there.* (Quando cheguei, os bombeiros já estavam lá.)
 
@@ -36,10 +33,8 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - *Wait here **until** I come back.* (Espere aqui até eu voltar.)
 
-
-
 > [!pegadinha]
-> **Pegadinha nº 1 — tempos futuros:** depois de conectivos de tempo, **não se usa *will***. Usa-se o **presente** (simple present ou present perfect) para falar do futuro.
+> **tempos futuros:** depois de conectivos de tempo, **não se usa *will***. Usa-se o **presente** (simple present ou present perfect) para falar do futuro.
 
 > - [Correto] *I'll call you **when I arrive**.* [Incorreto] *when I will arrive*.
 
@@ -47,15 +42,9 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 > - [Correto] ***By the time** you get here, I will have left.*
 
-
-
-### Lugar (place)
-
-
+## Lugar (place)
 
 **Conectivos:** *where* (onde), *wherever* (onde quer que), *everywhere* (em todo lugar que) e, informalmente, *anywhere* (em qualquer lugar que).
-
-
 
 - *Stay **where** you are.* (Fique onde você está.)
 
@@ -63,15 +52,9 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - ***Wherever** you go, I'll follow you.* (Onde quer que você vá, eu o seguirei.)
 
-
-
-### Razão ou causa (reason)
-
-
+## Razão ou causa (reason)
 
 **Conectivos:** *because* (porque), *since* e *as* (já que, como — causa conhecida), *now that* (agora que), *in that* (na medida em que), *seeing that* (visto que).
-
-
 
 - *We stayed home **because** it was raining.*
 
@@ -81,20 +64,12 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - ***Now that** the exam is over, I can relax.*
 
-
-
 > [!atencao]
 > **Cuidado:** ***because of*** e ***due to*** são seguidos de **substantivo (ou -ing)**, não de oração: ***Because of** the rain*, mas ***Because** it rained*.
 
-
-
-### Modo (manner)
-
-
+## Modo (manner)
 
 **Conectivos:** *as* (como), *the way* (do jeito que), *as if / as though* (como se), *like* (informal).
-
-
 
 - *Do it **the way** I showed you.* (Faça do jeito que mostrei.)
 
@@ -102,23 +77,13 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - *She looks **as though** she had seen a ghost.*
 
-
-
-### Contraste ou concessão (contrast)
-
-
+## Contraste ou concessão (contrast)
 
 **Conectivos que introduzem oração (com sujeito e verbo):** *although*, *though*, *even though* (embora), *while*, *whereas* (enquanto, ao passo que), *even if* (mesmo que), *no matter how/what*.
 
-
-
 **Preposições (seguidas de substantivo ou -ing):** ***despite*** e ***in spite of*** (apesar de).
 
-
-
 **Advérbios conectivos (ligam duas frases):** *however*, *nevertheless*, *nonetheless*, *still*, *yet* (no entanto).
-
-
 
 - ***Although** he was tired, he kept working.* (Embora estivesse cansado...)
 
@@ -130,10 +95,8 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - *He studied a lot; **however**, he failed.*
 
-
-
 > [!pegadinha]
-> **Pegadinha nº 2 — *despite* e *in spite of*:**
+> ***despite* e *in spite of*:**
 
 > - [Correto] ***Despite** the rain* · [Correto] ***In spite of** the rain* · [Incorreto] *in spite **the** rain / despite **of** the rain*.
 
@@ -141,20 +104,12 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 > - ***Although / though / even though*** vêm antes de oração: [Incorreto] *although the rain*.
 
-
-
 > [!pegadinha]
-> **Pegadinha nº 3 — *but* e *although* juntos:** [Incorreto] *Although he was tired, **but** he kept working.* Escolha **um dos dois**.
+> ***but* e *although* juntos:** [Incorreto] *Although he was tired, **but** he kept working.* Escolha **um dos dois**.
 
-
-
-### Finalidade (purpose)
-
-
+## Finalidade (purpose)
 
 **Conectivos:** ***to + infinitive*** · ***in order to*** · ***so as to*** (para) · ***so that*** / ***in order that*** (para que) · ***in case*** (para o caso de) · ***lest*** (formal; "para que não").
-
-
 
 - *I went to the station **to** buy a ticket.*
 
@@ -164,20 +119,12 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - *Take an umbrella **in case** it rains.* (para o caso de chover; **não** é o mesmo que *if*)
 
-
-
 > [!pegadinha]
-> **Pegadinha nº 4 — *in case* × *if*:** *Take an umbrella **in case** it rains* (leve-o **para o caso de** chover: previne). *I'll take an umbrella **if** it rains* (levo **se** chover: condição).
+> ***in case* × *if*:** *Take an umbrella **in case** it rains* (leve-o **para o caso de** chover: previne). *I'll take an umbrella **if** it rains* (levo **se** chover: condição).
 
-
-
-### Resultado (result)
-
-
+## Resultado (result)
 
 **Conectivos:** ***so + adjective/adverb + that*** · ***such (a) + noun + that*** (tão... que) · *therefore*, *as a result*, *consequently*, *thus*, *hence* (portanto), *so* (então).
-
-
 
 - *The test was **so** difficult **that** nobody finished.* (tão difícil que...)
 
@@ -185,16 +132,10 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 
 - *There was a fire; **as a result**, the road was closed.*
 
-
-
 > [!bizu]
 > **Macete *so* × *such*:** **so** + **adjetivo ou advérbio** (*so fast, so tired*); **such** + **(a/an) + (adjetivo) + substantivo** (*such a long day, such nice people*).
 
-
-
-### Quadro-resumo das adverbiais
-
-
+## Quadro-resumo das adverbiais
 
 | Ideia | Conectivos principais |
 |---|---|
@@ -206,4 +147,22 @@ blocos: [{"titulo": "Orações adverbiais (adverbial clauses)", "trecho": "lingu
 | **Finalidade** | to, in order to, so as to, so that, in case |
 | **Resultado** | so... that, such... that, therefore, as a result, consequently |
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+| Ideia | Conectivos | Cuidado |
+| --- | --- | --- |
+| Tempo | *when, while, until, as soon as, by the time* | Sem *will* depois |
+| Causa | *because, since, as, now that* | *because of* + substantivo |
+| Modo | *as, the way, as if* | *as if* + passado para o irreal |
+| Contraste | *although, even though, whereas* | *despite* + substantivo ou -ing |
+| Finalidade | *to, in order to, so that, in case* | *in case* ≠ *if* |
+| Resultado | *so... that, such... that, therefore* | *so* + adjetivo; *such* + substantivo |
+
+### Para fixar
+
+- Depois de *when*, *until* e *as soon as*, o futuro vai no presente.
+- *Because* introduz oração; *because of* e *due to*, substantivo.
+- *Despite* e *in spite of* pedem substantivo ou -ing, nunca oração direta.
+- *Although* e *but* não se usam juntos na mesma frase.
+- *In case* previne; *if* condiciona.
+- *So* vem com adjetivo; *such*, com substantivo.

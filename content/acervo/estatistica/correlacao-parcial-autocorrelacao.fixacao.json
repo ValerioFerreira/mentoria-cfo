@@ -1,0 +1,41 @@
+{
+  "secao": "estatistica/correlacao-parcial-autocorrelacao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_315_ba9064",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Acerca das propriedades do coeficiente de correlação linear de Pearson, assinale a opção INCORRETA.",
+      "alternativas": {
+        "A": "Incorreta. A assertiva é verdadeira, pois correlação matemática mede covariância conjunta e não estabelece relação causal isolada.",
+        "B": "Incorreta. A assertiva é verdadeira, uma vez que somar uma constante a todos os dados preserva intacta a covariância e desvios.",
+        "C": "Incorreta. A assertiva é verdadeira, visto que a fórmula de Pearson é estritamente simétrica com r(X, Y) = r(Y, X).",
+        "D": "Incorreta. A assertiva é verdadeira, pois a desigualdade de Cauchy-Schwarz restringe matematicamente o coeficiente ao intervalo [-1, 1].",
+        "E": "Correta para a questão. A assertiva é falsa porque o coeficiente é uma medida adimensional invariante a mudanças de unidades de medida."
+      },
+      "gabarito": "E",
+      "comentario": "O coeficiente de correlação de Pearson é uma medida de associação linear inteiramente padronizada e adimensional. Essa característica matemática decorre da divisão pelo produto dos desvios-padrão. Logo, transformar unidades de medida (como metros para centímetros ou gramas para quilogramas) não altera em nada o valor final de r. Como a questão solicita a opção incorreta, a resposta é a letra E.",
+      "trecho": "estatistica/a12/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_316_4a138c",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Sejam r(X, Y) = 0,68, r(X, Z) = 0,6 e r(Y, Z) = 0,6 os coeficientes de correlação de Pearson entre três variáveis. Assinale a opção que indica o coeficiente de correlação parcial entre X e Y, controlada a variável Z, dado por (r_XY - r_XZ·r_YZ) / √[(1 - r_XZ²)(1 - r_YZ²)].",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,68 corresponde à correlação linear bruta sem o controle metodológico do efeito explicativo da terceira variável Z.",
+        "B": "Correta. Pela fórmula da correlação parcial, r_xy.z = (0,68 - 0,6*0,6) / (sqrt(1 - 0,36)*sqrt(1 - 0,36)) = 0,32 / 0,64 = 0,50.",
+        "C": "Incorreta. O valor 0,08 surge caso o candidato cometa equívoco na raiz quadrada dos denominadores ao calcular a razão.",
+        "D": "Incorreta. O numerador da equação equivale a 0,32, mas requer a divisão pelo produto das raízes dos termos complementares.",
+        "E": "Incorreta. O valor 0,64 representa o quadrado da raiz do denominador (1 - r² = 0,64) e não o quociente parcial final."
+      },
+      "gabarito": "B",
+      "comentario": "O coeficiente de correlação parcial mede a dependência linear pura entre X e Y retirando a influência de Z. Aplicamos a fórmula r_xy.z = [r_xy - r_xz * r_yz] / [sqrt(1 - r_xz²) * sqrt(1 - r_yz²)]. Substituindo os dados: numerador = 0,68 - 0,36 = 0,32; denominador = sqrt(1 - 0,36) * sqrt(1 - 0,36) = 0,64. Efetuando a divisão: 0,32 / 0,64 = 0,50. A alternativa correta é a letra B.",
+      "trecho": "estatistica/a12/s02"
+    }
+  ]
+}

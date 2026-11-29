@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/variancia-soma-covariancia",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-45",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_218_706c4a",
+      "gabarito": "C",
+      "comentario": "Para variáveis aleatórias independentes X e Y, a covariância é nula. A variância da combinação linear Var(a·X + b·Y) é dada por a²·Var(X) + b²·Var(Y). Para Var(2X - 3Y), temos a = 2 e b = -3: Var(2X - 3Y) = 2²·Var(X) + (-3)²·Var(Y) = 4·4 + 9·5 = 16 + 45 = 61.",
+      "alternativas": {
+        "A": "Incorreta. O valor 19 decorre de equívoco ao não elevar os coeficientes escalares ao quadrado.",
+        "B": "Incorreta. O valor 41 decorre de errar o produto no termo associado à segunda variável.",
+        "C": "Correta. Aplicando a propriedade dos escalares quadráticos, temos 4 · 4 + 9 · 5 = 16 + 45 = 61.",
+        "D": "Incorreta. O valor 31 decorre de subtrair as variâncias em vez de somar as parcelas.",
+        "E": "Incorreta. O valor 29 comete engano na aplicação das constantes multiplicativas da transformação."
+      },
+      "trecho": "estatistica/a07/s06"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_219_60a8bd",
+      "gabarito": "D",
+      "comentario": "A fórmula geral da variância da diferença entre duas variáveis aleatórias dependentes é expressa por: Var(X - Y) = Var(X) + Var(Y) - 2·Cov(X, Y). Substituindo com atenção os valores numéricos informados no enunciado: Var(X - Y) = 9 + 16 - 2·3 = 25 - 6 = 19. Observe sempre que as variâncias individuais das parcelas se somam obrigatoriamente.",
+      "alternativas": {
+        "A": "Incorreta. O valor 31 soma indevidamente o termo da covariância, como se tratasse da variância da soma.",
+        "B": "Incorreta. O valor 25 calcula apenas a soma das variâncias individuais, ignorando o termo da covariância.",
+        "C": "Incorreta. O valor 22 subtrai apenas uma vez a covariância em vez do dobro exigido pela fórmula.",
+        "D": "Correta. Aplicando a fórmula geral da diferença, temos 9 + 16 - 2 · 3 = 25 - 6 = 19.",
+        "E": "Incorreta. O valor 7 decorre de subtrair indevidamente as variâncias das variáveis."
+      },
+      "trecho": "estatistica/a07/s06"
+    }
+  ]
+}

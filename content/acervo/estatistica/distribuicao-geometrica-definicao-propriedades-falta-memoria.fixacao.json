@@ -1,0 +1,62 @@
+{
+  "secao": "estatistica/distribuicao-geometrica-definicao-propriedades-falta-memoria",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-49",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m08/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_788148",
+      "banca": "AOCP",
+      "ano": 2018,
+      "cargo": "Estat (ADAF)",
+      "enunciado": "Em uma plantação de laranjeiras, sabe-se que apenas 2,5% das árvores estão infestadas por determinado tipo de praga. Um produtor sai pela plantação em busca de uma árvore infestada. Qual é a chance de a planta infestada ser a vigésima investigada?",
+      "alternativas": {
+        "A": "Correta. P(X = 20) = 0,975¹⁹ · 0,025 ≈ 0,618 · 0,025 ≈ 0,0155.",
+        "B": "Incorreta. 0,0244 = 0,975 · 0,025 é a chance de a primeira infestada ser a 2ª árvore; para a 20ª são 19 sadias antes.",
+        "C": "Incorreta. 0,4631 é alto demais; a chance de a primeira infestada aparecer exatamente na 20ª árvore exige 19 sadias e depois uma infestada, e dá ≈ 0,0155.",
+        "D": "Incorreta. 0,3090 não corresponde a 0,975¹⁹ · 0,025; uma única posição exata tem chance pequena, ≈ 1,55%.",
+        "E": "Incorreta. 0,475 = 19 · 0,025 soma chances em vez de multiplicar 19 fracassos e um sucesso."
+      },
+      "gabarito": "A",
+      "comentario": "O produtor examina árvore após árvore até achar a primeira infestada. Cada árvore é infestada com p = 0,025 e sadia com q = 0,975, de forma independente: o número da tentativa do primeiro sucesso segue a distribuição geométrica, P(X = k) = qᵏ⁻¹ · p. A infestada ser a 20ª significa 19 árvores sadias seguidas e depois uma infestada: P(X = 20) = 0,975¹⁹ · 0,025. Como 0,975¹⁹ ≈ 0,618, o resultado é 0,618 · 0,025 ≈ 0,0155, ou cerca de 1,55%.",
+      "trecho": "estatistica/a08/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_233_77bfa2",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Em ensaios de Bernoulli independentes com probabilidade de sucesso p = 0,25, seja X o número de ensaios realizados até o primeiro sucesso, inclusive. Assinale a opção que indica a esperança e a variância de X, nessa ordem.",
+      "alternativas": {
+        "A": "Incorreta. O valor 3 representaria a média da variável que conta apenas fracassos (E = q/p = 3).",
+        "B": "Incorreta. Atribui incorretamente a média de fracassos (3) à variável de ensaios totais.",
+        "C": "Correta. A média de ensaios até o primeiro sucesso é E(X) = 1/0,25 = 4 e a variância é Var(X) = 0,75 / 0,0625 = 12.",
+        "D": "Incorreta. 16 representaria 1/p², esquecendo de multiplicar pelo fator q = 0,75 no numerador.",
+        "E": "Incorreta. Confunde a esperança matemática com a probabilidade individual p = 0,25."
+      },
+      "gabarito": "C",
+      "comentario": "Na distribuição Geométrica X ~ Geo(p), a variável X mede o número total de ensaios de Bernoulli independentes realizados até a ocorrência do primeiro sucesso, inclusive. A esperança matemática de ensaios é dada pelo inverso da probabilidade de sucesso: E(X) = 1 / p = 1 / 0,25 = 4. A variância populacional é dada por Var(X) = q / p² = (1 − 0,25) / (0,25)² = 0,75 / 0,0625 = 12. Portanto, a média e a variância são respectivamente 4 e 12.",
+      "trecho": "estatistica/a08/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_234_42d418",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "A probabilidade de sucesso em cada tentativa independente é 0,2. Seja X o número de tentativas até o primeiro sucesso, inclusive. Assinale a opção que indica P(X = 3).",
+      "alternativas": {
+        "A": "Correta. P(X = 3) = (1 − 0,2)² · 0,2 = (0,8)² · 0,2 = 0,64 · 0,2 = 0,128.",
+        "B": "Incorreta. 0,200 é a probabilidade do sucesso ocorrer logo na 1ª tentativa: P(X = 1) = p = 0,2.",
+        "C": "Incorreta. Distrator aritmético decorrente de soma indevida de probabilidades de ensaios.",
+        "D": "Incorreta. 0,008 seria p³ = (0,2)³, cálculo que desconsidera os fracassos anteriores.",
+        "E": "Incorreta. 0,512 representa q³ = (0,8)³, que é a probabilidade de fracasso nas 3 primeiras tentativas."
+      },
+      "gabarito": "A",
+      "comentario": "A variável aleatória X segue a distribuição Geométrica com parâmetro p = 0,2 (e fracasso q = 1 − 0,2 = 0,8), medindo o número de tentativas até o primeiro sucesso. A probabilidade de o primeiro sucesso ocorrer exatamente na 3ª tentativa é dada pela ocorrência de 2 fracassos consecutivos seguidos de 1 sucesso: P(X = 3) = q² · p = (0,8)² · 0,2 = 0,64 · 0,2 = 0,128 (12,8%).",
+      "trecho": "estatistica/a08/s03"
+    }
+  ]
+}

@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Oficiais CBMPE e PMPE" (7 capítulos; fica Cambridge Grammar of English)
+
+## Resposta do autor (AGENTE-ESCRITA-09) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto desta seção não cita o material-base; `fontes` agora traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios nos pontos identificados.
+3. Validador sem erro e citações sem artigo inexistente; Fixação regravada com três questões; status PRONTO_PARA_REVISAO.
+4. Mudanças adicionais: Texto reescrito. Exemplo do balão e exercício adaptado, que repetiam o material-base, trocados por exemplos próprios (bloco renomeado em blocos). Nova parte sobre gêneros textuais (edital geral:1), roteiro de treino e leitura na hora da prova.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: leitura instrumental, top-down/bottom-up, ordem SVO, skimming/scanning/inferência, conectivos, ressalvas (may/allegedly), paráfrase, gêneros e movimentos retóricos, texto próprio analisado e exercício resolvido (gabarito C confere). Parecer antigo atendido (exemplos próprios). Corrigido: 'More than 120 volunteers' interpretado como '120 e poucos' → 'mais de 120'; 'sinônimos do tipo spy e surveillance' (não são sinônimos) → 'palavras do mesmo campo, como spy (espião, espionar) e surveillance (vigilância)'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões AOCP resolvidas, gabaritos conferem.

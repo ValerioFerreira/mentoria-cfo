@@ -1,7 +1,7 @@
 {
   "secao": "informatica/excel-auditoria-validacao-consolidacao",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-03",
   "notas": "",
   "origemFixacao": [
     "content/material/informatica/m06/fixacao.json"
@@ -12,11 +12,11 @@
       "gabarito": "B",
       "comentario": "O grupo Auditoria de Fórmulas na guia Fórmulas disponibiliza ferramentas gráficas essenciais para depuração e inspeção lógica. O comando Rastrear Precedentes desenha setas azuis contínuas indicando quais células fornecem valores diretamente para a fórmula selecionada. Já o comando Rastrear Dependentes traça vetores no sentido oposto, apontando para todas as fórmulas da planilha que consomem e dependem do conteúdo da célula ativa, facilitando a identificação do impacto de alterações.",
       "alternativas": {
-        "A": "Incorreta, pois a auditoria gráfica não criptografa fórmulas nem impede edições na planilha.",
-        "B": "Correta, pois o rastreamento gráfico mapeia visualmente as células alimentadoras e consumidoras.",
-        "C": "Incorreta, pois os comandos de auditoria não recalculam fórmulas nem forçam conexões remotas.",
-        "D": "Incorreta, pois os recursos de auditoria integram nativamente a versão do Excel para Windows.",
-        "E": "Incorreta, pois rastrear dependentes atua em qualquer tipo de cálculo, sem restrição funcional."
+        "A": "Errada: pois a auditoria gráfica não criptografa fórmulas nem impede edições na planilha.",
+        "B": "Correta: pois o rastreamento gráfico mapeia visualmente as células alimentadoras e consumidoras.",
+        "C": "Errada: pois os comandos de auditoria não recalculam fórmulas nem forçam conexões remotas.",
+        "D": "Errada: pois os recursos de auditoria integram nativamente a versão do Excel para Windows.",
+        "E": "Errada: pois rastrear dependentes atua em qualquer tipo de cálculo, sem restrição funcional."
       },
       "trecho": "informatica/a06/s11"
     },
@@ -25,26 +25,62 @@
       "gabarito": "C",
       "comentario": "A ferramenta Validação de Dados, localizada na guia Dados, grupo Ferramentas de Dados, atua como controle preventivo de integridade. Ela permite que o autor da planilha defina critérios estritos para aceitação de conteúdos em células específicas, incluindo restrições a números inteiros, valores decimais, intervalos cronológicos de datas, limites de caracteres e listas suspensas. Além disso, permite configurar mensagens orientadoras de entrada e caixas personalizadas de alerta de erro.",
       "alternativas": {
-        "A": "Incorreta, pois validação de dados não envolve criptografia ou proteção com chave assimétrica.",
-        "B": "Incorreta, pois a validação convive perfeitamente com qualquer formato de exibição contábil.",
-        "C": "Correta, pois a ferramenta delimita regras de entrada aceitas e configura alertas personalizados.",
-        "D": "Incorreta, pois o recurso não executa tradução de idiomas ou processamento de linguagem natural.",
-        "E": "Incorreta, pois as diretrizes de validação ficam gravadas de forma permanente na pasta de trabalho."
+        "A": "Errada: pois validação de dados não envolve criptografia ou proteção com chave assimétrica.",
+        "B": "Errada: pois a validação convive perfeitamente com qualquer formato de exibição contábil.",
+        "C": "Correta: pois a ferramenta delimita regras de entrada aceitas e configura alertas personalizados.",
+        "D": "Errada: pois o recurso não executa tradução de idiomas ou processamento de linguagem natural.",
+        "E": "Errada: pois as diretrizes de validação ficam gravadas de forma permanente na pasta de trabalho."
       },
       "trecho": "informatica/a06/s11"
     },
     {
-      "id": "mentoria_mcn_informatica_170_063bd0",
-      "gabarito": "A",
-      "comentario": "A função VF (Valor Futuro) é a principal fórmula de capitalização financeira em anuidades do Microsoft Excel. A sua finalidade matemática consiste em calcular o montante final acumulado ao término de uma operação, fundamentando-se em pagamentos periódicos constantes e em uma taxa de juros inalterada ao longo de todo o prazo. Na convenção de sinais, desembolsos entram como números negativos e o saldo final capitalizado retorna como um valor positivo de liquidação financeira.",
+      "id": "mentoria_mcn_informatica_172_9b5188",
+      "gabarito": "B",
+      "comentario": "Para ver as fórmulas no lugar dos resultados, usa-se o comando Mostrar Fórmulas, no grupo Auditoria de Fórmulas da guia Fórmulas. O atalho combina Ctrl com a tecla do acento grave. O comando vale para a planilha toda, não altera nenhum dado e, acionado novamente, volta a exibir os valores calculados.",
       "alternativas": {
-        "A": "Correta, pois VF calcula o montante acumulado considerando parcelas constantes e taxa fixa.",
-        "B": "Incorreta, pois a função não efetua cálculo de descontos bancários de títulos cartorários.",
-        "C": "Incorreta, pois as taxas de juros no Excel admitem qualquer valor percentual decimal real.",
-        "D": "Incorreta, pois o cômputo de dias úteis entre datas é atribuição da função DIATRABALHOTOTAL.",
-        "E": "Incorreta, pois a função projeta capitalizações compostas agregando aportes continuados no tempo."
+        "A": "Errada: Alt + F4 fecha a janela ativa.",
+        "B": "Correta: o comando Mostrar Fórmulas exibe as expressões digitadas nas células.",
+        "C": "Errada: a tabela dinâmica resume dados e não mostra fórmulas.",
+        "D": "Errada: linhas de grade e zoom mudam só a aparência da tela.",
+        "E": "Errada: a pesquisa do Windows e o modo de segurança não têm relação com a exibição de fórmulas."
+      }
+    }
+  ],
+  "ineditas": [
+    {
+      "id": "mentoria_acervo_informatica_excel_auditoria_validacao_consolidacao_01",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "enunciado": "No Excel em português, uma célula recebeu validação de dados que aceita apenas números inteiros de 1 a 30. Na guia Alerta de Erro, o estilo escolhido foi Aviso. Ao digitar 45 nessa célula, o usuário",
+      "alternativas_texto": {
+        "A": "será obrigado a corrigir o número, pois o dado não pode ser mantido na célula.",
+        "B": "receberá uma advertência e poderá confirmar a permanência do número digitado.",
+        "C": "terá o número convertido automaticamente em 30, que é o maior valor aceito.",
+        "D": "não receberá mensagem alguma, e a célula será circulada em vermelho na hora.",
+        "E": "verá a célula ser apagada, e a regra de validação será removida da planilha."
       },
-      "trecho": "informatica/a06/s11"
+      "gabarito": "B",
+      "comentario": "O estilo escolhido na guia Alerta de Erro define o que acontece com um dado fora da regra. Com Aviso, o Excel informa que o valor é inválido e pergunta se o usuário deseja continuar. Se a resposta for Sim, o número 45 permanece na célula. Apenas o estilo Parar impede a entrada. Os círculos vermelhos só aparecem quando se usa o comando Circular Dados Inválidos.",
+      "alternativas": {
+        "A": "Errada: o bloqueio obrigatório é característica do estilo Parar.",
+        "B": "Correta: o estilo Aviso adverte e permite manter o valor após confirmação.",
+        "C": "Errada: a validação não converte nem arredonda o que foi digitado.",
+        "D": "Errada: há mensagem de alerta, e os círculos dependem de um comando específico.",
+        "E": "Errada: o Excel não apaga a regra por causa de uma digitação inválida."
+      }
+    }
+  ],
+  "descartes": [
+    {
+      "id": "mentoria_mcn_informatica_170_063bd0",
+      "motivo": "outro assunto: função financeira VF"
+    },
+    {
+      "id": "mentoria_mcn_informatica_171_35e38f",
+      "motivo": "outro assunto: função financeira VP"
+    },
+    {
+      "id": "mentoria_mcn_informatica_277_079108",
+      "motivo": "outro assunto: função financeira VP"
     }
   ]
 }

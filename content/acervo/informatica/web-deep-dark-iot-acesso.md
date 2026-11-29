@@ -67,6 +67,7 @@ flowchart LR
 | **Arquitetura Base** | Servidores estáticos e HTML básico | Plataformas web dinâmicas, AJAX e APIs | Web semântica, metadados, IA e redes descentralizadas |
 | **Interatividade** | Mínima ou inexistente | Elevada (comentários, curtidas e colaboração) | Preditiva, personalizada e orientada por agentes inteligentes |
 | **Exemplos Marcantes** | Portais institucionais antigos da década de 90 | Redes sociais, wikis e blogs colaborativos | Motores de busca inteligentes, assistentes cognitivos e blockchain |
+
 *Tabela 1: Confronto sintético entre as fases da Web.*
 
 > [!exemplo]
@@ -150,6 +151,7 @@ Na rotina das forças de segurança, o monitoramento técnico da Dark Web é rel
 | **Tecnologia Predominante** | Protocolos abertos HTTP e HTTPS | Bancos de dados relacionais e formulários | Redes sobrepostas com criptografia em cebola |
 | **Exemplos Típicos** | Portais de notícias, enciclopédias virtuais, blogs públicos | Internet banking, prontuários, contracheques | Sites de domínio com sufixo final `.onion` |
 | **Finalidade Predominante** | Disseminação pública de informações | Proteção de dados privados e corporativos | Anonimato absoluto de emissores e receptores |
+
 *Tabela 2: Confronto analítico das camadas da rede mundial.*
 
 > [!pegadinha]
@@ -179,12 +181,12 @@ flowchart TD
 
 ### Aplicações da IoT na Segurança Pública e Defesa Social
 
-Na atuação diária das polícias e dos bombeiros militares, a IoT assume papel estratégico e salva vidas:
+Na atuação diária das polícias e dos funcionários, a IoT assume papel estratégico e salva vidas:
 
 - **Câmeras de Reconhecimento Óptico de Caracteres (OCR)**: Equipamentos instalados em viaturas e postes que lêem instantaneamente as placas de veículos em trânsito e disparam alertas imediatos ao centro integrado quando detectam veículos com registro de furto ou roubo.
-- **Sensores de Fumaça e Incêndio Conectados**: Dispositivos prediais que notificam diretamente as centrais de despacho do Corpo de Bombeiros em segundos, indicando com precisão milimétrica o foco inicial das chamas antes mesmo que vizinhos liguem para o telefone de emergência 193.
+- **Sensores de Fumaça e Incêndio Conectados**: Dispositivos prediais que notificam diretamente as centrais de despacho da Defesa Civil em segundos, indicando com precisão milimétrica o foco inicial das chamas antes mesmo que vizinhos liguem para o telefone de emergência 193.
 - **Câmeras Corporais e Veiculares Transmissoras**: Equipamentos com posicionamento global por satélite (GPS) que transmitem áudio e vídeo de operações críticas para a sala de comando em tempo real.
-- **Monitores Fisiológicos em Bombeiros**: Sensores biométricos embutidos em equipamentos de proteção individual que acompanham estresse térmico e consumo do cilindro de ar respirável dos combatentes no interior de edifícios em chamas.
+- **Monitores Fisiológicos em Funcionários**: Sensores biométricos embutidos em equipamentos de proteção individual que acompanham estresse térmico e consumo do cilindro de ar respirável dos combatentes no interior de edifícios em chamas.
 
 ## Hierarquia de Provedores de Acesso à Internet (ISPs)
 
@@ -210,7 +212,7 @@ flowchart TD
         T3B["Provedor Local de Bairro (Tier 3)"]
     end
     subgraph Usuarios["Usuários Finais"]
-        U1["Delegacia de Polícia / Quartel"]
+        U1["Delegacia de Polícia / Escritório"]
         U2["Residência do Cidadão"]
     end
 
@@ -271,7 +273,7 @@ flowchart LR
 Para mobilidade em viaturas e operações de campo, empregam-se tecnologias de acesso sem fio:
 
 - **Redes Celulares (4G LTE e 5G)**: A tecnologia 4G trouxe a transição para pacotes puramente IP na telefonia móvel. A tecnologia 5G entrega baixíssima latência (em torno de um milissegundo), capacidade maciça de conexões simultâneas por quilômetro quadrado e altíssima largura de banda, sendo a espinha dorsal necessária para a proliferação da IoT e frotas policiais conectadas.
-- **Comunicação por Satélite**: Indispensável para operações de bombeiros e policiamento florestal em regiões remotas onde não há cobertura de fibra ou antenas de celular. Pode operar via satélites geoestacionários clássicos (órbita a cerca de 36 mil quilômetros, com latência elevada) ou por meio de modernas constelações de satélites em órbita baixa da Terra (LEO, de baixa latência e banda larga).
+- **Comunicação por Satélite**: Indispensável para operações de funcionários e policiamento florestal em regiões remotas onde não há cobertura de fibra ou antenas de celular. Pode operar via satélites geoestacionários clássicos (órbita a cerca de 36 mil quilômetros, com latência elevada) ou por meio de modernas constelações de satélites em órbita baixa da Terra (LEO, de baixa latência e banda larga).
 
 | Tecnologia | Meio Físico Utilizado | Taxa Típica de Download | Taxa Típica de Upload | Sensibilidade a Interferências |
 |---|---|---|---|---|
@@ -280,6 +282,7 @@ Para mobilidade em viaturas e operações de campo, empregam-se tecnologias de a
 | **Cabo HFC** | Fibra no tronco e cabo coaxial na ponta | 50 a 500 Mbps | 10 a 50 Mbps | Baixa (isolamento blindado de cobre) |
 | **FTTH (Fibra)** | Filamento de fibra de vidro monomodo | 100 Mbps a 1 Gbps+ | 100 Mbps a 1 Gbps+ | Nula a ruídos eletromagnéticos |
 | **4G / 5G** | Ondas de rádio terrestres | 20 Mbps a 1 Gbps | 10 a 100 Mbps | Sujeita a barreiras físicas e clima |
+
 *Tabela 3: Síntese comparativa dos meios físicos de acesso de última milha.*
 
 ## Mapa da seção

@@ -1,7 +1,7 @@
 ---
 id: "lingua-espanhola/heterotonicos"
 titulo: "Heterotônicos"
-objetivo: ""
+objetivo: "Reconhecer as palavras cuja sílaba tônica muda entre espanhol e português."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a13", "paginas": "27-30"}]
 edital: ["geral:11.2"]
@@ -10,12 +10,16 @@ status: "APROVADO"
 autor: "AGENTE-MATC-58"
 fontes: ["Real Academia Española (RAE). Diccionario de la lengua española. 23ª ed. Madrid: Espasa, 2014.", "Seco, Manuel. Diccionario de dudas y dificuldades de la lengua española. Madrid: Espasa-Calpe, 2011."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a13/s03", "partes": ["Divergências Léxicas no Confronto Espanhol e Português", "Heterotônicos: A Divergência na Sílaba Tônica"]}]
 blocos: [{"titulo": "Divergências Léxicas no Confronto Espanhol e Português", "trecho": "lingua-espanhola/a13/s03"}, {"titulo": "Heterotônicos: A Divergência na Sílaba Tônica", "trecho": "lingua-espanhola/a13/s03"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Algumas palavras têm grafia igual ou parecida nos dois idiomas, mas a sílaba forte cai em lugares diferentes. São os heterotônicos. Em prova escrita, eles aparecem pela acentuação gráfica e pela classificação da palavra quanto à tônica, e algumas questões apresentam como heterotônica uma palavra que não é.
 
+> [!objetivos]
+> - Situar os heterotônicos entre as divergências léxicas.
+> - Classificar palavras em agudas, graves, esdrújulas e sobresdrújulas.
+> - Reconhecer os heterotônicos mais cobrados e os falsos casos.
 ## Divergências Léxicas no Confronto Espanhol e Português
 
 O léxico representa o conjunto integral de palavras que compõem o acervo vocabular de uma língua. Quando comparamos o espanhol e o português, observamos fenômenos de interferência recíproca decorrentes da proximidade filogenética. As divergências léxicas, consagradas no meio pedagógico como falsos amigos (ou falsos cognatos), classificam-se a partir do prefixo grego *hetero-*, que denota alteridade ou diferença.
@@ -26,7 +30,7 @@ flowchart TD
     DIV --> H_SEM[Heterossemânticos: Divergência no Significado]
     DIV --> H_GEN[Heterogenéricos: Divergência no Gênero Gramatical]
     
-    H_TON --> HT_EX[*alguien* oxítona vs *alguém* oxítona / *alcohol* vs *álcool*]
+    H_TON --> HT_EX[*alguien* paroxítona vs *alguém* oxítona / *alcohol* vs *álcool*]
     H_SEM --> HS_EX[*reto* = desafio / *oficina* = escritório]
     H_GEN --> HG_EX[*el color* masc. vs *a cor* fem. / *la sangre* fem. vs *o sangue* masc.]
 ```
@@ -41,7 +45,7 @@ As palavras heterotônicas (também denominadas na tradição filológica como h
 
 A classificação da tonicidade em espanhol divide os vocábulos em quatro categorias acentuais fundamentais:
 - **Agudas (oxítonas)**: sílaba tônica na última posição (*al-guien*, *re-loj*).
-- **Llanas ou graves (paroxítonas)**: sílaba tônica na penúltima posição (*con-dor*, *o-ce-a-no*).
+- **Llanas ou graves (paroxítonas)**: sílaba tônica na penúltima posição (*cón-dor*, *im-bé-cil*).
 - **Esdrújulas (proparoxítonas)**: sílaba tônica na antepenúltima posição (*a-ris-tó-cra-ta*, *te-lé-fo-no*).
 - **Sobreesdrújulas**: sílaba tônica antes da antepenúltima sílaba (*en-tré-ga-me-lo*).
 
@@ -59,10 +63,30 @@ Quando a palavra recebe acento gráfico em uma das línguas, a divergência pros
 | *e-dén* | Aguda / Oxítona (última sílaba) | *é-den* | Paroxítona (penúltima) |
 | *im-bé-cil* | Llana / Paroxítona (penúltima) | *im-be-cil* | Oxítona (última sílaba) |
 | *ni-tró-ge-no* | Esdrújula / Proparoxítona | *ni-tro-gê-nio* | Paroxítona (penúltima) |
-| *o-ce-a-no* | Llana / Paroxítona (penúltima) | *o-ce-a-no* | Paroxítona (penúltima) |
+| *o-cé-a-no* | Esdrújula / Proparoxítona | *o-ce-a-no* | Paroxítona (penúltima) |
 | *te-lé-fo-no* | Esdrújula / Proparoxítona | *te-le-fo-ne* | Paroxítona (penúltima) |
 
 > [!pegadinha]
 > Cuidado com a falsa heterotonia! Dizer que o vocábulo *célebre* é heterotônico constitui erro recorrente em provas de concurso. A palavra *célebre* possui grafia idêntica e a sílaba tônica ocupa exatamente a antepenúltima posição (proparoxítona/esdrújula) tanto no espanhol quanto no português (*cé-le-bre*). Para ser heterotônica, a posição do acento tônico deve ser **obrigatoriamente distinta** entre os dois idiomas.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+> [!bizu]
+> Quando a palavra espanhola tem tilde e a portuguesa não, ou o contrário, a tônica quase sempre mudou de lugar: *teléfono* × telefone, *océano* × oceano. Sem acento nas duas, confira a regra: *alguien* é grave porque termina em *n* e não tem tilde.
+
+## Mapa da seção
+
+| Espanhol | Português |
+| --- | --- |
+| *alcohol* (aguda) | álcool |
+| *alguien* (grave) | alguém (oxítona) |
+| *océano* (esdrújula) | oceano (paroxítona) |
+| *teléfono* (esdrújula) | telefone (paroxítona) |
+| *cóndor* (grave) | condor (oxítona) |
+| *edén* (aguda) | éden (paroxítona) |
+
+### Para fixar
+
+- Heterotônicos têm grafia parecida e tônica diferente.
+- Aguda, grave, esdrújula e sobresdrújula equivalem a oxítona, paroxítona, proparoxítona e bisesdrúxula.
+- *Océano* é esdrújula em espanhol; oceano é paroxítona em português.
+- *Alguien* é grave; alguém é oxítona.
+- *Célebre* não é heterotônica: é proparoxítona nos dois idiomas.

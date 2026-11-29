@@ -1,21 +1,26 @@
 ---
 id: "quimica/forcas-intermoleculares"
 titulo: "Forças intermoleculares e propriedades físicas"
-objetivo: ""
+objetivo: "Identificar as forças intermoleculares de cada substância e relacioná-las às propriedades físicas."
 materias: ["quimica"]
 base: [{"aula": "quimica/a04", "paginas": "41-53"}]
 edital: ["geral:1.4c"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-83"
-fontes: ["material-base: quimica/a04"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "quimica/a04/s04", "partes": ["Natureza e classificação das forças intermoleculares", "Interações dipolo permanente (dipolo-dipolo)", "Ligação de hidrogênio: características e mecanismo", "Interações íon-dipolo e processo de solvatação", "Hierarquia de intensidade das forças intermoleculares", "Influência nas propriedades físicas: ponto de fusão e ebulição", "Viscosidade e tensão superficial dos líquidos", "Regra de solubilidade: semelhante dissolve semelhante", "Condutividade elétrica em compostos moleculares"]}]
 blocos: [{"titulo": "Natureza e classificação das forças intermoleculares", "trecho": "quimica/a04/s04"}, {"titulo": "Interações dipolo permanente (dipolo-dipolo)", "trecho": "quimica/a04/s04"}, {"titulo": "Ligação de hidrogênio: características e mecanismo", "trecho": "quimica/a04/s04"}, {"titulo": "Interações íon-dipolo e processo de solvatação", "trecho": "quimica/a04/s04"}, {"titulo": "Hierarquia de intensidade das forças intermoleculares", "trecho": "quimica/a04/s04"}, {"titulo": "Influência nas propriedades físicas: ponto de fusão e ebulição", "trecho": "quimica/a04/s04"}, {"titulo": "Viscosidade e tensão superficial dos líquidos", "trecho": "quimica/a04/s04"}, {"titulo": "Regra de solubilidade: semelhante dissolve semelhante", "trecho": "quimica/a04/s04"}, {"titulo": "Condutividade elétrica em compostos moleculares", "trecho": "quimica/a04/s04"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+As forças intermoleculares mantêm as moléculas próximas umas das outras. Elas são muito mais fracas que as ligações químicas, mas decidem o ponto de ebulição, a solubilidade, a viscosidade e a tensão superficial das substâncias. As questões pedem o tipo de interação de uma molécula, a ordem de pontos de ebulição de uma série e a explicação de fenômenos do dia a dia.
 
+> [!objetivos]
+> - Classificar as interações em dipolo induzido, dipolo permanente, ligação de hidrogênio e íon-dipolo.
+> - Ordenar as forças pela intensidade.
+> - Prever pontos de fusão e de ebulição pela força e pelo tamanho das moléculas.
+> - Aplicar a regra semelhante dissolve semelhante.
 ## Natureza e classificação das forças intermoleculares
 
 Para compreender o comportamento físico dos líquidos e sólidos moleculares, é necessário distinguir com precisão dois níveis de união química:
@@ -246,7 +251,7 @@ flowchart LR
     B & C --> D["Formação de Micelas Estáveis em Suspensão"]
 ```
 
-Na atuação dos bombeiros, os incêndios envolvendo líquidos inflamáveis apolares (classe B, como gasolina e querosene) não podem ser extintos com jato direto de água. A gasolina não se mistura com a água e flutua sobre ela enquanto queima, espalhando as chamas. O controle exige o uso de espumas mecânicas (AFFF), que flutuam sobre o combustível e formam uma barreira que impede o contato com o oxigênio atmosférico.
+Na atuação dos servidores, os incêndios envolvendo líquidos inflamáveis apolares (classe B, como gasolina e querosene) não podem ser extintos com jato direto de água. A gasolina não se mistura com a água e flutua sobre ela enquanto queima, espalhando as chamas. O controle exige o uso de espumas mecânicas (AFFF), que flutuam sobre o combustível e formam uma barreira que impede o contato com o oxigênio atmosférico.
 
 ## Condutividade elétrica em compostos moleculares
 
@@ -271,6 +276,22 @@ Contudo, há duas exceções de alta relevância que caem com frequência em pro
 > [!exemplo]
 > **Condutividade da Água em Combate a Incêndio**
 > A água destilada é má condutora elétrica. Todavia, a água encanada e a água de rios e reservatórios utilizada pelos caminhões de combate a incêndio contém cátions (Ca²⁺, Mg²⁺, Na⁺) e ânions (Cl⁻, SO₄²⁻) dissolvidos que a tornam fortemente condutora.
-> Por esse motivo, as equipes de bombeiros nunca aplicam jato compacto de água sobre equipamentos elétricos energizados antes do corte da alimentação elétrica do prédio, evitando acidentes fatais por choque elétrico.
+> Por esse motivo, as equipes de servidores nunca aplicam jato compacto de água sobre equipamentos elétricos energizados antes do corte da alimentação elétrica do prédio, evitando acidentes fatais por choque elétrico.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+| Interação | Ocorre entre | Exemplo |
+| --- | --- | --- |
+| Dipolo induzido (London) | Moléculas apolares | CH₄, CO₂, O₂ |
+| Dipolo permanente | Moléculas polares sem H-F, H-O ou H-N | HCl, SO₂ |
+| Ligação de hidrogênio | H ligado a F, O ou N | H₂O, NH₃, HF |
+| Íon-dipolo | Íon e molécula polar | Na⁺ em água |
+
+### Para fixar
+
+- Ordem de intensidade: London < dipolo permanente < ligação de hidrogênio < íon-dipolo.
+- Ligação de hidrogênio exige H ligado diretamente a F, O ou N.
+- Quanto mais forte a interação, maior o ponto de ebulição.
+- Entre moléculas parecidas, a de maior massa e maior superfície ferve a temperatura mais alta.
+- Água, amônia e HF têm pontos de ebulição anômalos por causa das ligações de hidrogênio.
+- Polar dissolve polar; apolar dissolve apolar.

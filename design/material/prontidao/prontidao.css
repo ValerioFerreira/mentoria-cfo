@@ -9,7 +9,7 @@
   --p-on-ink:#f2f5f9; --p-on-ink-m:#9fb0c6; --p-strong:#c6cfda;
   --p-teo:#2563eb; --p-teo-s:rgb(37 99 235 / .08); --p-rev:#7c3aed; --p-rev-s:rgb(124 58 237 / .08);
   --p-fix:#d9640f; --p-fix-s:rgb(217 100 15 / .09); --p-que:#059669; --p-que-s:rgb(5 150 105 / .08);
-  --f-disp:"Barlow Condensed","Noto Sans","Noto Sans Math"; --f-body:"Public Sans","Noto Sans","Noto Sans Math"; --f-mono:"IBM Plex Mono","Noto Sans Math";
+  --f-disp:"Barlow Condensed","Noto Sans","Noto Sans Math"; --f-body:"Public Sans","Noto Sans","Noto Sans Math"; --f-mono:"IBM Plex Mono","Noto Sans","Noto Sans Math";
 }
 @page{size:210mm 297mm;margin:21mm 18mm 24mm 18mm}
 @page cover{margin:0}
@@ -170,7 +170,7 @@ code,kbd,samp{font-family:var(--f-mono);font-size:.9em}
 .sec-k.k-fix{color:var(--p-fix)}
 
 /* ===== corpo ===== */
-.chapbody{break-before:page}
+.chapbody{break-before:page;overflow-wrap:anywhere}
 .sec.mapa{background:var(--p-rev-s);border-radius:.3em;padding:.9em 1em .6em;margin-top:1.2em}
 .sec.mapa h2{border-bottom-color:var(--p-rev);margin:0}
 .sec.mapa .n{color:var(--p-rev)}
@@ -180,7 +180,7 @@ code,kbd,samp{font-family:var(--f-mono);font-size:.9em}
 .sec.mapa .tb th{background:#fff}
 
 /* ===== partes do volume (questões, mapa, encerramento) ===== */
-.part{break-before:page}
+.part{break-before:page;overflow-wrap:anywhere}
 .part-h{display:grid;grid-template-columns:40mm 1fr;gap:1em;align-items:center;margin-bottom:.8em;break-inside:avoid}
 .part-h .masc{float:none;width:40mm;height:40mm;margin:0}
 .part-h h2.pt{margin:0}

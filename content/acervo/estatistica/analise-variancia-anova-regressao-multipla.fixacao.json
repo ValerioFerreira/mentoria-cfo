@@ -1,0 +1,56 @@
+{
+  "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2775133",
+      "classificacao": "AOCP - 2022 - POLITEC-AP - Perito Criminal - Área Estatística",
+      "enunciado": "O Laboratório Técnico Científico de um estado afirma que, na fabricação de um produto tóxico, um insumo muito importante é o AN, que é obtido em um processo químico de conversão de AA em AN. A porcentagem de AA perdida, com AN não absorvido, é importante na determinação do rendimento do processo. Aplicou-se um modelo linear aos dados que correspondem a 21 observações dessas variáveis envolvidas no processo, sendo Y a parcela não absorvida e X1, X2 e X3 as variáveis independentes envolvidas no processo. O ajuste de um modelo linear aos dados com o objetivo de prever o valor de Y, com os valores das variáveis X1, X2 e X3, forneceu os resultados dos quadros a seguir:\n\n![Fórmula](/q-img/69d541d467d3bc0c28be1c2e8f5a9466327b54857c054cd84195a90c48287577)\n\nQuadro da Análise da Variância\n\n![Fórmula](/q-img/69afa3cf4145a9ff3e7ecba172b4d5fe2ac0d8881c9424f32f1cf1c3e949f68c)\n\n**R**<sup>2</sup> **= 91,3577 %**\n\nConsiderando os resultados apresentados, é correto afirmar que",
+      "alternativas": {
+        "A": "Incorreta. A equação omite o termo de intercepto estimado (-39,9197) presente no modelo completo com termo constante.",
+        "B": "Incorreta. Um valor-p elevado indica ausência de significância estatística do regressor, e não maior relevância prática.",
+        "C": "Incorreta. valor-p ≈ 0 leva a rejeitar a hipótese de que todos os coeficientes sejam zero; o modelo é significativo, e não o contrário.",
+        "D": "Incorreta. A proporção de variância explicada informada no quadro atinge 91,3577%, e não o valor residual complementar.",
+        "E": "Correta. com n = 21 observações e k = 3 variáveis explicativas, os graus de liberdade da estatística F são k = 3 e n − (k + 1) = 17."
+      },
+      "gabarito": "E",
+      "comentario": "Na regressão linear múltipla, a estatística F do teste global compara a variação explicada pelo modelo com a variação residual. Os graus de liberdade do numerador são o número de variáveis explicativas, k = 3. Os do denominador são o tamanho da amostra menos o número de parâmetros estimados (as 3 inclinações e a constante): n − (k + 1) = 21 − 4 = 17, como aparece na linha Residual do quadro. Logo, a estatística F tem 3 e 17 graus de liberdade.",
+      "trecho": "estatistica/a13/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_322_84b44b",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Em um modelo de regressão linear múltipla com 3 variáveis explicativas e intercepto, ajustado a 25 observações, a soma de quadrados dos resíduos é 63. Assinale a opção que indica o estimador não viesado da variância dos erros.",
+      "alternativas": {
+        "A": "Incorreta. O valor 9,00 surge ao dividir a soma de quadrados por um número incorreto de graus de liberdade do modelo.",
+        "B": "Incorreta. O valor 2,86 resulta caso o candidato aplique divisão pelo total de graus de liberdade do teste de hipóteses.",
+        "C": "Correta. O estimador não viciado é o quadrado médio dos resíduos: s² = SQR / (n - p) = 63 / (25 - 4) = 63 / 21 = 3,00.",
+        "D": "Incorreta. O valor 2,63 decorre de dividir erroneamente a soma dos quadrados pelo total de dados deduzido de um só termo.",
+        "E": "Incorreta. O valor 2,52 representa o Erro Quadrático Médio viciado obtido pela divisão pelo tamanho bruto n = 25 da amostra."
+      },
+      "gabarito": "C",
+      "comentario": "O estimador não viciado da variância populacional dos erros estocásticos sigma² em uma regressão linear múltipla é o Quadrado Médio dos Resíduos (QMR). Sua fórmula divide a soma dos quadrados dos resíduos pelos respectivos graus livres: s² = SQR / (n - p). Como temos k = 3 explicativas e intercepto, p = 4. Substituindo: s² = 63 / (25 - 4) = 63 / 21 = 3,00. Portanto, a resposta correta é a letra C.",
+      "trecho": "estatistica/a13/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_323_a492b6",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Um modelo de regressão linear múltipla com intercepto e 4 variáveis explicativas é estimado com 30 observações. Assinale a opção que indica o número de graus de liberdade dos resíduos.",
+      "alternativas": {
+        "A": "Incorreta. O valor 29 corresponde aos graus de liberdade da variabilidade total da amostra (GL_Total = n - 1).",
+        "B": "Incorreta. O valor 4 expressa a quantidade de variáveis explicativas e os graus de liberdade da regressão (GL_Modelo = k).",
+        "C": "Incorreta. O valor 26 decorre de subtrair apenas os regressores angulares sem descontar o intercepto linear global.",
+        "D": "Correta. Os graus de liberdade dos resíduos equivalem a n - p = n - k - 1 = 30 - 4 - 1 = 25 graus livres.",
+        "E": "Incorreta. O valor 30 indica o número bruto de observações que compõem a base de dados amostral inicial."
+      },
+      "gabarito": "D",
+      "comentario": "Em um modelo de regressão linear múltipla com intercepto e k regressores, o número total de coeficientes a estimar é p = k + 1. Com 4 variáveis explicativas e o intercepto, estimam-se p = 5 parâmetros. Os graus de liberdade associados à soma dos quadrados dos resíduos são dados pela dedução amostral: GL_Residuos = n - p = 30 - 5 = 25. A alternativa correta é a letra D.",
+      "trecho": "estatistica/a13/s02"
+    }
+  ]
+}

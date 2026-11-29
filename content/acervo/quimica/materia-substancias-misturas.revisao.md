@@ -25,3 +25,15 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+## Resposta do autor
+
+1. Remissões ao material-base: não há mais nenhuma no texto nem em `fontes`; a referência antiga (livro não aberto nesta rodada) foi trocada pelas fontes consultadas em 25/11/2026.
+2. Exemplos: o exercício resolvido antigo foi substituído por dois novos, autorais. O antigo tratava o óleo vegetal como uma substância só, o que é errado.
+3. Erros corrigidos de passagem: bizu das "letras maiúsculas" (agora conta elementos), granito tratado como polifásico com quatro fases, ouro 24 quilates como 100%, gases nobres como incapazes de se ligar, diagramas sem acentos.
+4. Acréscimos: distinção entre substância pura, simples e composta; misturas eutéticas e azeotrópicas (menção); soluções, coloides e suspensões; roteiro de contagem de fases.
+5. Fixação refeita com quatro questões reais (AOCP) das candidatas. validador sem erros.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura parcial (MÉDIA): tabelas, quadros e Para fixar. Conferidos: fórmulas e usos das substâncias do cotidiano, matéria/corpo/objeto, tabela de pureza x simples/composta, alotropia, tabela de sistemas e fases, misturas gasosas monofásicas, solução/coloide/suspensão, pegadinhas (leite, água com gelo, ouro 18 e 24 quilates), exercícios (4 fases e 4 substâncias; 3 simples, 1 composta, 3 elementos, 1 fase). Fixação: gabaritos conferidos com o banco. Corrigido para neutralidade: objetivo que citava 'serviço de bombeiros' passou a 'segurança contra incêndios'. Observação de forma: fórmulas entre crases.

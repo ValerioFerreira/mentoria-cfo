@@ -8,13 +8,13 @@ edital: ["geral:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-81"
-fontes: ["material-base: informatica/a09"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Writer (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a09/s02", "partes": "todas"}]
 blocos: [{"titulo": "A Barra Lateral e seus painéis integrados", "trecho": "informatica/a09/s02"}, {"titulo": "O Menu Arquivo: ciclo de vida do documento e exportação", "trecho": "informatica/a09/s02"}, {"titulo": "Assinaturas digitais e a sintaxe de impressão", "trecho": "informatica/a09/s02"}, {"titulo": "O Menu Editar: histórico, manipulação e Colar Especial", "trecho": "informatica/a09/s02"}, {"titulo": "Rastreamento de alterações e comentários", "trecho": "informatica/a09/s02"}, {"titulo": "Localizar e Substituir com expressões regulares", "trecho": "informatica/a09/s02"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s02"}]
 ---
-A produtividade operacional no LibreOffice Writer fundamenta-se no domínio integrado de suas estruturas laterais e dos dois primeiros menus horizontais da aplicação: o Menu Arquivo e o Menu Editar. No cotidiano administrativo dos corpos de bombeiros e das polícias militares, o gerenciamento seguro de documentos, a exportação em formatos de arquivamento perene e a edição colaborativa com controle de versões são rotinas críticas para a validade de boletins e relatórios periciais.
+A produtividade operacional no LibreOffice Writer fundamenta-se no domínio integrado de suas estruturas laterais e dos dois primeiros menus horizontais da aplicação: o Menu Arquivo e o Menu Editar. No cotidiano administrativo dos órgãos públicos, o gerenciamento seguro de documentos, a exportação em formatos de arquivamento perene e a edição colaborativa com controle de versões são rotinas críticas para a validade de boletins e relatórios periciais.
 
 Para as bancas, esses módulos representam fontes inesgotáveis de questões técnicas. A banca exige com regularidade o conhecimento das abas funcionais da Barra Lateral, a localização exata de comandos de salvamento e exportação, a sintaxe de impressão de páginas, as nuances do Colar Especial e a parametrização de buscas avançadas por expressões regulares no comando Localizar e Substituir. Nesta seção, exploraremos detalhadamente a arquitetura da Barra Lateral, as rotinas completas do Menu Arquivo e os recursos de manipulação textual do Menu Editar.
 
@@ -57,7 +57,7 @@ A Barra Lateral pode ser exibida ou ocultada pelo comando `Exibir → Barra late
 > Atalho da Barra Lateral versus Navegador: Memorize com clareza a distinção cobrada pela banca: **Ctrl + F5** abre e fecha a **Barra Lateral** inteira; a tecla funcional **F5** isolada abre o **Navegador**, seja como aba na Barra Lateral ou como janela flutuante.
 
 > [!exemplo]
-> Em relatórios volumosos de perícia de incêndio, o oficial pode utilizar o Navegador (F5) para arrastar títulos inteiros para cima ou para baixo, reorganizando a estrutura dos capítulos sem precisar recortar e colar blocos manuais de texto.
+> Em relatórios volumosos de perícia de incêndio, o perito pode utilizar o Navegador (F5) para arrastar títulos inteiros para cima ou para baixo, reorganizando a estrutura dos capítulos sem precisar recortar e colar blocos manuais de texto.
 
 ## O Menu Arquivo: ciclo de vida do documento e exportação
 
@@ -178,7 +178,7 @@ Principais comandos do Menu Editar:
 
 ## Rastreamento de alterações e comentários
 
-O LibreOffice Writer disponibiliza uma robusta suíte de auditoria e revisão colaborativa alocada no Menu Editar, sob o submenu **Registrar Alterações**. Esse recurso permite que múltiplos militares revisem minutas de portarias e relatórios operacionais, gravando todas as inclusões, exclusões e formatações para posterior deliberação do oficial comandante.
+O LibreOffice Writer disponibiliza uma robusta suíte de auditoria e revisão colaborativa alocada no Menu Editar, sob o submenu **Registrar Alterações**. Esse recurso permite que múltiplos servidores revisem minutas de portarias e relatórios operacionais, gravando todas as inclusões, exclusões e formatações para posterior deliberação do gerente.
 
 ```mermaid Fluxo de revisão e auditoria no Registrar Alterações
 flowchart TD
@@ -224,7 +224,7 @@ flowchart LR
 1. *Barra Localizar (Ctrl + F):* Abre uma barra compacta na margem inferior da tela. Permite digitar termos e saltar pelas ocorrências no texto com as setas Próximo e Anterior, destacando visualmente os resultados encontrados.
 2. *Diálogo Localizar e Substituir (Ctrl + H):* Abre uma janela suspensa com recursos avançados de varredura textual:
    - *Substituir e Substituir Todos:* Permite trocar termos pontuais ou executar a substituição em massa por todo o documento.
-   - *Diferenciar maiúsculas de minúsculas (Case Sensitive):* Obriga a busca a diferenciar "bombeiro" de "Bombeiro".
+   - *Diferenciar maiúsculas de minúsculas (Case Sensitive):* Obriga a busca a diferenciar "funcionário" de "Funcionário".
    - *Apenas palavras inteiras:* Evita que a busca por "mar" capture a palavra "martelo".
    - *Expressões Regulares:* Habilita a interpretação de caracteres curinga especiais de busca padronizada (RegEx).
 
@@ -238,7 +238,7 @@ No Writer, a sintaxe de expressões regulares é amplamente padronizada:
 | Parâmetro de busca | Finalidade prática no diálogo Ctrl + H | Exemplo de sintaxe |
 | :--- | :--- | :--- |
 | **Diferenciar maiúsculas/minúsculas** | Restringe a correspondência estrita de caixa alta/baixa | Busca "PMPE" e ignora "pmpe" |
-| **Apenas palavras inteiras** | Ignora palavras que contêm o termo como fragmento | Busca "soldado" e ignora "soldados" |
+| **Apenas palavras inteiras** | Ignora palavras que contêm o termo como fragmento | Busca "funcionário" e ignora "funcionários" |
 | **Expressões regulares: circunflexo** | Localiza padrões situados no começo de parágrafos | Início de linha localiza parágrafos iniciados por termo |
 | **Expressões regulares: cifrão** | Localiza padrões situados no final de parágrafos | Ponto final e cifrão localizam fins de parágrafo |
 | **Expressões regulares: tabulação** | Localiza marcas de tabulação física no texto | Substitui tabulações por espaços simples |
@@ -247,14 +247,14 @@ No Writer, a sintaxe de expressões regulares é amplamente padronizada:
 > Atalhos de busca no Writer: No Word, Localizar é `Ctrl + L` e Substituir é `Ctrl + U`. No LibreOffice Writer, Localizar é **Ctrl + F** (Find) e Localizar e Substituir é **Ctrl + H**. No Writer, `Ctrl + L` alinha o parágrafo à esquerda e `Ctrl + U` aplica sublinhado.
 
 > [!exemplo]
-> Para localizar todos os parágrafos que estão completamente vazios em uma ata militar para eliminá-los, basta abrir o diálogo Localizar e Substituir (Ctrl + H), marcar a opção "Expressões regulares", digitar o símbolo circunflexo seguido de cifrão no campo Localizar e deixar o campo Substituir vazio, clicando em "Substituir todos".
+> Para localizar todos os parágrafos que estão completamente vazios em uma ata para eliminá-los, basta abrir o diálogo Localizar e Substituir (Ctrl + H), marcar a opção "Expressões regulares", digitar o símbolo circunflexo seguido de cifrão no campo Localizar e deixar o campo Substituir vazio, clicando em "Substituir todos".
 
 ## Resolução guiada de problema
 
 Acompanhe a aplicação dos conceitos em uma questão de nível superior no padrão das bancas.
 
 > [!resolvido]
-> **Questão contextualizada:** Durante a edição de um boletim interno corporativo no LibreOffice Writer 7, um sargento da Polícia Militar necessita aplicar formatações estruturais e imprimir páginas específicas do relatório. Com base nos comandos e atalhos do aplicativo, analise as afirmativas a seguir:
+> **Questão contextualizada:** Durante a edição de um boletim interno corporativo no LibreOffice Writer 7, um supervisor da polícia necessita aplicar formatações estruturais e imprimir páginas específicas do relatório. Com base nos comandos e atalhos do aplicativo, analise as afirmativas a seguir:
 >
 > I. A Barra Lateral pode ser exibida ou ocultada por meio da combinação de teclas de atalho `Ctrl + F5`.
 > II. Para colar um trecho previamente copiado da área de transferência removendo integralmente todas as suas formatações visuais originais, o usuário pode utilizar o atalho `Ctrl + Alt + Shift + V`.

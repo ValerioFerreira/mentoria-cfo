@@ -1,85 +1,61 @@
 {
   "secao": "matematica/potenciacao-radiciacao",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-11",
   "notas": "",
   "origemFixacao": [
     "content/material/matematica/m01/fixacao.json"
   ],
   "questoes": [
     {
-      "id": "mentoria_mcn_matematica_007_d136ae",
-      "enunciado": "Considerando as regras de potenciação para números reais com base não nula, assinale a opção correta.",
-      "gabarito": "D",
-      "comentario": "Pela definição algébrica formal de expoente negativo, para qualquer base real a diferente de zero e expoente inteiro n, a expressão a⁻ⁿ equivale ao inverso multiplicativo de aⁿ, ou seja, 1 / (aⁿ). As demais alternativas contêm erros conceituais clássicos de potenciação descritos detalhadamente nas propriedades do capítulo teórico deste volume de estudos.",
-      "alternativas": {
-        "A": "Incorreta, pois o produto de potências de mesma base conserva a base e soma os expoentes.",
-        "B": "Incorreta, pois o quadrado da soma é um produto notável que inclui o termo central 2ab.",
-        "C": "Incorreta, pois (2/3)⁻² inverte a fração tornando-se (3/2)² = 9/4, e não 4/9.",
-        "D": "Correta, pois a definição de potência com expoente negativo estabelece a⁻ⁿ = 1 / (aⁿ) para a ≠ 0.",
-        "E": "Incorreta, pois a potência de potência multiplica os expoentes obtendo a^(m · n), e não a soma."
-      },
-      "trecho": "matematica/a01/s03"
-    },
-    {
-      "id": "mentoria_mcn_matematica_008_458426",
-      "enunciado": "Ao simplificar a expressão numérica E = (2¹⁰ − 2⁸) / 2⁶, um analista obteve um número inteiro. Em relação ao valor numérico de E, assinale a opção correta.",
-      "gabarito": "A",
-      "comentario": "Podemos colocar a potência de menor expoente em evidência no numerador da fração: 2⁸ · (2² - 1) = 2⁸ · (4 - 1) = 2⁸ · 3. Dividindo pela potência do denominador 2⁶, simplificamos as bases subtraindo os expoentes: 2⁸ / 2⁶ = 2⁸⁻⁶ = 2² = 4. Multiplicando pelo fator restante: 4 · 3 = 12 unidades inteiras como resultado.",
-      "alternativas": {
-        "A": "Correta, pois colocando 2⁸ em evidência temos 2⁸·(3)/2⁶ = 2²·3 = 4·3 = 12 unidades inteiras.",
-        "B": "Incorreta, pois 8 decorre de subtrair incorretamente os termos sem colocar o fator em evidência.",
-        "C": "Incorreta, pois 16 resultaria de considerar apenas 2¹⁰ / 2⁶ = 2⁴ = 16, ignorando o termo subtraído.",
-        "D": "Incorreta, pois 6 decorre de divisão inadequada dos expoentes em vez de subtração das ordens.",
-        "E": "Incorreta, pois 4 corresponde apenas à potência 2² isolada, esquecendo o produto por três."
-      },
-      "trecho": "matematica/a01/s03"
-    },
-    {
-      "id": "mentoria_mcn_matematica_010_7ac7c1",
-      "enunciado": "Ao efetuar a racionalização da fração 6 / √3, obtém-se uma expressão simplificada sem radical no denominador. Assinale a opção que indica essa expressão.",
+      "id": "tec_2016996",
       "gabarito": "E",
-      "comentario": "Para eliminar a raiz quadrada irracional do denominador da fração, multiplica-se o numerador e o denominador pelo fator racionalizante √3. No numerador obtemos o produto 6 · √3 = 6√3. No denominador temos a raiz √3 · √3 = 3. Dividindo os coeficientes inteiros externos: 6√3 / 3 = 2√3 na forma simplificada final.",
+      "comentario": "Escreva tudo na mesma base. Como 16 = 2⁴, temos 16⁸ = (2⁴)⁸ = 2³². Tomar a metade da metade é dividir por 2 e por 2, isto é, dividir por 4 = 2². Pela regra do quociente de mesma base, 2³² ÷ 2² = 2³⁰. Note que dividir a potência não divide a base nem o expoente pela metade: o que muda é o expoente, por subtração.",
       "alternativas": {
-        "A": "Incorreta, pois 3√3 decorreria de dividir 6 por 2 em vez de dividir pelo denominador 3.",
-        "B": "Incorreta, pois o radicando original da operação é o número 3 e não o número 2.",
-        "C": "Incorreta, pois 3 eliminaria incorretamente o radical presente no numerador após a racionalização.",
-        "D": "Incorreta, pois 6√3 não simplificou a fração pelo denominador três obtido no processo.",
-        "E": "Correta, pois multiplicando por √3/√3 obtemos 6√3/3, cuja divisão simplificada resulta exatamente em 2√3."
-      },
-      "trecho": "matematica/a01/s03"
+        "A": "Errada: 4⁸ = 2¹⁶, muito menor que 2³⁰.",
+        "B": "Errada: 8⁴ = 2¹², não resulta da divisão por 4.",
+        "C": "Errada: 4¹⁶ = 2³², que é o próprio número, sem dividir.",
+        "D": "Errada: 2⁸ equivale a dividir o expoente por 4, o que não é permitido.",
+        "E": "Correta: 2³² dividido por 2² dá 2³⁰."
+      }
+    },
+    {
+      "id": "tec_1901245",
+      "gabarito": "D",
+      "comentario": "Agrupe fatores para formar potências de 10, pois 2 · 5 = 10. Com 5²³ e 2³⁰, saem 23 pares: 5²³ · 2²³ = 10²³. Restam 2⁷ = 128. Assim, N = 128 · 10²³, que é 128 seguido de 23 zeros. Contando, são 3 + 23 = 26 algarismos. Esse recurso vale sempre que aparecem juntas potências de 2 e de 5.",
+      "alternativas": {
+        "A": "Errada: 23 conta apenas os zeros, sem o número 128.",
+        "B": "Errada: 24 trata o fator restante como se tivesse um algarismo.",
+        "C": "Errada: 25 trata o fator restante como se tivesse dois algarismos.",
+        "D": "Correta: 128 tem três algarismos e há 23 zeros, total 26.",
+        "E": "Errada: 27 conta um algarismo a mais do que o fator 128 tem."
+      }
+    },
+    {
+      "id": "tec_1427352",
+      "gabarito": "D",
+      "comentario": "Use a paridade do expoente. Com base −1, expoente ímpar dá −1 e expoente par dá +1. Em I, 2n + 1 é ímpar, logo −1. Em II, 2n é par, logo +1. Em III, n(n − 1) é produto de consecutivos, sempre par, logo +1. Em IV, zero elevado a expoente natural não nulo dá 0. Em V, número não nulo elevado a zero dá 1.",
+      "alternativas": {
+        "A": "Errada: IV vale 0, e não 1.",
+        "B": "Errada: III tem expoente par, portanto vale +1.",
+        "C": "Errada: IV vale 0 e V vale 1; a ordem foi trocada.",
+        "D": "Correta: A sequência −1, +1, +1, 0, 1 aplica as cinco regras.",
+        "E": "Errada: I tem expoente ímpar, portanto vale −1."
+      }
+    },
+    {
+      "id": "tec_1901246",
+      "gabarito": "C",
+      "comentario": "Todo quadrado perfeito termina em 0, 1, 4, 5, 6 ou 9, porque esses são os finais possíveis de n² para n de 0 a 9. Um número que termina em 2, 3, 7 ou 8 nunca é quadrado perfeito. Entre as opções, 500235217 termina em 7, o que basta para excluí-lo sem extrair a raiz. O critério só serve para descartar: terminar em dígito permitido não garante que o número seja quadrado.",
+      "alternativas": {
+        "A": "Errada: Termina em 9, final possível de um quadrado.",
+        "B": "Errada: Termina em 1, final possível de um quadrado.",
+        "C": "Correta: Termina em 7, final impossível para um quadrado perfeito.",
+        "D": "Errada: Termina em 4, final possível de um quadrado.",
+        "E": "Errada: Termina em 6, final possível de um quadrado."
+      }
     }
   ],
-  "descartes": [
-    {
-      "id": "tec_4059636",
-      "banca": "CPCON UEPB",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca CPCON UEPB, 2025).",
-      "trecho": "matematica/a01/s03"
-    },
-    {
-      "id": "tec_3372166",
-      "banca": "CMRJ",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca CMRJ, 2024).",
-      "trecho": "matematica/a01/s03"
-    },
-    {
-      "id": "mentoria_mcn_matematica_009_202ab3",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca Inédita MentorIA, ano recente).",
-      "trecho": "matematica/a01/s03"
-    },
-    {
-      "id": "mentoria_mcn_matematica_011_95128f",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca Inédita MentorIA, ano recente).",
-      "trecho": "matematica/a01/s03"
-    },
-    {
-      "id": "mentoria_mcn_matematica_012_169546",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca Inédita MentorIA, ano recente).",
-      "trecho": "matematica/a01/s03"
-    }
-  ]
+  "ineditas": [],
+  "descartes": []
 }

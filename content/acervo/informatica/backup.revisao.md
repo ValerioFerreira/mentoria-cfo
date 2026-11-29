@@ -25,3 +25,15 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 7 frases reescritas (direcionamento), 0 nomes de banca generalizados; fontes: 5 capítulos: removida 'Apostila Base MentorIA - Informática para Concursos Policiais e Militares' (ficam CERT.br e Stallings)
+
+## Resposta do autor
+
+1. Remissões ao material-base: nenhuma restou. `fontes` agora traz a documentação da Microsoft consultada; CERT.br e Stallings saíram por não terem sido abertos nesta rodada.
+2. Corrigido: a ligação do backup com "autenticidade", a menção ao atributo A em ext4, a expressão "último backup de qualquer tipo" e as promessas absolutas sobre a nuvem.
+3. Acrescentado: disponibilidade (ponto controverso), RAID 1, mídias, referências do incremental e do diferencial em rotinas mistas, acompanhamento das rotinas e a parte **Backup e restauração no Windows** (págs.-base sem texto; sem entrada em `blocos`).
+4. O exercício resolvido ganhou título próprio (atualizado em `blocos`).
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura das partes centrais (atributo de arquivamento, cinco modalidades, tabela incremental x diferencial com restauração, RTO/RPO, 3-2-1, recursos do Windows) e do parecer anterior: remissões e fontes corrigidas. Regras do atributo A conferidas, inclusive a nuance de rotinas mistas.

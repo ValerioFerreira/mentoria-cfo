@@ -22,6 +22,9 @@ async function main() {
     const txt = readFileSync(resolve(IN_DIR, f), "utf8");
     for (const m of txt.matchAll(/\/q-img\/([0-9a-f]{64})/g)) shas.add(m[1]);
   }
+  // acervo de seções: o cache das questões dos PDFs por tema (material-questoes.ts --acervo-pdf)
+  const acervo = resolve(ROOT, "pipeline", ".cache", "acervo", "questoes", "_pdf.json");
+  if (existsSync(acervo)) for (const m of readFileSync(acervo, "utf8").matchAll(/\/q-img\/([0-9a-f]{64})/g)) shas.add(m[1]);
   mkdirSync(OUT_DIR, { recursive: true });
   let novas = 0;
   let faltam = 0;

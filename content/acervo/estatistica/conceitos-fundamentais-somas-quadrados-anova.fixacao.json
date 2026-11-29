@@ -1,0 +1,71 @@
+{
+  "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m13/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2774989",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2024,
+      "orgao": "Polícia Científica-PR",
+      "cargo": "Perito Oficial",
+      "assunto": "Análise de Variância (ANOVA)",
+      "enunciado": "Suponha que se deseje comparar, em média, a quantidade de certo produto tóxico apreendido, por ocorrência, nas cidades A, B, C e D. Então, para um período de tempo, obtiveram-se n<sub>A</sub> = n<sub>B</sub> = n<sub>C</sub> = n<sub>D</sub> = n registros dos pesos do produto apreendido em cada cidade. Analisando os números, verificou-se que eles seguem a Distribuição Normal de Probabilidade e têm mesma variância. Assim, para testar a hipótese de que os pesos do produto apreendido são iguais na média, ou seja, a hipótese nula H<sub>0</sub> = μ<sub>A</sub> = μ<sub>B</sub> = μ<sub>C</sub> = μ<sub>D</sub> = μ, deve-se aplicar aos dados a técnica estatística",
+      "gabarito": "D",
+      "comentario": "A questão pede a técnica para comparar, ao mesmo tempo, as médias de quatro populações independentes (cidades A, B, C e D), com dados normais e de mesma variância. Com só duas populações, usa-se o teste t de Student. Com três ou mais, fazer vários testes t, dois a dois, aumenta a chance total de cometer o erro tipo I (rejeitar uma hipótese nula verdadeira). Por isso se usa a análise da variância (ANOVA), que testa de uma vez H₀: μA = μB = μC = μD, comparando a variação entre os grupos com a variação dentro deles pela estatística F. Normalidade e variâncias iguais são justamente os pressupostos da ANOVA.",
+      "alternativas": {
+        "A": "Incorreta. O teste t clássico de Student destina-se à comparação das médias de no máximo duas populações independentes.",
+        "B": "Incorreta. O teste F aplicado à razão de variâncias avalia a homoscedasticidade entre dois grupos, não a comparação simultânea de quatro médias.",
+        "C": "Incorreta. A versão de Aspin-Welch é uma variante do teste t para duas amostras heteroscedásticas, não se aplicando a quatro grupos.",
+        "D": "Correta. A Análise de Variância é o método estatístico padronizado para contrastar as médias de três ou mais populações simultaneamente.",
+        "E": "Incorreta. o teste t pareado compara duas médias em amostras dependentes, formadas por pares de observações ligadas (como o mesmo indivíduo antes e depois); aqui são quatro cidades independentes."
+      },
+      "trecho": "estatistica/a14/s01"
+    },
+    {
+      "id": "tec_788433",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2018,
+      "orgao": "SUSIPE-PA",
+      "cargo": "Estatístico",
+      "assunto": "Teste de Kruskal-Wallis",
+      "enunciado": "O teste de Kruskal-Wallis é um teste que foi desenvolvido com o objetivo de substituir o teste F aplicado na estatística paramétrica, ou seja, sua finalidade é confrontar k amostras. Quanto às pressuposições a respeito da distribuição das observações para a aplicação desse teste, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência **correta**.\n\n( ) As observações são todas independentes.\n\n( ) As k populações são aproximadamente da mesma forma e discretas.\n\n( ) Dentro de uma dada amostra, todas as observações são provenientes de uma mesma população.\n\n( ) As k populações são aproximadamente da mesma forma e contínuas.\n\n( ) As observações são independentes entre as amostras.",
+      "gabarito": "A",
+      "comentario": "O teste de Kruskal-Wallis compara k amostras independentes sem supor normalidade: os dados são substituídos pelos postos (a posição de cada valor no conjunto todo) e se comparam as somas dos postos das amostras. Seus pressupostos clássicos são três: todas as observações são independentes; dentro de cada amostra, as observações vêm da mesma população; e as k populações têm aproximadamente a mesma forma e são contínuas. Assim: 1ª, V; 2ª, F, porque as populações devem ser contínuas, e não discretas (com dados discretos surgem muitos empates de postos); 3ª, V; 4ª, V. A banca julgou a 5ª falsa: o pressuposto é a independência de todas as observações, e não só entre as amostras. As quatro primeiras já bastam: a única alternativa que começa por V – F – V – V é a A.",
+      "alternativas": {
+        "A": "Correta. V (observações independentes), F (as populações devem ser contínuas), V (cada amostra vem de uma só população), V (mesma forma e contínuas) e F.",
+        "B": "Incorreta. a primeira afirmação é verdadeira: a independência de todas as observações é pressuposto do teste.",
+        "C": "Incorreta. a terceira afirmação é verdadeira: dentro de cada amostra, as observações vêm de uma mesma população.",
+        "D": "Incorreta. a primeira e a quarta afirmações são verdadeiras: observações independentes e populações de mesma forma e contínuas.",
+        "E": "Incorreta. a segunda é falsa, pois as populações devem ser contínuas, e não discretas; e a quarta, que diz contínuas, é verdadeira."
+      },
+      "trecho": "estatistica/a14/s01"
+    },
+    {
+      "id": "tec_1421136",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2015,
+      "orgao": "EBSERH",
+      "cargo": "Estatístico",
+      "assunto": "Pressupostos da ANOVA",
+      "enunciado": "A aplicação da técnica da Análise da Variância para verificar a igualdade na média de vários níveis k de um fator supõe que cada observação tem como modelo linear a expressão ![fórmula:1.73](/q-img/f4c4ae3f67e175738e3000e6d9e41a4a1cbc9c1ebb1fb8d56930b49e7f4124af), onde ![fórmula:1.61](/q-img/e93bbb12704f8dc010f272c42ef990de56f18c4539a86b0b34c706cb876d7a55) é a média geral, ![fórmula:1.73](/q-img/476c05838f62951028e1e0650ac013a800dfa5b9e48bbb7ee6e4e1cc9b11ba00) é o efeito do nível i do fator e ![fórmula:1.73](/q-img/6ab4aa21ef2df78e899b1373169450e4e06d168c8a8991e6c4486a4d4e569f41) é o erro aleatório associado à observação j do nível i. Desta forma, é **correto** afirmar que é suposição para o modelo",
+      "gabarito": "B",
+      "comentario": "A questão aborda os pressupostos clássicos da ANOVA de um fator formulada pelo modelo linear yij = μ + αi + εij. Para que as deduções inferenciais da tabela ANOVA e da distribuição F sejam válidas, o termo de erro residual aleatório εij deve satisfazer três premissas fundamentais: independência mútua, distribuição normal com média nula e variância constante σ² em todos os níveis do fator (homoscedasticidade). Consequentemente, o erro segue uma distribuição normal N(0, σ²).",
+      "alternativas": {
+        "A": "Incorreta. O erro residual do modelo linear segue distribuição Normal, e não distribuição t de Student com k graus.",
+        "B": "Correta. O modelo supõe que os erros aleatórios têm distribuição normal com média zero e variância constante em todos os níveis.",
+        "C": "Incorreta. A média geral μ e os efeitos dos tratamentos αi são parâmetros populacionais fixos, e não estatísticas amostrais.",
+        "D": "Incorreta. Os parâmetros do modelo linear são desconhecidos na população, demandando estimação pelo método de mínimos quadrados.",
+        "E": "Incorreta. A variância dos erros deve ser rigorosamente constante entre os diferentes níveis, configurando a homoscedasticidade."
+      },
+      "trecho": "estatistica/a14/s01"
+    }
+  ]
+}

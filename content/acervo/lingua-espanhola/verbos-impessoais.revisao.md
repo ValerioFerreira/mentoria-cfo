@@ -45,3 +45,17 @@ Lido: "Para fixar" e mapas de todos os capítulos; quadros [!lei] comparados com
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 10 frases reescritas (direcionamento), 2 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-25.
+
+1. Fonte "Apostila teórica Aula 09" e obras não consultadas removidas; `fontes` traz páginas do DPD.
+2. Exemplos próprios.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: costura concluída; objetivo preenchido; quadros repetidos e com marcas soltas reorganizados; auxiliar de haber impessoal no singular; incluídas as perífrases de necessidade impessoal; removido o resumo redundante; Fixação criada (3 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: impessoalidade x sujeito oculto e indeterminado, verbos meteorológicos (e uso figurado com concordância), haber existencial em todos os tempos e com auxiliar no singular (puede haber, va a haber), hay x ahí, hacer de clima e tempo decorrido, ser nas horas, estar, se impessoal x passiva reflexa, necessidade impessoal (hay que, se debe, es necesario) conferidos com o DPD; exemplos corretos. Parecer antigo atendido. Corrigido: tabela dizia que a passiva reflexa 'não se usa' com pessoa → 'só pessoa indeterminada, sem a: Se buscan voluntarios' x impessoal com pessoa determinada ('Se busca a los desaparecidos'). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem.

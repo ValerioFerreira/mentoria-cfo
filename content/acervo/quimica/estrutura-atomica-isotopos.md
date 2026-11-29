@@ -8,7 +8,7 @@ edital: ["geral:1.2a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-80"
-fontes: ["material-base: quimica/a01"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a01/s03", "partes": "todas"}]

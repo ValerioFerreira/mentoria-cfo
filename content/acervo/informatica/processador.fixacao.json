@@ -1,0 +1,63 @@
+{
+  "secao": "informatica/processador",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-06",
+  "notas": "",
+  "questoes": [
+    {
+      "id": "tec_3014246",
+      "gabarito": "C",
+      "comentario": "Núcleo é uma unidade física de processamento, com seus próprios circuitos de controle, cálculo e registradores. Thread, nesse contexto, é um fluxo lógico de execução. Com o multithreading simultâneo, um núcleo físico se apresenta ao sistema como dois processadores lógicos, aproveitando partes que ficariam ociosas, sem se transformar em dois núcleos reais.",
+      "alternativas": {
+        "A": "Errada: a definição está invertida, pois os núcleos é que são físicos.",
+        "B": "Errada: os dois termos indicam elementos diferentes do processador.",
+        "C": "Correta: núcleos são físicos e threads são unidades lógicas de execução.",
+        "D": "Errada: um núcleo pode executar mais de um fluxo com multithreading.",
+        "E": "Errada: núcleos processam dados; o armazenamento temporário cabe a registradores e memória."
+      }
+    },
+    {
+      "id": "tec_2647487",
+      "gabarito": "C",
+      "comentario": "Na visão didática, o processador é formado por unidade de controle, unidade lógica e aritmética e registradores. A UC busca, interpreta e coordena a execução das instruções; a ULA realiza cálculos e operações lógicas; os registradores guardam os dados em uso imediato. Disco, unidade óptica, memória RAM e ROM ficam fora do processador.",
+      "alternativas": {
+        "A": "Errada: unidades de disco e de CD ou DVD são periféricos de armazenamento.",
+        "B": "Errada: a memória RAM é externa ao processador e falta a unidade de controle.",
+        "C": "Correta: reúne os três componentes internos fundamentais.",
+        "D": "Errada: a memória ROM não compõe o processador nessa classificação.",
+        "E": "Errada: troca a unidade lógica e aritmética pela memória RAM."
+      }
+    },
+    {
+      "id": "tec_1717445",
+      "gabarito": "A",
+      "comentario": "O ciclo de instrução começa pela busca: o processador lê na memória a instrução cujo endereço está no contador de programa, a partir do cache ou da memória principal, e a leva ao registrador de instrução. Depois vêm a decodificação, a execução e o armazenamento do resultado. Cada alternativa errada descreve uma dessas outras fases.",
+      "alternativas": {
+        "A": "Correta: buscar é ler a instrução na memória para poder interpretá-la.",
+        "B": "Errada: descreve um tipo de instrução de cálculo, não a busca.",
+        "C": "Errada: efetuar cálculos pertence à fase de execução.",
+        "D": "Errada: determinar a ação necessária é a fase de decodificação.",
+        "E": "Errada: gravar o resultado é a fase final de armazenamento."
+      }
+    },
+    {
+      "id": "tec_607295",
+      "gabarito": "A",
+      "comentario": "Com 32 bits de endereço, o processador distingue 2 elevado a 32 posições, o que corresponde a 4.294.967.296 bytes, cerca de 4 GB. Esse é o limite tradicional de memória associado aos sistemas de 32 bits. As demais limitações apontadas não decorrem do tamanho da palavra, pois há processadores de 32 bits com vários núcleos e portas USB.",
+      "alternativas": {
+        "A": "Correta: o espaço de endereçamento tradicional vai até cerca de 4 GB.",
+        "B": "Errada: existem processadores de 32 bits com mais de um núcleo.",
+        "C": "Errada: o tamanho dos discos não fica preso a 40 GB.",
+        "D": "Errada: o suporte a USB não depende da largura da palavra.",
+        "E": "Errada: a velocidade da rede sem fio não é determinada pelos 32 bits."
+      }
+    },
+    {
+      "id": "tec_2191314",
+      "gabarito": "C",
+      "comentario": "O item está certo. CISC significa computador com conjunto complexo de instruções, em geral numeroso e com formatos de tamanhos variados. RISC é o computador com conjunto reduzido, formado por instruções mais simples, de execução geralmente rápida. A quantidade de instruções reconhecidas é, portanto, a diferença mais direta indicada pelos próprios nomes, sem que isso signifique maior velocidade do CISC."
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

@@ -1,7 +1,7 @@
 ---
 id: "informatica/autenticacao"
 titulo: "Autenticação e seus fatores"
-objetivo: ""
+objetivo: "Diferenciar os fatores de autenticação e reconhecer quando há autenticação em dois fatores ou multifator."
 materias: ["informatica"]
 base: [{"aula": "informatica/a02", "paginas": "35-43"}]
 edital: ["geral:3.6", "pcpe:3.4"]
@@ -10,13 +10,18 @@ status: "APROVADO"
 autor: "AGENTE-MATC-57"
 fontes: ["ISO/IEC 27001: Tecnologia da Informação - Técnicas de Segurança. ABNT, 2013.", "NIST SP 800-63B: Digital Identity Guidelines - Authentication and Lifecycle Management.", "Stallings, William. Criptografia e Segurança de Redes: Princípios e Práticas. 6ª Edição."]
 notas: ""
-costura: "pendente"
-origem: [{"trecho": "informatica/a02/s04", "partes": ["UTENTICIDADE: Conceito e Princípios de Validação de Identidade", "Fator de Conhecimento: O que você sabe?", "Fator de Inerência: O que você é? (Biometria)", "Método de Autenticação: O que você tem?", "Autenticação Forte, Multifator e em Dois Fatores"]}]
-blocos: [{"titulo": "UTENTICIDADE: Conceito e Princípios de Validação de Identidade", "trecho": "informatica/a02/s04"}, {"titulo": "Fator de Conhecimento: O que você sabe?", "trecho": "informatica/a02/s04"}, {"titulo": "Fator de Inerência: O que você é? (Biometria)", "trecho": "informatica/a02/s04"}, {"titulo": "Método de Autenticação: O que você tem?", "trecho": "informatica/a02/s04"}, {"titulo": "Autenticação Forte, Multifator e em Dois Fatores", "trecho": "informatica/a02/s04"}]
+costura: "feita"
+origem: [{"trecho": "informatica/a02/s04", "partes": ["Autenticidade: Conceito e Princípios de Validação de Identidade", "Fator de Conhecimento: O que você sabe?", "Fator de Inerência: O que você é? (Biometria)", "Método de Autenticação: O que você tem?", "Autenticação Forte, Multifator e em Dois Fatores"]}]
+blocos: [{"titulo": "Autenticidade: Conceito e Princípios de Validação de Identidade", "trecho": "informatica/a02/s04"}, {"titulo": "Fator de Conhecimento: O que você sabe?", "trecho": "informatica/a02/s04"}, {"titulo": "Fator de Inerência: O que você é? (Biometria)", "trecho": "informatica/a02/s04"}, {"titulo": "Método de Autenticação: O que você tem?", "trecho": "informatica/a02/s04"}, {"titulo": "Autenticação Forte, Multifator e em Dois Fatores", "trecho": "informatica/a02/s04"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Autenticar é provar ao sistema que o usuário é quem diz ser. Para isso, combinam-se fatores de três tipos: algo que a pessoa sabe, algo que ela tem e algo que ela é. As provas cobram a classificação de cada método, os riscos das senhas fracas e a diferença entre usar dois fatores distintos e usar duas vezes o mesmo fator.
 
-## UTENTICIDADE: Conceito e Princípios de Validação de Identidade
+> [!objetivos]
+> - Classificar senhas, PIN, tokens, cartões e biometria entre os três fatores.
+> - Reconhecer os ataques contra senhas e as boas práticas para evitá-los.
+> - Explicar o funcionamento das senhas de uso único (OTP).
+> - Distinguir autenticação em dois fatores, multifator e autenticação forte.
+## Autenticidade: Conceito e Princípios de Validação de Identidade
 
 A autenticidade (termo frequentemente referenciado em catálogos e provas como UTENTICIDADE em decorrência de cortes tipográficos em títulos capitulares) é a propriedade de segurança que garante que uma entidade, mensagem ou transação procede de fato da origem declarada, correspondendo à identidade real afirmada.
 
@@ -186,15 +191,32 @@ Embora bancas examinadoras e usuários comuns frequentemente utilizem esses voc�
 |---|---|---|---|
 | Senha alfanumérica + PIN numérico | Sabe + Sabe | Unifator duplo (mesma categoria) | Fraco; vulnerável se a mente for comprometida |
 | Senha corporativa + Token TOTP no app | Sabe + Tem | 2FA / MFA / Autenticação Forte | Elevadíssima proteção contra vazamentos |
-| Cartão com chip inteligente + Biometria digital | Tem + É | 2FA / MFA / Autenticação Forte | Padrão militar; impede uso por terceiros |
+| Cartão com chip inteligente + Biometria digital | Tem + É | 2FA / MFA / Autenticação Forte | Padrão de alta segurança; impede uso por terceiros |
 | Senha + Cartão smartcard + Leitura de íris | Sabe + Tem + É | MFA de Três Fatores (Autenticação Forte) | Máxima blindagem para áreas de inteligência |
 
 > [!resolvido]
-> Questão de Concurso: Um analista de segurança recomendou a implantação de um mecanismo para proteger os servidores centrais de uma corporação militar. Ele propôs que os administradores digitem uma senha mestre de 16 caracteres e, logo após, digitem uma contrassenha numérica gerada a partir da data de admissão no órgão. O procedimento proposto implementa autenticação multifator (MFA)?
+> Questão de Concurso: Um analista de segurança recomendou a implantação de um mecanismo para proteger os servidores centrais de uma instituição pública. Ele propôs que os administradores digitem uma senha mestre de 16 caracteres e, logo após, digitem uma contrassenha numérica gerada a partir da data de admissão no órgão. O procedimento proposto implementa autenticação multifator (MFA)?
 > **Resolução Passo a Passo**:
 > 1. Analisa-se a primeira credencial: a senha mestre de 16 caracteres baseia-se em informação mentalmente memorizada, enquadrando-se como fator de conhecimento ("o que você sabe").
 > 2. Analisa-se a segunda credencial: a contrassenha numérica derivada de uma data de admissão é igualmente uma informação intelectual memorizada ou dedutível, classificando-se também como fator de conhecimento ("o que você sabe").
 > 3. Conclui-se que o procedimento emprega dois segredos pertencentes à mesma classe taxonômica.
 > **Conclusão**: O procedimento não implementa autenticação multifator nem 2FA legítimo. Trata-se de autenticação em etapa dupla baseada exclusivamente em conhecimento, mantendo as vulnerabilidades típicas do fator senha.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela associa cada fator a seus exemplos.
+
+| Fator | Pergunta | Exemplos |
+| --- | --- | --- |
+| Conhecimento | O que você sabe? | Senha, PIN, pergunta de segurança |
+| Posse | O que você tem? | *Token*, cartão inteligente, celular com código |
+| Inerência | O que você é? | Impressão digital, face, íris, voz |
+
+### Para fixar
+
+- Os três fatores de autenticação são conhecimento, posse e inerência.
+- Senha e PIN são fatores de conhecimento; *token* e cartão inteligente, de posse; biometria, de inerência.
+- Autenticação em dois fatores exige fatores de tipos diferentes, e não duas senhas.
+- Autenticação multifator usa dois ou mais fatores de tipos distintos.
+- Senhas de uso único (OTP) valem para uma só entrada ou por poucos segundos.
+- Senhas longas, sem reaproveitamento entre serviços, dificultam a força bruta.

@@ -41,3 +41,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+## Resposta do autor
+
+1. Costura feita; objetivo reescrito; referência "material-base" e livro não aberto retirados de `fontes`.
+2. Exemplo do deslocamento (62 para 77 mL) repetia o do material-base: trocado por números próprios. Diagrama solto do densímetro trocado por tabela.
+3. Acréscimos: propriedades intensivas e extensivas, solubilidade e escala de Mohs, tabela de densidades, cálculo de volume pela densidade, casos em que um critério de pureza engana (eutético, azeótropo, densidade), roteiro e exercício resolvido.
+4. A dilatação anômala está tratada na seção de estados físicos; aqui há só a menção necessária à densidade.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura parcial (BASE): tabelas, quadros e Para fixar. Refeitos: volume por deslocamento e densidade 8,9 g/cm³, volume de 316 g de solvente (400 mL). Conferidos dureza x tenacidade, critérios de pureza (X, Y, Z), tabela de propriedades, densidades (gasolina, etanol, água, ferro, chumbo, mercúrio), densímetro e flutuação. Fixação: gabaritos conferidos com o banco. Sem correções.

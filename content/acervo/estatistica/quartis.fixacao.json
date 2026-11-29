@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/quartis",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-38",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m03/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_624616",
+      "gabarito": "B",
+      "comentario": "Os quartis dividem os dados ordenados em quatro partes com 25% cada. Primeira afirmação: Q1 deixa 1/4 dos dados abaixo e 3/4 acima; a afirmação inverte isso, então é falsa. Segunda: Q3 deixa 3/4 dos dados abaixo e 1/4 acima; é verdadeira. Terceira: a mediana é o segundo quartil, Q2, que deixa metade dos dados de cada lado; Q3 não é a mediana, então é falsa. Quarta: a distância interquartílica é DIQ = Q3 − Q1 e mede a faixa dos 50% centrais dos dados; é verdadeira. Sequência: F, V, F, V.",
+      "alternativas": {
+        "A": "Incorreta. A primeira afirmação é falsa, pois Q1 tem 1/4 dos dados abaixo e 3/4 acima, e a segunda é verdadeira.",
+        "B": "Correta. F, V, F, V: Q1 tem 1/4 abaixo, Q3 tem 3/4 abaixo, a mediana é Q2 e DIQ = Q3 − Q1.",
+        "C": "Incorreta. A terceira afirmação é falsa: a mediana é Q2, e Q3 deixa 75% dos dados abaixo dele.",
+        "D": "Incorreta. A primeira afirmação é falsa: ela põe 3/4 dos dados abaixo de Q1, quando o certo é 1/4.",
+        "E": "Incorreta. A quarta afirmação é verdadeira, pois a distância interquartílica é Q3 − Q1."
+      },
+      "trecho": "estatistica/a02/s03"
+    },
+    {
+      "id": "tec_3616113",
+      "gabarito": "C",
+      "comentario": "As medidas separatrizes dividem os dados em proporções acumuladas pré-definidas. Com a Mediana (Q2) = 600, sabe-se que cinquenta por cento dos estudantes obtiveram pontuação menor ou igual a 600 pontos, e cinquenta por cento obtiveram nota maior ou igual a 600. A alternativa C traduz exatamente a definição conceitual de mediana. As demais opções trazem erros de cálculo da amplitude interquartílica, confusão com a moda ou interpretações equivocadas de percentis.",
+      "alternativas": {
+        "A": "Incorreta. A amplitude interquartílica requer o conhecimento explícito do terceiro quartil.",
+        "B": "Incorreta. Q1 indica posição de 25% acumulados e não o valor de maior frequência.",
+        "C": "Correta. A mediana de 600 estabelece que metade dos estudantes obteve nota menor ou igual a 600.",
+        "D": "Incorreta. P80 indica que 80% dos alunos obtiveram nota menor ou igual a 750.",
+        "E": "Incorreta. Q3 não é necessariamente a média aritmética entre Q2 e P80."
+      },
+      "trecho": "estatistica/a02/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_103_8644ad",
+      "gabarito": "B",
+      "comentario": "Para calcular o primeiro quartil Q1 em dados agrupados sem intervalos de classe, construímos a frequência acumulada (fac): 10 atendimentos com fi = 8 (fac = 8); 12 atendimentos com fi = 12 (fac = 20); 14 atendimentos com fi = 14 (fac = 34); 16 atendimentos com fi = 6 (fac = 40). O tamanho total da amostra é n = 40. A posição de Q1 é calculada por pos = n / 4 = 40 / 4 = 10. Observando a coluna fac, a primeira linha atinge fac = 8 (< 10), e a segunda atinge fac = 20 (≥ 10). Logo, o primeiro quartil é igual a 12 atendimentos.",
+      "alternativas": {
+        "A": "Incorreta, pois para 10 atendimentos a frequência acumulada atinge apenas 8 observações.",
+        "B": "Correta, pois a frequência acumulada atinge 20 na classe de 12 atendimentos, englobando a posição 10.",
+        "C": "Incorreta, pois 14 atendimentos corresponde à faixa que abriga o segundo quartil e mediana.",
+        "D": "Incorreta, pois 16 atendimentos reúne as observações situadas acima do terceiro quartil.",
+        "E": "Incorreta, pois o valor 11 não existe como dado observado na série estatística discreta."
+      },
+      "trecho": "estatistica/a02/s03"
+    }
+  ]
+}

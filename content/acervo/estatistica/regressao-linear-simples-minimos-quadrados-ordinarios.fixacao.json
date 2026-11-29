@@ -1,0 +1,71 @@
+{
+  "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_674168",
+      "classificacao": "AOCP - 2018 - SUSIPE-PA - Estatístico",
+      "enunciado": "A respeito da análise de regressão, informe se é **verdadeiro (V)** ou **falso (F)** o que se afirma a seguir e assinale a alternativa com a sequência **correta.**\n\n( ) Na análise de regressão, o objetivo é verificar como o valor médio da variável dependente varia com o valor dado da variável explanatória.\n\n( ) Funções de regressão amostral lineares necessariamente são lineares no regressando ou nos regressores.\n\n( ) Para fins empíricos, o que importa é a Função de Regressão Populacional estocástica.",
+      "alternativas": {
+        "A": "Incorreta. o item II é falso, pois a linearidade exigida é nos parâmetros, e não no regressando ou nos regressores; e o item III é verdadeiro.",
+        "B": "Incorreta. o item I é verdadeiro: a regressão estuda como a média de Y varia com o valor dado de X.",
+        "C": "Correta. I é verdadeiro (média condicional de Y dado X), II é falso (a linearidade é nos parâmetros) e III é verdadeiro (a função estocástica, com o erro, é a usada na prática).",
+        "D": "Incorreta. inverte os três julgamentos: I é verdadeiro, II é falso e III é verdadeiro.",
+        "E": "Incorreta. I e II estão julgados corretamente, mas o item III é verdadeiro: a função populacional com o termo de erro é a que descreve os dados reais."
+      },
+      "gabarito": "C",
+      "comentario": "Item I, verdadeiro: a análise de regressão estuda como a média da variável dependente (Y) muda conforme o valor dado da variável explicativa (X), isto é, a média condicional E(Y | X). Item II, falso: o linear do modelo de regressão linear se refere aos parâmetros, e não necessariamente às variáveis. Y = β₀ + β₁X² + u, por exemplo, é linear nos parâmetros β₀ e β₁, embora não seja linear no regressor X; então a função de regressão linear não precisa ser linear no regressando (Y) nem nos regressores (X). Item III, verdadeiro: cada observação real se afasta da média por um termo de erro aleatório u; a função populacional estocástica, Yᵢ = E(Y | Xᵢ) + uᵢ, é a que descreve os dados observados e, por isso, é a que importa no trabalho empírico. Sequência: V – F – V.",
+      "trecho": "estatistica/a12/s03"
+    },
+    {
+      "id": "tec_674169",
+      "classificacao": "AOCP - 2018 - SUSIPE-PA - Estatístico",
+      "enunciado": "Assinale a alternativa que apresenta a premissa da homocedasticidade que é subjacente ao método dos mínimos quadrados no modelo de regressão linear clássico.",
+      "alternativas": {
+        "A": "Incorreta. média zero do erro dado X, E(uᵢ | Xᵢ) = 0, é outra premissa do modelo, e não a homocedasticidade.",
+        "B": "Incorreta. a ausência de autocorrelação entre os erros de observações diferentes é outra premissa, a de não correlação serial.",
+        "C": "Incorreta. covariância zero entre o erro e X é a premissa de que o regressor não está relacionado ao erro; não trata da variância do erro.",
+        "D": "Correta. homocedasticidade é a variância do erro igual para todas as observações, dado X: Var(uᵢ | Xᵢ) = σ².",
+        "E": "Incorreta. exigir valores de X diferentes na amostra é outra premissa: sem variação em X não é possível estimar a inclinação."
+      },
+      "gabarito": "D",
+      "comentario": "Homocedasticidade quer dizer dispersão igual. No modelo de regressão linear clássico, é a premissa de que, dado o valor de X, a variância do erro uᵢ é a mesma para todas as observações: Var(uᵢ | Xᵢ) = σ², constante. Se a variância muda com X (por exemplo, os erros ficam maiores para valores grandes de X), há heterocedasticidade: os estimadores de mínimos quadrados continuam sem viés, mas deixam de ser os de menor variância, e os erros-padrão usuais ficam incorretos, o que compromete os testes. As demais alternativas trazem outras premissas do modelo clássico.",
+      "trecho": "estatistica/a12/s03"
+    },
+    {
+      "id": "tec_1417762",
+      "classificacao": "AOCP - 2015 - EBSERH HUCAM-UFES - Físico - Física Médica",
+      "enunciado": "A técnica utilizada para encontrar a reta de regressão é denominada",
+      "alternativas": {
+        "A": "Incorreta. a distribuição de Poisson é um modelo de probabilidade para contagens de ocorrências, e não uma técnica de ajuste de reta.",
+        "B": "Incorreta. o desvio-padrão é uma medida da dispersão dos dados em torno da média, e não um método para obter a reta.",
+        "C": "Correta. o método dos mínimos quadrados escolhe a reta que minimiza a soma dos quadrados das diferenças verticais entre os pontos e a reta.",
+        "D": "Incorreta. multicolinearidade é um problema da regressão múltipla, quando as variáveis explicativas são muito correlacionadas entre si, e não uma técnica de ajuste.",
+        "E": "Incorreta. os multiplicadores de Lagrange servem para otimizar funções sujeitas a restrições; a reta de regressão sai da minimização da soma dos quadrados dos resíduos."
+      },
+      "gabarito": "C",
+      "comentario": "A reta de regressão é obtida pelo método dos mínimos quadrados: escolhem-se o intercepto e a inclinação que tornam mínima a soma dos quadrados dos resíduos, isto é, das diferenças verticais entre cada valor observado de Y e o valor previsto pela reta. Elevar ao quadrado impede que desvios positivos e negativos se anulem e dá mais peso aos desvios grandes. Sob as hipóteses do modelo clássico, esses estimadores são, entre os lineares e sem viés, os de menor variância.",
+      "trecho": "estatistica/a12/s03"
+    },
+    {
+      "id": "tec_1420192",
+      "classificacao": "AOCP - 2014 - EBSERH HULW-UFPB - Analista",
+      "enunciado": "Sobre as características do termo Erro ou Resíduo, analise as assertivas e assinale a alternativa que aponta as corretas.\n\n**I.** Absorve os possíveis erros de medida da variável a ser “explicada”.\n\n**II.** Contempla os valores estimados dos parâmetros associados à variável explicativa.\n\n**III.** Absorve a influência de outras variáveis não especificadas no modelo.\n\n**IV.** Capta o comportamento irregular, especialmente em ciências sociais aplicadas (comportamento humano).",
+      "alternativas": {
+        "A": "Incorreta. inclui a II, que é falsa (os parâmetros estimados ficam na parte explicada do modelo, e não no erro), e deixa de fora a III e a IV, que são corretas.",
+        "B": "Incorreta. a II é falsa, e a I e a IV, que são corretas (erros de medida em Y e comportamento irregular), ficaram de fora.",
+        "C": "Incorreta. inclui a II, que é falsa, e exclui a I: erros de medida da variável explicada são absorvidos pelo termo de erro.",
+        "D": "Incorreta. inclui a II, que é falsa, e exclui a IV, que é correta: o erro capta o comportamento irregular, típico de estudos sobre pessoas.",
+        "E": "Correta. o erro absorve erros de medida em Y (I), variáveis omitidas (III) e o comportamento irregular (IV); os parâmetros estimados não fazem parte dele (II)."
+      },
+      "gabarito": "E",
+      "comentario": "O termo de erro reúne tudo o que afeta Y e não está na parte explicada do modelo. Item I, correto: erros de medida na variável a ser explicada (Y) vão para o termo de erro. Item II, incorreto: os valores estimados dos parâmetros (o intercepto e a inclinação) pertencem à parte sistemática do modelo, Ŷ = b₀ + b₁X, e não ao erro; o resíduo é justamente o que sobra, Y − Ŷ. Item III, correto: variáveis que influenciam Y mas ficaram fora do modelo têm seu efeito absorvido pelo erro. Item IV, correto: o erro também capta a parte imprevisível e irregular do comportamento, muito presente quando se estudam pessoas, como nas ciências sociais. Corretas: I, III e IV.",
+      "trecho": "estatistica/a12/s03"
+    }
+  ]
+}

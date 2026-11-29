@@ -1,0 +1,79 @@
+{
+  "secao": "estatistica/teoremas-desigualdade-chebyshev-cantelli",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-52",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m09/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_267_09df93",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória X tem média 50 e desvio-padrão 5, com distribuição desconhecida. Pela desigualdade de Chebyshev, assinale a opção que indica o menor valor que se pode garantir para P(40 < X < 60).",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,89 corresponderia à cota mínima para um afastamento de 3 desvios padrão (1 − 1/9 ≈ 0,8889).",
+        "B": "Correta. Para z = 2 desvios padrão, o Teorema de Chebyshev garante probabilidade central mínima de 1 − 1/4 = 0,75.",
+        "C": "Incorreta. O valor 0,95 é uma aproximação empírica da regra da distribuição normal, não aplicável sem hipótese de normalidade.",
+        "D": "Incorreta. O valor 0,50 subestima grosseiramente a concentração mínima de probabilidade garantida pelo teorema.",
+        "E": "Incorreta. O valor 0,25 representa a probabilidade máxima nas caudas externas P(|X − 50| ≥ 10) e não no intervalo central."
+      },
+      "gabarito": "B",
+      "comentario": "A variável X tem média μ = 50 e desvio padrão σ = 5 (logo, variância σ² = 25). Queremos estimar P(40 < X < 60). A amplitude de afastamento em relação à média é δ = 60 − 50 = 10 (e 50 − 40 = 10). Em termos de desvios padrão: z = δ / σ = 10 / 5 = 2. Pela Desigualdade de Chebyshev central: P(|X − μ| < zσ) ≥ 1 − 1/z² = 1 − 1/2² = 1 − 1/4 = 0,75. Logo, a probabilidade mínima é de 75% (0,75). A alternativa B é a correta.",
+      "trecho": "estatistica/a09/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_269_122dfd",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória X tem média 100 e desvio-padrão 10. Pela desigualdade de Chebyshev, assinale a opção que indica o limite superior para P(|X - 100| ≥ 30).",
+      "alternativas": {
+        "A": "Incorreta. A fração 1/6 decorre de dividir por 2 · 3 sem elevar o número de desvios padrão ao quadrado.",
+        "B": "Incorreta. O valor 1/3 divide simplesmente por z sem aplicar a potência quadrática exigida pela fórmula de Chebyshev.",
+        "C": "Incorreta. A fração 1/100 resulta de confundir o valor do desvio padrão ou da média com a cota probabilística.",
+        "D": "Correta. Para z = 3 desvios padrão, a cota superior de Chebyshev para caudas bilaterais vale exatamente 1/3² = 1/9.",
+        "E": "Incorreta. O valor 1/30 divide o delta pela média sem fundamentação teórica nos teoremas de desigualdade."
+      },
+      "gabarito": "D",
+      "comentario": "A variável X possui média μ = 100 e desvio padrão σ = 10. Deseja-se a cota superior de Chebyshev para a probabilidade de X afastar-se da média em pelo menos 30 unidades, ou seja, P(|X − 100| ≥ 30). O afastamento delta é δ = 30, o que equivale a z = δ / σ = 30 / 10 = 3 desvios padrão. Pela Desigualdade de Chebyshev para caudas externas: P(|X − μ| ≥ zσ) ≤ 1/z². Com z = 3: 1/z² = 1/3² = 1/9. Portanto, a probabilidade máxima é de 1/9. Gabarito: D.",
+      "trecho": "estatistica/a09/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_270_86d05a",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória X tem média μ e variância 4. Utilizando a desigualdade unilateral de Chebyshev (de Cantelli), P(X - μ ≥ t) ≤ σ²/(σ² + t²), assinale a opção que indica o limite superior para P(X - μ ≥ 4).",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,25 seria a cota bilateral de Chebyshev σ²/δ² = 4/16 = 0,25, que é menos precisa para cauda única.",
+        "B": "Incorreta. O valor 0,5 supõe simetria arbitrária dividindo por dois sem aplicar a formulação exata de Cantelli.",
+        "C": "Correta. A fórmula de Cantelli σ²/(σ² + δ²) fornece com rigor o valor 4/(4 + 16) = 4/20 = 0,2 para a cauda superior.",
+        "D": "Incorreta. O valor 0,8 seria o complemento inferior 1 − 0,2 e não a probabilidade máxima da cauda superior solicitada.",
+        "E": "Incorreta. O valor 0,0625 decorre de elevar a fração ao quadrado de modo indevido no cálculo da cota."
+      },
+      "gabarito": "C",
+      "comentario": "Deseja-se estimar a probabilidade de cauda superior unilateral P(X − μ ≥ 4) para uma variável com variância σ² = 4. Aqui o afastamento é δ = 4. Aplicando a Desigualdade Unilateral de Chebyshev (Teorema de Cantelli): P(X − μ ≥ δ) ≤ σ² / (σ² + δ²). Substituindo os valores: P(X − μ ≥ 4) ≤ 4 / (4 + 4²) = 4 / (4 + 16) = 4 / 20 = 1/5 = 0,2. A cota superior unilateral vale exatamente 0,2 (ou 20%). A alternativa C é a correta.",
+      "trecho": "estatistica/a09/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_271_affd40",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Acerca da desigualdade de Chebyshev, assinale a opção correta.",
+      "alternativas": {
+        "A": "Correta. A desigualdade de Chebyshev é válida para qualquer variável com média e variância finitas, sem exigir forma funcional.",
+        "B": "Incorreta. O teorema aplica-se tanto a variáveis aleatórias discretas quanto a contínuas e pode assumir valores negativos.",
+        "C": "Incorreta. A desigualdade não depende de normalidade; para a distribuição normal usam-se tabelas padronizadas z.",
+        "D": "Incorreta. A desigualdade fornece cotas superiores e inferiores de probabilidade, e não valores exatos de probabilidade.",
+        "E": "Incorreta. O teorema não exige simetria da distribuição, sendo plenamente aplicável a distribuições fortemente assimétricas."
+      },
+      "gabarito": "A",
+      "comentario": "A Desigualdade de Chebyshev é um teorema não paramétrico universal. Sua validade estende-se a absolutamente qualquer variável aleatória (discreta, contínua ou mista), com qualquer formato de curva, desde que possua média e variância finitas. Ela não pressupõe distribuição normal, nem simetria, nem unimodalidade, fornecendo cotas delimitadoras universais. A alternativa A é a única conceitualmente correta.",
+      "trecho": "estatistica/a09/s04"
+    }
+  ]
+}

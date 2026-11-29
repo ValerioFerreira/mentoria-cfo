@@ -8,13 +8,13 @@ edital: ["geral:1.4a", "geral:1.5a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-83"
-fontes: ["material-base: quimica/a04"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a04/s02", "partes": "todas"}]
 blocos: [{"titulo": "Natureza da ligação covalente e compartilhamento de elétrons", "trecho": "quimica/a04/s02"}, {"titulo": "Polaridade da ligação covalente e a escala de Linus Pauling", "trecho": "quimica/a04/s02"}, {"titulo": "Representação de Lewis para moléculas simples", "trecho": "quimica/a04/s02"}, {"titulo": "Método sistemático para desenhar estruturas de Lewis em espécies maiores", "trecho": "quimica/a04/s02"}, {"titulo": "Cálculo de carga formal e híbridos de ressonância", "trecho": "quimica/a04/s02"}, {"titulo": "Exceções à regra do octeto", "trecho": "quimica/a04/s02"}, {"titulo": "Propriedades comparativas entre substâncias moleculares e iônicas", "trecho": "quimica/a04/s02"}]
 ---
-A ligação covalente rege a química dos gases atmosféricos, combustíveis e materiais poliméricos enfrentados pelo Corpo de Bombeiros. Desde a combustão do metano e do propano (CH₃CH₂CH₃) até a emissão de gases tóxicos e asfixiantes como monóxido de carbono e cianeto de hidrogênio, as propriedades moleculares decorrem do compartilhamento de elétrons. Nenhum fenômeno de queima ou decomposição de materiais orgânicos pode ser compreendido sem o domínio da estrutura eletrônica.
+A ligação covalente rege a química dos gases atmosféricos, combustíveis e materiais poliméricos enfrentados pela Defesa Civil. Desde a combustão do metano e do propano (CH₃CH₂CH₃) até a emissão de gases tóxicos e asfixiantes como monóxido de carbono e cianeto de hidrogênio, as propriedades moleculares decorrem do compartilhamento de elétrons. Nenhum fenômeno de queima ou decomposição de materiais orgânicos pode ser compreendido sem o domínio da estrutura eletrônica.
 
 Diferente dos compostos iônicos, aqui não ocorre transferência definitiva de elétrons nem formação primária de íons isolados. Há o compartilhamento de pares de elétrons de valência entre os núcleos participantes, gerando espécies moleculares neutras e estáveis.
 

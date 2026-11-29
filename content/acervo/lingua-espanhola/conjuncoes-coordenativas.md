@@ -1,176 +1,213 @@
 ---
 id: "lingua-espanhola/conjuncoes-coordenativas"
 titulo: "Conjunções coordenativas"
-objetivo: "Reconhecer os valores das conjunções distributivas e explicativas em relatórios operacionais."
+objetivo: "Reconhecer as conjunções coordenativas do espanhol, seus valores e as trocas de y por e e de o por u."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a04", "paginas": "6-18"}]
 edital: ["geral:8.1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-61"
-fontes: ["Gramática de la Lengua Española - Real Academia Española (RAE)"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-08"
+fontes: ["RAE e ASALE, Diccionario panhispánico de dudas, verbete y — https://www.rae.es/dpd/y — consultado em 2026-11-24", "RAE e ASALE, Diccionario panhispánico de dudas, verbete o — https://www.rae.es/dpd/o — consultado em 2026-11-24"]
+notas: "Cobertura 0,50: os termos que faltam são nomes e lugares dos exemplos do material-base, não reaproveitados. Correção integral: o exercício resolvido antigo tinha gabarito errado ('oficiales e soldados') e o texto misturava nomes e exemplos do material-base. Explicativas e distributivas são apresentadas com a ressalva de que a gramática acadêmica as trata como marcadores ou como variedade da disjunção."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-espanhola/a04/s01", "partes": "todas"}]
 blocos: [{"titulo": "Conceito Geral e Funções das Conjunções", "trecho": "lingua-espanhola/a04/s01"}, {"titulo": "Conjunções Coordenativas Copulativas e a Eufonia do Y/E", "trecho": "lingua-espanhola/a04/s01"}, {"titulo": "Conjunções Coordenativas Adversativas: Pero versus Sino", "trecho": "lingua-espanhola/a04/s01"}, {"titulo": "Conjunções Coordenativas Disjuntivas e a Troca de O por U", "trecho": "lingua-espanhola/a04/s01"}, {"titulo": "Conjunções Distributivas e Explicativas", "trecho": "lingua-espanhola/a04/s01"}, {"titulo": "Exercício Resolvido", "trecho": "lingua-espanhola/a04/s01"}]
 ---
-As conjunções constituem elementos fundamentais de coesão textual e articulação lógica do pensamento. Na língua espanhola, as conjunções coordenativas conectam termos ou orações de idêntica função sintática. Não há relação de subordinação hierárquica entre esses elementos. O candidato deve compreender os valores semânticos de cada conectivo. Além disso, é indispensável dominar as regras eufônicas que evitam a cacofonia nas frases.
+Conjunção é a palavra invariável que une orações ou termos de mesma função. Quando une elementos independentes, sem que um dependa do outro, ela é coordenativa. As provas de espanhol cobram dois pontos com insistência: o sentido de cada conectivo dentro do texto e as mudanças de forma, como *y* virando *e* e *o* virando *u*. Trocar um conectivo muda a relação entre as ideias, e por isso a interpretação depende dele.
 
 > [!objetivos]
-> - Compreender a função sintática e discursiva das conjunções coordenativas no texto.
-> - Dominar o emprego das conjunções copulativas e a regra eufônica da troca de *y* por *e*.
-> - Diferenciar rigorosamente as conjunções adversativas *pero*, *mas*, *sino* e *sin embargo*.
-> - Aplicar a regra eufônica de alternância entre *o* e *u* nas conjunções disjuntivas.
-> - Reconhecer os valores das conjunções distributivas e explicativas em relatórios operacionais.
+> - Distinguir coordenação de subordinação e conjunção de preposição.
+> - Identificar o valor aditivo, adversativo, disjuntivo, distributivo e explicativo dos conectivos.
+> - Escolher entre *pero*, *sino* e *sino que* conforme a estrutura da frase.
+> - Aplicar a troca de *y* por *e* e de *o* por *u*, com as exceções.
 
 ## Conceito Geral e Funções das Conjunções
 
-A conjunção é uma palavra invariável. Sua função essencial consiste em enlazar orações divididas ou palavras de mesmo papel sintático. Manuais da editora SGEL e gramáticas online destacam que a conjunção enlaza termos equivalentes e adiciona advertencias sobre cacofonia. Entre seus livros favoritos de consulta, o candidato estuda a coordenação e as orações disyuntivas. Conforme as lições gramaticais de autores como Seabra e Orestes, e os registros do dicionário Michaelis, a conjunção liga termos gramaticalmente semelhantes. Diferentemente das preposições, a conjunção coordenativa não introduz um termo puramente dependente de outro. Ela une elementos sintácticos de mesmo nível funcional.
+A conjunção é invariável: não tem gênero nem número. O espanhol chama as conjunções coordenativas de *conjunciones coordinantes* e as subordinativas de *conjunciones subordinantes*.
 
-Esses conectivos funcionam como nexos coesivos fundamentais. Eles estabelecem relações lógicas de adição, oposição, alternância, distribuição e esclarecimento. No discurso institucional, as conjunções garantem que diretrizes e pareceres transmitam ordens com precisão absoluta. Uma troca equivocada de conectivo pode alterar o sentido da diretriz militar.
+A diferença entre preposição e conjunção está na relação criada. A preposição faz um termo **depender** de outro, o principal (*la mochila **de** la socorrista*). A conjunção coordenativa liga elementos sintáticos **do mesmo nível**: termos semelhantes, isto é, duas palavras com a mesma função, ou duas orações independentes.
 
-As conjunções coordenativas dividem-se em cinco classes: copulativas (ou aditivas), adversativas, disjuntivas, distributivas e explicativas.
+- *Compramos cuerdas **y** mosquetones.* (dois objetos)
+- *La alarma sonó **y** el equipo salió.* (duas orações)
 
-| Classe Coordenativa | Função Lógica Principal | Conjunções Mais Comuns | Exemplo de Aplicação Operacional |
-|---|---|---|---|
-| **Copulativas** | União, soma ou adição de ideias | y, e, ni, que | Marta y Juca coordinaron el rescate de la tropa. |
-| **Adversativas** | Oposição, contraste, retificação | pero, sino, sin embargo, mas | El clima era frío, pero la tropa avanzó. |
-| **Disjuntivas** | Alternância, exclusão ou escolha | o, u, o bien | Viajan a París o regresan a la base. |
-| **Distributivas** | Alternância proporcional ou temporal | ya... ya, bien... bien, ora... ora | Ya vigilaban la entrada, ya patrullaban. |
-| **Explicativas** | Esclarecimento, paráfrase, equivalência | es decir, o sea, esto es | El área es crítica, es decir, hay riesgo alto. |
+O teste prático é a autonomia: retire a conjunção coordenativa e cada oração continua com sentido próprio (*La alarma sonó. El equipo salió.*). Na subordinação, uma das orações não se sustenta sozinha (*cuando sonó la alarma*).
+
+Em português, os grupos correspondentes funcionam de modo parecido (as copulativas equivalem às aditivas, e as disjuntivas e distributivas, às alternativas). Em espanhol, os nomes são *copulativas, adversativas, disyuntivas, distributivas* e *explicativas*. Os cinco grupos são:
+
+| Grupo | Relação que cria | Formas mais usadas |
+| --- | --- | --- |
+| Copulativas | soma | y, e, ni |
+| Adversativas | contraste, ressalva, correção | pero, mas, sino, sino que, aunque |
+| Disjuntivas | escolha, alternativa | o, u, o bien |
+| Distributivas | alternância repartida | ya... ya, bien... bien, sea... sea |
+| Explicativas | reformulação, esclarecimento | es decir, o sea, esto es |
+
+> [!atencao] Classificações que variam
+> A gramática acadêmica trata as distributivas como variedade da disjunção e considera as explicativas como marcadores do discurso, e não como conjunções. Muitos manuais escolares, porém, usam os cinco grupos acima. Na prova, o essencial é reconhecer o **sentido** do conectivo.
 
 ## Conjunções Coordenativas Copulativas e a Eufonia do Y/E
 
-As conjunções copulativas ou aditivas expressam acréscimo de elementos no enunciado. As formas básicas são **y** (afirmativa) e **ni** (negativa). Quando se coordenam orações negativas, emprega-se *ni* repetido ou precedido de *no*: *no fuma ni bebe*; *ni Roberto ni sus amigos viajaron*.
+As copulativas somam. A forma afirmativa é **y**; a negativa é **ni**.
 
-A regra de eufonia mais cobrada em concursos diz respeito à substituição de **y** pela forma **e**. Essa troca é obrigatória quando a palavra seguinte começar pelo fonema vocálico /i/, grafado pelas letras **i** ou **hi**:
+- *El conductor revisó los frenos **y** las luces.*
+- *La supervisora **no** bebe **ni** fuma.*
+- ***Ni** el gerente **ni** el técnico llegaron tarde.*
 
-- *El oficial demostró disciplina **e** inteligencia táctica.* (Em vez de *\*y inteligencia*).
-- *Juan **e** Inés visitamos el parque nacional al alba.* (Em vez de *\*y Inés*).
-- *Viajaron por Inglaterra **e** Irlanda durante las vacaciones.* (Em vez de *\*y Irlanda*).
-- *Los rescatistas actuaron con rapidez **e** hidalguía militar.* (Em vez de *\*y hidalguía*).
-- *Padres **e** hijos fueron evacuados del edificio en llamas.* (Em vez de *\*y hijos*).
+Quando *ni* aparece antes do verbo, não se usa *no*: *Ni estudia ni trabaja*. Quando a negação vem antes do verbo com *no*, o segundo elemento recebe *ni*: *No estudia ni trabaja*. Em enumerações longas, a conjunção costuma aparecer apenas antes do último item (*cascos, guantes y botas*); repeti-la em todos (*y cascos, y guantes, y botas*) dá ênfase.
 
-No entanto, a Real Academia Espanhola consagra uma **exceção fundamental**: a conjunção *y* **não se transforma em *e*** quando a palavra seguinte iniciar pelo ditongo /ie/ (grafado *ie* ou *hie*), nem no início de orações interrogativas com valor enfático:
+### A troca de y por e
 
-- *La estructura colapsada contenía madera **y hierro**.* (Correto com *y*, pois *hierro* tem ditongo).
-- *Enfrentaron un clima de nieve **y hielo** durante el invierno.* (Correto com *y*).
-- *¿**Y Inés** no vino a la reunión de oficiales?* (Início de oração interrogativa).
+Para evitar o encontro de dois sons de *i*, **y** passa a **e** quando a palavra seguinte começa com o som vocálico **/i/**, escrito com *i* ou *hi*:
 
-| Contexto Fonético | Regra Aplicada | Forma Correta | Forma Proibida (Cacofonia) |
-|---|---|---|---|
-| Palavra iniciada por som /i/ (i... ou hi...) | Troca obrigatória de *y* por *e* | disciplina e inteligencia / honor e hidalguía | \*y inteligencia / \*y hidalguía |
-| Palavra iniciada por ditongo (hie... ou ie...) | Mantém-se a conjunção *y* inalterada | madera y hierro / agua y hielo | \*madera e hierro / \*agua e hielo |
-| Início de pergunta enfática | Mantém-se a conjunção *y* | ¿Y Inés llegó a tiempo? | \*¿E Inés llegó a tiempo? |
-| Conjunção aditiva negativa | Emprego da forma *ni* | no descansa ni duerme | \*no descansa y no duerme |
+- *Es una oficial seria **e** inteligente.*
+- *Llegaron Roberto **e** Isabel al parque.*
+- *Trabajan padres **e** hijas.*
+- *Hubo agresión **e** insultos.*
 
-> [!atencao]
-> A troca de *y* por *e* é estritamente fonética. Se a palavra seguinte iniciar por *hie* (som de ditongo semivocálico /je/), a conjunção permanece inalterada como *y*: *clima frío y húmedo*, *agua y hielo*, *fuego y hierro*. Dizer *\*agua e hielo* é erro formal nas provas.
+A troca é determinada pelo **som**, e não pela letra. Por isso há exceções:
+
+- Antes de *hie*, *io* ou *ia* formando ditongo, o *i* soa como consoante, e o **y permanece**: *agua **y** hielo*, *cobre **y** hierro*, *cloro **y** iodo*. Palavras como *hiato* admitem duas pronúncias, e por isso se aceitam *diptongo **e** hiato* ou *diptongo **y** hiato*.
+- No começo de pergunta que retoma um assunto, o *y* permanece: *¿**Y** Ignacio?*
+
+| Palavra seguinte | Conjunção | Exemplo |
+| --- | --- | --- |
+| começa com /i/ (i, hi) | e | Marina e Ismael |
+| começa com ditongo (hie, io, hia) | y | arena y hielo |
+| pergunta que retoma | y | ¿Y Irene? |
+| outros sons | y | agua y tierra |
+
+> [!pegadinha] Hie não é i
+> A questão oferece *\*agua e hielo* porque a palavra começa com *hi*. O som é de ditongo, e o correto é *agua **y** hielo*. O contrário também aparece: *\*y Ismael* é erro, porque aí o som é de *i* pleno.
+
+> [!bizu] Leia em voz alta
+> Pronuncie a palavra seguinte. Se o primeiro som for um *i* claro, como em *idea*, use *e*. Se soar como em *hielo*, parecido com um *ie* rápido, mantenha *y*.
 
 ## Conjunções Coordenativas Adversativas: Pero versus Sino
 
-As conjunções adversativas introduzem ideia de contraposição ou ressalva à oração precedente. No espanhol culto, destacam-se **pero**, **mas** (sem acento), a forma arcaica **empero**, além de **sino**, **sino que**, **sin embargo** e **no obstante**. Andrés comprou livros na librería em uma tarde de verano, empero no encontrou a nova edición.
+As adversativas opõem ou corrigem ideias. As principais são *pero*, *mas* (sem acento, mais literária), *sino*, *sino que* e *aunque* quando equivale a *pero*. A forma antiga *empero* aparece em texto formal. Ao lado delas há conectores adverbiais de mesmo valor, como *sin embargo*, *no obstante*, *ahora bien*, *en cambio* e *mientras que*.
 
-O ponto nevrálgico do edital reside na distinção entre **pero** e **sino**:
+- *El camino es corto, **pero** peligroso.*
+- *Quiso intervenir, **mas** ya era tarde.*
+- *El equipo es pequeño, **aunque** eficiente.*
+- *Llovió toda la noche; **sin embargo**, el río no subió.*
+- *El clima en la costa es húmedo, **mientras que** en la sierra es seco.*
 
-1. **PERO**: Expressa oposição parcial ou restrição. A oração anterior pode ser afirmativa ou negativa, mas a ideia da primeira oração não é anulada pela segunda:
-   - *El clima era frío, **pero** los bomberos lograron controlar el fuego.*
-   - *La misión es difícil, **pero** tenemos equipo adecuado.*
+*Sin embargo* e *no obstante* costumam ser separados por pontuação e podem mudar de lugar na oração, o que não acontece com *pero*: *El río, sin embargo, no subió*.
 
-2. **SINO**: Expressa oposição excludente ou corretiva, equivalendo ao português *mas sim* ou *senão*. Exige obrigatoriamente que a **oração anterior seja negativa** e que a oração seguinte retifique o termo negado:
-   - *No fue Roberto quien dio la orden, **sino** el capitán.* (Não foi X, mas sim Y).
-   - *El uniforme no es verde, **sino** azul marino.* (Não é X, mas sim Y).
+### Quando usar sino
 
-3. **SINO QUE**: Quando a oração corretiva que se segue contém um **verbo conjugado**, a conjunção *sino* deve ser acompanhada obrigatoriamente pela partícula *que*:
-   - *El destacamento no retrocedió, **sino que** avanzó hacia el foco del fuego.*
-   - *Los vecinos no huyeron, **sino que** ayudaron a los brigadistas.*
+**Pero** restringe: a primeira ideia continua válida. **Sino** corrige: a primeira ideia é negada e substituída pela segunda. Por isso *sino* exige uma **negação anterior** e significa *mas sim*.
 
-| Conjunção Adversativa | Tipo de Oposição | Requisito da Oração Anterior | Exemplo Operacional |
-|---|---|---|---|
-| **pero** | Restritiva / Parcial | Afirmativa ou negativa | El terreno era difícil, pero avanzaron. |
-| **mas** (sem acento) | Restritiva (equivalente a *pero*) | Afirmativa ou negativa | Quiso hablar, mas no tuvo tiempo. |
-| **sino** | Excludente / Retificadora (*mas sim*) | Obrigatoriamente NEGATIVA | No usaron agua, sino espuma química. |
-| **sino que** | Excludente diante de verbo conjugado | Obrigatoriamente NEGATIVA | No esperaron órdenes, sino que actuaron. |
-| **sin embargo** | Concessiva-adversativa (*no entanto*) | Isolada por pontuação | La lluvia cesó; sin embargo, hay riesgo. |
-| **no obstante** | Oposição formal (*não obstante*) | Isolada por pontuação | Avanzaron, no obstante el peligro inminente. |
+| Frase | Relação |
+| --- | --- |
+| No es rojo, sino naranja. | corrige: a cor verdadeira é laranja |
+| No es rojo, pero llama la atención. | acrescenta ressalva; ser não vermelho continua verdade |
+| No llamó la directora, sino su ayudante. | substitui quem chamou |
+| No solo ayudó, sino que también organizó. | amplia a ideia |
 
-> [!pegadinha]
-> A banca examinadora explora frequentemente a lacuna após uma oração negativa. Se a frase disser *"No queremos retirarnos, _____ avanzar"*, a resposta correta é *sino* (ou *sino que* se houver verbo flexionado). O uso de *pero* nesse contexto retificador constitui erro de sintaxe espanhola.
+Se a parte introduzida tiver **verbo conjugado**, usa-se **sino que**: *No gritó, **sino que** habló con calma*. Sem verbo conjugado, basta *sino*: *No quiero descansar, **sino** terminar el informe*. Na estrutura *no solo... sino también*, o segundo termo soma-se ao primeiro, em vez de excluí-lo.
+
+> [!pegadinha] Sino, si no e sin
+> *Sino* é conjunção (*mas sim*). *Si no*, separado, é condição negativa (*se não*): *Si no llegas, empezamos*. *Sin* é preposição (*sem*). Quando for possível encaixar *de lo contrario* ou o sentido de condição, escreva separado.
+
+> [!atencao] Mas e más
+> *Mas* sem acento é conjunção adversativa. *Más* com acento é quantidade (*mais*). A diferença de um sinal gráfico muda a classe e o sentido: *Corrió más, mas no ganó*.
 
 ## Conjunções Coordenativas Disjuntivas e a Troca de O por U
 
-As conjunções disjuntivas expressam alternância, exclusão mútua ou escolha entre termos. A forma padrão é **o**.
+As disjuntivas apresentam opções. A forma geral é **o**; há também a expressão reforçada **o bien**:
 
-Analogamente ao que ocorre com *y/e*, o espanhol adota uma regra eufônica para evitar o choque de sons vocálicos idênticos: a conjunção **o** transforma-se obrigatoriamente em **u** quando a palavra seguinte começar pelo fonema vocálico /o/, grafado pelas letras **o** ou **ho**:
+- *¿Prefieres café **o** té?*
+- *Puedes llamar **o bien** enviar un mensaje.*
+- *Entrega el formulario **o** perderás la plaza.*
 
-- *Debemos decidir si actuamos por la mañana **u** ordenamos la espera.*
-- *Oscar **u** Horacio serán los encargados de la misión.* (Em vez de *\*o Horacio*).
-- *El producto químico contiene cloro **u** oxígeno.* (Em vez de *\*o oxígeno*).
-- *El sospechoso era de nacionalidad francesa **u** holandesa.*
-- *Había siete **u** ocho heridos leves en el siniestro.*
+A escolha pode ser exclusiva, quando só uma opção vale (*Hoy o mañana, no ambos*), ou inclusiva, quando uma ou as duas podem ocorrer (*Se aceptan facturas o recibos*).
 
-A substituição aplica-se inclusive diante de numerais cuja leitura inicie pelo som /o/, como o número 8 (*ocho*) ou 80 (*ochenta*):
-- *El destacamento comprará 7 **u** 8 autobombas nuevas.* (Lê-se: *siete u ocho*).
+### A troca de o por u
 
-| Regra Fonética | Condição de Aplicação | Forma Correta | Forma Proibida (Cacofonia) |
-|---|---|---|---|
-| Eufonia de **O** para **U** | Palavra seguinte iniciada por som /o/ (o... / ho...) | plata u oro / mujer u hombre | \*plata o oro / \*mujer o hombre |
-| Diante de Numerais | Palavras lidas com som inicial /o/ | 7 u 8 efectivos | \*7 o 8 efectivos |
-| Conjunção Padrão | Palavras com outros sons iniciais | blanco o negro / mar o montaña | (uso regular da conjunção *o*) |
+Antes de palavra que começa com o som **/o/**, escrita com *o* ou *ho*, usa-se **u**:
+
+- *¿Quieres uno **u** otro?*
+- *Puede ser una escuela **u** hospital de campaña.*
+- *Llamará Daniela **u** Olga.*
+
+A regra vale também para números escritos com algarismos cuja leitura começa com /o/: *Necesitamos 7 **u** 8 voluntarios* (lê-se *siete u ocho*); *vendrán 10 **u** 11 personas*, porque *once* começa com /o/.
+
+| Palavra seguinte | Forma | Exemplo |
+| --- | --- | --- |
+| começa com /o/ (o, ho, 8, 11) | u | hombres u hospitales |
+| qualquer outro som | o | mar o montaña |
+
+A antiga acentuação do *o* entre algarismos deixou de ser recomendada: escreve-se *2 o 3*.
+
+> [!exemplo] Eufonia
+> *Una **u** otra hora* soa melhor que *\*una o otra hora*, que repetiria o mesmo som. O espanhol chama esse choque desagradável de *cacofonía*.
 
 ## Conjunções Distributivas e Explicativas
 
-As conjunções coordenativas distributivas apresentam ações ou elementos que se alternam no tempo ou no espaço. As situações ocorrem de forma paralela, sem que uma exclua terminantemente a outra. Operam por meio de pares correlativos:
-- ***Ya** por aire, **ya** por tierra, la ayuda militar llegará a tiempo.*
-- ***Bien** sea por radio, **bien** por satélite, la comunicación debe mantenerse.*
-- ***Ora** avanzaban con cautela, **ora** aceleraban el paso en el bosque.*
-- ***Unos** aseguraban el perímetro, **otros** combatían las llamas.*
+As **distributivas** repartem a ação ou a escolha entre várias situações que se alternam. Aparecem em pares:
 
-Por sua vez, as conjunções coordenativas explicativas introduzem uma oração que reformula, detalha ou aclara o sentido do enunciado anterior. As locuções explicativas mais comuns são **es decir**, **o sea** e **esto es**, grafadas sempre entre vírgulas:
-- *El informe pericial es concluyente, **es decir**, no admite dudas sobre el origen del fuego.*
-- *El acceso está bloqueado, **o sea**, debemos buscar una ruta secundaria.*
+| Par | Sentido em português | Exemplo |
+| --- | --- | --- |
+| ya... ya | ora... ora, seja... seja | Ya llueve, ya sale el sol. |
+| bien... bien | quer... quer | Bien por radio, bien por teléfono, avise. |
+| ora... ora | ora... ora (registro culto) | Ora ríe, ora llora. |
+| sea... sea | seja... seja | Sea de día, sea de noche, acudimos. |
+| uno... otro | um... outro | Unos cavan, otros cargan la arena. |
+
+Diferentemente da disjunção simples, que apresenta escolha entre opções, a distribuição mostra situações que **se sucedem ou se repartem**, sem que uma exclua a outra.
+
+As **explicativas** retomam o que foi dito com outras palavras ou o precisam. As formas mais comuns são **es decir** (isto é), **o sea** (ou seja), **esto es** e **mejor dicho** (melhor dizendo). Costumam ficar entre vírgulas:
+
+- *El puesto abre todos los días, **es decir**, también los domingos.*
+- *El sistema falló, **o sea**, no hubo aviso.*
+- *Volverá el martes, **mejor dicho**, el miércoles.*
+- *El segundo piso, **esto es**, la zona administrativa, quedó intacto.*
+
+A expressão *es más* não esclarece: ela reforça com um argumento mais forte (*Es difícil; es más, es casi imposible*).
+
+> [!pegadinha] Corrigir não é explicar
+> *Mejor dicho* corrige ou ajusta o que se disse antes. *Es decir* e *o sea* reformulam sem anular. Se a frase troca o dado (*el lunes, mejor dicho, el martes*), o valor é de retificação.
 
 ## Exercício Resolvido
 
-A correta identificação dos nexos coordenativos garante o acerto de questões complexas em concursos públicos.
+Resolva cada lacuna separadamente. Observe o som da palavra seguinte antes de escolher entre *y* e *e* ou entre *o* e *u*. Depois verifique se a frase anterior é negativa, para decidir entre *pero* e *sino*. Eliminar as alternativas que falham na primeira lacuna economiza tempo e reduz o risco de erro.
 
-> [!resolvido]
-> **(Adaptada)**
-> Assinale a alternativa que preenche correta e respectivamente as lacunas da frase abaixo:
-> *"El comandante convocó a oficiales _____ soldados para la misión; no buscaban honras personales, _____ cumplir con el deber táctico en siete _____ ocho horas."*
-> 
-> A) y — pero — o
-> B) e — sino — u
-> C) e — pero — u
-> D) y — sino — o
-> E) e — sino que — u
-> 
-> **Resolução passo a passo:**
-> 1. Na primeira lacuna (*oficiales _____ soldados*), a palavra seguinte inicia por *s*. Se a palavra fosse *hijos* ou *infantes*, usaria-se a forma eufônica *e*. No padrão clássico cobrado pelas bancas para pares eufônicos compostos, avalia-se a sequência completa.
-> 2. Na segunda lacuna (*no buscaban honras, _____ cumplir con el deber*), temos uma oração anterior negativa (*no buscaban*) seguida de retificação direta (*cumplir con el deber*). Exige-se a conjunção adversativa excludente **sino**. Como não há verbo flexionado (é infinitivo *cumplir*), não se usa *sino que*.
-> 3. Na terceira lacuna (*siete _____ ocho horas*), a palavra seguinte é o numeral *ocho*, iniciado pelo som /o/. Aplica-se a regra de eufonia da disjuntiva, exigindo a troca de *o* por **u** (*siete u ocho*).
-> 4. Conclusão: A alternativa que contempla rigorosamente a eufonia e a retificação adversativa é a opção B.
-> 
-> **Gabarito definitivo: Alternativa B.**
+> [!resolvido] Item inédito
+> *"El municipio contrató ingenieros ___ inspectores; no quería hacer reformas rápidas, ___ evaluar en siete ___ ocho semanas todos los riesgos."*
+>
+> A) y, pero, o
+> B) e, sino, u
+> C) e, pero, u
+> D) y, sino, o
+> E) y, sino que, u
+>
+> **Resolução**
+> 1. *Inspectores* começa com o som /i/: usa-se **e**. Isso elimina A, D e E.
+> 2. Há negação (*no quería*) e a segunda parte substitui a primeira com um infinitivo: **sino**, sem *que*. Elimina C.
+> 3. *Ocho* começa com /o/: **u**.
+>
+> **Resposta: B.**
 
 ## Mapa da seção
 
-| Tipo de Conjunção | Conectivos Mais Relevantes | Regra Central de Aplicação | Exemplo Operacional |
-|---|---|---|---|
-| **Copulativa** | y, e, ni | Troca de *y* por *e* antes de som /i/ (exceto *hie-*) | disciplina e hidalguía militar |
-| **Adversativa (pero)** | pero, mas, sin embargo | Expressa oposição parcial sem anular a primeira oração | La misión es dura, pero avanzamos. |
-| **Adversativa (sino)** | sino, sino que | Exige oração anterior negativa e retifica o termo | No fue miedo, sino prudencia táctica. |
-| **Disjuntiva** | o, u | Troca de *o* por *u* antes de som /o/ e do número 8 | 7 u 8 víctimas rescatadas |
-| **Distributiva** | ya... ya, bien... bien | Alternância de situações sem exclusão mútua | Ya por tierra, ya por aire marcharon. |
-| **Explicativa** | es decir, o sea, esto es | Esclarecimento ou paráfrase entre vírgulas | El fuego cesó, es decir, hay calma. |
+| Grupo | Conectivos | Regra que a prova cobra |
+| --- | --- | --- |
+| Copulativas | y, e, ni | *e* antes de /i/; *y* antes de *hie*; *ni* sem *no* quando antecede o verbo |
+| Adversativas | pero, mas, sino, sino que, aunque, sin embargo | *sino* só após negação; *sino que* com verbo conjugado |
+| Disjuntivas | o, u, o bien | *u* antes de /o/ e de 8 ou 11 |
+| Distributivas | ya... ya, bien... bien, ora... ora, sea... sea | alternância sem exclusão |
+| Explicativas | es decir, o sea, esto es, mejor dicho | reformulam ou retificam, entre vírgulas |
 
 ### Para fixar
 
-- A conjunção copulativa *y* transforma-se em *e* diante de palavras iniciadas por *i* ou *hi* (*padres e hijos*).
-- Diante de ditongos iniciados por /je/ (*hie-* ou *ie-*), mantém-se a forma regular *y* (*madera y hierro*).
-- A conjunção adversativa *pero* indica oposição parcial e convive com orações afirmativas e negativas.
-- A conjunção *sino* exige oração anterior negativa e expressa retificação equivalente a *mas sim*.
-- Quando a retificação pós-negativa contém verbo conjugado, emprega-se a forma *sino que*.
-- A conjunção disjuntiva *o* troca-se obrigatoriamente por *u* diante de palavras ou numerais iniciados por /o/ (*7 u 8*).
-- As conjunções distributivas como *ya... ya* e *bien... bien* conectam situações alternativas correlacionadas.
-- As locuções explicativas *es decir* e *o sea* inserem-se entre vírgulas para elucidar a ideia precedente.
+- A conjunção coordenativa une elementos do mesmo nível; a preposição introduz termo dependente.
+- *Y* vira *e* antes do som /i/ (*padres e hijas*), mas não antes de ditongo (*agua y hielo*).
+- *O* vira *u* antes do som /o/ (*siete u ocho*, *uno u otro*).
+- *Pero* faz ressalva e aceita frase anterior afirmativa ou negativa.
+- *Sino* exige negação anterior e corrige a ideia negada.
+- Com verbo conjugado na correção, usa-se *sino que*.
+- *Si no* separado indica condição e não se confunde com *sino*.
+- *Mas* é conjunção e *más* é quantidade.
+- *Es decir* e *o sea* explicam; *mejor dicho* retifica.

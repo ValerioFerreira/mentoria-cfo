@@ -8,13 +8,13 @@ edital: ["geral:7.6"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a11"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Impress (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a11/s01", "partes": "todas"}]
 blocos: [{"titulo": "Fundamentos conceituais e a suíte LibreOffice (Conceitos Básicos)", "trecho": "informatica/a11/s01"}, {"titulo": "Contexto histórico: do StarOffice ao LibreOffice e o BrOffice", "trecho": "informatica/a11/s01"}, {"titulo": "O padrão ODF e a interoperabilidade de arquivos (Visão Geral)", "trecho": "informatica/a11/s01"}, {"titulo": "Arquitetura da interface e Área de Trabalho", "trecho": "informatica/a11/s01"}, {"titulo": "Modos de exibição da Área de Trabalho", "trecho": "informatica/a11/s01"}]
 ---
-O LibreOffice Impress consolida-se como a principal solução livre e de código aberto para a criação e exibição de apresentações multimídia no serviço público brasileiro. Para o Oficial Bombeiro Militar e os agentes da Polícia Civil, compreender o Impress é vital, visto que muitos órgãos estaduais adotam padrões abertos para evitar custos de licenciamento e dependência de fornecedores.
+O LibreOffice Impress consolida-se como a principal solução livre e de código aberto para a criação e exibição de apresentações multimídia no serviço público brasileiro. Para o Oficial Funcionário e os agentes da Polícia Civil, compreender o Impress é vital, visto que muitos órgãos estaduais adotam padrões abertos para evitar custos de licenciamento e dependência de fornecedores.
 
 Nas provas de concurso público, as bancas cobram as origens históricas do pacote, as extensões nativas do padrão OpenDocument, a arquitetura de sua área de trabalho e seus modos característicos de exibição.
 

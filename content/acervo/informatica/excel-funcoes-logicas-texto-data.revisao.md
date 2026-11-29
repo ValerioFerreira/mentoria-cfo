@@ -25,3 +25,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Objetivo reescrito. Incluídos CARACTUNICODE (tópico da ficha que faltava), NÚM.CARACT, UNICODE, MUDAR, a função DATA e o tipo 2 de DIA.DA.SEMANA. Corrigido o exemplo de PROCURAR (o texto usava um caso que não provava a diferença de maiúsculas). Retirados exemplos com nomes de instituição. Fixação: saiu a questão da função financeira LUCRO; entraram quatro AOCP.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Resultados das fórmulas refeitos (EXT.TEXTO, PROCURAR, SUBSTITUIR, NÚM.CARACT, DATA com estouro de mês e dia, DIA.DA.SEMANA tipos 1 e 2, ANO - DIA). Sem erro de conteúdo.

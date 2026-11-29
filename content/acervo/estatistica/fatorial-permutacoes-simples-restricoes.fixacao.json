@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/fatorial-permutacoes-simples-restricoes",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m05/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3734418",
+      "gabarito": "D",
+      "comentario": "Cinco pessoas com nomes distintos posicionam-se aleatoriamente em fila indiana. O espaço amostral total de ordenações dessa fila é a permutação simples de 5 elementos: P5 = 5! = 120 filas possíveis. Dentre todas as 120 ordenações espaciais possíveis, existe apenas uma única sequência em que os nomes estão dispostos em ordem alfabética estrita do primeiro ao quinto da fila. Portanto, a probabilidade do evento favorável é calculada diretamente pela razão 1 / 120.",
+      "alternativas": {
+        "A": "Incorreta. A probabilidade de 1/2 corresponde a ordenações relativas entre apenas duas pessoas.",
+        "B": "Incorreta. O valor 1/5 desconsidera as permutações completas das 5 posições da fila.",
+        "C": "Incorreta. O denominador 25 não representa o espaço amostral de permutações de 5 elementos.",
+        "D": "Correta. Há 5! = 120 filas possíveis no total e apenas uma sequência atende à ordem alfabética.",
+        "E": "Incorreta. O número total de permutações de 5 pessoas é 120, e não 150."
+      },
+      "trecho": "estatistica/a05/s02"
+    },
+    {
+      "id": "tec_4158811",
+      "gabarito": "C",
+      "comentario": "O problema aborda a probabilidade de eventos sucessivos sem reposição utilizando o Princípio Fundamental da Contagem. A caixa contém 5 chaves do bloco A e 7 chaves do bloco B, somando 12 chaves no total. Na primeira retirada, a probabilidade de sortear uma chave do bloco B é de 7 em 12 (7/12). Como não há reposição, restam na embalagem 11 chaves, das quais 6 pertencem ao bloco B. Na segunda retirada, a probabilidade é de 6 em 11 (6/11). Pelo princípio multiplicativo: P = (7/12) · (6/11) = 42 / 132 = 7 / 22.",
+      "alternativas": {
+        "A": "Incorreta. A fração 1/2 não expressa o produto das probabilidades condicionadas sem reposição.",
+        "B": "Incorreta. O valor 6/11 representa apenas a probabilidade da segunda retirada individual.",
+        "C": "Correta. Multiplicam-se as probabilidades condicionadas: (7/12) · (6/11) = 42/132 = 7/22.",
+        "D": "Incorreta. O valor 49/144 resultaria de um sorteio com reposição da chave na embalagem.",
+        "E": "Incorreta. A fração 7/12 corresponde unicamente à probabilidade de retirar chave B na primeira extração."
+      },
+      "trecho": "estatistica/a05/s02"
+    }
+  ]
+}

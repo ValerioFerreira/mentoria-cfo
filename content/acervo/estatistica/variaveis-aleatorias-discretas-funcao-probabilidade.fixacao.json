@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/variaveis-aleatorias-discretas-funcao-probabilidade",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-45",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1420405",
+      "gabarito": "C",
+      "comentario": "A questão pede a distribuição discreta mais simples, aquela em que cada valor possível tem a mesma probabilidade. É a distribuição uniforme discreta: se a variável pode assumir k valores, cada um tem probabilidade 1/k. Exemplo clássico: no lançamento de um dado honesto, cada face de 1 a 6 tem probabilidade 1/6. As outras distribuições citadas não dão, em geral, a mesma chance a todos os valores: na binomial e na de Poisson as probabilidades mudam de um valor para outro, e na de Bernoulli há só dois resultados, com probabilidades p e 1 − p, que só coincidem quando p = 1/2.",
+      "alternativas": {
+        "A": "Incorreta. a binomial conta os sucessos em n ensaios independentes com a mesma probabilidade p de sucesso; as chances de 0, 1, 2, …, n sucessos são, em geral, diferentes.",
+        "B": "Incorreta. a de Poisson conta ocorrências num intervalo de tempo ou espaço, com taxa média λ; as probabilidades de 0, 1, 2… ocorrências variam.",
+        "C": "Correta. na uniforme discreta todos os valores possíveis têm a mesma probabilidade, 1/k para k valores, como as faces de um dado honesto.",
+        "D": "Incorreta. a de Bernoulli descreve um único ensaio com dois resultados, sucesso (p) e fracasso (1 − p), que só são igualmente prováveis se p = 1/2.",
+        "E": "Incorreta. não existe, na Estatística, uma distribuição padrão chamada distribuição tripla."
+      },
+      "trecho": "estatistica/a07/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_190_1a139b",
+      "gabarito": "C",
+      "comentario": "Para encontrar a probabilidade solicitada, aplica-se primeiro o axioma da soma unitária para determinar a constante k: k·1 + k·2 + k·3 + k·4 = 1, o que resulta em 10·k = 1 e k = 0,10. Em seguida, calcula-se P(X ≥ 3) somando os valores maiores ou iguais a 3: P(X = 3) + P(X = 4) = 0,30 + 0,40 = 0,70.",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,30 corresponde isoladamente à probabilidade de P(X = 3), esquecendo de somar o ponto x = 4.",
+        "B": "Incorreta. O valor 0,60 não decorre da soma correta das probabilidades associadas aos pontos três e quatro.",
+        "C": "Correta. Somando P(X = 3) = 0,30 e P(X = 4) = 0,40, obtém-se o resultado exato de 0,70.",
+        "D": "Incorreta. O valor 0,40 corresponde isoladamente a P(X = 4), deixando de fora a probabilidade de x = 3.",
+        "E": "Incorreta. O valor 0,50 decorre de erro na determinação algébrica da constante de proporcionalidade k."
+      },
+      "trecho": "estatistica/a07/s01"
+    }
+  ]
+}

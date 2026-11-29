@@ -1,0 +1,68 @@
+{
+  "secao": "matematica/identidades-trigonometricas",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-14",
+  "notas": "",
+  "questoes": [
+    {
+      "id": "mentoria_mcn_matematica_336_f087ba",
+      "gabarito": "A",
+      "comentario": "A identidade pitagórica que liga tangente e secante é sec² x = 1 + tg² x. Ela sai da relação sen² x + cos² x = 1 dividida por cos² x, o que é permitido porque o enunciado garante cos x diferente de zero. Com tg x = 2, temos sec² x = 1 + 4 = 5. O sinal de x não importa, pois tudo está ao quadrado.",
+      "alternativas": {
+        "A": "Correta: sec² x = 1 + 2² = 5, pela identidade pitagórica.",
+        "B": "Errada: 4 é apenas tg² x, sem a parcela 1 da identidade.",
+        "C": "Errada: 2 é o valor da própria tangente, e não da secante ao quadrado.",
+        "D": "Errada: 3 resulta de somar 1 à tangente sem elevá-la ao quadrado.",
+        "E": "Errada: 1/5 é o valor de cos² x, inverso do que se pede."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_337_5e0195",
+      "gabarito": "C",
+      "comentario": "Pela fórmula do seno da soma, sen (a + b) = sen a · cos b + cos a · sen b. Com a = 45° e b = 30°, fica (√2/2)(√3/2) + (√2/2)(1/2) = √6/4 + √2/4. Portanto, sen 75° = (√6 + √2)/4, aproximadamente 0,966, valor próximo de 1 como se espera de um arco perto de 90°.",
+      "alternativas": {
+        "A": "Errada: (√3 + 1)/2 é maior que 1, impossível para um seno.",
+        "B": "Errada: √3/2 é o seno de 60°, e não o de 75°.",
+        "C": "Correta: soma dos produtos √6/4 e √2/4.",
+        "D": "Errada: a diferença (√6 − √2)/4 é o seno de 15°.",
+        "E": "Errada: soma raízes sem fazer os produtos da fórmula."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_340_9a8336",
+      "gabarito": "E",
+      "comentario": "O seno do arco duplo é sen 2x = 2 · sen x · cos x. Falta o cosseno: como x é agudo, cos x = √(1 − 9/25) = 4/5, positivo. Substituindo, sen 2x = 2 · (3/5) · (4/5) = 24/25. Note que o seno do dobro não é o dobro do seno.",
+      "alternativas": {
+        "A": "Errada: 3/5 é o próprio sen x, sem dobrar o arco.",
+        "B": "Errada: 6/5 é o dobro do seno, maior que 1, impossível.",
+        "C": "Errada: 12/25 é o produto sen x · cos x sem o fator 2.",
+        "D": "Errada: 7/25 é o cos 2x, igual a 1 − 2 · 9/25.",
+        "E": "Correta: 2 · 3/5 · 4/5 = 24/25."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_342_5c4fae",
+      "gabarito": "E",
+      "comentario": "Pela fórmula do arco metade, sen² (x/2) = (1 − cos x)/2. Com x = 30°, resulta sen² 15° = (1 − √3/2)/2. Escrevendo 1 como 2/2, o numerador é (2 − √3)/2, e a divisão por 2 dá (2 − √3)/4. O valor é pequeno, cerca de 0,067, coerente com um arco de 15°.",
+      "alternativas": {
+        "A": "Errada: (2 + √3)/4 é cos² 15°, obtido com o sinal de soma.",
+        "B": "Errada: √3/4 não aplica a fórmula do arco metade.",
+        "C": "Errada: (1 − √3)/2 é negativo, e um quadrado não pode ser negativo.",
+        "D": "Errada: (1 + √3)/2 é maior que 1, impossível para o quadrado de um seno.",
+        "E": "Correta: (1 − √3/2)/2 = (2 − √3)/4."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_343_7f5dc7",
+      "gabarito": "D",
+      "comentario": "A soma de senos se transforma em sen A + sen B = 2 · sen [(A + B)/2] · cos [(A − B)/2]. Com A = 70° e B = 50°, a semissoma é 60° e a semidiferença é 10°. Então a expressão vale 2 · (√3/2) · cos 10° = √3 · cos 10°. Conferindo, o resultado é cerca de 1,71.",
+      "alternativas": {
+        "A": "Errada: usa a soma inteira, 120°, e troca o cosseno da semidiferença por seno.",
+        "B": "Errada: √3 · cos 60° ignora a semidiferença de 10° entre os arcos.",
+        "C": "Errada: √3 · sen 10° troca o cosseno da semidiferença pelo seno.",
+        "D": "Correta: 2 · sen 60° · cos 10° = √3 · cos 10°.",
+        "E": "Errada: essa é a forma da diferença sen 70° − sen 50°, não da soma."
+      }
+    }
+  ]
+}

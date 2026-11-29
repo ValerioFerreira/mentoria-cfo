@@ -1,82 +1,60 @@
 {
   "secao": "matematica/expressoes-algebricas-produtos-notaveis",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-11",
   "notas": "",
   "origemFixacao": [
     "content/material/matematica/m01/fixacao.json"
   ],
   "questoes": [
     {
-      "id": "tec_4160960",
-      "enunciado": "O resultado da expressão 48÷6+9×4−7 é:",
-      "gabarito": "C",
-      "comentario": "De acordo com a hierarquia das operações matemáticas, executam-se primeiramente as divisões e multiplicações na ordem em que surgem: 48 ÷ 6 = 8, e 9 · 4 = 36. A expressão passa a ser 8 + 36 - 7. Somando e subtraindo da esquerda para a direita: 8 + 36 = 44; e 44 - 7 = 37.",
-      "alternativas": {
-        "A": "Incorreta. 29 não respeita a ordem das operações; 8 + 36 − 7 = 37.",
-        "B": "Incorreta. 35 não sai da expressão; mesmo fazendo 36 − 7 antes, 8 + 29 = 37.",
-        "C": "Correta. Calculando 48÷6=8 e 9×4=36, temos 8+36-7 = 44-7 = 37 como resultado final.",
-        "D": "Incorreta. 41 está errado; com divisão e multiplicação primeiro, 8 + 36 − 7 = 37."
-      },
-      "trecho": "matematica/a01/s04"
-    },
-    {
       "id": "tec_3668514",
-      "enunciado": "Fatorando completamente a expressão x² - 9x + 20, obtemos:",
       "gabarito": "A",
-      "comentario": "Trata-se da fatoração de um trinômio do segundo grau da forma x² - Sx + P, onde S representa a soma das raízes e P o produto. Procuramos dois números inteiros cuja soma seja 9 e cujo produto seja 20. Esses números são 4 e 5, pois 4 + 5 = 9 e 4 · 5 = 20. Fatorando: (x - 4)(x - 5).",
+      "comentario": "Para fatorar x² − 9x + 20, procure dois números com soma 9 e produto 20. São 4 e 5, e como o termo do meio é negativo e o último positivo, ambos entram com sinal negativo: (x − 4)(x − 5). Conferindo pela distributiva, x² − 5x − 4x + 20 reproduz a expressão original. As raízes do trinômio são, portanto, 4 e 5.",
       "alternativas": {
-        "A": "Correta. As raízes são 4 e 5, decompondo o trinômio perfeitamente em (x - 4)(x - 5).",
-        "B": "Incorreta. (x + 4)(x + 5) geraria termo central positivo +9x na expansão distributiva.",
-        "C": "Incorreta. As raízes 2 e 10 teriam soma doze e não a soma nove exigida no trinômio.",
-        "D": "Incorreta. Os termos 2 e 10 com sinais alternados gerariam produto negativo -20."
-      },
-      "trecho": "matematica/a01/s04"
+        "A": "Correta: (x − 4)(x − 5) tem soma das raízes 9 e produto 20.",
+        "B": "Errada: Os sinais positivos gerariam +9x no termo do meio.",
+        "C": "Errada: Soma 12 e produto 20 não correspondem à expressão.",
+        "D": "Errada: O produto seria −20, e não +20."
+      }
     },
     {
-      "id": "tec_4012188",
-      "enunciado": "Uma frota de veículos oficiais consome, em média, 250 litros de combustível por dia de operação normal. O reservatório central do pátio foi abastecido com 8.500 litros no início do mês. Após 12 dias de trabalho intenso, o responsável pelo controle de suprimentos verificou que houve um consumo adicional de 45 litros por dia além da média prevista, devido a rotas extras de fiscalização. Considerando apenas esses dados, o volume de combustível que ainda resta no reservatório ao final desse período de 12 dias é de:",
-      "gabarito": "C",
-      "comentario": "O consumo diário real da frota durante o período foi de 250 + 45 = 295 litros de combustível por dia. Ao longo dos 12 dias de fiscalização intensa, o consumo acumulado totalizou: 12 · 295 = 3.540 litros gastos. Subtraindo esse consumo do volume abastecido no reservatório: 8.500 - 3.540 = 4.960 litros restantes.",
+      "id": "mentoria_mcn_matematica_066_d30073",
+      "gabarito": "B",
+      "comentario": "O quadrado de um binômio tem três termos: o quadrado do primeiro, o dobro do produto e o quadrado do segundo. Em (2x + 5)², isso dá 4x² + 2 · 2x · 5 + 25 = 4x² + 20x + 25. Os outros itens omitem o termo central, erram o sinal ou trocam a identidade. Testar com x = 1 ajuda a descartar rapidamente: o lado esquerdo vale 49 e o direito também.",
       "alternativas": {
-        "A": "Incorreta, pois 5.040 litros desconsidera o gasto diário adicional das rotas de fiscalização.",
-        "B": "Incorreta, pois 3.540 litros corresponde ao total consumido pela frota, e não ao volume restante.",
-        "C": "Correta, pois subtraindo o consumo total de 3.540 litros dos 8.500 litros iniciais restam 4.960 litros.",
-        "D": "Incorreta, pois 5.500 litros decorre de erro na multiplicação dos doze dias operacionais."
-      },
-      "trecho": "matematica/a01/s04"
+        "A": "Errada: (x − 3)² vale x² − 6x + 9; x² − 9 é a diferença de quadrados.",
+        "B": "Correta: 4x² + 20x + 25 segue a regra do quadrado da soma.",
+        "C": "Errada: Falta o termo 2xy no desenvolvimento.",
+        "D": "Errada: O correto é 9x² − 6x + 1.",
+        "E": "Errada: (a − b)² é sempre não negativo, e −(a + b)² nunca é positivo."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_068_cdb351",
+      "gabarito": "D",
+      "comentario": "O cubo de um binômio tem quatro termos, com coeficientes 1, 3, 3, 1. Para (x + 1)³, obtém-se x³ + 3x² + 3x + 1. Na diferença os sinais se alternam, começando positivo. Uma conferência com x = 1 mostra que (1 + 1)³ = 8 e que 1 + 3 + 3 + 1 = 8, confirmando o desenvolvimento.",
+      "alternativas": {
+        "A": "Errada: (x + 2)³ vale x³ + 6x² + 12x + 8, e não x³ + 8.",
+        "B": "Errada: Os sinais devem alternar: x³ − 3x² + 3x − 1.",
+        "C": "Errada: O desenvolvimento tem quatro termos.",
+        "D": "Correta: x³ + 3x² + 3x + 1 aplica os coeficientes 1, 3, 3, 1.",
+        "E": "Errada: A igualdade falha, por exemplo, para x = 2 e y = 1."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_213_37c171",
+      "gabarito": "C",
+      "comentario": "Do cubo da diferença, (a − b)³ = a³ − 3a²b + 3ab² − b³, que se reorganiza como (a − b)³ = a³ − b³ − 3ab(a − b). Logo a³ − b³ = (a − b)³ + 3ab(a − b). Com a − b = 3 e ab = 10, temos 27 + 3 · 10 · 3 = 27 + 90 = 117. Não é preciso descobrir os valores de a e de b.",
+      "alternativas": {
+        "A": "Errada: 87 usaria apenas parte do termo 3ab(a − b).",
+        "B": "Errada: 57 resulta de somar 30 em vez de 90.",
+        "C": "Correta: 27 + 90 = 117, pela identidade reorganizada.",
+        "D": "Errada: 147 soma um termo além do que a identidade pede.",
+        "E": "Errada: 27 é só o cubo da diferença, sem o termo 3ab(a − b)."
+      }
     }
   ],
-  "descartes": [
-    {
-      "id": "tec_3941503",
-      "banca": "OBJETIVA CONCURSOS",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca OBJETIVA CONCURSOS, 2026).",
-      "trecho": "matematica/a01/s04"
-    },
-    {
-      "id": "tec_4109322",
-      "banca": "Legalle",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca Legalle, 2026).",
-      "trecho": "matematica/a01/s04"
-    },
-    {
-      "id": "tec_4144488",
-      "banca": "ABCP",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca ABCP, 2026).",
-      "trecho": "matematica/a01/s04"
-    },
-    {
-      "id": "tec_4236708",
-      "banca": "IBEC",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca IBEC, 2026).",
-      "trecho": "matematica/a01/s04"
-    },
-    {
-      "id": "tec_3553936",
-      "banca": "AVANÇASP",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca AVANÇASP, 2025).",
-      "trecho": "matematica/a01/s04"
-    }
-  ]
+  "ineditas": [],
+  "descartes": []
 }

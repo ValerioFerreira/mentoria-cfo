@@ -8,7 +8,7 @@ edital: ["pcpe:3.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-82"
-fontes: ["material-base: matematica/c03"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "matematica/c03/s01", "partes": "todas"}]
@@ -27,7 +27,7 @@ Neste estudo prático, examinamos como identificar grandezas diretas e inversas,
 
 ## O que este material cobre e como estudar
 
-O estudo da divisão proporcional (item 3.1 do edital) exige atenção à constante k. O total T dividido pela soma dos coeficientes numéricos fornece o valor de cada cota. Para estudar com eficiência:
+O estudo da divisão proporcional exige atenção à constante k. O total T dividido pela soma dos coeficientes numéricos fornece o valor de cada cota. Para estudar com eficiência:
 
 1. Identifique se a relação é direta ou inversa antes de iniciar as contas.
 2. Na partilha direta, cada cota é k vezes o número correspondente.

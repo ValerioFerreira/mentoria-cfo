@@ -28,7 +28,7 @@ O certificado digital é um arquivo eletrônico assinado digitalmente por uma en
 
 Na vida civil presencial, o cidadão comprova sua identidade perante bancos e cartórios apresentando a Carteira de Identidade (RG) ou a Carteira Nacional de Habilitação (CNH). Esses documentos possuem validade porque foram expedidos por órgãos oficiais do Estado dotados de fé pública. No universo das redes de computadores, o certificado digital desempenha exatamente esse papel de carteira de identidade virtual.
 
-Sem a existência de um certificado digital confiável, a criptografia assimétrica sofreria com o ataque do homem no meio (man-in-the-middle). Um invasor posicionado na rede poderia interceptar o canal e entregar sua própria chave pública para as partes, fazendo-se passar pelo comandante da corporação. Ao assinar a chave pública do cidadão com sua própria chave privada, a Autoridade Certificadora atesta que aquela chave pertence legitimamente àquele titular.
+Sem a existência de um certificado digital confiável, a criptografia assimétrica sofreria com o ataque do homem no meio (man-in-the-middle). Um invasor posicionado na rede poderia interceptar o canal e entregar sua própria chave pública para as partes, fazendo-se passar pelo gerente da instituição. Ao assinar a chave pública do cidadão com sua própria chave privada, a Autoridade Certificadora atesta que aquela chave pertence legitimamente àquele titular.
 
 ```mermaid Cadeia de confiança no certificado digital
 flowchart TD
@@ -86,7 +86,7 @@ flowchart TD
     AC1 --> AC_SUB[Autoridades Certificadoras Finais: AC Receita Federal]
     AC_SUB --> AR1[Autoridade de Registro: Atendimento Presencial ao Titular]
     AC_SUB --> AR2[Autoridade de Registro: Validação de Documentos]
-    AR1 --> USUARIO[Usuário Final: Policiais, Bombeiros, Cidadãos e Empresas]
+    AR1 --> USUARIO[Usuário Final: Policiais, Funcionários, Cidadãos e Empresas]
 ```
 
 ### O Comitê Gestor da ICP-Brasil
@@ -177,7 +177,7 @@ A distinção entre os certificados do Tipo A1 e do Tipo A3 representa um dos te
 **Certificados do Tipo A1**:
 - **Geração e Armazenamento**: a chave privada é gerada diretamente por software e armazenada na memória ou no disco rígido do computador ou navegador do usuário (em arquivo criptografado com extensão `.pfx` ou `.p12`).
 - **Validade Máxima**: possui validade estrita de até **1 ano**.
-- **Portabilidade**: permite fácil exportação do arquivo mediante digitação de senha simples de backup. Pode ser instalado simultaneamente em múltiplos computadores, notebooks ou servidores da mesma corporação.
+- **Portabilidade**: permite fácil exportação do arquivo mediante digitação de senha simples de backup. Pode ser instalado simultaneamente em múltiplos computadores, notebooks ou servidores da mesma instituição.
 - **Segurança**: apresenta menor nível de proteção patrimonial, visto que o arquivo pode ser copiado inadvertidamente por malwares, spywares ou cópias indevidas por pen drives.
 
 **Certificados do Tipo A3**:

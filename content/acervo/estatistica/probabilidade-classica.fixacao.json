@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/probabilidade-classica",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_4022813",
+      "gabarito": "E",
+      "comentario": "As 3 caixas são retiradas de uma só vez, de modo que a ordem não importa e se usam combinações. O total de maneiras de escolher 3 entre 10 caixas é C(10, 3) = 120. Para ter exatamente 2 nacionais e 1 importada, há C(4, 2) · C(6, 1) = 6 · 6 = 36 maneiras. A probabilidade é 36/120 = 0,30, ou 30%. Conferência: com 0 nacionais há C(6, 3) = 20 maneiras, com 1 nacional 4 · 15 = 60, com 2 nacionais 36 e com 3 nacionais 4; a soma 20 + 60 + 36 + 4 dá 120, o total de escolhas.",
+      "alternativas": {
+        "A": "Incorreta. 20% corresponderia a 24 casos favoráveis em 120, e a contagem correta dá 36.",
+        "B": "Incorreta. 40% corresponderia a 48 casos favoráveis, número que não decorre da contagem.",
+        "C": "Incorreta. 25% corresponderia a 30 casos favoráveis, e o correto são 36.",
+        "D": "Incorreta. 35% corresponderia a 42 casos favoráveis, e o correto são 36.",
+        "E": "Correta. C(4, 2) · C(6, 1) = 36 casos favoráveis em C(10, 3) = 120, isto é, 30%."
+      },
+      "trecho": "estatistica/a06/s01"
+    },
+    {
+      "id": "tec_1116687",
+      "gabarito": "B",
+      "comentario": "Quatro alunos serão divididos em dois pares. O número de maneiras de formar os pares é 3: {Joana e Guilherme, Paulo e Cristina}, {Joana e Paulo, Guilherme e Cristina} e {Joana e Cristina, Guilherme e Paulo}. Só em uma delas Joana e Cristina se enfrentam. A probabilidade é 1/3, ou cerca de 33,3%. Outro raciocínio equivale: o par de Joana é sorteado entre os outros 3 alunos, e Cristina é um deles.",
+      "alternativas": {
+        "A": "Incorreta. 50% supõe duas formas de dividir os pares, mas são três.",
+        "B": "Correta. Há 3 maneiras de formar os pares, e em uma delas Joana e Cristina se enfrentam: 1/3, ou 33,3%.",
+        "C": "Incorreta. 25% supõe quatro divisões possíveis, e são apenas três.",
+        "D": "Incorreta. 16% não corresponde a nenhuma contagem razoável dos pares.",
+        "E": "Incorreta. 12,5% seria 1/8 e não corresponde ao sorteio de pares."
+      },
+      "trecho": "estatistica/a06/s01"
+    },
+    {
+      "id": "tec_3571037",
+      "gabarito": "C",
+      "comentario": "A equipe tem 1 comandante e 2 soldados. Para a comandante Karina estar na equipe, a probabilidade é 1/4, pois há 4 comandantes e um é escolhido. Para a soldado Karolina estar entre os 2 soldados escolhidos entre 6, a probabilidade é C(5, 1)/C(6, 2) = 5/15 = 1/3: ela ocupa uma vaga e a outra fica com um dos 5 soldados restantes. Como as escolhas são independentes, a probabilidade de estarem juntas é 1/4 · 1/3 = 1/12. Pela contagem direta: há 4 · C(6, 2) = 4 · 15 = 60 equipes possíveis, e 5 delas têm Karina e Karolina; 5/60 = 1/12.",
+      "alternativas": {
+        "A": "Incorreta. 1/60 é a chance de uma equipe específica, como Karina, Karolina e um soldado determinado; com Karina e Karolina há 5 equipes possíveis, e 5/60 = 1/12.",
+        "B": "Incorreta. 1/30 equivale a 2 equipes favoráveis em 60; na verdade são 5, pois o segundo soldado pode ser qualquer um dos outros 5.",
+        "C": "Correta. A probabilidade de Karina ser escolhida é 1/4, a de Karolina é 1/3, e o produto é 1/12.",
+        "D": "Incorreta. 1/6 seria a chance de Karolina se houvesse só uma vaga de soldado; com duas vagas ela tem 2/6 = 1/3, e ainda falta multiplicar pelo 1/4 de Karina.",
+        "E": "Incorreta. 1/2 não decorre das chances: Karina tem 1/4, Karolina tem 1/3, e as duas precisam ocorrer juntas."
+      },
+      "trecho": "estatistica/a06/s01"
+    }
+  ]
+}

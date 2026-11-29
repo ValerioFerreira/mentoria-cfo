@@ -1,15 +1,15 @@
 ---
 id: "lingua-inglesa/estrutura-frase-substantivos"
 titulo: "Estrutura da frase e substantivos: tipos, plural e gênero"
-objetivo: "Reconhecer as distinções de gênero nominal e identificar termos com forma única para ambos os sexos."
+objetivo: "Reconhecer a ordem da frase inglesa e classificar substantivos quanto a tipo, contagem, plural e gênero."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a01", "paginas": "3-19"}]
 edital: ["geral:3.1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-66"
-fontes: ["Practical English Usage - Michael Swan", "English Grammar in Use - Raymond Murphy"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-09"
+fontes: ["Nouns: countable and uncountable, Cambridge Grammar — https://dictionary.cambridge.org/grammar/british-grammar/nouns-countable-and-uncountable — consultado em 2026-11-24"]
+notas: "Retiradas glosas soltas e o exemplo herdado do material-base; acrescentados nomes só no plural, coletivos, mudança de sentido contável/incontável e exceção de gênero."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a01/s01", "partes": "todas"}]
 blocos: [{"titulo": "Formação de Frases na Língua Inglesa", "trecho": "lingua-inglesa/a01/s01"}, {"titulo": "Os Quatro Casos de Inversão em Relação ao Português", "trecho": "lingua-inglesa/a01/s01"}, {"titulo": "Conceito, Funções e Tipos de Substantivos", "trecho": "lingua-inglesa/a01/s01"}, {"titulo": "Substantivos Contáveis e Incontáveis", "trecho": "lingua-inglesa/a01/s01"}, {"titulo": "Plural dos Substantivos", "trecho": "lingua-inglesa/a01/s01"}, {"titulo": "Plural de Substantivos Compostos", "trecho": "lingua-inglesa/a01/s01"}, {"titulo": "Gênero dos Substantivos (*Nouns Gender*)", "trecho": "lingua-inglesa/a01/s01"}]
@@ -34,9 +34,9 @@ A frase simples (*simple sentence*) consiste em uma única oração independente
 - **Estrutura SVO com dois objetos:** *He gave the box to the woman.* O termo *the box* funciona como objeto direto. Já *to the woman* atua como objeto indireto.
 - **Estrutura SVC predicativa:** *My students are friendly.* O adjetivo *friendly* funciona como predicativo do sujeito. O mesmo vale para *The student is intelligent*.
 
-A ordem direta pode sofrer alterações pela anteposição de complementos adverbiais. Veja o exemplo: *At noon, my grandma wants BBQ (churrasco) for lunch*. O advérbio antecipado não altera a estrutura verbal básica. 
+A ordem direta pode sofrer alterações pela anteposição de complementos adverbiais. Veja o exemplo: *At noon, the new trainees have lunch in the courtyard*. O advérbio antecipado não altera a estrutura verbal básica. 
 
-Em frases compostas (*compound sentences*), duas orações independentes unem-se por ponto e vírgula. Também podem unir-se pelas conjunções coordenativas **FANBOYS**: *for, and, nor, but, or, yet, so*. Observe o exemplo: *He works at the fire station; his wife works nearby*. O conectivo *so* indica conclusão, enquanto *yet* introduz ressalva.
+Em frases compostas (*compound sentences*), duas orações independentes unem-se por ponto e vírgula. Também podem unir-se pelas conjunções coordenativas **FANBOYS**: *for, and, nor, but, or, yet, so*. Observe o exemplo: *He works at the fire station; his wife works nearby*. Com conectivos, *so* indica conclusão (*It was late, so we left*) e *yet* introduz ressalva (*It was late, yet we stayed*).
 
 ```mermaid Estrutura sintática canônica da oração em língua inglesa
 flowchart TD
@@ -56,12 +56,12 @@ O estudante brasileiro depara-se com quatro padrões sintáticos ingleses. Esses
 1. **Perguntas com verbos auxiliares ou to be:** O verbo auxiliar antecede o sujeito na interrogativa: *Are you a police officer?*.
 2. **Negações com partículas pós-verbais:** A partícula negativa *not* posiciona-se após o verbo auxiliar: *I am not Brazilian*. Não se diz "I not am".
 3. **Anteposição do adjetivo modificador:** O adjetivo atributivo posiciona-se antes do substantivo que qualifica: *an American lawyer*, *a brave firefighter*.
-4. **O caso genitivo (*'s*):** A estrutura de posse inverte o possuidor e a coisa possuída: *John's computer* (o computador de John), *the captain's orders*.
+4. **O caso genitivo (*'s*):** A estrutura de posse inverte o possuidor e a coisa possuída: *John's computer* (o computador de John), *the manager's orders*.
 
 > [!bizu]
-> Ao traduzir orações com adjetivos antepostos ou caso genitivo, faça a leitura visual de trás para frente. Em *the new commander's official car*, leia primeiro o núcleo substantivo final (*o carro oficial*). Depois, leia o possuidor com seus atributos (*do novo comandante*).
+> Ao traduzir orações com adjetivos antepostos ou caso genitivo, faça a leitura visual de trás para frente. Em *the new director's official car*, leia primeiro o núcleo substantivo final (*o carro oficial*). Depois, leia o possuidor com seus atributos (*do novo diretor*).
 
-Como esses fatores podem afetar (*affect*) a interpretação textual? As inversões podem gerar confusão quando dispersas entre outros elementos (*amongst other elements*). Manter a atenção na ordem sintática garante leitura segura.
+Essas diferenças pesam na leitura: um adjetivo ou um genitivo colocado antes do substantivo pode separar o artigo do nome a que ele se refere. Identificar o núcleo antes de traduzir evita confusão.
 
 ## Conceito, Funções e Tipos de Substantivos
 
@@ -76,9 +76,9 @@ Em textos de provas, palavras terminadas no sufixo *-ing* podem atuar como subst
 | Categoria | Definição Morfossintática | Exemplos em Inglês | Tradução ao Português |
 | :--- | :--- | :--- | :--- |
 | **Próprio (*proper*)** | Nomeia seres ou lugares individualizados | *Brazil, London, Mary, Peter* | Brasil, Londres, Maria, Pedro |
-| **Comum (*common*)** | Nomeia categorias genéricas de seres | *city, soldier, river, animal* | cidade, soldado, rio, animal |
+| **Comum (*common*)** | Nomeia categorias genéricas de seres | *city, doctor, river, animal* | cidade, médico, rio, animal |
 | **Concreto (*concrete*)** | Designa seres com existência física própria | *table, helmet, dog, book* | mesa, capacete, cachorro, livro |
-| **Abstrato (*abstract*)** | Designa sensações, ideias e virtudes | *courage, justice, motivation* | coragem, justiça, motivação |
+| **Abstrato (*abstract*)** | Designa ideias, sentimentos e virtudes não percebidos pelos sentidos | *courage, justice, motivation* | coragem, justiça, motivação |
 | **Composto (*compound*)**| Une dois ou mais radicais em um único termo| *ice cream, firefighter, haircut*| sorvete, bombeiro, corte de cabelo |
 
 ## Substantivos Contáveis e Incontáveis
@@ -92,7 +92,7 @@ Substantivos contáveis designam seres e objetos que existem em unidades individ
 - *A firefighter, two firefighters*.
 - Duas garrafas de vinho: *two bottles of wine*. O vinho em si é incontável, mas as garrafas (*bottles*) são contáveis.
 - Quantificadores típicos: *many* (muitos/muitas), *few* (poucos/poucas), *a few* (alguns/algumas), *a number of*.
-- Pergunta quantitativa associada: *How many?* (*How many soldiers are on duty?*).
+- Pergunta quantitativa associada: *How many?* (*How many nurses are on duty?*).
 
 ### Substantivos Incontáveis (*Uncountable*)
 
@@ -123,13 +123,30 @@ flowchart LR
 > [!pegadinha]
 > Palavras como *information, advice, furniture, luggage* e *news* são incontáveis em inglês! Dizer "two informations" ou "an advice" é erro gravíssimo. A palavra *news* termina na letra -s, mas é singular incontável (*The news is encouraging*). Para individualizar uma unidade, usam-se expressões partitivas: *a piece of information, a piece of advice, a piece of furniture, a loaf of bread, a bar of soap*.
 
+### Nomes só no plural e mudança de sentido
+
+Alguns substantivos são usados só no plural, porque nomeiam peças com duas partes ou conjuntos: *trousers*, *jeans*, *shorts*, *glasses* (óculos), *scissors* e *binoculars*. Pedem verbo no plural (*The scissors are on the desk*) e, para contar, usa-se *a pair of*: *two pairs of trousers*. Também pedem verbo no plural *police* (*The police are investigating*) e *people*.
+
+Substantivos coletivos como *team*, *staff* e *committee* aceitam verbo no singular, quando o grupo é visto como unidade, ou no plural, quando se pensa nos membros. O inglês britânico usa mais o plural.
+
+Muitas palavras mudam de sentido conforme sejam contáveis ou incontáveis. A tabela compara os dois usos.
+
+| Palavra | Incontável | Contável |
+| --- | --- | --- |
+| *paper* | *We need more paper.* (material) | *I read two papers.* (artigos, jornais) |
+| *glass* | *The door is made of glass.* (vidro) | *Two glasses of water.* (copos) |
+| *iron* | *Iron is heavy.* (ferro) | *She bought a new iron.* (ferro de passar) |
+| *work* | *I have a lot of work.* (trabalho) | *Her complete works.* (obras) |
+| *time* | *We have little time.* (tempo) | *We came three times.* (vezes) |
+| *experience* | *He has a lot of experience.* (prática) | *It was a great experience.* (vivência) |
+
 ## Plural dos Substantivos
 
 A formação do plural em língua inglesa distribui-se entre processos regulares, adaptações fonéticas e mutações históricas irregulares.
 
 ### Regra Geral de Plural
 
-A grande maioria dos substantivos forma o plural adicionando (*adicionando*) a desinência *-s* à forma singular:
+A grande maioria dos substantivos forma o plural acrescentando a desinência *-s* à forma singular:
 - *Book* → *Books*
 - *Car* → *Cars*
 - *Officer* → *Officers*
@@ -219,7 +236,7 @@ flowchart TD
 
 A formação do plural em substantivos compostos depende da estrutura gráfica das palavras combinadas. A regra geral varia conforme o uso de palavras separadas ou elementos ligados por hífen.
 
-Nos compostos formados por duas palavras soltas, apenas o último vocábulo flexiona-se para marcar o plural. Observe o caso clássico das latas de refrigerante (*soda cans* ou *sodas*): no singular dizemos *soda can*, e no plural flexionamos exclusivamente o termo final *soda cans*. O mesmo princípio aplica-se a termos militares e urbanos cotidianos:
+Nos compostos formados por duas palavras, separadas ou escritas juntas, apenas o último vocábulo flexiona-se para marcar o plural. Observe o caso clássico das latas de refrigerante (*soda cans* ou *sodas*): no singular dizemos *soda can*, e no plural flexionamos exclusivamente o termo final *soda cans*. O mesmo princípio aplica-se a termos institucionais e urbanos cotidianos:
 - *Police officer* → *Police officers*
 - *Fire truck* → *Fire trucks*
 - *Toothbrush* → *Toothbrushes*
@@ -235,7 +252,7 @@ Nos compostos com hífen formados por preposições ou advérbios, a flexão oco
 
 ## Gênero dos Substantivos (*Nouns Gender*)
 
-Diferentemente do português, a língua inglesa não atribui gênero gramatical arbitrário a objetos e conceitos abstratos. Todos os seres inanimados pertencem ao gênero neutro (*neuter gender*) e são representados pelo pronome singular *it*.
+Diferentemente do português, a língua inglesa não atribui gênero gramatical arbitrário a objetos e conceitos abstratos. Em geral, os seres inanimados pertencem ao gênero neutro (*neuter gender*) e são representados pelo pronome *it* no singular. Em registro afetivo ou tradicional, navios e países podem ser chamados de *she*, uso que o texto neutro costuma evitar.
 
 O gênero biológico manifesta-se nos seres sexuados por meio de três sistemas lexicais:
 
@@ -247,7 +264,7 @@ A grande maioria das profissões e designações humanas possui uma forma única
 - *Student* (estudante de qualquer sexo)
 - *Lawyer* (advogado ou advogada)
 - *Police officer* (policial masculino ou feminino)
-- *Firefighter* (bombeiro ou bombeira militar)
+- *Firefighter* (bombeiro ou bombeira)
 - *Engineer* (engenheiro ou engenheira)
 - *Accountant* (contador ou contadora)
 - *Nurse* (enfermeiro ou enfermeira)

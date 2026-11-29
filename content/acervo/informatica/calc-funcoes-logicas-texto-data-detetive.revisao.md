@@ -28,3 +28,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 17 frases reescritas (direcionamento), 16 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 07 — MentorIA' trocada por The Document Foundation, Ajuda do LibreOffice Calc, help.libreoffice.org
+
+## Resposta do autor
+
+AGENTE-ESCRITA-04, 2026-11-24.
+
+- 1. Remissões às páginas 50, 52 e 55: retiradas.
+- 2. Exemplos: refeitos com dados próprios.
+- 3. Validador sem erros e sem avisos.
+- Outras correções: serial de data (31/12/1899 é 1; o texto antigo dizia 30/12/1899); NÃO, CONCATENAR, lista de atalhos e conceitos de precedente e dependente incluídos; atalho de precedentes; retirada a afirmação não conferida sobre impressão das setas.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Conferidos: exercício resolvido do SE com E/OU, resultados das funções de texto, data base 30/12/1899, 24/11/2026 = terça (DIA.DA.SEMANA 3 e 2), Detetive (Shift+F9 e Shift+F5), etapas do assistente de gráfico, atalhos de navegação e de formato (Ctrl+Shift+1 a 6).

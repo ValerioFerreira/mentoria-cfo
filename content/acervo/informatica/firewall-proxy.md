@@ -1,29 +1,27 @@
 ---
 id: "informatica/firewall-proxy"
 titulo: "Firewall e proxy"
-objetivo: "Analisar o funcionamento do firewall de host individual e da filtragem de pacotes estática nos níveis de rede e transporte."
+objetivo: "Distinguir os tipos de firewall, o proxy, a VPN e o NGFW e aplicar as regras e os perfis do firewall do Windows."
 materias: ["informatica"]
 base: [{"aula": "informatica/a04", "paginas": "60-77"}, {"aula": "informatica/a12", "paginas": "145-148"}]
 edital: ["geral:3.7", "pcpe:3.4"]
 prerequisitos: []
-status: "DEVOLVIDO"
+status: "APROVADO"
 autor: "AGENTE-MATC-64"
-fontes: ["Cartilha de Segurança para Internet - CERT.br", "Segurança de Computadores - William Stallings"]
-notas: ""
-costura: "pendente"
+fontes: ["CERT.br, Cartilha de Segurança para Internet 4.0, seção 7.8 (Firewall pessoal) — https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf — consultado em 2026-11-24", "Microsoft Learn, Windows Firewall — https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/ — consultado em 2026-11-24", "Microsoft Learn, Windows Firewall rules — https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/rules — consultado em 2026-11-24"]
+notas: "A parte Firewall do Windows é nova e não está em blocos. Proxy x VPN toca informatica/extranet-vpn."
+costura: "feita"
 origem: [{"trecho": "informatica/a04/s03", "partes": "todas"}, {"trecho": "informatica/a04/s04", "partes": "todas"}]
-blocos: [{"titulo": "Conceito Fundamental e Natureza do Firewall", "trecho": "informatica/a04/s03"}, {"titulo": "Modos Operacionais e Listas de Controle de Acesso (ACL)", "trecho": "informatica/a04/s03"}, {"titulo": "Técnicas de Controle Aplicadas por Firewalls", "trecho": "informatica/a04/s03"}, {"titulo": "Recursos e Funções Auxiliares dos Firewalls", "trecho": "informatica/a04/s03"}, {"titulo": "O Firewall de Host (Firewall Pessoal)", "trecho": "informatica/a04/s03"}, {"titulo": "Filtragem de Pacotes Estática (Stateless)", "trecho": "informatica/a04/s03"}, {"titulo": "Exercício Prático Resolvido", "trecho": "informatica/a04/s03"}, {"titulo": "Filtro de Estado de Sessão (Stateful Inspection)", "trecho": "informatica/a04/s04"}, {"titulo": "Servidores Intermediários: O Modelo Proxy", "trecho": "informatica/a04/s04"}, {"titulo": "Firewalls de Próxima Geração (NGFW)", "trecho": "informatica/a04/s04"}, {"titulo": "Exercício Prático Resolvido", "trecho": "informatica/a04/s04"}]
+blocos: [{"titulo": "Conceito Fundamental e Natureza do Firewall", "trecho": "informatica/a04/s03"}, {"titulo": "Modos Operacionais e Listas de Controle de Acesso (ACL)", "trecho": "informatica/a04/s03"}, {"titulo": "Técnicas de Controle Aplicadas por Firewalls", "trecho": "informatica/a04/s03"}, {"titulo": "Recursos e Funções Auxiliares dos Firewalls", "trecho": "informatica/a04/s03"}, {"titulo": "O Firewall de Host (Firewall Pessoal)", "trecho": "informatica/a04/s03"}, {"titulo": "Filtragem de Pacotes Estática (Stateless)", "trecho": "informatica/a04/s03"}, {"titulo": "Exercício resolvido sobre política restritiva", "trecho": "informatica/a04/s03"}, {"titulo": "Filtro de Estado de Sessão (Stateful Inspection)", "trecho": "informatica/a04/s04"}, {"titulo": "Servidores Intermediários: O Modelo Proxy", "trecho": "informatica/a04/s04"}, {"titulo": "Firewalls de Próxima Geração (NGFW)", "trecho": "informatica/a04/s04"}, {"titulo": "Exercício resolvido sobre inspeção de estado, proxy e NGFW", "trecho": "informatica/a04/s04"}]
 ---
-A interconexão de redes corporativas à Internet expõe ativos computacionais a sondagens e tentativas contínuas de invasão. No âmbito da segurança pública e da defesa civil, sistemas integrados de ocorrências policiais e despacho de bombeiros não podem sofrer interrupções operacionais. Proteger o perímetro de rede contra acessos não autorizados é um requisito imperativo de segurança da informação.
-
-O **Firewall** constitui a barreira central de controle perimetral entre domínios com níveis distintos de confiança. Ele atua como um sentinela avançado, regulando e monitorando o fluxo de dados que ingressa ou sai do ambiente protegido. Esta seção examina a natureza técnica dos firewalls, suas modalidades de operação permissiva e restritiva, seus recursos auxiliares de rede e o funcionamento da filtragem de pacotes estática.
+O **firewall** é a barreira que controla o tráfego entre redes ou entre um computador e a rede, conforme regras de uma política de segurança. O **proxy** é o intermediário que faz pedidos em nome do usuário. As provas cobram as definições, os modos de operação, os tipos de filtragem e as confusões com antivírus e VPN. Nesta seção, você estuda também o firewall de host, os equipamentos de próxima geração e o firewall do Windows.
 
 > [!objetivos]
-> - Compreender a definição, os objetivos e as formas de implementação de firewalls em hardware, software e soluções híbridas.
-> - Diferenciar a atuação preventiva de um firewall da ação corretiva e desinfectante de um antivírus.
-> - Dominar os modos de operação restritivo (lista branca) e permissivo (lista negra), compreendendo a estrutura das listas de controle de acesso (ACL).
-> - Identificar as quatro técnicas de controle aplicadas por firewalls: controle de serviço, de direção, de usuário e de comportamento.
-> - Analisar o funcionamento do firewall de host individual e da filtragem de pacotes estática nos níveis de rede e transporte.
+> - Definir firewall, suas formas de implementação, posições na rede e funções auxiliares.
+> - Distinguir os modos restritivo e permissivo e as quatro técnicas de controle.
+> - Comparar filtragem de pacotes, inspeção de estado, proxy, WAF e NGFW.
+> - Diferenciar o firewall do antivírus e o proxy da VPN.
+> - Reconhecer os perfis e as regras do firewall do Windows.
 
 ## Conceito Fundamental e Natureza do Firewall
 
@@ -54,6 +52,8 @@ O dispositivo pode ser materializado em três formatos principais:
 > **Pegadinha clássica de concurso:**
 > As bancas adoram afirmar que firewalls existem *exclusivamente* como equipamentos físicos de hardware ou *exclusivamente* como programas de software.
 > A afirmação é categoricamente incorreta. O firewall pode ser implementado exclusivamente em software, exclusivamente em hardware ou na forma híbrida de ambos os componentes operando conjuntamente.
+
+O firewall não interrompe o fluxo normal: tudo o que respeita as regras continua a passar. Sistemas operacionais já trazem um firewall em software, como o Firewall do Windows e o *iptables/netfilter* do Linux, e roteadores domésticos costumam incluir essa função. Organizações com dados críticos investem em equipamentos dedicados. Os primeiros firewalls corporativos surgiram em roteadores, ponto natural de ligação entre redes.
 
 ### Distinção Essencial: Firewall versus Antivírus
 
@@ -99,6 +99,9 @@ A posição física e lógica do firewall define o seu escopo de proteção oper
 2. **Firewall Interno (Compartimentação)**:
    Fica posicionado entre diferentes departamentos ou sub-redes da própria organização (por exemplo, isolando a rede de servidores do banco de dados corporativo da rede de estações de atendimento ao público). Ele impede que um invasor ou um computador contaminado por malware na recepção consiga propagar-se livremente pela intranet corporativa.
 
+> [!pegadinha] Ataques internos
+> Um firewall de borda controla o que vem de fora; um firewall interno também barra acessos indevidos dentro da própria rede. Alguns enunciados, porém, tratam o firewall só como proteção contra a Internet e afirmam que ele não protege contra ataques internos. Leia se o item fala de qualquer firewall ou do posicionamento na borda. A afirmação absoluta é falsa do ponto de vista técnico.
+
 ## Modos Operacionais e Listas de Controle de Acesso (ACL)
 
 A eficácia de um firewall decorre da clareza e da lógica de sua **Política de Segurança da Informação**. As regras são codificadas sob a forma de uma **Lista de Controle de Acesso (ACL - *Access Control List*)**.
@@ -137,7 +140,7 @@ Essa postura oferece menor segurança operacional. Qualquer novo protocolo, serv
 > **Regra de ouro para a prova:**
 > - Modo Restritivo = Lista Branca (*Whitelist*) = Bloqueia tudo por padrão e libera o essencial = **Mais seguro**;
 > - Modo Permissivo = Lista Negra (*Blacklist*) = Libera tudo por padrão e bloqueia o conhecido = **Menos seguro**.
-> As organizações corporativas e órgãos militares operam prioritariamente em modo restritivo.
+> As organizações corporativas e órgãos de segurança operam prioritariamente em modo restritivo.
 
 ## Técnicas de Controle Aplicadas por Firewalls
 
@@ -153,7 +156,7 @@ O **Controle de Direção** estabelece o sentido no qual conexões de rede podem
 
 ### Controle de Usuário
 
-O **Controle de Usuário** condiciona a liberação do tráfego à identidade do usuário que solicita o acesso. Para usuários externos que operam remotamente, o firewall exige autenticação segura prévia (como certificados digitais, senhas fortes e duplo fator de autenticação) antes de abrir a comunicação com sistemas sensíveis.
+O **Controle de Usuário** condiciona a liberação do tráfego à identidade do usuário que solicita o acesso. Costuma ser aplicado aos usuários de dentro do perímetro. Quando alcança usuários externos, exige autenticação segura prévia (como certificados digitais, senhas fortes e duplo fator de autenticação) antes de abrir a comunicação com sistemas sensíveis.
 
 ### Controle de Comportamento
 
@@ -179,12 +182,12 @@ Com a complexidade crescente das infraestruturas de telecomunicações, os dispo
 4. **Balanceamento de Carga e Alta Disponibilidade**:
    Distribui o volume de tráfego de entrada e saída entre múltiplos links de telecomunicações ou servidores concorrentes, evitando gargalos e assegurando redundância operacional contínua.
 5. **Mecanismos Antispoofing**:
-   Bloqueiam pacotes que contenham endereços IP de origem forjados (*IP spoofing*). O firewall descarta pacotes que chegam pela interface externa alegando falsamente pertencer à rede interna da corporação.
+   Bloqueiam pacotes que contenham endereços IP de origem forjados (*IP spoofing*). O firewall descarta pacotes que chegam pela interface externa alegando falsamente pertencer à rede interna da instituição.
 
 > [!exemplo]
-> Em um quartel militar com dezenas de computadores, todos os nós da rede interna utilizam a faixa de IP privado `192.168.1.0/24`.
+> Em um escritório com dezenas de computadores, todos os nós da rede interna utilizam a faixa de IP privado `192.168.1.0/24`.
 > Ao acessar um portal de notícias externo, o firewall com NAT substitui o endereço IP privado de origem do computador pelo endereço IP público institucional fornecido pela operadora.
-> A resposta da página chega ao IP público, e o firewall encaminha os dados ao terminal interno que gerou a solicitação, mantendo oculta a numeração real das máquinas da corporação.
+> A resposta da página chega ao IP público, e o firewall encaminha os dados ao terminal interno que gerou a solicitação, mantendo oculta a numeração real das máquinas da instituição.
 
 ```mermaid Topologia de Rede com DMZ e Firewall
 flowchart TD
@@ -210,6 +213,8 @@ flowchart TD
     FW1 <--> RedeInterna
 ```
 
+Além desses cinco recursos, firewalls podem oferecer **autenticação de usuários**, filtros de endereços (URL), de *spam* e de e-mails, bloqueio de certos ataques de negação de serviço (DoS) e filtragem na camada de enlace pelo **endereço MAC**. Quanto mais funções um equipamento acumula, mais complexa fica a administração e maior a chance de falha. Essas funções são acessórias: a razão de ser do firewall continua sendo o controle do tráfego.
+
 ## O Firewall de Host (Firewall Pessoal)
 
 O **Firewall de Host** (também denominado comercialmente como firewall pessoal) é uma solução de software instalada diretamente no computador do usuário final. O exemplo mais difundido em órgãos públicos é o *Windows Defender Firewall*, integrado nativamente ao sistema operacional Windows.
@@ -233,6 +238,17 @@ Enquanto o firewall de borda protege a rede corporativa como um todo, o firewall
 >   2. Não filtra mensagens de spam na caixa de e-mail;
 >   3. Não detecta programas espiões em arquivos inativos;
 >   4. Não alerta sobre páginas web falsas de phishing.
+
+### Cuidados com o firewall pessoal
+
+Além de registrar e bloquear acessos, um firewall pessoal que esteja bem configurado pode analisar o conteúdo das conexões, filtrar códigos maliciosos, barrar a comunicação entre um invasor e um programa já instalado e impedir que esse programa explore falhas de outros computadores. Para obter esse resultado:
+
+1. Verifique a procedência do produto e se o fabricante é confiável.
+2. Confirme que o firewall está ativo.
+3. Configure o registro (*log*) para guardar o máximo de informações úteis, que ajudam a detectar tentativas de invasão e a rastrear o invasor.
+4. Libere apenas os programas e as portas de que precisa.
+
+Muitos antimalwares trazem firewall pessoal integrado. Mesmo assim, o firewall bloqueia a propagação de um *worm*, mas **não o elimina**: a remoção cabe ao antimalware.
 
 ## Filtragem de Pacotes Estática (Stateless)
 
@@ -265,15 +281,15 @@ Os parâmetros inspecionados em cada pacote incluem:
 - **Vantagens**:
   A filtragem estática é extremamente veloz e consome pouca memória do equipamento, pois o dispositivo apenas lê alguns bytes de cabeçalho e aplica regras tabulares sem armazenar estados de conexão na RAM.
 - **Limitações**:
-  Como não memoriza o fluxo, o filtro estático precisa abrir portas aleatórias de forma permanente para permitir o retorno de dados solicitados por usuários internos. Isso cria brechas exploráveis por invasores mediante falsificação de pacotes (*spoofing*) com a flag ACK ligada. Essa fraqueza motivou a criação dos filtros de estado de sessão (*stateful*).
+  Ele também é difícil de administrar em redes complexas, não autentica usuários, registra poucas informações e tem problemas com pacotes fragmentados. Como não memoriza o fluxo, o filtro estático precisa abrir portas aleatórias de forma permanente para permitir o retorno de dados solicitados por usuários internos. Isso cria brechas exploráveis por invasores mediante falsificação de pacotes (*spoofing*) com a flag ACK ligada. Essa fraqueza motivou a criação dos filtros de estado de sessão (*stateful*).
 
-## Exercício Prático Resolvido
+## Exercício resolvido sobre política restritiva
 
 A resolução estruturada de questões típicas consolida as distinções exigidas nos concursos da área de segurança.
 
 > [!resolvido]
 > **Questão Adaptada**
-> Em uma corporação militar, a equipe técnica avaliou a segurança perimetral da rede interna. Constatou-se que a política de segurança adotada bloqueia todas as portas lógicas e serviços por padrão, liberando apenas portas expressamente justificadas pelos setores operacionais. Além disso, um servidor questionou se a presença do firewall tornaria desnecessária a instalação de antivírus nas estações de trabalho.
+> Em uma instituição pública, a equipe técnica avaliou a segurança perimetral da rede interna. Constatou-se que a política de segurança adotada bloqueia todas as portas lógicas e serviços por padrão, liberando apenas portas expressamente justificadas pelos setores operacionais. Além disso, um servidor questionou se a presença do firewall tornaria desnecessária a instalação de antivírus nas estações de trabalho.
 > 
 > Com base na doutrina de segurança da informação:
 > 1. Classifique a política operacional adotada pelo órgão (restritiva ou permissiva) e justifique sua escolha.
@@ -282,7 +298,7 @@ A resolução estruturada de questões típicas consolida as distinções exigid
 > **Resolução Analítica Passo a Passo:**
 > 
 > 1. **Classificação da política operacional:**
->    - A corporação adotou o **Modo Restritivo** (baseado em Lista Branca ou *Whitelist*).
+>    - A instituição adotou o **Modo Restritivo** (baseado em Lista Branca ou *Whitelist*).
 >    - Essa postura bloqueia todo o tráfego por padrão e autoriza apenas serviços expressamente permitidos pela administração. É considerada a mais segura por reduzir a superfície de ataque da rede institucional.
 > 
 > 2. **Equívoco sobre a dispensa de antivírus:**
@@ -322,6 +338,10 @@ sequenceDiagram
     FW->>Servidor: Entrega ACK
 ```
 
+### Sessões com mais de uma porta
+
+Alguns serviços usam mais de uma conexão. No FTP em modo ativo, a porta 21 transporta os comandos de controle e a porta 20, os dados. O firewall com estado reconhece que a segunda conexão pertence à sessão já aberta. Ele consulta a tabela de regras **e** a tabela de estados: o pacote precisa ser permitido pela política e fazer parte de uma conexão válida.
+
 ### Vantagem Operacional sobre o Filtro Estático
 
 A grande superioridade do firewall stateful reside no tratamento do tráfego de retorno:
@@ -336,7 +356,7 @@ A grande superioridade do firewall stateful reside no tratamento do tráfego de 
 > [!exemplo]
 > Em um posto policial, um operador acessa o portal de boletins de ocorrência. O navegador abre a porta de origem efêmera 49152 para o servidor remoto na porta 443.
 > O firewall stateful insere uma linha temporária em sua memória RAM contendo os endereços IP, as portas e a contagem de pacotes.
-> Enquanto o militar consulta os registros, os pacotes vindos do servidor externo ingressam sem impedimentos.
+> Enquanto o funcionário consulta os registros, os pacotes vindos do servidor externo ingressam sem impedimentos.
 > Ao fechar o navegador, o envio de pacotes de término (TCP FIN) encerra a sessão. O firewall apaga a entrada da tabela e veda a porta imediatamente.
 
 | Critério de Comparação | Filtro de Pacotes Estático (*Stateless*) | Filtro com Estado de Sessão (*Stateful*) |
@@ -387,11 +407,18 @@ flowchart LR
 O servidor proxy corporativo cumpre três atribuições técnicas de alta relevância:
 
 1. **Filtragem de Conteúdo e Controle de Acesso**:
-   Como opera na camada de aplicação, o proxy consegue decodificar requisições HTTP e HTTPS. Ele bloqueia o acesso a sites proibidos com base em categorias temáticas (como redes sociais, jogos ou serviços de compartilhamento), analisa palavras-chave no corpo da URL e restringe tipos de arquivos baixados (como bloquear executáveis .exe e scripts maliciosos).
+   Como opera na camada de aplicação, o proxy interpreta requisições HTTP e, quando configurado para inspecionar a conexão cifrada, também HTTPS. Ele bloqueia o acesso a sites proibidos com base em categorias temáticas (como redes sociais, jogos ou serviços de compartilhamento), analisa palavras-chave no corpo da URL e restringe tipos de arquivos baixados (como bloquear executáveis .exe e scripts maliciosos).
 2. **Armazenamento em Memória Cache**:
    O proxy salva cópias locais de páginas web, imagens e arquivos frequentemente baixados pelos funcionários da instituição. Quando outro colaborador tenta acessar o mesmo conteúdo, o proxy entrega a cópia armazenada no cache local, sem precisar requisitar o dado novamente à Internet. Isso gera economia expressiva de largura de banda e reduz o tempo de carregamento das páginas.
 3. **Auditoria, Relatórios e Mascaramento de IP**:
    O proxy mantém registros minuciosos (*logs*) de cada transação realizada, identificando quem acessou, qual página foi visitada, horário e volume de dados transferidos. Além disso, ao atuar como intermediário, mascara a estrutura interna da rede perante os servidores web visitados.
+
+O filtro de pacotes não faz essa seleção: se bloquear a porta 80 ou a 443, derruba toda a navegação, pois não distingue um site de outro. Já o proxy decide pelo endereço, por palavras ou pelo tipo de arquivo. O cache dele também difere do cache do navegador: o do navegador serve a um só computador, e o do proxy, a todos os usuários da rede.
+
+> [!atencao] Quando o proxy é firewall
+> O proxy atua como firewall quando aplica controle de acesso e bloqueia conexões. Quando apenas repassa pedidos, é um intermediário. Ele pode servir tanto o acesso à Internet quanto o acesso a páginas da intranet. Existem ainda **firewalls híbridos**, que combinam filtragem de pacotes, estado e proxy.
+
+Ao ocultar o endereço IP do usuário, um proxy público também favorece o anonimato. Isso ajuda quem precisa contornar censura, mas pode ser explorado por criminosos.
 
 ### Diferenciação Vital: Proxy versus VPN
 
@@ -458,7 +485,7 @@ flowchart TD
 
 ### Inspeção SSL/TLS e Descriptografia de Borda
 
-Mais de oitenta por cento do tráfego corporativo moderno trafega sob cifras criptográficas SSL e TLS. Essa proteção assegura a privacidade dos usuários perante a rede pública. No entanto, ela também cria um ponto cego perigoso para as defesas institucionais. Os invasores utilizam canais HTTPS cifrados para ocultar vírus e comandos de ataque.
+A maior parte do tráfego atual trafega cifrada por TLS, sucessor do antigo SSL. Essa proteção assegura a privacidade dos usuários perante a rede pública. No entanto, ela também cria um ponto cego perigoso para as defesas institucionais. Os invasores utilizam canais HTTPS cifrados para ocultar vírus e comandos de ataque.
 
 Para eliminar essa vulnerabilidade oculta, o NGFW implementa a **Inspeção SSL/TLS de Borda** (*SSL Offloading / SSL Decryption*):
 - O dispositivo atua como uma autoridade certificadora intermediária de confiança instalada nas estações locais.
@@ -475,6 +502,13 @@ Para eliminar essa vulnerabilidade oculta, o NGFW implementa a **Inspeção SSL/
 > 4. **Identificação de Aplicação**: O sistema categoriza o serviço real independentemente da porta utilizada;
 > 5. **Recriptografia**: O conteúdo é cifrado com o certificado corporativo e entregue ao usuário com total segurança.
 
+### Limites e custos
+
+A inspeção profunda consome recursos e, se mal planejada, cria gargalos. A administração exige equipe preparada. O sistema de prevenção de intrusões (**IPS**) age bloqueando o ataque, enquanto o sistema de detecção (**IDS**) apenas observa e alerta. Muitos NGFWs oferecem antivírus de rede como recurso adicional, mas ele **não substitui** o antivírus de cada máquina, responsável por vigiar o disco, os *pen drives* e os programas em execução.
+
+> [!pegadinha] Antivírus no NGFW
+> Não trate o antivírus como parte obrigatória de um NGFW. Os elementos característicos são a inspeção profunda, o controle de aplicações, a prevenção de intrusões e a identificação de usuários.
+
 ### NGFW versus UTM (Unified Threat Management)
 
 As bancas examinadoras cobram frequentemente a distinção conceitual entre plataformas NGFW e sistemas UTM (*Gerenciamento Unificado de Ameaças*):
@@ -482,7 +516,7 @@ As bancas examinadoras cobram frequentemente a distinção conceitual entre plat
 - **Plataformas UTM**:
   Surgiram como uma compilação de múltiplos softwares de segurança distintos (firewall, antivírus, antispam e filtro de conteúdo) empacotados em um único dispositivo para pequenas e médias empresas. Como executam múltiplos motores em série sobre hardware genérico, sofrem degradação severa de desempenho quando todos os filtros são ativados simultaneamente.
 - **Plataformas NGFW**:
-  Foram desenvolvidas do zero para grandes corporações e órgãos governamentais de grande escala. Possuem arquitetura de processamento em paralelo com processadores dedicados (chips ASIC e processadores de rede multicore), garantindo que a inspeção profunda de pacotes, a prevenção de intrusões e a descriptografia SSL ocorram em velocidade de cabo (*wire-speed*), sem lentidão na rede institucional.
+  São voltadas a ambientes grandes e complexos, enquanto o UTM é indicado a pequenas e médias organizações. Possuem arquitetura de processamento em paralelo com processadores dedicados (chips ASIC e processadores de rede multicore), garantindo que a inspeção profunda de pacotes, a prevenção de intrusões e a descriptografia SSL ocorram em velocidade de cabo (*wire-speed*), sem lentidão na rede institucional.
 
 > [!bizu]
 > **Síntese das 3 grandes famílias de firewalls perimetrais:**
@@ -490,7 +524,7 @@ As bancas examinadoras cobram frequentemente a distinção conceitual entre plat
 > - **2ª Geração (Stateful)**: Mantém Tabela de Estados na memória RAM. Abre portas dinamicamente para retornos legítimos.
 > - **3ª Geração / NGFW**: Examina a carga útil inteira (DPI), identifica aplicações reais na camada 7, integra IPS e correlaciona com a identidade do usuário.
 
-## Exercício Prático Resolvido
+## Exercício resolvido sobre inspeção de estado, proxy e NGFW
 
 A análise de uma questão prática consolida os conceitos sobre proxies, firewalls stateful e NGFWs.
 
@@ -518,51 +552,66 @@ A análise de uma questão prática consolida os conceitos sobre proxies, firewa
 >    - O firewall tradicional examina apenas cabeçalhos das camadas 3 e 4 (endereços IP e portas lógicas). Se a porta estiver autorizada (como a porta 443), o pacote passa sem que o firewall saiba qual conteúdo está dentro dele.
 >    - O NGFW realiza a **Inspeção Profunda de Pacotes (DPI)**. Ele analisa a carga útil (*payload*) dos dados, decodifica tráfego criptografado e identifica a aplicação real em execução, bloqueando arquivos contaminados por malwares e comportamentos anômalos mesmo que trafeguem em portas comuns liberadas.
 
+## Firewall do Windows: perfis e regras
+
+O Windows traz um firewall em software, chamado nos sistemas atuais de **Microsoft Defender Firewall** ou Firewall do Windows. Ele filtra conexões de **entrada e de saída** por critérios como endereço IP, protocolo, porta e programa. Ele não faz varredura de arquivos: essa tarefa é do **Microsoft Defender Antivírus**. Os dois aparecem, como módulos distintos, no aplicativo **Segurança do Windows**.
+
+Por padrão, o firewall **bloqueia conexões de entrada** que não tenham uma regra de permissão e **permite as de saída** que não tenham uma regra de bloqueio.
+
+> [!atencao] Precedência das regras
+> No Firewall do Windows, uma regra de permissão explícita supera o bloqueio padrão, mas uma **regra de bloqueio explícita prevalece sobre uma permissão conflitante**. Não há ordem numerada definida pelo administrador, diferentemente das listas processadas de cima para baixo em muitos equipamentos.
+
+### Perfis de rede
+
+O sistema aplica configurações diferentes conforme o perfil da rede, que a tabela a seguir compara.
+
+| Perfil | Quando vale | Postura típica |
+|---|---|---|
+| Domínio | Computador ingressado em domínio e com controlador de domínio acessível | Regras definidas pela organização |
+| Privado | Rede confiável, como a de casa | Permite descoberta e compartilhamento quando ativados |
+| Público | Rede de café, aeroporto ou outro local aberto | Mais restritivo, para o computador não ficar visível |
+
+O perfil de domínio é aplicado automaticamente e **não pode ser escolhido manualmente**. O usuário pode marcar uma rede como privada ou pública.
+
+### Firewall do Windows com Segurança Avançada
+
+A ferramenta **Windows Defender Firewall com Segurança Avançada** (comando `wf.msc`) permite criar **regras de entrada e de saída** detalhadas, por programa, porta, protocolo e endereço, para cada perfil. Também configura **regras de segurança de conexão** com **IPsec**, que autenticam e protegem a comunicação entre computadores, e mostra o monitoramento das regras e conexões. Em redes corporativas, as configurações podem ser distribuídas por Política de Grupo.
+
+> [!exemplo]
+> Uma servidora precisa impedir que um programa de planilhas envie dados para fora. No console avançado, ela cria uma regra de **saída** que bloqueia o executável nos três perfis. O antivírus continua a examinar os arquivos, porque a regra trata apenas da rede.
+
+A tabela a seguir resume a evolução dos nomes, que às vezes aparece em enunciados.
+
+| Versão | Windows Defender na versão | Firewall |
+|---|---|---|
+| Vista e 7 | Apenas *antispyware* | Firewall do Windows, separado |
+| 8 e 8.1 | *Antimalware* completo | Firewall do Windows, separado |
+| 10 e 11 | Antivírus (hoje Microsoft Defender) | Módulo distinto na Segurança do Windows |
+
 ## Mapa da seção
 
-```mermaid Arquitetura Geral de Firewall
-flowchart TD
-    A["Mecanismo de Firewall"] --> B["Formas de Implementação"]
-    A --> C["Modos Operacionais"]
-    A --> D["Técnicas de Controle"]
-    A --> E["Mecanismos de Filtragem"]
+A tabela reúne as tecnologias estudadas, a camada em que atuam e o que as distingue.
 
-    B --> F["Hardware Dedicado"]
-    B --> G["Software no Sistema Operacional"]
-    B --> H["Solução Híbrida Integrada"]
-
-    C --> I["Restritivo: Whitelist (Nega tudo por padrão)"]
-    C --> J["Permissivo: Blacklist (Libera tudo por padrão)"]
-
-    D --> K["Serviço (Portas e Protocolos)"]
-    D --> L["Direção (Origem e Destino)"]
-    D --> M["Usuário e Comportamento"]
-
-    E --> N["Filtro de Pacotes Estático (Stateless)"]
-    N --> O["Analisa Camadas 3 e 4 do Modelo OSI"]
-    N --> P["Inspeciona IP, Portas e Flags isoladamente"]
-```
-
-| Componente Estruturante | Conceito Chave para a Prova |
-|---|---|
-| **Definição de Firewall** | Dispositivo em hardware ou software que regula tráfego entre redes distintas |
-| **Modo Restritivo (*Whitelist*)** | Bloqueia tudo por padrão e autoriza apenas o explícito; postura mais segura |
-| **Modo Permissivo (*Blacklist*)** | Permite tudo por padrão e bloqueia apenas o proibido; menor segurança |
-| **Lista de Controle de Acesso (ACL)** | Tabela sequencial de regras processadas de cima para baixo com regra final padrão |
-| **Zona Desmilitarizada (DMZ)** | Sub-rede intermediária isolada que abriga servidores corporativos de acesso externo |
-| **NAT (*Address Translation*)** | Converte endereços IP privados em IP público, ocultando a estrutura interna |
-| **Firewall de Host** | Protege o computador individual, bloqueando portas e contendo worms e backdoors |
-| **Filtro Stateless** | Inspeciona pacotes isoladamente nas camadas 3 e 4 sem manter histórico da sessão |
+| Tecnologia | Camadas | Marca distintiva |
+|---|---|---|
+| Filtro de pacotes (*stateless*) | Rede e transporte | Analisa cada pacote isoladamente |
+| Inspeção de estado (*stateful*) | Rede e transporte | Mantém tabela de sessões |
+| Proxy | Aplicação | Intermedeia, filtra conteúdo e faz cache |
+| WAF | Aplicação | Protege aplicações web |
+| NGFW | Várias, até a aplicação | Inspeção profunda, aplicações, IPS e usuários |
+| Firewall pessoal | No próprio computador | Controla portas e programas locais |
+| Firewall do Windows | No próprio computador | Perfis domínio, privado e público |
+| VPN | Túnel entre pontos | Cifra o tráfego pela rede pública |
 
 ### Para fixar
 
-- O firewall pode ser construído em hardware dedicado, em software aplicativo ou em arquitetura híbrida de ambos.
-- O firewall inspeciona tráfego de rede e gerencia portas preventivamente; ele não substitui a ação desinfectante do antivírus.
-- O modo restritivo utiliza lista branca: veda todo o tráfego por padrão e libera pontualmente apenas serviços autorizados.
-- O modo permissivo adota lista negra: aceita qualquer comunicação por padrão e barra apenas conexões expressamente proibidas.
-- A tabela de regras (ACL) é processada sequencialmente; havendo coincidência de regra, o pacote é imediatamente processado.
-- Os firewalls executam quatro controles: controle de serviço, controle de direção, controle de usuário e de comportamento.
-- A DMZ é uma sub-rede intermediária que isola servidores públicos (Web, DNS, E-mail) da rede corporativa confidencial.
-- O NAT converte endereços privados em endereços públicos válidos e mascara a numeração interna da corporação.
-- O firewall de host protege o nó individual contra sondagens e impede que cavalos de Troia estabeleçam canais de comunicação com invasores.
-- O filtro de pacotes estático (*stateless*) atua nas camadas de Rede e Transporte examinando IPs, portas e flags sem reter o estado da conexão.
+- Firewall pode ser hardware, software ou os dois, e controla tráfego entre redes segundo regras.
+- O modo restritivo bloqueia o que não é permitido; o permissivo libera o que não é proibido.
+- Firewall não substitui antivírus: bloqueia a propagação de um *worm*, mas não o remove.
+- DMZ isola servidores públicos, e NAT oculta os endereços internos.
+- O filtro *stateless* não guarda estado; o *stateful* consulta regras e tabela de sessões.
+- O proxy filtra por conteúdo e faz cache, mas não cifra o tráfego como uma VPN.
+- O WAF protege aplicações web contra injeção SQL e XSS.
+- O NGFW inspeciona o conteúdo, identifica aplicações e integra IPS.
+- No Windows, a entrada é bloqueada e a saída é permitida por padrão, e o bloqueio explícito prevalece.
+- O perfil de domínio é automático, e o público é o mais restritivo.

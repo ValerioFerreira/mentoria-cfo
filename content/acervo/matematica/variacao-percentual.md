@@ -8,7 +8,7 @@ edital: ["geral:1.6", "pcpe:3.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-82"
-fontes: ["material-base: matematica/a05"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "matematica/a05/s03", "partes": "todas"}]

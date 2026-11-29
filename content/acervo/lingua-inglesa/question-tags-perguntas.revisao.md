@@ -41,3 +41,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Oficiais CBMPE e PMPE" (7 capítulos; fica Cambridge Grammar of English)
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: seção reescrita; acrescentados respostas curtas, so e neither, perguntas indiretas, preposição final e esquema das wh-questions.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: formação das question tags (auxiliar, do/does/did, pronome, polaridade), casos especiais (aren't I, shall we, imperativo, there, everybody/nothing, palavras negativas, must, used to, I don't think, have principal x auxiliar, 's = is/has), entonação, respostas curtas, so/neither, wh-questions de sujeito e objeto, preposição final e perguntas indiretas conferidos; exemplos e traduções corretos. Parecer antigo atendido. Corrigido: 'We haven't paid. Neither have we. (Nós também não.)' repetia o mesmo sujeito → 'They haven't paid. Neither have we.'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem.

@@ -85,7 +85,7 @@ Funcionamento clássico do POP3:
 
 O POP3 opera sobre **TCP**. Sua porta padrão tradicional em texto claro é a **porta 110**. Na modalidade criptografada com certificado SSL/TLS (POP3S), utiliza-se a **porta 995**.
 
-A principal desvantagem do modelo POP3 reside na perda de sincronia: se o policial descarrega uma mensagem no computador do quartel, essa mensagem não estará visível quando ele abrir o aplicativo em seu celular particular, pois ela foi excluída do servidor remoto.
+A principal desvantagem do modelo POP3 reside na perda de sincronia: se o policial descarrega uma mensagem no computador do escritório, essa mensagem não estará visível quando ele abrir o aplicativo em seu celular particular, pois ela foi excluída do servidor remoto.
 
 ### Protocolo IMAP (Internet Message Access Protocol Versão 4)
 
@@ -120,7 +120,7 @@ O Webmail não é um protocolo de rede próprio. Trata-se de uma aplicação web
 
 No modelo Webmail:
 
-- A comunicação entre o computador do usuário e o servidor de correio da corporação utiliza os protocolos web padrão: **HTTP (porta 80)** ou **HTTPS (porta 443)** com proteção criptográfica TLS.
+- A comunicação entre o computador do usuário e o servidor de correio da instituição utiliza os protocolos web padrão: **HTTP (porta 80)** ou **HTTPS (porta 443)** com proteção criptográfica TLS.
 - O servidor web da instituição atua como intermediário: ele recebe as ações do usuário na página web e comunica-se internamente com o servidor de correio utilizando os protocolos IMAP e SMTP.
 - O usuário não precisa instalar programas de correio em seu computador nem efetuar configurações de portas manuais.
 
@@ -130,6 +130,7 @@ No modelo Webmail:
 | **POP3** | Recebimento com descarga local | TCP | 110 | 995 | Exclui mensagens do servidor por padrão |
 | **IMAP** | Consulta com sincronização contínua | TCP | 143 | 993 | Mantém mensagens e pastas no servidor |
 | **Webmail** | Interface web de leitura e envio | TCP | 80 (HTTP) | 443 (HTTPS) | Gerencia dados via navegador web |
+
 *Tabela 1: Síntese detalhada dos protocolos e serviços de correio eletrônico.*
 
 > [!pegadinha]
@@ -201,7 +202,7 @@ flowchart TD
     TLD1 --> SLD2[".mil.br (Forças Armadas)"]
     
     SLD1 --> Org["pe.gov.br (Governo do Estado de Pernambuco)"]
-    Org --> Sub["pm.pe.gov.br (Polícia Militar de Pernambuco)"]
+    Org --> Sub["pm.pe.gov.br (polícia de Pernambuco)"]
     Sub --> Host["www.pm.pe.gov.br (Servidor Web)"]
 ```
 
@@ -255,12 +256,13 @@ Examinemos os componentes fundamentais:
 | Componente | Exemplo Prático de Campo | Descrição Técnica e Papel na Sintaxe |
 |---|---|---|
 | **Esquema / Protocolo** | `https://` | Indica o protocolo de aplicação e segurança da conexão |
-| **Domínio / Host** | `www.bombeiros.pe.gov.br` | Identifica o servidor ou autoridade responsável pelo recurso |
+| **Domínio / Host** | `www.orgao.pe.gov.br` | Identifica o servidor ou autoridade responsável pelo recurso |
 | **Porta Lógica** | `:443` | Identifica a porta do processo (frequentemente omitida se padrão) |
 | **Caminho de Diretório** | `/ocorrencias/resgate/` | Indica as pastas lógicas na estrutura de armazenamento do servidor |
 | **Arquivo / Recurso** | `formulario.pdf` | O documento específico que será descarregado ou visualizado |
 | **Cadeia de Consulta** | `?tipo=incendio&urgente=sim` | Parâmetros dinâmicos transmitidos ao script de processamento |
 | **Fragmento / Âncora** | `#instrucoes` | Posiciona a tela do usuário em uma seção interna específica |
+
 *Tabela 2: Estrutura anatômica dos campos de uma URL completa.*
 
 > [!exemplo]

@@ -1,171 +1,162 @@
 ---
 id: "lingua-inglesa/continuous-tenses"
 titulo: "Tempos contínuos: present, past e future continuous"
-objetivo: "Estruturar o *Future Continuous* para descrever ações em andamento em momento futuro preciso."
+objetivo: "Formar e usar os tempos contínuos no presente, passado e futuro, com a grafia correta do -ing e os verbos de estado."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a05", "paginas": "3-11"}]
 edital: ["geral:3.8b", "geral:3.8f", "geral:3.8j"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-73"
-fontes: ["Apostila teórica Aula 05 — MentorIA — consultado em 2026-11-01"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-10"
+fontes: ["Present continuous, LearnEnglish (British Council) — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous — consultado em 2026-11-25"]
+notas: "Texto reescrito. Passado e futuro contínuos não constam da página aberta; seguem a gramática de uso corrente."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a05/s01", "partes": "todas"}]
 blocos: [{"titulo": "Estrutura Geral e Regras Ortográficas do Gerúndio (-ing)", "trecho": "lingua-inglesa/a05/s01"}, {"titulo": "Present Continuous: Ações Simultâneas e Tendências", "trecho": "lingua-inglesa/a05/s01"}, {"titulo": "Past Continuous: Ações Interrompidas no Passado", "trecho": "lingua-inglesa/a05/s01"}, {"titulo": "Future Continuous: Ações em Progresso no Futuro", "trecho": "lingua-inglesa/a05/s01"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-inglesa/a05/s01"}]
 ---
-Os **tempos contínuos** (*continuous tenses*) descrevem ações em andamento em um intervalo temporal determinado. Em concursos, o domínio da composição de *to be* com *-ing* é basilar para compreender descrições operacionais e relatórios.
-
-Nesta seção, estudaremos a formação do *Present Continuous*, do *Past Continuous* e do *Future Continuous*, além das regras ortográficas do sufixo *-ing* e dos verbos de estado.
+Os tempos **contínuos**, também chamados progressivos, mostram uma ação **em andamento**: agora, num momento do passado ou num ponto do futuro. Todos se formam com o verbo *be* seguido do verbo principal em *-ing*. As provas cobram a escolha do tempo de *be*, a grafia do *-ing*, o encontro com o passado simples e os verbos que quase nunca vão para o contínuo.
 
 > [!objetivos]
-> - Compreender a estrutura básica contínua (*to be* + verbo principal com terminação *-ing*).
-> - Aplicar o *Present Continuous* para ações simultâneas ao momento da fala e tendências atuais.
-> - Empregar o *Past Continuous* para ações em progresso no passado interrompidas por fatos pontuais.
-> - Estruturar o *Future Continuous* para descrever ações em andamento em momento futuro preciso.
+> - Formar o *present*, o *past* e o *future continuous* nas três formas de frase.
+> - Escrever corretamente a forma terminada em *-ing*.
+> - Distinguir ação em andamento, plano combinado e rotina.
+> - Reconhecer os verbos de estado, que costumam ficar nos tempos simples.
 
 ## Estrutura Geral e Regras Ortográficas do Gerúndio (-ing)
 
-Os tempos contínuos na língua inglesa empregam o verbo auxiliar **to be** acompanhado pelo verbo principal com o sufixo **-ing**. A regra geral adiciona *-ing* à forma base (*work -> working*; *employ -> employing*). Porém, certas particularidades ortográficas exigem atenção:
+A fórmula é a mesma nos três tempos. Só o verbo *be* muda.
 
-1. **Terminação em -e**: corta-se a vogal antes de *-ing* (*write -> writing*). Verbos em *-ee* mantêm as vogais (*see -> seeing*).
-2. **Terminação em -ie**: troca-se o grupo *-ie* pela semivogal **-y** (*lie -> lying* — mentindo ou deitando; *die -> dying*).
-3. **Regra CVC**: monossílabos ou oxítonos CVC dobram a consoante final (*stop -> stopping*; *run -> running*).
+| Tempo | Estrutura | Exemplo próprio |
+| --- | --- | --- |
+| Presente | *am / is / are* + *-ing* | *It is raining.* (Está chovendo.) |
+| Passado | *was / were* + *-ing* | *It was raining.* (Estava chovendo.) |
+| Futuro | *will be* + *-ing* | *It will be raining.* (Estará chovendo.) |
 
-| Verbo Base | Regra Ortográfica | Forma com -ing | Tradução e Exemplo |
-|---|---|---|---|
-| *employ* | Regra geral (+ing) | *employing* | empregando (*employing three hundred staff*) |
-| *write* | Terminação em -e (corta -e) | *writing* | escrevendo (*writing an official report*) |
-| *lie* | Terminação em -ie (vira -y) | *lying* | mentindo (*the suspect is lying*) |
-| *stop* | Regra CVC (dobra consoante) | *stopping* | parando (*stopping the vehicle*) |
+A forma *-ing* usada aqui chama-se **particípio presente**. A mesma grafia aparece no gerúndio com função de nome (*Swimming is healthy*), que é outro uso.
 
-```mermaid Regras de Formacao do Gerundio
-flowchart TD
-    ING["Acrescimo de -ing"] --> REG["Geral: base + ing (employing)"]
-    ING --> E["Termina em -e: corta e (writing)"]
-    ING --> IE["Termina em -ie: vira y + ing (lying, dying)"]
-    ING --> CVC["CVC Tonico: dobra consoante (stopping, running)"]
-```
+| Final do verbo | Regra | Exemplos |
+| --- | --- | --- |
+| Maioria | + *-ing* | *work* → *working*; *build* → *building* |
+| *e* mudo | cai o *e* | *make* → *making*; *come* → *coming*; *drive* → *driving* |
+| *ee* | mantém | *see* → *seeing*; *agree* → *agreeing* |
+| *ie* | *ie* → *y* | *die* → *dying*; *lie* → *lying*; *tie* → *tying* |
+| *y* | mantém | *try* → *trying*; *employ* → *employing*; *buy* → *buying* |
+| Consoante + vogal + consoante tônica | dobra | *run* → *running*; *stop* → *stopping*; *begin* → *beginning*; *cut* → *cutting* |
+
+Não se dobra a consoante em sílaba final átona (*open* → *opening*) nem com *w*, *x* ou *y* finais (*snow* → *snowing*, *fix* → *fixing*). Duas vogais antes da consoante também impedem a dobra: *eat* → *eating*, *rain* → *raining*.
 
 > [!bizu]
-> Memorize *lie* -> *lying* (mentindo). A substituição de *-ie* por *-y* é uma pegadinha tradicional em provas de concursos para tentar induzir o candidato ao erro.
+> Primeiro olhe o fim do verbo. *E* mudo cai, *ie* vira *y*, e *y* fica.
 
----
+### A ordem das palavras
+
+Nas três formas de frase, muda apenas a posição de *be* e a presença de *not*. O complemento, quando existe, vem depois do verbo principal.
+
+| Frase | Ordem | Exemplo próprio |
+| --- | --- | --- |
+| Afirmativa | sujeito + *be* + *-ing* + complemento | *The law office is hiring an intern.* (O escritório de advocacia está contratando um estagiário.) |
+| Negativa | sujeito + *be* + *not* + *-ing* + complemento | *The witness is not lying.* (A testemunha não está mentindo.) |
+| Pergunta | *be* + sujeito + *-ing* + complemento | *Were the politicians debating the budget?* (Os políticos estavam debatendo o orçamento?) |
+| Pergunta negativa | *be* + *not* contraído + sujeito + *-ing* | *Weren't the offices closing early?* (Os escritórios não estavam fechando cedo?) |
+
+No plural, o verbo *be* acompanha o sujeito: *the office is*, *the offices are*; *the office was*, *the offices were*. Ações de empresas e órgãos seguem a mesma regra: *The factory is employing more people this year.* (A fábrica está empregando mais gente este ano.)
 
 ## Present Continuous: Ações Simultâneas e Tendências
 
-O **Present Continuous** expressa ações que ocorrem no exato instante da fala. Serve também para indicar situações transitórias e tendências contemporâneas. A estrutura exige o presente do verbo *to be* (*am, is, are*) e o particípio presente (*-ing*).
+O presente contínuo tem estes usos.
 
-Fórmula sintática: **Sujeito + am / is / are + Verbo com -ing + Complemento**
+- **Ação no momento da fala**: *The instructor is explaining the procedure now.* (O instrutor está explicando o procedimento agora.)
+- **Situação temporária**: *I am staying with my aunt this month.* (Estou hospedado na casa da minha tia este mês.)
+- **Mudança em curso**: *Fuel is getting more expensive.* (O combustível está ficando mais caro.)
+- **Compromisso futuro já marcado**: *We are meeting the mayor on Friday.* (Vamos nos reunir com o prefeito na sexta.)
+- **Hábito que irrita**, com *always*: *He is always losing his keys.* (Ele vive perdendo as chaves.)
 
-Emprega-se *am* com *I*, *is* com a terceira pessoa singular (*he, she, it*) e *are* com *you, we, they*.
+Marcadores: *now*, *right now*, *at the moment*, *at present*, *today*, *this week*, *Look!*, *Listen!*
 
-Exemplos contextualizados em rotinas civis e militares:
-- *The law firm is employing three hundred professionals in its offices.* (O escritório está empregando trezentas pessoas).
-- *Citizens observe that some politicians are lying during the debate.* (Cidadãos observam que políticos estão mentindo).
-- *The rescue squad is inspecting the disaster area right now.* (A equipe de resgate está inspecionando a área agora).
-- *We are updating the safety guidelines at the moment.* (Estamos atualizando as diretrizes no momento).
+As três formas:
 
-Marcadores frequentes: *now*, *at the moment*, *currently*, *right now*, *these days*.
+    Afirmativa:  The nurses are taking a break.
+    Negativa:    The nurses aren't taking a break.
+    Pergunta:    Are the nurses taking a break?
 
-```mermaid Present Continuous na Linha do Tempo
-flowchart LR
-    P["Passado"] --> NOW["AGORA (Right Now):<br>is employing 300 staff<br>the politician is lying"] --> F["Futuro"]
-    style NOW fill:#bbf,stroke:#333,stroke-width:2px
-```
+Há ainda a pergunta negativa, que indica surpresa: *Aren't you wearing a coat?* (Você não está de casaco?).
 
----
+### Verbos de estado
+
+Os **verbos de estado** (*stative verbs*) falam de pensamento, sentimento, sentidos ou posse: *know*, *understand*, *believe*, *like*, *love*, *want*, *need*, *own*, *belong*, *seem*. Em regra, ficam no tempo simples, mesmo quando o fato é de agora: *I understand you* e não *I am understanding you*.
+
+Alguns mudam de sentido e então aceitam o contínuo:
+
+| Verbo | Estado | Ação em andamento |
+| --- | --- | --- |
+| *have* | *I have a car.* (posse) | *I'm having lunch.* (almoçando) |
+| *think* | *I think it's true.* (opinião) | *I'm thinking about it.* (refletindo) |
+| *see* | *I see the point.* (entendo) | *I'm seeing the doctor.* (consultando) |
+| *be* | *He is rude.* (traço) | *He is being rude.* (comportamento de agora) |
 
 ## Past Continuous: Ações Interrompidas no Passado
 
-O **Past Continuous** expressa ações que estavam em progresso em um momento delimitado do passado. Articula-se com frequência com o *Past Simple* para retratar uma ação em andamento que acabou interrompida por um fato repentino. Esse contraste é frequente na interpretação de relatórios de ocorrência policial.
+O passado contínuo mostra uma ação **em curso num momento do passado**.
 
-Fórmula sintática: **Sujeito + was / were + Verbo com -ing + Complemento**
+- Num horário: *At 10 p.m., we were patrolling the harbour.* (Às 22h, patrulhávamos o porto.)
+- Interrompida por outra: *I was cooking when the phone rang.* (Eu cozinhava quando o telefone tocou.)
+- Duas ações paralelas: *While Bia was driving, Caio was reading the map.* (Enquanto Bia dirigia, Caio lia o mapa.)
+- Cenário de uma narrativa: *The sun was setting and the streets were emptying.*
 
-Aplica-se **was** para as pessoas do singular *I, he, she, it* e **were** para *you, we, they*. A conexão temporal dá-se comumente pelos conectivos **when** (quando) e **while** (enquanto):
-- *The officers were working in the offices when the alert sounded.* (Os policiais trabalhavam nos escritórios quando o alarme soou).
-- *While the team was patrolling the perimeter, the storm started.* (Enquanto a equipe patrulhava o perímetro, a tempestade começou).
-- *What were you doing at 22:00 yesterday? I was reading the technical guidelines.* (O que você estava fazendo às 22:00 ontem? Eu estava lendo as diretrizes técnicas).
+Quando uma ação longa é cortada por uma curta, a longa vai para o contínuo e a curta para o **passado simples**. *While* costuma introduzir a ação longa; *when*, a curta.
 
-A oração introduzida por *while* normalmente traz o verbo no tempo contínuo (*Past Continuous*). Por outro lado, a oração encabeçada por *when* geralmente traz o verbo no passado simples pontual (*Past Simple*). Guarde essa relação sintática para a prova.
+    Negativa:  The team wasn't resting.
+    Pergunta:  Were the students waiting outside?
+    Pergunta negativa: Weren't you listening?
 
----
+> [!pegadinha] When muda a ordem dos fatos
+> *When the alarm rang, we were leaving* significa que já estávamos saindo quando o alarme tocou. *When the alarm rang, we left* significa que saímos depois do toque.
+
+```mermaid Ação longa interrompida por ação curta
+flowchart LR
+  A[was cooking: ação em curso] --> B[the phone rang: interrupção]
+  B --> C[a ação em curso pode parar]
+```
 
 ## Future Continuous: Ações em Progresso no Futuro
 
-O **Future Continuous** indica ações que estarão em curso em determinado ponto do futuro. Diferente do futuro simples, o aspecto contínuo evidencia a duração da atividade em momento posterior.
+A forma é *will be* + *-ing*. Usa-se para:
 
-A fórmula sintática organiza-se com *will be* invariável e o gerúndio:
-**Sujeito + will be + Verbo com -ing + Complemento**
+- Ação em curso num ponto futuro: *This time tomorrow, I will be flying to Recife.* (Amanhã a esta hora estarei voando para o Recife.)
+- Fato previsto pela rotina ou por um plano: *The clinic will be opening early next week.*
+- Pergunta cortês sobre planos: *Will you be using the car tonight?* (Você vai usar o carro hoje à noite?)
+- Suposição sobre o momento atual: *It's eight o'clock; she'll be having breakfast now.* (Ela deve estar tomando café agora.)
 
-Exemplos contextualizados de aplicação prática:
-- *Tomorrow at 10:00, the chief will be interviewing candidates.* (Amanhã às 10:00, o comandante estará entrevistando candidatos).
-- *Next month, the emergency agency will be employing three hundred agents.* (No próximo mês, o órgão estará empregando trezentos agentes).
-- *At this time on Friday, the unit will be patrolling the southern sector.* (Neste horário na sexta-feira, a unidade estará patrulhando o setor sul).
-
-Marcadores comuns: *at this time tomorrow*, *this time next week*, *at 8 o'clock tonight*.
-
-> [!pegadinha]
-> **Verbos de estado (*stative verbs*)**: verbos de cognição, emoção ou posse (*know, understand, believe, belong*) não admitem tempos contínuos. Escreva *I understand the rule*, e nunca *I am understanding*.
-
----
+    Negativa:  We won't be working on Sunday.
+    Pergunta:  Will they be waiting at the gate?
 
 ## Exercícios Práticos e Questões Comentadas
 
-### Questão 1 (Adaptada)
-Choose the correct verb form for the sentence below:
-"The main legal offices in the capital ____________ three hundred specialists currently."
-A) is employing
-B) are employing
-C) was employing
-D) will employing
-E) employing
+> [!resolvido] Duas lacunas no passado
+> Frase: *While the crew ___ (check) the boat, a wave ___ (hit) the pier.*
+> A conferência durava; a onda foi um golpe rápido. Resposta: *was checking* e *hit*. O sujeito *the crew* é tratado como singular, e *hit* não muda no passado.
 
-**Gabarito: B**
+> [!resolvido] Grafia do -ing
+> Entre *geting*, *comeing*, *lieing* e *swimming*, só a última está certa. As corretas das demais são *getting*, *coming* e *lying*.
 
-**Comentário detalhado:**
-O sujeito está no plural, exigindo o verbo auxiliar *are*. O advérbio *currently* indica presente contínuo, validando a opção B.
-
----
-
-### Questão 2 (Adaptada)
-Mark the sentence that presents the correct spelling of the continuous verb:
-A) The suspect was lieing to the officers.
-B) The legal office is employeing new consultants.
-C) The witness was lying during the interrogation.
-D) The firefighter was stoping the vehicle.
-E) The officer was writeing an urgent report.
-
-**Gabarito: C**
-
-**Comentário detalhado:**
-O verbo *lie* converte-se em *lying*. As grafias *lieing*, *employeing*, *stoping* e *writeing* são incorretas.
-
----
+Para resolver lacunas com mais de um verbo, trate uma de cada vez. Identifique a pista de tempo de cada oração, escolha a forma de *be* que concorda com o sujeito e confira a grafia do *-ing*. Uma única forma errada elimina a alternativa inteira, por isso vale começar pela lacuna mais fácil e riscar as opções que falham nela.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual dos Tempos Continuos
-flowchart TD
-    TC["Continuous Tenses"] --> PC["Present Continuous: am/is/are + ing"]
-    TC --> PAC["Past Continuous: was/were + ing"]
-    TC --> FC["Future Continuous: will be + ing"]
-    
-    PC --> P1["Acoes no momento da fala (now, currently)"]
-    PAC --> P2["Acoes interrompidas no passado com when/while"]
-    FC --> P3["Acoes em andamento em momento futuro preciso"]
-```
+O quadro reúne os três tempos.
 
----
+| Tempo | Forma | Ideia central | Pistas |
+| --- | --- | --- | --- |
+| *present continuous* | *am/is/are* + *-ing* | agora, temporário, plano marcado | *now*, *at the moment* |
+| *past continuous* | *was/were* + *-ing* | em curso no passado | *while*, *at 10 p.m.* |
+| *future continuous* | *will be* + *-ing* | em curso no futuro | *this time tomorrow* |
 
 ### Para fixar
 
-- **Matriz contínua**: requer o auxiliar *to be* e o verbo principal com desinência *-ing*.
-- **Regra de terminação -ie**: verbos como *lie* trocam *-ie* por **-y** antes de *-ing* (*lying*).
-- **Corte de -e mudo**: verbos terminados em consoante + *e* perdem a vogal antes de *-ing* (*writing*).
-- **Dobra de consoante CVC**: monossílabos e oxítonos CVC dobram a consoante final (*stopping*).
-- **Present Continuous**: expressa ações imediatas ou tendências transitórias (*are employing*).
-- **Past Continuous**: indica ações passadas em progresso conectadas com *when* e *while*.
-- **Flexão de pretérito de to be**: usa *was* com *I, he, she, it* e *were* com *you, we, they*.
-- **Future Continuous**: estrutura-se com *will be + ing* para atividades futuras em curso.
-- **Verbos de estado**: verbos como *know* e *understand* rejeitam o aspecto contínuo.
+- Todo tempo contínuo usa *be* + verbo em *-ing*.
+- *E* mudo cai antes de *-ing*; *ie* vira *y*.
+- A consoante dobra no padrão consoante-vogal-consoante tônico.
+- O presente contínuo também expressa compromisso futuro marcado.
+- Verbos de estado costumam ficar nos tempos simples.
+- A ação longa vai para o passado contínuo e a curta para o passado simples.
+- *Will be* + *-ing* indica ação em andamento num momento futuro.

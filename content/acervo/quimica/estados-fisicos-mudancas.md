@@ -1,29 +1,27 @@
 ---
 id: "quimica/estados-fisicos-mudancas"
 titulo: "Estados físicos e mudanças de estado"
-objetivo: "Diferenciar evaporação, ebulição e calefação, interpretando curvas térmicas."
+objetivo: "Caracterizar os estados da matéria e interpretar mudanças de estado, curvas de aquecimento e diagramas de fases."
 materias: ["quimica"]
 base: [{"aula": "quimica/a05", "paginas": "29-40"}, {"aula": "quimica/a00", "paginas": "18-26"}]
 edital: ["geral:1.7a"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-83, AGENTE-MATC-77"
-fontes: ["material-base: quimica/a05", "ATKINS, P.; JONES, L. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. — Porto Alegre: Bookman, 2012 — referência conferida em 2026-11-02", "BIPM. The International System of Units (SI). 9. ed., 2019 — https://www.bipm.org/en/publications/si-brochure — consultado em 2026-11-02"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-15"
+fontes: ["OpenStax, Chemistry 2e, 10.3 Phase Transitions — https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions — consultado em 2026-11-25", "OpenStax, Chemistry 2e, 10.4 Phase Diagrams — https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams — consultado em 2026-11-25", "OpenStax, Chemistry 2e, 1.4 Measurements (densidades) — https://openstax.org/books/chemistry-2e/pages/1-4-measurements — consultado em 2026-11-25", "LibreTexts, Fractional Distillation of Non-ideal Mixtures (Azeotropes), trecho sobre etanol e água — https://chem.libretexts.org — consultado em 2026-11-25", "LibreTexts, Liquid-Solid Phase Diagrams: Tin and Lead, trecho sobre o eutético — https://chem.libretexts.org — consultado em 2026-11-25"]
+notas: "Tamanho em cerca de 54% da referência: o material-base repete as mesmas definições em duas aulas e dedica páginas a questões comentadas; todos os tópicos estão cobertos. As evidências de reação ficam na seção de fenômenos físicos e químicos; o antigo bloco duplicado sobre dilatação anômala foi fundido ao primeiro (retirado de blocos)."
+costura: "feita"
 origem: [{"trecho": "quimica/a05/s02", "partes": "todas"}, {"trecho": "quimica/a00/s02", "partes": ["Diagrama de Fases: Equilíbrio e Pontos Notáveis"]}, {"trecho": "quimica/a00/s04", "partes": ["Dilatação Anômala da Água e de Outros Materiais"]}]
-blocos: [{"titulo": "Os estados físicos fundamentais da matéria", "trecho": "quimica/a05/s02"}, {"titulo": "Distinção conceitual: temperatura, calor e energia interna", "trecho": "quimica/a05/s02"}, {"titulo": "O comportamento anômalo da água e a dilatação no congelamento", "trecho": "quimica/a05/s02"}, {"titulo": "Mudanças de estado físico: processos endotérmicos e exotérmicos", "trecho": "quimica/a05/s02"}, {"titulo": "As três modalidades de vaporização", "trecho": "quimica/a05/s02"}, {"titulo": "Determinação do estado físico a partir dos pontos de fusão e ebulição", "trecho": "quimica/a05/s02"}, {"titulo": "Curvas de aquecimento: substâncias puras versus misturas", "trecho": "quimica/a05/s02"}, {"titulo": "Diagrama de Fases: Equilíbrio e Pontos Notáveis", "trecho": "quimica/a00/s02"}, {"titulo": "Dilatação Anômala da Água e de Outros Materiais", "trecho": "quimica/a00/s04"}]
+blocos: [{"titulo": "Os estados físicos fundamentais da matéria", "trecho": "quimica/a05/s02"}, {"titulo": "Distinção conceitual: temperatura, calor e energia interna", "trecho": "quimica/a05/s02"}, {"titulo": "O comportamento anômalo da água e a dilatação no congelamento", "trecho": "quimica/a05/s02"}, {"titulo": "Mudanças de estado físico: processos endotérmicos e exotérmicos", "trecho": "quimica/a05/s02"}, {"titulo": "As três modalidades de vaporização", "trecho": "quimica/a05/s02"}, {"titulo": "Determinação do estado físico a partir dos pontos de fusão e ebulição", "trecho": "quimica/a05/s02"}, {"titulo": "Curvas de aquecimento: substâncias puras versus misturas", "trecho": "quimica/a05/s02"}, {"titulo": "Diagrama de Fases: Equilíbrio e Pontos Notáveis", "trecho": "quimica/a00/s02"}]
 ---
-O estudo dos estados físicos e de suas mudanças é basilar em Química. Nos incêndios, o calor intenso transforma materiais sólidos em gases inflamáveis por pirólise. Ele também vaporiza a água de combate para abafar o fogo. Na atividade operacional dos bombeiros militares, o fenômeno BLEVE representa um dos maiores riscos em acidentes com carretas-tanque de GLP (gás liquefeito de petróleo). Quando as chamas externas aquecem o costado do tanque, o líquido interno atinge ebulição violenta e a pressão de vapor dispara. Se a válvula de alívio não suportar a vazão e o aço do tanque perder resistência térmica, ocorre a ruptura catastrófica da carcaça com expansão explosiva de vapor e formação de bola de fogo gigantesca.
-
-Compreender o comportamento microscópico permite prever o estado físico sob qualquer condição de temperatura e pressão. Esse domínio separa transformações físicas de alterações químicas. Podemos imaginar as partículas em movimento contínuo em cada fase da matéria.
+Sólido, líquido e gasoso são formas de organização das mesmas partículas. Mudar de um estado para outro exige trocar energia ou alterar a pressão, sem transformar a substância. O assunto explica situações de escritório e de ocorrência: a água que absorve calor ao vaporizar, o cilindro de ar respirável, o botijão de gás liquefeito. Em acidentes com tanques de gás liquefeito aquecidos pelo fogo, a pressão interna sobe até romper o recipiente, com expansão violenta do vapor (fenômeno conhecido pela sigla BLEVE). As provas cobram os nomes das mudanças, o sentido do calor, as curvas de aquecimento e o diagrama de fases.
 
 > [!objetivos]
 > - Caracterizar os estados sólido, líquido e gasoso quanto à forma, volume e energia.
 > - Compreender a distinção física rigorosa entre calor, temperatura e energia interna.
 > - Explicar a dilatação anômala da água e suas consequências estruturais e ecológicas.
-> - Classificar as mudanças de estado físico em endotérmicas e exotérmicas.
-> - Diferenciar evaporação, ebulição e calefação, interpretando curvas térmicas.
+> - Classificar as mudanças de estado e diferenciar evaporação, ebulição e calefação.
+> - Ler curvas de aquecimento e diagramas de fases e calcular o calor envolvido.
 
 ## Os estados físicos fundamentais da matéria
 
@@ -42,7 +40,7 @@ flowchart LR
     C -.->|"Agitação Térmica Supera a Coesão"| C
 ```
 
-Examinemos as características de cada estado físico:
+A seguir, cada estado é descrito pela organização, pelo movimento, pela forma e pela compressibilidade.
 
 ### Estado sólido
 
@@ -69,7 +67,9 @@ No estado gasoso, a energia cinética supera amplamente as forças atrativas de 
 - **Organização microscópica:** as partículas ficam muito afastadas no espaço. As distâncias mútuas superam dezenas de vezes as dimensões atômicas.
 - **Movimento:** as partículas movem-se com total liberdade e alta velocidade. O movimento é retilíneo, caótico e desordenado.
 - **Forma e volume:** os gases possuem forma e volume variáveis. Eles expandem-se até ocupar todo o espaço volumétrico disponível.
-- **Compressibilidade:** altíssima. Pelo grande espaço vazio entre as partículas, grandes volumes de gás cabem em cilindros pequenos. Isso ocorre nos cilindros de ar respirável dos bombeiros e botijões de GLP.
+- **Compressibilidade:** altíssima. Pelo grande espaço vazio entre as partículas, grandes volumes de gás cabem em cilindros pequenos. Isso ocorre nos cilindros de ar respirável dos servidores e botijões de GLP.
+
+A tabela a seguir reúne essas diferenças.
 
 | Característica | Estado Sólido | Estado Líquido | Estado Gasoso |
 | :--- | :--- | :--- | :--- |
@@ -89,11 +89,33 @@ flowchart TD
 
 ## Distinção conceitual: temperatura, calor e energia interna
 
-Para resolver questões de concurso, o candidato deve dominar a distinção entre três conceitos físicos fundamentais:
+Três grandezas aparecem em quase todo item sobre mudança de estado.
 
 1. **Temperatura:** mede a energia cinética média de agitação das partículas constituintes. Quanto maior a velocidade média das moléculas, maior a temperatura registrada no termômetro.
 2. **Calor:** é a energia térmica em trânsito motivada exclusivamente por uma diferença de temperatura entre sistemas. O calor flui espontaneamente do corpo mais quente para o mais frio até o equilíbrio térmico. Um corpo não possui calor; ele recebe ou transfere calor.
 3. **Energia interna:** é a soma de todas as energias microscópicas do sistema. Ela inclui a energia cinética de translação, rotação e vibração, somada à energia potencial das ligações químicas e interações intermoleculares.
+
+### Calor sensível e calor latente
+
+Quando o calor altera a temperatura sem mudar o estado, ele é chamado **calor sensível** e se calcula por:
+
+    Q = m · c · ΔT
+
+Nessa expressão, `m` é a massa, `c` é o calor específico e `ΔT` é a variação de temperatura. Quando o calor muda o estado à temperatura constante, é **calor latente**:
+
+    Q = m · L
+
+A letra `L` é o calor latente da mudança, ou seja, a energia por unidade de massa. Os valores abaixo, para a água a 1 atm, bastam para a maioria dos cálculos.
+
+| Grandeza da água | Valor aproximado |
+|---|---|
+| Calor específico do gelo | 2,09 J/(g·°C) |
+| Calor específico do líquido | 4,18 J/(g·°C) |
+| Calor específico do vapor | 1,86 J/(g·°C) |
+| Calor latente de fusão (0 °C) | cerca de 334 J/g |
+| Calor latente de vaporização (100 °C) | cerca de 2.260 J/g |
+
+O calor de vaporização é quase sete vezes o de fusão. Separar completamente as moléculas custa muito mais do que apenas desfazer a rede rígida do gelo. É por isso que a água, ao virar vapor, retira tanta energia de um material em chamas.
 
 > [!atencao]
 > **Constância Térmica na Mudança de Fase**
@@ -133,8 +155,10 @@ Como o gelo tem densidade menor (cerca de 0,92 g/cm³) que a água líquida (1,0
 
 Essa propriedade singular gera impactos práticos importantes:
 
-- **Ruptura de recipientes:** ao voltar da rua para casa e tentar resfriar bebidas de modo rápido, colocar uma garrafa de vidro lacrada cheia no congelador provoca seu rompimento. O congelamento expande a água contra as paredes rígidas, estourando a garrafa lacrada. Em locais frios, tubulações prediais rompem pelo mesmo motivo.
+- **Ruptura de recipientes:** uma garrafa de vidro cheia e tampada, esquecida no congelador, pode estourar. A água ocupa mais volume ao virar gelo e empurra as paredes rígidas. Em locais muito frios, canalizações de combate a incêndio cheias de água rompem pelo mesmo motivo, e por isso podem exigir drenagem ou proteção contra o congelamento.
 - **Preservação de vida aquática:** no inverno rigoroso, a superfície de lagos atinge 0 °C e congela primeiro, formando uma camada de gelo flutuante. Como o gelo é um ótimo isolante térmico, ele retém o calor no fundo. No leito do lago, a água permanece líquida na temperatura de densidade máxima (4 °C), mantendo peixes e plantas vivos.
+
+A água não é o único material que se expande ao solidificar. O gálio, o bismuto, o silício e o germânio também aumentam de volume nessa passagem. Eles são exceções à regra geral da contração.
 
 > [!pegadinha]
 > **Densidade da Água a 4 °C versus Gelo a 0 °C**
@@ -164,14 +188,16 @@ flowchart LR
     end
 ```
 
-Examinemos cada uma das transições de fase:
+Veja o que caracteriza cada transição.
 
 - **Fusão:** passagem do estado sólido para o líquido com absorção de calor. Ocorre no ponto de fusão (PF). Para a água a 1 atm, PF = 0 °C.
 - **Solidificação:** passagem do líquido para o sólido com liberação de calor. Ocorre na mesma temperatura do ponto de fusão.
 - **Vaporização:** passagem do líquido para o gasoso com absorção de calor. Ocorre no ponto de ebulição (PE). Para a água a 1 atm, PE = 100 °C.
-- **Condensação ou liquefação:** passagem do gasoso para o líquido com liberação de calor. Usa-se condensação para vapores e liquefação para gases permanentes.
+- **Condensação ou liquefação:** passagem do gasoso para o líquido com liberação de calor. É comum falar em condensação para um vapor que volta a líquido e em liquefação quando um gás é transformado em líquido por frio ou pressão.
 - **Sublimação:** passagem direta do sólido para o gasoso sem fase líquida intermediária. Exemplos: gelo seco (CO₂ sólido), naftalina e iodo.
 - **Deposição ou ressublimação:** passagem direta do gasoso para o sólido com liberação de calor. Exemplo: formação de geada nas manhãs frias de inverno.
+
+A tabela a seguir resume as seis transições.
 
 | Mudança de Fase | Estado Inicial | Estado Final | Sentido Energético | Temperatura (Água a 1 atm) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -216,11 +242,23 @@ flowchart LR
     A --> D["Calefação: Instantânea e Violenta sobre Superfície Superaquecida"]
 ```
 
+### Pressão de vapor e ponto de ebulição
+
+Em um recipiente fechado, parte do líquido evapora e parte do vapor volta a se condensar. Quando as duas velocidades se igualam, o vapor exerce uma pressão constante, a **pressão de vapor**. Ela cresce com a temperatura. Líquidos com atrações fracas entre as moléculas têm pressão de vapor alta e são chamados **voláteis**, como a acetona e o éter.
+
+O líquido ferve quando a pressão de vapor se iguala à pressão exercida sobre ele. Daí duas consequências cobradas em prova. Se a pressão externa diminui, a ebulição ocorre em temperatura menor. Se a pressão aumenta, como em uma panela fechada, a temperatura de ebulição sobe. O **ponto de ebulição normal** é o medido sob 1 atm.
+
+| Líquido (1 atm) | Ponto de ebulição | Volatilidade relativa |
+|---|---|---|
+| Acetona | cerca de 56 °C | alta |
+| Etanol | cerca de 78 °C | média |
+| Água | 100 °C | menor |
+
 > [!bizu]
 > **Pressão Atmosférica e Ebulição**
 > O ponto de ebulição depende diretamente da pressão externa exercida sobre o líquido:
 > - Ao nível do mar (1 atm): a água ferve a exatamente 100 °C.
-> - Em altitudes elevadas (menor pressão, como La Paz): a água ferve abaixo de 100 °C (cerca de 87 °C), tornando o cozimento mais demorado.
+> - Em altitudes elevadas (menor pressão, como La Paz): a água ferve abaixo de 100 °C (perto de 88 °C), tornando o cozimento mais demorado.
 > - Na panela de pressão (cerca de 2 atm): a água ferve a cerca de 120 °C, acelerando expressivamente o cozimento de alimentos.
 
 ## Determinação do estado físico a partir dos pontos de fusão e ebulição
@@ -239,7 +277,7 @@ flowchart LR
     D --> E["T > PE: Estado Gasoso"]
 ```
 
-Observe os dados de substâncias representativas sob pressão de 1 atm:
+A tabela a seguir traz dados de substâncias comuns e o estado de cada uma em duas temperaturas.
 
 | Substância Química | Ponto de Fusão (°C) | Ponto de Ebulição (°C) | Estado a 25 °C (1 atm) | Estado a -4 °C (Freezer) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -248,13 +286,12 @@ Observe os dados de substâncias representativas sob pressão de 1 atm:
 | Água pura | 0 | 100 | Líquido | Sólido |
 | Nitrogênio | -210 | -195,8 | Gasoso | Gasoso |
 | Metanol | -97,6 | 64,7 | Líquido | Líquido |
-| Etanol | -114,1 | 78,3 | Líquido | Líquido |
+| Etanol | -114,1 | 78,4 | Líquido | Líquido |
 | Octano (gasolina) | -56,8 | 125,7 | Líquido | Líquido |
 | Butano (gás) | -138,4 | -0,5 | Gasoso | Líquido |
 | Metano | -182,5 | -161,6 | Gasoso | Gasoso |
 
-> [!resolvido]
-> **Exercício Resolvido: Predição de Estados Físicos**
+> [!resolvido] Estado físico a partir de PF e PE
 > Três substâncias puras apresentam os seguintes pontos sob 1 atm:
 > - Amostra A: PF = 10 °C; PE = 110 °C.
 > - Amostra B: PF = -37 °C; PE = 128 °C.
@@ -269,7 +306,9 @@ Observe os dados de substâncias representativas sob pressão de 1 atm:
 
 ## Curvas de aquecimento: substâncias puras versus misturas
 
-O comportamento térmico nas transições diferencia substâncias puras de misturas. Ao aquecer uma amostra sob taxa de calor constante, traçamos a curva de aquecimento de temperatura versus tempo:
+O comportamento térmico nas transições diferencia substâncias puras de misturas. Ao aquecer uma amostra com fornecimento constante de calor e pressão fixa, o gráfico de temperatura em função do tempo é a **curva de aquecimento**. No resfriamento, a curva é percorrida no sentido contrário, e os patamares aparecem nas mesmas temperaturas.
+
+Em cada trecho inclinado, há um só estado e a temperatura sobe. Em cada patamar, há dois estados coexistindo e o calor é usado para a mudança. Quanto maior o calor latente e a massa, mais longo o patamar.
 
 ### Substância pura
 
@@ -295,14 +334,16 @@ Em misturas comuns (como água e sal de cozinha), as mudanças ocorrem em faixas
 Duas misturas especiais simulam substâncias puras em uma das transições térmicas:
 
 - **Mistura eutética:** possui ponto de fusão constante e ponto de ebulição variável. Exemplo: solda metálica (62% estanho e 38% chumbo, funde a 183 °C).
-- **Mistura azeotrópica:** possui ponto de ebulição constante e ponto de fusão variável. Exemplo: álcool 96 ºGL (96% etanol e 4% água, ferve a 78,1 °C). Por isso, a destilação fracionada comum não produz etanol 100% puro.
+- **Mistura azeotrópica:** possui ponto de ebulição constante e ponto de fusão variável. Exemplo: etanol e água na proporção de cerca de 95,6% de etanol em massa, que ferve a 78,2 °C. Por isso, a destilação fracionada comum não ultrapassa esse teor de etanol.
+
+A tabela a seguir compara as quatro curvas.
 
 | Tipo de Amostra | Comportamento na Fusão | Comportamento na Ebulição | Exemplo Típico |
 | :--- | :--- | :--- | :--- |
 | Substância pura | Temperatura constante (PF fixo) | Temperatura constante (PE fixo) | Água pura destilada |
 | Mistura comum | Faixa de temperatura variável | Faixa de temperatura variável | Água com sal de cozinha |
 | Mistura eutética | Temperatura constante (PF fixo) | Faixa de temperatura variável | Solda de chumbo e estanho |
-| Mistura azeotrópica | Faixa de temperatura variável | Temperatura constante (PE fixo) | Álcool 96 ºGL (96% etanol) |
+| Mistura azeotrópica | Faixa de temperatura variável | Temperatura constante (PE fixo) | Etanol e água (95,6% em massa) |
 
 > [!esquema]
 > **Resumo de Curvas de Aquecimento**
@@ -313,12 +354,25 @@ Duas misturas especiais simulam substâncias puras em uma das transições térm
 
 > [!exemplo]
 > **Destilação Fracionada e o Azeótropo**
-> O azeótropo etanol-água ferve a 78,1 °C, abaixo do etanol puro (78,3 °C) e da água (100 °C).
-> O vapor tem a mesma proporção de 96% de álcool e 4% de água do líquido. A separação total exige agentes desidratantes ou destilação azeotrópica especial.
+> O azeótropo etanol-água ferve a 78,2 °C, um pouco abaixo do etanol puro (cerca de 78,4 °C) e bem abaixo da água (100 °C).
+> O vapor tem a mesma composição do líquido. Para obter etanol anidro é preciso outro recurso, como um agente desidratante.
+
+> [!resolvido] Calor para transformar gelo em vapor
+> **Enunciado.** Quanto calor é necessário para transformar 100 g de gelo a −10 °C em vapor a 100 °C, a 1 atm? Use os valores da tabela de calores da água.
+>
+> **Passo 1: aquecer o gelo até 0 °C.** Q₁ = 100 · 2,09 · 10 = 2.090 J.
+>
+> **Passo 2: fundir.** Q₂ = 100 · 334 = 33.400 J.
+>
+> **Passo 3: aquecer o líquido até 100 °C.** Q₃ = 100 · 4,18 · 100 = 41.800 J.
+>
+> **Passo 4: vaporizar.** Q₄ = 100 · 2.260 = 226.000 J.
+>
+> **Total.** 2.090 + 33.400 + 41.800 + 226.000 = **303.290 J**, cerca de 303 kJ. A vaporização responde sozinha por quase três quartos do total.
 
 ## Diagrama de Fases: Equilíbrio e Pontos Notáveis
 
-O **diagrama de fases** é um gráfico bidimensional com eixos ortogonais de Pressão (`P`, no eixo vertical das ordenadas) versus Temperatura (`T`, no eixo horizontal das abscissas). Ele delimita cartograficamente os domínios termodinâmicos de estabilidade dos estados sólido, líquido e gasoso de uma substância pura:
+O **diagrama de fases** é um gráfico de pressão (`P`, no eixo vertical) por temperatura (`T`, no eixo horizontal) de uma substância pura. Ele mostra em quais condições cada estado é estável.
 
 ### Regiões de Estabilidade e Curvas de Equilíbrio
 - **Regiões de Fase Única**: grandes áreas do plano que representam condições de estabilidade exclusiva de um único estado (sólido em baixas temperaturas e altas pressões; líquido em condições intermediárias; gás/vapor em altas temperaturas e baixas pressões).
@@ -347,44 +401,29 @@ flowchart TD
 > - **Percurso Horizontal**: representa aquecimento ou resfriamento sob pressão constante (processo isobárico).
 > - **Percurso Vertical**: indica compressão ou descompressão mecânica em temperatura constante (processo isotérmico). Cruzar uma linha de fronteira significa mudar o estado físico da matéria.
 
+### Água e dióxido de carbono
+
+As duas substâncias mais citadas têm diagramas de comportamento distinto. Na água, a linha entre sólido e líquido é levemente inclinada para a esquerda: um aumento de pressão abaixa a temperatura de fusão do gelo. No dióxido de carbono, como na maioria das substâncias, essa linha se inclina para a direita, e a pressão eleva o ponto de fusão.
+
+| Ponto notável | Água | Dióxido de carbono |
+|---|---|---|
+| Ponto triplo | 0,01 °C e cerca de 0,6 kPa | pressão bem acima de 1 atm |
+| Temperatura crítica | cerca de 374 °C | cerca de 31 °C |
+| Inclinação sólido-líquido | negativa | positiva |
+
+Como o ponto triplo do `CO₂` está acima da pressão ambiente, o gelo-seco não passa por líquido ao ar livre: ele sublima. Para obter `CO₂` líquido é preciso um recipiente sob pressão, como o cilindro de um extintor.
+
+> [!resolvido] Leitura de um caminho no diagrama
+> **Enunciado.** Uma substância, a pressão abaixo da do ponto triplo, é aquecida a pressão constante desde uma temperatura muito baixa. Que mudança ocorre?
+>
+> **Método.** Pressão constante é um caminho horizontal. Abaixo do ponto triplo, não há região líquida.
+>
+> **Resposta.** A linha horizontal cruza a curva sólido-gás: ocorre **sublimação**.
+
 > [!atencao]
 > **Diferença Conceitual entre Gás e Vapor**: sob a ótica da termodinâmica, a distinção reside estritamente na temperatura crítica (`Tc`) do material. O **vapor** é o estado gasoso de uma substância que se encontra a uma temperatura inferior à sua temperatura crítica (`T < Tc`); por esse motivo, o vapor pode ser condensado para o estado líquido mediante simples aumento de pressão isotérmica (compressão). Já o **gás** encontra-se a uma temperatura superior à temperatura crítica (`T > Tc`); logo, nenhuma compressão mecânica isolada consegue liquefazê-lo, sendo obrigatório resfriá-lo previamente abaixo de sua `Tc`.
 
----
-
-## Dilatação Anômala da Água e de Outros Materiais
-
-A grande maioria dos materiais na natureza sofre dilatação térmica ao ser aquecida (aumento de volume com diminuição de densidade) e sofre contração ao ser resfriada. A água líquida, contudo, exibe um comportamento excepcional de enorme relevância ecológica e física:
-
-### O Comportamento Térmico Peculiar da Água
-Entre **0 °C e 4 °C**, a água líquida apresenta o fenômeno denominado **dilatação anômala**:
-- Ao ser **aquecida de 0 °C até 4 °C**, o volume da água **diminui** (contração térmica anômala) e sua densidade **aumenta**.
-- Ao atingir exatamente **4 °C sob pressão de 1 atm**, a água líquida atinge sua **densidade máxima** (`d = 1,000 g/cm³`).
-- Ao ser resfriada de 4 °C até 0 °C (processo inverso), a água se **expande**, tornando-se menos densa.
-- Ao congelar a 0 °C, as moléculas de `H₂O` organizam-se em uma rede cristalina hexagonal aberta repleta de espaços vazios. Por essa razão estrutural, o gelo sólido é cerca de 9% menos denso (`d ≈ 0,92 g/cm³`) que a água líquida, flutuando à superfície.
-
-### Consequências Práticas e Ecológicas
-Esse fenômeno viabiliza a manutenção da vida aquática em regiões de frio extremo no planeta. No inverno, a camada superficial dos lagos atinge 0 °C e congela, formando uma lâmina sólida de gelo flutuante. O gelo atua como isolante térmico eficaz. Sob essa crosta congelada, a água mais densa a 4 °C acomoda-se no fundo do lago, mantendo-se em estado líquido e assegurando a sobrevida da fauna e flora aquáticas.
-
-Além da água, outros elementos químicos e compostos exibem dilatação anômala em determinadas faixas de temperatura: o **gálio (Ga)**, o **germânio (Ge)**, o **bismuto (Bi)** e o **antimônio (Sb)**. Esses materiais também se expandem durante a solidificação, sendo úteis na fabricação de ligas tipográficas e peças metálicas de alta definição dimensional.
-
-```mermaid Curva de Densidade da Agua com a Temperatura
-flowchart TD
-    DILAT["Dilatacao Anomala da Agua"]
-    DILAT --> ZERO["0 °C: Gelo solido menos denso (d ≈ 0,92 g/cm³) flutua"]
-    DILAT --> AQUECE["Aquecimento de 0 °C a 4 °C: O volume diminui e a densidade sobe"]
-    DILAT --> QUATRO["4 °C: DENSIDADE MAXIMA (d = 1,000 g/cm³) no fundo de lagos"]
-    DILAT --> ACIMA["Acima de 4 °C: Dilatacao normal (volume sobe e densidade desce)"]
-```
-
-> [!atencao]
-> **Rompimento de Tubulações por Congelamento**: bombeiros em regiões de clima frio enfrentam com frequência o rompimento de tubulações de combate a incêndio expostas à geada. Quando a água confina-se em dutos fechados e a temperatura cai de 4 °C para 0 °C e se congela, a expansão volumétrica de 9% exerce pressões hidráulicas colossais contra as paredes de aço ou cobre, fendendo as tubulações. Sistemas prediais preventivos em locais sujeitos a congelamento exigem válvulas de drenagem automática ou circulação de fluidos anticongelantes.
-
----
-
 ## Mapa da seção
-
-Examinamos os estados físicos, a anomalia da água, as mudanças de fase endotérmicas e exotérmicas, as modalidades de vaporização e as curvas térmicas.
 
 ```mermaid Síntese dos Estados e Mudanças de Fase
 flowchart TD
@@ -393,6 +432,7 @@ flowchart TD
     A --> D["Transições: Fusão, Solidificação, Vaporização e Sublimação"]
     A --> E["Vaporização: Evaporação (Lenta), Ebulição (Bolhas) e Calefação (Instantânea)"]
     A --> F["Curvas Térmicas: Substância Pura, Misturas Comuns, Eutéticas e Azeotrópicas"]
+    A --> G["Diagrama P × T: Ponto Triplo e Ponto Crítico"]
 ```
 
 ### Para fixar
@@ -402,7 +442,7 @@ flowchart TD
 - A água atinge densidade máxima a 4 °C; ao congelar a 0 °C, sua rede hexagonal expande o volume e o gelo flutua.
 - Fusão, vaporização e sublimação são processos endotérmicos; solidificação, condensação e deposição são exotérmicos.
 - Evaporação ocorre na superfície em qualquer temperatura; ebulição é turbulenta no PE; calefação é instantânea ao contato térmico.
-- Se a temperatura for menor que o PF, o estado é sólido; entre PF e PE, líquido; acima do PE, gasoso.
+- Abaixo do PF a substância é sólida; entre PF e PE, líquida; acima do PE, gasosa.
 - Substâncias puras exibem patamares horizontais fixos tanto na fusão quanto na ebulição.
-- Misturas eutéticas possuem fusão constante e ebulição variável (ex.: solda de estanho e chumbo).
-- Misturas azeotrópicas possuem ebulição constante e fusão variável (ex.: etanol 96% e água 4%).
+- Misturas eutéticas fundem em temperatura constante; azeotrópicas fervem em temperatura constante.
+- Pressão menor reduz o ponto de ebulição; no ponto triplo coexistem os três estados.

@@ -1,0 +1,34 @@
+{
+  "secao": "estatistica/principios-fundamentais-contagem-casa-pombos",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m05/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_118_2ed757",
+      "gabarito": "E",
+      "comentario": "A resolução baseia-se no Princípio da Casa dos Pombos aplicado sob a lógica do pior cenário viável. A gaveta contém 10 distintivos dourados e 15 distintivos prateados. O objetivo é garantir com absoluta certeza a obtenção de pelo menos um distintivo de cada uma das duas cores. No pior caso de extrema infelicidade, o agente retira sucessivamente todos os 15 distintivos da cor mais abundante (prateados) antes de colher qualquer distintivo dourado. Assim, após retirar os 15 prateados, o 16º distintivo retirado será obrigatoriamente dourado, assegurando o par de cores.",
+      "alternativas": {
+        "A": "Incorreta. Retirando 11 distintivos, é possível retirar apenas prateados, sem garantir nenhum dourado.",
+        "B": "Incorreta. Com 12 retiradas, ainda existe o risco de retirar exclusivamente distintivos prateados.",
+        "C": "Incorreta. Com 13 distintivos, o pior cenário de 15 prateados ainda não foi esgotado.",
+        "D": "Incorreta. Com 15 retiradas, o pior caso extremo poderia colher exatamente todos os 15 prateados.",
+        "E": "Correta. No pior cenário saem todos os 15 prateados; o 16º distintivo será obrigatoriamente dourado."
+      },
+      "trecho": "estatistica/a05/s01"
+    },
+    {
+      "id": "tec_3636393",
+      "gabarito": "C",
+      "comentario": "O item está certo. Gael escolhe ao acaso a cor da camiseta, da calça e das meias, cada uma entre 4 cores. O total de combinações de cores é 4 × 4 × 4 = 64, todas igualmente prováveis. Para as três peças terem cores diferentes, a camiseta pode ter qualquer uma das 4 cores, a calça uma das 3 restantes e as meias uma das 2 que sobram: 4 × 3 × 2 = 24 casos favoráveis. A probabilidade é 24 ÷ 64 = 3/8 = 0,375, ou seja, 37,5%. O mesmo resultado sai multiplicando as chances passo a passo: 1 × 3/4 × 2/4 = 3/8.",
+      "alternativas": {
+        "C": "Correto. Há 4 · 4 · 4 = 64 escolhas totais e 4 · 3 · 2 = 24 favoráveis, dando 24/64 = 37,5%.",
+        "E": "Incorreto. A probabilidade exata calculada pelo Princípio Fundamental da Contagem é rigorosamente 37,5%."
+      },
+      "trecho": "estatistica/a05/s01"
+    }
+  ]
+}

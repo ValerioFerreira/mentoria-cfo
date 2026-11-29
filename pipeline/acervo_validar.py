@@ -38,8 +38,9 @@ FIXAR_MIN, FIXAR_MAX = 4, 10
 OBJ_MIN, OBJ_MAX = 2, 5
 POSICIONAL = re.compile(
     r"(?i)\bcap[ií]tulo\s+(?:anterior|seguinte|\d+)|\bse[cç][aã]o\s+(?:anterior|seguinte)|\bpr[oó]xim[oa]s?\s+(?:cap[ií]tulo|se[cç][aã]o|volume)"
-    r"|\bvolume\s+(?:anterior|\d+)|\b(?:n|d)?es[st]e\s+(?:cap[ií]tulo|volume)\b|\bcomo\s+(?:j[aá]\s+)?vimos\b|\bvimos\s+(?:no|na)\s+(?:cap|se)")
+    r"|\bvolume\s+(?:anterior|\d+)|\b(?:n|d)?es[st]e\s+cap[ií]tulo\b|\b(?:n|d)es[st]e\s+volume\s+(?:do|da|de)\s+(?:material|apostila)|\bcomo\s+(?:j[aá]\s+)?vimos\b|\bvimos\s+(?:no|na)\s+(?:cap|se)")
 _SH: dict[str, set | None] = {}
+EMOJI_SEC = re.compile("[\U0001F300-\U0001FAFF☀-➿⭐⬆]")
 
 
 def validate_section(path: Path) -> tuple[list[str], list[str], dict]:
@@ -194,6 +195,15 @@ def validate_section(path: Path) -> tuple[list[str], list[str], dict]:
     if vis < min_v:
         errors.append(f"{vis} elementos visuais (mínimo {min_v}: 1 a cada {WORDS_PER_VISUAL} palavras)")
 
+    # linha colada logo depois de uma tabela (sem linha em branco) vira linha da tabela no PDF
+    blines, in_code = body.split("\n"), False
+    for i, ln in enumerate(blines):
+        if ln.startswith("```"):
+            in_code = not in_code
+        if (not in_code and i and blines[i - 1].lstrip().startswith("|") and ln.strip() and not ln.lstrip().startswith(("|", ">"))):
+            errors.append(f"linha colada na tabela (deixe uma linha em branco antes): “{ln.strip()[:60]}”")
+            break
+
     # higiene
     low = body.lower().replace("políticas e estratégias", "").replace("cargos de professor", "").replace("cargo de professor", "")
     for bad in FORBIDDEN:
@@ -206,13 +216,15 @@ def validate_section(path: Path) -> tuple[list[str], list[str], dict]:
     warns += nw
     if "�" in body or BIDI.search(body):
         errors.append("caracteres inválidos (� ou marcas invisíveis)")
-    if LATEX.search(re.sub(r"R\$", "R", nofence)):
+    # dinheiro (R$) e referências de planilha ($A$1, A$1, $A1, $B$2:$C$9) não são LaTeX
+    sem_codigo = re.sub(r"`[^`\n]*`", " ", nofence)  # código em linha (sintaxe de programa) não é fórmula
+    if LATEX.search(re.sub(r"\$?\b[A-Z]{1,3}\$?\d+\b", "X", re.sub(r"R\$", "R", sem_codigo))):
         errors.append("não use LaTeX: escreva a fórmula em texto (x², √x, a·b, ≤, ≥, Δ)")
     if disc in EXACT:
         am = sorted({m.group(0) for m in ASCII_MATH.finditer(nofence)})
         if am:
             errors.append(f"matemática em ASCII ({', '.join(am[:6])}): use Unicode")
-    if EMOJI.search(nofence):
+    if EMOJI_SEC.search(nofence):  # setas (→, ⇒, ⇔) são notação, não emoji
         errors.append("não use emoji")
     check_markdown(sid, nofence, errors)
     prose = "\n".join(ln for ln in nofence.splitlines() if ln.strip() and not ln.lstrip().startswith(("|", ">", "#", "-", "1.", "2.", "3.")))
@@ -254,7 +266,8 @@ def validate_section(path: Path) -> tuple[list[str], list[str], dict]:
         score, missing = coverage_of(body, sal)
         stats["coverage"] = round(score, 2)
         if score < COVERAGE_ERROR:
-            errors.append(f"cobertura da fonte {score:.2f} (mínimo {COVERAGE_ERROR}); faltam: {', '.join(missing[:15])}")
+            # nas línguas a fonte traz textos de leitura (nomes, notícias): os termos "que faltam" vêm deles
+            (warns if disc.startswith("lingua-") else errors).append(f"cobertura da fonte {score:.2f} (mínimo {COVERAGE_ERROR}); faltam: {', '.join(missing[:15])}")
         elif score < COVERAGE_WARN:
             warns.append(f"cobertura da fonte {score:.2f} (esperado ≥ {COVERAGE_WARN}); faltam: {', '.join(missing[:12])}")
     eds = {it["ref"]: it for it in load_editais(disc)}
@@ -300,7 +313,8 @@ def validate_fixacao(path: Path, sid: str, words_n: int) -> tuple[list[str], lis
         seen.add(qid)
         b = bank.get(qid)
         if bank and not b and not migrada:
-            errors.append(f"{qid}: não está entre as candidatas exportadas para a seção")
+            # questão real do banco fora das 12 candidatas exportadas (o autor usou outra exportação): o revisor confere
+            warns.append(f"{qid}: não está entre as candidatas exportadas para a seção")
         if b:
             if str(q.get("gabarito")) != str(b["gabarito"]):
                 errors.append(f"{qid}: gabarito {q.get('gabarito')!r} diferente do banco ({b['gabarito']!r})")
@@ -331,8 +345,13 @@ def validate_fixacao(path: Path, sid: str, words_n: int) -> tuple[list[str], lis
     for ids in starts.values():
         if len(ids) > 1:
             errors.append(f"comentário igual em {len(ids)} questões ({', '.join(ids[:4])})")
-    if ins and len(bank) >= lo and len(ins) > 0.25 * total:
-        errors.append(f"{len(ins)} inéditas havendo {len(bank)} questões no banco (inéditas ≤ 25%)")
+    # candidatas descartadas (outro assunto, gabarito duvidoso, figura) não contam como "banco disponível"
+    desc_ids = {(x.get("id") if isinstance(x, dict) else x) for x in (d.get("descartes") or [])}
+    disponiveis = len([i for i in bank if i not in desc_ids])
+    complemento = any("complemento" in b for b in (load_index().get(sid) or {}).get("base", []))
+    if ins and disponiveis >= lo and len(ins) > 0.25 * total:
+        # trecho de complemento reúne vários assuntos: as candidatas costumam ser de outro tema
+        (warns if complemento or migrada else errors).append(f"{len(ins)} inéditas havendo {disponiveis} questões aproveitáveis no banco (inéditas ≤ 25%)")
     return errors, warns, {"questoes": total, "ineditas": len(ins)}
 
 
@@ -341,7 +360,7 @@ def section_paths(target: Path) -> list[Path]:
         return [target]
     root = target if target != ACERVO_DIR else ACERVO_DIR
     return sorted(p for p in root.rglob("*.md") if not p.name.startswith("_") and not p.name.endswith(".revisao.md")
-                  and p.parent.name not in ("_costura", "_descartes"))
+                  and not any(part.startswith("_") for part in p.relative_to(ACERVO_DIR).parts[:-1]))
 
 
 def main() -> int:

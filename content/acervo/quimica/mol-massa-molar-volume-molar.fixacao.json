@@ -1,79 +1,89 @@
 {
   "secao": "quimica/mol-massa-molar-volume-molar",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-16",
   "notas": "",
   "origemFixacao": [
     "content/material/quimica/m01/fixacao.json"
   ],
   "questoes": [
     {
-      "id": "mentoria_mcn_quimica_042_d755ba",
-      "enunciado": "Considere as massas atômicas Ca = 40 u, C = 12 u e O = 16 u. Assinale a opção que apresenta a quantidade de matéria, em mol, presente em 250 g de carbonato de cálcio (CaCO3).",
+      "id": "tec_2033558",
+      "trecho": "quimica/a00/s04",
+      "gabarito": "C",
+      "comentario": "O volume molar é o volume dividido pela quantidade de matéria, Vₘ = V / n, e se mede em L/mol. Com V = 5,0 × 10⁴ L e n = 2,5 × 10³ mol, tem-se 5,0 × 10⁴ / 2,5 × 10³ = 20 L/mol. O valor difere de 22,4 porque a temperatura é de −20 °C e a pressão não é a das CNTP; por isso é preciso calcular a partir dos dados.",
+      "alternativas": {
+        "A": "Errada: o número 20 está certo, mas L/g não é unidade de volume molar.",
+        "B": "Errada: mol/L é o inverso: 0,05 mol por litro é concentração, e não volume molar.",
+        "C": "Correta: dividir o volume pelos mols fornece 20 L para cada mol.",
+        "D": "Errada: 0,05 L/mol resulta de dividir mols por litros.",
+        "E": "Errada: 2,0 L/mol erra a potência de dez na divisão."
+      }
+    },
+    {
+      "id": "tec_3555339",
+      "trecho": "quimica/a00/s04",
       "gabarito": "B",
-      "comentario": "Calcula-se inicialmente a massa molar do carbonato de cálcio: M(CaCO₃) = 40 + 12 + 3 · 16 = 100 g/mol. Em seguida, aplica-se a relação fundamental da quantidade de matéria dividindo a massa fornecida pela massa molar calculada: n = m / M = 250 g / 100 g/mol = 2,5 mols de carbonato de cálcio.",
+      "comentario": "A densidade é massa dividida por volume. O solvente A tem 1,2 L × 0,80 kg/L = 0,96 kg, e o B, 0,8 L × 1,20 kg/L = 0,96 kg, somando 1,92 kg. A soma dos volumes seria 2,0 L, mas há contração de 5%, o que deixa 1,90 L. Logo d = 1,92 / 1,90 ≈ 1,01 kg/L, o mesmo que 1,01 g/cm³. A massa se conserva; o volume, não.",
       "alternativas": {
-        "A": "Incorreta, pois 25 mols resultaria de um erro de vírgula na divisão por cem gramas por mol.",
-        "B": "Correta, pois dividindo 250 gramas pela massa molar de 100 g/mol encontramos exatamente 2,5 mols.",
-        "C": "Incorreta, pois 1,5 mol corresponderia a uma massa amostral de apenas cento e cinquenta gramas.",
-        "D": "Incorreta, pois 0,4 mol decorreria de inverter a divisão fazendo cem dividido por duzentos e cinquenta.",
-        "E": "Incorreta, pois 5,0 mols exigiria quinhentos gramas de sal na massa total da amostra."
-      },
-      "trecho": "quimica/a00/s04"
+        "A": "Errada: 0,96 é o produto de uma das misturas, ou a divisão da massa pela soma dos volumes.",
+        "B": "Correta: massa total 1,92 kg dividida por 1,90 L resulta em cerca de 1,01.",
+        "C": "Errada: 1,04 não corresponde à contração de 5% aplicada ao volume total.",
+        "D": "Errada: 1,08 supõe uma contração maior que a informada.",
+        "E": "Errada: 1,12 não resulta de massa total sobre volume final."
+      }
     },
     {
-      "id": "mentoria_mcn_quimica_044_1390e6",
-      "enunciado": "Um líquido tem densidade de 0,8 g/mL. Assinale a opção que apresenta a massa, em quilogramas, de 5 litros desse líquido.",
-      "gabarito": "A",
-      "comentario": "Como cada litro equivale a 1.000 mililitros, um volume de 5 litros corresponde a 5.000 mL. Aplicando a fórmula da densidade: massa = densidade · volume = 0,8 g/mL · 5.000 mL = 4.000 gramas. Convertendo gramas para quilogramas, dividimos por 1.000: 4.000 g / 1.000 = 4,0 quilogramas de líquido.",
+      "id": "tec_3758755",
+      "trecho": "quimica/a00/s04",
+      "gabarito": "B",
+      "comentario": "Um grama equivale a 10⁹ nanogramas, porque nano indica 10⁻⁹. Então 4,5 × 10⁻⁶ g × 10⁹ ng/g = 4,5 × 10³ ng, isto é, 4.500 ng. Na conversão para uma unidade menor, o número tem de ficar maior. Conferindo em etapas: 4,5 × 10⁻⁶ g são 4,5 μg, e cada micrograma tem 1.000 ng.",
       "alternativas": {
-        "A": "Correta, pois multiplicando 0,8 g/mL por 5.000 mL obtemos 4.000 gramas, que equivalem a 4,0 kg.",
-        "B": "Incorreta, pois 0,4 kg decorre de erro na conversão de unidades de litros para mililitros.",
-        "C": "Incorreta, pois 6,25 kg decorre de dividir indevidamente o volume pela densidade fornecida.",
-        "D": "Incorreta, pois 40 kg corresponderia a uma massa dez vezes superior à calculada no volume.",
-        "E": "Incorreta, pois 0,8 kg representaria apenas a massa de um único litro desse composto químico."
-      },
-      "trecho": "quimica/a00/s04"
-    },
-    {
-      "id": "mentoria_mcn_quimica_045_35b2da",
-      "enunciado": "A água líquida apresenta comportamento anômalo de dilatação. Assinale a opção que apresenta a temperatura, sob 1 atm, na qual a água líquida atinge a sua densidade máxima.",
-      "gabarito": "D",
-      "comentario": "A água pura exibe dilatação anômala na faixa térmica compreendida entre 0 °C e 4 °C. Ao ser aquecida a partir do ponto de congelamento, a água líquida se contrai, atingindo seu volume mínimo e sua densidade máxima precisamente em torno de 4 °C sob pressão normal de uma atmosfera, diferenciando-se da grande maioria dos outros líquidos.",
-      "alternativas": {
-        "A": "Incorreta, pois a 0 °C o gelo sólido apresenta densidade inferior à da água líquida flutuando.",
-        "B": "Incorreta, pois temperaturas negativas correspondem à fase sólida congelada de gelo comum.",
-        "C": "Incorreta, pois a 100 °C a água sofre ebulição com acentuada diminuição de sua densidade.",
-        "D": "Correta, pois a água atinge densidade máxima em aproximadamente 4 °C devido à dilatação anômala.",
-        "E": "Incorreta, pois a 25 °C a dilatação térmica normal já reduziu a densidade da água líquida."
-      },
-      "trecho": "quimica/a00/s04"
+        "A": "Errada: multiplicou por 10³, como se convertesse de grama para miligrama.",
+        "B": "Correta: 4,5 μg equivalem a 4.500 ng.",
+        "C": "Errada: o número menor indica que se dividiu em vez de multiplicar.",
+        "D": "Errada: multiplicou por um fator de uma ordem só, sem passar de grama a nanograma.",
+        "E": "Errada: 450 ng corresponde a 0,45 μg, dez vezes menos."
+      }
     }
   ],
+  "ineditas": [],
   "descartes": [
     {
-      "id": "mentoria_mcn_quimica_043_448785",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada de 3 questões por capítulo no volume.",
-      "trecho": "quimica/a00/s04"
+      "id": "tec_4010375",
+      "motivo": "outro assunto: leis dos gases"
     },
     {
-      "id": "mentoria_mcn_quimica_046_813813",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada de 3 questões por capítulo no volume.",
-      "trecho": "quimica/a00/s04"
+      "id": "tec_4010391",
+      "motivo": "outro assunto: leis dos gases"
     },
     {
-      "id": "mentoria_mcn_quimica_047_323be4",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada de 3 questões por capítulo no volume.",
-      "trecho": "quimica/a00/s04"
+      "id": "tec_3557380",
+      "motivo": "outro assunto: leis dos gases"
     },
     {
-      "id": "mentoria_mcn_quimica_048_8e5e81",
-      "banca": "Inédita MentorIA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada de 3 questões por capítulo no volume.",
-      "trecho": "quimica/a00/s04"
+      "id": "tec_3557367",
+      "motivo": "outro assunto: estequiometria"
+    },
+    {
+      "id": "tec_3631800",
+      "motivo": "outro assunto: propriedades da matéria"
+    },
+    {
+      "id": "tec_3758795",
+      "motivo": "outro assunto: repete o tipo de conversão já usado"
+    },
+    {
+      "id": "tec_2856850",
+      "motivo": "outro assunto: lei de Lavoisier"
+    },
+    {
+      "id": "tec_2982693",
+      "motivo": "outro assunto: algarismos significativos"
+    },
+    {
+      "id": "tec_2033588",
+      "motivo": "outro assunto: proporções múltiplas"
     }
   ]
 }

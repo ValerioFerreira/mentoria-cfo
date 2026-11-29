@@ -8,13 +8,13 @@ edital: ["geral:7.1", "pcpe:2.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-78"
-fontes: ["material-base: informatica/a08"]
+fontes: ["Microsoft. Suporte do Word (support.microsoft.com/word)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a08/s05", "partes": "todas"}]
 blocos: [{"titulo": "Visão Geral das Guias Inserir e Design", "trecho": "informatica/a08/s05"}, {"titulo": "Guia Inserir: Estruturação de Páginas e Quebras", "trecho": "informatica/a08/s05"}, {"titulo": "Grupo Tabelas: Organização Matricial de Informações", "trecho": "informatica/a08/s05"}, {"titulo": "Grupo Ilustrações: Recursos Gráficos e Captura de Tela", "trecho": "informatica/a08/s05"}, {"titulo": "Conexões e Vínculos: Links, Indicadores e Referências Cruzadas", "trecho": "informatica/a08/s05"}, {"titulo": "Grupos Comentários, Cabeçalho e Rodapé, Texto e Símbolos", "trecho": "informatica/a08/s05"}, {"titulo": "Guia Design: Formatação do Documento e Plano de Fundo", "trecho": "informatica/a08/s05"}]
 ---
-A produção de documentos técnicos, relatórios policiais e manuais operacionais no Corpo de Bombeiros Militar e na Polícia Militar de Pernambuco exige recursos que transcendem a digitação linear de caracteres. O redator precisa incorporar tabelas estatísticas, organogramas hierárquicos, figuras periciais, hiperlinks dinâmicos e marcas de segurança institucional.
+A produção de documentos técnicos, relatórios policiais e manuais operacionais na Defesa Civil e na polícia de Pernambuco exige recursos que transcendem a digitação linear de caracteres. O redator precisa incorporar tabelas estatísticas, organogramas hierárquicos, figuras periciais, hiperlinks dinâmicos e marcas de segurança institucional.
 
 Nesta seção, você examinará as ferramentas das guias Inserir e Design. Analisaremos a criação de quebras de página com `Ctrl+Enter`, a estruturação de tabelas, o gerenciamento de imagens e capturas de tela com a ferramenta Instantâneo, os vínculos hipertextuais (`Ctrl+K`), as Partes Rápidas e campos automatizados, além da aplicação global de Temas e marcas d'água na Guia Design.
 

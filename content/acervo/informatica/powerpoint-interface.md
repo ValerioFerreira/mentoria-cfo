@@ -8,13 +8,13 @@ edital: ["geral:7.3", "pcpe:2.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a10"]
+fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s02", "partes": "todas"}]
 blocos: [{"titulo": "Barra de Título e Barra de Ferramentas de Acesso Rápido (NTERFACE)", "trecho": "informatica/a10/s02"}, {"titulo": "A Faixa de Opções (Ribbon) e a regra imperativa da Guia Arquivo", "trecho": "informatica/a10/s02"}, {"titulo": "Painel de Slides, Painel de Anotações e Barra de Status", "trecho": "informatica/a10/s02"}]
 ---
-A interface de trabalho do Microsoft PowerPoint organiza o fluxo produtivo por meio de componentes visuais integrados. Para os profissionais do serviço público, compreender essa área de trabalho é fundamental. O domínio prático permite localizar comandos com rapidez durante a elaboração de instruções militares.
+A interface de trabalho do Microsoft PowerPoint organiza o fluxo produtivo por meio de componentes visuais integrados. Para os profissionais do serviço público, compreender essa área de trabalho é fundamental. O domínio prático permite localizar comandos com rapidez durante a elaboração de instruções e treinamentos.
 
 Nas provas de concurso público, as bancas cobram as regras de personalização da Faixa de Opções. Também exigem a restrição absoluta da Guia Arquivo e a utilidade dos painéis de apoio.
 
@@ -124,8 +124,8 @@ Situada na base inferior de toda a janela do aplicativo, cumpre papel de monitor
 - **Margem Direita:** reúne o botão de ativação do Painel de Anotações. Também contém atalhos diretos para os quatro modos de exibição (Normal, Classificação de Slides, Modo de Leitura e Apresentação de Slides) e o controle deslizante de Zoom percentual.
 
 > [!resolvido]
-> **Exercício Resolvido: Gestão de Interface em Instrução Militar**
-> Durante uma instrução no auditório do quartel, o oficial instrutor deseja anotar tópicos de suporte que sirvam de lembrete em sua fala. Ele não quer que os alunos visualizem essas anotações no telão de projeção. Ao mesmo tempo, ele precisa recolher temporariamente a barra de botões superior para visualizar melhor uma imagem ampla. Quais recursos e atalhos atendem perfeitamente ao instrutor?
+> **Exercício Resolvido: Gestão de Interface em Treinamento**
+> Durante uma instrução no auditório do escritório, o instrutor deseja anotar tópicos de suporte que sirvam de lembrete em sua fala. Ele não quer que os alunos visualizem essas anotações no telão de projeção. Ao mesmo tempo, ele precisa recolher temporariamente a barra de botões superior para visualizar melhor uma imagem ampla. Quais recursos e atalhos atendem perfeitamente ao instrutor?
 >
 > **Resolução passo a passo:**
 > 1. *Primeira necessidade:* as anotações particulares do orador devem ser inseridas no Painel de Anotações, localizado abaixo do slide. Na projeção com dois monitores, o Modo do Apresentador exibe essas notas privativamente para o instrutor.

@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Oficiais CBMPE e PMPE" (7 capítulos; fica Cambridge Grammar of English)
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: texto ampliado com exemplos próprios; acrescentados formas de be, there be, usos de do e have, ênfase, ain't, amostra de verbos frasais com tabelas e Mapa da seção.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: formas de be e there be, be auxiliar (contínuos, passiva), do principal x auxiliar, did no passado, do enfático, have auxiliar x principal (have got), ain't, verbos frasais com be/do e tabela de verbos frasais conferidos; exemplos e traduções corretos. Parecer antigo atendido. Corrigido: 'The storm had stopped... (A chuva tinha parado...)' → 'A tempestade tinha parado'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem.

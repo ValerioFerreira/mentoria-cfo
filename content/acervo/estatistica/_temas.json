@@ -1,0 +1,1672 @@
+{
+  "disciplina": "estatistica",
+  "versao": 1,
+  "_comment": "Taxonomia do acervo. Rascunho gerado por acervo_temas_rascunho.py (uma seção por capítulo) e curado à mão.",
+  "descartes": [],
+  "temas": [
+    {
+      "slug": "estatistica-descritiva",
+      "titulo": "Estatística descritiva",
+      "secoes": [
+        "introducao-estatistica-variaveis",
+        "series-estatisticas-apresentacao-tabular",
+        "distribuicao-frequencias-classes",
+        "representacao-grafica-distribuicoes-frequencias",
+        "outros-graficos-representacoes-estatisticas",
+        "probabilidade-geometrica-normas-amostragem",
+        "medidas-posicao-notacao-somatorio",
+        "media-aritmetica-simples-propriedades",
+        "media-ponderada-media-dados-agrupados",
+        "media-dados-classes-media-geometrica",
+        "media-harmonica-desigualdade-medias",
+        "moda-dados-simples-agrupados-classes",
+        "moda-pearson-moda-czuber",
+        "moda-king-propriedades",
+        "mediana-dados-simples-agrupados",
+        "mediana-classes",
+        "quartis",
+        "decis",
+        "percentis",
+        "box-plot",
+        "amplitude-total-interquartilica",
+        "desvios-relacao-media-mediana",
+        "desvio-absoluto-medio",
+        "variancia",
+        "desvio-padrao",
+        "coeficiente-variacao-variancia-relativa",
+        "tamanho-amostra-assimetria-curtose"
+      ]
+    },
+    {
+      "slug": "contagem-probabilidade",
+      "titulo": "Análise combinatória e probabilidade",
+      "secoes": [
+        "principios-fundamentais-contagem-casa-pombos",
+        "fatorial-permutacoes-simples-restricoes",
+        "permutacoes-especiais-arranjos-combinacoes",
+        "combinacoes-simples-completas-equacoes-lineares",
+        "particoes-conjuntos-lemas-kaplansky",
+        "probabilidade-classica",
+        "frequencia-relativa-probabilidade-uniao-eventos",
+        "evento-complementar-axiomas",
+        "probabilidade-condicional",
+        "probabilidade-total-bayes"
+      ]
+    },
+    {
+      "slug": "variaveis-distribuicoes",
+      "titulo": "Variáveis aleatórias e distribuições de probabilidade",
+      "secoes": [
+        "variaveis-aleatorias-discretas-funcao-probabilidade",
+        "medidas-tendencia-central-esperanca-matematica",
+        "moda-mediana-assimetria-distribuicao",
+        "variancia-desvio-padrao-variaveis-discretas",
+        "propriedades-variancia-covariancia-correlacao",
+        "variancia-soma-covariancia",
+        "distribuicao-bernoulli-introducao-distribuicao-binomial",
+        "distribuicao-binomial",
+        "distribuicao-geometrica-definicao-propriedades-falta-memoria",
+        "distribuicao-hipergeometrica",
+        "distribuicao-poisson-eventos-raros-taxa-media",
+        "distribuicao-binomial-negativa",
+        "conceitos-fundamentais-funcao-densidade-probabilidade",
+        "funcao-distribuicao-acumulada-mediana-moda",
+        "esperanca-matematica-variancia-covariancia-correlacao",
+        "teoremas-desigualdade-chebyshev-cantelli",
+        "distribuicao-uniforme-continua",
+        "distribuicao-exponencial",
+        "composicao-exponenciais-familias-relacionadas",
+        "distribuicao-normal-normal-padrao",
+        "transformacao-propriedades-entre-distribuicoes-normais",
+        "soma-variaveis-teorema-central-limite-correcao",
+        "distribuicoes-amostrais-qui-quadrado-t-student"
+      ]
+    },
+    {
+      "slug": "inferencia",
+      "titulo": "Testes de hipóteses",
+      "secoes": [
+        "conceitos-fundamentais-teste-hipoteses",
+        "tipos-erros-funcao-potencia-distribuicoes-uniformes",
+        "testes-hipoteses-media-teste-t-student",
+        "comparacao-medias-teste-t-amostras-pareadas",
+        "testes-hipoteses-proporcoes-distribuicao-binomial",
+        "testes-variancia-teste-f-p-valor"
+      ]
+    },
+    {
+      "slug": "regressao-anova",
+      "titulo": "Correlação, regressão e análise de variância",
+      "secoes": [
+        "correlacao-linear-pearson",
+        "correlacao-parcial-autocorrelacao",
+        "regressao-linear-simples-minimos-quadrados-ordinarios",
+        "maxima-verossimilhanca-anova-coeficiente-determinacao",
+        "regressao-linear-multipla-formulacao-matricial",
+        "analise-variancia-anova-regressao-multipla",
+        "problema-especificacao-modelos-regressao",
+        "conceitos-fundamentais-somas-quadrados-anova",
+        "graus-liberdade-estatistica-f-comparacoes-multiplas",
+        "anova-regressao-linear-coeficientes-determinacao",
+        "intervalos-confianca-regressao"
+      ]
+    }
+  ],
+  "secoes": {
+    "introducao-estatistica-variaveis": {
+      "titulo": "Introdução à Estatística e Variáveis",
+      "base": [
+        {
+          "aula": "estatistica/a00",
+          "paginas": "5-18"
+        }
+      ],
+      "edital": [
+        "geral:1.1",
+        "geral:1.2",
+        "geral:1.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a00/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "series-estatisticas-apresentacao-tabular": {
+      "titulo": "Séries Estatísticas e Apresentação Tabular",
+      "base": [
+        {
+          "aula": "estatistica/a00",
+          "paginas": "19-26"
+        }
+      ],
+      "edital": [
+        "geral:1.4",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a00/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-frequencias-classes": {
+      "titulo": "Distribuição de Frequências por Classes",
+      "base": [
+        {
+          "aula": "estatistica/a00",
+          "paginas": "27-41"
+        }
+      ],
+      "edital": [
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a00/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "representacao-grafica-distribuicoes-frequencias": {
+      "titulo": "Representação Gráfica das Distribuições de Frequências",
+      "base": [
+        {
+          "aula": "estatistica/a00",
+          "paginas": "42-53"
+        }
+      ],
+      "edital": [
+        "geral:1.4",
+        "geral:4.4",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a00/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "outros-graficos-representacoes-estatisticas": {
+      "titulo": "Outros Gráficos e Representações Estatísticas",
+      "base": [
+        {
+          "aula": "estatistica/a00",
+          "paginas": "54-67"
+        }
+      ],
+      "edital": [
+        "geral:1.4",
+        "geral:4.6",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a00/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "probabilidade-geometrica-normas-amostragem": {
+      "titulo": "Probabilidade geométrica, normas de apresentação de dados e amostragem",
+      "base": [
+        {
+          "complemento": "est-complementos-edital.md",
+          "parte": "1. Probabilidade geométrica"
+        },
+        {
+          "complemento": "est-complementos-edital.md",
+          "parte": "2. Normas para apresentação de dados (IBGE)"
+        },
+        {
+          "complemento": "est-complementos-edital.md",
+          "parte": "3. Amostra aleatória: tipos de amostragem"
+        }
+      ],
+      "edital": [
+        "geral:1.3",
+        "geral:1.4",
+        "geral:2.2",
+        "pcpe:1",
+        "pcpe:3.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/c01/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "medidas-posicao-notacao-somatorio": {
+      "titulo": "Medidas de posição e notação de somatório",
+      "base": [
+        {
+          "aula": "estatistica/a01",
+          "paginas": "3-15"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:4.2",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a01/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "media-aritmetica-simples-propriedades": {
+      "titulo": "Média aritmética simples e suas propriedades",
+      "base": [
+        {
+          "aula": "estatistica/a01",
+          "paginas": "16-32"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a01/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "media-ponderada-media-dados-agrupados": {
+      "titulo": "Média ponderada e média para dados agrupados",
+      "base": [
+        {
+          "aula": "estatistica/a01",
+          "paginas": "33-46"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a01/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "media-dados-classes-media-geometrica": {
+      "titulo": "Média para dados em classes e média geométrica",
+      "base": [
+        {
+          "aula": "estatistica/a01",
+          "paginas": "47-58"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a01/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "media-harmonica-desigualdade-medias": {
+      "titulo": "Média harmônica e desigualdade das médias",
+      "base": [
+        {
+          "aula": "estatistica/a01",
+          "paginas": "59-69"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a01/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "moda-dados-simples-agrupados-classes": {
+      "titulo": "Moda para dados simples, agrupados e em classes",
+      "base": [
+        {
+          "aula": "estatistica/a03",
+          "paginas": "3-12"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a03/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "moda-pearson-moda-czuber": {
+      "titulo": "Moda de Pearson e moda de Czuber",
+      "base": [
+        {
+          "aula": "estatistica/a03",
+          "paginas": "13-27"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a03/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "moda-king-propriedades": {
+      "titulo": "Moda de King, classes de amplitudes diferentes e propriedades",
+      "base": [
+        {
+          "aula": "estatistica/a03",
+          "paginas": "28-39"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a03/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "mediana-dados-simples-agrupados": {
+      "titulo": "Mediana: rol e dados agrupados sem classes",
+      "base": [
+        {
+          "aula": "estatistica/a02",
+          "paginas": "3-16"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a02/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "mediana-classes": {
+      "titulo": "Mediana em classes e propriedades",
+      "base": [
+        {
+          "aula": "estatistica/a02",
+          "paginas": "17-32"
+        }
+      ],
+      "edital": [
+        "geral:4.1",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a02/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "quartis": {
+      "titulo": "Quartis e medidas separatrizes",
+      "base": [
+        {
+          "aula": "estatistica/a02",
+          "paginas": "33-43"
+        }
+      ],
+      "edital": [
+        "geral:4.2",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a02/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "decis": {
+      "titulo": "Decis e interpolação linear",
+      "base": [
+        {
+          "aula": "estatistica/a02",
+          "paginas": "44-52"
+        }
+      ],
+      "edital": [
+        "geral:4.2",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a02/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "percentis": {
+      "titulo": "Percentis e a fórmula geral das separatrizes",
+      "base": [
+        {
+          "aula": "estatistica/a02",
+          "paginas": "53-66"
+        }
+      ],
+      "edital": [
+        "geral:4.2",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a02/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "box-plot": {
+      "titulo": "Gráfico de caixa (box plot)",
+      "base": [
+        {
+          "aula": "estatistica/a02",
+          "paginas": "67-78"
+        }
+      ],
+      "edital": [
+        "geral:4.5",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a02/s06",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "amplitude-total-interquartilica": {
+      "titulo": "Amplitude total e amplitude interquartílica",
+      "base": [
+        {
+          "aula": "estatistica/a04",
+          "paginas": "3-16"
+        }
+      ],
+      "edital": [
+        "geral:4.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a04/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "desvios-relacao-media-mediana": {
+      "titulo": "Desvios em relação à média e à mediana",
+      "base": [
+        {
+          "aula": "estatistica/a04",
+          "paginas": "17-26"
+        }
+      ],
+      "edital": [
+        "geral:4.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a04/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "desvio-absoluto-medio": {
+      "titulo": "Desvio absoluto médio",
+      "base": [
+        {
+          "aula": "estatistica/a04",
+          "paginas": "27-38"
+        }
+      ],
+      "edital": [
+        "geral:4.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a04/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "variancia": {
+      "titulo": "Variância",
+      "base": [
+        {
+          "aula": "estatistica/a04",
+          "paginas": "39-49"
+        }
+      ],
+      "edital": [
+        "geral:4.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a04/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "desvio-padrao": {
+      "titulo": "Desvio padrão",
+      "base": [
+        {
+          "aula": "estatistica/a04",
+          "paginas": "50-61"
+        }
+      ],
+      "edital": [
+        "geral:4.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a04/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "coeficiente-variacao-variancia-relativa": {
+      "titulo": "Coeficiente de variação e variância relativa",
+      "base": [
+        {
+          "aula": "estatistica/a04",
+          "paginas": "62-72"
+        }
+      ],
+      "edital": [
+        "geral:4.3",
+        "geral:MAT-3",
+        "pcpe:1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a04/s06",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "tamanho-amostra-assimetria-curtose": {
+      "titulo": "Tamanho da amostra, assimetria e curtose",
+      "base": [
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "1. Ideias básicas"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "2. Tamanho da amostra para estimar uma média"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "3. Tamanho da amostra para estimar uma proporção"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "4. Amostragem estratificada: como repartir a amostra"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "5. Assimetria"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "6. Curtose"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "7. Exemplos para julgar (estilo certo ou errado)"
+        },
+        {
+          "complemento": "est-tamanho-amostral.md",
+          "parte": "8. Resumo para revisão"
+        }
+      ],
+      "edital": [
+        "pcpe:1",
+        "pcpe:3.1",
+        "pcpe:3.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/c02/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "principios-fundamentais-contagem-casa-pombos": {
+      "titulo": "Princípios Fundamentais de Contagem e Casa dos Pombos",
+      "base": [
+        {
+          "aula": "estatistica/a05",
+          "paginas": "4-17"
+        }
+      ],
+      "edital": [
+        "geral:MAT-1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a05/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "fatorial-permutacoes-simples-restricoes": {
+      "titulo": "Fatorial e Permutações Simples com Restrições",
+      "base": [
+        {
+          "aula": "estatistica/a05",
+          "paginas": "18-31"
+        }
+      ],
+      "edital": [
+        "geral:MAT-1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a05/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "permutacoes-especiais-arranjos-combinacoes": {
+      "titulo": "Permutações especiais, desarranjos, arranjos e combinações",
+      "base": [
+        {
+          "aula": "estatistica/a05",
+          "paginas": "32-48"
+        }
+      ],
+      "edital": [
+        "geral:MAT-1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a05/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "combinacoes-simples-completas-equacoes-lineares": {
+      "titulo": "Combinações Simples, Completas e Equações Lineares",
+      "base": [
+        {
+          "aula": "estatistica/a05",
+          "paginas": "49-64"
+        }
+      ],
+      "edital": [
+        "geral:MAT-1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a05/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "particoes-conjuntos-lemas-kaplansky": {
+      "titulo": "Partições de Conjuntos e Lemas de Kaplansky",
+      "base": [
+        {
+          "aula": "estatistica/a05",
+          "paginas": "65-78"
+        }
+      ],
+      "edital": [
+        "geral:MAT-1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a05/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "probabilidade-classica": {
+      "titulo": "Espaço amostral, eventos e probabilidade clássica",
+      "base": [
+        {
+          "aula": "estatistica/a06",
+          "paginas": "4-15"
+        }
+      ],
+      "edital": [
+        "geral:2.1",
+        "geral:MAT-3",
+        "pcpe:2.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a06/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "frequencia-relativa-probabilidade-uniao-eventos": {
+      "titulo": "Frequência relativa e probabilidade da união de eventos",
+      "base": [
+        {
+          "aula": "estatistica/a06",
+          "paginas": "16-28"
+        }
+      ],
+      "edital": [
+        "geral:MAT-3",
+        "pcpe:2.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a06/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "evento-complementar-axiomas": {
+      "titulo": "Evento complementar, leis de De Morgan e axiomas",
+      "base": [
+        {
+          "aula": "estatistica/a06",
+          "paginas": "29-42"
+        }
+      ],
+      "edital": [
+        "geral:2.3",
+        "geral:MAT-3",
+        "pcpe:2.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a06/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "probabilidade-condicional": {
+      "titulo": "Probabilidade condicional, regra da multiplicação e independência",
+      "base": [
+        {
+          "aula": "estatistica/a06",
+          "paginas": "43-58"
+        }
+      ],
+      "edital": [
+        "geral:MAT-3",
+        "pcpe:2.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a06/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "probabilidade-total-bayes": {
+      "titulo": "Independência de três eventos, probabilidade total e teorema de Bayes",
+      "base": [
+        {
+          "aula": "estatistica/a06",
+          "paginas": "59-71"
+        }
+      ],
+      "edital": [
+        "geral:MAT-3",
+        "pcpe:2.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a06/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "variaveis-aleatorias-discretas-funcao-probabilidade": {
+      "titulo": "Variáveis Aleatórias Discretas e Função de Probabilidade",
+      "base": [
+        {
+          "aula": "estatistica/a07",
+          "paginas": "4-16"
+        }
+      ],
+      "edital": [
+        "geral:1.3",
+        "geral:3.1",
+        "geral:3.2",
+        "geral:3.7"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a07/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "medidas-tendencia-central-esperanca-matematica": {
+      "titulo": "Medidas de Tendência Central e Esperança Matemática",
+      "base": [
+        {
+          "aula": "estatistica/a07",
+          "paginas": "17-26"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a07/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "moda-mediana-assimetria-distribuicao": {
+      "titulo": "Moda, Mediana e Assimetria da Distribuição",
+      "base": [
+        {
+          "aula": "estatistica/a07",
+          "paginas": "27-36"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a07/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "variancia-desvio-padrao-variaveis-discretas": {
+      "titulo": "Variância e Desvio Padrão de Variáveis Discretas",
+      "base": [
+        {
+          "aula": "estatistica/a07",
+          "paginas": "43-53"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a07/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "propriedades-variancia-covariancia-correlacao": {
+      "titulo": "Propriedades da Variância, Covariância e Correlação",
+      "base": [
+        {
+          "aula": "estatistica/a07",
+          "paginas": "54-70"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a07/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "variancia-soma-covariancia": {
+      "titulo": "Variância da soma, covariância e dispersão relativa",
+      "base": [
+        {
+          "aula": "estatistica/a07",
+          "paginas": "71-84"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a07/s06",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-bernoulli-introducao-distribuicao-binomial": {
+      "titulo": "Distribuição de Bernoulli e Introdução à Distribuição Binomial",
+      "base": [
+        {
+          "aula": "estatistica/a08",
+          "paginas": "13-22"
+        }
+      ],
+      "edital": [
+        "geral:3.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a08/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-binomial": {
+      "titulo": "Distribuição binomial: esperança, variância e aplicações",
+      "base": [
+        {
+          "aula": "estatistica/a08",
+          "paginas": "23-32"
+        }
+      ],
+      "edital": [
+        "geral:3.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a08/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-geometrica-definicao-propriedades-falta-memoria": {
+      "titulo": "Distribuição Geométrica: Definição, Propriedades e Falta de Memória",
+      "base": [
+        {
+          "aula": "estatistica/a08",
+          "paginas": "33-42"
+        }
+      ],
+      "edital": [
+        "geral:3.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a08/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-hipergeometrica": {
+      "titulo": "Distribuição hipergeométrica",
+      "base": [
+        {
+          "aula": "estatistica/a08",
+          "paginas": "43-52"
+        }
+      ],
+      "edital": [
+        "geral:3.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a08/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-poisson-eventos-raros-taxa-media": {
+      "titulo": "Distribuição de Poisson: Eventos Raros, Taxa Média e Aplicações",
+      "base": [
+        {
+          "aula": "estatistica/a08",
+          "paginas": "53-64"
+        }
+      ],
+      "edital": [
+        "geral:3.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a08/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-binomial-negativa": {
+      "titulo": "Distribuição binomial negativa (Pascal) e síntese comparativa",
+      "base": [
+        {
+          "aula": "estatistica/a08",
+          "paginas": "65-70"
+        }
+      ],
+      "edital": [
+        "geral:3.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a08/s06",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "conceitos-fundamentais-funcao-densidade-probabilidade": {
+      "titulo": "Conceitos Fundamentais e Função Densidade de Probabilidade",
+      "base": [
+        {
+          "aula": "estatistica/a09",
+          "paginas": "4-15"
+        }
+      ],
+      "edital": [
+        "geral:3.2",
+        "geral:3.5"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a09/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "funcao-distribuicao-acumulada-mediana-moda": {
+      "titulo": "Função de Distribuição Acumulada, Mediana e Moda",
+      "base": [
+        {
+          "aula": "estatistica/a09",
+          "paginas": "16-27"
+        }
+      ],
+      "edital": [
+        "geral:3.6"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a09/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "esperanca-matematica-variancia-covariancia-correlacao": {
+      "titulo": "Esperança Matemática, Variância, Covariância e Correlação",
+      "base": [
+        {
+          "aula": "estatistica/a09",
+          "paginas": "28-41"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a09/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "teoremas-desigualdade-chebyshev-cantelli": {
+      "titulo": "Teoremas de Desigualdade: Chebyshev e Cantelli",
+      "base": [
+        {
+          "aula": "estatistica/a09",
+          "paginas": "42-48"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a09/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-uniforme-continua": {
+      "titulo": "Distribuição Uniforme Contínua",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "4-12"
+        }
+      ],
+      "edital": [
+        "geral:2.2",
+        "geral:3.4",
+        "geral:3.6"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-exponencial": {
+      "titulo": "Distribuição Exponencial",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "13-24"
+        }
+      ],
+      "edital": [
+        "geral:3.4"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "composicao-exponenciais-familias-relacionadas": {
+      "titulo": "Composição de Exponenciais e Famílias Relacionadas",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "25-31"
+        }
+      ],
+      "edital": [
+        "geral:3.4"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicao-normal-normal-padrao": {
+      "titulo": "Distribuição Normal e Normal Padrão",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "32-41"
+        }
+      ],
+      "edital": [
+        "geral:3.4"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "transformacao-propriedades-entre-distribuicoes-normais": {
+      "titulo": "Transformação e Propriedades entre Distribuições Normais",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "42-50"
+        }
+      ],
+      "edital": [
+        "geral:3.4"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "soma-variaveis-teorema-central-limite-correcao": {
+      "titulo": "Soma de Variáveis, Teorema Central do Limite e Correção de Continuidade",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "51-62"
+        }
+      ],
+      "edital": [
+        "geral:3.4"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s06",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "distribuicoes-amostrais-qui-quadrado-t-student": {
+      "titulo": "Distribuições Amostrais: Qui-Quadrado, t de Student e F de Snedecor",
+      "base": [
+        {
+          "aula": "estatistica/a10",
+          "paginas": "63-76"
+        }
+      ],
+      "edital": [
+        "geral:3.4",
+        "geral:5.1",
+        "geral:5.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a10/s07",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "conceitos-fundamentais-teste-hipoteses": {
+      "titulo": "Teste de hipóteses: conceitos fundamentais",
+      "base": [
+        {
+          "aula": "estatistica/a11",
+          "paginas": "5-13"
+        }
+      ],
+      "edital": [
+        "geral:5.0"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a11/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "tipos-erros-funcao-potencia-distribuicoes-uniformes": {
+      "titulo": "Tipos de Erros, Função Potência e Distribuições Uniformes",
+      "base": [
+        {
+          "aula": "estatistica/a11",
+          "paginas": "14-27"
+        }
+      ],
+      "edital": [
+        "geral:5.0"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a11/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "testes-hipoteses-media-teste-t-student": {
+      "titulo": "Testes de Hipóteses para a Média e Teste t de Student",
+      "base": [
+        {
+          "aula": "estatistica/a11",
+          "paginas": "28-40"
+        }
+      ],
+      "edital": [
+        "geral:5.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a11/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "comparacao-medias-teste-t-amostras-pareadas": {
+      "titulo": "Comparação de Médias e Teste t para Amostras Pareadas",
+      "base": [
+        {
+          "aula": "estatistica/a11",
+          "paginas": "41-55"
+        }
+      ],
+      "edital": [
+        "geral:5.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a11/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "testes-hipoteses-proporcoes-distribuicao-binomial": {
+      "titulo": "Testes de Hipóteses para Proporções e Distribuição Binomial",
+      "base": [
+        {
+          "aula": "estatistica/a11",
+          "paginas": "56-65"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a11/s05",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "testes-variancia-teste-f-p-valor": {
+      "titulo": "Testes para a Variância, Teste F e P-Valor",
+      "base": [
+        {
+          "aula": "estatistica/a11",
+          "paginas": "66-80"
+        }
+      ],
+      "edital": [
+        "geral:5.0",
+        "geral:5.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a11/s06",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "correlacao-linear-pearson": {
+      "titulo": "Correlação linear e coeficiente de Pearson",
+      "base": [
+        {
+          "aula": "estatistica/a12",
+          "paginas": "3-18"
+        }
+      ],
+      "edital": [
+        "geral:6.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a12/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "correlacao-parcial-autocorrelacao": {
+      "titulo": "Correlação parcial e autocorrelação",
+      "base": [
+        {
+          "aula": "estatistica/a12",
+          "paginas": "19-29"
+        }
+      ],
+      "edital": [
+        "geral:6.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a12/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "regressao-linear-simples-minimos-quadrados-ordinarios": {
+      "titulo": "Regressão Linear Simples e Mínimos Quadrados Ordinários",
+      "base": [
+        {
+          "aula": "estatistica/a12",
+          "paginas": "30-45"
+        }
+      ],
+      "edital": [
+        "geral:6.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a12/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "maxima-verossimilhanca-anova-coeficiente-determinacao": {
+      "titulo": "Máxima Verossimilhança, ANOVA e Coeficiente de Determinação",
+      "base": [
+        {
+          "aula": "estatistica/a12",
+          "paginas": "46-60"
+        }
+      ],
+      "edital": [
+        "geral:6.1"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a12/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "regressao-linear-multipla-formulacao-matricial": {
+      "titulo": "Regressão Linear Múltipla e Formulação Matricial",
+      "base": [
+        {
+          "aula": "estatistica/a13",
+          "paginas": "3-12"
+        }
+      ],
+      "edital": [
+        "geral:6.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a13/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "analise-variancia-anova-regressao-multipla": {
+      "titulo": "Análise de Variância (ANOVA) na Regressão Múltipla",
+      "base": [
+        {
+          "aula": "estatistica/a13",
+          "paginas": "13-24"
+        }
+      ],
+      "edital": [
+        "geral:6.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a13/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "problema-especificacao-modelos-regressao": {
+      "titulo": "O Problema da Especificação em Modelos de Regressão",
+      "base": [
+        {
+          "aula": "estatistica/a13",
+          "paginas": "30-33"
+        }
+      ],
+      "edital": [
+        "geral:6.2"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a13/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "conceitos-fundamentais-somas-quadrados-anova": {
+      "titulo": "Conceitos Fundamentais e Somas de Quadrados da ANOVA",
+      "base": [
+        {
+          "aula": "estatistica/a14",
+          "paginas": "4-13"
+        }
+      ],
+      "edital": [
+        "geral:5.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a14/s01",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "graus-liberdade-estatistica-f-comparacoes-multiplas": {
+      "titulo": "Graus de Liberdade, Estatística F e Comparações Múltiplas",
+      "base": [
+        {
+          "aula": "estatistica/a14",
+          "paginas": "14-27"
+        }
+      ],
+      "edital": [
+        "geral:5.2",
+        "geral:5.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a14/s02",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "anova-regressao-linear-coeficientes-determinacao": {
+      "titulo": "ANOVA da Regressão Linear e Coeficientes de Determinação",
+      "base": [
+        {
+          "aula": "estatistica/a14",
+          "paginas": "28-41"
+        }
+      ],
+      "edital": [
+        "geral:5.3"
+      ],
+      "origem": [
+        {
+          "trecho": "estatistica/a14/s03",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    },
+    "intervalos-confianca-regressao": {
+      "titulo": "Intervalos de confiança e significância individual na regressão",
+      "base": [
+        {
+          "aula": "estatistica/a14",
+          "paginas": "42-52"
+        }
+      ],
+      "edital": [],
+      "origem": [
+        {
+          "trecho": "estatistica/a14/s04",
+          "partes": "todas"
+        }
+      ],
+      "notas": ""
+    }
+  },
+  "externos": {}
+}

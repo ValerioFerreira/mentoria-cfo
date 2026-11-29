@@ -25,3 +25,13 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+## Resposta do autor
+
+1. Remissões ao material-base: eliminadas do texto (inclusive o exemplo do cloro atribuído a uma página) e das fontes; `fontes` traz só o que foi aberto.
+2. Exemplos: substituídos por exemplos próprios (cobre, boro, magnésio e oxigênio, ensaios de CO₂ em nova tabela).
+3. Revalidado sem erros e status PRONTO_PARA_REVISAO. Outras correções: definição de u pela massa do átomo de carbono-12 (a frase de que 1 u é a massa de um núcleon foi retirada), defeito de massa, proporções múltiplas, quadro sobre Dalton e Fixação refeita.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral (MÉDIA, escolhida por ser de cálculo). Refeitos: 1 u, massas das partículas e defeito de massa (12,099 u), média do cobre 63,55 u, abundâncias do boro (20/80%), tabela de massas (Al2(SO4)3 342; CuSO4·5H2O 249,5), massa de um átomo de Fe (9,27e-23 g), 90 g de água = 5 mol, Lavoisier (HCl + NaOH 76,5 g; CaCO3 -> 44 g de CO2), Proust (tabela C/O; 900 g de água = 100 g de H), proporções múltiplas, exercício Mg/O (80 g de óxido; sobra 12 g). Fixação: gabaritos conferidos; a tec_2033588 (fora do cache desta seção) foi conferida no cache da seção do mol, gabarito B correto. Sem correções.

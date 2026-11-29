@@ -1,106 +1,136 @@
 ---
 id: "lingua-espanhola/verbos-impessoais"
 titulo: "Verbos impessoais"
-objetivo: ""
+objetivo: "Reconhecer os verbos e as construções impessoais do espanhol e conjugá-los na terceira pessoa do singular."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a09", "paginas": "79-80"}, {"complemento": "esp-grau-verbos-heterograficos.md", "parte": "3. Verbos impessoais"}]
 edital: ["geral:5.4"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-72, AGENTE-MATC-58"
-fontes: ["Apostila teórica Aula 09 — MentorIA — consultado em 2026-11-01", "Real Academia Española (RAE). Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española (RAE). Ortografía de la lengua española. Madrid: Espasa, 2010.", "Instituto Cervantes. Plan curricular del Instituto Cervantes: Niveles de referencia para el español. Madrid: Biblioteca Nueva, 2006."]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-08"
+fontes: ["RAE e ASALE, Diccionario panhispánico de dudas, verbete deber — https://www.rae.es/dpd/deber — consultado em 2026-11-25", "RAE e ASALE, Diccionario panhispánico de dudas, apéndice 1 Modelos de conjugación verbal — https://www.rae.es/dpd/ayuda/modelos-de-conjugacion-verbal — consultado em 2026-11-24"]
+notas: "Reaproveitado o complemento autoral sobre impessoais, com ordenação e correções; retirado o 'Resumo rápido' (substituído pelo Mapa e Para fixar). A cobertura baixa da fonte vem das perífrases de obrigação, tratadas em 'Verbos compostos, perífrases verbais e voz passiva'."
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a09/s06", "partes": ["Verbos Impessoais na Língua Espanhola"]}, {"trecho": "lingua-espanhola/c01/s01", "partes": ["Verbos impessoais"]}]
 blocos: [{"titulo": "Verbos Impessoais na Língua Espanhola", "trecho": "lingua-espanhola/a09/s06"}, {"titulo": "Verbos impessoais", "trecho": "lingua-espanhola/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Verbo impessoal é o que não tem sujeito, e por isso aparece apenas na terceira pessoa do singular. Em espanhol, o caso mais cobrado é o de *haber* com sentido de existir, onde o brasileiro costuma errar o plural. Também são impessoais os verbos de fenômenos naturais, certas construções com *hacer*, *ser* e *estar* e as frases com *se* que generalizam uma ação.
+
+> [!objetivos]
+> - Identificar os verbos impessoais e conjugá-los no singular.
+> - Usar *hay*, *había* e *hubo* sem concordar com o complemento.
+> - Diferenciar o *se* impessoal da passiva reflexa.
+> - Expressar necessidade impessoal com as perífrases adequadas.
 
 ## Verbos Impessoais na Língua Espanhola
 
-Os **verbos impessoais** caracterizam-se por não possuírem um sujeito gramatical ativo, sendo conjugados obrigatoriamente na terceira pessoa do singular.
+A impessoalidade aparece quando a frase não atribui a ação a ninguém. A ausência de sujeito é diferente do sujeito oculto: em *Salimos temprano*, o sujeito *nosotros* está escondido, mas existe. Em *Llueve*, não há quem chova.
 
-Na língua espanhola, destacam-se três grupos principais de construções impessoais:
-1. **Verbos que expressam fenômenos meteorológicos**: verbos como *llover* (chover), *nevar* (nevar), *tronar* (trovejar) e *amanecer* (amanhecer) são estritamente impessoais (*ayer llovió intensamente en la capital*).
-2. **O Verbo *Haber* com sentido existencial**: quando empregado para indicar existência ou presença de seres e objetos, o verbo *haber* é impessoal e permanece invariavelmente na **terceira pessoa do singular**, mesmo quando o termo subsequente estiver no plural:
-   - *Hay una víctima en el local.* (Singular).
-   - *Hay varias víctimas en el local.* (E nunca *habían* ou *hubieron*).
-   - *Había muchos manifestantes.* (E nunca *habían muchos manifestantes*).
-   - *Hubo disturbios nocturnos.* (E nunca *hubieron disturbios*).
-3. **Construções Impessoais com o Pronome *Se***: utiliza-se a partícula *se* acompanhada de verbo na 3ª pessoa do singular para generalizar a ação sem nomear o agente (*se vive con tranquilidad aquí*; *se busca a los responsables*).
+Há três grandes grupos:
 
-> [!atencao]
-> A concordância do verbo impessoal *haber* é uma das armadilhas mais repetidas em certames públicos. As formas *habían problemas* ou *hubieron accidentes* são erros gramaticais crassos em castelhano culto. O correto é *había problemas* e *hubo accidentes*, mantendo o verbo rigorosamente no singular.
+1. **fenômenos naturais**: *llover*, *nevar*, *granizar*, *tronar*, *amanecer*;
+2. ***haber* com sentido de existir**: *hay*, *había*, *hubo*;
+3. **construções com *se*** que não nomeiam o agente: *Se vive bien aquí*.
 
----
+Perguntar quem pratica a ação é o teste mais rápido. Se não há resposta possível dentro da própria frase, a construção é impessoal. Em *Se dice que habrá cambios*, ninguém é apontado como autor do comentário. Em *Dicen que habrá cambios*, o plural também generaliza, mas, pela gramática, há um sujeito indeterminado, e não uma construção impessoal em sentido estrito.
+
+Com *haber* existencial, o substantivo depois do verbo é complemento, e não sujeito. Por isso não há concordância: *había varias ambulancias*.
 
 ## Verbos impessoais
 
-**Verbo impessoal** é o que **não tem sujeito** e, por isso, só se conjuga na **3ª pessoa do singular**.
-
-> [!atencao]
-> Verbos meteorológicos como llover, nevar e amanecer são rigorosamente unipessoais de 3ª pessoa do singular. Usá-los no plural constitui erro grave em redações e provas.
-
 ### Fenômenos da natureza
 
-*llover* (chover), *nevar*, *granizar*, *lloviznar*, *helar*, *tronar*, *relampaguear*, *amanecer* (amanhecer), *anochecer*, *atardecer*.
+Pertencem a este grupo *llover* (chover), *nevar*, *granizar*, *lloviznar* (garoar), *helar* (gear), *tronar*, *relampaguear*, *amanecer*, *anochecer* e *atardecer*.
 
-- *Llueve mucho en Recife en junio.* (Chove muito em Recife em junho.)
-- *Anocheció temprano.* (Anoiteceu cedo.)
+- *En Recife llueve mucho entre abril y julio.*
+- *Hoy anocheció antes de las seis.*
 
-> [!atencao]
-> em **sentido figurado** podem ganhar sujeito e plural: *Llovieron críticas.* (Choveram críticas.) Aí o verbo é individual.
+Em **sentido figurado**, esses verbos podem ter sujeito e concordar: *Llovieron felicitaciones*; *Los voluntarios amanecieron cansados*. Nesses casos, o verbo deixa de ser impessoal.
 
-> [!pegadinha]
-> O verbo haber nunca vai para o plural quando indica existência no pretérito imperfeito ou indefinido: diga sempre *había problemas* e *hubo accidentes*, jamais *habían* ou *hubieron*.
+### Haber impessoal
 
-### *Haber* impessoal (o mais cobrado)
-
-Quando *haber* significa **"existir"** (em português, "haver"), é **impessoal**: só aparece em 3ª pessoa do **singular**, mesmo que o complemento esteja no plural.
+Quando *haber* significa **existir**, aparece só na terceira pessoa do singular.
 
 | Tempo | Forma |
-|---|---|
-| Presente | **hay** |
-| Imperfeito | **había** |
-| Indefinido | **hubo** |
-| Futuro | **habrá** |
-| Condicional | **habría** |
-| Presente do subjuntivo | **haya** |
-| Pretérito perfeito composto | **ha habido** |
+| --- | --- |
+| presente | hay |
+| imperfeito | había |
+| pretérito perfeito simples | hubo |
+| futuro | habrá |
+| condicional | habría |
+| presente do subjuntivo | haya |
+| perfeito composto | ha habido |
 
--  ***Hay** tres bomberos en la sala.* (e não *hayn*: *hay* não tem plural)
--  ***Había** muchas personas en la plaza.*  *Habían muchas personas...* (é o erro mais comum!)
--  ***Hubo** dos accidentes ayer.*  *Hubieron dos accidentes.*
+Compare o certo e o errado:
 
-**Locuções com *haber*:**
+| Certo | Errado |
+| --- | --- |
+| Hay cinco camillas. | Hayn cinco camillas. |
+| Había muchos curiosos. | Habían muchos curiosos. |
+| Hubo dos choques. | Hubieron dos choques. |
+| Va a haber cambios. | Van a haber cambios. |
 
-- ***Hay que* + infinitivo:** obrigação **impessoal** ("é preciso"): *Hay que estudiar.*
-- ***Haber de* + infinitivo:** obrigação **individual**: *He de estudiar* (eu devo estudar).
-- **Hay** (verbo) não se confunde com **ahí** (advérbio de lugar, "aí").
+> [!pegadinha] O auxiliar também fica no singular
+> Se um auxiliar acompanha o *haber* existencial, ele permanece no singular: *Puede haber heridos*, *Va a haber lluvias*. A questão costuma oferecer *\*pueden haber heridos*.
 
-### *Hacer*, *ser* e *estar* impessoais
+Não confunda ***hay*** (verbo, "há") com ***ahí*** (advérbio, "aí").
 
-- **Hacer** com **clima**: *Hace frío / calor / viento / sol.* E com **tempo decorrido**: *Hace dos años que vivo aquí*; *Llegué hace tres días.*
-- ***Ser*** com **horas, datas e partes do dia**: *Es tarde. **Son** las cuatro. Es de noche. Hoy **es** martes.* (Note: *son las cuatro*, plural, por concordar com as horas; *es la una*, singular.)
-- ***Estar*** com estado do tempo: *Está nublado. Está oscuro.*
+### Hacer, ser e estar
 
-### O *se* impessoal × a passiva reflexa
+- ***Hacer*** com clima e com tempo decorrido: *Hace calor*, *Hace viento*; *Hace tres años que sirvo aquí*; *Llegó hace dos semanas*.
+- ***Ser*** com partes do dia: *Es tarde*, *Es de noche*. Nas horas, o verbo concorda com o número: *Es la una*, mas *Son las cuatro*.
+- ***Estar*** com o estado do tempo: *Está nublado*, *Está oscuro*.
 
-| | **Passiva reflexa** | **Impessoal** |
-|---|---|---|
-| Estrutura | *se* + verbo + **sujeito paciente** | *se* + verbo **sempre no singular**, sem sujeito |
-| Concordância | O verbo **concorda com o sujeito** | **Não** concorda |
-| Exemplos | *Se venden casas.* (casas é o sujeito) · *Se habla español.* | *Se vive bien aquí.* · *Se trabaja mucho.* · *Se busca a los desaparecidos.* (com **a** + pessoa) |
+Com tempo decorrido, *hace* não vai para o plural: *Hace muchos meses*, e não *\*Hacen muchos meses*.
 
-> [!pegadinha]
-> *Se alquila pisos.*  **Se alquilan** pisos. (passiva reflexa: o verbo concorda com *pisos*). Já com **complemento de pessoa introduzido por *a***, o verbo fica no **singular**: *Se vio a los heridos.*
+> [!exemplo] No plantão
+> *Hacía frío, había niebla y eran las cinco cuando empezó a lloviznar.* Há quatro construções: *hacía* e *había* são impessoais, *eran* concorda com *las cinco* e *empezó a lloviznar* é impessoal porque o verbo principal é meteorológico.
 
-### Resumo rápido: impessoais
+### Se impessoal e passiva reflexa
 
-- **Impessoal = 3ª pessoa do singular**, sem sujeito.
-- **Natureza:** llover, nevar, amanecer, anochecer.
-- ***Haber* (existir):** hay, había, **hubo**, habrá, habría, haya, ha habido. ***Habían* e *hubieron* = erro.**
-- ***Hace* + clima / tempo decorrido**; ***es/son* + hora**; ***hay que* + infinitivo** = obrigação impessoal.
-- ***Se* impessoal:** verbo no singular. **Passiva reflexa:** verbo concorda com o sujeito.
+| Aspecto | Passiva reflexa | Impessoal |
+| --- | --- | --- |
+| Estrutura | se + verbo + sujeito paciente | se + verbo no singular |
+| Concordância | o verbo concorda com o sujeito | não concorda |
+| Exemplo | Se venden uniformes. | Se trabaja mucho. |
+| Com pessoa | só pessoa indeterminada, sem a: Se buscan voluntarios. | pessoa determinada, com a: Se busca a los desaparecidos. |
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+Para reconhecer, pergunte se o substantivo pode ser o sujeito: em *Se alquilan locales*, *locales* concorda com o verbo; em *Se atiende a los vecinos*, o *a* mostra que *los vecinos* é complemento, e o verbo fica no singular.
+
+> [!pegadinha] Se alquila pisos
+> A forma *\*Se alquila pisos* falha na concordância: *se alquilan pisos*. Já *\*Se buscan a los testigos* falha pelo plural: o certo é *se busca a los testigos*.
+
+### Necessidade impessoal
+
+O espanhol separa as *perífrasis verbales* de obrigação em *personales*, com sujeito (*tienes que respetar la fila*, *necesito limpiar el equipo*), e *impersonales*, sem sujeito, próprias de conselhos e normas gerais (*hay que respetar la fila*). Para falar de obrigação ou necessidade sem apontar quem, usam-se:
+
+- ***hay que* + infinitivo**: *Hay que revisar las válvulas*;
+- ***se debe* + infinitivo**: *Se debe avisar antes de entrar*;
+- ***es necesario, conveniente, aconsejable, recomendable* + infinitivo**: *Es recomendable mantener la distancia*; *Es aconsejable ver a un médico*.
+
+A construção *haber de* (*He de salir*) tem sujeito e, por isso, não pertence a este grupo.
+
+> [!bizu] Sujeito zero
+> Se você não consegue responder "quem?", o verbo provavelmente está impessoal: procure o singular.
+
+## Mapa da seção
+
+| Grupo | Exemplo | Regra |
+| --- | --- | --- |
+| Natureza | llueve, nevó | singular; figurado pode concordar |
+| Haber existir | hay, había, hubo | singular, também no auxiliar |
+| Hacer | hace calor, hace un año | sem plural |
+| Ser e estar | son las dos, está nublado | horas concordam |
+| Se | se vive bien | singular sem sujeito |
+| Necessidade | hay que, es necesario | sem sujeito determinado |
+
+### Para fixar
+
+- Verbo impessoal não tem sujeito e vai à terceira pessoa do singular.
+- *Haber* com sentido de existir não concorda: *había dudas*, *hubo heridos*.
+- Auxiliares de *haber* impessoal também ficam no singular.
+- Em sentido figurado, verbos meteorológicos podem concordar.
+- *Hace* para clima e tempo decorrido não varia.
+- Nas horas, *ser* concorda: *es la una*, *son las dos*.
+- *Se* impessoal pede singular; na passiva reflexa, o verbo concorda.
+- *Hay que* expressa obrigação sem sujeito.

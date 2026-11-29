@@ -8,13 +8,13 @@ edital: ["geral:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-81"
-fontes: ["material-base: informatica/a09"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Writer (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a09/s04", "partes": "todas"}]
 blocos: [{"titulo": "A Página de Rosto e a estruturação pré-textual", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Estilo: hierarquia e automação documental", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Tabela: matrizes, formatação e fórmulas matemáticas com F2", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Formulário: controles interativos e modos de trabalho", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Ferramentas: utilitários linguísticos, auditoria e contadores", "trecho": "informatica/a09/s04"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s04"}]
 ---
-A estruturação avançada de documentos no LibreOffice Writer apoia-se em quatro menus essenciais: Estilo, Tabela, Formulário e Ferramentas. Nas corporações militares, como a PMPE e o CBMPE, os estilos padronizam portarias e manuais. As tabelas organizam inventários de materiais e efetivo. Os formulários padronizam a coleta de dados em vistorias. Por fim, os recursos linguísticos asseguram o rigor formal dos laudos periciais.
+A estruturação avançada de documentos no LibreOffice Writer apoia-se em quatro menus essenciais: Estilo, Tabela, Formulário e Ferramentas. Nos órgãos públicos, os estilos padronizam portarias e manuais. As tabelas organizam inventários de materiais e efetivo. Os formulários padronizam a coleta de dados em vistorias. Por fim, os recursos linguísticos asseguram o rigor formal dos laudos periciais.
 
 Nas provas, esses quatro menus destacam-se pela precisão conceitual. A banca cobra a hierarquia de estilos, a sintaxe de fórmulas em tabelas com sinais angulares, os controles interativos de formulários e a localização de ferramentas ortográficas. Nesta seção, estudaremos a Página de Rosto, o Menu Estilo, o Menu Tabela, o Menu Formulário e os utilitários do Menu Ferramentas.
 
@@ -136,11 +136,11 @@ As funções de cálculo aceitas na Barra de Fórmulas do Writer incluem:
 > A regra dos sinais de menor e maior em fórmulas de tabela: Em questões de múltipla escolha sobre cálculo em tabelas no Writer, a resposta correta sempre conterá os sinais `<` e `>` ao redor de cada célula. Fórmulas sem esses sinais angulares são invalidadas pelo interpretador interno da tabela do Writer.
 
 > [!exemplo]
-> Para calcular o total de viaturas operacionais em uma tabela de prontidão militar contendo 12 viaturas leves na célula A2 e 8 viaturas pesadas na célula B2, o militar pressiona a tecla **F2** na célula C2 e digita com rigor: `=<A2>+<B2>`, obtendo instantaneamente o resultado 20.
+> Para calcular o total de viaturas operacionais em uma tabela de prontidão contendo 12 viaturas leves na célula A2 e 8 viaturas pesadas na célula B2, o funcionário pressiona a tecla **F2** na célula C2 e digita com rigor: `=<A2>+<B2>`, obtendo instantaneamente o resultado 20.
 
 ## O Menu Formulário: controles interativos e modos de trabalho
 
-O Menu Formulário viabiliza a criação de documentos interativos estruturados. Em uma corporação de bombeiros, o uso de formulários é ideal para fichas de ocorrência, autos de vistoria técnica e relatórios de inspeção veicular, onde determinadas áreas do texto devem permanecer fixas e protegidas, enquanto campos específicos são abertos para o usuário alimentar dados de modo padronizado.
+O Menu Formulário viabiliza a criação de documentos interativos estruturados. Em uma instituição pública, o uso de formulários é ideal para fichas de ocorrência, autos de vistoria técnica e relatórios de inspeção veicular, onde determinadas áreas do texto devem permanecer fixas e protegidas, enquanto campos específicos são abertos para o usuário alimentar dados de modo padronizado.
 
 ```mermaid Controles interativos do Menu Formulário
 flowchart TD
@@ -179,7 +179,7 @@ Principais controles interativos disponíveis no Menu Formulário:
 
 ## O Menu Ferramentas: utilitários linguísticos, auditoria e contadores
 
-O Menu Ferramentas abriga utilitários de suporte e configurações avançadas do processador de textos. Suas ferramentas linguísticas são indispensáveis para garantir que os documentos da corporação atendam aos padrões cultos da língua portuguesa e que textos técnicos multilíngues sejam revisados com precisão.
+O Menu Ferramentas abriga utilitários de suporte e configurações avançadas do processador de textos. Suas ferramentas linguísticas são indispensáveis para garantir que os documentos da instituição atendam aos padrões cultos da língua portuguesa e que textos técnicos multilíngues sejam revisados com precisão.
 
 ```mermaid Recursos linguísticos e analíticos do Menu Ferramentas
 flowchart LR
@@ -196,7 +196,7 @@ Recursos do Menu Ferramentas:
    - Sublinhado ondulado azul: indica inconsistência gramatical, sintática ou de pontuação (desde que haja um corretor gramatical ativo no sistema).
 2. *Verificação Ortográfica Automática (Shift + F7):* Ativa ou suspende a exibição imediata dos sublinhados coloridos ondulados durante a digitação.
 3. *Dicionário de Sinônimos (Ctrl + F7):* Apresenta termos correlatos para a palavra na posição ativa, auxiliando na eliminação de repetições vocabulares.
-4. *Configurações de Idioma:* O Writer suporta documentos multilíngues de forma refinada pelo caminho `Ferramentas → Idioma → Para a seleção`. Se uma ata contiver expressões em latim ou inglês, o militar seleciona o trecho e define o idioma correspondente. Com isso, o verificador ortográfico aplica as regras da respectiva língua e elimina os falsos avisos vermelhos sem desativar a proteção vernacular do resto do texto.
+4. *Configurações de Idioma:* O Writer suporta documentos multilíngues de forma refinada pelo caminho `Ferramentas → Idioma → Para a seleção`. Se uma ata contiver expressões em latim ou inglês, o funcionário seleciona o trecho e define o idioma correspondente. Com isso, o verificador ortográfico aplica as regras da respectiva língua e elimina os falsos avisos vermelhos sem desativar a proteção vernacular do resto do texto.
 5. *Contagem de Palavras:* Acionado em `Ferramentas → Contagem de Palavras`, abre uma caixa de diálogo informativa que discrimina a quantidade de palavras e de caracteres (com e sem espaços) tanto para o texto selecionado quanto para a integridade do arquivo. Estatísticas adicionais completas (número de parágrafos, linhas e tabelas) podem ser inspecionadas em `Arquivo → Propriedades → Estatísticas`.
 
 | Ferramenta Linguística | Tecla de atalho | Localização no menu | Ação executada |
@@ -218,7 +218,7 @@ Recursos do Menu Ferramentas:
 Acompanhe a aplicação dos tópicos desta seção em uma questão representativa das provas.
 
 > [!resolvido]
-> **Questão contextualizada:** Um oficial responsável pelo setor de logística e patrimônio do Corpo de Bombeiros Militar edita uma tabela de controle de equipamentos operacionais e elabora um formulário de vistoria predial no LibreOffice Writer 7. A respeito dos recursos disponíveis nos menus Estilo, Tabela, Formulário e Ferramentas, analise as afirmativas a seguir:
+> **Questão contextualizada:** Um servidor responsável pelo setor de logística e patrimônio da Defesa Civil edita uma tabela de controle de equipamentos operacionais e elabora um formulário de vistoria predial no LibreOffice Writer 7. A respeito dos recursos disponíveis nos menus Estilo, Tabela, Formulário e Ferramentas, analise as afirmativas a seguir:
 >
 > I. Para realizar a soma simples entre as células A1 e B1 em uma tabela do LibreOffice Writer utilizando a Barra de Fórmulas acionada pela tecla `F2`, a expressão sintaticamente correta a ser digitada é `=<A1> + <B1>`.
 > II. No Menu Estilo, o comando Novo Estilo a partir da Seleção, que permite capturar as formatações do texto selecionado para gerar um novo modelo tipográfico, pode ser executado pelo atalho `Shift + F11`.

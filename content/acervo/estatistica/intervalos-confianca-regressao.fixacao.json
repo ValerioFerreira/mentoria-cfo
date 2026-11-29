@@ -1,0 +1,71 @@
+{
+  "secao": "estatistica/intervalos-confianca-regressao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m13/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_342_347a78",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": "MentorIA",
+      "cargo": "Oficial Bombeiro Militar",
+      "assunto": "Intervalo de Confiança do Coeficiente",
+      "enunciado": "Em uma regressão simples, o coeficiente angular estimado é 3, com erro padrão 0,5. Utilizando o valor crítico t = 2,0 para o nível de confiança adotado, assinale a opção que indica o intervalo de confiança para o coeficiente angular.",
+      "gabarito": "D",
+      "comentario": "A questão cobra a determinação do intervalo de confiança para o coeficiente angular de uma reta de regressão linear. A estimativa pontual fornecida é b = 3,0 com erro padrão sb = 0,5. O quantil crítico da distribuição t de Student para o nível adotado é t = 2,0. A margem de erro calcula-se por: Margem = t · sb = 2,0 · 0,5 = 1,0. O intervalo de confiança bilateral é: IC = b ± Margem = 3,0 ± 1,0, resultando nos limites de 2,0 a 4,0.",
+      "alternativas": {
+        "A": "Incorreta. Essa faixa resultaria da aplicação de um quantil crítico t = 3,0, incompatível com o valor fornecido no enunciado.",
+        "B": "Incorreta. Esse intervalo estreito decorre da multiplicação incorreta do erro padrão por um fator fracionário.",
+        "C": "Incorreta. O cálculo considerou erroneamente uma margem de erro de apenas 0,5 (adicionando e subtraindo apenas o sb).",
+        "D": "Correta. O intervalo de confiança é calculado por 3,0 ± (2,0 · 0,5) = 3,0 ± 1,0, abrangendo a faixa de 2,0 a 4,0.",
+        "E": "Incorreta. Os limites de 1,0 a 5,0 implicariam uma margem de erro excessiva de 2,0 unidades."
+      },
+      "trecho": "estatistica/a14/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_343_cf438c",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": "MentorIA",
+      "cargo": "Oficial Bombeiro Militar",
+      "assunto": "Graus de Liberdade no Teste t da Regressão",
+      "enunciado": "Em uma regressão linear simples ajustada a 15 observações, assinale a opção que indica o número de graus de liberdade da distribuição t utilizada nos testes dos coeficientes.",
+      "gabarito": "C",
+      "comentario": "A questão cobra os graus de liberdade da distribuição t de Student utilizada para testes de hipóteses e intervalos de confiança dos coeficientes na regressão linear simples. Em um modelo linear com n observações e k variáveis regressoras, os graus de liberdade do erro residual são GLErro = n − k − 1. Na regressão simples, há k = 1 variável explicativa e dois parâmetros estimados (intercepto e inclinação). Assim: GLErro = n − 2. Com n = 15 observações: GLErro = 15 − 2 = 13.",
+      "alternativas": {
+        "A": "Incorreta. O valor 15 representa o número total de observações amostrais n, sem descontar os parâmetros estimados.",
+        "B": "Incorreta. O valor 12 ocorreria caso o modelo linear estimasse três parâmetros (regressão múltipla com k = 2).",
+        "C": "Correta. Na regressão linear simples, os graus de liberdade do resíduo equivalem rigorosamente a n − 2 = 15 − 2 = 13.",
+        "D": "Incorreta. Não se somam graus de liberdade ao tamanho total da amostra na inferência sobre regressão.",
+        "E": "Incorreta. O valor 14 decorre do equívoco de descontar apenas um grau de liberdade (n − 1), comum na estatística univariada."
+      },
+      "trecho": "estatistica/a14/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_346_7e4fa5",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": "MentorIA",
+      "cargo": "Oficial Bombeiro Militar",
+      "assunto": "Decisão Inferencial por Intervalo de Confiança",
+      "enunciado": "Um intervalo de confiança de 95% para o coeficiente angular de uma regressão simples é de -0,4 a 1,2. Assinale a opção correta quanto ao teste de H0: β = 0 contra H1: β ≠ 0 ao nível de 5%.",
+      "gabarito": "C",
+      "comentario": "A questão examina a relação de equivalência entre intervalos de confiança e testes de hipóteses bilaterais. O intervalo de 95% de confiança obtido para a inclinação da reta foi [−0,4 ; 1,2]. Como o valor zero está contido dentro desse intervalo, o zero constitui um valor plausível para o parâmetro populacional β ao nível de significância de 5%. Portanto, a hipótese nula H0: β = 0 não pode ser rejeitada, concluindo-se pela ausência de relação linear significativa.",
+      "alternativas": {
+        "A": "Incorreta. A presença de limites com sinais opostos não torna o teste inconclusivo, mas indica a inclusão do zero.",
+        "B": "Incorreta. O fato de o limite superior superar 1 não autoriza a rejeição de H0 se o zero estiver dentro do intervalo.",
+        "C": "Correta. Não se rejeita a hipótese nula H0: β = 0 ao nível de significância de 5%, pois o intervalo abrange o valor zero.",
+        "D": "Incorreta. A transição de sinais positivos e negativos confirma que o efeito pode ser nulo, impedindo a rejeição de H0.",
+        "E": "Incorreta. A decisão de não rejeição fundamenta-se estritamente na inclusão do valor nulo zero, e não na simetria dos limites."
+      },
+      "trecho": "estatistica/a14/s04"
+    }
+  ]
+}

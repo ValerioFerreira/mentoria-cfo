@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 9 frases reescritas (direcionamento), 14 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: seção reescrita com exemplos próprios; acrescentados shall, futuro depois de if e when, pergunta negativa, recusa com won't e esquema de escolha.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: will (forma, funções, probably, won't como recusa, there will be, pergunta negativa), shall, presente depois de if/when, be going to (plano e evidência, gonna), presente contínuo e simples com valor de futuro, diálogo próprio da tirinha e exercícios conferidos; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.

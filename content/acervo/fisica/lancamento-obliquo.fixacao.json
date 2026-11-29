@@ -1,0 +1,63 @@
+{
+  "secao": "fisica/lancamento-obliquo",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-34",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1387526",
+      "gabarito": "B",
+      "comentario": "A bola sobe e desce em um lançamento vertical. O enunciado pede o tempo até ela voltar à altura de 1 m acima do ponto de lançamento. Com a equação da posição, y = v₀·t − g·t²/2, e y = 1, tem-se 1 = 15·t − 4,9·t². Rearranjando, 4,9·t² − 15·t + 1 = 0. As raízes são t ≈ 0,07 s (na subida) e t ≈ 2,99 s (na descida). O tempo pedido, depois de atingir a altura máxima e voltar, é a raiz maior, 2,99 s.",
+      "alternativas": {
+        "A": "Incorreta. 4,23 s não é raiz da equação da posição; resultaria de um tempo maior que o de retorno ao nível do solo.",
+        "B": "Correta. A raiz maior de 4,9·t² − 15·t + 1 = 0 é cerca de 2,99 s.",
+        "C": "Incorreta. 2,51 s não satisfaz a equação 1 = 15·t − 4,9·t².",
+        "D": "Incorreta. 3,18 s não satisfaz a equação. O tempo para voltar ao nível do lançamento é 2·15/9,8 ≈ 3,06 s, maior que 2,99 s, pois a bola passa pela altura de 1 m um pouco antes.",
+        "E": "Incorreta. 2,89 s não satisfaz a equação da posição para y = 1 m."
+      },
+      "trecho": "fisica/a03/s03"
+    },
+    {
+      "id": "tec_1387530",
+      "gabarito": "C",
+      "comentario": "Em um lançamento oblíquo sem resistência do ar, a energia mecânica se conserva. A velocidade final depende da velocidade inicial e da diferença de altura entre os pontos: se o ponto inicial está mais alto que o final, o projétil ganha energia cinética na queda adicional, e a velocidade final é maior. Se os pontos estão na mesma altura, a velocidade final tem o mesmo módulo que a inicial. Se o inicial é mais baixo, a final é menor. Por isso a diferença de altura influencia o módulo.",
+      "alternativas": {
+        "A": "Incorreta. Com pontos na mesma altura, o módulo final é igual ao inicial, e não o maior possível.",
+        "B": "Incorreta. Se o ponto inicial é mais baixo, o projétil perde energia cinética na subida, e a velocidade final é menor.",
+        "C": "Correta. Quando o ponto inicial é mais alto que o final, a queda adicional acrescenta energia cinética, e o módulo da velocidade final é maior.",
+        "D": "Incorreta. Não é só o ângulo; a altura final em relação à inicial também define o módulo.",
+        "E": "Incorreta. A diferença de altura influencia, sim, o módulo da velocidade final."
+      },
+      "trecho": "fisica/a03/s03"
+    },
+    {
+      "id": "mentoria_mcn_fisica_029_bf3267",
+      "gabarito": "A",
+      "comentario": "A altura máxima depende apenas da componente vertical da velocidade inicial. Com v₀ = 50 m/s e sen 37° = 0,6, v₀y = 50 · 0,6 = 30 m/s. A altura máxima é H = v₀y²/(2g) = 900/20 = 45 m. A componente horizontal, 40 m/s, não influencia a altura. Os 60 m, 30 m, 90 m e 125 m surgem de enganos comuns, como usar o seno errado ou esquecer o fator 2 do denominador.",
+      "alternativas": {
+        "A": "Correta: H = 30²/(2 · 10) = 45 m.",
+        "B": "Errada: 60 m resultaria de usar v₀y = 30 e dividir por g, e não por 2g, ou de outro erro semelhante.",
+        "C": "Errada: 30 m não decorre da fórmula H = v₀y²/(2g) com v₀y = 30 m/s.",
+        "D": "Errada: 90 m seria o resultado de dividir 900 por 10, esquecendo o fator 2.",
+        "E": "Errada: 125 m seria a altura máxima com v₀y = 50 m/s, ou seja, um lançamento vertical, e não a 37°."
+      },
+      "trecho": "fisica/a03/s03"
+    },
+    {
+      "id": "mentoria_mcn_fisica_031_6d4b99",
+      "gabarito": "E",
+      "comentario": "Ângulos complementares (30° e 60°) dão o mesmo alcance para a mesma velocidade inicial, pois A = v₀²·sen 2θ/g e sen 60° = sen 120°. Os demais parâmetros diferem: o ângulo maior tem componente vertical maior, sobe mais e fica mais tempo no ar. O tempo de voo é T = 2·v₀·sen θ/g, maior a 60°. A altura máxima também é maior a 60°. Por isso, os alcances são iguais, mas o tempo de voo é maior a 60°.",
+      "alternativas": {
+        "A": "Errada: os alcances de 30° e 60° são iguais, e não maiores a 30°.",
+        "B": "Errada: o alcance a 60° é igual ao de 30°, e não maior.",
+        "C": "Errada: os alcances são iguais, mas os tempos de voo diferem; o tempo é maior a 60°.",
+        "D": "Errada: a altura máxima é maior no lançamento a 60°, pois sen² 60° é maior que sen² 30°.",
+        "E": "Correta: os alcances são iguais e o tempo de voo é maior no lançamento a 60°."
+      },
+      "trecho": "fisica/a03/s03"
+    }
+  ]
+}

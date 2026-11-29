@@ -8,13 +8,13 @@ edital: ["geral:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-81"
-fontes: ["material-base: informatica/a09"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Writer (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a09/s03", "partes": "todas"}]
 blocos: [{"titulo": "O Menu Exibir: layouts, marcas ocultas e controles visuais", "trecho": "informatica/a09/s03"}, {"titulo": "O Menu Inserir: quebras manuais, caracteres especiais e marcas", "trecho": "informatica/a09/s03"}, {"titulo": "A criação e aplicação de Seções no Writer", "trecho": "informatica/a09/s03"}, {"titulo": "O Menu Formatar: texto, parágrafos e capitulares", "trecho": "informatica/a09/s03"}, {"titulo": "Marcadores, numerações e a ferramenta Clonar Formatação", "trecho": "informatica/a09/s03"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s03"}]
 ---
-A elaboração avançada de documentos administrativos, boletins internos e laudos periciais no LibreOffice Writer exige o domínio articulado de três menus centrais: o Menu Exibir, o Menu Inserir e o Menu Formatar. Esses módulos concentram os recursos visuais de interface, os elementos estruturais de composição textual e as regras tipográficas que garantem a padronização estética dos documentos oficiais das corporações militares, como a Polícia Militar e o Corpo de Bombeiros Militar de Pernambuco.
+A elaboração avançada de documentos administrativos, boletins internos e laudos periciais no LibreOffice Writer exige o domínio articulado de três menus centrais: o Menu Exibir, o Menu Inserir e o Menu Formatar. Esses módulos concentram os recursos visuais de interface, os elementos estruturais de composição textual e as regras tipográficas que garantem a padronização estética dos documentos oficiais das instituições públicas, como a polícia e a Defesa Civil.
 
 Nas provas de informática, as cobranças sobre esses três menus destacam-se pela precisão técnica exigida. Os examinadores cobram recorrentemente a distinção entre os modos de exibição Normal e Web, a visualização de caracteres não imprimíveis, a aplicação das diferentes modalidades de quebras manuais, o conceito operacional de seções protegidas e as opções de formatação de parágrafos, marcadores e colunas. Nesta seção, estudaremos as opções visuais do Menu Exibir, os objetos e divisores do Menu Inserir e os mecanismos de estilização direta do Menu Formatar.
 
@@ -56,7 +56,7 @@ Entre as ferramentas de inspeção visual do Menu Exibir, destaca-se o comando *
 | **Barra Lateral** | Ctrl + F5 | Abre ou recolhe a barra lateral direita de ferramentas |
 | **Zoom** | Sem atalho | Abre caixa para definir percentual e largura da página |
 
-O recurso da Galeria (disponível em `Exibir → Galeria`) constitui o repositório integrado de mídias e ilustrações da suíte. A Galeria agrupa imagens vetoriais, diagramas, setas, símbolos de trânsito, elementos de rede e arquivos de áudio organizados por temas institucionais. O militar pode arrastar qualquer objeto gráfico da Galeria diretamente para a área de edição para ilustrar laudos periciais e relatórios de ocorrência.
+O recurso da Galeria (disponível em `Exibir → Galeria`) constitui o repositório integrado de mídias e ilustrações da suíte. A Galeria agrupa imagens vetoriais, diagramas, setas, símbolos de trânsito, elementos de rede e arquivos de áudio organizados por temas institucionais. O funcionário pode arrastar qualquer objeto gráfico da Galeria diretamente para a área de edição para ilustrar laudos periciais e relatórios de ocorrência.
 
 > [!bizu]
 > Marcas de formatação não saem na impressão: O comando Marcas de Formatação (**Ctrl + F10**) serve exclusivamente para orientação visual durante a digitação. Nenhum dos símbolos especiais exibidos (como ¶ ou pontos médios) é transferido para a impressão em papel ou para arquivos PDF exportados.
@@ -100,7 +100,7 @@ Marcas de formatação especiais de alta relevância:
 > Quebra de linha versus Quebra de parágrafo: Pressionar simplesmente a tecla `Enter` cria um novo parágrafo autônomo, herdando espaçamentos de parágrafo e avançando contadores de listas. Pressionar **Shift + Enter** insere uma quebra de linha suave, permanecendo estritamente dentro do mesmo parágrafo.
 
 > [!exemplo]
-> Na redação de uma portaria do Corpo de Bombeiros, ao digitar "Art. 15", o militar pode inserir um Espaço Incondicional (**Ctrl + Shift + Espaço**) entre a abreviação "Art." e o numeral "15". Isso impede que a palavra "Art." fique isolada no fim da linha e o número salte para o início da linha seguinte.
+> Na redação de uma portaria da Defesa Civil, ao digitar "Art. 15", o funcionário pode inserir um Espaço Incondicional (**Ctrl + Shift + Espaço**) entre a abreviação "Art." e o numeral "15". Isso impede que a palavra "Art." fique isolada no fim da linha e o número salte para o início da linha seguinte.
 
 ## A criação e aplicação de Seções no Writer
 
@@ -200,14 +200,14 @@ A ferramenta **Clonar Formatação** (representada pelo ícone de pincel na Barr
 > Duplo clique no pincel de formatação: Quando a banca perguntar como aplicar a mesma formatação a vários trechos distintos sem precisar reacionar a ferramenta repetidamente, a resposta é: dar um **duplo clique** sobre o botão Clonar Formatação.
 
 > [!exemplo]
-> Ao organizar um procedimento operacional padrão (POP) de resgate em altura, o bombeiro militar pode estruturar os passos utilizando a lista numerada (**F12**). Se uma etapa preparatória precisar ser inserida entre os passos 2 e 3, a lista renumerará automaticamente os passos seguintes para 4 e 5.
+> Ao organizar um procedimento operacional padrão (POP) de resgate em altura, o funcionário pode estruturar os passos utilizando a lista numerada (**F12**). Se uma etapa preparatória precisar ser inserida entre os passos 2 e 3, a lista renumerará automaticamente os passos seguintes para 4 e 5.
 
 ## Resolução guiada de problema
 
 Vejamos a aplicação prática das matérias desta seção em uma questão típica de concurso.
 
 > [!resolvido]
-> **Questão contextualizada:** Durante a edição de um relatório técnico de vistoria contra incêndio e pânico no LibreOffice Writer 7, o oficial bombeiro encarregado precisa ajustar a formatação tipográfica e organizar elementos estruturais do documento. A respeito dos comandos e atalhos dos menus Exibir, Inserir e Formatar, analise as afirmativas a seguir:
+> **Questão contextualizada:** Durante a edição de um relatório técnico de vistoria contra incêndio e pânico no LibreOffice Writer 7, o funcionário encarregado precisa ajustar a formatação tipográfica e organizar elementos estruturais do documento. A respeito dos comandos e atalhos dos menus Exibir, Inserir e Formatar, analise as afirmativas a seguir:
 >
 > I. A combinação de teclas `Ctrl + F10` exibe ou oculta as marcas de formatação não imprimíveis, tais como caracteres de parágrafo, tabulações e quebras manuais de página.
 > II. Para forçar a inserção de uma quebra de página manual, posicionando o texto subsequente no início da página subsequente, o usuário deve utilizar o atalho `Ctrl + Enter`.

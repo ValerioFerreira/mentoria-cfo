@@ -1,0 +1,62 @@
+{
+  "secao": "fisica/trabalho-energia-potencial-eletrostatico",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-50",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2031971",
+      "banca": "AOCP",
+      "ano": 2022,
+      "cargo": "Prof (SED MS)",
+      "enunciado": "Duas cargas pontuais carregadas positivamente de 15.10<sup>-10</sup>C e 13.10<sup>-10</sup>C são colocadas distantes 12 cm uma da outra. Qual é o trabalho realizado para trazer as duas cargas para uma distância de 4 cm, deixando-as, então, distantes 8cm uma da outra?\n\n(K = 9.109 Nm<sup>2</sup>/C<sup>2</sup>)",
+      "alternativas": {
+        "A": "Incorreta. 9,47 · 10⁻⁸ J não corresponde a k · q₁ · q₂ · (1/0,08 − 1/0,12) ≈ 7,31 · 10⁻⁸ J.",
+        "B": "Incorreta. 0,68 · 10⁻⁸ J é pequeno demais; a variação da energia potencial entre 12 cm e 8 cm é ≈ 7,31 · 10⁻⁸ J.",
+        "C": "Incorreta. 3,21 · 10⁻⁸ J não sai de 1,755 · 10⁻⁸ · (12,5 − 8,33); o resultado é ≈ 7,31 · 10⁻⁸ J.",
+        "D": "Incorreta. 5,67 · 10⁻⁸ J não corresponde à variação da energia potencial, que é 1,755 · 10⁻⁸ · 4,167 ≈ 7,31 · 10⁻⁸ J.",
+        "E": "Correta. W = 1,755 · 10⁻⁸ · (1/0,08 − 1/0,12) ≈ 7,31 · 10⁻⁸ J."
+      },
+      "gabarito": "E",
+      "comentario": "Para aproximar duas cargas positivas, um agente externo precisa vencer a repulsão; o trabalho que ele realiza é igual ao aumento da energia potencial elétrica do sistema: W = k · q₁ · q₂ · (1/d final − 1/d inicial). As cargas começam a 12 cm e são aproximadas 4 cm, terminando a 8 cm. O produto é k · q₁ · q₂ = 9 · 10⁹ · 15 · 10⁻¹⁰ · 13 · 10⁻¹⁰ = 1,755 · 10⁻⁸ N·m². Com as distâncias em metros: 1/0,08 − 1/0,12 = 12,5 − 8,33 ≈ 4,167 m⁻¹. Logo, W = 1,755 · 10⁻⁸ · 4,167 ≈ 7,31 · 10⁻⁸ J. O trabalho é positivo porque a energia potencial aumenta quando cargas de mesmo sinal se aproximam.",
+      "trecho": "fisica/a14/s02"
+    },
+    {
+      "id": "mentoria_mcn_fisica_110_173e17",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Acerca das superfícies equipotenciais em um campo elétrico, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. O potencial elétrico sobre a superfície é constante, mas não necessariamente nulo.",
+        "B": "Incorreta. O campo elétrico não é nulo sobre a superfície, apresentando direção ortogonal a ela.",
+        "C": "Correta. As superfícies equipotenciais são ortogonais às linhas de campo e o trabalho sobre elas é nulo.",
+        "D": "Incorreta. As linhas de campo elétrico são sempre perpendiculares às equipotenciais, nunca paralelas.",
+        "E": "Incorreta. Superfícies de potenciais distintos jamais se cruzam no espaço físico tridimensional."
+      },
+      "gabarito": "C",
+      "comentario": "Superfícies equipotenciais são lugares geométricos nos quais o potencial eletrostático assume o mesmo valor escalar em todos os seus pontos. Como a ddp entre quaisquer dois pontos sobre a mesma equipotencial é nula (U = Va − Vb = 0), o trabalho da força elétrica para deslocar uma carga de prova sobre ela é rigorosamente nulo: W = q · U = 0. Além disso, as linhas de força do campo elétrico cruzam essas superfícies perpendicularmente em todos os pontos. A alternativa C está perfeita.",
+      "trecho": "fisica/a14/s02"
+    },
+    {
+      "id": "mentoria_mcn_fisica_111_69b984",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Acerca de um condutor isolado em equilíbrio eletrostático, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. O campo elétrico junto à superfície externa é estritamente perpendicular a ela, nunca tangente.",
+        "B": "Incorreta. A carga em excesso localiza-se exclusivamente na superfície externa e não pelo volume interno.",
+        "C": "Correta. O campo elétrico interno é nulo e o potencial é rigorosamente idêntico em todo o condutor.",
+        "D": "Incorreta. O campo interno é estritamente nulo, fenômeno fundamental da blindagem eletrostática.",
+        "E": "Incorreta. O potencial interno é exatamente igual ao potencial observado na superfície do condutor."
+      },
+      "gabarito": "C",
+      "comentario": "Em um condutor eletrizado em equilíbrio eletrostático, a livre mobilidade dos portadores de carga cessa quando o campo elétrico resultante no seu interior anula-se completamente (E_interno = 0). Como o campo interno é nulo, não há diferença de potencial entre quaisquer pontos do volume ou da superfície condutora, de modo que todo o corpo constitui uma região equipotencial. Ademais, o excesso de carga distribui-se unicamente pela superfície externa. A alternativa C é a correta.",
+      "trecho": "fisica/a14/s02"
+    }
+  ]
+}

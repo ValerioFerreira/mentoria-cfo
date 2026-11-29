@@ -1,21 +1,26 @@
 ---
 id: "matematica/fracoes"
 titulo: "Frações e problemas com frações"
-objetivo: ""
+objetivo: "Simplificar, comparar e operar frações e resolver problemas de frações de um total e de um restante."
 materias: ["matematica"]
 base: [{"aula": "matematica/a03", "paginas": "8-32"}]
 edital: ["geral:1.1", "pcpe:3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a03"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a03/s01", "partes": ["Estrutura, classificação e equivalência de frações", "Frações irredutíveis e simplificação contínua", "Operações de adição e subtração de frações", "Resolução guiada de problema contextualizado"]}, {"trecho": "matematica/a03/s02", "partes": "todas"}, {"trecho": "matematica/a03/s03", "partes": ["Modelagem algébrica de problemas com frações e saldos"]}]
-blocos: [{"titulo": "Estrutura, classificação e equivalência de frações", "trecho": "matematica/a03/s01"}, {"titulo": "Frações irredutíveis e simplificação contínua", "trecho": "matematica/a03/s01"}, {"titulo": "Operações de adição e subtração de frações", "trecho": "matematica/a03/s01"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "matematica/a03/s01"}, {"titulo": "Multiplicação de frações e simplificação cruzada", "trecho": "matematica/a03/s02"}, {"titulo": "Divisão de frações e frações empilhadas", "trecho": "matematica/a03/s02"}, {"titulo": "Métodos de comparação e ordenação de frações", "trecho": "matematica/a03/s02"}, {"titulo": "O conectivo \"de\" e a obtenção do todo a partir da fração", "trecho": "matematica/a03/s02"}, {"titulo": "Fração complementar e retiradas encadeadas de estoque", "trecho": "matematica/a03/s02"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "matematica/a03/s02"}, {"titulo": "Modelagem algébrica de problemas com frações e saldos", "trecho": "matematica/a03/s03"}]
+blocos: [{"titulo": "Estrutura, classificação e equivalência de frações", "trecho": "matematica/a03/s01"}, {"titulo": "Frações irredutíveis e simplificação contínua", "trecho": "matematica/a03/s01"}, {"titulo": "Operações de adição e subtração de frações", "trecho": "matematica/a03/s01"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "matematica/a03/s01"}, {"titulo": "Multiplicação de frações e simplificação cruzada", "trecho": "matematica/a03/s02"}, {"titulo": "Divisão de frações e frações empilhadas", "trecho": "matematica/a03/s02"}, {"titulo": "Métodos de comparação e ordenação de frações", "trecho": "matematica/a03/s02"}, {"titulo": "O conectivo \"de\" e a obtenção do todo a partir da fração", "trecho": "matematica/a03/s02"}, {"titulo": "Fração complementar e retiradas encadeadas de estoque", "trecho": "matematica/a03/s02"}, {"titulo": "Resolução guiada: consumo em etapas", "trecho": "matematica/a03/s02"}, {"titulo": "Modelagem algébrica de problemas com frações e saldos", "trecho": "matematica/a03/s03"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Fração representa partes de um todo dividido em partes iguais: em 3/8, o denominador 8 diz em quantas partes o todo foi dividido, e o numerador 3, quantas foram tomadas. Frações aparecem em quase todo problema de prova, sozinhas ou disfarçadas em porcentagens, razões e repartições. Esta seção reúne as operações e os problemas mais cobrados.
 
+> [!objetivos]
+> - Reconhecer frações equivalentes e simplificar até a forma irredutível.
+> - Somar, subtrair, multiplicar e dividir frações.
+> - Comparar e ordenar frações.
+> - Resolver problemas de fração de um total, de um restante e de obtenção do todo.
 ## Estrutura, classificação e equivalência de frações
 
 A fração a/b indica a divisão do numerador a pelo denominador b (com b ≠ 0). O denominador indica a partição do todo em partes iguais e o numerador quantifica as partes selecionadas.
@@ -69,7 +74,7 @@ Exemplos práticos de operação:
 A análise passo a passo de um problema aplicado reforça as operações fracionárias.
 
 > [!resolvido]
-> **Questão contextualizada:** Um destacamento de bombeiros mobilizou seu efetivo em três frentes durante enchentes: 2/5 do efetivo atuaram no resgate de ilhados, 1/4 operou no transporte de mantimentos e 3/10 executaram contenções de encostas. A parcela restante permaneceu de prontidão no quartel. Qual fração do efetivo total permaneceu de prontidão?
+> **Questão contextualizada:** Um destacamento de servidores mobilizou seu efetivo em três frentes durante enchentes: 2/5 do efetivo atuaram no resgate de ilhados, 1/4 operou no transporte de mantimentos e 3/10 executaram contenções de encostas. A parcela restante permaneceu de prontidão no escritório. Qual fração do efetivo total permaneceu de prontidão?
 >
 > **Resolução passo a passo:**
 > 1. *Conjunto total do efetivo:* Representa-se a totalidade do efetivo pela unidade inteira 1.
@@ -84,9 +89,9 @@ A análise passo a passo de um problema aplicado reforça as operações fracion
 > 5. *Total das frações em campo:*
 >    Total em campo = (8 + 5 + 6) / 20 = 19/20.
 > 6. *Cálculo da fração restante de prontidão:*
->    Fração no quartel = 20/20 - 19/20 = 1/20.
+>    Fração no escritório = 20/20 - 19/20 = 1/20.
 >
-> Resposta: Apenas 1/20 do efetivo total do destacamento permaneceu no quartel.
+> Resposta: Apenas 1/20 do efetivo total do destacamento permaneceu no escritório.
 
 > [!bizu]
 > A fração restante ou complementar obtém-se subtraindo a fração conhecida da unidade inteira. Sabendo que 19/20 estavam empenhados, restava imediatamente 1/20 para atingir o total de 20/20.
@@ -175,12 +180,12 @@ Nas provas, é comum o encadeamento de frações que incidem sobre o remanescent
 > [!pegadinha]
 > Ler "fração do restante" como "fração do total" gera distratores premeditados pela banca. Identifique sempre a palavra "restante" e aplique a fração complementar antes de calcular produtos sucessivos.
 
-## Resolução guiada de problema contextualizado
+## Resolução guiada: consumo em etapas
 
 A fixação dos conceitos consolida-se com a resolução de um caso prático de suprimentos operacionais.
 
 > [!resolvido]
-> **Questão contextualizada:** Uma reserva tática do Corpo de Bombeiros recebeu um lote de 1.800 litros de combustível para alimentação de viaturas e geradores. Na primeira semana de atendimento, foi consumido 1/6 desse volume inicial. Na segunda semana, os veículos consumiram 2/5 do combustível que sobrou após a primeira semana. Na terceira semana, foi consumida uma quantia equivalente a 1/3 do volume inicial do lote. Ao término da terceira semana, qual é o volume de combustível que ainda resta no depósito, em litros?
+> **Questão contextualizada:** Uma reserva tática da Defesa Civil recebeu um lote de 1.800 litros de combustível para alimentação de viaturas e geradores. Na primeira semana de atendimento, foi consumido 1/6 desse volume inicial. Na segunda semana, os veículos consumiram 2/5 do combustível que sobrou após a primeira semana. Na terceira semana, foi consumida uma quantia equivalente a 1/3 do volume inicial do lote. Ao término da terceira semana, qual é o volume de combustível que ainda resta no depósito, em litros?
 >
 > **Resolução passo a passo:**
 > 1. *Consumo da primeira semana (fração do lote primitivo):*
@@ -212,4 +217,25 @@ flowchart TD
     D --> E["Equação com valor real: 2/9 T = 100, logo T = 450"]
 ```
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela reúne as operações com frações.
+
+| Operação | Como fazer | Exemplo |
+| --- | --- | --- |
+| Simplificar | dividir numerador e denominador pelo mesmo número | 18/24 = 3/4 |
+| Somar e subtrair | igualar os denominadores pelo MMC | 1/4 + 1/6 = 3/12 + 2/12 = 5/12 |
+| Multiplicar | numerador por numerador e denominador por denominador | 2/3 · 9/10 = 18/30 = 3/5 |
+| Dividir | multiplicar pela inversa da segunda | 3/4 ÷ 1/2 = 3/4 · 2 = 3/2 |
+| Fração de | multiplicar a fração pelo total | 2/5 de 60 = 24 |
+| Todo a partir da parte | dividir a parte pela fração | se 3/7 valem 21, o todo é 49 |
+
+### Para fixar
+
+- Frações equivalentes representam a mesma quantidade, como 1/2 e 4/8.
+- Para somar ou subtrair, os denominadores precisam ser iguais.
+- Para dividir, multiplica-se a primeira fração pela inversa da segunda.
+- Em problemas, a palavra "de" indica multiplicação: 2/3 de 90 é 60.
+- A fração complementar de 3/8 é 5/8, porque as duas somam o todo.
+- Retirar uma fração do restante exige recalcular sobre o que sobrou, e não sobre o total inicial.
+- Com o mesmo numerador, a fração de menor denominador é a maior.

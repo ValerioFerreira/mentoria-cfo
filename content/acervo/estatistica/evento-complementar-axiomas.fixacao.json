@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/evento-complementar-axiomas",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3839581",
+      "gabarito": "D",
+      "comentario": "O evento \"pelo menos um processo de gestão de pessoal\" é o complementar de \"nenhum de gestão de pessoal\", isto é, os 3 processos são de compras. Há C(6, 3) = 20 maneiras de escolher 3 entre os 6 de compras, em um total de C(10, 3) = 120. A probabilidade de nenhum de pessoal é 20/120 = 1/6, e a de pelo menos um é 1 − 1/6 = 5/6.",
+      "alternativas": {
+        "A": "Incorreta. 1/6 é a probabilidade de nenhum processo de pessoal, o complementar do pedido.",
+        "B": "Incorreta. 2/6 não decorre da contagem dos casos.",
+        "C": "Incorreta. 3/6 não decorre da contagem dos casos.",
+        "D": "Correta. 1 − C(6, 3)/C(10, 3) = 1 − 1/6 = 5/6.",
+        "E": "Incorreta. 7/12 não corresponde ao complementar de 1/6."
+      },
+      "trecho": "estatistica/a06/s03"
+    },
+    {
+      "id": "tec_2900708",
+      "gabarito": "A",
+      "comentario": "A captura de cada procurado tem probabilidade 0,8, e a de não capturar é 0,2. Como a captura de um não altera as dos demais, os eventos são independentes. \"Ao menos um capturado\" é o complementar de \"nenhum capturado\", cuja probabilidade é 0,2³ = 0,008. Então a probabilidade pedida é 1 − 0,008 = 0,992, ou 99,2%.",
+      "alternativas": {
+        "A": "Correta. 1 − 0,2³ = 1 − 0,008 = 0,992, ou 99,2%.",
+        "B": "Incorreta. 96,4% não decorre do complementar de 0,2³.",
+        "C": "Incorreta. 93,6% é a probabilidade de acertar ao menos um com chance de 60% por tentativa, e não de 80%.",
+        "D": "Incorreta. 90,8% não decorre dos dados.",
+        "E": "Incorreta. 87,2% não decorre dos dados."
+      },
+      "trecho": "estatistica/a06/s03"
+    },
+    {
+      "id": "tec_3298419",
+      "gabarito": "C",
+      "comentario": "O sistema funciona se o primeiro dispositivo funciona ou, se ele falha, o segundo funciona. É um arranjo em paralelo: o sistema só falha se os dois falharem. A probabilidade de falhar de cada um é 0,15, e a de os dois falharem, 0,15² = 0,0225. A probabilidade de funcionar é 1 − 0,0225 = 0,9775, ou 97,75%.",
+      "alternativas": {
+        "A": "Incorreta. 170% é impossível, pois probabilidade não passa de 100%.",
+        "B": "Incorreta. 98,325% não decorre do complementar de 0,15 · 0,15.",
+        "C": "Correta. 1 − 0,15² = 0,9775, ou 97,75%.",
+        "D": "Incorreta. 92% não decorre dos dados.",
+        "E": "Incorreta. 85% é a chance de um dispositivo sozinho, sem o reforço do segundo."
+      },
+      "trecho": "estatistica/a06/s03"
+    }
+  ]
+}

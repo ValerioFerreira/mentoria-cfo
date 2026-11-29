@@ -8,13 +8,13 @@ edital: ["geral:1.4b"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-83"
-fontes: ["material-base: quimica/a05"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a05/s01", "partes": "todas"}]
 blocos: [{"titulo": "Revisando a natureza atômica e o modelo do mar de elétrons", "trecho": "quimica/a05/s01"}, {"titulo": "Arranjo cristalino dos compostos metálicos", "trecho": "quimica/a05/s01"}, {"titulo": "Substâncias metálicas simples versus ligas metálicas", "trecho": "quimica/a05/s01"}, {"titulo": "Propriedades fundamentais dos metais e aplicações operacionais", "trecho": "quimica/a05/s01"}]
 ---
-Os metais constituem a maioria absoluta dos elementos químicos conhecidos e formam a base estrutural de viaturas, ferramentas de desencarceramento, condutores elétricos e edificações urbanas. Na atuação de bombeiros, o conhecimento da ligação metálica é essencial para avaliar a resistência térmica de estruturas em incêndios e compreender o risco de choque elétrico em redes energizadas.
+Os metais constituem a maioria absoluta dos elementos químicos conhecidos e formam a base estrutural de viaturas, ferramentas de desencarceramento, condutores elétricos e edificações urbanas. Na atuação da defesa civil, o conhecimento da ligação metálica é essencial para avaliar a resistência térmica de estruturas em incêndios e compreender o risco de choque elétrico em redes energizadas.
 
 Diferente das ligações iônicas e covalentes, a ligação metálica baseia-se na deslocalização ampla de elétrons livres entre cátions organizados em uma rede ordenada.
 

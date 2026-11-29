@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 8 frases reescritas (direcionamento), 5 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Concursos" (6 capítulos; ficam as obras da RAE e de Bosque e Demonte)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-25
+1. Remissões ao material-base (parecer m04, item 1): nenhuma no texto; `fontes` com os verbetes "plural" e "género" do DPD.
+2. Exemplos (item 2): saiu o exemplo "una versión exclusiva para móviles", tirado do material-base; substituído por frase própria.
+3. Validação (item 3): 0 erros; status PRONTO_PARA_REVISAO.
+Outras correções: possessivos antes e depois do nome (nuestro não é forma apocopada); numerais, cada, sendos, cualquier, mucho; comparativos em -or invariáveis; "Vários" para "varios"; resumo repetido retirado; objetivo reescrito.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: qualificativos x determinativos, calidad x cualidad, demonstrativos, possessivos átonos e tônicos (tu x tú), numerais, indefinidos (cada, sendos, cualquier/cualquiera, cierto, tal), interrogativos/exclamativos, feminino (-o/-a, -or/-án/-ín/-ón, gentílicos, uniformes, comparativos em -or), plural (-s, -es, -z/-ces, -í/-ú, gentílicos em -és) e concordância com núcleos coordenados conferidos com o DPD; exemplos corretos. Parecer antigo atendido (exemplo do material-base substituído). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem. Sem correções.

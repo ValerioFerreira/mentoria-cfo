@@ -8,7 +8,7 @@ edital: ["geral:7.3", "pcpe:2.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a10"]
+fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s01", "partes": "todas"}]
@@ -158,7 +158,7 @@ flowchart LR
 
 > [!resolvido]
 > **Exercício Resolvido: Identificação de Recursos por Versão**
-> Em uma corporação de bombeiros, o comando precisa modernizar suas apresentações institucionais. Um instrutor deseja utilizar um recurso que crie uma transição contínua e suave de elementos gráficos entre telas consecutivas. Outro instrutor precisa de um assistente para digitar o nome de comandos na barra superior sem precisar procurá-los nas guias. Quais recursos nativos do PowerPoint atendem a essas demandas e em quais versões surgiram?
+> Em uma instituição pública, a direção precisa modernizar suas apresentações institucionais. Um instrutor deseja utilizar um recurso que crie uma transição contínua e suave de elementos gráficos entre telas consecutivas. Outro instrutor precisa de um assistente para digitar o nome de comandos na barra superior sem precisar procurá-los nas guias. Quais recursos nativos do PowerPoint atendem a essas demandas e em quais versões surgiram?
 >
 > **Resolução passo a passo:**
 > 1. *Primeira demanda:* a transição que move e redimensiona objetos comuns entre dois slides adjacentes de maneira fluida chama-se Transição Transformar (Morph), introduzida formalmente no PowerPoint 2019.

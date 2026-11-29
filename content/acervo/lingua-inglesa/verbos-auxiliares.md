@@ -1,95 +1,241 @@
 ---
 id: "lingua-inglesa/verbos-auxiliares"
 titulo: "Verbos auxiliares: to be, to do e to have"
-objetivo: ""
+objetivo: "Usar be, do e have como verbos principais e como auxiliares em afirmativas, negativas, perguntas e frases enfáticas."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a03", "paginas": "3-10"}, {"aula": "lingua-inglesa/a03", "paginas": "19-23"}]
 edital: ["geral:3.8a"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-62"
-fontes: ["Cambridge Grammar of English - Carter & McCarthy"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-10"
+fontes: ["Questions and negatives, LearnEnglish (British Council) — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives — consultado em 2026-11-25"]
+notas: "AVISO de cobertura: os termos restantes são palavras dos exemplos do material-base. Há amostra de verbos frasais porque as páginas-base os trazem; o estudo geral deles é da seção lingua-inglesa/phrasal-verbs (possível repetição)."
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/a03/s01", "partes": ["Funções Estruturais dos Verbos TO BE e TO DO"]}, {"trecho": "lingua-inglesa/a03/s02", "partes": ["O Sistema dos Verbos Auxiliares Primários: Did, Have e a Forma Coloquial Ain't"]}]
 blocos: [{"titulo": "Funções Estruturais dos Verbos TO BE e TO DO", "trecho": "lingua-inglesa/a03/s01"}, {"titulo": "O Sistema dos Verbos Auxiliares Primários: Did, Have e a Forma Coloquial Ain't", "trecho": "lingua-inglesa/a03/s02"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Os verbos *to be*, *to do* e *to have* aparecem em quase todo texto em inglês. Eles têm dupla função. Às vezes são o **verbo principal**, com sentido próprio: ser, estar, fazer, ter. Em outras, são **auxiliares**: ajudam outro verbo a formar perguntas, negativas e tempos compostos, sem acrescentar significado. Quem separa as duas funções entende a frase e evita erros de forma, que as provas exploram com frequência.
+
+> [!objetivos]
+> - Reconhecer quando *be*, *do* e *have* são principais e quando são auxiliares.
+> - Montar perguntas, negativas e frases enfáticas com *do*, *does* e *did*.
+> - Usar *have*, *has* e *had* na formação dos tempos perfeitos.
+> - Interpretar a contração informal *ain't* e alguns verbos frasais com *be* e *do*.
 
 ## Funções Estruturais dos Verbos TO BE e TO DO
 
-Os verbos **TO BE** e **TO DO** exercem múltiplos papéis na sintaxe inglesa, atuando como verbos plenos ou auxiliares fundamentais.
+Um **verbo auxiliar** (*auxiliary verb*) carrega informações gramaticais: tempo, pessoa, negação e pergunta. O **verbo principal** (*main verb*) carrega o sentido. Em *She has arrived*, *has* marca o tempo perfeito e *arrived* diz o que aconteceu.
 
-O verbo **TO BE** atua como:
-1. **Verbo de Ligação (*Linking Verb*)**: Expressa estado, qualidade ou localização (*the officer is ready*; *the troops are at the post*).
-2. **Auxiliar Contínuo**: Forma tempos progressivos com gerúndio (*the squad was inspecting the area*).
-3. **Auxiliar Passivo**: Estrutura a voz passiva com o particípio (*the victims were rescued*).
+### Formas do verbo to be
 
-O verbo **TO DO** atua como:
-1. **Verbo Principal**: Indica ação de fazer ou executar (*do your duty*).
-2. **Operador Auxiliar**: Estrutura frases negativas e interrogativas no presente (*do/does*) e passado (*did*):
-   - *Did the commander authorize the patrol?*
-   - *They did not panic during the evacuation.*
-3. **Auxiliar Enfático**: Reforça afirmações categóricas (*I do believe in justice* = eu realmente acredito).
+O *be* é o verbo mais irregular do inglês. Ele muda conforme a pessoa no presente e no passado, como mostra a tabela.
 
-| Verbo | Função Gramatical | Exemplo Operacional | Valor Sintático |
-|---|---|---|---|
-| **TO BE** | Ligação / Localização | The captain **is** in the room. | Indica estado ou posição física |
-| **TO BE** | Auxiliar Progressivo | We **are monitoring** the radio. | Ação em andamento no tempo |
-| **TO BE** | Auxiliar da Voz Passiva | The area **was secured** promptly. | Sujeito paciente da ação |
-| **TO DO** | Verbo Principal de Ação | The team will **do** the job. | Executar tarefa determinada |
-| **TO DO** | Operador Negativo/Pergunta | They **did not fail** the test. | Auxiliar de tempo verbal |
-| **TO DO** | Operador de Ênfase | The squad **did complete** the task. | Reforço afirmativo categórico |
+| Pessoa | Presente | Passado | Contração no presente |
+| --- | --- | --- | --- |
+| I | am | was | I'm |
+| he, she, it | is | was | he's, she's, it's |
+| you, we, they | are | were | you're, we're, they're |
+
+A forma base é *be*, o particípio presente é *being* e o particípio passado é *been*.
+
+Como **verbo principal**, *be* liga o sujeito a uma qualidade, uma profissão, uma idade ou um lugar:
+
+- *The pilot is calm.* (O piloto está calmo.)
+- *My sister is a nurse.* (Minha irmã é enfermeira.)
+- *The trucks were at the station.* (Os caminhões estavam na garagem.)
+
+Com *there*, *be* indica existência. O verbo concorda com o nome que vem depois:
+
+- *There is a hydrant on this corner.* (Há um hidrante nesta esquina.)
+- *There were two ambulances outside.* (Havia duas ambulâncias do lado de fora.)
+
+### Be como auxiliar
+
+Como auxiliar, *be* entra em duas construções:
+
+1. **Tempos contínuos**: *be* + verbo com *-ing*. *The crew is checking the hoses.* (A equipe está verificando as mangueiras.)
+2. **Voz passiva**: *be* + particípio passado. *The report was signed yesterday.* (O relatório foi assinado ontem.)
+
+O *be* não pede *do* em perguntas e negativas, nem quando é o verbo principal. Ele mesmo muda de posição ou recebe *not*:
+
+    Is the road open?          The road is not open.
+    Were you on duty?          I wasn't on duty.
+
+> [!pegadinha] Do junto de be
+> Itens errados costumam trazer *Do you are ready?* ou *He doesn't is here*. Com *be*, o correto é *Are you ready?* e *He isn't here*. A exceção é o imperativo negativo: *Don't be late* (não se atrase).
+
+### Funções do verbo to do
+
+As formas são *do* (presente), *does* (terceira pessoa do singular), *did* (passado) e *done* (particípio passado). Como **verbo principal**, *do* significa fazer, executar ou realizar:
+
+- *We do our training on Mondays.* (Fazemos nosso treinamento às segundas.)
+- *She did a great job.* (Ela fez um ótimo trabalho.)
+
+Como **auxiliar**, *do* e *does* formam perguntas e negativas no presente simples de todos os verbos comuns. O verbo principal fica na forma base:
+
+- *Do you like your new schedule? Yes, I do.*
+- *Does the guard work at night? No, he doesn't.*
+- *We don't smoke inside the building.*
+- *Julia doesn't know the new address.*
+
+Observe que a resposta curta repete o auxiliar. Não se responde *Yes, I like*.
+
+Quando o próprio *do* é o verbo principal, os dois aparecem juntos: um é auxiliar, o outro tem sentido. *What do you do?* pergunta a profissão. *Does he do the inventory every week?* pergunta se ele realiza o inventário.
 
 > [!bizu]
-> O auxiliar *do/did* antes de outro verbo afirmativo (*she did warn them*) expressa ênfase ("ela realmente os avisou"), e não ação de fabricar ou fazer.
+> *Does* já carrega o *-s*. Depois dele, o verbo volta à forma base: *Does it work?* e nunca *Does it works?*
+
+### Verbos frasais com be e do
+
+Um **verbo frasal** (*phrasal verb*) junta um verbo e uma partícula (*up*, *off*, *out*, *after*) e ganha um sentido próprio. A tabela reúne combinações frequentes com *be* e *do*.
+
+| Expressão | Sentido | Exemplo próprio |
+| --- | --- | --- |
+| be after | estar atrás de, procurar | *The police are after the suspect.* |
+| be away | estar fora, ausente | *Our chief is away this week.* |
+| be back | voltar, estar de volta | *I'll be back at six.* |
+| be off | estar de folga; estar desligado | *I'm off tomorrow.* |
+| be on | estar ligado; estar em exibição | *The radio is on.* |
+| be out of | estar sem, ter esgotado | *We are out of fuel.* |
+| be over | acabar | *The drill is over.* |
+| be up to | tramar; caber a alguém decidir | *It's up to you.* |
+| do away with | acabar com, eliminar | *The station did away with paper forms.* |
+| do over | refazer | *Do the report over.* |
+| do up | fechar, abotoar; reformar | *Do up your jacket.* |
+| do without | passar sem | *We can't do without water.* |
+
+## Como funcionam os verbos frasais
+
+A partícula pode agir como advérbio ou como preposição, e isso muda a posição do objeto.
+
+- **Sem objeto**: *The helicopter took off.* (O helicóptero decolou.) *The old car broke down.* (O carro velho quebrou.)
+- **Com objeto separável**: o nome pode vir antes ou depois da partícula. *Take off your helmet* e *Take your helmet off* valem igualmente.
+- **Com pronome**: o pronome fica no meio. *Take it off*, nunca *Take off it*.
+- **Com preposição presa ao verbo**: *look after* (cuidar) não se separa: *I look after my nephew.*
+- **Com três partes**: *put up with* (tolerar) e *look forward to* (aguardar com expectativa) mantêm a ordem: *We can't put up with that noise.* Depois de *look forward to* vem nome ou *-ing*: *I look forward to meeting you.*
+
+A tabela abaixo mostra outras combinações comuns e um sinônimo mais formal.
+
+| Verbo frasal | Sinônimo formal | Sentido |
+| --- | --- | --- |
+| back up | support | apoiar |
+| back out | withdraw | desistir |
+| blow out | extinguish | apagar soprando |
+| blow up | explode | explodir |
+| break in | interrupt | interromper, arrombar |
+| break out | escape | fugir; irromper |
+| call off | cancel | cancelar |
+| come across | encounter | encontrar por acaso |
+| come up with | invent | inventar, propor |
+| fill in | complete; substitute | completar um formulário; substituir |
+| find out | discover | descobrir |
+| get away with | escape punishment | sair impune |
+| get over | recover | recuperar-se, superar |
+| hold back | repress | conter, reprimir |
+| hold on | wait | esperar um pouco |
+| let down | disappoint | decepcionar |
+| look into | investigate | investigar |
+| take over | assume control | assumir o comando |
+| think over | consider | pensar bem sobre |
+| turn down | refuse | recusar |
+
+Outros pares úteis são *get along with* (dar-se bem com), *get together* (reunir-se), *get up* (levantar-se), *go on* (continuar), *go out* (sair), *break up* (terminar um namoro), *drop off* (deixar alguém em um lugar) e *pick up* (buscar alguém).
+
+> [!pegadinha] Sentido literal
+> Não traduza palavra por palavra. *Look after* não é "olhar depois", e *let down* nada tem a ver com deixar algo cair. A alternativa com a tradução literal costuma estar errada.
 
 ## O Sistema dos Verbos Auxiliares Primários: Did, Have e a Forma Coloquial Ain't
 
-Na morfossintaxe inglesa, os verbos auxiliares primários combinam-se com verbos principais. Eles formam tempos compostos, perguntas e sentenças negativas. Enquanto os verbos modais agregam atitude ou julgamento subjetivo, os auxiliares primários estabelecem relações temporais objetivas.
+Os auxiliares **primários** são *be*, *do* e *have*. Eles marcam tempo e estrutura. Os verbos modais, como *can* e *must*, também são auxiliares, mas acrescentam ideias de capacidade, obrigação ou possibilidade.
 
-### O Auxiliar Did no Passado Simples
+### Did no passado simples
 
-O operador **did** atua no passado simples (*Simple Past*). Sua função principal é viabilizar interrogações e negações. Ele é empregado com verbos regulares e irregulares, exceto o verbo *to be*.
+*Did* é o passado de *do* e *does*. Serve para todas as pessoas e não se flexiona. Ele forma perguntas, negativas e frases enfáticas no passado, com verbos regulares e irregulares. O verbo principal volta à **forma base**.
 
-No passado afirmativo, o verbo recebe a terminação regular ou usa forma irregular:
-- *I danced all night.* (Eu dancei a noite inteira).
-- *I phoned my neighbor yesterday.* (Eu liguei para meu vizinho ontem).
+    Afirmativa:     The team went home early.
+    Pergunta:       Did the team go home early?
+    Negativa:       The team didn't go home early.
 
-Nas perguntas e negações, o verbo principal volta para o infinitivo sem a partícula *to*:
-- *Interrogação*: ***Did** the fire brigade arrive in time?* (A guarnição chegou a tempo?).
-- *Interrogação coloquial*: ***Did** you call the neighbor?* (Você telefonou para o vizinho?).
-- *Negação*: *The patrol **did not observe** any suspicious movement.* (A patrulha não observou movimento suspeito).
-- *Negação enfática*: *I **did call** you, but you were away.* (Eu de fato liguei para você, demonstrando tom enfático).
+Outros exemplos:
 
-O uso enfático de *did* em orações afirmativas serve para reforçar a veracidade da ação. O falante sublinha o fato contra uma dúvida prévia, demonstrando certeza absoluta.
+- *Did you call your family last night? Yes, I did.*
+- *The driver didn't see the sign.*
 
-> [!atencao]
-> Quando o auxiliar *did* está presente, o verbo principal deve permanecer no infinitivo sem *to*. Construções como *\*did went* ou *\*did phoned* constituem erros gramaticais graves.
+Há duas exceções. O *be* forma o passado sozinho (*Were you there?*). E, quando a palavra interrogativa é o **sujeito**, a pergunta dispensa *do*: *Who wrote this note?* Compare com *Who did you call?*, em que *who* é o objeto.
 
-### O Auxiliar Have no Present Perfect e Past Perfect
+> [!atencao] Um só passado
+> Com *did* ou *didn't*, o verbo não recebe o passado de novo: *Did she leave?* e não *Did she left?*
 
-O verbo **have** funciona como auxiliar na composição dos tempos perfeitos. Ele se combina com o particípio passado do verbo principal:
-- *The rescue team **has inspected** the sector.* (A equipe inspecionou o setor).
-- *He has left the key with the neighbor.* (Ele havia deixado a chave com o vizinho).
-- *By midnight, they **had cleared** the road.* (À meia-noite, eles haviam liberado a via).
+### Do, does e did enfáticos
 
-No tempo perfeito, a ação pode ter sido iniciada no passado e continuar no presente. Em outras frases, indica um fato passado com reflexo no momento atual.
+Em frases afirmativas, o auxiliar não é necessário. Quando aparece, dá **ênfase** ou contrasta com uma dúvida anterior. Na fala, ele é pronunciado com força. Em português, usamos "mesmo", "realmente" ou "sim".
 
-### A Contração Coloquial Ain't
+- *I do trust my partner.* (Eu confio mesmo no meu parceiro.)
+- *She does look tired.* (Ela parece mesmo cansada.)
+- *We did warn them.* (Nós avisamos, sim.)
 
-A forma **ain't** é uma contração popular típica da linguagem oral e informal. Na fala coloquial diária, ela substitui indiferentemente *am not*, *is not*, *are not*, *has not* e *have not*:
-- *He **ain't** here.* (= *He is not here*).
-- *They **ain't** got any food left.* (= *They have not got any food left* / Não sobrou comida).
-- *I ain't going anywhere.* (= *I am not going anywhere*).
+No imperativo, *do* torna o convite mais cordial ou insistente: *Do sit down.* (Sente-se, por favor.)
 
-Embora muito comum na cultura popular, a forma *ain't* não pertence à norma culta padrão. Nas provas, ela aparece em textos literários ou tirinhas de humor. O examinador costuma cobrar o reconhecimento do seu caráter não padrão.
+> [!resolvido] Identificar a função de do
+> Em *I did lock the door*, qual é a função de *did*?
+> Há outro verbo depois dele, *lock*, na forma base. Logo *did* é auxiliar. A frase é afirmativa, então o auxiliar não serve para negar nem perguntar. Resta a ênfase: "Eu tranquei a porta, sim".
 
-| Verbo Auxiliar | Função Sintática Primária | Exemplo Operacional | Registro Gramatical |
-|---|---|---|---|
-| **did** | Operador de passado (*Simple Past*) | Did the officers secure the perimeter? | Norma culta padrão |
-| **have / has** | Formador do *Present Perfect* | The brigade has extinguished the fire. | Norma culta padrão |
-| **had** | Formador do *Past Perfect* | They had completed the mission earlier. | Norma culta padrão |
-| **ain't** | Contração informal múltipla | They ain't ready for deployment. | Linguagem coloquial / Não padrão |
+### Have, has e had
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+Como auxiliar, *have* se junta ao **particípio passado** e forma os tempos perfeitos. *Has* vale para *he*, *she* e *it* no presente. *Had* vale para todas as pessoas no passado.
+
+- *I have read the new manual.* (Eu li o novo manual.)
+- *Has Pedro sent the documents?* (O Pedro enviou os documentos?)
+- *The storm had stopped before we arrived.* (A tempestade tinha parado antes de chegarmos.)
+
+Como auxiliar, ele próprio inverte a ordem e recebe *not*: *Have you finished? No, I haven't.*
+
+Como **verbo principal**, *have* indica posse ou entra em expressões como *have lunch* (almoçar) e *have a shower* (tomar banho). Nesse caso, a forma mais comum de perguntar e negar usa *do*:
+
+- *Do you have a flashlight?*
+- *We don't have enough time.*
+- *Did they have dinner at the station?*
+
+A inversão direta (*Have you a minute?*) existe, mas soa formal ou tradicional. No inglês britânico, também é comum *have got*, em que *have* volta a ser auxiliar: *Have you got a pen?*
+
+Os dois usos podem aparecer juntos: em *She has had a long day*, *has* é auxiliar e *had* é o verbo principal.
+
+### A contração ain't
+
+*Ain't* é uma forma **informal e não padrão** que substitui negações de *be* e de *have* auxiliar. Na fala popular, em canções e em diálogos de ficção, pode aparecer até no lugar de *don't*, *doesn't* ou *didn't*.
+
+| Com ain't | Forma padrão |
+| --- | --- |
+| *I ain't ready.* | *I'm not ready.* |
+| *He ain't home.* | *He isn't home.* |
+| *We ain't seen it.* | *We haven't seen it.* |
+| *They ain't got a clue.* | *They haven't got a clue.* |
+
+Na escrita formal e acadêmica, a forma é inadequada. Para descobrir qual verbo ela substitui, olhe o que vem depois: um adjetivo ou um *-ing* pede *be*; um particípio ou *got* pede *have*.
+
+A dupla negação, como em *I ain't got nothing*, também é marca de fala informal. O sentido é "não tenho nada".
+
+> [!pegadinha] Registro
+> A questão pode perguntar se *ain't* é forma culta. Não é. Ela aparece em tirinhas e falas de personagens justamente para marcar informalidade.
+
+## Mapa da seção
+
+O quadro resume as funções de cada verbo.
+
+| Verbo | Como principal | Como auxiliar |
+| --- | --- | --- |
+| be | ser, estar; existir com *there* | contínuos e voz passiva |
+| do | fazer, executar | pergunta, negativa e ênfase nos tempos simples |
+| have | ter; expressões como *have lunch* | tempos perfeitos |
+| ain't | não se aplica | negação informal de *be* e *have* |
+
+### Para fixar
+
+- *Be* forma perguntas e negativas sozinho, sem *do*.
+- Depois de *do*, *does* e *did*, o verbo principal fica na forma base.
+- *Does* é usado com *he*, *she* e *it*; *did* serve para todas as pessoas.
+- *Do*, *does* e *did* em frase afirmativa indicam ênfase.
+- Quando a palavra interrogativa é sujeito, a pergunta não usa *do*.
+- *Have* + particípio passado forma os tempos perfeitos.
+- *Have* com sentido de posse costuma usar *do* em perguntas e negativas.
+- *Ain't* é informal e não pertence à norma padrão.

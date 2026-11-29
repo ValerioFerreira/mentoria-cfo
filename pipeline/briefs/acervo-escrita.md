@@ -112,7 +112,7 @@ Estrutura obrigatória, nesta ordem:
    - Quadros, tabelas e figuras: como no briefing (5.3 a 5.5). Mínimos: 1 elemento visual a cada 700 palavras (pelo menos
      1) e 1 quadro de destaque a cada 600 palavras (pelo menos 2); AVISO acima de 1 quadro a cada 250 palavras. Em exatas,
      um [!resolvido] por método ensinado; nas seções de importância ALTA, pelo menos uma [!pegadinha].
-   - Exemplos sempre inventados por você, de preferência do universo do aluno (quartel, ocorrência, repartição, Recife).
+   - Exemplos sempre inventados por você, de cenários variados do serviço público (repartição, escola, hospital, delegacia, Defesa Civil, Recife), sem viés de profissão: fora das matérias militares, nada de quartel, patentes ou "o soldado Fulano".
 
 4) Fechamento, exatamente com estes títulos:
 ## Mapa da seção
@@ -146,6 +146,8 @@ este assunto resolve. Formato:
 
 Certo/Errado: só "comentario", sem "alternativas". O gabarito tem de ser igual ao do banco; se você tiver certeza de que o
 banco está errado, não use a questão e registre-a em "descartes".
+Regra do sistema (26/11/2026): questão com dúvida sobre o gabarito ou o enunciado SAI DO SISTEMA. Todo descarte por gabarito, enunciado, lei mudada ou figura ausente é retirado do banco (RETIRED) pela rotina pipeline/questoes/duvidosas.py + web/scripts/questoes-retirar-duvidosas.ts; por isso registre o motivo com precisão. Descarte por excesso, banca ou
+estilo não retira a questão: escreva o motivo real.
 
 Item FIXACAO da fila: a seção já está aprovada. Escreva só o .fixacao.json e não toque no .md. Se o arquivo já existir
 (veio do volume antigo, com "origemFixacao" e "trecho" em cada questão), mantenha as questões que servem a esta seção,

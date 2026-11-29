@@ -8,7 +8,7 @@ edital: ["geral:7.2", "pcpe:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-68"
-fontes: ["content/summaries/informatica/a06.json"]
+fontes: ["Microsoft. Suporte do Excel (support.microsoft.com/excel)."]
 notas: ""
 costura: "pendente"
 origem: [{"trecho": "informatica/a06/s05", "partes": "todas"}, {"trecho": "informatica/a06/s06", "partes": ["Mecânica das Referências: Relativas, Absolutas e Mistas", "Referências Externas: Interligando Planilhas e Arquivos Distintos"]}]
@@ -49,7 +49,7 @@ Se o usuário digitar uma expressão sem o sinal de igual (por exemplo, `10 + 20
 
 No ambiente do Microsoft Excel, é crucial distinguir dados estáticos de resultados gerados por equações dinâmicas:
 
-- **Constantes**: São valores invariáveis inseridos diretamente na célula ou na fórmula que não mudam a menos que o operador os edite manualmente. Podem ser números literais (como `150` ou `0,05`), textos delimitados por aspas duplas (como `"Bombeiro"`) ou datas estáticas.
+- **Constantes**: São valores invariáveis inseridos diretamente na célula ou na fórmula que não mudam a menos que o operador os edite manualmente. Podem ser números literais (como `150` ou `0,05`), textos delimitados por aspas duplas (como `"Analista"`) ou datas estáticas.
 - **Valores Calculados (Dinâmicos)**: São resultados que derivam do processamento de fórmulas ou funções referenciadas. Se o valor contido em uma célula de origem for alterado, o resultado da fórmula atualiza-se instantaneamente na grade por recálculo automático.
 
 | Característica Avaliada | Constante Numérica / Literal | Valor Calculado Dinâmico |
@@ -97,8 +97,8 @@ Comparam dois valores ou expressões e retornam obrigatoriamente um resultado l�
 ### Operador de Concatenação de Texto (`&`)
 
 O caractere e-comercial (`&`) une duas ou mais cadeias textuais ou conteúdos celulares em uma única sequência literal contínua:
-- Exemplo 1: `="Corpo " & "de " & "Bombeiros"` resulta no texto unificado `"Corpo de Bombeiros"`.
-- Exemplo 2: Se a célula `A1` contiver `"Soldado"` e `B1` contiver `100`, a fórmula `=A1 & " - " & B1` resultará em `"Soldado - 100"`.
+- Exemplo 1: `="Guarda " & "Civil " & "Municipal"` resulta no texto unificado `"Guarda Civil Municipal"`.
+- Exemplo 2: Se a célula `A1` contiver `"Analista"` e `B1` contiver `100`, a fórmula `=A1 & " - " & B1` resultará em `"Analista - 100"`.
 
 ### Operadores de Referência
 
@@ -238,7 +238,7 @@ O Excel possui listas sequenciais nativas gravadas em sua configuração de fáb
 | Texto `Viatura 1` | Arrastar normalmente | `Viatura 2`, `Viatura 3`, `Viatura 4` |
 
 > [!bizu]
-> O usuário pode criar suas próprias listas personalizadas acessando Arquivo > Opções > Avançado > Editar Listas Personalizadas. Isso permite que um batalhão cadastre os nomes dos seus pelotões ou postos para preenchimento instantâneo pela alça.
+> O usuário pode criar suas próprias listas personalizadas acessando Arquivo > Opções > Avançado > Editar Listas Personalizadas. Isso permite que um setor cadastre os nomes dos seus grupos ou postos para preenchimento instantâneo pela alça.
 
 ## Mecânica das Referências: Relativas, Absolutas e Mistas
 
@@ -275,7 +275,7 @@ flowchart TD
 > [!bizu]
 > Pense no cifrão como um cadeado posicional. Ele trava rigorosamente o caractere alfanumérico colocado logo à sua direita. Se houver um cifrão antes da letra A, a coluna A não muda. Se houver um cifrão antes do número 1, a linha 1 não muda.
 
-Essa fixação rígida é indispensável quando múltiplos registros da tabela precisam consultar uma mesma célula de referência. Esse é o caso de tabelas salariais que multiplicam os vencimentos de centenas de militares por uma alíquota única de gratificação alojada no topo da planilha.
+Essa fixação rígida é indispensável quando múltiplos registros da tabela precisam consultar uma mesma célula de referência. Esse é o caso de tabelas salariais que multiplicam os vencimentos de centenas de funcionários por uma alíquota única de gratificação alojada no topo da planilha.
 
 ### Referências Mistas: Fixando Linha ou Coluna
 
@@ -369,7 +369,7 @@ flowchart LR
 > [!atencao]
 > Se o nome da aba contiver espaços em branco, hífen, números isolados ou caracteres gramaticais acentuados, o nome completo da planilha deve ser **envolvido obrigatoriamente por aspas simples**.
 > Veja a diferença:
-> - Nome sem espaço: `=Pelotao!A1` (dispensa aspas simples).
+> - Nome sem espaço: `=Equipe!A1` (dispensa aspas simples).
 > - Nome composto com espaço: `='Escala Diurna'!A1` (exige aspas simples delimitando o nome).
 
 ### Vínculo entre Pastas de Trabalho Distintas (Arquivos Diferentes)

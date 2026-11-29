@@ -44,3 +44,18 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Costura feita (abertura, objetivos, Mapa e Para fixar) e objetivo preenchido. Acrescentados: categorias de funções, função ABS (tópico da ficha sem texto próprio), aninhamento e Inserir Função. Corrigidos: CONTAR.VAZIO também conta fórmulas que devolvem texto vazio (o texto dizia o contrário); CONT.NÚM com valores digitados na fórmula; PI com argumento é recusado na digitação; MODO é função de compatibilidade (MODO.ÚNICO e MODO.MULT); MAIOR/MENOR com k inválido devolve #NÚM! e inversão de argumentos não é erro de sintaxe; separador de milhar retirado das fórmulas; ARRED com negativos; alerta sobre @ e # como separadores retirado. Retiradas legendas numeradas e quadros em excesso. Fixação: de 3 para 6.
+
+Para o revisor: Repetições: PAR e ÍMPAR aparecem em duas partes da própria seção (reduzi a tabela repetida) e a ordem de precedência também é tema da seção de fórmulas e operadores.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Resultados refeitos: ARRED (positivo, zero, negativo, -2,5 → -3), PAR/ÍMPAR afastando do zero, MOD com sinal do divisor (10;-3 → -2; -10;3 → 2), TRUNCAR x INT em negativos, SOMA com texto literal, SOMASE x SOMASES (posição do intervalo de soma), CONT.NÚM com argumentos diretos, CONTAR.VAZIO com '', MED e MODO (#N/D), MAIOR/MENOR (#NÚM!).

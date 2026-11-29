@@ -8,13 +8,13 @@ edital: ["geral:7.1", "pcpe:2.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-78"
-fontes: ["material-base: informatica/a08"]
+fontes: ["Microsoft. Suporte do Word (support.microsoft.com/word)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a08/s06", "partes": "todas"}]
 blocos: [{"titulo": "Visão Geral das Guias Estruturais Avançadas", "trecho": "informatica/a08/s06"}, {"titulo": "Guia Layout: Geometria da Página e Parágrafos", "trecho": "informatica/a08/s06"}, {"titulo": "Guia Referências: Sumários, Notas de Rodapé e Citações", "trecho": "informatica/a08/s06"}, {"titulo": "Guia Correspondências: Automação por Mala Direta", "trecho": "informatica/a08/s06"}]
 ---
-A confecção de documentos institucionais de alto padrão exige controle dimensional minucioso, padronização técnica de referências bibliográficas e automação na expedição de comunicações oficiais. No Corpo de Bombeiros Militar e na Polícia Militar de Pernambuco, a redação de boletins, planos de operações e portarias requer o domínio simultâneo das guias Layout, Referências e Correspondências.
+A confecção de documentos institucionais de alto padrão exige controle dimensional minucioso, padronização técnica de referências bibliográficas e automação na expedição de comunicações oficiais. Na Defesa Civil e na polícia de Pernambuco, a redação de boletins, planos de operações e portarias requer o domínio simultâneo das guias Layout, Referências e Correspondências.
 
 Nesta seção, você aprofundará o estudo da geometria das páginas no Word. Analisaremos as quebras de seção como ferramenta essencial para alternar orientações e cabeçalhos, a geração automática de sumários analíticos, a distinção entre notas de rodapé (`Alt+Ctrl+F`) e notas de fim (`Alt+Ctrl+D`), além de dissecar o mecanismo da Mala Direta com sua estrutura tripartite e campos dinâmicos de mesclagem.
 
@@ -67,7 +67,7 @@ Um elemento técnico frequentemente cobrado em certames públicos é a **Mediani
 ### Orientação, Tamanho e Colunas
 
 - **Orientação**: Permite alternar a visualização da folha entre **Retrato** (disposição vertical padrão, em que a altura supera a largura) e **Paisagem** (disposição horizontal, em que a largura supera a altura).
-- **Tamanho**: Define o padrão físico da folha. No Brasil e nas corporações públicas, o padrão consagrado é o formato **A4** (medindo precisamente 21 cm de largura por 29,7 cm de altura). Outros formatos admitidos incluem Carta (*Letter*), Ofício (*Legal*) e A5.
+- **Tamanho**: Define o padrão físico da folha. No Brasil e nas instituições públicas, o padrão consagrado é o formato **A4** (medindo precisamente 21 cm de largura por 29,7 cm de altura). Outros formatos admitidos incluem Carta (*Letter*), Ofício (*Legal*) e A5.
 - **Colunas**: Distribui o fluxo do texto em duas, três ou mais colunas paralelas. O usuário pode personalizar a largura individual de cada coluna e ativar uma **Linha entre Colunas** para separação visual nítida.
 
 > [!pegadinha]
@@ -119,7 +119,7 @@ No grupo Organizar da Guia Layout, o usuário calibra o comportamento geométric
 
 ## Guia Referências: Sumários, Notas de Rodapé e Citações
 
-A Guia Referências congrega utilitários técnicos para conferir rigor metodológico e rastreabilidade a teses, relatórios de sindicância e monografias militares.
+A Guia Referências congrega utilitários técnicos para conferir rigor metodológico e rastreabilidade a teses, relatórios de sindicância e monografias.
 
 ```mermaid Ferramentas da Guia Referências
 flowchart TD
@@ -201,8 +201,8 @@ No Documento Principal, os dados variáveis são inseridos através de **Campos 
 > `<<Nome>>`, `<<Endereço>>`, `<<Posto_Graduação>>`, `<<Matrícula>>`
 
 Durante a edição, o redator lê o modelo estruturado:
-"Convocamos o militar `<<Nome>>`, matrícula nº `<<Matrícula>>`, a comparecer ao quartel..."
-Ao executar a mesclagem, o Word produz folhas individuais contendo os nomes e matrículas exatos de cada militar catalogado na planilha de origem.
+"Convocamos o funcionário `<<Nome>>`, matrícula nº `<<Matrícula>>`, a comparecer ao escritório..."
+Ao executar a mesclagem, o Word produz folhas individuais contendo os nomes e matrículas exatos de cada funcionária catalogado na planilha de origem.
 
 ```mermaid Estrutura visual de campos na Mala Direta
 flowchart LR
@@ -225,8 +225,8 @@ O fluxo sistemático na Guia Correspondências desdobra-se nos seguintes passos:
 6. **Concluir e Mesclar**: Botão final que encerra a operação. Permite gerar um novo arquivo documental com todas as páginas mescladas (*Editar Documentos Individuais*), enviar o lote diretamente para a impressora ou disparar mensagens de correio eletrônico personalizadas via Outlook.
 
 > [!exemplo]
-> **Exemplo de Aplicação Prática de Mala Direta nas Corporações**:
-> Na convocação de 500 candidatos aprovados em concurso militar, o setor de recursos humanos elabora uma única folha de ofício contendo os campos `<<Nome_Candidato>>`, `<<Cargo>>` e `<<Data_Apresentacao>>`. Ao conectar o arquivo à planilha do Excel e acionar Concluir e Mesclar, o Word gera automaticamente as 500 cartas nominais individualizadas em poucos segundos.
+> **Exemplo de Aplicação Prática de Mala Direta nas Instituições**:
+> Na convocação de 500 candidatos aprovados em concurso público, o setor de recursos humanos elabora uma única folha de ofício contendo os campos `<<Nome_Candidato>>`, `<<Cargo>>` e `<<Data_Apresentacao>>`. Ao conectar o arquivo à planilha do Excel e acionar Concluir e Mesclar, o Word gera automaticamente as 500 cartas nominais individualizadas em poucos segundos.
 
 > [!atencao]
 > **Criação de Envelopes e Etiquetas**: No primeiro grupo da Guia Correspondências (*Criar*), o usuário dispõe de botões para imprimir envelopes postais com remetente e destinatário demarcados, bem como cartelas padronizadas de etiquetas adesivas de endereçamento.

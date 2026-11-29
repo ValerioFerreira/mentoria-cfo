@@ -1,0 +1,62 @@
+{
+  "secao": "fisica/carga-eletrica-lei-coulomb-campo-eletrico",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-50",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_fisica_104_8d034a",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Duas cargas puntiformes, de 2 µC e 3 µC, estão separadas por 0,3 m no vácuo. Adote k = 9·10^9 N·m²/C². Assinale a opção que apresenta o módulo da força elétrica entre elas.",
+      "alternativas": {
+        "A": "Incorreta. O valor 5,4 N decorre de erro na potência de dez ao elevar a distância ao quadrado.",
+        "B": "Incorreta. O valor 6 N desconsidera a casa decimal proveniente da divisão por 0,09.",
+        "C": "Incorreta. O resultado 0,06 N surge de erro ao dividir por 0,9 em vez de 0,09.",
+        "D": "Correta. A aplicação direta da Lei de Coulomb resulta com rigor matemático no valor de 0,6 N.",
+        "E": "Incorreta. O valor 0,18 N resulta de manipulação indevida dos fatores numéricos do numerador."
+      },
+      "gabarito": "D",
+      "comentario": "A interação eletrostática entre duas cargas puntiformes no vácuo é quantificada pela Lei de Coulomb: F = k · |q1| · |q2| / d². Substituindo os valores fornecidos no Sistema Internacional: F = (9 · 10^9 · 2 · 10^-6 · 3 · 10^-6) / (0,3)². No numerador, temos 9 · 2 · 3 · 10^(9-6-6) = 54 · 10^-3 N·m². No denominador, (0,3)² = 0,09 m² = 9 · 10^-2 m². Efetuando a divisão: F = (54 · 10^-3) / (9 · 10^-2) = 6 · 10^-1 = 0,6 N. A alternativa D é a única que expressa com exatidão a intensidade da força elétrica.",
+      "trecho": "fisica/a14/s01"
+    },
+    {
+      "id": "mentoria_mcn_fisica_105_5a7bdf",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Duas esferas condutoras idênticas, isoladas, têm cargas +6 µC e −2 µC. São postas em contato e depois separadas. Assinale a opção que apresenta a carga final de cada esfera.",
+      "alternativas": {
+        "A": "Incorreta. O valor +3 µC decorre de média aritmética incorreta desrespeitando o sinal negativo.",
+        "B": "Correta. A carga total líquida de +4 µC divide-se igualmente em duas partes de +2 µC cada.",
+        "C": "Incorreta. O valor +8 µC resulta da soma dos módulos sem considerar o sinal algébrico da carga negativa.",
+        "D": "Incorreta. O valor +4 µC representa a carga total do conjunto antes da repartição igual entre as esferas.",
+        "E": "Incorreta. A hipótese de 0 µC suporia neutralização mútua que só ocorreria com cargas iniciais de mesmo módulo."
+      },
+      "gabarito": "B",
+      "comentario": "Pelo princípio da conservação da carga elétrica, a quantidade líquida de carga de um sistema isolado permanece invariável: Q_total = (+6 µC) + (−2 µC) = +4 µC. Sendo as esferas metálicas idênticas e isoladas, quando são postas em contato mútuo os elétrons livres redistribuem-se até que ambas atinjam o mesmo potencial elétrico de equilíbrio. Nesse estado, a carga total reparte-se igualmente entre os dois corpos condutores: q' = Q_total / 2 = +4 µC / 2 = +2 µC. A alternativa B é a correta.",
+      "trecho": "fisica/a14/s01"
+    },
+    {
+      "id": "mentoria_mcn_fisica_106_2bfcba",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma carga puntiforme de 4 µC, no vácuo, cria campo elétrico em um ponto a 0,6 m de distância. Adote k = 9·10^9 N·m²/C². Assinale a opção que apresenta o módulo do campo elétrico nesse ponto.",
+      "alternativas": {
+        "A": "Incorreta. O valor 6,0 · 10^4 N/C decorre de simplificação fracionária incorreta na divisão dos termos.",
+        "B": "Correta. A aplicação da fórmula do campo elétrico pontual fornece com precisão o valor de 1,0 · 10^5 N/C.",
+        "C": "Incorreta. O valor 1,0 · 10^6 N/C comete equívoco de uma ordem de grandeza na potência de dez.",
+        "D": "Incorreta. O valor 1,0 · 10^4 N/C resulta de divisão indevida por um fator dez adicional no denominador.",
+        "E": "Incorreta. O valor 2,4 · 10^4 N/C decorre de esquecer de elevar a distância ao quadrado no denominador."
+      },
+      "gabarito": "B",
+      "comentario": "A intensidade do campo elétrico gerado por uma carga puntiforme Q no vácuo a uma distância radial d é dada por E = k · |Q| / d². Substituindo os dados fornecidos: k = 9 · 10^9 N·m²/C², |Q| = 4 µC = 4 · 10^-6 C e d = 0,6 m. Temos E = (9 · 10^9 · 4 · 10^-6) / (0,6)² = (36 · 10^3) / 0,36. Como 36 / 0,36 = 100 = 10^2, obtemos E = 10^2 · 10^3 = 1,0 · 10^5 N/C. A alternativa B expressa o resultado exato.",
+      "trecho": "fisica/a14/s01"
+    }
+  ]
+}

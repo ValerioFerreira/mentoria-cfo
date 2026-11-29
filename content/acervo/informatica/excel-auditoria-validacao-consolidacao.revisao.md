@@ -25,3 +25,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Costura feita e objetivo preenchido. Retiradas as partes Quadro Sinóptico (virou o Mapa) e Questões Comentadas (questão não vai na teoria), e as linhas e questões sobre VF/VP, que pertencem à seção de funções financeiras; blocos atualizado. Acrescentados precedente e dependente, setas vermelhas, Mostrar Fórmulas, Verificação de Erros, outras formas de consolidar e Power Query. Corrigidos: Contagem na consolidação; restrição dos vínculos (origem e destino na mesma planilha). Fixação refeita: 3 do banco e 1 inédita.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Conferidos: precedentes x dependentes e setas, Avaliar Fórmula, Ctrl + acento grave, Consolidar (posição x categoria; vínculos impossíveis na mesma planilha), critérios de validação, botões de Parar/Aviso/Informações, Circular Dados Inválidos.

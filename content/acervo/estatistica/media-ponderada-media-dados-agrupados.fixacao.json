@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/media-ponderada-media-dados-agrupados",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-33",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3149462",
+      "gabarito": "A",
+      "comentario": "Converte-se a média em soma. Para ter média 95% em 7 amostras, a soma deve ser 7 · 95 = 665. Os cinco primeiros dias, com média 97%, somam 5 · 97 = 485. Faltam 665 − 485 = 180 para as duas coletas restantes, cuja média é 180/2 = 90%. É o problema clássico de grupos: soma total menos soma já obtida, dividida pela quantidade que falta.",
+      "alternativas": {
+        "A": "Correta. 7 · 95 = 665, 5 · 97 = 485, e (665 − 485)/2 = 90.",
+        "B": "Incorreta. 92% resultaria numa soma total de 485 + 184 = 669, acima dos 665 necessários.",
+        "C": "Incorreta. Com 94% nas duas últimas, a soma seria 485 + 188 = 673, e a média passaria de 96%.",
+        "D": "Incorreta. Com 96% nas duas últimas, a média semanal seria acima de 96%, não 95%.",
+        "E": "Incorreta. 98% elevaria a média semanal para mais de 97%, o oposto do que se pede."
+      },
+      "trecho": "estatistica/a01/s03"
+    },
+    {
+      "id": "tec_520589",
+      "gabarito": "B",
+      "comentario": "A soma das notas dos 48 presentes é 48 · 7,2 = 345,6. Na afirmação I, o máximo ocorre se os 8 ausentes tirarem 10: (345,6 + 80)/56 = 425,6/56 = 7,6, e a afirmação é verdadeira. Na II, só 4 dos ausentes fazem a prova e tiram 10, e os outros 4 ficam com nota zero; contando os 56 agentes, a média é (345,6 + 40)/56 ≈ 6,89, menor que 7,0, e a afirmação é verdadeira. Na III, os 8 ausentes têm zero: 345,6/56 ≈ 6,17, e não 6,8, o que a torna falsa. Valem I e II.",
+      "alternativas": {
+        "A": "Incorreta. A afirmação II também é verdadeira, pois com 4 notas máximas a média fica em cerca de 6,89, abaixo de 7,0.",
+        "B": "Correta. I e II são verdadeiras, e a III é falsa, porque a média com 8 zeros é cerca de 6,17.",
+        "C": "Incorreta. A III é falsa, pois 345,6 dividido por 56 dá cerca de 6,17, e não 6,8.",
+        "D": "Incorreta. A afirmação I é verdadeira, e a III, falsa, o que contraria essa combinação.",
+        "E": "Incorreta. A III é falsa, então nem todas as afirmações são verdadeiras."
+      },
+      "trecho": "estatistica/a01/s03"
+    },
+    {
+      "id": "tec_3771319",
+      "gabarito": "A",
+      "comentario": "É uma média ponderada: as notas são multiplicadas pelos pesos, somam-se os produtos e divide-se pela soma dos pesos. Os produtos são 6 · 2 = 12, 8 · 3 = 24 e 7 · 5 = 35, que somam 71. A soma dos pesos é 2 + 3 + 5 = 10. A média ponderada é 71/10 = 7,1. A média simples, (6 + 8 + 7)/3 = 7, seria um erro, porque ignora os pesos.",
+      "alternativas": {
+        "A": "Correta. (12 + 24 + 35)/10 = 7,1.",
+        "B": "Incorreta. 6,9 não resulta da divisão de 71 por 10.",
+        "C": "Incorreta. 7,8 passa do valor correto, 71 ÷ 10 = 7,1; a nota mais alta (8) tem só 3 dos 10 pesos, e a entrevista, com peso 5, puxa a média para perto de 7.",
+        "D": "Incorreta. 7,5 não corresponde à soma ponderada dos produtos pela soma dos pesos.",
+        "E": "Incorreta. 7,0 é a média simples das três notas, que ignora os pesos."
+      },
+      "trecho": "estatistica/a01/s03"
+    }
+  ]
+}

@@ -1,141 +1,117 @@
 ---
 id: "lingua-espanhola/heterogenericos"
 titulo: "Heterogenéricos"
-objetivo: ""
+objetivo: "Reconhecer substantivos que mudam de gênero entre espanhol e português e ajustar a concordância de artigos e adjetivos."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a13", "paginas": "41-43"}, {"aula": "lingua-espanhola/a06", "paginas": "25-26"}]
 edital: ["geral:11.3"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-58, AGENTE-MATC-65"
-fontes: ["Real Academia Española (RAE). Diccionario de la lengua española. 23ª ed. Madrid: Espasa, 2014.", "Seco, Manuel. Diccionario de dudas y dificuldades de la lengua española. Madrid: Espasa-Calpe, 2011.", "Nueva Gramática de la Lengua Española - RAE", "Gramática Descriptiva de la Lengua Española - Bosque e Demonte"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-MATC-58, AGENTE-MATC-65, AGENTE-ESCRITA-07"
+fontes: ["RAE e ASALE, Diccionario panhispánico de dudas, verbete género — https://www.rae.es/dpd/g%C3%A9nero — consultado em 2026-11-24", "RAE e ASALE, Diccionario de la lengua española, verbete énfasis — https://dle.rae.es/%C3%A9nfasis — consultado em 2026-11-24"]
+notas: "Reescrita na correção: as duas partes repetiam a mesma lista; os títulos de blocos foram mantidos. Tamanho acima da faixa usual (929/750) porque as tabelas bilíngues contam as duas línguas e o texto cobre conceito, listas e aplicação."
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a13/s03", "partes": ["Heterogenéricos: A Mudança de Gênero Gramatical"]}, {"trecho": "lingua-espanhola/a06/s02", "partes": ["Substantivos Heterogenéricos"]}]
 blocos: [{"titulo": "Heterogenéricos: A Mudança de Gênero Gramatical", "trecho": "lingua-espanhola/a13/s03"}, {"titulo": "Substantivos Heterogenéricos", "trecho": "lingua-espanhola/a06/s02"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Heterogenéricos (*heterogenéricos*) são substantivos que têm forma parecida e o mesmo sentido em espanhol e em português, mas **gêneros diferentes**. O que é masculino de um lado é feminino do outro. O tema cai muito porque um único substantivo mal classificado estraga o artigo, o adjetivo e o pronome da frase inteira, tanto na leitura quanto nas questões de tradução e concordância.
+
+> [!objetivos]
+> - Definir heterogenérico e separá-lo de outras divergências entre as duas línguas.
+> - Reconhecer terminações que indicam o gênero em espanhol, como -aje, -or e -umbre.
+> - Memorizar os substantivos isolados mais cobrados.
+> - Ajustar artigos, demonstrativos e adjetivos ao gênero de cada língua.
 
 ## Heterogenéricos: A Mudança de Gênero Gramatical
 
-Os vocábulos heterogenéricos são palavras que mantêm significado equivalente nos dois idiomas, mas **mudam de gênero gramatical ao cruzar a fronteira linguística**. Um substantivo masculino em espanhol torna-se feminino em português, e vice-versa.
+Gênero gramatical é a classificação do substantivo em masculino ou feminino, que se revela nas palavras que o acompanham. Nos nomes de coisas, ele não tem ligação com sexo: é um hábito de cada língua. Por isso a ponte é feminina em português, e *el puente* é masculino em espanhol.
 
-Ao redigir ou traduzir orações com heterogenéricos, o candidato deve ajustar obrigatoriamente todos os artigos, pronomes demonstrativos e adjetivos concordantes ao gênero da língua de chegada.
+Para descobrir o gênero numa frase espanhola, olhe os acompanhantes. *El*, *un*, *este* e adjetivos em -o apontam o masculino. *La*, *una*, *esta* e adjetivos em -a apontam o feminino.
 
-### Substantivos Masculinos em Espanhol e Femininos em Português
+> [!exemplo] A concordância segue a língua em que se escreve
+> Espanhol: *El puente nuevo quedó cerrado.* Português: **A ponte nova ficou fechada.**
+> Espanhol: *La sal está húmeda.* Português: **O sal está úmido.**
 
-A Real Academia Española identifica padrões morfológicos claros que determinam o gênero masculino em espanhol para palavras que o português consagrou como femininas:
+Três cuidados delimitam o conceito:
 
-1. **Substantivos terminados em -OR**: com raras exceções (como *la flor* e *la labor*), os vocábulos terminados em -or são masculinos em espanhol:
-   - *el color* (a cor)
-   - *el dolor* (a dor)
-   - *el valor* (a coragem / a bravura)
-   - *el sabor* (o sabor)
-   - *el olor* (o odor / o cheiro)
-2. **Substantivos terminados em -AJE**: todos os substantivos derivados que encerram com o sufixo -aje são invariavelmente masculinos em espanhol:
-   - *el viaje* (a viagem)
-   - *el coraje* (a coragem)
-   - *el equipaje* (a bagagem)
-   - *el mensaje* (a mensagem)
-   - *el lenguaje* (a linguagem)
-   - *el aterrizaje* (a aterrissagem)
-3. **Outros substantivos de uso frequente**:
-   - *el puente* (a ponte)
-   - *el énfasis* (a ênfase)
-   - *el estreno* (a estreia)
-   - *el aguardiente* (a aguardente)
-   - *el lapicero* (a lapiseira)
-   - *el cutis* (a cútis)
-   - *el árbol* (a árvore)
-   - *el fraude* (a fraude)
-   - *el origen* (a origem)
+- A palavra precisa ser equivalente nos dois idiomas. Se o sentido muda, o problema é de significado (falso cognato), e não apenas de gênero.
+- O artigo *el* antes de feminino iniciado por *a* tônica não muda o gênero. *El agua* continua feminina: *el agua fría*.
+- A diferença aparece também no plural: *los árboles* (as árvores).
 
-### Substantivos Femininos em Espanhol e Masculinos em Português
+### Masculinos em espanhol e femininos em português
 
-Em sentido inverso, diversas palavras que o português trata no gênero masculino são categoricamente femininas no castelhano:
+Duas terminações resolvem boa parte dos casos. Os substantivos formados com o sufixo **-aje** são masculinos, enquanto os correspondentes portugueses em -agem são femininos. Os abstratos em **-or** que em português viraram femininos, como cor e dor, seguem masculinos em espanhol.
 
-1. **Substantivos terminados em -UMBRE**: todas as palavras terminadas no sufixo derivacional -umbre são femininas:
-   - *la costumbre* (o costume)
-   - *la cumbre* (o cume / o topo da montanha)
-   - *la legumbre* (o legume)
-   - *la certidumbre* (a certeza / a convicção)
-2. **Substantivos femininos essenciais de prova**:
-   - *la leche* (o leite)
-   - *la sangre* (o sangue)
-   - *la miel* (o mel)
-   - *la sonrisa* (o sorriso)
-   - *la nariz* (o nariz)
-   - *la baraja* (o baralho de cartas)
-   - *la cárcel* (o cárcere / a prisão)
-   - *la señal* (o sinal / a placa)
-   - *la alarma* (o alarme)
-   - *la sal* (o sal de cozinha)
-   - *la paradoja* (o paradoxo)
+A tabela a seguir reúne os casos por terminação e os principais substantivos avulsos.
 
-```mermaid Regras morfológicas dos heterogenéricos
-flowchart LR
-    HETERO[Heterogenéricos por Sufixo] --> MASC[Masculinos em Espanhol: el]
-    HETERO --> FEM[Femininos em Espanhol: la]
-    
-    MASC --> SUF_OR[Terminados em -OR: el color, el dolor]
-    MASC --> SUF_AJE[Terminados em -AJE: el viaje, el mensaje]
-    FEM --> SUF_UMBRE[Terminados em -UMBRE: la costumbre, la cumbre]
-```
+| Grupo | Em espanhol (masculino) | Em português (feminino) |
+| --- | --- | --- |
+| Sufixo -aje | *el viaje*, *el equipaje*, *el mensaje* | a viagem, a bagagem, a mensagem |
+| Sufixo -aje | *el paisaje*, *el lenguaje*, *el aterrizaje* | a paisagem, a linguagem, a aterrissagem |
+| Terminação -or | *el color*, *el dolor* | a cor, a dor |
+| Avulsos | *el puente*, *el árbol*, *el origen* | a ponte, a árvore, a origem |
+| Avulsos | *el estreno*, *el desorden*, *el estante* | a estreia, a desordem, a estante |
+| Avulsos | *el equipo*, *el análisis*, *el énfasis* | a equipe, a análise, a ênfase |
+| Avulsos | *el cutis*, *el aguardiente*, *el lapicero* | a cútis, a aguardente, a lapiseira |
 
-> [!atencao]
-> Observe a análise da frase clássica de concurso:
-> *"Los orígenes de la hamburguesa son inciertos."*
-> - *orígenes*: é masculino em espanhol (*los orígenes*), mas feminino em português (*as origens*).
-> - *hamburguesa*: é feminino em espanhol (*la hamburguesa*), mas masculino em português (*o hambúrguer*).
-> Ao traduzir a oração para o português, a concordância exige: *"As origens do hambúrguer são incertas."*
+Nem todo nome em -or é masculino: *la flor*, *la coliflor* (a couve-flor) e *la labor* são femininos. Os dois primeiros coincidem com o português. Já *la labor* é heterogenérico, porque corresponde a **o labor** (o trabalho).
 
-| Vocábulo em Espanhol | Gênero Espanhol | Vocábulo em Português | Gênero Português | Regra Aplicável |
-|---|---|---|---|---|
-| *el color* | Masculino | *a cor* | Feminino | Sufixo -OR é masculino em espanhol |
-| *el viaje* | Masculino | *a viagem* | Feminino | Sufixo -AJE é masculino em espanhol |
-| *el puente* | Masculino | *a ponte* | Feminino | Substantivo heterogenérico direto |
-| *la sangre* | Feminino | *o sangue* | Masculino | Substantivo vital feminino em espanhol |
-| *la leche* | Feminino | *o leite* | Masculino | Substantivo alimentar feminino em espanhol |
-| *la costumbre* | Feminino | *o costume* | Masculino | Sufixo -UMBRE é feminino em espanhol |
-| *la nariz* | Feminino | *o nariz* | Masculino | Anatomia facial feminina em espanhol |
-
-
-> [!resolvido]
-> Questão Prática de Vocabulário: Ao ler o trecho *El agricultor decidió abonar la tierra con abono natural y llevar abrigo para protegerse del frío*, o candidato que estuda decorando listas sem contexto pode hesitar. Como se traduzem os termos destacados?
-> **Resolução Passo a Passo**:
-> 1. O verbo *abonar* significa adubar ou fertilizar a lavoura, e o substantivo *abono* traduz-se como adubo orgânico.
-> 2. O vocábulo *abrigo* refere-se a um casaco ou agasalho térmico.
-> 3. Outros contrastes fundamentais da rotina incluem: *apagar* a luz (desligar interruptor) versus *borrar* anotações com borracha; *bolso* (bolsa feminina) versus *bolsillo* (bolso de roupa); *esposas* (algemas policiais ou cônjuges); *berro* (agrião) versus grito; e *barata* (preço módico de itens de feira, como a batata ou a cana) versus a praga doméstica *cucaracha*.
-> **Conclusão**: O sentido real de cada termo decorre da análise semântica estrutural da oração.
+> [!bizu]
+> Em português, a viagem é **ela**. Em espanhol, *el viaje* é **ele**. Vale para o par -agem e -aje.
 
 ## Substantivos Heterogenéricos
 
-Os heterogenéricos constituem um dos temas mais recorrentes nas provas de concurso. Trata-se de vocábulos que possuem gêneros gramaticais divergentes entre o espanhol e o português.
+O caminho inverso também é frequente: nomes femininos em espanhol que o português trata no masculino. Aqui a terminação mais útil é **-umbre**, que forma femininos: *la costumbre* (o costume), *la cumbre* (o cume), *la legumbre* (o legume), *la lumbre* (o lume).
 
-> [!atencao]
-> Nos substantivos heterogenéricos, o gênero não se deduz pela terminação em português. Ao traduzir mentalmente, o candidato desatento erra a concordância dos adjetivos e pronomes no texto em espanhol.
+A terminação indica o gênero em espanhol, mas não garante o contraste. *La certidumbre* é feminina, e a tradução usual, a certeza, também é. Nesse par não há heterogenérico.
 
-Principais substantivos masculinos em espanhol que são femininos em português:
-- *El aguardiente* (a aguardente)
-- *El color* (a cor)
-- *El dolor* (a dor)
-- *El puente* (a ponte)
-- *El árbol* (a árvore)
-- *El origen* (a origem)
-- *El viaje* (a viagem)
-- *El mensaje* (a mensagem)
-- *El desorden* (a desordem)
+Os demais precisam ser memorizados. O quadro abaixo os separa por campo de uso.
 
-Principais substantivos femininos em espanhol que são masculinos em português:
-- *La baraja* (o baralho)
-- *La cárcel* (o cárcere / a prisão)
-- *La leche* (o leite)
-- *La miel* (o mel)
-- *La sangre* (o sangue)
-- *La sonrisa* (o sorriso)
-- *La señal* (o sinal)
-- *La sal* (o sal)
-- *La nariz* (o nariz)
-- *La costumbre* (o costume)
+| Campo | Em espanhol (feminino) | Em português (masculino) |
+| --- | --- | --- |
+| Alimentos | *la leche*, *la miel*, *la sal* | o leite, o mel, o sal |
+| Corpo | *la sangre*, *la nariz*, *la hiel* | o sangue, o nariz, o fel |
+| Expressão | *la sonrisa*, *la protesta*, *la paradoja* | o sorriso, o protesto, o paradoxo |
+| Avisos | *la señal*, *la alarma* | o sinal, o alarme |
+| Outros | *la baraja*, *la cárcel*, *la labor* | o baralho, o cárcere, o labor |
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+O esquema a seguir resume a direção da troca.
+
+```mermaid Direção da troca de gênero por terminação
+flowchart LR
+  H[Heterogenérico] --> M[el em espanhol]
+  H --> F[la em espanhol]
+  M --> A[-aje: el viaje]
+  M --> O[-or: el color]
+  F --> U[-umbre: la costumbre]
+```
+
+### Como isso aparece nas questões
+
+O enunciado costuma pedir o item que contém um heterogenérico, o artigo correto ou a tradução de um trecho. Resolva em duas etapas: identifique o gênero em espanhol e compare com a palavra portuguesa. Em seguida, confira cada acompanhante.
+
+Veja a frase *Las señales del puente antiguo no funcionan*. *Señales* é feminino (*las*) e vira **os sinais**. *Puente* é masculino (*del*, *antiguo*) e vira **a ponte antiga**. A versão correta é: **Os sinais da ponte antiga não funcionam.**
+
+> [!pegadinha]
+> A alternativa errada copia o gênero do português: *la viaje*, *el leche*, *la color*, *el costumbre*. Outra armadilha é incluir *la flor* ou *el problema* na lista: eles têm o mesmo gênero nas duas línguas e **não** são heterogenéricos.
+
+## Mapa da seção
+
+| Situação | Espanhol | Português | Exemplo |
+| --- | --- | --- | --- |
+| Sufixo -aje | masculino | feminino (-agem) | *el mensaje* |
+| Abstratos como cor e dor | masculino | feminino | *el dolor* |
+| Sufixo -umbre | feminino | em geral masculino | *la cumbre* |
+| Avulsos masculinos | masculino | feminino | *el árbol* |
+| Avulsos femininos | feminino | masculino | *la nariz* |
+
+### Para fixar
+
+- Heterogenérico é o substantivo equivalente nas duas línguas que muda de gênero.
+- Os nomes em -aje são masculinos em espanhol: *el viaje*, *el equipaje*.
+- *El color* e *el dolor* são masculinos; *la flor* e *la labor* são femininos.
+- Os nomes formados com -umbre são femininos: *la costumbre*, *la legumbre*.
+- *Leche*, *miel*, *sal*, *sangre*, *nariz* e *sonrisa* são femininos em espanhol.
+- *Puente*, *árbol*, *origen* e *equipo* são masculinos em espanhol.
+- Artigo, demonstrativo e adjetivo acompanham o gênero da língua em que a frase está escrita.
+- *El agua* é feminina; o artigo *el* ali se deve à *a* tônica inicial.

@@ -8,7 +8,7 @@ edital: ["geral:7.1", "pcpe:2.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-78"
-fontes: ["material-base: informatica/a08"]
+fontes: ["Microsoft. Suporte do Word (support.microsoft.com/word)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a08/s03", "partes": "todas"}]
@@ -126,7 +126,7 @@ Na seção de páginas personalizadas, o operador digita os intervalos desejados
 
 > [!exemplo]
 > **Exemplo Prático de Sintaxe em Concursos**:
-> Para imprimir as páginas 1 a 4, a página 8 e as páginas 11 a 15 de um boletim militar, a sintaxe formal correta a ser digitada na caixa Páginas é: **`1-4, 8, 11-15`** (ou `1-4; 8; 11-15`). A combinação encadeia intervalos contínuos com pontos isolados de forma simultânea.
+> Para imprimir as páginas 1 a 4, a página 8 e as páginas 11 a 15 de um boletim interno, a sintaxe formal correta a ser digitada na caixa Páginas é: **`1-4, 8, 11-15`** (ou `1-4; 8; 11-15`). A combinação encadeia intervalos contínuos com pontos isolados de forma simultânea.
 
 ## Recursos Adicionais: Compartilhar, Exportar e Opções
 

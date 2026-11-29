@@ -1,21 +1,26 @@
 ---
 id: "matematica/velocidade-media-vazao"
 titulo: "Velocidade média e vazão"
-objetivo: ""
+objetivo: "Calcular velocidade média e vazão, converter km/h em m/s e resolver problemas de encontro e de reservatórios."
 materias: ["matematica"]
 base: [{"aula": "matematica/a03", "paginas": "53-65"}]
 edital: ["geral:1.5", "geral:1.8"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a03"]
+fontes: ["Inmetro. Sistema Internacional de Unidades (SI). Tradução da 9ª edição do BIPM (gov.br/inmetro).", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a03/s05", "partes": ["Velocidade média e conversão entre unidades cinemáticas", "Modelagem de perseguições e travessia de túneis", "Vazão volumétrica e trabalho conjunto", "Reservatórios com enchimento e esvaziamento concorrente", "Resoluções guiadas de problemas contextualizados"]}]
 blocos: [{"titulo": "Velocidade média e conversão entre unidades cinemáticas", "trecho": "matematica/a03/s05"}, {"titulo": "Modelagem de perseguições e travessia de túneis", "trecho": "matematica/a03/s05"}, {"titulo": "Vazão volumétrica e trabalho conjunto", "trecho": "matematica/a03/s05"}, {"titulo": "Reservatórios com enchimento e esvaziamento concorrente", "trecho": "matematica/a03/s05"}, {"titulo": "Resoluções guiadas de problemas contextualizados", "trecho": "matematica/a03/s05"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Velocidade média e vazão são razões entre duas grandezas: distância por tempo e volume por tempo. As duas aparecem em problemas de deslocamento de viaturas, de encontro entre veículos e de enchimento de tanques. A atenção principal está nas unidades e no fato de que, em trabalho conjunto, somam-se as vazões, e não os tempos.
 
+> [!objetivos]
+> - Calcular velocidade média e converter entre km/h e m/s.
+> - Resolver problemas de perseguição, encontro e travessia.
+> - Calcular vazão e o tempo de enchimento ou esvaziamento.
+> - Combinar torneiras e ralos que funcionam ao mesmo tempo.
 ## Velocidade média e conversão entre unidades cinemáticas
 
 A velocidade média (v_m) expressa a razão entre a distância percorrida (Δs) e o tempo transcorrido (Δt): v_m = Δs / Δt.
@@ -109,7 +114,7 @@ Após 36 horas contínuas de operação, cada recipiente conterá exatamente 15 
 
 ## Resoluções guiadas de problemas contextualizados
 
-Acompanhe a aplicação das técnicas em problema contextualizado do serviço de bombeiros.
+Acompanhe a aplicação das técnicas em problema contextualizado do serviço de servidores.
 
 > [!resolvido]
 > **Questão contextualizada:** Durante a contenção de incêndio florestal, um caminhão auto bomba tanque com reservatório de 15.000 litros atua alimentando duas linhas de mangueira simultâneas: a primeira descarrega 250 litros por minuto e a segunda descarrega 150 litros por minuto. Simultaneamente, uma carreta tanque de apoio reabastece a viatura de combate à taxa contínua de 100 litros por minuto. Estando o tanque da viatura inicialmente cheio, em quantos minutos o reservatório se esgotará por completo?
@@ -129,4 +134,24 @@ Acompanhe a aplicação das técnicas em problema contextualizado do serviço de
 > [!exemplo]
 > Quando bombas secundárias entram em operação após o início da ocorrência, parcele o cálculo em etapas cronológicas distintas, deduzindo o saldo da primeira etapa antes de somar as novas vazões.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela reúne as fórmulas.
+
+| Situação | Fórmula | Observação |
+| --- | --- | --- |
+| Velocidade média | v = distância ÷ tempo | km/h ÷ 3,6 = m/s |
+| Encontro em sentidos opostos | somam-se as velocidades | tempo = distância ÷ soma |
+| Perseguição no mesmo sentido | subtraem-se as velocidades | tempo = vantagem ÷ diferença |
+| Travessia de túnel ou ponte | distância = túnel + comprimento do veículo | o veículo precisa sair inteiro |
+| Vazão | Q = volume ÷ tempo | L/s, m³/h |
+| Fontes juntas | somam-se as vazões | ralos entram com sinal negativo |
+
+### Para fixar
+
+- Velocidade média é a distância total dividida pelo tempo total.
+- Para passar de km/h para m/s, divide-se por 3,6; para o inverso, multiplica-se por 3,6.
+- A velocidade média não é a média das velocidades quando os tempos são diferentes.
+- Veículos em sentidos opostos se aproximam com a soma das velocidades.
+- Para atravessar um túnel, o trem percorre o túnel mais o próprio comprimento.
+- Em trabalho conjunto, somam-se as vazões, e não os tempos.

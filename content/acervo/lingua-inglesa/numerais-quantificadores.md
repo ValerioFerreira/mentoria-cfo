@@ -1,24 +1,46 @@
 ---
 id: "lingua-inglesa/numerais-quantificadores"
 titulo: "Numerais e quantificadores"
-objetivo: ""
+objetivo: "Escrever numerais em inglês e escolher quantificadores, too e enough conforme o substantivo e a concordância."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a06", "paginas": "19-27"}]
 edital: ["geral:3.1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-62"
-fontes: ["Cambridge Grammar of English - Carter & McCarthy"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-09"
+fontes: ["Little, a little, few, a few, Cambridge Grammar — https://dictionary.cambridge.org/grammar/british-grammar/little-a-little-few-a-few — consultado em 2026-11-25"]
+notas: "Removidos os quadros de atenção e exemplo sem sentido, montados com vocabulário solto do material-base. Acrescentados cardinais, leitura de decimais e concordância por proximidade. Acima ou perto do teto da faixa: a ficha reúne dez tópicos."
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/a06/s02", "partes": ["O Sistema de Numerais em Inglês: Cardinais, Ordinais e Notação Numérica", "Quantificadores Universais e Distributivos: All, Every e Each", "Os Determinantes Duais: Both, Either e Neither", "Intensificadores e Mensuração de Grau: Too e Enough", "Substantivos Contáveis versus Incontáveis e Seus Quantificadores", "A Regra da Proibição da Dupla Negação", "Exercício Resolvido"]}]
 blocos: [{"titulo": "O Sistema de Numerais em Inglês: Cardinais, Ordinais e Notação Numérica", "trecho": "lingua-inglesa/a06/s02"}, {"titulo": "Quantificadores Universais e Distributivos: All, Every e Each", "trecho": "lingua-inglesa/a06/s02"}, {"titulo": "Os Determinantes Duais: Both, Either e Neither", "trecho": "lingua-inglesa/a06/s02"}, {"titulo": "Intensificadores e Mensuração de Grau: Too e Enough", "trecho": "lingua-inglesa/a06/s02"}, {"titulo": "Substantivos Contáveis versus Incontáveis e Seus Quantificadores", "trecho": "lingua-inglesa/a06/s02"}, {"titulo": "A Regra da Proibição da Dupla Negação", "trecho": "lingua-inglesa/a06/s02"}, {"titulo": "Exercício Resolvido", "trecho": "lingua-inglesa/a06/s02"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Números e quantidades estão em quase todo texto informativo: vítimas atendidas, metros de água, verbas, datas. Em inglês, a forma de escrever esses dados e de dizer "muito", "pouco" ou "cada" segue regras próprias, e as provas as cobram em lacunas, correção de frases e interpretação. Esta seção reúne os numerais, os quantificadores, os usos de *too* e *enough* e o cuidado com a dupla negação.
+
+> [!objetivos]
+> - Ler e escrever numerais cardinais, ordinais e decimais em inglês.
+> - Escolher quantificadores conforme o substantivo seja contável ou incontável.
+> - Concordar o verbo com *all*, *every*, *each*, *both*, *either* e *neither*.
+> - Posicionar corretamente *too* e *enough*.
 
 ## O Sistema de Numerais em Inglês: Cardinais, Ordinais e Notação Numérica
 
 Os numerais quantificam elementos ou indicam ordens sequenciais em relatórios e estatísticas operacionais. A sua representação gráfica em inglês possui convenções ortográficas que diferem diretamente do padrão adotado em língua portuguesa.
+
+### Cardinais
+
+Os **cardinais** respondem à pergunta "quantos?". Os nomes de zero a doze são próprios; de 13 a 19 terminam em *-teen*; as dezenas, em *-ty*. A tabela mostra as formas que costumam gerar dúvida.
+
+| Número | Forma | Atenção |
+| --- | --- | --- |
+| 13 e 30 | *thirteen*, *thirty* | Sufixo *-teen* contra *-ty* |
+| 14 e 40 | *fourteen*, *forty* | *Forty* perde o *u* |
+| 15 e 50 | *fifteen*, *fifty* | *Five* vira *fif-* |
+| 18 e 80 | *eighteen*, *eighty* | Um só *t* |
+| 21 | *twenty-one* | Com hífen |
+| 100 | *a hundred* ou *one hundred* | Sem plural depois de número |
+| 1.000 | *a thousand* | *three thousand people* |
+
+Depois de um número, *hundred*, *thousand* e *million* ficam no singular: *five hundred volunteers*. Sem número determinado, vão para o plural com *of*: *hundreds of houses*, *millions of liters*. No uso britânico, liga-se a última parte com *and* (*two hundred and fifteen*), que o inglês americano muitas vezes omite.
 
 ### Notação Numérica e Pontuação: Milhares e Decimais
 
@@ -29,9 +51,11 @@ Uma das pegadinhas mais imediatas em tabelas e dados numéricos diz respeito ao 
   - *The water level rose by 3.5 meters in two hours.*
   - *About 1,500,000.75 dollars were allocated for emergency civil defense supplies.*
 
+Nos decimais, a vírgula brasileira vira *point*, e as casas são lidas uma a uma: 3.75 é *three point seven five*. Percentuais usam *percent* (*forty percent of the area*). Em anos, é comum ler em pares (*nineteen ninety-five*).
+
 ### Formação dos Números Ordinais
 
-Os números ordinais indicam posições relativas em sequências, datas históricas, séculos e escalões de hierarquia militar. A maioria dos ordinais é formada pelo acréscimo do sufixo **-th** ao numeral cardinal correspondente (*fourth*, *tenth*, *hundredth*). Todavia, existem casos irregulares indispensáveis:
+Os números ordinais indicam posições relativas em sequências, datas históricas, séculos e escalões de hierarquia. A maioria dos ordinais é formada pelo acréscimo do sufixo **-th** ao numeral cardinal correspondente (*fourth*, *tenth*, *hundredth*). Todavia, existem casos irregulares indispensáveis:
 
 - 1st: **first**
 - 2nd: **second**
@@ -72,7 +96,7 @@ Os quantificadores definem o alcance e a distribuição de um grupo de entidades
 
 O termo **all** (todo, todos, tudo) abrange a totalidade de um conjunto. Ele pode modificar substantivos no plural ou substantivos incontáveis:
 - Com substantivos contáveis no plural, exige concordância verbal no plural:
-  - *All firefighters are trained to operate breathing apparatus.* (Todos os bombeiros são treinados).
+  - *All divers are trained to operate breathing apparatus.* (Todos os mergulhadores são treinados).
 - Com substantivos incontáveis, exige concordância verbal no singular:
   - *All evidence was preserved for forensic analysis.* (Toda a evidência foi preservada).
 - A estrutura **all of** é obrigatória antes de pronomes pessoais oblíquos:
@@ -88,7 +112,7 @@ A sintaxe desses termos impõe regras rigorosas:
 | Quantificador | Tipo de Substantivo que Acompanha | Concordância Verbal | Exemplo Prático de Aplicação |
 |---|---|---|---|
 | **all** | Plural contável ou singular incontável | Plural (contáveis) ou Singular (incontáveis) | All doors were locked / All water is clean |
-| **every** | Singular contável obrigatoriamente | Verbo no Singular | Every soldier carries a radio |
+| **every** | Singular contável obrigatoriamente | Verbo no Singular | Every nurse carries a radio |
 | **each** | Singular contável | Verbo no Singular | Each vehicle requires inspection |
 | **each of** | Substantivo plural ou pronome | Verbo no Singular na norma culta | Each of the applicants was interviewed |
 
@@ -106,13 +130,15 @@ Refere-se conjuntamente aos dois elementos. Exige substantivo e verbo no **plura
 
 Refere-se a qualquer um dos dois de modo alternativo. Exige verbo no **singular**:
 - *You can take either road.* (Pode pegar qualquer uma das duas vias).
-- Correlativo **either... or...**: *Either the captain or the lieutenant will deliver the statement.*
+- Correlativo **either... or...**: *Either the manager or the supervisor will deliver the statement.*
 
 ### Neither (Nenhum dos Dois)
 
 Possui sentido negativo intrínseco. Não admite outra negação na frase e rege verbo no **singular**:
 - *Neither suspect confessed to the crime.* (Nenhum dos dois confessou).
 - Correlativo **neither... nor...**: *Neither the driver nor the passenger was injured.*
+
+Em *either... or* e *neither... nor*, o verbo costuma concordar com o sujeito mais próximo: *Neither the manager nor the technicians were at the base.* Com *either of* e *neither of* seguidos de plural, o singular é a forma formal, e o plural aparece no uso informal.
 
 | Determinante Dual | Significado Semântico | Número de Elementos | Concordância Verbal | Conjunção Correlativa |
 |---|---|---|---|---|
@@ -134,8 +160,8 @@ A palavra **too** expressa uma intensidade excessiva, além do desejável para a
   - *There is **too much heat** near the fuel tanks.* (Calor excessivo / substantivo incontável).
   - *There were **too many bystanders** obstructing the way.* (Muitos curiosos obstruindo a via).
 
-> [!bizu]
-> Na linguagem coloquial, a expressão ***not too bad*** possui sentido favorável atenuado ("nada mal" ou "bastante aceitável"). Já a expressão *at stake* indica o que está em jogo em uma missão de alto risco.
+> [!bizu] Too não é very
+> *Very hot* é "muito quente"; *too hot* é quente **demais**, a ponto de impedir algo: *The tea is too hot to drink.*
 
 ### O Operador Enough (Suficiência)
 
@@ -143,7 +169,7 @@ O termo **enough** indica quantidade ou grau suficiente. O ponto de maior incid�
 - **Depois de adjetivos e advérbios**:
   - *The emergency ladder is **long enough** to reach the window.* (A escada é suficientemente longa).
   - *Was the water **cold enough** to cool the engine?* (A água estava fria o bastante?).
-  - *Cadets must run **fast enough** to meet the physical standard.* (Correr com rapidez suficiente).
+  - *Candidates must run **fast enough** to meet the physical standard.* (Correr com rapidez suficiente).
   - Lembre-se de que construções como *\*enough long* ou *\*enough fast* constituem erros gramaticais crassos.
 - **Antes de substantivos**:
   - *We have **enough water** and supplies to assist the victims.* (Água e suprimentos suficientes).
@@ -151,7 +177,7 @@ O termo **enough** indica quantidade ou grau suficiente. O ponto de maior incid�
 
 ## Substantivos Contáveis versus Incontáveis e Seus Quantificadores
 
-A distinção entre substantivos contáveis e incontáveis governa a seleção de quantificadores:
+A distinção entre substantivos contáveis e incontáveis governa a seleção de quantificadores. Uma pergunta resolve a dúvida: é possível dizer *one*, *two*, *three* antes do nome? Se for, o nome é contável.
 
 ### Substantivos Contáveis (*Countable Nouns*)
 
@@ -173,7 +199,7 @@ Designam substâncias homogêneas, materiais, fenômenos e conceitos abstratos. 
 |---|---|---|---|
 | **many** | Contáveis no plural | Grande número | Many victims were assisted by the team. |
 | **much** | Incontáveis no singular | Grande volume ou intensidade | Much fuel was leaked during the accident. |
-| **a few** | Contáveis no plural | Alguns (quantidade moderada positiva) | A few soldiers secured the perimeter. |
+| **a few** | Contáveis no plural | Alguns (quantidade moderada positiva) | A few officers secured the perimeter. |
 | **few** | Contáveis no plural | Quase nenhum (escassez negativa) | Few civilians remained in the flood zone. |
 | **a little** | Incontáveis no singular | Um pouco (suficiente para iniciar) | We still have a little oxygen in the tank. |
 | **little** | Incontáveis no singular | Quase nada (situação crítica de falta) | Little evidence was gathered at the scene. |
@@ -193,24 +219,16 @@ Na norma culta da língua inglesa, uma sentença admite apenas um elemento sint�
 > - Incorreto: *\*The team could not hardly see through the thick smoke.*
 > - Correto: *The team **could hardly see** through the thick smoke.*
 
-> [!atencao]
-> As bancas examinadoras querem testar se o candidato domina substantivos contáveis em oposição a massas incontáveis. Substantivos como *books* (livros novos ou usados), cédulas (*dollar bills*) e mães (*both mothers*) são contáveis no plural: diz-se *a pile of books* (uma pilha de livros). Já *money* e *equipment* são incontáveis. O tempo que o resgate levou não altera essa classificação estrutural.
-
-> [!exemplo]
-> Observe este caso prático de discurso e negação simples:
-> - Em artigo de exame, a revista *The Economist* analisou o debate entre Donald e o juiz Gonzalo Curiel. O texto abordava falsificadores de cédulas (*counterfeiters*) operando em ritmo alarmante (*alarming*).
-> - Joana (Joanna) conversou (*talked*) com as autoridades e fez um apelo público (*plea for peace*). Sob essa condition de estresse, a razão supera o boato (*logic trumps rumors*), permitindo achar a saída.
-> - Falhas de visão de futuro (*lack of foresight*) acumulam prejuízos. A investigação não chateou a corporação, que ofereceu cooperação generosa.
-> - A testemunha não deu informações a ninguém (*She didnt tell anybody* ou *She told nobody*). O uso de duplo negativo geraria erro grave na norma culta padrão. Mesmo diante de provocações de grupos extremistas como o klan, a postura foi firme.
+> [!atencao] Mesma ideia, duas classes
+> *Books* e *dollar bills* se contam (*a pile of books*), mas *money* e *equipment* não: diz-se *much money*, *a piece of equipment*.
 
 ## Exercício Resolvido
 
-A correta aplicação de quantificadores e substantivos prepara o candidato para acertar itens decisivos da prova.
+O exercício abaixo reúne os erros mais comuns com quantificadores em um mesmo trecho.
 
 > [!resolvido]
-> **Questão (Inédita)**
 > Analyze the grammatical correctness of the underlined words in the tactical summary below:
-> *"During the storm, the emergency center received (1) **much calls** reporting fallen trees. The commander noted that there was (2) **too many water** on the main avenue and that (3) **few people** were able to cross the bridge. Fortunately, the department had (4) **equipments enough** to start the clearance immediately."*
+> *"During the storm, the emergency center received (1) **much calls** reporting fallen trees. The coordinator noted that there was (2) **too many water** on the main avenue and that (3) **few people** were able to cross the bridge. Fortunately, the department had (4) **equipments enough** to start the clearance immediately."*
 > 
 > Choose the alternative that correctly identifies the errors and proposes proper replacements:
 > A) Item 1 should be *many calls*; Item 2 should be *too much water*; Item 4 should be *enough equipment*.
@@ -228,4 +246,25 @@ A correta aplicação de quantificadores e substantivos prepara o candidato para
 > 
 > **Gabarito definitivo: Alternativa A.**
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+O esquema abaixo orienta a escolha do quantificador.
+
+```mermaid Escolha do quantificador em inglês
+flowchart TD
+  A[O nome é contável?] -->|Sim| B[many, few, a few, several]
+  A -->|Não| C[much, little, a little]
+  A -->|Ambos| D[a lot of, plenty of, some, any]
+```
+
+### Para fixar
+
+- Em inglês, a vírgula separa milhares e o ponto separa decimais.
+- Depois de número, *hundred*, *thousand* e *million* não levam plural.
+- Os ordinais irregulares incluem *first*, *second*, *third*, *fifth*, *eighth*, *ninth* e *twelfth*.
+- *Every* e *each* pedem singular; *all* concorda com o nome que acompanha.
+- *Both* leva plural; *either* e *neither* tratam de dois elementos.
+- *Many* e *few* servem a contáveis; *much* e *little*, a incontáveis.
+- *A few* e *a little* sugerem quantidade suficiente; *few* e *little*, escassez.
+- *Enough* vem depois do adjetivo e antes do substantivo; *too* indica excesso.
+- *Hardly*, *scarcely* e *barely* já são negativos.

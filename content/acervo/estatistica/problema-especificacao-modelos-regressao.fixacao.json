@@ -1,0 +1,41 @@
+{
+  "secao": "estatistica/problema-especificacao-modelos-regressao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_324_75a591",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Em um modelo de regressão, omite-se uma variável explicativa relevante que é correlacionada com as variáveis incluídas. Assinale a opção que indica a consequência dessa omissão para os estimadores dos coeficientes das variáveis incluídas.",
+      "alternativas": {
+        "A": "Incorreta. Os estimadores continuam assumindo valores numéricos nas estimativas, mas tornam-se sistematicamente incorretos.",
+        "B": "Correta. A omissão de uma variável explicativa relevante correlacionada com as incluídas torna os estimadores tendenciosos (viesados).",
+        "C": "Incorreta. O viés de omissão altera a esperança matemática dos coeficientes, que deixam de coincidir com os parâmetros reais.",
+        "D": "Incorreta. As equações normais continuam solúveis pelo método de MQO, embora os coeficientes resultem estocasticamente distorcidos.",
+        "E": "Incorreta. A perda da propriedade de não-tendenciosidade é a consequência central e mais severa da subespecificação do modelo."
+      },
+      "gabarito": "B",
+      "comentario": "A omissão de variável relevante constitui o erro de subespecificação do modelo. Quando a variável excluída possui correlação linear com as variáveis explicativas remanescentes, os estimadores de mínimos quadrados passam a capturar indiretamente o efeito do fator omitido. A esperança matemática dos estimadores passa a diferir do verdadeiro parâmetro populacional, gerando estimativas tendenciosas (viesadas). A alternativa correta é a letra B.",
+      "trecho": "estatistica/a13/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_325_b70b13",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Em um modelo de regressão, inclui-se uma variável explicativa desnecessária (que não pertence ao modelo verdadeiro). Assinale a opção correta quanto às propriedades dos estimadores dos demais coeficientes.",
+      "alternativas": {
+        "A": "Correta. Os estimadores permanecem não tendenciosos, porém a perda desnecessária de graus de liberdade inflaciona suas variâncias.",
+        "B": "Incorreta. A inclusão de variáveis espúrias não gera viés sistemático nos estimadores das variáveis relevantes do modelo.",
+        "C": "Incorreta. A variância dos estimadores geralmente se eleva em função da inclusão de parâmetros adicionais desnecessários.",
+        "D": "Incorreta. Os parâmetros verdadeiros continuam sendo estimados em torno de seus valores populacionais corretos.",
+        "E": "Incorreta. Os estimadores preservam o caráter não viciado, sendo inverídica a ocorrência de tendenciosidade nas médias."
+      },
+      "gabarito": "A",
+      "comentario": "A inclusão de uma variável explicativa irrelevante é denominada superespecificação. Como o verdadeiro parâmetro associado à variável desnecessária é nulo (beta = 0), as esperanças dos estimadores dos demais coeficientes permanecem iguais aos seus valores verdadeiros (estimadores não tendenciosos). No entanto, o consumo supérfluo de graus de liberdade reduz a eficiência amostral, elevando as variâncias dos estimadores. A resposta correta é a letra A.",
+      "trecho": "estatistica/a13/s03"
+    }
+  ]
+}

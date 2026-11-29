@@ -8,7 +8,7 @@ edital: ["geral:7.6"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a11"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Impress (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a11/s02", "partes": "todas"}]
@@ -151,7 +151,7 @@ flowchart LR
 
 > [!resolvido]
 > **Exercício Resolvido: Condução de Palestra no Auditório com Impress**
-> Em uma palestra institucional para a comunidade sobre prevenção de incêndios residenciais, o palestrante militar está utilizando o LibreOffice Impress. Durante a explanação no slide 4, ele precisa: (1) pausar temporariamente a projeção escurecendo o telão com uma tela preta enquanto responde à dúvida de um cidadão; e (2) em seguida, saltar diretamente para o slide 12 sem passar pelos slides intermediários. Quais comandos de teclado devem ser utilizados pelo palestrante?
+> Em uma palestra institucional para a comunidade sobre prevenção de incêndios residenciais, o palestrante está utilizando o LibreOffice Impress. Durante a explanação no slide 4, ele precisa: (1) pausar temporariamente a projeção escurecendo o telão com uma tela preta enquanto responde à dúvida de um cidadão; e (2) em seguida, saltar diretamente para o slide 12 sem passar pelos slides intermediários. Quais comandos de teclado devem ser utilizados pelo palestrante?
 >
 > **Resolução passo a passo:**
 > 1. *Escurecer a projeção com tela preta:* o palestrante deve pressionar a tecla `B` ou a tecla de ponto (`.`). A tela do telão ficará totalmente preta.

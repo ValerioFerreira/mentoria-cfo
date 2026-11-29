@@ -67,7 +67,7 @@ Nas décadas seguintes, surgiram linhagens com poder de disseminação avassalad
 - Stuxnet (2010): considerado a primeira ciberarma de nível estatal da história. O Stuxnet foi concebido especificamente para sabotar centrífugas de enriquecimento de urânio na usina nuclear de Natanz, no Irã. Ele utilizou quatro vulnerabilidades desconhecidas de dia zero (zero-day exploits), infectou computadores industriais SCADA da Siemens e alterou as rotações mecânicas dos motores sem que os operadores percebessem anomalias nos mostradores.
 
 > [!exemplo]
-> O caso do Stuxnet ilustra o perigo cibernético moderno contra instalações militares e de defesa civil. O malware penetrou em uma rede completamente isolada da Internet (ambiente com separação física air-gapped) por meio de um pen drive contaminado inserido por um prestador de serviço. Uma vez dentro, o verme propagou-se de máquina em máquina até atingir os controladores lógicos programáveis (CLPs) da planta industrial.
+> O caso do Stuxnet ilustra o perigo cibernético moderno contra instalações industriais e de infraestrutura. O malware penetrou em uma rede completamente isolada da Internet (ambiente com separação física air-gapped) por meio de um pen drive contaminado inserido por um prestador de serviço. Uma vez dentro, o verme propagou-se de máquina em máquina até atingir os controladores lógicos programáveis (CLPs) da planta industrial.
 
 ## Bot e Botnet: O Exército de Computadores Zumbis
 

@@ -8,7 +8,7 @@ edital: ["geral:1.3b"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-80"
-fontes: ["material-base: quimica/a02"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a02/s01", "partes": "todas"}]
@@ -256,7 +256,7 @@ flowchart TD
 | Diamagnetismo | Todos os elétrons emparelhados | Repulsão tênue pelo campo externo | Água, sal de cozinha, cobre, ouro |
 | Ferromagnetismo | Domínios magnéticos orientados | Atração intensa com magnetização duradoura | Ferro (Fe), cobalto (Co), níquel (Ni) |
 
-Em ocorrências operacionais com aparelhos de ressonância magnética hospitalar, os bombeiros devem ter cuidado extremo com materiais ferromagnéticos (ferro e aço). Esses materiais são atraídos com violência mortal pelo campo magnético do equipamento.
+Em ocorrências operacionais com aparelhos de ressonância magnética hospitalar, os servidores devem ter cuidado extremo com materiais ferromagnéticos (ferro e aço). Esses materiais são atraídos com violência mortal pelo campo magnético do equipamento.
 
 > [!atencao]
 > Em salas de ressonância magnética, ferramentas de ferro ou aço transformam-se em projéteis de alta velocidade. Materiais paramagnéticos (alumínio) e diamagnéticos (cobre, plástico) não oferecem esse risco cinético perigoso.

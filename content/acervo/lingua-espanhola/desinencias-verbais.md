@@ -1,14 +1,14 @@
 ---
 id: "lingua-espanhola/desinencias-verbais"
 titulo: "Desinências verbais e paradigmas de conjugação"
-objetivo: "Distinguir grafias semelhantes na terceira pessoa do plural, evitando armadilhas de acentuação."
+objetivo: "Decompor formas verbais e reconhecer pessoa, tempo e modo pelas desinências dos paradigmas regulares."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a09", "paginas": "55-71"}]
 edital: ["geral:5.2"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-72"
-fontes: ["Apostila teórica Aula 09 — MentorIA — consultado em 2026-11-01"]
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-08"
+fontes: ["RAE e ASALE, El buen uso del español, Conjugación española — https://www.rae.es/buen-uso-español/conjugación-española — consultado em 2026-11-25", "RAE e ASALE, Diccionario panhispánico de dudas, apéndice 1 Modelos de conjugación verbal — https://www.rae.es/dpd/ayuda/modelos-de-conjugacion-verbal — consultado em 2026-11-24"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-espanhola/a09/s05", "partes": "todas"}]
@@ -37,7 +37,10 @@ A análise estrutural de um verbo regular revela que cada vocábulo é constitu�
 
 ```mermaid Estrutura Morfica do Verbo Regular Espanhol
 flowchart LR
-    R["Raiz Lexical:<br>cant-"] + VT["Vogal Tematica:<br>-a-"] + TM["Tempo e Modo:<br>-ba-"] + PN["Pessoa e Numero:<br>-mos"] --> F["cantabamos"]
+    R["Raiz: cant-"] --> VT["Vogal temática: -á-"]
+    VT --> TM["Tempo e modo: -ba-"]
+    TM --> PN["Pessoa e número: -mos"]
+    PN --> F["cantábamos"]
 ```
 
 > [!bizu]
@@ -50,7 +53,7 @@ flowchart LR
 
 ## O Quadro das Vinte e Duas Formas do Sistema Verbal Espanhol
 
-A gramática descritiva da língua espanhola estrutura o sistema verbal em um conjunto canônico de **vinte e duas formas**, agrupadas conforme a presença de flexão pessoal e o modo de enunciação:
+O quadro didático tradicional organiza o sistema verbal em **vinte e duas formas**, agrupadas conforme a presença de flexão pessoal e o modo de enunciação:
 
 1. **Formas Não Pessoais (5 formas)**:
    - Infinitivo simples (*amar*) e Infinitivo composto (*haber amado*).
@@ -67,8 +70,8 @@ A gramática descritiva da língua espanhola estrutura o sistema verbal em um co
 
 ```mermaid Distribuicao das 22 Formas Verbais no Espanhol
 flowchart TD
-    V22["Sistema Verbal: 22 Formas Canônicas"] --> FNP["5 Formas Nao Pessoais:<br>Infinitivos, Gerundios e Participio"]
-    V22 --> IMP["1 Modo Imperativo:<br>Imperativo Presente"]
+    V22["Sistema verbal: 22 formas"] --> FNP["5 formas não pessoais:<br>infinitivos, gerúndios e particípio"]
+    V22 --> IMP["1 imperativo:<br>presente"]
     V22 --> IND["10 Tempos do Indicativo:<br>5 Simples e 5 Compostos"]
     V22 --> SUB["6 Tempos do Subjuntivo:<br>3 Simples e 3 Compostos"]
 ```
@@ -103,6 +106,37 @@ No modo subjuntivo, os tempos simples organizam-se segundo as seguintes termina�
 > [!atencao]
 > No presente do subjuntivo, as vogais temáticas invertem-se: verbos em *-ar* flexionam com a vogal **e** (*ame, hable*), enquanto verbos em *-er* e *-ir* flexionam com a vogal **a** (*beba, parta*). A confusão entre indicativo e subjuntivo é uma armadilha frequente em questões de múltipla escolha.
 
+### Imperativo
+
+O imperativo tem formas próprias para *tú* e *vosotros*; para *usted*, *nosotros* e *ustedes*, toma o presente de subjuntivo.
+
+| Pessoa | cantar | beber | partir |
+|---|---|---|---|
+| tú | canta | bebe | parte |
+| usted | cante | beba | parta |
+| nosotros | cantemos | bebamos | partamos |
+| vosotros | cantad | bebed | partid |
+| ustedes | canten | beban | partan |
+
+Na proibição, todas as pessoas usam o subjuntivo: *no cantes*, *no bebáis*. Quando o pronome *os* se une ao imperativo de *vosotros*, o *d* cai (*sentaos*), com a exceção de *idos*.
+
+### Os tempos compostos
+
+Os tempos compostos juntam o auxiliar *haber* ao particípio, que não varia (*-ado*, *-ido*). A desinência que informa pessoa, tempo e modo está no auxiliar.
+
+| Tempo composto | yo | nosotros |
+|---|---|---|
+| perfeito composto | he cantado | hemos cantado |
+| mais-que-perfeito | había cantado | habíamos cantado |
+| pretérito anterior | hube cantado | hubimos cantado |
+| futuro composto | habré cantado | habremos cantado |
+| condicional composto | habría cantado | habríamos cantado |
+| perfeito do subjuntivo | haya cantado | hayamos cantado |
+| mais-que-perfeito do subjuntivo | hubiera cantado | hubiéramos cantado |
+| futuro composto do subjuntivo | hubiere cantado | hubiéremos cantado |
+
+O infinitivo e o gerúndio compostos seguem a mesma lógica: *haber cantado* e *habiendo cantado*.
+
 ---
 
 ## Distinções Morfofonéticas Críticas em Concursos
@@ -111,15 +145,15 @@ A semelhança gráfica entre terminações verbais no espanhol gera frequentes e
 
 ```mermaid Diferenciacao das Terminacoes da 3ª Pessoa Plural
 flowchart TD
-    D["Terminacoes em 3ª Pessoa Plural"] --> P1["-aron / -ieron: Preterito Indefinido<br>(amaron, vivieron: passado concluido)"]
-    D --> P2["-aran / -ieran: Imperfeito do Subjuntivo<br>(amaran, vivieran: hipotese sem acento)"]
-    D --> P3["-aran / -iran com tilde (-arán, -irán): Futuro Simples<br>(amarán, vivirán: futuro seguro)"]
-    D --> P4["-arian / -irian: Condicional Simples<br>(amarían, vivirían: futuro do passado)"]
+    D["Terceira pessoa do plural"] --> P1["-aron, -ieron: pretérito indefinido<br>(amaron, vivieron)"]
+    D --> P2["-aran, -ieran: imperfeito do subjuntivo<br>(amaran, vivieran)"]
+    D --> P3["-arán, -erán, -irán: futuro simples<br>(amarán, vivirán)"]
+    D --> P4["-arían, -erían, -irían: condicional<br>(amarían, vivirían)"]
 ```
 
 Observe com extremo rigor:
-- **-aron / -ieron**: marca o pretérito indefinido (passado perfeito). Indica ação totalmente concluída (*los bomberos rescataron a las víctimas*).
-- **-arán / -erán / -irán**: marca o futuro simples do indicativo com acento agudo (*tilde*) na vogal final (*los bomberos rescatarán a las víctimas*).
+- **-aron / -ieron**: marca o pretérito indefinido (passado perfeito). Indica ação totalmente concluída (*los socorristas rescataron a las víctimas*).
+- **-arán / -erán / -irán**: marca o futuro simples do indicativo com acento agudo (*tilde*) na vogal final (*los socorristas rescatarán a las víctimas*).
 - **-aran / -ieran**: marca o pretérito imperfeito do subjuntivo sem acento na terminação (*si rescataran a las víctimas*). A presença ou ausência da tilde separa o futuro do indicativo do passado do subjuntivo.
 - **-arían / -erían / -irían**: marca o condicional simples com acento na letra *i* (*rescatarían a las víctimas*).
 - **-ó (com tilde)**: marca a terceira pessoa do singular do pretérito indefinido (*él habló*, *ella partió*). Não confundir com a terminação *-o* átona da primeira pessoa do presente (*yo hablo*).
@@ -146,7 +180,7 @@ A tabela abaixo sintetiza as equivalências discursivas mais relevantes para a p
 | *Cantaría* | -aría (sobre infinitivo) | Condicional / Futuro do Pretérito | Cantaria |
 | *Cante* | -e (inversão vocálica) | Presente do Subjuntivo | Cante (que ele cante) |
 | *Cantara / Cantase* | -ara / -ase | Pretérito Imperfeito Subjuntivo | Cantasse |
-| *Ha cantado* | *ha* + particípio fixo | Pretérito Perfeito Composto | Tem cantado / cantou (recentemente) |
+| *Ha cantado* | *ha* + particípio fixo | Pretérito Perfeito Composto | Cantou (há pouco) |
 | *Había cantado* | *había* + particípio fixo | Pretérito Mais-que-Perfeito | Havia cantado / cantara |
 
 ---
@@ -169,7 +203,7 @@ A forma *anunciaron* traz a desinência *-aron*, característica indiscutível d
 ---
 
 ### Questão 2 (Adaptada)
-A terminação verbal com acento agudo **-ó** (como em *habló*, *decidió*, *rescató*) indica invariavelmente no castelhano:
+A terminação verbal com acento agudo **-ó** (como em *habló*, *decidió*, *rescató*) indica no castelhano:
 A) Primeira pessoa do singular do presente do indicativo.
 B) Segunda pessoa do singular do imperativo afirmativo.
 C) Terceira pessoa do singular do pretérito perfeito simples (indefinido).
@@ -179,7 +213,7 @@ E) Terceira pessoa do plural do futuro do pretérito.
 **Gabarito: C**
 
 **Comentário detalhado:**
-No sistema verbal espanhol, a desinência oxítona *-ó* identifica de forma categórica a terceira pessoa do singular (*él*, *ella*, *usted*) do pretérito perfeito simples do indicativo em verbos da 1ª conjugação (*habló*, *rescató*) e em formas irregulares acentuadas. A primeira pessoa do presente utiliza a terminação átona *-o* (*hablo*). Portanto, o gabarito correto é a alternativa C.
+No sistema verbal espanhol, a desinência oxítona *-ó* (ou *-ió*) identifica a terceira pessoa do singular (*él*, *ella*, *usted*) do pretérito perfeito simples dos verbos regulares (*habló*, *rescató*, *decidió*). Os pretéritos de radical irregular terminam em *-o* sem acento (*hizo*, *tuvo*). A primeira pessoa do presente usa *-o* átono (*hablo*). Portanto, a alternativa C é a correta.
 
 ---
 
@@ -202,15 +236,15 @@ A distinção morfológica entre *partirán* (futuro simples do indicativo, marc
 
 ```mermaid Mapa Conceitual das Desinencias Verbais
 flowchart TD
-    DES["Desinencias Verbais no Espanhol"] --> ESTR["Estrutura Morfica: Raiz + VT + TM + PN"]
-    DES --> QUAD["22 Formas Canonicas: 5 Nao Pessoais, 1 Imperativo, 10 Indicativo, 6 Subjuntivo"]
-    DES --> TEMP["Paradigmas Simples: Imperfeito (-aba/-ia), Futuro (-are/-ire), Condicional (-aria)"]
-    DES --> DIST["Distincoes Criticas de 3ª Plural: -aron (passado), -aran (futuro), -aran (subjuntivo)"]
+    DES["Desinências verbais"] --> ESTR["Raiz, vogal temática, tempo e pessoa"]
+    DES --> QUAD["22 formas: 5 não pessoais, 1 imperativo, 10 indicativo, 6 subjuntivo"]
+    DES --> TEMP["Imperfeito (-aba, -ía), futuro (-ré), condicional (-ría)"]
+    DES --> DIST["Plural: -aron (passado), -arán (futuro), -aran (subjuntivo)"]
     
-    ESTR --> E1["Raiz preserva significado; desinencias indicam flexoes"]
-    QUAD --> Q1["Tempos compostos combinam haber com participio fixo"]
-    TEMP --> T1["Vogais trocam no presente do subjuntivo (-ar -> e; -er/-ir -> a)"]
-    DIST --> D1["Acento grafico separa futuro (-aran) de imperfeito subjuntivo (-aran)"]
+    ESTR --> E1["Raiz traz o sentido; desinências, a flexão"]
+    QUAD --> Q1["Compostos: haber mais particípio"]
+    TEMP --> T1["Subjuntivo presente troca as vogais"]
+    DIST --> D1["O acento separa futuro de subjuntivo"]
 ```
 
 ---

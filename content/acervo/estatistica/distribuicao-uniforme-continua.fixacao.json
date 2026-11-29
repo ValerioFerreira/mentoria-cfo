@@ -1,0 +1,47 @@
+{
+  "secao": "estatistica/distribuicao-uniforme-continua",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m10/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1014372",
+      "gabarito": "C",
+      "comentario": "Nos modelos lineares generalizados, a variável resposta pertence à família exponencial de distribuições. A distribuição uniforme contínua e a discreta não integram essa família canônica, pois o suporte da densidade depende diretamente dos parâmetros a e b que delimitam o intervalo. A assertiva correta consagra a exclusão técnica da distribuição uniforme do rol de modelos pertencentes à família exponencial.",
+      "alternativas": {
+        "A": "Incorreta porque a distribuição normal pertence integralmente à família exponencial clássica.",
+        "B": "Incorreta visto que o modelo binomial é membro consagrado da família exponencial.",
+        "C": "Correta ao reconhecer que a distribuição uniforme não pertence à família exponencial.",
+        "D": "Incorreta porque a distribuição gama faz parte dos modelos lineares generalizados.",
+        "E": "Incorreta pois a distribuição de Poisson compõe a família exponencial para dados de contagem."
+      },
+      "trecho": "estatistica/a10/s01"
+    },
+    {
+      "id": "tec_2173655",
+      "gabarito": "C",
+      "comentario": "O item está certo. Cada barra cai em exatamente uma de três categorias: A (menor que 10,5 mm), B (de 10,5 a 11,8 mm) ou C (maior que 11,8 mm), com P(A) = 0,20, P(B) = 0,60 e P(C) = 0,20, e as barras são independentes. Contar quantas das 10 barras caem em cada categoria é um problema da distribuição multinomial, a extensão da binomial para mais de dois resultados. Exatamente 5 em A e exatamente 3 em C obriga as outras 2 a ficarem em B. A probabilidade é o número de maneiras de distribuir as barras, 10!/(5! · 2! · 3!) = 3.628.800/1.440 = 2520, vezes 0,2⁵ · 0,6² · 0,2³ = 0,00032 · 0,36 · 0,008. Logo, P = 2520 · 0,00032 · 0,36 · 0,008 ≈ 0,00232, cerca de 0,23%. Observação: numa uniforme em [10, 12] essas chances seriam 0,25, 0,65 e 0,10, mas o item fixa os valores 0,20, 0,60 e 0,20, e o julgamento se faz com eles.",
+      "alternativas": {
+        "C": "Correto ao validar a relevância epistemológica e analítica da teoria das probabilidades.",
+        "E": "Incorreto ao rejeitar a conceituação doutrinária da teoria probabilística no estudo da incerteza."
+      },
+      "trecho": "estatistica/a10/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_274_7635b9",
+      "gabarito": "E",
+      "comentario": "Na distribuição uniforme contínua no intervalo entre 2 e 8, o comprimento total da base mede 8 - 2 = 6 unidades. A média E(X) situa-se no ponto médio do suporte, resultando em (2 + 8) / 2 = 5. A variância obedece à fórmula com denominador doze, calculando-se (8 - 2)² / 12 = 36 / 12 = 3, o que valida as propriedades estruturais da variável.",
+      "alternativas": {
+        "A": "Incorreta ao indicar valores errôneos para a esperança matemática central da distribuição.",
+        "B": "Incorreta ao errar o cálculo da variância e apontar média discrepante do ponto médio.",
+        "C": "Incorreta por confundir a altura da função densidade com a variância populacional da variável.",
+        "D": "Incorreta ao utilizar divisor incorreto na determinação algébrica da dispersão teórica.",
+        "E": "Correta ao assinalar com precisão que a média vale 5 e a variância equivale a 3."
+      },
+      "trecho": "estatistica/a10/s01"
+    }
+  ]
+}

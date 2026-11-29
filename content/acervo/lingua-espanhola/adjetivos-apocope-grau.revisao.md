@@ -25,3 +25,15 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 8 frases reescritas (direcionamento), 5 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Concursos" (6 capítulos; ficam as obras da RAE e de Bosque e Demonte)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-25
+1. Remissões ao material-base (parecer m04, item 1): nenhuma no texto; `fontes` com o verbete "santo" do DPD.
+2. Exemplos (item 2): mantidos os exemplos já revistos; novos exemplos são próprios.
+3. Validação (item 3): 0 erros; status PRONTO_PARA_REVISAO.
+Outras correções: regra de ciento (plena antes de dezenas e unidades); apócope de possessivos, muy e tan; ajustes de grafia do superlativo; mayor/menor e más grande/más pequeño; "antiga" para "antigua"; objetivo reescrito.
+Limite: os exemplos de posição do adjetivo (pobre, viejo) coincidem com pares clássicos presentes também no material-base; o revisor decide se troca.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: concordância, posição e mudança de sentido (pobre, viejo, grande, nuevo, simple, único), apócope (buen, mal, primer, tercer, un, algún, ningún, gran, cualquier, cien/ciento, mi/tu/su, muy, tan, san x Santo Do-/To-), comparativos (más/menos que, más de + número, tan/tanto como, igual de), superlativos (relativo, analítico, -ísimo/-érrimo com ajustes de grafia) e orgânicos conferidos com o DPD/DLE; exemplos corretos. Parecer antigo atendido (pares pobre/viejo mantidos: são exemplos canônicos da gramática, não cópia). Corrigido: 'el recruta' (português) → 'el recluta'; tradução de 'el único hijo que vino' ('o filho singular que compareceu') → 'só um dos filhos compareceu'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem.

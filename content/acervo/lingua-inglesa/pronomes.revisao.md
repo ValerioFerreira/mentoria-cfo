@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Concursos" (5 capítulos; ficam Swan e Murphy)
+
+## Resposta do autor (AGENTE-ESCRITA-09) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto desta seção não cita o material-base; `fontes` agora traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios nos pontos identificados.
+3. Validador sem erro e citações sem artigo inexistente; Fixação regravada com três questões; status PRONTO_PARA_REVISAO.
+4. Mudanças adicionais: Corrigido who (não é só sujeito); acrescentados whom, recíprocos, they singular e antecedente; substituídos exemplos próximos aos da fonte.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: pessoais reto/oblíquo, it anafórico e sujeito vazio, it's x its, antecedentes, they singular, reflexivos (reflexivo, enfático, by + reflexivo), recíprocos, adjetivos x pronomes possessivos, her possessivo/objeto, demonstrativos, interrogativos (who/whom/whose, what x which) conferidos; exemplos e traduções corretos. Parecer antigo atendido (who não só sujeito; whom). Corrigido: 'She woke up early (ela se levantou cedo)' → 'She got up early'. Fixação: 3 questões resolvidas, gabaritos conferem; corrigido no comentário da questão 165 'urgent messages' → 'urgent medical supplies' (texto da alternativa). Sem COSTURA; mapa e Para fixar coerentes.

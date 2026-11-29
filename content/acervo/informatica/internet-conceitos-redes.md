@@ -81,6 +81,7 @@ Os serviços operam preponderantemente sob dois modelos arquiteturais:
 | **Escalabilidade** | Limitada pela capacidade do servidor | Cresce com a entrada de novos participantes |
 | **Segurança e Auditoria** | Alta facilidade de controle e logs | Complexa governança distribuída |
 | **Exemplo Operacional** | Banco de dados central da Polícia Civil | Rede BitTorrent e redes blockchain |
+
 *Tabela 1: Confronto direto entre cliente-servidor e redes distribuídas.*
 
 > [!atencao]
@@ -107,7 +108,7 @@ Quando a tecnologia de transmissão utiliza radiofrequência de curto alcance, a
 
 ### LAN (Local Area Network)
 
-A Rede de Área Local abrange um espaço geográfico restrito e bem delineado. Seus limites físicos estendem-se de alguns metros a poucas centenas de metros, podendo cobrir uma sala de operações, uma residência, o edifício de uma delegacia ou as instalações integradas de um batalhão de bombeiros.
+A Rede de Área Local abrange um espaço geográfico restrito e bem delineado. Seus limites físicos estendem-se de alguns metros a poucas centenas de metros, podendo cobrir uma sala de operações, uma residência, o edifício de uma delegacia ou as instalações integradas de um setor de funcionários.
 
 As principais características técnicas da LAN incluem:
 
@@ -118,7 +119,7 @@ As principais características técnicas da LAN incluem:
 
 Quando a interligação de dispositivos locais utiliza radiofrequência, a rede é denominada **WLAN (Wireless Local Area Network)**.
 
-Existe também o conceito de **CAN (Campus Area Network)**, que representa uma expansão da LAN para interconectar múltiplos edifícios contíguos pertencentes à mesma organização, como a sede integrada do Quartel do Comando Geral e suas diretorias anexas. Para fins de prova, as bancas tratam a CAN como uma variante direta ou agregação de redes locais.
+Existe também o conceito de **CAN (Campus Area Network)**, que representa uma expansão da LAN para interconectar múltiplos edifícios contíguos pertencentes à mesma organização, como a sede integrada da Diretoria-Geral e suas unidades anexas. Para fins de prova, as bancas tratam a CAN como uma variante direta ou agregação de redes locais.
 
 > [!bizu]
 > Em redes locais cabeadas, o protocolo dominante na camada de enlace é o padrão IEEE 802.3 (Ethernet). No padrão sem fio (Wi-Fi), vigora a família IEEE 802.11, que emprega o método CSMA/CA para prevenir colisões eletromagnéticas no meio compartilhado.
@@ -130,7 +131,7 @@ Existe também o conceito de **CAN (Campus Area Network)**, que representa uma e
 
 A Rede de Área Metropolitana cobre o perímetro de uma cidade, município ou grande aglomeração urbana. Seu raio típico varia de alguns quilômetros a dezenas de quilômetros.
 
-A MAN é empregada para interligar redes locais autônomas que pertencem à mesma corporação ou poder público, mas estão situadas em bairros distintos de um mesmo município. Um exemplo prático da administração pública é o sistema metropolitano de videomonitoramento de trânsito e segurança de Recife. As câmeras instaladas nos cruzamentos e as estações de monitoramento dos batalhões enviam imagens em alta definição para o Centro Integrado de Operações de Defesa Social por meio de um anel metropolitano de fibra óptica.
+A MAN é empregada para interligar redes locais autônomas que pertencem à mesma instituição ou poder público, mas estão situadas em bairros distintos de um mesmo município. Um exemplo prático da administração pública é o sistema metropolitano de videomonitoramento de trânsito e segurança de Recife. As câmeras instaladas nos cruzamentos e as estações de monitoramento dos setores enviam imagens em alta definição para o Centro Integrado de Operações de Defesa Social por meio de um anel metropolitano de fibra óptica.
 
 Aspectos cruciais da MAN:
 
@@ -170,9 +171,10 @@ flowchart LR
 | Tipo | Sigla Sem Fio | Alcance Geográfico Típico | Meio e Padrão Típico | Exemplo de Aplicação Prática |
 |---|---|---|---|---|
 | **PAN** | WPAN | Até 10 metros | Bluetooth (IEEE 802.15.1) | Fone tático ligado ao rádio HT |
-| **LAN** | WLAN | Até 1 quilômetro | Par trançado (Ethernet), Wi-Fi (802.11) | Rede interna da 1ª Seção de Bombeiros |
+| **LAN** | WLAN | Até 1 quilômetro | Par trançado (Ethernet), Wi-Fi (802.11) | Rede interna da 1ª Seção de Funcionários |
 | **MAN** | WMAN | 5 a 50 quilômetros | Anel urbano de fibra, WiMAX (802.16) | Sistema de câmeras urbanas de Recife |
-| **WAN** | WWAN | Centenas a milhares de km | Cabos submarinos, satélite, redes móveis | Conexão entre quartéis do interior e a Capital |
+| **WAN** | WWAN | Centenas a milhares de km | Cabos submarinos, satélite, redes móveis | Conexão entre escritórios do interior e a Capital |
+
 *Tabela 2: Síntese comparativa das categorias de redes por abrangência física.*
 
 > [!pegadinha]
@@ -182,11 +184,11 @@ flowchart LR
 
 Além das quatro categorias clássicas consolidadas na literatura técnica, algumas bancas examinadoras citam nomenclaturas complementares:
 
-- **BAN (Body Area Network)**: Rede de dispositivos vestíveis instalados no próprio corpo humano. Opera em distâncias inferiores a um metro. É amplamente empregada no monitoramento biomédico de bombeiros militares em combate a incêndios estruturais, transmitindo frequência cardíaca, oxigenação sanguínea e temperatura corporal para a viatura de comando.
+- **BAN (Body Area Network)**: Rede de dispositivos vestíveis instalados no próprio corpo humano. Opera em distâncias inferiores a um metro. É amplamente empregada no monitoramento biomédico de funcionários em combate a incêndios estruturais, transmitindo frequência cardíaca, oxigenação sanguínea e temperatura corporal para a viatura de comando.
 - **SAN (Storage Area Network)**: Ao contrário das classificações puramente geográficas, a SAN define uma rede de alta velocidade voltada exclusivamente a interligar servidores de aplicação a matrizes de armazenamento de massa (storages de discos e fitas). Utiliza tecnologias especializadas como Fibre Channel e iSCSI para prover acesso a blocos de dados com latência insignificante.
 
 > [!exemplo]
-> Considere uma operação integrada de resgate em um deslizamento de encosta. O bombeiro na área de busca utiliza um sensor de monóxido de carbono e um rádio no colete comunicando-se por Bluetooth com o seu terminal portátil: temos uma **PAN**. Na base móvel montada em um caminhão de comando, quatro computadores conectam-se a um roteador Wi-Fi local para cruzar dados das equipes: temos uma **LAN**. O caminhão de comando envia imagens aéreas de drones para a Prefeitura local por meio da rede óptica municipal de videomonitoramento: temos uma **MAN**. Por fim, a central do município transmite os relatórios estratégicos para o Ministério da Justiça em Brasília por cabos de fibra óptica de longa distância: temos uma **WAN**.
+> Considere uma operação integrada de resgate em um deslizamento de encosta. O funcionário na área de busca utiliza um sensor de monóxido de carbono e um rádio no colete comunicando-se por Bluetooth com o seu terminal portátil: temos uma **PAN**. Na base móvel montada em um caminhão de comando, quatro computadores conectam-se a um roteador Wi-Fi local para cruzar dados das equipes: temos uma **LAN**. O caminhão de comando envia imagens aéreas de drones para a Prefeitura local por meio da rede óptica municipal de videomonitoramento: temos uma **MAN**. Por fim, a central do município transmite os relatórios estratégicos para o Ministério da Justiça em Brasília por cabos de fibra óptica de longa distância: temos uma **WAN**.
 
 ## Mapa da seção
 
@@ -211,5 +213,5 @@ flowchart TD
 - No modelo cliente-servidor, clientes iniciam solicitações e servidores centralizados respondem com dados e serviços.
 - No modelo ponto a ponto (P2P), todos os computadores compartilham recursos simultaneamente como clientes e servidores descentralizados.
 - A abrangência geográfica é o critério exclusivo de classificação de redes em PAN, LAN, MAN e WAN, independentemente da velocidade ou do número de nós.
-- Redes locais (LAN) possuem alta velocidade, baixa latência e administração privada em ambientes como residências, delegacias e quartéis.
+- Redes locais (LAN) possuem alta velocidade, baixa latência e administração privada em ambientes como residências, delegacias e escritórios.
 - Redes de longa distância (WAN) interligam cidades, estados e países por meio de enlaces contratados de operadoras de telecomunicações.

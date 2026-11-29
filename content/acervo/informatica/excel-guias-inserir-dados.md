@@ -8,13 +8,13 @@ edital: ["geral:7.2", "pcpe:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-68"
-fontes: ["content/summaries/informatica/a06.json"]
+fontes: ["Microsoft. Suporte do Excel (support.microsoft.com/excel)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a06/s04", "partes": "todas"}]
 blocos: [{"titulo": "Guia Inserir: Relatórios, Ilustrações e Gráficos", "trecho": "informatica/a06/s04"}, {"titulo": "Guia Layout da Página: Temas e Dimensionamento", "trecho": "informatica/a06/s04"}, {"titulo": "Guia Fórmulas: Biblioteca e Auditoria", "trecho": "informatica/a06/s04"}, {"titulo": "Guia Dados: Conexões, Tratamento e Estrutura de Tópicos", "trecho": "informatica/a06/s04"}]
 ---
-As **Guias Avançadas da Faixa de Opções** proporcionam recursos analíticos indispensáveis para a inteligência de segurança pública e defesa civil. A compilação de grandes matrizes operacionais exige o emprego de tabelas dinâmicas, minigráficos nas células, ferramentas de auditoria matemática e conexão externa com bancos de dados. Dominar as guias Inserir, Layout da Página, Fórmulas e Dados capacita o militar a estruturar painéis gerenciais robustos e confiáveis.
+As **Guias Avançadas da Faixa de Opções** proporcionam recursos analíticos indispensáveis para a inteligência de segurança pública e defesa civil. A compilação de grandes matrizes operacionais exige o emprego de tabelas dinâmicas, minigráficos nas células, ferramentas de auditoria matemática e conexão externa com bancos de dados. Dominar as guias Inserir, Layout da Página, Fórmulas e Dados capacita o funcionário a estruturar painéis gerenciais robustos e confiáveis.
 
 > [!objetivos]
 > - Utilizar os recursos analíticos da Guia Inserir, incluindo tabelas dinâmicas e minigráficos.
@@ -41,7 +41,7 @@ flowchart TD
 - **Tabela Estruturada (Atalho `Ctrl + Alt + T`)**: Converte um bloco de dados comum em uma tabela inteligente com filtros automáticos nos cabeçalhos, formatação zebrada alternada e cálculos automáticos de coluna. Ao inserir uma nova linha na base da tabela estruturada, ela é incorporada automaticamente com expansão dinâmica de fórmulas e regras.
 
 > [!exemplo]
-> Em uma corporação de bombeiros, uma base de dados com 10.000 chamados pode ser sintetizada em segundos por uma Tabela Dinâmica. O analista arrasta o campo "Batalhão" para Linhas, o campo "Tipo de Ocorrência" para Colunas e o campo "Tempo de Resposta" para Valores configurado como Média. O resultado gera um painel cruzado completo sem nenhuma digitação manual de funções.
+> Em uma instituição pública, uma base de dados com 10.000 chamados pode ser sintetizada em segundos por uma Tabela Dinâmica. O analista arrasta o campo "Setor" para Linhas, o campo "Tipo de Ocorrência" para Colunas e o campo "Tempo de Resposta" para Valores configurado como Média. O resultado gera um painel cruzado completo sem nenhuma digitação manual de funções.
 
 ### Grupo Ilustrações
 
@@ -56,7 +56,7 @@ Permite agregar recursos gráficos para valorizar a apresentação do documento:
 |---|---|---|
 | Imagens | Ilustração fotográfica | Registro de ocorrências periciais |
 | Formas | Destaque geométrico | Sinalização de áreas de risco em mapas |
-| SmartArt | Diagramas de processos | Organograma de batalhões e comandos |
+| SmartArt | Diagramas de processos | Organograma de setores e comandos |
 | Instantâneo | Captura de tela direta | Comprovação de telas de sistemas de despacho |
 
 ### Grupo Suplementos e Grupo Links

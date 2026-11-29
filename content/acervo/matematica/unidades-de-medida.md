@@ -1,21 +1,26 @@
 ---
 id: "matematica/unidades-de-medida"
 titulo: "Unidades de comprimento, massa, capacidade, área e volume"
-objetivo: ""
+objetivo: "Converter unidades de comprimento, massa, capacidade, área e volume e relacionar volume, capacidade e massa."
 materias: ["matematica"]
 base: [{"aula": "matematica/a02", "paginas": "10-21"}]
 edital: ["geral:2.2", "pcpe:2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a02"]
+fontes: ["Inmetro. Sistema Internacional de Unidades (SI). Tradução da 9ª edição do BIPM (gov.br/inmetro).", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a02/s01", "partes": ["Prefixos do Sistema Internacional de Unidades", "Grandezas lineares: comprimento, massa e capacidade", "Resolução de problema contextualizado"]}, {"trecho": "matematica/a02/s02", "partes": ["Unidades de área e medidas agrárias", "Unidades de volume e equivalência com capacidade", "Correspondência entre capacidade, volume e massa"]}]
 blocos: [{"titulo": "Prefixos do Sistema Internacional de Unidades", "trecho": "matematica/a02/s01"}, {"titulo": "Grandezas lineares: comprimento, massa e capacidade", "trecho": "matematica/a02/s01"}, {"titulo": "Resolução de problema contextualizado", "trecho": "matematica/a02/s01"}, {"titulo": "Unidades de área e medidas agrárias", "trecho": "matematica/a02/s02"}, {"titulo": "Unidades de volume e equivalência com capacidade", "trecho": "matematica/a02/s02"}, {"titulo": "Correspondência entre capacidade, volume e massa", "trecho": "matematica/a02/s02"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+O Sistema Internacional organiza as medidas em unidades com prefixos de base 10, como quilo, hecto e mili. Saber converter entre elas evita erros em problemas de distância, peso, volume de tanques e área de terrenos. A dificuldade está em lembrar que área e volume mudam de 100 em 100 e de 1.000 em 1.000 a cada degrau.
 
+> [!objetivos]
+> - Reconhecer os prefixos do Sistema Internacional e suas potências de dez.
+> - Converter comprimento, massa e capacidade, de 10 em 10.
+> - Converter área, de 100 em 100, e volume, de 1.000 em 1.000.
+> - Relacionar volume, capacidade e massa da água.
 ## Prefixos do Sistema Internacional de Unidades
 
 O Sistema Internacional de Unidades (SI) padroniza prefixos que indicam fatores de escala decimais aplicáveis às unidades fundamentais. A memorização desses prefixos é cobrada com frequência em questões teóricas e práticas.
@@ -59,7 +64,7 @@ Para converter 54,12 dam em cm, avançam-se três posições para a direita (m, 
 A análise de exercícios contextualizados consolida o procedimento de conversão simultânea de grandezas lineares em situações de prova.
 
 > [!resolvido]
-> **Questão:** Uma equipe de bombeiros militares dispõe de três rolos de mangueira para combate a incêndio: o primeiro mede 0,45 km, o segundo mede 28 dam e o terceiro mede 1.700 dm. Se a guarnição necessita montar linhas operacionais de 25 metros cada, quantas linhas completas poderão ser confeccionadas?
+> **Questão:** Uma equipe de servidores dispõe de três rolos de mangueira para combate a incêndio: o primeiro mede 0,45 km, o segundo mede 28 dam e o terceiro mede 1.700 dm. Se a equipe necessita montar linhas operacionais de 25 metros cada, quantas linhas completas poderão ser confeccionadas?
 >
 > **Resolução:**
 > 1. *Padronização no metro (m):*
@@ -141,4 +146,24 @@ Para fluidos e sólidos diversos, a relação depende da densidade absoluta: d =
 
 Exemplo: um recipiente com 2 L de óleo de densidade 0,8 kg/L terá massa de M = 0,8 · 2 = 1,6 kg. Caso o recipiente contivesse água, a massa totalizaria 2,0 kg.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela resume o fator de cada degrau e as equivalências.
+
+| Grandeza | Fator por degrau | Equivalências úteis |
+| --- | --- | --- |
+| Comprimento, massa, capacidade | 10 | 1 km = 1.000 m; 1 kg = 1.000 g; 1 L = 1.000 mL |
+| Área | 100 | 1 m² = 10.000 cm²; 1 ha = 10.000 m² |
+| Volume | 1.000 | 1 m³ = 1.000 dm³ |
+| Volume e capacidade | — | 1 dm³ = 1 L; 1 m³ = 1.000 L; 1 cm³ = 1 mL |
+| Água | — | 1 L de água tem cerca de 1 kg |
+
+### Para fixar
+
+- Quilo vale 1.000, hecto 100, deca 10, deci 0,1, centi 0,01 e mili 0,001.
+- Em comprimento, massa e capacidade, cada degrau multiplica ou divide por 10.
+- Em área, cada degrau multiplica ou divide por 100.
+- Em volume, cada degrau multiplica ou divide por 1.000.
+- Um decímetro cúbico equivale a um litro, e um metro cúbico, a mil litros.
+- Um hectare tem 10.000 metros quadrados.
+- Um litro de água tem massa de cerca de um quilograma.

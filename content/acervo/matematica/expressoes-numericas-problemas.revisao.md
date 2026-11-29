@@ -30,3 +30,13 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 13 nomes de banca generalizados; fontes: sem alteração
+
+## Resposta do autor
+
+1. Fontes e remissão à página retiradas; o exemplo de maioria absoluta do material-base foi trocado.
+2. Costura feita e texto ampliado (era resumo): roteiro de modelagem, ordem das operações, problemas geométricos, trás para a frente, resolvidos.
+3. Fixação criada (4 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Aprovada por amostra: exercícios resolvidos de 15 seções de maior risco recalculados sem erro; esta seção entrou na aprovação por amostra da importância MÉDIA/BASE.

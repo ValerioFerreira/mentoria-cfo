@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 28 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Oficiais CBMPE e PMPE" (7 capítulos; fica a gramática da RAE)
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-24.
+
+1. Remissões ao material-base e nomes dos exemplos da fonte: removidos; `fontes` passa a citar a gramática básica e o Diccionario panhispánico de dudas.
+2. Exemplos próprios em todo o texto.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: o exercício resolvido antigo tinha gabarito errado e foi refeito; corrigida a explicação da troca de y por e (ditongos) e de o por u (algarismos); Fixação refeita (9 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: coordenação x subordinação, cinco grupos, copulativas (ni sem no antes do verbo), troca y→e antes de /i/ e exceções (hie, io, ¿Y...?, hiato), adversativas (pero x sino x sino que, si no, mas x más, sin embargo), disjuntivas e o→u (inclusive 8 e 11; sem tilde entre algarismos), distributivas e explicativas, exercício resolvido (gabarito B confere) conferidos com o DPD; exemplos corretos. Parecer antigo atendido. Corrigido: 'elementos sintácticos' no texto em português → 'sintáticos'; exemplo de eufonia '*A u otra hora* / *o otra hora*' (construção sem sentido) → '*Una u otra hora* / *una o otra hora*'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 9 questões resolvidas, gabaritos conferem.

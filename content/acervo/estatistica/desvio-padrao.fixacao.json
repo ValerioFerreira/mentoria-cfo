@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/desvio-padrao",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-37",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3299840",
+      "gabarito": "B",
+      "comentario": "As colônias contadas foram 150, 160, 155, 145 e 165. A média é 775/5 = 155. Os desvios são −5, +5, 0, −10 e +10, e a soma dos quadrados é 25 + 25 + 0 + 100 + 100 = 250. Dividindo por 5, a variância é 50, e o desvio padrão é √50 ≈ 7,07 colônias. Esse é o desvio padrão populacional, que é o valor apresentado como resposta nas alternativas. Com o divisor n − 1, o resultado seria √62,5 ≈ 7,91.",
+      "alternativas": {
+        "A": "Incorreta. 8,31 não resulta de nenhuma das versões do cálculo com esses dados.",
+        "B": "Correta. A variância é 250/5 = 50, e o desvio padrão é √50 ≈ 7,07.",
+        "C": "Incorreta. 5,98 não resulta do cálculo com esses dados.",
+        "D": "Incorreta. 10,0 corresponderia a uma variância de 100, o que não confere com a soma 250.",
+        "E": "Incorreta. 4,35 não resulta do cálculo com esses dados."
+      },
+      "trecho": "estatistica/a04/s05"
+    },
+    {
+      "id": "tec_347676",
+      "gabarito": "E",
+      "comentario": "Ao somar uma constante a todos os valores, o desvio padrão não muda, porque cada desvio em relação à média permanece igual. Ao dividir todos os valores por uma constante D, os desvios e o desvio padrão também ficam divididos por D (em módulo). Portanto, depois das duas operações, o desvio padrão não se altera com a soma de N, mas é dividido por D. É a propriedade da transformação linear: o desvio padrão de a·x + b é igual ao módulo de a vezes o desvio padrão de x.",
+      "alternativas": {
+        "A": "Incorreta. O desvio padrão não se altera com a soma, mas se altera com a divisão por D.",
+        "B": "Incorreta. A soma de N não é aplicada ao desvio padrão. Somar uma constante aos dados não altera a dispersão.",
+        "C": "Incorreta. O desvio padrão não é diminuído por D, e sim dividido por D. A redação é imprecisa em relação à propriedade.",
+        "D": "Incorreta. Dividir os dados por uma constante D (diferente de 1) sempre divide o desvio padrão pelo módulo de D; só somar ou subtrair uma constante deixa S inalterado.",
+        "E": "Correta. A soma de N não altera o desvio padrão, e a divisão de cada número por D divide o desvio padrão por D."
+      },
+      "trecho": "estatistica/a04/s05"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_117_89a944",
+      "gabarito": "B",
+      "comentario": "Em uma transformação linear y = a·x + b, o desvio padrão é multiplicado pelo módulo de a, e a soma de b não altera a dispersão. Aqui, a = 1,10 e b = 200, e o desvio padrão original é R$ 500. O novo desvio padrão é 1,10 · 500 = R$ 550. A soma de R$ 200 desloca a média dos salários, mas não muda o quanto eles se afastam dela.",
+      "alternativas": {
+        "A": "Errada: R$ 500 ignora a multiplicação por 1,10, que escala o desvio padrão.",
+        "B": "Correta: o desvio padrão é multiplicado por 1,10, e a soma de R$ 200 não o altera. Logo, R$ 550.",
+        "C": "Errada: R$ 750 resultaria de somar 200 ao desvio padrão e multiplicar, o que não corresponde à propriedade.",
+        "D": "Errada: R$ 700 resultaria de somar 200 ao desvio padrão, e a soma não altera a dispersão.",
+        "E": "Errada: R$ 605 resultaria de multiplicar o desvio padrão por 1,21, o que não corresponde ao reajuste de 1,10."
+      },
+      "trecho": "estatistica/a04/s05"
+    }
+  ]
+}

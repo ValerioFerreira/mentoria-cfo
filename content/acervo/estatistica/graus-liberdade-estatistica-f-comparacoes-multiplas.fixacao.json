@@ -1,0 +1,51 @@
+{
+  "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m13/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_332_11bd1c",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": "MentorIA",
+      "cargo": "Oficial Bombeiro Militar",
+      "assunto": "Graus de Liberdade da ANOVA",
+      "enunciado": "Em uma análise de variância de um fator, comparam-se 4 grupos, com um total de 24 observações. Assinale a opção que indica os graus de liberdade entre os grupos e dentro dos grupos, nessa ordem.",
+      "gabarito": "D",
+      "comentario": "A questão exige o cálculo direto dos graus de liberdade entre grupos (tratamento) e dentro dos grupos (erro residual) para uma ANOVA com k = 4 grupos e N = 24 observações totais. O grau de liberdade do tratamento corresponde ao número de grupos menos um: GLTrat = k − 1 = 4 − 1 = 3. O grau de liberdade do erro residual corresponde ao total de dados menos o número de grupos: GLErro = N − k = 24 − 4 = 20. Assim, os graus de liberdade são respectivamente 3 e 20.",
+      "alternativas": {
+        "A": "Incorreta. O valor 23 representa o grau de liberdade total (N − 1), e não o grau de liberdade do erro residual.",
+        "B": "Incorreta. Os graus de liberdade exigem a subtração dos parâmetros estimados, não equivalendo aos valores brutos de k e N.",
+        "C": "Incorreta. O grau de liberdade do tratamento é k − 1 = 3, e não o número total de tratamentos k = 4.",
+        "D": "Correta. Os graus de liberdade entre grupos e dentro dos grupos são calculados com precisão por k − 1 = 3 e N − k = 20.",
+        "E": "Incorreta. A alternativa inverteu a ordem conceitual exigida no enunciado entre a fonte de tratamento e o resíduo."
+      },
+      "trecho": "estatistica/a14/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_333_c9e30a",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": "MentorIA",
+      "cargo": "Oficial Bombeiro Militar",
+      "assunto": "Cálculo da Estatística F",
+      "enunciado": "Em uma ANOVA com 3 grupos e 15 observações, a soma de quadrados entre grupos é 60 e a soma de quadrados dentro dos grupos é 120. Assinale a opção que indica o valor da estatística F.",
+      "gabarito": "A",
+      "comentario": "A questão cobra a determinação da estatística F a partir das somas de quadrados e graus de liberdade. Temos k = 3 grupos e N = 15 observações. Os graus de liberdade são: GLTrat = 3 − 1 = 2 e GLErro = 15 − 3 = 12. As somas de quadrados dadas são SQTrat = 60 e SQErro = 120. Os quadrados médios são: QMTrat = 60 / 2 = 30 e QMErro = 120 / 12 = 10. A estatística F de Snedecor é a razão direta entre os quadrados médios: F = QMTrat / QMErro = 30 / 10 = 3.",
+      "alternativas": {
+        "A": "Correta. O quadrado médio do tratamento é 30 e o do erro é 10, gerando a razão F = 30 / 10 = 3.",
+        "B": "Incorreta. Esse valor decorre de divisões incorretas de graus de liberdade na montagem da tabela ANOVA.",
+        "C": "Incorreta. O valor 0,5 resulta da divisão direta e incorreta das somas de quadrados brutas (60 / 120) sem ponderar por GL.",
+        "D": "Incorreta. O cálculo multiplicou indevidamente as razões em vez de estabelecer o quociente padronizado entre os quadrados médios.",
+        "E": "Incorreta. O quociente do erro sobre o tratamento inverte os termos da estatística F padronizada de Snedecor."
+      },
+      "trecho": "estatistica/a14/s02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/moda-pearson-moda-czuber",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-33",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m02/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_107_9445fe",
+      "gabarito": "B",
+      "comentario": "A relação empírica de Pearson é Mo ≈ 3·Md − 2·x̄. Com média 4 500 e mediana 4 200, Mo ≈ 3 · 4 200 − 2 · 4 500 = 12 600 − 9 000 = 3 600 reais. Como a média é maior que a mediana, que por sua vez é maior que a moda, a distribuição tem assimetria positiva, característica comum de salários, em que poucos valores altos puxam a média para cima.",
+      "alternativas": {
+        "A": "Errada: 3 300 resultaria de usar coeficientes trocados, como 2·Md − x̄ combinado a outros valores.",
+        "B": "Correta: 3 · 4 200 − 2 · 4 500 = 3 600.",
+        "C": "Errada: 3 900 não resulta da fórmula de Pearson com esses dados.",
+        "D": "Errada: 4 100 é próximo da mediana, mas a fórmula dá 3 600.",
+        "E": "Errada: 4 800 é maior que a média, o que contraria a assimetria positiva."
+      },
+      "trecho": "estatistica/a03/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_109_5815bd",
+      "gabarito": "B",
+      "comentario": "Na fórmula de Czuber, Mo = l + h · Δ1/(Δ1 + Δ2). A classe modal é 30 ⊢ 40, então l = 30 e h = 10. Δ1 é a frequência modal menos a da classe anterior: 26 − 14 = 12. Δ2 é a modal menos a posterior: 26 − 18 = 8. Então Mo = 30 + 10 · 12/(12 + 8) = 30 + 10 · 0,6 = 36. O valor fica entre o ponto médio (35) e o limite superior (40), porque a classe anterior é mais fraca que a posterior.",
+      "alternativas": {
+        "A": "Errada: 34,0 ficaria abaixo do ponto médio, o que exigiria Δ1 menor que Δ2.",
+        "B": "Correta: 30 + 10 · 12/20 = 36.",
+        "C": "Errada: 35,0 seria o ponto médio da classe e ocorreria só se Δ1 fosse igual a Δ2.",
+        "D": "Errada: 37,5 exigiria Δ1/(Δ1 + Δ2) = 0,75, o que não é o caso.",
+        "E": "Errada: 32,5 exigiria uma razão de 0,25, o que não corresponde às frequências."
+      },
+      "trecho": "estatistica/a03/s02"
+    }
+  ]
+}

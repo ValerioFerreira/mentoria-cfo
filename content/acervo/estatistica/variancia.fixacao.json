@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/variancia",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-37",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2629340",
+      "gabarito": "C",
+      "comentario": "Os tempos 2, 5, 7, 9 e 12 têm média (2 + 5 + 7 + 9 + 12)/5 = 35/5 = 7. Os desvios são −5, −2, 0, +2 e +5, e a soma dos quadrados é 25 + 4 + 0 + 4 + 25 = 58. A única alternativa compatível é 58/4, que corresponde à variância amostral, com o divisor n − 1 = 4. Os tempos formam uma amostra de segundas-feiras, e por isso a variância é a amostral. Se fosse a populacional, o resultado seria 58/5.",
+      "alternativas": {
+        "A": "Incorreta. 14/4 não corresponde à soma dos quadrados dos desvios, que é 58.",
+        "B": "Incorreta. 58/5 seria a variância populacional. Os tempos são uma amostra, e o divisor é n − 1.",
+        "C": "Correta. A soma dos quadrados dos desvios é 58, e o divisor amostral é 4.",
+        "D": "Incorreta. 45/4 não corresponde à soma dos quadrados dos desvios.",
+        "E": "Incorreta. 45/5 não corresponde à soma dos quadrados dos desvios nem ao divisor adequado."
+      },
+      "trecho": "estatistica/a04/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_113_d1e233",
+      "gabarito": "E",
+      "comentario": "Os valores 2, 4, 6, 8 e 10 têm média 6, e os desvios são −4, −2, 0, +2 e +4. A soma dos quadrados é 16 + 4 + 0 + 4 + 16 = 40. Como são tratados como uma população, divide-se por N = 5, e a variância populacional é 40/5 = 8,0. Na versão amostral, o resultado seria 40/4 = 10, que não aparece nas opções.",
+      "alternativas": {
+        "A": "Errada: 4,0 corresponderia a uma soma de quadrados de 20, e a soma correta é 40.",
+        "B": "Errada: 5,0 corresponderia a uma soma de quadrados de 25, o que não confere.",
+        "C": "Errada: 6,0 corresponderia a uma soma de quadrados de 30, o que não confere.",
+        "D": "Errada: 7,0 corresponderia a uma soma de quadrados de 35, o que não confere.",
+        "E": "Correta: a soma dos quadrados é 40, e 40/5 = 8,0."
+      },
+      "trecho": "estatistica/a04/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_116_062944",
+      "gabarito": "D",
+      "comentario": "A variância populacional pode ser obtida pela média dos quadrados menos o quadrado da média. Com soma 40 e 10 valores, a média é 4. A soma dos quadrados é 200, e a média dos quadrados é 200/10 = 20. Então a variância é 20 − 4² = 20 − 16 = 4,0. Esse cálculo dispensa conhecer cada valor, o que é o objetivo da fórmula de cálculo.",
+      "alternativas": {
+        "A": "Errada: 1,0 resultaria de um erro na média dos quadrados ou no quadrado da média.",
+        "B": "Errada: 2,0 não resulta da fórmula, que dá 20 − 16 = 4.",
+        "C": "Errada: 3,0 não resulta da fórmula de cálculo.",
+        "D": "Correta: a variância é a média dos quadrados (20) menos o quadrado da média (16), isto é, 4,0.",
+        "E": "Errada: 5,0 não resulta da fórmula de cálculo com os dados fornecidos."
+      },
+      "trecho": "estatistica/a04/s04"
+    }
+  ]
+}

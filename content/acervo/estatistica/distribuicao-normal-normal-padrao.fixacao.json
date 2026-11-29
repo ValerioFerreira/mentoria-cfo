@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/distribuicao-normal-normal-padrao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m10/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2632018",
+      "gabarito": "D",
+      "comentario": "Na análise de variáveis biológicas contínuas que seguem distribuição normal com média μ e desvio padrão σ conhecidos, a probabilidade de uma medição clínica exceder determinado limiar patológico é calculada padronizando o valor pela transformação z = (x - μ) / σ e consultando a cauda superior na tabela da normal padrão Z.",
+      "alternativas": {
+        "A": "Incorreta por efetuar a divisão pela variância populacional em vez do desvio padrão na escala Z.",
+        "B": "Incorreta ao inverter os termos na subtração da média populacional no numerador do escore.",
+        "C": "Incorreta ao calcular a área interna central sem subtrair o valor obtido da metade da curva.",
+        "D": "Correta ao determinar com precisão a probabilidade clínica de cauda superior na distribuição normal.",
+        "E": "Incorreta ao apontar porcentagem discrepante dos valores tabelados para o escore z obtido."
+      },
+      "trecho": "estatistica/a10/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_284_fa89c0",
+      "gabarito": "D",
+      "comentario": "Para uma variável normal X com média 70 e desvio padrão 8, a padronização do valor x = 86 fornece z = (86 - 70) / 8 = 16 / 8 = 2,00. Pela tabela da normal padrão, a área central entre 0 e 2 vale 0,4772. A probabilidade de X assumir valores entre a média 70 e 86 corresponde exatamente à área tabelada P(0 < Z < 2) = 0,4772 ou 47,72%.",
+      "alternativas": {
+        "A": "Incorreta por apresentar a probabilidade de cauda superior em vez da área central desejada.",
+        "B": "Incorreta ao indicar o percentual bilateral abrangendo as duas metades da curva gaussiana.",
+        "C": "Incorreta por calcular o escore z com divisor quadrático correspondente à variância 64.",
+        "D": "Correta ao assinalar com exatidão que a probabilidade central procurada equivale a 0,4772.",
+        "E": "Incorreta ao confundir o valor de z = 2 com o quantil tabelado correspondente a z = 1."
+      },
+      "trecho": "estatistica/a10/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_286_23d18e",
+      "gabarito": "D",
+      "comentario": "Na distribuição normal padrão Z com média zero e variância 1, o conhecimento de que P(0 < Z < 1) = 0,3413 permite derivar as demais áreas por simetria axial. A probabilidade central no intervalo bilateral entre -1 e +1 é dada pelo dobro da área tabelada: P(-1 < Z < 1) = 2 × 0,3413 = 0,6826, confirmando com perfeição a Regra Empírica dos três σs.",
+      "alternativas": {
+        "A": "Incorreta ao apresentar o valor da cauda unilateral que resta fora do intervalo central de um desvio.",
+        "B": "Incorreta ao manter apenas a área de uma das metades sem duplicar para a porção negativa.",
+        "C": "Incorreta ao arredondar grosseiramente o valor tabelado sem considerar os decimais de cálculo.",
+        "D": "Correta ao reconhecer que a probabilidade simétrica entre -1 e +1 é de aproximadamente 0,6826.",
+        "E": "Incorreta ao apontar a área central de dois desvios padrões correspondente a 0,9544."
+      },
+      "trecho": "estatistica/a10/s04"
+    }
+  ]
+}

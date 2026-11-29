@@ -8,13 +8,13 @@ edital: ["geral:4.1", "geral:4.2", "geral:1.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-69"
-fontes: ["content/summaries/lingua-espanhola/a08.json"]
+fontes: ["Real Academia Española; Asociación de Academias de la Lengua Española. Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española; Asociación de Academias de la Lengua Española. Ortografía de la lengua española. Madrid: Espasa, 2010.", "Real Academia Española. Diccionario panhispánico de dudas (rae.es/dpd)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-espanhola/a08/s01", "partes": "todas"}]
 blocos: [{"titulo": "Palavras Iniciais e Conceito de Pronomes", "trecho": "lingua-espanhola/a08/s01"}, {"titulo": "Pronomes Pessoais", "trecho": "lingua-espanhola/a08/s01"}, {"titulo": "Determinantes e Pronomes Possessivos", "trecho": "lingua-espanhola/a08/s01"}, {"titulo": "Determinantes Possessivos Átonos", "trecho": "lingua-espanhola/a08/s01"}, {"titulo": "Determinantes e Pronomes Possessivos Tônicos", "trecho": "lingua-espanhola/a08/s01"}]
 ---
-O estudo dos pronomes e determinantes na língua espanhola constitui um dos temas mais recorrentes e decisivos em provas de concursos públicos. No discurso formal, militar e jurídico, os pronomes asseguram a coesão referencial, identificam com clareza os participantes da interlocução e evitam repetições desnecessárias. Compreender as formas de tratamento, a mecânica dos pronomes de complemento direto e indireto e a distinção precisa entre possessivos átonos e tônicos capacita o candidato a interpretar textos complexos e solucionar questões morfossintáticas com segurança.
+O estudo dos pronomes e determinantes na língua espanhola constitui um dos temas mais recorrentes e decisivos em provas de concursos públicos. No discurso formal e jurídico, os pronomes asseguram a coesão referencial, identificam com clareza os participantes da interlocução e evitam repetições desnecessárias. Compreender as formas de tratamento, a mecânica dos pronomes de complemento direto e indireto e a distinção precisa entre possessivos átonos e tônicos capacita o candidato a interpretar textos complexos e solucionar questões morfossintáticas com segurança.
 
 > [!objetivos]
 > - Compreender a classificação geral dos pronomes e suas funções de substituição e determinação nominal.
@@ -156,7 +156,7 @@ As formas átonas distribuem-se conforme o número de possuidores:
 | 3ª Singular (*él/ella/usted*) | *su informe* | *su orden* | *sus informes* | *sus órdenes* |
 | 1ª Plural (*nosotros/as*) | *nuestro deber* | *nuestra misión* | *nuestros deberes* | *nuestras misiones* |
 | 2ª Plural (*vosotros/as*) | *vuestro plan* | *vuestra ley* | *vuestros planes* | *vuestras leyes* |
-| 3ª Plural (*ellos/ellas/ustedes*) | *su cuartel* | *su tropa* | *sus cuarteles* | *sus tropas* |
+| 3ª Plural (*ellos/ellas/ustedes*) | *su hospital* | *su brigada* | *sus hospitales* | *sus brigadas* |
 
 > [!bizu]
 > Observe a particularidade mórfica de gênero: as formas átonas *mi*, *tu* e *su* variam **apenas em número** (*mi/mis, tu/tus, su/sus*), sendo invariáveis quanto ao gênero masculino e feminino (*mi padre*, *mi madre*).
@@ -212,8 +212,8 @@ Ambas as formulações são corretas, mas as bancas costumam explorar a versão 
 ### Acento Diacrítico: Mí versus Mi
 
 Um dos erros mais comuns entre lusófonos envolve a confusão ortográfica entre o pronome pessoal preposicional e o determinante possessivo:
-- ***Mí*** (com acento tilde): é o pronome pessoal oblíquo tônico, sempre regido por preposição (*El comandante me llamó a mí*; *Este encargo es para mí*).
-- ***Mi*** (sem acento tilde): é o determinante possessivo átono anteposto ao nome (*Mi cuartel está ubicado en la ciudad*; *Estoy buscando mi coche*).
+- ***Mí*** (com acento tilde): é o pronome pessoal oblíquo tônico, sempre regido por preposição (*El director me llamó a mí*; *Este encargo es para mí*).
+- ***Mi*** (sem acento tilde): é o determinante possessivo átono anteposto ao nome (*Mi hospital está ubicado en la ciudad*; *Estoy buscando mi coche*).
 
 > [!exemplo]
 > Analise a oração clássica de prova:

@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 9 frases reescritas (direcionamento), 14 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: seção reescrita com exemplos próprios; acrescentados tabela de particípios, been e gone, since e for, quadro de advérbios e esquema de anterioridade.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: present perfect (forma, particípios, usos, been x gone, since x for, data encerrada, advérbios just/already/yet/ever/never), versão progressiva, past perfect (anterioridade, when + passado simples x past perfect), future perfect e future perfect continuous (by the time + presente) e exercícios conferidos; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem. Sem correções.

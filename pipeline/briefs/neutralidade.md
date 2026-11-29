@@ -20,7 +20,7 @@ Regra do dono: o material MentorIA é **genérico**. Ele serve a qualquer concur
 
 ## O que manter
 
-- **Exemplo ambientado numa instituição:** "o Comandante do CBMPE determinou…", "uma guarnição de bombeiros atende…". É exemplo, não direcionamento.
+- **Exemplo ambientado numa instituição**, desde que sem viés de profissão: varie o cenário (repartição, escola, hospital, delegacia, Defesa Civil). Desde 27/11/2026 o dono pediu que exemplos de quartel, patentes e "o soldado/bombeiro Fulano" não dominem o material; fora das matérias militares (Direito Penal Militar, legislação militar, militares na Constituição), prefira personagens civis ("o servidor", "a analista", "o supervisor").
 - **Conteúdo legal de Pernambuco:** Estatuto dos militares, LC 470/2021, Portaria SDS e normas que citam CBMPE, PMPE ou PCPE porque **são o assunto**.
 - **Termos jurídicos:** "concurso de agentes", "concurso de crimes", "concurso público" como instituto.
 - **Quadros `[!lei]`:** são a letra da lei; o validador não os verifica.

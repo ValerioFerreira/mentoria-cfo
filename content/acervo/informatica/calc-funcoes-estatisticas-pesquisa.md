@@ -1,243 +1,208 @@
 ---
 id: "informatica/calc-funcoes-estatisticas-pesquisa"
 titulo: "Calc: funções estatísticas e de pesquisa"
-objetivo: "Compreender a aplicação de buscas em tabelas horizontais com a função PROCH."
+objetivo: "Calcular contagens, médias, posições e buscas em tabelas com as funções estatísticas e de pesquisa do Calc."
 materias: ["informatica"]
 base: [{"aula": "informatica/a07", "paginas": "41-49"}]
 edital: ["geral:7.5"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-75"
-fontes: ["The Document Foundation. Ajuda do LibreOffice Calc — https://help.libreoffice.org/latest/pt-BR/text/scalc/main0000.html — consultado em 2026-11-02"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-04"
+fontes: ["Ajuda do LibreOffice, Funções estatísticas parte 1 — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060181.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções estatísticas (MAIOR e MENOR) — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060183.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções estatísticas (MÉDIA, MED, MODO, MÍNIMO, MÁXIMO) — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060184.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções de planilha (PROCV e PROCH) — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060109.html — consultado em 2026-11-24"]
+notas: "Texto reescrito por inteiro (mantidos os títulos ## de blocos); removida a parte 'Exercícios Práticos e Questões Comentadas' (questões dentro da teoria), também retirada de blocos. Corrigido MODO: em empate o Calc devolve o menor valor (o texto antigo dizia o primeiro)."
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a07/s04", "partes": "todas"}]
-blocos: [{"titulo": "Funções de Contagem: CONT.NÚM, CONT.VALORES, CONT.SE e CONT.SES", "trecho": "informatica/a07/s04"}, {"titulo": "Medidas de Tendência Central: MÉDIA, MED e MODO", "trecho": "informatica/a07/s04"}, {"titulo": "Extremos Absolutos e Posições Relativas: MÍNIMO, MÁXIMO, MENOR e MAIOR", "trecho": "informatica/a07/s04"}, {"titulo": "Funções de Pesquisa e Referência: PROCV e PROCH", "trecho": "informatica/a07/s04"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "informatica/a07/s04"}]
+blocos: [{"titulo": "Funções de Contagem: CONT.NÚM, CONT.VALORES, CONT.SE e CONT.SES", "trecho": "informatica/a07/s04"}, {"titulo": "Medidas de Tendência Central: MÉDIA, MED e MODO", "trecho": "informatica/a07/s04"}, {"titulo": "Extremos Absolutos e Posições Relativas: MÍNIMO, MÁXIMO, MENOR e MAIOR", "trecho": "informatica/a07/s04"}, {"titulo": "Funções de Pesquisa e Referência: PROCV e PROCH", "trecho": "informatica/a07/s04"}]
 ---
-A análise de dados operacionais exige ferramentas estatísticas e de busca rápida no LibreOffice Calc. Em corporações policiais e de bombeiros, relatórios diários demandam contagens de viaturas ativas. Também exigem apuração de médias de ocorrências e a identificação de tempos de resposta extremos. Além disso, demandam consultas automatizadas a tabelas de efetivo.
-
-Nesta seção, estudaremos as funções estatísticas de contagem e as medidas de tendência central. Analisaremos também as funções de posição relativa k-ésima. Em seguida, examinaremos a mecânica de busca vertical e horizontal com as funções PROCV e PROCH. Esses comandos concentram alto índice de questões nos concursos.
+Depois de lançar os dados, quase sempre é preciso perguntar algo a eles: quantas ocorrências houve, qual a média do tempo de resposta, qual foi o terceiro maior consumo ou qual o ramal de um posto. O LibreOffice Calc responde com **funções estatísticas**, que contam e resumem números, e com **funções de pesquisa**, que localizam informações numa tabela. As provas pedem o resultado dessas fórmulas e exploram diferenças entre funções de nome parecido.
 
 > [!objetivos]
-> - Diferenciar a abrangência de contagem das funções CONT.NÚM, CONT.VALORES, CONT.SE e CONT.SES.
-> - Calcular médias aritméticas, medianas com MED e valores mais frequentes com MODO.
-> - Aplicar as funções de extremos absolutos MÍNIMO e MÁXIMO e de ordem k-ésima MENOR e MAIOR.
-> - Estruturar buscas verticais com PROCV em modo exato e aproximado.
-> - Compreender a aplicação de buscas em tabelas horizontais com a função PROCH.
+> - Escolher entre CONT.NÚM, CONT.VALORES, CONT.SE e CONT.SES.
+> - Calcular MÉDIA, MED e MODO e distinguir cada medida.
+> - Obter extremos e posições com MÍNIMO, MÁXIMO, MENOR e MAIOR.
+> - Montar buscas com PROCV e PROCH, exatas e aproximadas.
 
 ## Funções de Contagem: CONT.NÚM, CONT.VALORES, CONT.SE e CONT.SES
 
-As funções de contagem apuram a quantidade de células em uma planilha. Elas diferenciam-se pelo tipo de dado avaliado e pela aplicação de critérios lógicos:
+Contar não é somar: as funções desta família informam **quantas células** atendem a certa característica. A tabela compara as principais.
 
-### Função CONT.NÚM
-A função `=CONT.NÚM(valor1; [valor2]; ...)` conta exclusivamente as células que contêm **valores numéricos**:
-- Datas e horários contam como números. Eles são armazenados internamente como números seriais.
-- Células com textos alfanuméricos, valores lógicos (`VERDADEIRO` ou `FALSO`) e células vazias são desconsideradas.
-- Argumentos literais digitados diretamente na chamada da função entram na apuração.
+| Função | Conta | Sintaxe |
+|---|---|---|
+| **CONT.NÚM** | Células com números, inclusive datas e horas | `=CONT.NÚM(A1:A9)` |
+| **CONT.VALORES** | Células não vazias, de qualquer tipo | `=CONT.VALORES(A1:A9)` |
+| **CONTAR.VAZIO** | Células vazias | `=CONTAR.VAZIO(A1:A9)` |
+| **CONT.SE** | Células que cumprem uma condição | `=CONT.SE(intervalo; critério)` |
+| **CONT.SES** | Linhas que cumprem várias condições | `=CONT.SES(intervalo1; critério1; intervalo2; critério2)` |
 
-### Função CONT.VALORES
-A função `=CONT.VALORES(valor1; [valor2]; ...)` conta todas as células **não vazias** em um intervalo:
-- Ela contabiliza números, textos, mensagens de erro, datas e valores lógicos.
-- Apenas células inteiramente em branco são ignoradas no resultado.
+Suponha o intervalo `A1:A5` com o número 15, o texto `Recife`, uma célula vazia, a data 24/11/2026 e o número 0.
 
-### Função CONT.SE
-A função `=CONT.SE(intervalo; critério)` conta quantas células de uma matriz satisfazem a um determinado critério:
-- Ela avalia condições numéricas (`=CONT.SE(A1:A10; 25)`), textuais (`=CONT.SE(B1:B10; "Aprovado")`) ou expressões relacionais (`=CONT.SE(C1:C10; ">=100")`).
-- Ela não soma os números. A função apenas contabiliza a quantidade de vezes que o critério se repete.
+- `=CONT.NÚM(A1:A5)` devolve **3**: o 15, a data e o zero.
+- `=CONT.VALORES(A1:A5)` devolve **4**: tudo, menos a célula vazia.
+- `=CONTAR.VAZIO(A1:A5)` devolve **1**.
 
-### Função CONT.SES
-A função `=CONT.SES(intervalo1; critério1; [intervalo2; critério2]; ...)` avalia múltiplos critérios ao mesmo tempo:
-- Ela contabiliza apenas as linhas em que **todas as condições são satisfeitas em conjunto** (conjunção lógica E).
-- Diferente do SOMASES, aqui não há intervalo de valores numéricos adicionais. O cálculo limita-se a contar ocorrências conjuntas.
+Em intervalos, a CONT.NÚM ignora textos e vazios. A CONT.VALORES conta também mensagens de erro e textos vazios produzidos por fórmulas, porque a célula tem conteúdo.
 
-```mermaid Comparativo das Funcoes de Contagem
-flowchart TD
-    DADOS["Conjunto de Celulas na Matriz"]
-    DADOS --> F_CNUM["=CONT.NUM()<br>Conta apenas numeros e datas"]
-    DADOS --> F_CVAL["=CONT.VALORES()<br>Conta qualquer celula nao vazia"]
-    DADOS --> F_CSE["=CONT.SE()<br>Conta celulas que atendem a 1 criterio"]
-    DADOS --> F_CSES["=CONT.SES()<br>Conta celulas que atendem a varios criterios"]
-```
+Zero não é vazio: uma célula com **0** está preenchida: entra na CONT.NÚM, na CONT.VALORES e no cálculo da média.
 
-> [!exemplo]
-> **Ponto de Atenção da Página 41 (Função CONT.SE)**: considere os valores 12, 3, 40, 7 e 25 nas células `A1:A5`. A fórmula `=CONT.SE(A1:A5; ">10")` retorna 3 (pois 12, 40 e 25 são maiores que 10). Se a coluna B registrar "Apto" nas linhas 1, 3 e 5, a fórmula `=CONT.SES(A1:A5; ">10"; B1:B5; "Apto")` contará as linhas que cumprem os dois requisitos simultaneamente, retornando 3.
+### Contagem com condição
 
----
+O **critério** vai entre aspas quando é texto ou comparação: `"Apto"`, `">=60"`, `"<>Folga"`. Um número simples pode ir sem aspas: `=CONT.SE(B2:B9;10)`. Para comparar com o valor de uma célula, junte o operador ao endereço: `">"&D1`.
+
+Considere o quadro de um teste físico, base dos exemplos.
+
+| Linha | A (nome) | B (idade) | C (resultado) |
+|---|---|---|---|
+| 2 | Ana | 24 | Apto |
+| 3 | Bruno | 35 | Inapto |
+| 4 | Carla | 41 | Apto |
+| 5 | Davi | 29 | Apto |
+| 6 | Elisa | 35 | Apto |
+
+> [!resolvido] Uma e duas condições
+> 1. Quantos têm 35 anos ou mais? `=CONT.SE(B2:B6;">=35")` conta 35, 41 e 35: **3**.
+> 2. Quantos são aptos? `=CONT.SE(C2:C6;"Apto")`: **4**.
+> 3. Aptos com menos de 30 anos? `=CONT.SES(B2:B6;"<30";C2:C6;"Apto")` conta as linhas 2 e 5: **2**.
+
+Na CONT.SES, as condições valem **ao mesmo tempo** para a mesma linha (lógica do "e"), e os intervalos devem ter o mesmo tamanho. Ao contrário da SOMASES, não existe intervalo de soma.
+
+Atenção aos limites: `">60"` e `">=60"` não são iguais, pois o primeiro deixa de fora quem tem **exatamente** 60. Leia se o enunciado diz "mais de" ou "a partir de".
 
 ## Medidas de Tendência Central: MÉDIA, MED e MODO
 
-O Calc disponibiliza três funções canônicas para resumir a distribuição estatística de uma amostra numérica:
+Essas três funções resumem um conjunto em um número representativo.
 
-### Função MÉDIA
-A função `=MÉDIA(número1; [número2]; ...)` calcula a média aritmética simples dos valores informados:
-- Ela soma todos os números válidos. Em seguida, divide o total pela quantidade de parcelas numéricas.
-- Textos e células vazias dentro de intervalos são desconsiderados na divisão.
-- Exemplo: para os valores 6, 8 e 10, a fórmula `=MÉDIA(6; 8; 10)` processa (6 + 8 + 10) / 3 = 24 / 3, devolvendo o valor 8.
+| Função | Medida | Como é obtida |
+|---|---|---|
+| **MÉDIA** | Média aritmética | Soma dos números dividida pela quantidade de números |
+| **MED** | Mediana | Valor do meio da lista ordenada |
+| **MODO** | Moda | Valor que mais se repete |
 
-### Função MED (Mediana)
-A função `=MED(número1; [número2]; ...)` calcula a mediana estatística. Esse cálculo representa o elemento central do rol ordenado:
-- O Calc ordena os números em ordem crescente antes de definir o ponto médio. A disposição original dos dados na planilha é irrelevante.
-- **Quantidade Ímpar de Elementos**: a mediana é exatamente o número do centro. Para os valores `{7; 2; 0; 1; 9}`, o rol ordenado é `{0; 1; 2; 7; 9}`. O elemento central é o 2.
-- **Quantidade Par de Elementos**: a mediana é a média aritmética dos dois valores centrais. Para os valores `{6; 2; 1; 9}`, o rol ordenado é `{1; 2; 6; 9}`. Os dois números do meio são 2 e 6. A mediana calculada é (2 + 6) / 2 = 4.
+**MÉDIA** considera apenas os números. Textos e células vazias de um intervalo não entram nem na soma nem na divisão; o zero entra. Com 8, vazio e 4, a média é 6; com 8, 0 e 4, é 4.
 
-### Função MODO (Moda Estatística)
-A função `=MODO(número1; [número2]; ...)` identifica a moda da amostra. Ela localiza o valor que ocorre com maior frequência:
-- Se houver empate entre valores mais frequentes, a função retorna o primeiro encontrado.
-- Se nenhum número se repetir no conjunto, a função retorna o código de erro `#N/D` (não disponível).
+**MED** ordena os valores antes de procurar o centro, de modo que a posição deles na planilha não importa:
 
-```mermaid Calculo da Mediana com a Funcao MED
-flowchart TD
-    AMOSTRA["Amostra Desordenada:<br>{7; 2; 0; 1; 9}"] --> ORD["Passo 1: Ordenacao Crescente<br>{0; 1; 2; 7; 9}"]
-    ORD --> TESTE{"Quantidade de Elementos e:<br>Impar (5) ou Par (4)?"}
-    TESTE -->|Impar| IMP["Elemento do Centro Exato: 2"]
-    TESTE -->|Par| PAR_CALC["Media dos dois centrais:<br>(X1 + X2) / 2"]
-```
+- quantidade **ímpar**: a mediana é o elemento central. Em {14, 3, 9, 20, 5}, a ordem é 3, 5, **9**, 14, 20.
+- quantidade **par**: é a média dos dois centrais. Em {12, 4, 10, 6}, a ordem é 4, **6**, **10**, 12, e a mediana é 8.
+
+**MODO** devolve o valor mais frequente. Em {2, 7, 7, 3, 7, 2}, a moda é 7. Se dois valores empatam na maior frequência, o Calc devolve o **menor** deles; se nenhum valor se repete, a função retorna erro.
+
+> [!resolvido] As três medidas no mesmo conjunto
+> Tempos de resposta em minutos: 9, 6, 15, 6 e 14.
+> 1. MÉDIA: (9 + 6 + 15 + 6 + 14) / 5 = 50 / 5 = **10**.
+> 2. MED: ordenados 6, 6, **9**, 14, 15, resultado **9**.
+> 3. MODO: o 6 aparece duas vezes, resultado **6**.
 
 > [!pegadinha]
-> **Ponto de Atenção das Páginas 42 e 43 (MED versus MODO e MOD)**:
-> 1. Na função `MED`, nunca calcule a mediana sem ordenar mentalmente a lista na prova!
-> 2. Não confunda a função `MODO()` com a função `MOD()`. A função `MODO()` devolve o número mais repetido de uma lista estatística. A função `MOD()` calcula o resto da divisão inteira entre dois números.
-
----
+> Três nomes parecidos, três contas diferentes: **MED** é mediana (e não média), **MODO** é moda e **MOD** é o resto de uma divisão. Na mediana, ordenar a lista é obrigatório.
 
 ## Extremos Absolutos e Posições Relativas: MÍNIMO, MÁXIMO, MENOR e MAIOR
 
-Identificar recordes e limites operacionais é rotina diária no comando das unidades militares:
+**MÍNIMO** e **MÁXIMO** devolvem o menor e o maior número de uma lista. Aceitam vários argumentos, misturando intervalos e valores: `=MÁXIMO(A1:A4; 100)`. Textos em intervalos são ignorados, e, se não houver número nenhum, o resultado é 0.
 
-### Funções MÍNIMO e MÁXIMO
-As funções `=MÍNIMO(número1; ...)` e `=MÁXIMO(número1; ...)` localizam o menor e o maior valor de uma relação:
-- Elas aceitam intervalos matriciais e números avulsos.
-- Exemplo: para os valores `{10; 45; 3; 88}`, a chamada `=MÍNIMO(10; 45; 3; 88)` resulta em 3, enquanto `=MÁXIMO(10; 45; 3; 88)` retorna 88.
+**MENOR** e **MAIOR** buscam uma **posição** na classificação. Têm exatamente dois argumentos: o conjunto de dados e a posição `k`.
 
-### Funções MENOR e MAIOR (Ordem k-ésima)
-Muitas decisões exigem identificar não o maior valor absoluto, mas sim o segundo maior tempo ou o terceiro menor consumo. Para isso, usam-se as funções parametrizadas:
-- **Função MAIOR**: `=MAIOR(intervalo; k)`. Retorna o **k-ésimo maior** elemento da lista. O argumento `k` é um número inteiro obrigatório indicando a classificação desejada.
-- **Função MENOR**: `=MENOR(intervalo; k)`. Retorna o **k-ésimo menor** elemento da lista.
+- `=MAIOR(dados; k)` devolve o k-ésimo maior valor;
+- `=MENOR(dados; k)` devolve o k-ésimo menor valor.
 
-Equivalências fundamentais de prova:
-- Quando `k = 1`, a função `=MAIOR(intervalo; 1)` produz resultado rigorosamente idêntico a `=MÁXIMO(intervalo)`.
-- Quando `k = 1`, a função `=MENOR(intervalo; 1)` produz resultado rigorosamente idêntico a `=MÍNIMO(intervalo)`.
+A tabela usa o intervalo `D1:D6` com os valores 18, 5, 27, 5, 31 e 12, que ordenados são 5, 5, 12, 18, 27, 31.
 
-```mermaid Posicoes Relativas com MAIOR e MENOR
-flowchart LR
-    LISTA["Valores: {4; 9; 1; 7; 3}"] --> ORD_K["Rol Ordenado: {1; 3; 4; 7; 9}"]
-    ORD_K --> M1["=MAIOR(rol; 1) -> 9 (Maximo)"]
-    ORD_K --> M2["=MAIOR(rol; 2) -> 7 (2º Maior)"]
-    ORD_K --> ME1["=MENOR(rol; 1) -> 1 (Minimo)"]
-    ORD_K --> ME2["=MENOR(rol; 2) -> 3 (2º Menor)"]
-```
+| Fórmula | Resultado | Observação |
+|---|---|---|
+| `=MÍNIMO(D1:D6)` | 5 | Menor valor |
+| `=MÁXIMO(D1:D6)` | 31 | Maior valor |
+| `=MAIOR(D1:D6;2)` | 27 | Segundo maior |
+| `=MENOR(D1:D6;2)` | 5 | Valores repetidos ocupam posições seguidas |
+| `=MENOR(D1:D6;3)` | 12 | Terceiro menor |
+| `=MAIOR(D1:D6;1)` | 31 | Igual ao MÁXIMO |
 
-> [!bizu]
-> **Ponto de Atenção das Páginas 44 e 45 (Omissão de Argumento k)**: as funções `MÁXIMO` e `MÍNIMO` recebem apenas números e faixas de células. Já as funções `MAIOR` e `MENOR` exigem obrigatoriamente dois argumentos separados por ponto e vírgula: a matriz e o índice `k`. Tentar escrever `=MAIOR(A1:A10)` sem fornecer o `k` provoca erro na fórmula.
+Com `k` igual a 1, MAIOR equivale a MÁXIMO, e MENOR, a MÍNIMO. O `k` é **obrigatório**: sem ele, a fórmula está incompleta. Se `k` for maior que a quantidade de números, o resultado é erro.
 
----
+> [!pegadinha]
+> Em `=MAIOR(A1:A8;3)`, o número 3 é a **posição**, não um valor a comparar nem a quantidade de resultados. Já em `=MÁXIMO(A1:A8;3)`, o 3 é **mais um número** da lista.
+
+Combinadas, essas funções resumem dados sem que se ordene a planilha: `=MAIOR(C2:C40;1)+MAIOR(C2:C40;2)` soma os dois maiores gastos de combustível do período.
 
 ## Funções de Pesquisa e Referência: PROCV e PROCH
 
-As funções de pesquisa realizam buscas automatizadas em matrizes de dados, resgatando informações associadas de modo instantâneo:
+As funções de pesquisa localizam um valor numa tabela e trazem uma informação relacionada a ele. **PROCV** é a procura **vertical**: percorre uma coluna de cima para baixo. **PROCH** é a **horizontal**: percorre uma linha da esquerda para a direita.
 
-### Função PROCV (Pesquisa Vertical)
-A função `=PROCV(critério_pesquisa; matriz; índice_coluna; [ordem])` busca um elemento na primeira coluna de uma tabela. Em seguida, retorna o dado situado em uma coluna à direita:
-1. `critério_pesquisa`: o valor que você deseja encontrar (código, matrícula ou texto).
-2. `matriz`: a tabela retangular completa onde a busca será executada. A chave de pesquisa deve estar **obrigatoriamente na primeira coluna dessa matriz**.
-3. `índice_coluna`: o número da coluna de onde será extraído o resultado. A coluna 1 é a primeira da matriz, a coluna 2 é a segunda, e assim por diante.
-4. `[ordem]`: define o modo de busca:
-   - `0` ou `FALSO`: busca **exata**. Se o valor não existir, a função retorna o erro `#N/D`. A primeira coluna não precisa estar ordenada.
-   - `1` ou `VERDADEIRO` (padrão se omitido): busca **aproximada**. Se o valor exato não for encontrado, ela busca o maior valor menor ou igual ao critério. Para isso funcionar, a primeira coluna deve estar ordenada em ordem crescente.
+    =PROCV(valor_procurado; matriz; índice_da_coluna; ordenado)
 
-```mermaid Mecanismo de Busca Vertical PROCV
-flowchart TD
-    CHAVE["Criterio de Busca: 'TECLADO'"] --> COL1["Varredura na 1ª Coluna da Matriz (B5:B10)"]
-    COL1 --> LOCALIZOU["Localizou 'TECLADO' na linha 8"]
-    LOCALIZOU --> DESLOCA["Desloca para a 3ª Coluna indicada (Coluna D)"]
-    DESLOCA --> RES_PROCV["Retorna o Preco daquele produto"]
-```
+| Argumento | Significado |
+|---|---|
+| **valor procurado** | O que se quer achar: texto, número ou célula |
+| **matriz** | O intervalo da tabela; a busca é feita na **primeira coluna** dele |
+| **índice da coluna** | Posição, **dentro da matriz**, da coluna que traz a resposta (1, 2, 3…) |
+| **ordenado** | `FALSO` ou 0: busca exata. `VERDADEIRO`, 1 ou omitido: busca aproximada |
 
-> [!exemplo]
-> **Ponto de Atenção da Página 46 (=PROCV("TECLADO"; B5:D10; 3; FALSO))**:
-> - O Calc procura o texto "TECLADO" na primeira coluna do bloco (coluna B).
-> - Ao encontrar a linha correspondente, o software desloca horizontalmente para a 3ª coluna do bloco (coluna B é 1, coluna C é 2, coluna D é 3).
-> - Como o quarto argumento é `FALSO`, a busca é exata, retornando o conteúdo exato da célula na coluna D daquela mesma linha.
+Observe a tabela de postos, no intervalo `B2:D5`.
 
-### Função PROCH (Pesquisa Horizontal)
-A função `=PROCH(critério_pesquisa; matriz; índice_linha; [ordem])` opera de modo análogo ao PROCV, mas em sentido horizontal:
-- Ela realiza a varredura na **primeira linha da matriz** da esquerda para a direita.
-- Ao encontrar a coluna desejada, a função desce verticalmente até o `índice_linha` especificado para resgatar o valor correspondente.
+| Linha | B (código) | C (posto) | D (ramal) |
+|---|---|---|---|
+| 2 | P10 | Boa Viagem | 201 |
+| 3 | P20 | Casa Amarela | 305 |
+| 4 | P30 | Várzea | 412 |
+| 5 | P40 | Ibura | 518 |
 
----
+> [!resolvido] Busca exata
+> `=PROCV("P30";B2:D5;3;FALSO)`
+> 1. Procura `P30` na coluna B, a primeira da matriz, e o encontra na linha 4.
+> 2. Conta três colunas **a partir da matriz**: B é 1, C é 2, D é 3.
+>
+> Resposta: **412**.
 
-## Exercícios Práticos e Questões Comentadas
+Para achar o ramal a partir do **nome** do posto, a matriz precisa começar na coluna C: `=PROCV("Ibura";C2:D5;2;FALSO)` devolve 518. A PROCV não procura à esquerda: a chave sempre fica na primeira coluna da matriz, e o índice conta dali para a direita.
 
-### Questão 1 (Prova anterior)
-Em uma planilha do LibreOffice Calc, as células A1, A2, A3 e A4 contêm, respectivamente, os valores 15, 3, 9 e 7. Ao inserir na célula B1 a fórmula `=MED(A1:A4) + MAIOR(A1:A4; 2)`, o resultado obtido será:
-A) 17
-B) 19
-C) 16
-D) 24
-E) 14
+Com `FALSO`, a tabela pode estar em qualquer ordem; se o valor não existir, surge o erro `#N/D` (não disponível). Se o índice for maior que o número de colunas da matriz, a fórmula também retorna erro.
 
-**Gabarito: A**
+### Busca aproximada
 
-**Comentário detalhado:**
-Calculando os termos:
-1. `MED(A1:A4)`: ordenando os 4 números, temos `{3; 7; 9; 15}`. Como a quantidade é par, a mediana é a média dos centrais: (7 + 9) / 2 = 16 / 2 = 8.
-2. `MAIOR(A1:A4; 2)`: o segundo maior elemento da lista `{3; 7; 9; 15}` é o 9.
-3. Somando as parcelas: 8 + 9 = 17.
-A resposta correta é a alternativa A.
+Com o último argumento `VERDADEIRO` ou omitido, o Calc supõe a primeira coluna em **ordem crescente**. Se não achar o valor, fica com o **maior valor menor** que o procurado. É o que se usa em faixas.
 
----
+| A (nota mínima) | B (conceito) |
+|---|---|
+| 0 | Insuficiente |
+| 50 | Regular |
+| 70 | Bom |
+| 90 | Ótimo |
 
-### Questão 2 (Prova anterior)
-Assinale a alternativa que indica a função do LibreOffice Calc utilizada para contar apenas células preenchidas com números e datas em um intervalo, ignorando textos e células vazias:
-A) `=CONTAR()`
-B) `=CONT.VALORES()`
-C) `=CONT.NÚM()`
-D) `=SOMA()`
-E) `=CONT.SE()`
+Com essa tabela em `A1:B4` (sem o cabeçalho), `=PROCV(82;A1:B4;2;VERDADEIRO)` não encontra 82, recua até 70 e devolve **Bom**.
 
-**Gabarito: C**
+> [!pegadinha]
+> Omitir o quarto argumento **não** significa busca exata. O padrão é a busca **aproximada**, que, numa lista fora de ordem, pode trazer um resultado errado sem avisar.
 
-**Comentário detalhado:**
-A função `=CONT.NÚM()` conta apenas as células com dados numéricos e datas. A função `CONT.VALORES` conta todas as células não vazias (incluindo textos). A alternativa correta é a C.
+### Pesquisa horizontal
 
----
+    =PROCH(valor_procurado; matriz; índice_da_linha; ordenado)
 
-### Questão 3 (Inédita)
-Um bombeiro militar executa a fórmula `=PROCV("MANGUEIRA"; A1:C20; 2; FALSO)`. Sobre essa fórmula, é correto afirmar:
-A) A busca será aproximada e pesquisará o termo na coluna C.
-B) A função pesquisará o termo na coluna A e retornará o valor da coluna B da mesma linha.
-C) O termo será pesquisado na coluna B e retornará o valor correspondente na coluna A.
-D) A busca falhará se a coluna A não estiver ordenada em ordem crescente.
-E) O índice 2 refere-se à quantidade de linhas que devem ser somadas.
+A lógica é a mesma, com linhas e colunas trocadas: a busca acontece na **primeira linha** da matriz, e a resposta vem da linha indicada, na mesma coluna. Se a linha 1 traz os meses `Jan`, `Fev` e `Mar` em `B1:D1` e a linha 3 traz as ocorrências 42, 38 e 51, então `=PROCH("Mar";B1:D3;3;FALSO)` devolve **51**.
 
-**Gabarito: B**
-
-**Comentário detalhado:**
-No PROCV, o critério é pesquisado sempre na primeira coluna da matriz (coluna A). Ao localizar o termo com correspondência exata (FALSO), a função retorna o valor da 2ª coluna da tabela (coluna B). A opção correta é a B.
-
----
+Para memorizar: a pesquisa **vertical** desce a primeira coluna e anda para a direita; a **horizontal** percorre a primeira linha e desce.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual da seção
-flowchart TD
-    M4["Funcoes Estatisticas e de Pesquisa"]
-    M4 --> M_CONT["Contagem: CONT.NUM (Numeros/datas), CONT.VALORES (Nao vazias), CONT.SE / CONT.SES"]
-    M4 --> M_TEND["Tendencia Central: MEDIA (Aritmetica), MED (Mediana ordenada), MODO (Frequente)"]
-    M4 --> M_EXT["Extremos e Ordem: MINIMO e MAXIMO (Extremos), MENOR e MAIOR (Ordem k-esima)"]
-    M4 --> M_BUSC["Pesquisa: PROCV (Busca vertical na 1ª coluna) e PROCH (Busca horizontal na 1ª linha)"]
-```
+O esquema ajuda a escolher a função pela pergunta.
 
----
+```mermaid Escolha da função pela pergunta
+flowchart TD
+  Q["O que preciso saber?"] --> C["Quantas células"]
+  Q --> R["Um valor representativo"]
+  Q --> P["Extremo ou posição"]
+  Q --> B["Dado ligado a uma chave"]
+  C --> C1["CONT.NÚM, CONT.VALORES, CONT.SE, CONT.SES"]
+  R --> R1["MÉDIA, MED, MODO"]
+  P --> P1["MÍNIMO, MÁXIMO, MENOR, MAIOR"]
+  B --> B1["PROCV na coluna, PROCH na linha"]
+```
 
 ### Para fixar
 
-- **Função CONT.NÚM**: conta exclusivamente números e datas, ignorando textos e células vazias.
-- **Função CONT.VALORES**: conta todas as células preenchidas, independentemente do tipo de dado.
-- **Função CONT.SE**: conta as células que atendem a um critério especificado.
-- **Função MÉDIA**: calcula a média aritmética simples somando os números e dividindo pelo total.
-- **Função MED**: calcula a mediana, ordenando a lista e apurando o elemento central ou a média dos dois centrais.
-- **Função MODO**: localiza a moda estatística, ou seja, o valor que ocorre com maior frequência na amostra.
-- **Funções MAIOR e MENOR**: retornam o k-ésimo maior ou menor elemento, exigindo o parâmetro numérico `k`.
-- **Função PROCV**: pesquisa na primeira coluna da matriz e retorna o valor da coluna correspondente ao índice.
-- **Argumento FALSO no PROCV**: exige correspondência exata e dispensa ordenação prévia da tabela.
+- CONT.NÚM conta números e datas; CONT.VALORES conta tudo o que não está vazio.
+- CONT.SE aceita uma condição; CONT.SES exige que todas sejam cumpridas na mesma linha.
+- Na MÉDIA, textos e vazios ficam de fora, mas o zero entra.
+- MED ordena os dados; com quantidade par, faz a média dos dois centrais.
+- MODO devolve o valor mais repetido e, em empate, o menor deles.
+- MAIOR e MENOR exigem o conjunto e a posição `k`.
+- PROCV busca na primeira coluna da matriz, e o índice é contado dentro dela.
+- `FALSO` pede busca exata; o padrão omitido é a aproximada, que exige ordem crescente.
+- PROCH busca na primeira linha e devolve o valor de outra linha, na mesma coluna.

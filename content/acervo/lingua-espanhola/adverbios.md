@@ -8,7 +8,7 @@ edital: ["geral:6", "geral:1.8"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-69"
-fontes: ["content/summaries/lingua-espanhola/a05.json"]
+fontes: ["Real Academia Española; Asociación de Academias de la Lengua Española. Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española; Asociación de Academias de la Lengua Española. Ortografía de la lengua española. Madrid: Espasa, 2010.", "Real Academia Española. Diccionario panhispánico de dudas (rae.es/dpd)."]
 notas: ""
 costura: "pendente"
 origem: [{"trecho": "lingua-espanhola/a05/s01", "partes": "todas"}, {"trecho": "lingua-espanhola/a05/s02", "partes": "todas"}]
@@ -64,7 +64,7 @@ Muitos advérbios compõem **locuções adverbiais de lugar** ao receberem a pre
 - *cerca de mi casa* (perto da minha casa).
 - *debajo de la mesa* (debaixo da mesa).
 - *encima de la banqueta* (em cima do banco / sobre o banco).
-- *al lado del cuartel* (ao lado do quartel).
+- *al lado del hospital* (ao lado do hospital).
 - *alrededor del edificio* (ao redor do prédio).
 - *a través de la ventana* (através da janela).
 
@@ -72,9 +72,9 @@ Muitos advérbios compõem **locuções adverbiais de lugar** ao receberem a pre
 |---|---|---|
 | *aquí* / *acá* | aqui / cá (junto ao falante) | *El documento oficial está aquí.* |
 | *ahí* | aí (junto ao ouvinte) | *Deja la carpeta ahí, por favor.* |
-| *allí* / *allá* | ali / lá (afastado de ambos) | *Los bomberos operan allá.* |
-| *cerca* / *lejos* | perto / longe | *La base militar queda muy lejos.* |
-| *delante* / *detrás* | na frente / atrás | *El comandante marcha delante.* |
+| *allí* / *allá* | ali / lá (afastado de ambos) | *Los socorristas operan allá.* |
+| *cerca* / *lejos* | perto / longe | *La estación queda muy lejos.* |
+| *delante* / *detrás* | na frente / atrás | *El director marcha delante.* |
 | *encima* / *debajo* | em cima / debaixo | *El informe está encima de la mesa.* |
 
 Nos textos de concursos e no cotidiano profissional, observe as construções espaciais autênticas:
@@ -114,7 +114,7 @@ flowchart LR
 |---|---|---|
 | *anoche* | ontem à noite | *Anoche el pelotón patrulló la zona.* |
 | *luego* | depois, em seguida | *Leímos el informe y luego firmamos.* |
-| *temprano* | cedo | *La tropa forma muy temprano.* |
+| *temprano* | cedo | *La brigada forma muy temprano.* |
 | *pronto* | em breve / cedo | *El refuerzo llegará pronto al local.* |
 | *a menudo* | frequentemente | *Los agentes entrenan a menudo.* |
 | *todavía* | ainda | *El rescate todavía no ha concluido.* |
@@ -139,7 +139,7 @@ O ponto gramatical mais explorado pelas bancas organizadoras diz respeito ao emp
 
 1. **Emprego de *Muy* (Forma Apocopada)**:
    - *Muy* é invariável e atua exclusivamente modificando **adjetivos** ou **outros advérbios**.
-   - Exemplos: *El bombero es muy valiente* (modifica o adjetivo *valiente*); *Llegaron muy tarde* (modifica o advérbio *tarde*).
+   - Exemplos: *El socorrista es muy valiente* (modifica o adjetivo *valiente*); *Llegaron muy tarde* (modifica o advérbio *tarde*).
 2. **Emprego de *Mucho* (Forma Plena)**:
    - Modifica **verbos** na função de advérbio invariável: *El equipo entrenó mucho* (modifica o verbo *entrenó*).
    - Acompanha **substantivos** na função de determinante indefinido, sofrendo flexão de gênero e número: *mucho esfuerzo*, *mucha agua*, *muchos efectivos*, *muchas horas*.
@@ -148,8 +148,8 @@ O ponto gramatical mais explorado pelas bancas organizadoras diz respeito ao emp
 flowchart TD
     Origem["Desejo traduzir 'MUITO'"] --> Tipo{"O termo seguinte é:"}
     Tipo -->|Adjetivo ou Advérbio| UsaMuy["Use MUY:<br>muy rápido, muy bien"]
-    Tipo -->|Verbo (Ação)| UsaMuchoVerbo["Use MUCHO (Invariável):<br>trabaja mucho"]
-    Tipo -->|Substantivo (Coisa/Pessoa)| UsaMuchoFlex["Use MUCHO flexionado:<br>mucha calma, muchos recursos"]
+    Tipo -->|"Verbo (Ação)"| UsaMuchoVerbo["Use MUCHO (Invariável):<br>trabaja mucho"]
+    Tipo -->|"Substantivo (Coisa/Pessoa)"| UsaMuchoFlex["Use MUCHO flexionado:<br>mucha calma, muchos recursos"]
 ```
 
 > [!atencao]
@@ -173,7 +173,7 @@ flowchart TD
 | Termo em Espanhol | Classe e Função Sintática | Significado Correto | Exemplo de Aplicação |
 |---|---|---|---|
 | *muy* | Advérbio apocopado (antes de adj/adv) | muito | *El rescate fue muy difícil.* |
-| *mucho* | Advérbio invariável (após verbo) | muito | *El comandante dialogó mucho.* |
+| *mucho* | Advérbio invariável (após verbo) | muito | *El director dialogó mucho.* |
 | *muchos / muchas* | Determinante indefinido flexionado | muitos / muitas | *Hay muitas patrullas activas.* |
 | *más* (com tilde) | Advérbio de quantidade | mais | *Se necesita más combustible.* |
 | *mas* (sem tilde) | Conjunção adversativa | mas, porém | *Aceleró, mas el camino cayó.* |
@@ -243,7 +243,7 @@ Examine outros exemplos de uso em enunciados de concursos:
 - *El médico veterinario revisó las patas del animal*: contexto descritivo.
 - *La pluma cayó suavemente sobre la mesa*: modo leve.
 - *Caminaron despacio para entrar en orden al edificio*: deslocamento coordenado.
-- *El bombero avanzó velozmente para salvar vidas*: modo tático rápido.
+- *El socorrista avanzó velozmente para salvar vidas*: modo tático rápido.
 - *El rescatista actuó con calma para que la cuerda no se rompa*: modo preventivo.
 
 ## Advérbio de Afirmação
@@ -264,7 +264,7 @@ Os principais termos afirmativos compreendem:
 flowchart TD
     Origem["Vocábulo SI"] --> Tilde["Com Tilde: SÍ"]
     Origem --> SemTilde["Sem Tilde: SI"]
-    Tilde --> Uso1["Advérbio de Afirmação:<br>Sí, iremos al cuartel"]
+    Tilde --> Uso1["Advérbio de Afirmação:<br>Sí, iremos al hospital"]
     Tilde --> Uso2["Pronome Reflexivo Tônico:<br>Pensó para sí mismo"]
     SemTilde --> Cond["Conjunção Condicional:<br>Si llueve, nos quedamos"]
     SemTilde --> Nota["Nota Musical:<br>Tocar en si menor"]
@@ -277,7 +277,7 @@ flowchart TD
 | Advérbio Afirmativo | Função Principal | Exemplo Prático |
 |---|---|---|
 | *sí* (com tilde) | Afirmação direta | *Sí, la camioneta azul fue reparada.* |
-| *también* | Adição afirmativa | *Los bomberos también fueron convocados.* |
+| *también* | Adição afirmativa | *Los socorristas también fueron convocados.* |
 | *en efecto* | Confirmação fática | *En efecto, el edificio superó la inspección.* |
 | *ciertamente* | Validação factual | *Ciertamente el informe reveló la verdad.* |
 | *exacto* | Concordância plena | *Exacto, la independencia exige orden.* |
@@ -333,7 +333,7 @@ flowchart LR
 
 | Expressão Negativa | Papel Estrutural | Exemplo de Aplicação |
 |---|---|---|
-| *no* | Negação neutra elementar | *El comandante no autorizó la salida.* |
+| *no* | Negação neutra elementar | *El director no autorizó la salida.* |
 | *tampoco* | Negação aditiva ("também não") | *Ella no fue y él tampoco asistió.* |
 | *en absoluto* | Negação categórica reforçada | *No me molesta en absoluto el cambio.* |
 | *nunca jamás* | Combinação enfática máxima | *Nunca jamás toleraremos fraudes.* |

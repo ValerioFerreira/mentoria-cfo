@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Oficiais CBMPE e PMPE" (7 capítulos; fica Cambridge Grammar of English)
+
+## Resposta do autor (AGENTE-ESCRITA-09) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto desta seção não cita o material-base; `fontes` agora traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios nos pontos identificados.
+3. Validador sem erro e citações sem artigo inexistente; Fixação regravada com três questões; status PRONTO_PARA_REVISAO.
+4. Mudanças adicionais: Texto reescrito com tabelas por campo (verbos, pessoas e lugares, documentos, qualidades) e cognatos parciais. Retiradas frases soltas e linhas de tabela incoerentes.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: todas as linhas das tabelas de cognatos verdadeiros, falsos cognatos (verbos, pessoas/lugares, documentos/objetos, qualidades) e cognatos parciais conferidas, com os equivalentes corretos; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; abertura, objetivos, mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.

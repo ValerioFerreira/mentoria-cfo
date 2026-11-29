@@ -6,17 +6,17 @@ materias: ["matematica"]
 base: [{"aula": "matematica/a01", "paginas": "21-33"}]
 edital: ["geral:1.1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-76"
-fontes: ["Apostila teórica Aula 01 — MentorIA — consultado em 2026-11-01"]
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-11"
+fontes: ["OpenStax, College Algebra 2e, 1.2 Exponents and Scientific Notation — https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation — consultado em 2026-11-25"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "matematica/a01/s03", "partes": "todas"}]
 blocos: [{"titulo": "Conceito Fundamental de Potenciação", "trecho": "matematica/a01/s03"}, {"titulo": "Tabelas Essenciais de Potências de Dois e Quadrados Perfeitos", "trecho": "matematica/a01/s03"}, {"titulo": "Propriedades Operatórias da Potenciação", "trecho": "matematica/a01/s03"}, {"titulo": "Expoentes Negativos e Fracionários", "trecho": "matematica/a01/s03"}, {"titulo": "Radiciação e Propriedades dos Radicais", "trecho": "matematica/a01/s03"}, {"titulo": "Racionalização de Denominadores", "trecho": "matematica/a01/s03"}, {"titulo": "Detalhes Importantes nas Operações com Potências e Radicais", "trecho": "matematica/a01/s03"}]
 ---
-A potenciação e a radiciação formam o núcleo de operações inversas fundamentais para o cálculo de grandezas geométricas, físicas e financeiras. Na atividade pericial e em cálculos de engenharia de segurança, modelar áreas de risco e propagação térmica exige o domínio seguro da manipulação de expoentes e radicais.
+Potenciação e radiciação são operações inversas. A primeira abrevia multiplicações repetidas; a segunda procura o número que, elevado a certo expoente, produz um valor dado. Elas aparecem em áreas, volumes, juros, notação científica e em quase toda simplificação algébrica.
 
-Nesta seção, estudaremos as propriedades estruturais da potenciação e memorizaremos tabelas essenciais de potências de base dois e quadrados perfeitos. Analisaremos também expoentes negativos e fracionários, as propriedades formais dos radicais, a simplificação de termos semelhantes e o processo sistemático de racionalização de denominadores.
+Nesta seção você revê as definições, as propriedades de expoentes e radicais, os expoentes negativos e fracionários, a simplificação de raízes e a racionalização de denominadores.
 
 > [!objetivos]
 > - Compreender a potenciação como multiplicação repetida e aplicar suas propriedades operatórias fundamentais.
@@ -71,20 +71,22 @@ Em provas de concurso público, o candidato ganha minutos valiosos ao memorizar 
 | **14** | `2¹⁴ = 16.384` | `14² = 196` | `√196 = 14` |
 | **15** | `2¹⁵ = 32.768` | `15² = 225` | `√225 = 15` |
 
-O conhecimento dessas potências permite resolver subtrações rápidas em problemas aritméticos. Exemplo clássico da página 23 da fonte: `2¹⁰ - 2⁹ = 1024 - 512 = 512 = 2⁹` (ou 1.024 - 512 = 512). Ao fatorar e colocar termos comuns em evidência, temos `2⁹ · (2¹ - 1) = 2⁹ · 1 = 2⁹`. Notamos também que `2¹² = 4096` e `2¹⁰ = 1024`. Da mesma forma, saber que `√169 = 13` e `√225 = 15` evita a necessidade de decompor números em fatores primos durante o teste cronometrado. Para calcular potências de 10, basta contar os zeros: a raiz quarta de 10000 (10.000) é 10, porque elevar 10 à quarta potência resulta em 10000. Ao perguntar qual número elevado ao cubo resulta em 8, a resposta é 2. Acompanhe com atenção cada cálculo para não cometer deslizes em números como 739 ou 19683.
+Reconhecer essas potências acelera as contas. Em 2⁷ − 2⁶, não é preciso calcular as duas: coloque 2⁶ em evidência e obtenha 2⁶ · (2 − 1) = 2⁶ = 64. A mesma ideia dá 3⁵ − 3⁴ = 3⁴ · (3 − 1) = 81 · 2 = 162.
+
+Saber que √144 = 12 e √196 = 14 também evita decompor números em fatores primos. Para potências de 10, basta contar os zeros: a raiz cúbica de 1.000.000 é 100, pois 100³ = 1.000.000. Para raízes cúbicas, vale decorar os primeiros cubos: 1, 8, 27, 64, 125, 216, 343, 512, 729 e 1.000.
 
 ---
 
 ## Propriedades Operatórias da Potenciação
 
-As propriedades operatórias simplificam expressões aritméticas e algébricas, reduzindo cálculos extensos a manipulações diretas de expoentes. O ponto de atenção da página 26 da fonte destaca que tais propriedades devem ser aplicadas com rigor formal, sempre respeitando as condições de definição:
+As propriedades abaixo transformam cálculos longos em operações simples com os expoentes. Elas exigem bases iguais no produto e no quociente, e expoentes não se distribuem sobre somas: (a + b)² não é a² + b². Por exemplo, (3 + 4)² = 49, enquanto 3² + 4² = 25.
 
 ### Produto e Quociente de Mesma Base
 - **Produto de Mesma Base**: conserva-se a base comum e somam-se os expoentes: `aᵐ · aⁿ = aᵐ⁺ⁿ`. Exemplo: `2³ · 2⁵ = 2³⁺⁵ = 2⁸ = 256`.
 - **Quociente de Mesma Base**: conserva-se a base comum e subtraem-se os expoentes: `aᵐ / aⁿ = aᵐ⁻ⁿ`, para `a ≠ 0`. Exemplo: `5⁷ / 5⁴ = 5⁷⁻⁴ = 5³ = 125`.
 
 ### Potência de Potência e Distribuição
-- **Potência de Potência**: conserva-se a base e multiplicam-se os expoentes: `(aᵐ)ⁿ = aᵐ˙ⁿ`. Exemplo: `(2³)² = 2³˙² = 2⁶ = 64`.
+- **Potência de Potência**: conserva-se a base e multiplicam-se os expoentes: `(aᵐ)ⁿ = a^(m·n)`. Exemplo: `(2³)² = 2^(3·2) = 2⁶ = 64`.
 - **Potência de um Produto**: o expoente distribui-se individualmente sobre cada fator: `(a · b)ⁿ = aⁿ · bⁿ`. Exemplo: `(2 · 5)³ = 2³ · 5³ = 8 · 125 = 1.000`.
 - **Potência de um Quociente**: o expoente distribui-se sobre numerador e denominador: `(a / b)ⁿ = aⁿ / bⁿ`, para `b ≠ 0`. Exemplo: `(3 / 4)² = 3² / 4² = 9 / 16`.
 
@@ -99,7 +101,7 @@ flowchart TD
 ```
 
 > [!pegadinha]
-> **Expoente Sem Parênteses versus Potência de Potência**: não confunda `(aᵐ)ⁿ` com `a^(mⁿ)`. Quando não há parênteses, o cálculo é efetuado de cima para baixo. Em `(2³)²`, multiplicamos os expoentes obtendo `2⁶ = 64`. Já na expressão `2^(3²)`, elevamos primeiro o expoente três ao quadrado, resultando em `2⁹ = 512`. A diferença entre 64 e 512 é gritante e constitui uma das armadilhas favoritas de bancas examinadoras.
+> **Expoente Sem Parênteses versus Potência de Potência**: não confunda `(aᵐ)ⁿ` com `a^(mⁿ)`. Quando não há parênteses, o cálculo é efetuado de cima para baixo. Em `(2³)²`, multiplicamos os expoentes obtendo `2⁶ = 64`. Já na expressão `2^(3²)`, elevamos primeiro o expoente três ao quadrado, resultando em `2⁹ = 512`. A diferença entre 64 e 512 é grande, e as alternativas costumam oferecer os dois valores.
 
 ---
 
@@ -143,12 +145,12 @@ A radiciação é a operação inversa da potenciação. Indagar o valor da raiz
   - A raiz quadrada principal é sempre um valor não negativo: `√4 = 2`. Quando resolvemos a equação `x² = 4`, encontramos duas soluções reais distintas `x = ±2`, mas o radical isolado `√4` vale exclusivamente `2`.
 
 ### Propriedades Formais dos Radicais
-As propriedades dos radicais derivam das regras de potenciação com expoentes fracionários:
+As propriedades dos radicais vêm das regras de potenciação com expoentes fracionários.
 1. **Produto de Radicais de Mesmo Índice**: `ⁿ√a · ⁿ√b = ⁿ√(a · b)`. Exemplo: `³√2 · ³√4 = ³√8 = 2`.
 2. **Quociente de Radicais de Mesmo Índice**: `ⁿ√a / ⁿ√b = ⁿ√(a / b)`, com `b > 0`. Exemplo: `³√12 / ³√3 = ³√4`.
 3. **Potência de um Radical**: o expoente interno ou externo opera sobre o radicando: `(ⁿ√a)ᵐ = ⁿ√(aᵐ)`. Exemplo: `(⁵√10)⁶ = ⁵√(10⁶)`.
-4. **Raiz de Raiz**: multiplicam-se os índices dos radicais sucessivos: `ᵐ√(ⁿ√a) = ⁽ᵐ˙ⁿ⁾√a`. Exemplo da página 31 da fonte: `³√(³√19683) = ⁹√19683`. Como `19.683 = 3⁹`, o resultado simplificado é exatamente `3`.
-5. **Cancelamento de Expoente com o Índice**: `ⁿ√(aⁿ) = a` (quando `n` é ímpar) e `ⁿ√(aⁿ) = |a|` (quando `n` é par). Exemplo: `⁸√(2¹⁶) = 2^(16/8) = 2² = 4`.
+4. **Raiz de Raiz**: multiplicam-se os índices dos radicais sucessivos: `ᵐ√(ⁿ√a) = ⁽ᵐ˙ⁿ⁾√a`. Exemplo: `√(³√64) = ⁶√64 = 2`, porque `2⁶ = 64`. Nas regras 1, 2 e 4, com índice par, os radicandos precisam ser não negativos.
+5. **Cancelamento de Expoente com o Índice**: `ⁿ√(aⁿ) = a` (quando `n` é ímpar) e `ⁿ√(aⁿ) = |a|` (quando `n` é par). Exemplo: `⁸√(2¹⁶) = 2^(16/8) = 2² = 4`. Com índice par e base negativa, o módulo faz diferença: `√((-3)²) = √9 = 3 = |-3|`; em geral, `√(x²) = |x|` para todo `x` real.
 
 > [!atencao]
 > **Adição de Radicais e Radicais Semelhantes**: radicais só podem ser somados ou subtraídos diretamente quando forem estritamente semelhantes, isto é, quando compartilharem o mesmo índice e o mesmo radicando. Temos `√2 + √2 = 2√2` e `5√3 - 2√3 = 3√3`. Por outro lado, radicais distintos nunca devem ser somados sob o mesmo símbolo: `√2 + √3 ≠ √5`. Numericamente, `√2 + √3 ≈ 1,414 + 1,732 = 3,146`, enquanto `√5 ≈ 2,236`. Jamais cometa o erro de juntar radicandos em somas ou subtrações.
@@ -180,31 +182,33 @@ flowchart TD
 ```
 
 > [!resolvido]
-> **Exercício Resolvido: Simplificação de Expressão com Potências e Radicais Passo a Passo**:
-> Calcule o valor numérico simplificado da expressão `E = (2³ · 2²)² / 2⁶ + ³√(³√19683) - (169)^(1/2)`.
-> 
-> **Resolução passo a passo:**
-> 1. Simplificação do primeiro termo: `(2³ · 2²)² / 2⁶`
->    - Dentro dos parênteses, aplicamos o produto de mesma base somando os expoentes: `2³ · 2² = 2³⁺² = 2⁵`.
->    - Aplicamos a potência de potência multiplicando os expoentes: `(2⁵)² = 2⁵˙² = 2¹⁰`.
->    - Aplicamos a divisão de potências de mesma base subtraindo os expoentes: `2¹⁰ / 2⁶ = 2¹⁰⁻⁶ = 2⁴ = 16`.
-> 2. Simplificação do segundo termo: `³√(³√19683)`
->    - Aplicamos a propriedade da raiz de raiz, multiplicando os índices dos dois radicais: `3 · 3 = 9`.
->    - A expressão torna-se `⁹√19683`.
->    - Como `3⁹ = 19.683` (conforme verificado pelas potências consecutivas de três: `3¹=3`, `3²=9`, `3³=27`, `3⁴=81`, `3⁵=243`, `3⁶=729`, `3⁷=2.187`, `3⁸=6.561`, `3⁹=19.683`), temos `⁹√(3⁹) = 3`.
-> 3. Simplificação do terceiro termo: `(169)^(1/2)`
->    - O expoente fracionário `1/2` equivale à raiz quadrada: `(169)^(1/2) = √169`.
->    - Pela tabela de quadrados perfeitos memorizada, `13² = 169`, logo `√169 = 13`.
-> 4. Montagem e cálculo final da expressão:
->    - Substituímos os valores parciais obtidos: `E = 16 + 3 - 13`.
->    - Efetuamos as operações da esquerda para a direita: `16 + 3 = 19`; `19 - 13 = 6`.
-> O valor numérico final simplificado é **6**.
+> **Enunciado**: calcule `E = (3⁴ · 3³) / 3⁵ + √(³√729) − 625^(1/2)`.
+>
+> 1. Produto de mesma base: `3⁴ · 3³ = 3⁷`. Quociente: `3⁷ / 3⁵ = 3² = 9`.
+> 2. Raiz de raiz: os índices 2 e 3 dão índice 6. Como `729 = 3⁶`, o termo vale `3`.
+> 3. Expoente fracionário: `625^(1/2) = √625 = 25`.
+> 4. Soma: `E = 9 + 3 − 25 = −13`.
+>
+> **Resposta**: −13.
+
+### Terceiro caso: soma ou diferença no denominador
+
+Quando o denominador é uma soma com raiz quadrada, multiplique em cima e embaixo pelo **conjugado**, que troca o sinal do meio. Isso funciona porque (a + b)(a − b) = a² − b². Para `1 / (√5 − 2)`, o conjugado é `√5 + 2` e o denominador vira `5 − 4 = 1`. O resultado é `√5 + 2`.
+
+> [!resolvido]
+> **Enunciado**: racionalize `6 / (√7 + 2)`.
+>
+> 1. Multiplique pelo conjugado: `6(√7 − 2) / [(√7 + 2)(√7 − 2)]`.
+> 2. Denominador: `7 − 4 = 3`.
+> 3. Simplifique: `6(√7 − 2) / 3 = 2√7 − 4`.
+>
+> **Resposta**: `2√7 − 4`.
 
 ---
 
 ## Detalhes Importantes nas Operações com Potências e Radicais
 
-Determinados detalhes práticos diferenciam o candidato aprovado daquele que perde pontos por precipitação técnica:
+Três cuidados práticos evitam a maior parte dos erros.
 
 ### Manipulação de Fatores e Entrada no Radical
 Quando precisamos simplificar uma expressão contendo coeficientes externos, podemos tirar fatores de dentro do radical ou fazer com que um fator externo entre no radicando:

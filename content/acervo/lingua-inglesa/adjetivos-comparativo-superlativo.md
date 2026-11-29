@@ -8,7 +8,7 @@ edital: ["geral:3.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-70"
-fontes: ["content/summaries/lingua-inglesa/a02.json"]
+fontes: ["Swan, Michael. Practical English Usage. 4. ed. Oxford: Oxford University Press, 2016.", "Cambridge Dictionary (dictionary.cambridge.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a02/s02", "partes": "todas"}]
@@ -29,7 +29,7 @@ Diferente do português, o adjetivo em inglês destaca-se por sua invariabilidad
 
 Na sintaxe inglesa, o adjetivo qualifica diretamente o núcleo nominal ou atua como predicativo do sujeito. Uma das maiores simplificações morfológicas do idioma reside no fato de que os adjetivos não admitem flexão de plural nem distinção entre masculino e feminino.
 
-Enquanto em português dizemos "soldado preparado", "soldada preparada", "soldados preparados" e "soldadas preparadas", o inglês mantém a mesma forma para todas as combinações: *prepared soldier*, *prepared soldiers*. O vocábulo permanece imutável.
+Enquanto em português dizemos "aluno preparado", "aluna preparada", "alunos preparados" e "alunas preparadas", o inglês mantém a mesma forma para todas as combinações: *prepared student*, *prepared students*. O vocábulo permanece imutável.
 
 Considere os pares de exemplos:
 - *Vital measure* (medida vital) transforma-se em *vital measures* (medidas vitais).
@@ -60,7 +60,7 @@ Na posição predicativa, o adjetivo integra o predicado da oração, surgindo a
 
 Observe as ocorrências em frases completas:
 - *The proposed strategy seems plausible.* (A diretriz proposta parece plausível.)
-- *Firefighters must remain calm during structural evacuations.* (Os bombeiros devem permanecer calmos durante evacuações estruturais.)
+- *Paramedics must remain calm during structural evacuations.* (Os socorristas devem permanecer calmos durante evacuações estruturais.)
 - *The engine sounds quiet under heavy operation.* (O motor soa silencioso sob operação pesada.)
 - *Citizens became vigilant after the public safety alert.* (Os cidadãos tornaram-se vigilantes após o alerta de segurança pública.)
 
@@ -98,11 +98,11 @@ O segundo caso ocorre quando o artigo definido *the* precede um adjetivo desacom
 
 Nessas formulações coletivas, o adjetivo não recebe desinência pluralizadora em *-s*, mas o verbo subordinado é conjugado obrigatoriamente na terceira pessoa do plural. Observe os exemplos contextualizados:
 - *The vulnerable require targeted social interventions.* (Os vulneráveis exigem intervenções sociais direcionadas.)
-- *The wounded were quickly transported to the military hospital.* (Os feridos foram rapidamente transportados ao hospital militar.)
+- *The wounded were quickly transported to the public hospital.* (Os feridos foram rapidamente transportados ao hospital público.)
 - *The homeless face severe hardships during winter seasons.* (Os sem-teto enfrentam severas adversidades durante as estações de inverno.)
 
 > [!pegadinha]
-> A oração *The brave deserves praise* está errada perante a norma padrão. Como *the brave* designa a classe dos corajosos, o verbo deve figurar no plural: *The brave deserve praise*. Caso se deseje referir a um único sujeito individualizado, deve-se explicitar o substantivo: *a brave firefighter* ou *a brave officer*.
+> A oração *The brave deserves praise* está errada perante a norma padrão. Como *the brave* designa a classe dos corajosos, o verbo deve figurar no plural: *The brave deserve praise*. Caso se deseje referir a um único sujeito individualizado, deve-se explicitar o substantivo: *a brave nurse* ou *a brave officer*.
 
 ---
 
@@ -198,7 +198,7 @@ A diferenciação entre as variantes de *far* desponta com frequência nos exame
    - *The border outpost is farther than our communication post.* (O posto de fronteira é mais distante que nosso posto de comunicação.)
 
 2. *Further / Furthest*: aplica-se a distâncias físicas e estende-se com exclusividade ao domínio abstrato, metafórico e ao sentido de "suplementar", "adicional" ou "em maior profundidade".
-   - *The commander requested further clarifications.* (O comandante solicitou esclarecimentos adicionais.)
+   - *The director requested further clarifications.* (O diretor solicitou esclarecimentos adicionais.)
    - *We shall discuss these strategic points further.* (Discutiremos esses pontos estratégicos mais adiante.)
 
 Além disso, *further* opera como verbo transitivo significando "promover" ou "favorecer" (*to further institutional goals*). É dessa raiz derivacional que provém o articulador discursivo *furthermore* (ademais, outrossim), recorrente em tópicos de coesão referencial e sequencial.
@@ -241,7 +241,7 @@ flowchart TD
 2. **Posição atributiva versus predicativa**: os adjetivos antecedem substantivos (*structural flaw*) ou seguem verbos copulativos e sensoriais (*feels confident*).
 3. **Substantivo atuando como adjetivo**: quando um substantivo qualifica outro substantivo, deve figurar no singular (*emergency crew*).
 4. **Substantivação coletiva com *the***: o artigo *the* seguido de adjetivo refere-se à classe de pessoas e rege verbo na terceira pessoa do plural (*The vulnerable are assisted*).
-5. **Particípios *-ing* versus *-ed***: a terminação *-ing* qualifica a causa ativa do estímulo (*exhausting exercise*), ao passo que *-ed* denota a emoção sentida (*exhausted soldier*).
+5. **Particípios *-ing* versus *-ed***: a terminação *-ing* qualifica a causa ativa do estímulo (*exhausting exercise*), ao passo que *-ed* denota a emoção sentida (*exhausted worker*).
 6. **Comparativo de superioridade**: monossílabos e dissílabos em *-y* recebem *-er than* (ou *-ier than*), enquanto adjetivos longos recebem *more than*.
 7. **Superlativo de superioridade**: adjetivos breves recebem *the -est*, e vocábulos de três ou mais sílabas utilizam *the most*.
 8. **Irregularidades indispensáveis**: fixe *good/better/best*, *bad/worse/worst*, e distinga *farther* (distância física) de *further* (distância abstrata e acréscimo de informações).

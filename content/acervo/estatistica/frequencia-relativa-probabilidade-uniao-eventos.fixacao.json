@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/frequencia-relativa-probabilidade-uniao-eventos",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3839566",
+      "gabarito": "E",
+      "comentario": "Há 50 servidores: 30 falam inglês, 20 falam espanhol e 10 não falam nenhum. Então 40 falam pelo menos um idioma. Pela inclusão e exclusão, 30 + 20 − x = 40, e x = 10 falam os dois. Falam apenas um idioma 40 − 10 = 30 servidores: apenas inglês 20 e apenas espanhol 10. A probabilidade é 30/50 = 0,60, ou 60%.",
+      "alternativas": {
+        "A": "Incorreta. 10% não corresponde a nenhum grupo; os que falam os dois idiomas são 10 em 50, isto é, 20%.",
+        "B": "Incorreta. 12% não corresponde a nenhuma contagem de servidores do problema.",
+        "C": "Incorreta. 15% não decorre dos dados.",
+        "D": "Incorreta. 40% é só a fração dos que falam apenas inglês (20 em 50); falta somar os 10 que falam apenas espanhol.",
+        "E": "Correta. 30 servidores falam apenas um idioma em 50, isto é, 60%."
+      },
+      "trecho": "estatistica/a06/s02"
+    },
+    {
+      "id": "tec_3759040",
+      "gabarito": "A",
+      "comentario": "Para eventos independentes, P(A ∩ B) = P(A) · P(B). A fórmula da união dá 0,75 = P(A) + 0,5 − P(A) · 0,5. Isolando, 0,75 = 0,5 · P(A) + 0,5, logo 0,5 · P(A) = 0,25 e P(A) = 0,5. Conferência: P(A ∩ B) = 0,25, e 0,5 + 0,5 − 0,25 = 0,75.",
+      "alternativas": {
+        "A": "Correta. Com independência, 0,75 = P(A) + 0,5 − 0,5 · P(A), e P(A) = 0,5.",
+        "B": "Incorreta. 0,4 daria união 0,4 + 0,5 − 0,2 = 0,7, e não 0,75.",
+        "C": "Incorreta. 0,25 daria união 0,25 + 0,5 − 0,125 = 0,625.",
+        "D": "Incorreta. 0,75 daria união 0,75 + 0,5 − 0,375 = 0,875.",
+        "E": "Incorreta. 0,3 daria união 0,3 + 0,5 − 0,15 = 0,65."
+      },
+      "trecho": "estatistica/a06/s02"
+    },
+    {
+      "id": "tec_3841203",
+      "gabarito": "A",
+      "comentario": "Os dois cartuchos têm a mesma cor se ambos forem pretos ou ambos coloridos. Sem reposição, P(dois pretos) = 8/12 · 7/11 = 56/132, e P(dois coloridos) = 4/12 · 3/11 = 12/132. Como os dois casos são excludentes, somam-se: 68/132 ≈ 0,515, ou 51,5%. O valor está entre 50% e 60%.",
+      "alternativas": {
+        "A": "Correta. 56/132 + 12/132 = 68/132, cerca de 51,5%, entre 50% e 60%.",
+        "B": "Incorreta. entre 40% e 50% está só a chance de dois pretos (56/132 ≈ 42,4%); falta somar a de dois coloridos (12/132).",
+        "C": "Incorreta. O valor 51,5% é maior que 40%.",
+        "D": "Incorreta. O valor 51,5% é muito maior que 30%.",
+        "E": "Incorreta. O valor 51,5% é muito maior que 20%."
+      },
+      "trecho": "estatistica/a06/s02"
+    }
+  ]
+}

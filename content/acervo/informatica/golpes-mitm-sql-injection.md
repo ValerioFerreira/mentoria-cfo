@@ -32,14 +32,14 @@ O procedimento operacional do spear phishing apoia-se em inteligência prévia:
 2. Construção da mensagem convincente: o e-mail fraudulento utiliza o logotipo oficial, termos técnicos próprios do setor e simula partir de um colega de trabalho ou departamento interno de tecnologia. A mensagem faz referência direta a expedientes reais da repartição.
 3. Penetração e evasão de filtros: como o texto é exclusivo e não segue padrões repetitivos de spam massivo, o spear phishing passa facilmente pelos filtros antispam tradicionais dos servidores de correio.
 
-O objetivo do spear phishing é obter credenciais administrativas de acesso ou introduzir um cavalo de Troia para viabilizar ataques avançados e persistentes (APT) na rede policial ou militar.
+O objetivo do spear phishing é obter credenciais administrativas de acesso ou introduzir um cavalo de Troia para viabilizar ataques avançados e persistentes (APT) na rede policial ou governamental.
 
 ```mermaid Comparativo entre Phishing e Spear Phishing
 flowchart TD
-    subgraph Phishing Tradicional (Rede de Arrasto)
+    subgraph SG1["Phishing Tradicional (Rede de Arrasto)"]
     P1["Disparo em Massa para Milhões de Destinatários Desconhecidos"] --> P2["Mensagens Genéricas com Iscas Comuns (Banco ou Cartão)"]
     end
-    subgraph Spear Phishing (Pesca com Arpão)
+    subgraph SG2["Spear Phishing (Pesca com Arpão)"]
     S1["Pesquisa Prévia de Inteligência sobre o Alvo Específico"] --> S2["E-mail Customizado Citando Projetos e Colegas Reais da Vítima"]
     end
 ```
@@ -59,7 +59,7 @@ flowchart TD
 O hoax define-se como um boato ou trote virtual. Trata-se de uma mensagem falsa ou sensacionalista que circula intensamente na Internet.
 
 O hoax caracteriza-se por três atributos marcantes:
-- Autoridade forjada: a mensagem costuma citar falsamente órgãos respeitados, corporações militares, centros de pesquisa renomados ou empresas de tecnologia (como Polícia Federal, Instituto Butantan, Microsoft ou OMS) para conferir credibilidade ao boato.
+- Autoridade forjada: a mensagem costuma citar falsamente órgãos respeitados, instituições públicas, centros de pesquisa renomados ou empresas de tecnologia (como Polícia Federal, Instituto Butantan, Microsoft ou OMS) para conferir credibilidade ao boato.
 - Apelo emocional dramático: o texto apela para a caridade com crianças doentes inexistentes, alertas sobre novos vírus mortais que supostamente destroem o computador ou teorias conspiratórias.
 - Pedido explícito de repasse: a mensagem conclui com pedidos imperativos para que o leitor compartilhe o conteúdo com todos os seus contatos da agenda, prometendo sorte ou ameaçando desgraças caso a corrente seja interrompida.
 
@@ -76,14 +76,13 @@ Impactos concretos do hoax na segurança:
 O ataque Man-in-the-Middle (MitM) intercepta a comunicação entre duas partes. Os interlocutores acreditam conversar diretamente em canal privado.
 
 No modelo tradicional cliente-servidor:
-- O usuário acredita que seus pacotes de dados chegam de forma direta e exclusiva ao servidor web da corporação policial.
+- O usuário acredita que seus pacotes de dados chegam de forma direta e exclusiva ao servidor web da instituição policial.
 - O servidor corporativo acredita que está respondendo de forma direta ao navegador do policial.
 - Na realidade, o invasor posiciona-se fisicamente ou logicamente entre as duas pontas do canal de comunicação. O atacante intercepta todos os pacotes transmitidos, podendo ler os dados em trânsito, alterá-los de forma arbitrária ou bloquear a mensagem antes de retransmiti-la ao destinatário final.
 
 ```mermaid Mecânica do ataque Man-in-the-Middle
 flowchart LR
-    CLIENTE["Usuário Legítimo (Cliente)"] -->|Envia dados pensando estar seguro| INVASOR["Atacante no Meio (MitM)
-Lê, Grava ou Altera Mensagens"]
+    CLIENTE["Usuário Legítimo (Cliente)"] -->|Envia dados pensando estar seguro| INVASOR["Atacante no Meio (MitM)<br>Lê, Grava ou Altera Mensagens"]
     INVASOR -->|Repassa dados adulterados| SERVIDOR["Servidor Web de Destino"]
     SERVIDOR -->|Responde ao atacante| INVASOR
     INVASOR -->|Repassa resposta ao usuário| CLIENTE
@@ -137,8 +136,7 @@ Como a condição lógica '1'='1' é eternamente verdadeira e os dois hifens (--
 
 ```mermaid Mecânica de exploração por SQL Injection
 flowchart TD
-    USER["Atacante Digita Instrução SQL Maliciosa no Formulário Web:
-' OR '1'='1"] --> APP["Aplicação Web Concatena Texto sem Validação Prévia"]
+    USER["Atacante Digita Instrução SQL Maliciosa no Formulário Web:<br>' OR '1'='1"] --> APP["Aplicação Web Concatena Texto sem Validação Prévia"]
     APP --> DB[("Banco de Dados Relacional Executa a Consulta Adulterada")]
     DB --> QUEBRA["Resultado: Autenticação Burlada sem Senha ou Vazamento Total de Tabelas"]
 ```
@@ -182,8 +180,7 @@ Sinais de alerta de furto de identidade apontados pelo CERT.br:
 
 ```mermaid Desdobramentos criminosos do furto de identidade
 flowchart TD
-    DADOS["Dados Pessoais Subtraídos
-(CPF, RG e Senhas)"] --> G1["Abertura de Contas Bancárias e Empréstimos Ilícitos"]
+    DADOS["Dados Pessoais Subtraídos<br>(CPF, RG e Senhas)"] --> G1["Abertura de Contas Bancárias e Empréstimos Ilícitos"]
     DADOS --> G2["Golpe do SIM Swap (Clonagem de Linha Celular)"]
     DADOS --> G3["Criação de Empresas Fantasma para Lavagem de Dinheiro"]
     G1 --> PREJUIZO["Prejuízo Financeiro e Restrição Cadastral da Vítima"]
@@ -192,7 +189,7 @@ flowchart TD
 ```
 
 > [!atencao]
-> A prática de conectar equipamentos de trabalho da segurança pública a redes Wi-Fi públicas e gratuitas de aeroportos ou praças de alimentação é veementemente contraindicada. Criminosos operam rotineiramente falsos pontos de acesso Wi-Fi com o mesmo identificador (SSID) da rede oficial do local (técnica Evil Twin). Todos os dados transmitidos pelo policial ou bombeiro passam pelo computador do criminoso, viabilizando ataques de Man-in-the-Middle com captura de senhas funcionais.
+> A prática de conectar equipamentos de trabalho da segurança pública a redes Wi-Fi públicas e gratuitas de aeroportos ou praças de alimentação é veementemente contraindicada. Criminosos operam rotineiramente falsos pontos de acesso Wi-Fi com o mesmo identificador (SSID) da rede oficial do local (técnica Evil Twin). Todos os dados transmitidos pelo policial ou funcionário passam pelo computador do criminoso, viabilizando ataques de Man-in-the-Middle com captura de senhas funcionais.
 
 ## Fraude de Antecipação de Recursos (Advance Fee Fraud)
 
@@ -226,23 +223,12 @@ Variações contemporâneas da fraude de antecipação de recursos:
 
 ```mermaid Síntese estrutural da seção
 flowchart TD
-    GOLPES_AV["Ameaças Avançadas e Fraudes Digitais"] --> SPEAR["Spear Phishing:
-Ataque customizado com pesquisa prévia do alvo
-Diferente de Phishing (massa) e Whaling (executivos)"]
-    GOLPES_AV --> HOAX["Hoax (Boatos Virtuais):
-Notícias falsas alarmantes em correntes
-Não rouba senhas; gera desinformação"]
-    GOLPES_AV --> MITM["Man-in-the-Middle:
-Interceptação clandestina de tráfego entre partes
-Neutralizado por criptografia e VPN"]
-    GOLPES_AV --> SQLI["Injeção de SQL (SQLi):
-Comandos SQL inseridos em formulários sem validação
-Mitigado por Consultas Parametrizadas"]
-    GOLPES_AV --> DEFACE["Defacement:
-Pichação e alteração visual de sítios web"]
-    GOLPES_AV --> FRAUDES["Fraudes Financeiras:
-Furto de Identidade (abertura de contas ilícitas)
-Antecipação de Recursos (Golpe da Nigéria)"]
+    GOLPES_AV["Ameaças Avançadas e Fraudes Digitais"] --> SPEAR["Spear Phishing:<br>Ataque customizado com pesquisa prévia do alvo<br>Diferente de Phishing (massa) e Whaling (executivos)"]
+    GOLPES_AV --> HOAX["Hoax (Boatos Virtuais):<br>Notícias falsas alarmantes em correntes<br>Não rouba senhas; gera desinformação"]
+    GOLPES_AV --> MITM["Man-in-the-Middle:<br>Interceptação clandestina de tráfego entre partes<br>Neutralizado por criptografia e VPN"]
+    GOLPES_AV --> SQLI["Injeção de SQL (SQLi):<br>Comandos SQL inseridos em formulários sem validação<br>Mitigado por Consultas Parametrizadas"]
+    GOLPES_AV --> DEFACE["Defacement:<br>Pichação e alteração visual de sítios web"]
+    GOLPES_AV --> FRAUDES["Fraudes Financeiras:<br>Furto de Identidade (abertura de contas ilícitas)<br>Antecipação de Recursos (Golpe da Nigéria)"]
 ```
 
 ### Para fixar

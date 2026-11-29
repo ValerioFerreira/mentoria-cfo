@@ -1,0 +1,56 @@
+{
+  "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1419077",
+      "classificacao": "AOCP - 2014 - EBSERH HUPAA-UFAL - Físico",
+      "enunciado": "É considerado o indicador mais usado para medir a qualidade do ajustamento de uma linha de regressão.",
+      "alternativas": {
+        "A": "Correta. o coeficiente de determinação, R², mede a fração da variação total de Y explicada pela reta, de 0 a 1.",
+        "B": "Incorreta. o coeficiente de correlação r mede a força e o sentido da relação linear entre duas variáveis; na regressão simples, seu quadrado é o R², este sim a medida de qualidade do ajuste.",
+        "C": "Incorreta. o teste t verifica se um coeficiente da regressão é estatisticamente diferente de zero; não resume a qualidade do ajuste.",
+        "D": "Incorreta. a estatística de Durbin-Watson testa a autocorrelação dos resíduos, e não a qualidade do ajuste.",
+        "E": "Incorreta. Gauss-Markov é um teorema sobre a eficiência dos estimadores de mínimos quadrados, e não um teste da qualidade do ajuste."
+      },
+      "gabarito": "A",
+      "comentario": "O indicador mais usado para medir a qualidade do ajuste de uma reta de regressão é o coeficiente de determinação, R². Ele é a fração da variação total de Y explicada pela regressão: R² é a soma dos quadrados explicada pela regressão dividida pela soma dos quadrados total, ou 1 menos a parte dos resíduos. Varia de 0 a 1 (de 0% a 100%): perto de 1, os pontos ficam próximos da reta; perto de 0, a reta explica pouco da variação. Na regressão linear simples, R² é o quadrado do coeficiente de correlação r.",
+      "trecho": "estatistica/a12/s04"
+    },
+    {
+      "id": "tec_3845717",
+      "classificacao": "AOCP - 2023 - ITEP-RN - Perito Criminal - Área Estatística",
+      "enunciado": "Um estatístico observou, por meio do diagrama de dispersão, uma correlação entre as variáveis x e y. Assim, ele decidiu fazer uma análise de regressão, e o resultado fornecido pelo software R está descrito a seguir:\n\n**Call:** **lm(formula = y ~ x)**\n\n**Residuals:** **Min 1Q Median 3Q Max** **-0.026263 -0.013235 0.003259 0.011526 0.025570**\n\n**Coefficients:** **Estimate Std. Error t value Pr(>|t|)** **(Intercept) 1.5265409 0.0137708 110.85 < 2e-16 \\*\\*\\*** **x 0.0027889 0.0005282 5.28 0.000149 \\*\\*\\*** **...** **Signif. codes: 0 ‘\\*\\*\\*’ 0.001 ‘\\*\\*’ 0.01 ‘\\*’ 0.05 ‘.’ 0.1 ‘ ’ 1** **Residual standard error: 0.01726 on 13 degrees of freedom** **Multiple R-squared: 0.6819, Adjusted R-squared: 0.6575** **F-statistic: 27.87 on 1 and 13 DF, p-value: 0.000149**\n\nDe acordo com esses resultados, é **correto** afirmar que o modelo de regressão estimado, o coeficiente de determinação e a estatística do teste de significância do modelo de regressão, respectivamente, são dados por:",
+      "alternativas": {
+        "A": "Incorreta. troca o intercepto e a inclinação; o intercepto é 1,527 e o coeficiente de x é 0,003.",
+        "B": "Incorreta. o modelo está certo, mas 0,65 vem do R² ajustado (0,6575); o coeficiente de determinação é o Multiple R-squared, 0,6819.",
+        "C": "Incorreta. o modelo e o R² estão certos, mas 0,000149 é o valor-p do teste F; a estatística do teste é F = 27,87.",
+        "D": "Incorreta. troca o intercepto e a inclinação e usa 0,65, que vem do R² ajustado, em vez de 0,6819.",
+        "E": "Correta. ŷ = 1,527 + 0,003x, coeficiente de determinação 0,6819 e estatística F = 27,87."
+      },
+      "gabarito": "E",
+      "comentario": "Na saída do R, a coluna Estimate dá os coeficientes: o intercepto, (Intercept), é 1,5265409 ≈ 1,527, e o coeficiente de x, a inclinação, é 0,0027889 ≈ 0,003. O modelo estimado é ŷ = 1,527 + 0,003x. O coeficiente de determinação é o Multiple R-squared, 0,6819: a reta explica cerca de 68% da variação de y. O Adjusted R-squared, 0,6575, é o R² ajustado pelo número de variáveis, outra medida. O teste de significância do modelo é o teste F, com estatística F = 27,87 (1 e 13 graus de liberdade); 0,000149 é o valor-p desse teste, e não a estatística. Só a alternativa E reúne 1,527 + 0,003x, 0,6819 e 27,87.",
+      "trecho": "estatistica/a12/s04"
+    },
+    {
+      "id": "tec_2919682",
+      "classificacao": "AOCP - 2022 - CBM-GO - Oficial",
+      "enunciado": "Uma equipe do Corpo de Bombeiros resolveu prever, em seu planejamento, o consumo de determinado suprimento (Y) para a sua atividade por meio de um ajuste de um modelo linear. O consumo Y é diretamente dependente de uma variável X. Para isso, a equipe tomou os registros da variável dependente Y (resposta) e da variável independente X e ajustou o modelo linear. Os r<u>esultados do ajuste estão nos quadros a seguir:</u>\n\n![Fórmula](/q-img/cd99bf65cc318e2ce178aca2ea2651af07c692df4dddd0b46ad907c2f7123799)\n\n![Fórmula](/q-img/596490474808f46a3d7db01375c8159d36fb97f5bb52fbaa0f3a873f7d441731)\n\nConsiderando as informações apresentadas, é correto afirmar que",
+      "alternativas": {
+        "A": "Incorreta. o modelo tem constante, 27,125, e o valor-p ≈ 0 indica que ele é significativo, e não o contrário.",
+        "B": "Incorreta. 268,33 é a razão F do teste de significância; o coeficiente de determinação é 1586,69/1634,0 ≈ 97,10%.",
+        "C": "Incorreta. os graus de liberdade do total são n − 1 = 9, logo foram usados n = 10 pares, e não 9.",
+        "D": "Incorreta. valor-p ≈ 0 leva a rejeitar a hipótese de constante nula; a constante é estatisticamente significativa.",
+        "E": "Correta. Y = 27,125 + 1,65972X, e R² = 1586,69/1634,0 ≈ 97,10% da variação explicada."
+      },
+      "gabarito": "E",
+      "comentario": "A questão pede a leitura dos dois quadros. No de parâmetros, a constante estimada é 27,125 e o coeficiente de X é 1,65972: o modelo ajustado é Y = 27,125 + 1,65972X. Na análise da variância, o coeficiente de determinação é a soma de quadrados do modelo dividida pela total: R² = 1586,69/1634,0 ≈ 0,9710, ou 97,10% da variação de Y explicada pela reta. A razão F = 268,33, com valor-p ≈ 0, mostra que o modelo é significativo: valor-p pequeno leva a rejeitar a hipótese de que o coeficiente de X seja zero. Os graus de liberdade do total são n − 1 = 9, logo n = 10 pares. A única alternativa compatível com tudo isso é a E.",
+      "trecho": "estatistica/a12/s04"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "secao": "estatistica/distribuicao-binomial-negativa",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-49",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m08/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3638404",
+      "banca": "AOCP",
+      "ano": 2025,
+      "cargo": "Ana Port (CODERN)",
+      "enunciado": "No Porto de Maceió, uma equipe de inspeção realiza, semanalmente, verificações em contêineres para detectar mercadorias que não cumprem os regulamentos. Historicamente, 5% dos contêineres apresentam alguma irregularidade. Se a equipe inspecionar 10 contêineres aleatoriamente, qual é a probabilidade aproximada de encontrar exatamente 2 contêineres com irregularidades?",
+      "alternativas": {
+        "A": "Correta. C(10, 2) · 0,05² · 0,95⁸ = 45 · 0,0025 · 0,6634 ≈ 0,0746, cerca de 7,4%.",
+        "B": "Incorreta. 8,1% fica acima do valor binomial, ≈ 7,46%; nem a aproximação de Poisson (λ = 0,5) chega a ele, pois dá cerca de 7,6%.",
+        "C": "Incorreta. 9,2% superestima a chance; o cálculo binomial dá cerca de 7,46%.",
+        "D": "Incorreta. 10,4% não corresponde a 45 · 0,0025 · 0,95⁸ ≈ 0,0746.",
+        "E": "Incorreta. esquecer o fator 0,95⁸ dá 45 · 0,0025 = 11,25%, perto deste valor; com ele, o resultado é ≈ 7,46%."
+      },
+      "gabarito": "A",
+      "comentario": "Cada contêiner tem irregularidade com probabilidade p = 0,05, independentemente dos outros, e a equipe inspeciona n = 10: o número de contêineres irregulares segue a binomial. P(X = 2) = C(10, 2) · 0,05² · 0,95⁸. O fator C(10, 2) = 45 conta de quantas maneiras se escolhem os 2 irregulares; 0,05² = 0,0025 é a chance de esses dois serem irregulares e 0,95⁸ ≈ 0,6634, a de os outros 8 estarem regulares. Assim, P(X = 2) = 45 · 0,0025 · 0,6634 ≈ 0,0746, cerca de 7,4% a 7,5%, que corresponde à alternativa A.",
+      "trecho": "estatistica/a08/s06"
+    },
+    {
+      "id": "tec_1427261",
+      "banca": "AOCP",
+      "ano": 2014,
+      "cargo": "Ana (HUWC-UFC)",
+      "enunciado": "A probabilidade de um jogador de futebol marcar o gol em uma penalidade máxima (pênalti) é igual a 2/3. Seja X a variável aleatória em que se identifica o número de tentativas que o jogador faz até obter o terceiro sucesso, determine a média de X.",
+      "alternativas": {
+        "A": "Incorreta. 4/5 é menor que 3, e são necessárias pelo menos 3 cobranças para 3 gols; a média é k/p = 4,5.",
+        "B": "Incorreta. 3/2 = 1,5 seria a média de ensaios para apenas 1 gol (Geométrica: 1 / (2/3) = 1,5).",
+        "C": "Incorreta. 2/3 é a probabilidade elementar de sucesso em uma única cobrança.",
+        "D": "Incorreta. 2 = 3 · 2/3 resulta de multiplicar k por p; o certo é dividir: 3/(2/3) = 4,5.",
+        "E": "Correta. E(X) = k / p = 3 / (2/3) = 9/2 = 4,5 tentativas."
+      },
+      "gabarito": "E",
+      "comentario": "O pênalti tem probabilidade de sucesso p = 2/3, e X é o número de cobranças até o terceiro gol (k = 3). É a distribuição binomial negativa (ou de Pascal): o número de sucessos é fixo e o de tentativas é aleatório. Cada gol exige, em média, 1/p = 3/2 = 1,5 cobrança; três gols exigem E(X) = k/p = 3/(2/3) = 9/2 = 4,5 cobranças. Conferência rápida: como o jogador precisa de pelo menos 3 cobranças para fazer 3 gols, X ≥ 3, e a média não pode ser menor que 3.",
+      "trecho": "estatistica/a08/s06"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_244_5f24db",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Em ensaios de Bernoulli independentes com probabilidade de sucesso p = 0,5, seja X o número de ensaios realizados até a ocorrência do terceiro sucesso. Assinale a opção que indica a esperança e a variância de X, nessa ordem.",
+      "alternativas": {
+        "A": "Incorreta. 1,5 e 3 decorreriam de aplicação equivocada da fórmula sem dividir por p.",
+        "B": "Correta. E(X) = 3 / 0,5 = 6 e Var(X) = (3 · 0,5) / (0,5)² = 1,5 / 0,25 = 6.",
+        "C": "Incorreta. 12 seria a variância se o parâmetro p fosse menor.",
+        "D": "Incorreta. 3 é o número de sucessos fixados k, e não a média de ensaios.",
+        "E": "Incorreta. Inverte a relação de variância e média."
+      },
+      "gabarito": "B",
+      "comentario": "Em ensaios de Bernoulli independentes com p = 0,5 (moeda justa), a variável X representa o total de ensaios até a ocorrência do terceiro sucesso (k = 3). X segue a distribuição Binomial Negativa com parâmetros k = 3 e p = 0,5. A esperança matemática é E(X) = k / p = 3 / 0,5 = 6 ensaios. A variância é Var(X) = (k · q) / p² = (3 · 0,5) / (0,5)² = 1,5 / 0,25 = 6. Portanto, média e variância são ambas iguais a 6.",
+      "trecho": "estatistica/a08/s06"
+    }
+  ]
+}

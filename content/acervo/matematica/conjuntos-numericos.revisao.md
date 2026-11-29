@@ -30,3 +30,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 13 nomes de banca generalizados; fontes: sem alteração
+
+## Resposta do autor
+
+1. Remissão e fonte ao material-base retiradas; fonte substituída por OpenStax (College Algebra 2e, 1.1), consultada.
+2. Não havia exemplo com número de página; a seção foi revisada, a abertura e os objetivos reescritos, a costura fechada (complexos, fechamento no Mapa e no Para fixar).
+3. Corrigidos: raiz de índice par de negativo descrita como "imaginária pura" (falso em geral); tabela de classificação reduzida a 3 colunas; frases truncadas ou sem sentido.
+4. Fixação refeita (5 questões das candidatas atuais; a anterior tinha itens de operações, fora do assunto).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Aprovada por amostra: exercícios resolvidos de 15 seções de maior risco recalculados sem erro; esta seção entrou na aprovação por amostra da importância MÉDIA/BASE.

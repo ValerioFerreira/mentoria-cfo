@@ -25,3 +25,18 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Costura feita e objetivo preenchido. Corrigido erro numérico: TAXA(12; -1000; 10000) dá cerca de 2,92% ao mês (o texto dizia 3,00%, que só aparece pelo formato sem casas decimais); NPER do exemplo dá 81,3 períodos, ou seja, 82 depósitos. Substituída uma pegadinha sem sentido sobre arredondamento. Incluída tabela de outras funções financeiras. Criada a Fixação (5 do banco).
+
+Para o revisor: A seção de erros também usa TAXA: sem conflito.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Cálculos refeitos: VF(0,5%;60;-500)=34.885,02; VP(0,08;5;1000)=-3.992,71; TAXA(12;-1000;10000)≈2,92%; NPER(0,5%;-500;0;50000)≈81,3; PGTO(8%/12;60;-50000)=1.013,82. Ordem dos argumentos e convenção de sinais corretas.

@@ -1,21 +1,26 @@
 ---
 id: "lingua-espanhola/pronomes-reflexivos-demonstrativos-indefinidos"
 titulo: "Pronomes reflexivos, interrogativos, demonstrativos e indefinidos"
-objetivo: ""
+objetivo: "Empregar pronomes reflexivos, interrogativos, demonstrativos e indefinidos e suas formas especiais."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a08", "paginas": "22-31"}]
 edital: ["geral:4.1", "geral:5.5", "geral:1.8", "geral:4.6", "geral:1.4", "geral:4.3", "geral:1.6", "geral:4.5"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-69"
-fontes: ["content/summaries/lingua-espanhola/a08.json"]
+fontes: ["Real Academia Española; Asociación de Academias de la Lengua Española. Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española; Asociación de Academias de la Lengua Española. Ortografía de la lengua española. Madrid: Espasa, 2010.", "Real Academia Española. Diccionario panhispánico de dudas (rae.es/dpd)."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a08/s02", "partes": ["Pronomes Reflexivos", "Pronomes Interrogativos e Exclamativos", "Pronomes e Determinantes Demonstrativos", "Pronomes Indefinidos"]}]
 blocos: [{"titulo": "Pronomes Reflexivos", "trecho": "lingua-espanhola/a08/s02"}, {"titulo": "Pronomes Interrogativos e Exclamativos", "trecho": "lingua-espanhola/a08/s02"}, {"titulo": "Pronomes e Determinantes Demonstrativos", "trecho": "lingua-espanhola/a08/s02"}, {"titulo": "Pronomes Indefinidos", "trecho": "lingua-espanhola/a08/s02"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Esta seção reúne quatro grupos de pronomes que as questões cobram em frases curtas: os reflexivos, os interrogativos e exclamativos, os demonstrativos e os indefinidos. Os pontos de prova são a tilde dos interrogativos, os três graus dos demonstrativos com as formas neutras e a apócope de *alguno* e *ninguno*.
 
+> [!objetivos]
+> - Distinguir valor reflexivo e valor recíproco.
+> - Acentuar os interrogativos e exclamativos, inclusive nas perguntas indiretas.
+> - Usar os três graus dos demonstrativos e as formas neutras.
+> - Aplicar a apócope de *alguno* e *ninguno*.
 ## Pronomes Reflexivos
 
 Os pronomes reflexivos indicam que a ação verbal praticada pelo sujeito recai sobre o próprio sujeito que a executa. O agente e o paciente da oração coincidem na mesma pessoa gramatical.
@@ -63,7 +68,7 @@ flowchart TD
 > [!atencao]
 > A acentuação gráfica é **obrigatória em interrogativas diretas e indiretas**:
 > - Pergunta direta: *¿Dónde está el informe policial?*
-> - Pergunta indireta: *El comandante preguntó dónde estaba el informe.*
+> - Pergunta indireta: *El director preguntó dónde estaba el informe.*
 > Em ambos os casos, a palavra mantém a tilde. A ausência de tilde converte o vocábulo em pronome ou advérbio relativo (*El lugar donde ocurrió el hecho*).
 
 ## Pronomes e Determinantes Demonstrativos
@@ -130,4 +135,20 @@ flowchart LR
 > - *ninguno* → ***ningún*** (*ningún obstáculo*, *ningún policía*).
 > Diante de substantivos femininos, a apócope não ocorre (*alguna camisa*, *ninguna dificultad*).
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+| Grupo | Formas | Ponto cobrado |
+| --- | --- | --- |
+| Reflexivos | *me, te, se, nos, os, se* | Reflexivo × recíproco |
+| Interrogativos | *qué, quién, cuál, cuánto, cómo, dónde, cuándo* | Tilde também na pergunta indireta |
+| Demonstrativos | *este, ese, aquel* | Três graus; neutros *esto, eso, aquello* sem substantivo |
+| Indefinidos | *alguien, nadie, algo, nada, alguno, ninguno* | *algún*, *ningún* antes de masculino singular |
+
+### Para fixar
+
+- No reflexivo, o sujeito age sobre si; no recíproco, uns sobre os outros.
+- Interrogativos e exclamativos levam tilde, também na pergunta indireta.
+- *Este* é perto de quem fala; *ese*, de quem ouve; *aquel*, longe dos dois.
+- *Esto*, *eso* e *aquello* nunca acompanham substantivo.
+- Os demonstrativos não levam tilde.
+- Antes de masculino singular: *algún día*, *ningún problema*.

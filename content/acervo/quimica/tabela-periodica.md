@@ -8,7 +8,7 @@ edital: ["geral:1.3a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-80"
-fontes: ["material-base: quimica/a02"]
+fontes: ["IUPAC. Periodic Table of the Elements (iupac.org).", "Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a02/s02", "partes": "todas"}]
@@ -220,7 +220,7 @@ Todos os 30 elementos de transição interna pertencem formalmente ao Grupo 3 (a
 | Lantanídeos (Terras Raras) | Subnível 4f | 6º Período | Grupo 3 | Z = 57 (La) a Z = 71 (Lu) | Ímãs de neodímio (Nd) de alta potência |
 | Actinídeos | Subnível 5f | 7º Período | Grupo 3 | Z = 89 (Ac) a Z = 103 (Lr) | Urânio (U) e Plutônio (Pu) em acidentes nucleares |
 
-Todos os actinídeos são radioativos e instáveis. Os elementos de número atômico superior ao urânio (Z > 92) são chamados de elementos transurânicos. Eles são inteiramente artificiais e possuem meia-vida curta, exigindo protocolos especializados de proteção radiológica da Defesa Civil e do Corpo de Bombeiros em ocorrências de transporte de radioisótopos.
+Todos os actinídeos são radioativos e instáveis. Os elementos de número atômico superior ao urânio (Z > 92) são chamados de elementos transurânicos. Eles são inteiramente artificiais e possuem meia-vida curta, exigindo protocolos especializados de proteção radiológica da Defesa Civil e da Defesa Civil em ocorrências de transporte de radioisótopos.
 
 > [!pegadinha]
 > Cuidado em questões de alternativas: afirmar que os lantanídeos e actinídeos não pertencem a nenhum grupo é um erro recorrente. Todos os elementos das séries dos lantanídeos e actinídeos pertencem rigorosamente ao Grupo 3 da tabela periódica.
@@ -233,7 +233,7 @@ Todos os actinídeos são radioativos e instáveis. Os elementos de número atô
 Acompanhe a aplicação dos conceitos em uma questão formulada no padrão das bancas.
 
 > [!resolvido]
-> **Questão contextualizada:** Durante a elaboração de um plano de contingência para sinistros em indústrias químicas, uma comissão do Corpo de Bombeiros Militar classificou diversas substâncias presentes nos parques industriais segundo sua localização na tabela periódica e reatividade química. A respeito da tabela periódica moderna e das propriedades dos elementos, analise as seguintes afirmativas:
+> **Questão contextualizada:** Durante a elaboração de um plano de contingência para sinistros em indústrias químicas, uma comissão da Defesa Civil classificou diversas substâncias presentes nos parques industriais segundo sua localização na tabela periódica e reatividade química. A respeito da tabela periódica moderna e das propriedades dos elementos, analise as seguintes afirmativas:
 >
 > I. O elemento estrôncio (Z = 38), utilizado em pirotecnia de sinalização de emergência, pertence ao 5º período e ao Grupo 2 (metais alcalinoterrosos), apresentando configuração terminada em 5s².
 > II. O bromo (Z = 35) e o mercúrio (Z = 80) são os dois únicos elementos químicos da tabela periódica que se apresentam no estado físico líquido sob temperatura e pressão ambientes de 25 °C e 1 atm.

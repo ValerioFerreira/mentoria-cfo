@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 28 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Oficiais CBMPE e PMPE" (7 capítulos; fica a gramática da RAE)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-24
+1. Remissões ao material-base (parecer m03, item 1): nenhuma no texto; `fontes` trocada pelo verbete "el" do DPD, aberto nesta correção. O objetivo e a abertura foram reescritos (saiu a frase sobre "lista dos aprovados").
+2. Exemplos (item 2): exercício resolvido marcado como próprio.
+3. Validação (item 3): 0 erros; status PRONTO_PARA_REVISAO.
+Outras correções: saiu a afirmação de que confundir el/él "anula a questão" e a explicação sobre troca de vogal temática no plural; acrescentados al/del, o pronome lo que retoma ideias, nomes de pessoas, países com artigo opcional; Para fixar em lista simples.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: determinados e indeterminados, el x él (tilde diacrítica), al/del, unos + numeral, neutro lo (adjetivo, particípio, lo + adv/adj + que, lo de, lo que), lo artigo x lo pronome, particularidades (sem artigo antes de possessivo, países com artigo integrante e opcional conforme o DPD, nomes de pessoas, títulos e vocativo, otro/medio, todo, partes do corpo) e exercício resolvido (gabarito B confere) conferidos; exemplos corretos. Parecer antigo atendido. Corrigido: 'refuerzos logísticos imediatos' (português) → 'inmediatos'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem.

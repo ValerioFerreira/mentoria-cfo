@@ -1,0 +1,37 @@
+{
+  "secao": "fisica/mruv-equacao-horaria-espaco-torricelli-graficos",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-34",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m01/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_fisica_022_ff15d7",
+      "gabarito": "B",
+      "alternativas": {
+        "A": "Incorreta. O valor -10 m/s decorreria de trocar os sinais da velocidade inicial e da aceleração.",
+        "B": "Correta. A derivada temporal fornece v(t) = -4 + 4·t; substituindo t = 3 s, obtém-se v = 8 m/s.",
+        "C": "Incorreta. O valor 2 m/s resultaria de usar a aceleração como 2 m/s² em vez de dobrar o coeficiente de t².",
+        "D": "Incorreta. O valor 12 m/s representaria apenas a parcela acelerativa 4·3, esquecendo a velocidade inicial.",
+        "E": "Incorreta. O valor 14 m/s decorreria de somar a velocidade inicial positiva em vez do sinal negativo dado."
+      },
+      "comentario": "Na equação horária quadrática s(t) = 10 - 4·t + 2·t², o termo linear identifica a velocidade inicial v₀ = -4 m/s e o termo quadrático fornece a / 2 = 2, logo a = 4 m/s². A função horária da velocidade é dada por v(t) = v₀ + a·t = -4 + 4·t. Para o instante t = 3 segundos, calcula-se: v(3) = -4 + 4·3 = -4 + 12 = 8 m/s. Portanto, a velocidade escalar do móvel vale 8 m/s.",
+      "trecho": "fisica/a02/s02"
+    },
+    {
+      "id": "mentoria_mcn_fisica_023_222b04",
+      "gabarito": "C",
+      "alternativas": {
+        "A": "Incorreta. O valor 10 m/s resultaria de cálculo errôneo com raiz quadrada de 100 em vez de 400.",
+        "B": "Incorreta. O valor 14 m/s decorreria de aproximação aritmética imprecisa sem relação com a equação de Torricelli.",
+        "C": "Correta. Aplicando Torricelli v² = 0 + 2·(2,5)·80 = 400, extrai-se v = √400 = 20 m/s.",
+        "D": "Incorreta. O valor 200 m/s corresponde à metade de 400, esquecendo de extrair a raiz quadrada final.",
+        "E": "Incorreta. O valor 40 m/s resultaria de não dividir o produto por dois na relação cinemática."
+      },
+      "comentario": "Como o enunciado não informa o intervalo de tempo decorrido, utiliza-se a Equação de Torricelli: v² = v₀² + 2·a·Δs. O corpo parte do repouso, logo v₀ = 0. A aceleração constante é a = 2,5 m/s² e o deslocamento realizado é Δs = 80 m. Substituindo os valores: v² = 0² + 2·(2,5)·80 = 5·80 = 400. Extraindo a raiz quadrada: v = √400 = 20 m/s. Logo, a velocidade ao final dos 80 metros é de 20 m/s.",
+      "trecho": "fisica/a02/s02"
+    }
+  ]
+}

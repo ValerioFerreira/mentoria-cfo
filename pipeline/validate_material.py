@@ -116,11 +116,12 @@ def neutrality(text: str, where: str = "") -> tuple[list[str], list[str]]:
     return errs, warns
 
 
-REMISSAO_FONTE = re.compile(r"\bapostila\b|\baula\s+\d|material(?:\s+did[áa]tico)?\s+de\s+refer[êe]ncia|estrat[ée]gia", re.I)
+REMISSAO_FONTE = re.compile(r"material[- ]base|content/summaries|\bapostila\b|\baula\s+\d|material(?:\s+did[áa]tico)?\s+de\s+refer[êe]ncia|estrat[ée]gia", re.I)
 # Matemática escrita em ASCII (x_barra, mu_0, sigma^2, raiz(n), chi2, "37 por cento"): estatística e exatas (31/10 e 01/11/2026)
 ASCII_MATH = re.compile(r"\b\w+_barra\b|\bx_bar\b|\b\w+_chapeu\b|\bmu_\w+|\b(?:sigma|lambda|chi2)\b|[A-Za-z0-9)\]₀-₉]\^[0-9]|raiz\(|\d por cento\b")
 LATEX = re.compile(r"\$[^$\n]+\$|\\(?:frac|sqrt|cdot|times|alpha|beta|sum|int|left|right|begin)\b|\\\(|\\\[")
-EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿⭐⬆↔-⇿]")
+# As setas de equilíbrio ⇋ (U+21CB) e ⇌ (U+21CC) são notação química, não emoji: liberadas pelo dono em 26/11/2026.
+EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿⭐⬆↔-⇊⇍-⇿]")
 BIDI = re.compile(r"[​-‏‪-‮⁦-⁩﻿]")
 FENCE = re.compile(r"^```([a-z]*)[ \t]*(.*?)\n(.*?)^```[ \t]*$", re.M | re.S)
 CALLOUT_HEAD = re.compile(r"^>\s*\[!([a-zçãéí]+)\]\s*(.*)$")
@@ -369,6 +370,16 @@ def check_mermaid(src: str) -> list[str]:
         errs.append("mermaid: sem links (click/href/http)")
     if len(src.splitlines()) > 45:
         errs.append("mermaid: mais de 45 linhas (divida em dois diagramas)")
+    # erros de sintaxe que o renderizador recusa (achados na geração dos PDFs do acervo, 27/11/2026)
+    bare = re.sub(r'"[^"]*"', '""', src)  # o que está entre aspas é texto livre
+    if re.search(r'\|[^|"\n]*[()][^|"\n]*\|', bare):
+        errs.append('mermaid: rótulo de seta com parênteses precisa de aspas: -->|"texto (x)"|')
+    if re.search(r'^\s*subgraph\s+[^\[\n"]*\(', bare, re.M):
+        errs.append('mermaid: subgraph com parênteses no título: use subgraph ID["Título (x)"]')
+    if re.search(r'(\]|"")\s*\+\s*\w+\s*[\[(]', bare) or re.search(r'^\s*\w+\s*\+\s*\w+\s*\[', bare, re.M):
+        errs.append('mermaid: "+" não liga nós; use "&" (A & B --> C)')
+    if re.search(r'\b\w+\[(?![("])[^\]\n]*[()][^\]\n]*\]', bare):  # [( ... )] é o nó em cilindro
+        errs.append('mermaid: rótulo [texto] com parênteses precisa de aspas: ID["texto (x)"]')
     return errs
 
 

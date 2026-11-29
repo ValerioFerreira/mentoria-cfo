@@ -8,13 +8,13 @@ edital: ["geral:7.1", "pcpe:2.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-78"
-fontes: ["material-base: informatica/a08"]
+fontes: ["Microsoft. Suporte do Word (support.microsoft.com/word)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a08/s07", "partes": "todas"}]
 blocos: [{"titulo": "Visão Geral das Guias Revisão e Exibir", "trecho": "informatica/a08/s07"}, {"titulo": "Guia Revisão: Ortografia, Idioma e Acessibilidade", "trecho": "informatica/a08/s07"}, {"titulo": "Trabalho Colaborativo: Controle de Alterações, Comparação e Proteção", "trecho": "informatica/a08/s07"}, {"titulo": "Guia Exibir: Modos de Tela, Linhas de Grade e Janelas", "trecho": "informatica/a08/s07"}, {"titulo": "Automação de Tarefas com Macros (`Alt + F8`)", "trecho": "informatica/a08/s07"}]
 ---
-A confecção de peças formais em sindicâncias, inquéritos policiais militares e relatórios de inteligência exige rigor terminológico, controle de auditoria sobre intervenções de múltiplos revisores e conforto ergonômico na visualização documental. No Microsoft Word, essas prerrogativas são geridas pelas guias Revisão e Exibir.
+A confecção de peças formais em sindicâncias, inquéritos policiais e relatórios de inteligência exige rigor terminológico, controle de auditoria sobre intervenções de múltiplos revisores e conforto ergonômico na visualização documental. No Microsoft Word, essas prerrogativas são geridas pelas guias Revisão e Exibir.
 
 Nesta seção, você dominará os mecanismos de correção ortográfica (`F7`), o dicionário de sinônimos (`Shift+F7`), o controle de alterações (`Ctrl+Shift+E`), o recurso de comparação de minutas que gera um terceiro arquivo documental e as modalidades de restrição de edição. Em seguida, exploraremos os modos de visualização de tela, o gerenciamento de múltiplas janelas e a automação de rotinas repetitivas por macros em código VBA (`Alt+F8`).
 
@@ -64,7 +64,7 @@ flowchart TD
 
 ## Trabalho Colaborativo: Controle de Alterações, Comparação e Proteção
 
-Em repartições militares e delegacias, minutas de portarias e relatórios periciais transitam por sucessivas instâncias hierárquicas. O Word oferece recursos avançados para auditar cada modificação inserida no texto.
+Em repartições públicas e delegacias, minutas de portarias e relatórios periciais transitam por sucessivas instâncias hierárquicas. O Word oferece recursos avançados para auditar cada modificação inserida no texto.
 
 ```mermaid Mecanismo do Controle de Alterações
 flowchart TD

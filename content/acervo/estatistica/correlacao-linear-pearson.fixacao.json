@@ -1,0 +1,56 @@
+{
+  "secao": "estatistica/correlacao-linear-pearson",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1420240",
+      "classificacao": "AOCP - 2014 - EBSERH HULW-UFPB - Analista",
+      "enunciado": "O ajuste de um modelo de regressão linear simples entre duas variáveis e 5 observações resultou em R<sup>2</sup>=72,75% (R=0,8512) e a estatística t de-student para testar correlação linear de Pearson igual a -2,8085. Com relação às hipóteses H<sub>0</sub>: as variáveis não são correlacionadas versus H<sub>1</sub>: as variáveis são correlacionadas e considerando os percentis da distribuição t-de-student apresentados na tabela a seguir, pode-se afirmar que\n\n![Fórmula](/q-img/a16fe473b1ce15ee299a808c811cc899815fafa62f4d18c893ce0a5f97afe5de)\n\n![Fórmula](/q-img/0097f3637e1d34c9d098a03a981cba1606f8559cd8405ece0c344031605219f3)",
+      "alternativas": {
+        "A": "Correta. com 3 graus de liberdade, |t| = 2,8085 fica entre 2,3534 (bilateral a 10%) e 3,1824 (bilateral a 5%): rejeita-se H₀ a 10%, não a 5%.",
+        "B": "Incorreta. a 10% bilateral o valor crítico é 2,3534, e |t| = 2,8085 o supera; portanto se rejeita H₀ a 10%.",
+        "C": "Incorreta. é o contrário: a 5% bilateral o valor crítico é 3,1824, maior que 2,8085, e não se rejeita H₀; a 10% se rejeita.",
+        "D": "Incorreta. a 5% bilateral, |t| = 2,8085 não alcança o valor crítico 3,1824, e H₀ não é rejeitada nesse nível.",
+        "E": "Incorreta. o intervalo [0,025; 0,050] seria o valor-p de um teste unilateral; o teste é bilateral, e o valor-p fica entre 0,05 e 0,10."
+      },
+      "gabarito": "A",
+      "comentario": "O teste da correlação de Pearson usa a estatística t com n − 2 graus de liberdade: com 5 observações, são 3. A hipótese alternativa diz apenas que as variáveis são correlacionadas, sem indicar o sentido, então o teste é bilateral e se compara o módulo |t| = 2,8085 com os valores críticos. A tabela dada é unilateral: no teste bilateral a 5%, cada cauda tem 2,5%, e se usa a coluna de 2,5% (3,1824); a 10%, a coluna de 5% (2,3534). Como 2,3534 < 2,8085 < 3,1824, rejeita-se H₀ a 10%, mas não a 5%. Pelo mesmo motivo, o valor-p bilateral fica entre 0,05 e 0,10.",
+      "trecho": "estatistica/a12/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_311_81874b",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Duas variáveis X e Y possuem covariância igual a 12, desvio-padrão de X igual a 3 e desvio-padrão de Y igual a 5. Assinale a opção que indica o coeficiente de correlação de Pearson entre X e Y.",
+      "alternativas": {
+        "A": "Correta. Aplicando a definição formal, a correlação linear resulta da divisão da covariância pelo produto dos desvios: r = 12 / (3 * 5) = 12 / 15 = 0,8.",
+        "B": "Incorreta. O valor 0,2 decorre de erro operacional na multiplicação do denominador ou inversão indevida dos termos da razão amostral.",
+        "C": "Incorreta. O resultado 0,4 surge caso o candidato divida incorretamente a covariância pelo dobro da variância conjunta das variáveis observadas.",
+        "D": "Incorreta. O coeficiente de Pearson situa-se compulsoriamente no intervalo fechado de -1 a +1, sendo impossível atingir o valor 4,0.",
+        "E": "Incorreta. O valor 0,6 decorre de simplificação errônea entre os fatores do desvio-padrão no denominador da fórmula clássica de Pearson."
+      },
+      "gabarito": "A",
+      "comentario": "O coeficiente de correlação linear de Pearson padroniza a covariância entre duas variáveis dividindo-a pelo produto de seus respectivos desvios-padrão. Pela fórmula estrutural r = Cov(X, Y) / [sX * sY], substituímos os parâmetros fornecidos no enunciado: r = 12 / (3 * 5) = 12 / 15 = 0,80. O resultado positivo e expressivo comprova forte associação linear direta entre X e Y. A alternativa correta é a letra A.",
+      "trecho": "estatistica/a12/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_312_eff808",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "O coeficiente de correlação linear de Pearson entre duas variáveis é r = -0,9. Assinale a opção correta quanto à interpretação desse resultado.",
+      "alternativas": {
+        "A": "Incorreta. O sinal negativo indica relação linear inversa entre as grandezas, e não associação positiva como afirmado pela assertiva.",
+        "B": "Incorreta. A proporção de variância explicada é dada pelo quadrado do coeficiente (R² = (-0,9)² = 0,81 ou 81%), e não 90%.",
+        "C": "Incorreta. Valores próximos aos extremos -1 ou +1 caracterizam correlação linear de intensidade muito elevada entre as séries numéricas.",
+        "D": "Correta. O valor r = -0,9 expressa forte associação linear negativa, indicando que aumentos em X acompanham quedas proporcionais em Y.",
+        "E": "Incorreta. A intensidade da correlação é aferida pelo módulo do coeficiente, que sendo 0,9 indica dependência linear fortíssima."
+      },
+      "gabarito": "D",
+      "comentario": "A interpretação do coeficiente de Pearson envolve duas propriedades independentes: o sinal e a magnitude absoluta. O sinal negativo indica dependência estocástica inversa: quando os valores de uma variável aumentam, os valores da outra tendem a diminuir. A intensidade é avaliada pelo módulo |r| = 0,90, indicando dependência linear fortíssima próxima do limite inferior -1. Portanto, a resposta correta é a letra D.",
+      "trecho": "estatistica/a12/s01"
+    }
+  ]
+}

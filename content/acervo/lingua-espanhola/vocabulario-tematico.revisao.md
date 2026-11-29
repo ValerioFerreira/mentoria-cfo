@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 8 frases reescritas (direcionamento), 5 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Concursos" (6 capítulos; ficam as obras da RAE e de Bosque e Demonte)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-24
+1. Remissões ao material-base (parecer m04, item 1): não restam no texto; `fontes` traz só o DLE e o DPD.
+2. Exemplos (item 2): exemplos novos, próprios.
+3. Validação (item 3): ver validador; status PRONTO_PARA_REVISAO.
+Outras correções: abertura, objetivos, Mapa e Para fixar reescritos para a seção inteira (costura "feita"); listas completadas com todos os campos da ficha; corrigidos "escola/estádio" apresentados como formas espanholas, a tradução da linha de transportes aquáticos ("buque" não é embarcação militar) e a afirmação de que todos os nomes dos dias vêm de astros e divindades; objetivo trocado. Fixação reescrita e ampliada para 10 questões: o comentário de uma questão falava em "peluquería", que não estava nas alternativas.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: todas as linhas das tabelas de estabelecimentos, transportes, família (inclusive família política e recomposta), cores, profissões (com variantes regionais), dias/meses/estações (masculinos, minúscula, plural de lunes x sábados), frutas e verduras com variantes, utensílios, viagem, banheiro, corpo e vestuário conferidas com o DLE; traduções corretas. Parecer antigo atendido. Corrigido: 'tetera = chaleira' → 'bule de chá'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem.

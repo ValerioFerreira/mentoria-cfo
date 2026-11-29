@@ -179,11 +179,22 @@ export interface MaterialChapter {
   mapPage: number | null;
   reviewPage: number | null;
   questions: { pagina: number; ate: number } | null;
+  /** "capítulo" (volume) ou "seção" (PDF de um grande tema do acervo); ausente = capítulo. */
+  unit?: "capítulo" | "seção";
+  /** Rótulo do PDF no acervo (título do grande tema); nos volumes, "Volume NN". */
+  label?: string;
 }
 
-export const volumeLabel = (c: Pick<MaterialChapter, "volumeNumber">) => `Volume ${String(c.volumeNumber).padStart(2, "0")}`;
+export const volumeLabel = (c: Pick<MaterialChapter, "volumeNumber" | "label">) =>
+  c.label ?? `Volume ${String(c.volumeNumber).padStart(2, "0")}`;
 
-/** Link do PDF do volume, já na página (rota /material/<disciplina>/<mNN>). */
+const isSecao = (c: Pick<MaterialChapter, "unit">) => c.unit === "seção";
+/** "Mapa do capítulo" / "Mapa da seção". */
+const mapaDe = (c: Pick<MaterialChapter, "unit">) => (isSecao(c) ? "Mapa da seção" : "Mapa do capítulo");
+/** "Mapa de revisão do volume" / "Mapa de revisão do material". */
+const mapaRevisao = (c: Pick<MaterialChapter, "unit">) => `Mapa de revisão ${isSecao(c) ? "do material" : "do volume"}`;
+
+/** Link do PDF, já na página (rota /material/<disciplina>/<mNN> ou /material/acervo/<disciplina>/<tema>). */
 export const materialHref = (c: Pick<MaterialChapter, "volumeId">, page?: number | null) =>
   `/material/${c.volumeId}${page ? `#page=${page}` : ""}`;
 
@@ -210,8 +221,8 @@ export function teoriaMentoria(chs: MaterialChapter[]): MentoriaBlock[] {
     firstPage: list[0].start,
     pages: list.reduce((n, c) => n + (c.end - c.start + 1), 0),
     steps: list.map((c) =>
-      `Leia o capítulo ${c.chapter}, ${q(c.title)}, da pág. ${c.start} à pág. ${c.end}: ele abre na pág. ${c.start} com os objetivos`
-      + (c.mapPage ? ` e termina no “Mapa do capítulo” (pág. ${c.mapPage}), que resume os pontos que mais caem.` : "."),
+      `Leia ${isSecao(c) ? "a seção" : "o capítulo"} ${c.chapter}, ${q(c.title)}, da pág. ${c.start} à pág. ${c.end}: ${isSecao(c) ? "ela" : "ele"} abre na pág. ${c.start} com os objetivos`
+      + (c.mapPage ? ` e termina no “${mapaDe(c)}” (pág. ${c.mapPage}), que resume os pontos que mais caem.` : "."),
     ),
   }));
 }
@@ -223,11 +234,11 @@ export function turboMentoriaStep(chs: MaterialChapter[]): string | null {
   return `Se um ponto ficar confuso, a teoria completa está no material MentorIA: ${parts.join("; ")}.`;
 }
 
-/** Revisão pelo material próprio: o Mapa do capítulo de cada Teoria revista e o bloco dela no Mapa de revisão do volume. */
+/** Revisão pelo material próprio: o Mapa do capítulo (ou da seção) de cada Teoria revista e o bloco dela no Mapa de revisão. */
 export function revisaoMentoria(chs: MaterialChapter[]): string[] {
   return byVolume(chs).flatMap((l) => l.map((c) =>
-    `${volumeLabel(c)} · capítulo ${c.chapter}, ${q(c.title)}: Mapa do capítulo na ${c.mapPage ? `pág. ${c.mapPage}` : `${span(c.start, c.end)}`}`
-    + (c.reviewPage ? `; resumo no Mapa de revisão do volume, pág. ${c.reviewPage}` : "") + "."));
+    `${volumeLabel(c)} · ${c.unit ?? "capítulo"} ${c.chapter}, ${q(c.title)}: ${mapaDe(c)} na ${c.mapPage ? `pág. ${c.mapPage}` : `${span(c.start, c.end)}`}`
+    + (c.reviewPage ? `; resumo no ${mapaRevisao(c)}, pág. ${c.reviewPage}` : "") + "."));
 }
 
 /** Fixação pelo material próprio: as questões comentadas dos capítulos da aula (o comentário vem logo abaixo de cada uma). */
@@ -235,7 +246,7 @@ export function fixacaoMentoria(chs: MaterialChapter[]): string[] {
   const withQ = chs.filter((c) => c.questions);
   if (!withQ.length) return [];
   const parts = byVolume(withQ).map((l) =>
-    `${volumeLabel(l[0])}, “Questões comentadas”: ${l.map((c) => `capítulo ${c.chapter} (${span(c.questions!.pagina, c.questions!.ate)})`).join("; ")}`);
+    `${volumeLabel(l[0])}, “Questões comentadas”: ${l.map((c) => `${c.unit ?? "capítulo"} ${c.chapter} (${span(c.questions!.pagina, c.questions!.ate)})`).join("; ")}`);
   return [
     `Passe cerca de 1 hora fazendo e estudando as questões comentadas do material MentorIA: ${parts.join(" · ")}.`,
     "O comentário vem logo abaixo de cada questão: cubra-o, responda e só então confira. Leia o comentário de todas, inclusive das que acertar.",

@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 28 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Oficiais CBMPE e PMPE" (7 capítulos; fica a gramática da RAE)
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-24.
+
+1. Remissões ao material-base: removidas ("A aula 02 realiza essa comparação" e o restante do parágrafo sem sentido). `fontes` agora só traz páginas da RAE abertas na data.
+2. Exemplos do material-base: o texto foi reescrito com exemplos próprios (os de futebol, tumor, cidade e comércio saíram).
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: incluídas DESDE, DURANTE, EN, ENTRE, VERSUS e VÍA, que faltavam; costura concluída (abertura, objetivos, Mapa e Para fixar cobrindo a seção inteira); objetivo reescrito; blocos atualizados; Fixação refeita (8 questões do banco), porque os comentários antigos não correspondiam aos enunciados.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral das 23 preposições do inventário acadêmico (a pessoal, ante x antes de, bajo x debajo de, cabe preposição x verbo, conmigo/contigo/consigo, de e dequeísmo/queísmo, desde hace, durante, en com transporte, entre com pronome reto, hacia x hasta, mediante, por x para e estar para/por, so, según, sin, sobre, tras, versus, vía), locuções prepositivas (delante de mí x delante mío) e dois exercícios resolvidos (gabaritos B e C conferem) conferidos com a NGLE/DPD; exemplos corretos. Parecer antigo atendido. Corrigido: 'Nadie entra dentro de la zona acordonada' (pleonasmo 'entrar dentro', desaconselhado pelo DPD) → 'Nadie puede quedarse dentro de la zona acordonada'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 8 questões resolvidas, gabaritos conferem.

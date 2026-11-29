@@ -1,7 +1,7 @@
 ---
 id: "informatica/controle-acesso-classificacao"
 titulo: "Controle de acesso e classificação da informação"
-objetivo: ""
+objetivo: "Distinguir identificação, autenticação e autorização e classificar a informação conforme o grau de sigilo."
 materias: ["informatica"]
 base: [{"aula": "informatica/a02", "paginas": "52-55"}]
 edital: ["geral:3.6", "pcpe:3.4"]
@@ -10,12 +10,16 @@ status: "APROVADO"
 autor: "AGENTE-MATC-57"
 fontes: ["ISO/IEC 27001: Tecnologia da Informação - Sistemas de Gestão da Segurança da Informação. ABNT, 2013.", "NIST FIPS PUB 180-4: Secure Hash Standard (SHS).", "Stallings, William. Criptografia e Segurança de Redes: Princípios e Práticas. 6ª Edição."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "informatica/a02/s05", "partes": ["Controle de Acesso: A Tríade Canônica", "Modelos Fundamentais de Controle de Acesso", "Classificação de Dados e Governança Corporativa"]}]
 blocos: [{"titulo": "Controle de Acesso: A Tríade Canônica", "trecho": "informatica/a02/s05"}, {"titulo": "Modelos Fundamentais de Controle de Acesso", "trecho": "informatica/a02/s05"}, {"titulo": "Classificação de Dados e Governança Corporativa", "trecho": "informatica/a02/s05"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Depois de saber quem é o usuário, o sistema precisa decidir o que ele pode fazer. Esse é o controle de acesso, que se apoia em três etapas e em modelos de concessão de permissões. A classificação da informação completa o quadro, porque define quanto cada dado precisa ser protegido. As provas costumam trocar a ordem das etapas e o nome dos modelos.
 
+> [!objetivos]
+> - Ordenar e diferenciar identificação, autenticação e autorização.
+> - Reconhecer os modelos de controle de acesso discricionário, obrigatório e por papéis.
+> - Relacionar os níveis de classificação aos controles de proteção.
 ## Controle de Acesso: A Tríade Canônica
 
 O controle de acesso é o conjunto estruturado de políticas, mecanismos e barreiras lógicas destinadas a assegurar que somente usuários identificados e autenticados acessem exclusivamente os recursos para os quais possuem permissão expressa.
@@ -47,6 +51,9 @@ flowchart LR
 > Considere um policial civil plantonista que acessa a intranet institucional. Na primeira tela, ele digita sua matrícula funcional (Identificação). Em seguida, insere seu smartcard na leitora e digita o PIN secreto (Autenticação Forte). O sistema confirma a identidade do agente.
 > A partir desse instante entra em ação a **Autorização**: a política institucional concede ao plantonista permissão para registrar novos boletins de ocorrência e consultar ordens de serviço da sua própria delegacia. Contudo, se o agente tentar acessar os relatórios confidenciais da Divisão de Homicídios ou tentar excluir registros periciais do Instituto de Criminalística, o sistema bloqueará a requisição por ausência de autorização formal, aplicando o princípio do menor privilégio.
 
+> [!pegadinha] Autenticar não é autorizar
+> Digitar a senha correta prova a identidade, mas não dá acesso a tudo. Quem define o que o usuário pode abrir é a autorização. Uma assertiva que trate as duas etapas como sinônimas está errada.
+
 ## Modelos Fundamentais de Controle de Acesso
 
 A literatura e as normas internacionais destacam três modelos estruturais clássicos para o gerenciamento de direitos de acesso em sistemas operacionais e bancos de dados:
@@ -74,18 +81,18 @@ flowchart TD
 
 No contexto corporativo e governamental, a literatura padroniza quatro níveis sucessivos de classificação de dados:
 
-- **Nível 1: Público**: informações cuja divulgação é livre e autorizada a qualquer cidadão ou colaborador externo, sem ocasionar nenhum prejuízo à instituição. A prioridade de segurança foca na preservação da integridade e disponibilidade das páginas. Exemplos: editais de concurso publicados no Diário Oficial, notícias no portal institucional e comunicados de utilidade pública do corpo de bombeiros.
+- **Nível 1: Público**: informações cuja divulgação é livre e autorizada a qualquer cidadão ou colaborador externo, sem ocasionar nenhum prejuízo à instituição. A prioridade de segurança foca na preservação da integridade e disponibilidade das páginas. Exemplos: editais de concurso publicados no Diário Oficial, notícias no portal institucional e comunicados de utilidade pública da Defesa Civil.
 - **Nível 2: Interno**: dados destinados exclusivamente ao corpo funcional e colaboradores da entidade. O vazamento acidental dessas informações gera impacto operacional moderado, sem acarretar danos patrimoniais severos nem quebra de sigilo legal. Exemplos: manuais de procedimentos internos, escalas de plantão ordinárias, listas de ramais telefônicos e atas de reuniões operacionais.
 - **Nível 3: Confidencial**: ativos que abrigam dados pessoais sensíveis, registros comerciais ou documentos cuja divulgação indevida causaria prejuízos financeiros substanciais, litígios judiciais ou arranhões severos à reputação institucional. O acesso requer autenticação rigorosa e políticas de necessidade de conhecer (need-to-know). Exemplos: prontuários médicos de policiais acidentados, dados contábeis de compras governamentais e depoimentos colhidos em inquéritos policiais.
 - **Nível 4: Restrito (ou Ultrassecreto)**: o nível mais elevado de proteção na hierarquia institucional. Engloba dados críticos cuja quebra de sigilo causaria prejuízos irreparáveis, perigo iminente à segurança nacional ou risco concreto à integridade física de agentes infiltrados e informantes da lei. Demanda segregação física de servidores, chaves criptográficas em módulos HSM (Hardware Security Module) e auditoria contínua de acessos. Exemplos: planos de operações táticas especiais contra o crime organizado, códigos-fonte de sistemas de interceptação telefônica e identidades de testemunhas protegidas.
 
 > [!exemplo]
 > Exemplo prático de classificação de dados em órgãos de segurança:
-> Em um comando regional da polícia militar, uma equipe lida com diferentes documentos em uma mesma manhã:
-> 1. O cardápio semanal do refeitório do batalhão: classificado como **Interno**, pois não interessa ao público externo, mas sua visualização inadvertida não traz prejuízos operacionais.
+> Em um comando regional da polícia, uma equipe lida com diferentes documentos em uma mesma manhã:
+> 1. O cardápio semanal do refeitório do setor: classificado como **Interno**, pois não interessa ao público externo, mas sua visualização inadvertida não traz prejuízos operacionais.
 > 2. O balanço de ocorrências atendidas no último feriado: classificado como **Público**, encaminhado à assessoria de imprensa para divulgação social.
 > 3. Os laudos toxicológicos de suspeitos sob custódia: classificados como **Confidencial**, guardados em pastas protegidas por senhas para atender às normas da LGPD.
-> 4. As rotas de deslocamento e pontos de parada de comboio transportando armamento pesado: classificadas como **Restrito / Secreto**, pois qualquer vazamento coloca em risco a vida das guarnições e o patrimônio militar.
+> 4. As rotas de deslocamento e pontos de parada de comboio transportando armamento pesado: classificadas como **Restrito / Secreto**, pois qualquer vazamento coloca em risco a vida das equipes e o patrimônio público.
 
 | Nível de Classificação | Severidade do Dano em Vazamento | Exemplos Típicos na Segurança | Controles de Segurança Recomendados |
 |---|---|---|---|
@@ -102,4 +109,21 @@ No contexto corporativo e governamental, a literatura padroniza quatro níveis s
 > 3. Pelo efeito avalanche, mesmo a alteração de um único byte modifica o código hash final.
 > **Conclusão**: O evento comprova a quebra da integridade na cadeia de custódia da evidência digital. A cópia produzida perde sua idoneidade probatória perante a justiça, impossibilitando que seja utilizada como elemento de prova contra o réu.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela resume as três etapas do controle de acesso.
+
+| Etapa | Pergunta | Exemplo |
+| --- | --- | --- |
+| Identificação | Quem você diz ser? | Informar o nome de usuário |
+| Autenticação | Prove que é você | Digitar a senha ou usar a digital |
+| Autorização | O que você pode fazer? | Acesso de leitura a uma pasta |
+
+### Para fixar
+
+- A ordem do controle de acesso é identificação, autenticação e autorização.
+- Identificar é declarar quem é; autenticar é provar; autorizar é definir permissões.
+- No controle discricionário, o dono do recurso decide quem acessa.
+- No controle obrigatório, o sistema decide com base em rótulos de sigilo.
+- No controle por papéis, as permissões dependem da função exercida.
+- A classificação da informação define o nível de proteção de cada dado.

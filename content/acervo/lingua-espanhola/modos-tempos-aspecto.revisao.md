@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 13 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-25.
+
+1. Fonte "Apostila teórica Aula 09" removida; `fontes` traz o Libro de estilo e o Glosario da RAE.
+2. Exemplos do material-base: não havia remissões por página no texto.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: objetivo reescrito, costura concluída (a abertura com "Nesta seção estudaremos" foi refeita), incluídos os usos do presente, futuro e condicional, variação do perfeito composto e a perífrase tener + particípio; corrigido o marcador do mais-que-perfeito; Fixação refeita (8 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: pessoa/número/voz, usted/ustedes com 3ª pessoa, vosotros x ustedes, três modos, tempos simples x compostos, aspecto perfeito x imperfeito, auxiliares haber/ser/estar e tener + particípio, quadro simples/compostos (futuro do subjuntivo arcaico), valores dos tempos do indicativo (presente histórico, futuro e condicional de probabilidade e cortesia), compostos e perfeito composto x simples com variação americana, e as cinco questões comentadas no texto (gabaritos conferem) conferidos; formas corretas. Parecer antigo atendido. Corrigido: diagramas mermaid sem acentos, inclusive formas espanholas (vivia→vivía, vivi→viví, vivire→viviré, viviria→viviría, habia→había, habiamos→habíamos, habre→habré, ojala→ojalá) e palavras portuguesas (Número, Dúvida, Hipótese, Instrução, Pretérito, concluído etc.); 'Salté' → 'Entré' no contraste com entraba; último objetivo estava fora do quadro [!objetivos] (faltava '> '); 'Habríamos llegado antes si hubiera menos tráfico' → 'si hubiera habido menos tráfico' (hipótese passada). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 8 questões resolvidas, gabaritos conferem.

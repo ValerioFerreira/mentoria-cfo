@@ -1,164 +1,73 @@
 {
   "secao": "matematica/conjuntos-numericos",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-11",
   "notas": "",
   "origemFixacao": [
     "content/material/matematica/m01/fixacao.json"
   ],
   "questoes": [
     {
-      "id": "tec_3764226",
-      "enunciado": "Assinale a alternativa que apresenta o sucessor do antecessor do antecessor do antecessor de 100.",
+      "id": "tec_3843735",
       "gabarito": "D",
-      "comentario": "O cálculo deve ser realizado por etapas a partir do número inicial cem. O primeiro antecessor de 100 é 99. O segundo antecessor consecutivo é 98. O terceiro antecessor consecutivo corresponde ao número 97. Por fim, o sucessor do valor 97 é obtido somando uma unidade, o que resulta precisamente no número 98.",
+      "comentario": "Para contar os elementos de uma união, soma-se cada grupo e retira-se o que foi contado duas vezes. Todo múltiplo de 12 é, ao mesmo tempo, múltiplo de 4 e de 6, pois 12 é o menor múltiplo comum deles. Assim, os 3 múltiplos de 12 aparecem nas duas listas. Os pares dos grupos são 15 + 8 − 3 = 20. Os 7 ímpares não podem ser múltiplos de 4 nem de 6, que só geram pares. O total é 20 + 7 = 27.",
       "alternativas": {
-        "A": "Incorreta. O valor 102 corresponde a somar duas unidades ao número inicial cem.",
-        "B": "Incorreta. 101 seria o sucessor imediato direto do número cem fornecido no enunciado.",
-        "C": "Incorreta. 99 corresponde ao primeiro antecessor isolado do número cem analisado.",
-        "D": "Correta. Recuar três antecessores chega a 97 e avançar um sucessor resulta exatamente em 98.",
-        "E": "Incorreta. 97 é o terceiro antecessor do número cem, sem computar o sucessor final."
-      },
-      "trecho": "matematica/a00/s01"
+        "A": "Errada: 18 não corresponde a nenhuma soma correta: ignora parte dos múltiplos informados.",
+        "B": "Errada: 21 resulta de descartar elementos além da interseção de 3 números.",
+        "C": "Errada: 24 subtrai a interseção duas vezes (15 + 8 − 6 + 7).",
+        "D": "Correta: 15 + 8 − 3 + 7 = 27, descontando uma única vez os múltiplos de 12.",
+        "E": "Errada: 30 soma 15 + 8 + 7 sem descontar os três números repetidos."
+      }
     },
     {
-      "id": "tec_3099028",
-      "enunciado": "Considere o menor número com seis algarismos e o maior número com cinco algarismos. A soma entre eles será",
-      "gabarito": "D",
-      "comentario": "O menor número inteiro natural formado por exatamente seis algarismos é o valor 100.000. Já o maior número natural composto por cinco algarismos é o valor 99.999. Efetuando a adição entre as duas quantidades, obtemos 100.000 + 99.999 = 199.999. Esse total é estritamente menor que 200.000 e maior que 199.998.",
-      "alternativas": {
-        "A": "Incorreta. A soma calculada atinge 199.999, valor muito superior ao teto de 99.998.",
-        "B": "Incorreta. Os números somados possuem cinco e seis ordens, superando amplamente 20.000.",
-        "C": "Incorreta. O resultado total alcança 199.999, não sendo menor do que cem mil.",
-        "D": "Correta. A soma resulta em 199.999, valor situado perfeitamente entre 199.998 e 200.000."
-      },
-      "trecho": "matematica/a00/s01"
-    },
-    {
-      "id": "tec_3250861",
-      "enunciado": "Uma expedição para o mapeamento de uma área florestal será realizada em 3 dias por uma equipe da prefeitura. No primeiro dia, serão mapeados três oitavos de toda a área. No segundo dia, serão mapeados dois quintos do que ainda não foi mapeado. No terceiro dia, serão mapeados 15 hectares da área florestal. Diante desses dados, assinale a alternativa que apresenta o tamanho da área a ser mapeada.",
+      "id": "tec_4045946",
       "gabarito": "B",
-      "comentario": "Seja A a área total da floresta. No primeiro dia resta 1 - 3/8 = 5/8 da área. No segundo dia mapeia-se (2/5) · (5/8) = 2/8 = 1/4 da área total. A sobra para o terceiro dia equivale a 5/8 - 2/8 = 3/8 de A. Igualando 3/8 · A = 15 hectares, encontramos A = 15 · 8 / 3 = 40 hectares.",
+      "comentario": "Trabalhe com percentuais do total. Os maiores que 100 são 70%; admitindo que nenhum seja igual a 100, os menores que 100 são 30%. Metade dos menores é ímpar, logo metade é par: 15% do total são pares menores que 100. Como os pares somam 40% do total, os pares maiores que 100 são 40% − 15% = 25%. Um quadro de duas entradas (par ou ímpar, menor ou maior que 100) organiza a conta e evita confundir percentual do grupo com percentual do total.",
       "alternativas": {
-        "A": "Incorreta. Trinta e dois hectares resultaria em apenas doze hectares no terceiro dia.",
-        "B": "Correta. Três oitavos da área de 40 hectares equivalem exatamente aos 15 hectares do terceiro dia.",
-        "C": "Incorreta. Com 44 hectares, 3/8 × 44 = 16,5 hectares sobrariam para o terceiro dia, e não 15.",
-        "D": "Incorreta. Quarenta e oito hectares forneceria dezoito hectares no último dia de mapeamento.",
-        "E": "Incorreta. Cinquenta e seis hectares resultaria em vinte e um hectares no terceiro dia."
-      },
-      "trecho": "matematica/a00/s01"
+        "A": "Errada: 15% é a fração dos pares menores que 100, e não a dos maiores.",
+        "B": "Correta: Dos 40% pares, 15% ficam abaixo de 100 e restam 25% acima.",
+        "C": "Errada: 30% é a parcela dos menores que 100, de ambas as paridades.",
+        "D": "Errada: 40% é o total de pares, sem separar os menores que 100.",
+        "E": "Errada: 60% é a parcela de ímpares, complemento dos 40% pares."
+      }
     },
     {
-      "id": "tec_390074",
-      "enunciado": "Considerando os conjuntos A = {x; y; z} e B = {p; u; v; x}, assinale a alternativa que apresenta o conjunto formado pelos elementos que pertencem a A ou pertencem a B.",
-      "gabarito": "E",
-      "comentario": "A expressão pertencer ao conjunto A ou pertencer ao conjunto B define a operação de união de conjuntos, representada simbolicamente por A ∪ B. Reunindo todos os elementos de ambos os agrupamentos e eliminando as duplicidades do elemento x, obtemos o conjunto completo composto por p, u, v, x, y e z.",
-      "alternativas": {
-        "A": "Incorreta. O conjunto unitário {x} representa a interseção entre os dois conjuntos, não a união.",
-        "B": "Incorreta. Reúne apenas os elementos exclusivos do conjunto B, desconsiderando os elementos de A.",
-        "C": "Incorreta. Omite os elementos p e u que também pertencem originariamente ao conjunto B.",
-        "D": "Incorreta. A união só seria o conjunto vazio se A e B fossem ambos vazios; aqui os dois têm elementos.",
-        "E": "Correta. A união reúne todos os elementos distintos presentes em A ou em B sem repetições."
-      },
-      "trecho": "matematica/a00/s01"
-    },
-    {
-      "id": "tec_3100153",
-      "enunciado": "Um gerenciador de títulos de uma biblioteca classifica todos os seus livros físicos como “Emprestado”, “Disponível” e “Devolvido”.\n\nSabe-se que: ∙ os títulos dos livros classificados como “Emprestado” são apresentados no sistema com um indicador na cor vermelha e não estão na biblioteca (logo, não estão disponíveis para a retirada);\n\n∙ os títulos dos livros classificados como “Disponível” são apresentados no sistema com um indicador na cor verde e estão na biblioteca disponíveis para a retirada;\n\n∙ os títulos dos livros classificados como “Devolvido” são apresentados no sistema com um indicador na cor amarela e, apesar de estarem na biblioteca, não estarão disponíveis para a retirada.\n\nSe uma biblioteca conta com 60000 títulos, dos quais 7000 têm indicador na cor vermelha e 50400 têm indicador na cor verde, quantos livros estão na biblioteca e não estão disponíveis para a retirada?",
-      "gabarito": "A",
-      "comentario": "A questão pede os livros que estão na biblioteca mas não podem ser retirados. Pelo texto, os vermelhos (emprestados) não estão na biblioteca, os verdes (disponíveis) estão e podem ser retirados, e os amarelos (devolvidos) estão na biblioteca mas não podem ser retirados. A resposta é, então, a quantidade de amarelos. Como cada título tem uma só cor, os amarelos são o total menos os vermelhos e os verdes: 60.000 − 7.000 − 50.400 = 2.600 livros.",
-      "alternativas": {
-        "A": "Correta. 60.000 menos 7.000 e menos 50.400 resulta em 2.600 títulos com indicador amarelo.",
-        "B": "Incorreta. 2.900 não fecha a conta; 7.000 + 50.400 + 2.900 = 60.300, mais que os 60.000 títulos.",
-        "C": "Incorreta. 3.200 também não fecha; os amarelos são 60.000 − 7.000 − 50.400 = 2.600.",
-        "D": "Incorreta. 3.500 somado a 7.000 e 50.400 daria 60.900, acima do total de 60.000 títulos.",
-        "E": "Incorreta. 3.800 não é o que sobra do total; 60.000 − 57.400 = 2.600 livros amarelos."
-      },
-      "trecho": "matematica/a00/s02"
-    },
-    {
-      "id": "tec_3792165",
-      "enunciado": "No final do trimestre, um secretário de escola lançou notas em 40 boletins durante a manhã e em 35 boletins durante a tarde. Considerando que o secretário realizou a tarefa durante 3 dias, manhã e tarde, em quantos boletins ele lançou as notas?",
+      "id": "tec_4048915",
       "gabarito": "C",
-      "comentario": "Calcula-se inicialmente a produção diária do secretário somando os turnos matutino e vespertino: 40 + 35 = 75 boletins processados por dia. Como essa mesma rotina foi executada integralmente ao longo de três dias de trabalho, multiplica-se a produção diária por três: 75 · 3 = 225 boletins escolares com notas lançadas.",
+      "comentario": "O conjunto ℕ = {0, 1, 2, 3, …} é infinito, discreto e tem menor elemento, o zero. Discreto significa que entre dois naturais consecutivos não existe outro natural. Por isso, ℕ não tem a propriedade da densidade, presente em ℚ. A adição e a multiplicação são fechadas em ℕ, mas a subtração e a divisão não são. A paridade segue a regra de que ímpar mais ímpar dá par.",
       "alternativas": {
-        "A": "Incorreta. 190 não corresponde a 3 dias completos; com 75 boletins por dia, o total é 75 × 3 = 225.",
-        "B": "Incorreta. 210 seria 70 boletins por dia durante 3 dias, mas o secretário lançou 40 + 35 = 75 por dia.",
-        "C": "Correta. 75 boletins por dia multiplicados por 3 dias resulta exatamente em 225 boletins.",
-        "D": "Incorreta. 240 boletins assumiria 80 lançamentos diários, acima dos 75 realizados.",
-        "E": "Incorreta. 250 passa do total; 75 boletins por dia durante 3 dias dão 225."
-      },
-      "trecho": "matematica/a00/s02"
+        "A": "Errada: 3 − 5 = −2 não é natural; a subtração não é fechada em ℕ.",
+        "B": "Errada: O oposto de um natural diferente de zero é negativo e não pertence a ℕ.",
+        "C": "Correta: ℕ é infinito e discreto, tem mínimo (zero) e não é denso.",
+        "D": "Errada: A soma de dois ímpares é par, como 3 + 5 = 8.",
+        "E": "Errada: Todo natural tem sucessor, mas o zero não tem antecessor em ℕ."
+      }
     },
     {
-      "id": "tec_3817315",
-      "enunciado": "Em um desafio para guardar dinheiro, o participante considera as 52 semanas de um ano. Na semana de número ímpar guarda R$ 20,00 e na semana de número par guarda R$ 40,00. Se um participante fez exatamente isso ao longo das 52 semanas do ano, o valor arrecado é igual a:",
-      "gabarito": "B",
-      "comentario": "Em 52 semanas numeradas de 1 a 52, metade é ímpar e metade é par: 26 semanas de cada tipo. Nas semanas ímpares o participante guarda 26 × 20 = 520 reais. Nas pares, 26 × 40 = 1.040 reais. Somando: 520 + 1.040 = 1.560 reais. Uma conferência rápida: cada par de semanas (uma ímpar e uma par) rende 20 + 40 = 60 reais, e há 26 pares de semanas no ano, então 26 × 60 = 1.560 reais.",
+      "id": "tec_4048916",
+      "gabarito": "D",
+      "comentario": "Identifique cada igualdade pela forma. Elemento neutro é somar zero sem alterar o número, caso (4). Fechamento é obter um inteiro ao somar inteiros, caso (1). Comutativa é trocar a ordem das parcelas, caso (3). Associativa é mudar o agrupamento, caso (5), em que se soma primeiro (−4) + (−7). Elemento simétrico é somar o oposto e obter zero, caso (2). A sequência é 4, 1, 3, 5, 2.",
       "alternativas": {
-        "A": "Incorreta. 1.420 fica abaixo do total; as semanas ímpares rendem 520 e as pares 1.040, somando 1.560.",
-        "B": "Correta. 26 semanas de 20 reais mais 26 semanas de 40 reais totalizam 1.560 reais.",
-        "C": "Incorreta. 1.620 passa do total; 26 pares de semanas a 60 reais cada dão 1.560.",
-        "D": "Incorreta. 1.680 seria 28 pares de semanas a 60 reais, mas o ano tem 26 pares.",
-        "E": "Incorreta. 1.760 ultrapassa o total; o correto é 26 × 20 + 26 × 40 = 1.560."
-      },
-      "trecho": "matematica/a00/s02"
+        "A": "Errada: Troca as posições da comutativa e da associativa: indica 2 para a comutativa, que é o simétrico.",
+        "B": "Errada: Começa em 1 para o neutro, mas o neutro envolve o zero somado, caso (4).",
+        "C": "Errada: Começa em 3 para o neutro, que é a troca de ordem das parcelas.",
+        "D": "Correta: A sequência 4, 1, 3, 5, 2 associa corretamente as cinco propriedades.",
+        "E": "Errada: Começa em 3 para o neutro e termina em 2 sem seguir as definições."
+      }
+    },
+    {
+      "id": "tec_3630113",
+      "gabarito": "A",
+      "comentario": "A união reúne os elementos de A ou de B, sem repetir: {1, 2, 3, 4, 5, 6}. A interseção reúne os comuns: {3, 4}. A diferença B − A guarda o que está em B e não está em A: {5, 6}. A está contido em B somente se todo elemento de A estiver em B, o que falha para 1 e 2. São verdadeiras apenas as assertivas I e II.",
+      "alternativas": {
+        "A": "Correta: I e II descrevem corretamente a união e a interseção.",
+        "B": "Errada: A III é falsa: {1, 2} é A − B, e não B − A.",
+        "C": "Errada: A III e a IV são falsas, pois 1 e 2 não pertencem a B.",
+        "D": "Errada: A III é falsa: a ordem dos conjuntos na diferença importa.",
+        "E": "Errada: A IV é falsa, já que A não é subconjunto de B."
+      }
     }
   ],
-  "descartes": [
-    {
-      "id": "tec_503449",
-      "banca": "AOCP",
-      "motivo": "Descarte de questão da banca AOCP: formato CERTO/ERRADO (2 alternativas), incompatível com o padrão de múltipla escolha (5 alternativas) do CFO-BM.",
-      "trecho": "matematica/a00/s01"
-    },
-    {
-      "id": "tec_1450686",
-      "banca": "AOCP",
-      "motivo": "Descarte de questão da banca AOCP: questão antiga (ano 2014) sobre diferença de conjuntos, priorizando no capítulo questões mais recentes da AOCP (2025, 2024 e 2016).",
-      "trecho": "matematica/a00/s01"
-    },
-    {
-      "id": "tec_3843735",
-      "banca": "CEBRASPE (CESPE)",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca CEBRASPE (CESPE), 2026).",
-      "trecho": "matematica/a00/s01"
-    },
-    {
-      "id": "tec_4075122",
-      "banca": "FAFIPA",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca FAFIPA, 2026).",
-      "trecho": "matematica/a00/s01"
-    },
-    {
-      "id": "tec_3821233",
-      "banca": "FCC",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca FCC, 2026).",
-      "trecho": "matematica/a00/s02"
-    },
-    {
-      "id": "tec_3849002",
-      "banca": "DECORP",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca DECORP, 2026).",
-      "trecho": "matematica/a00/s02"
-    },
-    {
-      "id": "tec_3407184",
-      "banca": "Instituto EVO",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca Instituto EVO, 2025).",
-      "trecho": "matematica/a00/s02"
-    },
-    {
-      "id": "tec_3414718",
-      "banca": "CETREDE",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca CETREDE, 2025).",
-      "trecho": "matematica/a00/s02"
-    },
-    {
-      "id": "tec_3479833",
-      "banca": "PLANEXCON",
-      "motivo": "Excedente de cota de fixação após seleção equilibrada por capítulo (banca PLANEXCON, 2025).",
-      "trecho": "matematica/a00/s02"
-    }
-  ]
+  "ineditas": [],
+  "descartes": []
 }

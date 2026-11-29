@@ -1,21 +1,25 @@
 ---
 id: "matematica/dizimas-periodicas"
 titulo: "Dízimas periódicas e fração geratriz"
-objetivo: ""
+objetivo: "Encontrar a fração geratriz de dízimas periódicas simples e compostas e operar com elas."
 materias: ["matematica"]
 base: [{"aula": "matematica/a03", "paginas": "33-37"}]
 edital: ["geral:1.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a03"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a03/s03", "partes": ["Dízimas periódicas puras e frações geratrizes", "Dízimas periódicas mistas e método prático", "Operações combinadas e soma de dízimas periódicas", "Resolução guiada de problema contextualizado"]}]
 blocos: [{"titulo": "Dízimas periódicas puras e frações geratrizes", "trecho": "matematica/a03/s03"}, {"titulo": "Dízimas periódicas mistas e método prático", "trecho": "matematica/a03/s03"}, {"titulo": "Operações combinadas e soma de dízimas periódicas", "trecho": "matematica/a03/s03"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "matematica/a03/s03"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Uma dízima periódica é um número decimal infinito em que um grupo de algarismos, o período, se repete sem fim, como 0,333... ou 2,1454545.... Toda dízima periódica é um número racional e pode ser escrita como fração, chamada fração geratriz. As provas pedem essa conversão e contas que ficam fáceis depois dela.
 
+> [!objetivos]
+> - Identificar parte inteira, anteperíodo e período de uma dízima.
+> - Obter a fração geratriz de dízimas simples e compostas.
+> - Somar e comparar dízimas convertendo-as em frações.
 ## Dízimas periódicas puras e frações geratrizes
 
 Dízima periódica é um número decimal infinito em que um bloco de algarismos se repete. Esse bloco é o período. A dízima é pura quando o período surge logo após a vírgula.
@@ -64,7 +68,7 @@ Para somar dízimas como F = 0,8666..., G = 0,7111... e H = 0,4222...:
 Examinemos um problema envolvendo etapas sucessivas e decimais periódicos.
 
 > [!resolvido]
-> **Questão contextualizada:** Um programa de instrução técnica para novos integrantes do Corpo de Bombeiros foi planejado em três módulos sucessivos. No primeiro módulo, os militares cumpriram 0,333... da carga total da capacitação. No segundo módulo, cumpriram 2/5 da carga restante após o primeiro módulo. O terceiro módulo reuniu 80 horas práticas de salvamento. Qual era a carga total planejada para a capacitação completa?
+> **Questão contextualizada:** Um programa de instrução técnica para novos integrantes da Defesa Civil foi planejado em três módulos sucessivos. No primeiro módulo, os servidores cumpriram 0,333... da carga total da capacitação. No segundo módulo, cumpriram 2/5 da carga restante após o primeiro módulo. O terceiro módulo reuniu 80 horas práticas de salvamento. Qual era a carga total planejada para a capacitação completa?
 >
 > **Resolução passo a passo:**
 > 1. *Fração geratriz do primeiro módulo:*
@@ -80,4 +84,20 @@ Examinemos um problema envolvendo etapas sucessivas e decimais periódicos.
 >
 > Resposta: A capacitação completa possuía carga total de 200 horas.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela resume a montagem da fração geratriz, para a parte depois da vírgula.
+
+| Tipo | Numerador | Denominador | Exemplo |
+| --- | --- | --- | --- |
+| Simples | o período | um 9 para cada algarismo do período | 0,454545... = 45/99 = 5/11 |
+| Composta | anteperíodo seguido do período, menos o anteperíodo | um 9 por algarismo do período e um 0 por algarismo do anteperíodo | 0,1666... = (16 − 1)/90 = 15/90 = 1/6 |
+
+### Para fixar
+
+- Toda dízima periódica é um número racional e tem fração geratriz.
+- Na dízima simples, o período vem logo depois da vírgula; na composta, há um anteperíodo antes dele.
+- O denominador tem um 9 para cada algarismo do período e um 0 para cada algarismo do anteperíodo.
+- A parte inteira se soma à fração obtida da parte decimal.
+- 0,999... é igual a 1.
+- Para somar dízimas, converta cada uma em fração antes de operar.

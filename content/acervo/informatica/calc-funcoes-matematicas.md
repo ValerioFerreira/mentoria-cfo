@@ -1,290 +1,214 @@
 ---
 id: "informatica/calc-funcoes-matematicas"
 titulo: "Calc: funções matemáticas"
-objetivo: "Estruturar filtros de soma condicional utilizando SOMASE e SOMASES."
+objetivo: "Calcular o resultado das funções matemáticas do Calc, em especial arredondamentos, resto da divisão e somas condicionais."
 materias: ["informatica"]
 base: [{"aula": "informatica/a07", "paginas": "30-40"}]
 edital: ["geral:7.5"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-75"
-fontes: ["The Document Foundation. Ajuda do LibreOffice Calc — https://help.libreoffice.org/latest/pt-BR/text/scalc/main0000.html — consultado em 2026-11-02"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-04"
+fontes: ["Ajuda do LibreOffice, Funções matemáticas — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060106.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções de teto — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/func_ceiling.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções ARREDMULTB — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/func_floor.html — consultado em 2026-11-24", "Ajuda do LibreOffice, SOMASE — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/func_sumif.html — consultado em 2026-11-24", "Ajuda do LibreOffice, SOMASES — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/func_sumifs.html — consultado em 2026-11-24"]
+notas: "Texto reescrito por inteiro (mantidos os títulos ## de blocos); removida a parte 'Exercícios Práticos e Questões Comentadas' (questões dentro da teoria), também retirada de blocos. Incluídos ABS, RAIZ, POTÊNCIA, ALEATÓRIO, MDC, TETO, ARREDMULTB e ARREDONDAR.PARA.CIMA/BAIXO."
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a07/s03", "partes": "todas"}]
-blocos: [{"titulo": "Estrutura das Funções e Passagem de Argumentos", "trecho": "informatica/a07/s03"}, {"titulo": "Funções Aritméticas Básicas: SOMA, MULT e SOMAQUAD", "trecho": "informatica/a07/s03"}, {"titulo": "Funções Especiais: FATORIAL, MOD e PI", "trecho": "informatica/a07/s03"}, {"titulo": "Métodos de Ajuste Numérico: ARRED, INT e TRUNCAR", "trecho": "informatica/a07/s03"}, {"titulo": "Funções de Paridade: PAR e ÍMPAR", "trecho": "informatica/a07/s03"}, {"titulo": "Agregações Condicionais: Funções SOMASE e SOMASES", "trecho": "informatica/a07/s03"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "informatica/a07/s03"}]
+blocos: [{"titulo": "Estrutura das Funções e Passagem de Argumentos", "trecho": "informatica/a07/s03"}, {"titulo": "Funções Aritméticas Básicas: SOMA, MULT e SOMAQUAD", "trecho": "informatica/a07/s03"}, {"titulo": "Funções Especiais: FATORIAL, MOD e PI", "trecho": "informatica/a07/s03"}, {"titulo": "Métodos de Ajuste Numérico: ARRED, INT e TRUNCAR", "trecho": "informatica/a07/s03"}, {"titulo": "Funções de Paridade: PAR e ÍMPAR", "trecho": "informatica/a07/s03"}, {"titulo": "Agregações Condicionais: Funções SOMASE e SOMASES", "trecho": "informatica/a07/s03"}]
 ---
-O processamento numérico no LibreOffice Calc baseia-se em sua biblioteca de funções matemáticas. Em rotinas administrativas de segurança pública, as planilhas exigem agregações de despesas e arredondamentos exatos. Também utilizam divisões modulares e somas condicionais. O domínio dessas ferramentas confere velocidade operacional e precisão às tarefas do servidor militar.
-
-Nesta seção, estudaremos a estrutura das funções e a passagem de argumentos. Em seguida, analisaremos as funções aritméticas básicas e especiais. Veremos as rotinas de potenciação, produto, arredondamento e truncamento. Por fim, examinaremos as fórmulas de soma condicional SOMASE e SOMASES. Esses itens compõem questões clássicas das bancas.
+As **funções matemáticas** do LibreOffice Calc fazem somas, produtos, restos, potências e arredondamentos sem que o usuário monte a conta passo a passo. São úteis para totalizar despesas, dividir um efetivo em equipes ou calcular quantas caixas de material comprar. As provas costumam apresentar a fórmula pronta e pedir o resultado, com atenção especial a números negativos, arredondamentos e somas com condição.
 
 > [!objetivos]
-> - Compreender a estrutura formal das funções e a sintaxe de argumentos.
-> - Aplicar as funções de cálculo básico: SOMA, MULT, MOD, FATORIAL, PI e SOMAQUAD.
-> - Dominar as distinções técnicas entre as funções de ajuste: ARRED, INT e TRUNCAR.
-> - Identificar o comportamento das funções de paridade inteira PAR e ÍMPAR.
-> - Estruturar filtros de soma condicional utilizando SOMASE e SOMASES.
+> - Ler a sintaxe de uma função e identificar seus argumentos.
+> - Calcular SOMA, MULT, SOMAQUAD, MOD, FATORIAL, RAIZ, POTÊNCIA, ABS e PI.
+> - Distinguir ARRED, INT, TRUNCAR, TETO, PAR e ÍMPAR, inclusive com negativos.
+> - Montar somas condicionais com SOMASE e SOMASES.
 
 ## Estrutura das Funções e Passagem de Argumentos
 
-Uma **função** no Calc é uma rotina predefinida. Ela recebe dados de entrada denominados **argumentos**. A função executa operações matemáticas e entrega o resultado final diretamente na célula. Toda função inicia-se pelo sinal de igualdade (`=`). Em seguida, vem o nome da rotina em maiúsculas e os parênteses que delimitam os parâmetros.
+Uma **função** é um cálculo predefinido. Na célula, ela segue o desenho `=NOME(argumento1; argumento2; …)`: o sinal de igual, o nome e os **argumentos** entre parênteses, separados por **ponto e vírgula**. Os parênteses são obrigatórios mesmo quando não há argumento, como em `=PI()`. O nome pode ser digitado em minúsculas; o programa o converte para maiúsculas.
 
-Os argumentos no interior dos parênteses separam-se compulsoriamente por **ponto e vírgula (`;`)**. O uso de vírgula gera erro de sintaxe, pois no Brasil ela atua como separador decimal.
+Os argumentos podem ser informados de três modos, como compara a tabela.
 
-A passagem de dados ocorre por valor ou por referência:
-1. **Passagem por Valor**: os números entram diretamente na fórmula, como em `=FATORIAL(5)` ou `=MOD(17; 3)`. O resultado permanece fixo até a edição manual da célula.
-2. **Passagem por Referência**: os argumentos apontam para coordenadas celulares, como em `=SOMA(A1:A10)`. O resultado atualiza-se dinamicamente quando as células de origem mudam.
+| Modo | Exemplo | Efeito |
+|---|---|---|
+| **Por valor** | `=RAIZ(81)` | A constante fica dentro da fórmula |
+| **Por referência** | `=RAIZ(A1)` | Lê a célula e recalcula quando ela muda |
+| **Por outra função** (aninhada) | `=RAIZ(RAIZ(81))` | A de dentro é calculada primeiro: 9, depois 3 |
 
-```mermaid Anatomia e Fluxo de uma Funcao no Calc
-flowchart LR
-    ENTRADA["Argumentos de Entrada:<br>Valores literais ou referencias (A1:A10)"] --> PROC["Processamento Interno:<br>Algoritmo predefinido da funcao (ex: SOMA)"]
-    PROC --> SAIDA["Resultado na Celula:<br>Valor numerico final exibido na grade"]
-```
-
-> [!exemplo]
-> **Ponto de Atenção da Página 30 (Funções)**: intervalos contíguos utilizam dois-pontos (`=SOMA(B2:B8)`), somando todos os valores de B2 até B8. Se o operador for ponto e vírgula (`=SOMA(B2; B8)`), a função processará apenas as duas células isoladas. Confundir esses dois operadores é um erro frequente em provas.
-
----
+Um intervalo como `B2:B8` conta como um só argumento. Se a escrita for `B2;B8`, são dois argumentos, com apenas duas células. O botão **fx** ou o atalho `Ctrl+F2` abrem o **Assistente de funções**, que lista as funções por categoria e explica cada argumento. O programa também pode ser configurado para usar os nomes em inglês: `SUM` é SOMA, `SUMSQ` é SOMAQUAD, `ROUND` é ARRED.
 
 ## Funções Aritméticas Básicas: SOMA, MULT e SOMAQUAD
 
-As rotinas de agregação aritmética básica automatizam somatórios e multiplicações em blocos de células:
+Três funções agregam vários números em um só resultado.
 
-### Função SOMA
-A função `=SOMA(número1; [número2]; ...)` totaliza todos os argumentos numéricos informados. Ela aceita números avulsos, referências isoladas e blocos matriciais:
-- Células vazias ou com texto dentro de intervalos são ignoradas no cálculo.
-- Exemplo: para despesas de combustíveis na faixa `A1:A5`, a fórmula `=SOMA(A1:A5)` soma os cinco lançamentos.
+| Função | Sintaxe | Com os valores 2, 3 e 4 |
+|---|---|---|
+| **SOMA** | `=SOMA(número1; número2; …)` | 9 |
+| **MULT** | `=MULT(número1; número2; …)` | 24 |
+| **SOMAQUAD** | `=SOMAQUAD(número1; número2; …)` | 4 + 9 + 16 = 29 |
 
-### Função MULT
-A função `=MULT(número1; [número2]; ...)` calcula o produto de todos os argumentos informados. Ela substitui fórmulas extensas com operadores de multiplicação repetidos:
-- Avaliação: a expressão `=MULT(2; 3; 4)` processa o cálculo 2 × 3 × 4, resultando no valor 24.
-- Aplicação: `=MULT(B1:B4)` multiplica entre si os números contidos na faixa selecionada.
+**SOMA** adiciona números, células e intervalos, até misturados: `=SOMA(A1:A3; C5; 10)`. Dentro de intervalos, células vazias e textos são **ignorados**.
 
-### Função SOMAQUAD
-A função `=SOMAQUAD(número1; [número2]; ...)` eleva cada argumento ao quadrado e soma os resultados:
-- Fórmula equivalente: x² + y² + z²...
-- Avaliação prática: a fórmula `=SOMAQUAD(3; 4)` calcula 3² + 4² = 9 + 16, retornando 25.
-- É muito aplicada em análises estatísticas e cálculos de desvio padrão.
+**MULT** devolve o **produto**. `=MULT(B1:B3; 2)` multiplica os três valores e depois dobra o resultado; é o mesmo que `=B1*B2*B3*2` quando as três células têm números. Células vazias no intervalo não zeram o produto, porque também são ignoradas. Já no operador `*`, a célula vazia vale zero.
 
-```mermaid Comparacao entre SOMA, MULT e SOMAQUAD
-flowchart TD
-    DADOS["Entrada: Numeros 2 e 3"]
-    DADOS --> F_SOMA["=SOMA(2; 3)<br>Calcula: 2 + 3 = 5"]
-    DADOS --> F_MULT["=MULT(2; 3)<br>Calcula: 2 * 3 = 6"]
-    DADOS --> F_SOMAQ["=SOMAQUAD(2; 3)<br>Calcula: 2² + 3² = 4 + 9 = 13"]
-```
+**SOMAQUAD** eleva **cada** argumento ao quadrado e só depois soma. Não confunda com o quadrado da soma: `=SOMAQUAD(3;4)` é 25, enquanto `=(3+4)^2` é 49.
+
+> [!pegadinha]
+> O nome da função de produto é **MULT**. Formas inventadas como `MULTI` não existem, e o programa exibe erro de nome. Para multiplicar só duas células, `=A1*B1` e `=MULT(A1;B1)` funcionam.
 
 > [!exemplo]
-> **Ponto de Atenção da Página 37 (Função SOMA)**: se uma célula contiver texto como `"100"` entre aspas, a função `=SOMA(A1:A3)` ignorará essa célula. Contudo, se a soma for feita pelo operador direto `=A1 + A2 + A3`, o Calc tentará converter o texto em número para efetuar a soma.
-
----
+> Uma seção comprou 6 rádios a 450 reais, na coluna A a quantidade e na B o preço. `=MULT(A2;B2)` informa 2700. Se houver três linhas de compra com totais em C2, C3 e C4, `=SOMA(C2:C4)` fecha o pedido.
 
 ## Funções Especiais: FATORIAL, MOD e PI
 
-O Calc conta com rotinas para cálculos modulares e constantes combinatórias:
+A tabela apresenta as funções de uso específico.
 
-### Função FATORIAL
-A função `=FATORIAL(número)` calcula o produto cumulativo decrescente dos inteiros positivos:
-- Apenas inteiros positivos e o zero são válidos. O fatorial de zero é formalmente 1 (`=FATORIAL(0)` produz 1).
-- Números decimais têm sua parte fracionária truncada pelo software.
-- Exemplo: a chamada `=FATORIAL(5)` calcula 5 × 4 × 3 × 2 × 1 = 120. A fórmula `=FATORIAL(3,8)` trunca para 3! e retorna 6.
+| Função | O que devolve | Exemplo |
+|---|---|---|
+| `ABS(número)` | Valor sem sinal (módulo) | `=ABS(-18)` → 18 |
+| `FATORIAL(n)` | Produto de 1 até n | `=FATORIAL(5)` → 120 |
+| `MOD(dividendo; divisor)` | Resto da divisão | `=MOD(29;6)` → 5 |
+| `RAIZ(número)` | Raiz quadrada positiva | `=RAIZ(144)` → 12 |
+| `POTÊNCIA(base; expoente)` | Base elevada ao expoente | `=POTÊNCIA(3;4)` → 81 |
+| `PI()` | Constante π | `=PI()` → 3,14159265358979 |
+| `ALEATÓRIO()` | Número ao acaso de 0 a 1 | Muda a cada recálculo |
+| `MDC(n1; n2; …)` | Máximo divisor comum | `=MDC(24;36)` → 12 |
 
-### Função MOD
-A função `=MOD(dividendo; divisor)` calcula o **resto da divisão inteira** entre dois números:
-- O primeiro argumento é o dividendo. O segundo argumento é o divisor.
-- Avaliação: na expressão `=MOD(14; 3)`, o quociente inteiro é 4 (4 × 3 = 12) e o resto é 2. A função devolve 2.
-- Se a divisão for exata, o resto é zero (`=MOD(12; 4)` resulta 0). Divisores nulos produzem o erro `#DIV/0!`.
+**ABS** serve para medir diferenças sem saber qual lado é maior: `=ABS(B2-C2)`.
 
-### Função PI
-A função `=PI()` retorna o valor aproximado da constante geométrica pi com até 14 casas decimais:
-- Ela não recebe nenhum argumento interno. Deve ser grafada sempre com parênteses vazios.
-- Aplicação: para calcular o perímetro de um círculo de raio contido em A1, usa-se `=2 * PI() * A1`.
+**FATORIAL** exige número não negativo. `=FATORIAL(0)` vale **1** por definição; um argumento negativo produz erro. Com número decimal, o cálculo usa a parte inteira.
 
-```mermaid Funcionamento da Divisao Modular MOD
-flowchart LR
-    DIV["Operacao: 14 dividido por 3"] --> QUOC["Quociente Inteiro: 4 (4 * 3 = 12)"]
-    DIV --> RESTO["Resto da Divisao: 2"]
-    RESTO --> MOD_OUT["=MOD(14; 3) Retorna: 2"]
-```
+**RAIZ** de número negativo também gera erro. A saída comum é combinar as funções: `=RAIZ(ABS(A1))`. A potência pode ser escrita com a função ou com o operador `^`: `=POTÊNCIA(3;4)` equivale a `=3^4`.
 
-> [!exemplo]
-> **Ponto de Atenção da Página 35 (Função MOD)**: a função MOD é cobrada frequentemente em escalas de serviço militar. Para saber se um determinado dia é par ou ímpar, avalia-se `=MOD(dia; 2)`. Se o resto for 0, o dia é par; se for 1, o dia é ímpar.
+**ALEATÓRIO** não recebe argumento e devolve um novo valor sempre que a planilha é recalculada, por exemplo ao pressionar `F9`. Multiplicado por 100, gera números entre 0 e 100.
 
----
+### Resto da divisão
+
+**MOD** devolve o que sobra da divisão inteira. Em 29 dividido por 6, o quociente é 4 (4 × 6 = 24) e o resto é 5. Se a divisão é exata, o resto é zero, e dividir por zero gera erro. O resultado acompanha o **sinal do divisor**, como mostra a tabela.
+
+| Fórmula | Resultado |
+|---|---|
+| `=MOD(7;3)` | 1 |
+| `=MOD(-7;3)` | 2 |
+| `=MOD(7;-3)` | −2 |
+| `=MOD(-7;-3)` | −1 |
+
+> [!resolvido] Escala em rodízio
+> São 4 equipes, numeradas de 0 a 3, que se revezam a cada dia. Qual equipe está no 30º dia, se o dia 1 é da equipe 1?
+> 1. A equipe é o resto da divisão do dia por 4: `=MOD(30;4)`.
+> 2. 30 = 7 × 4 + 2.
+>
+> Resposta: a equipe **2**.
+
+> [!bizu]
+> `MOD(n;2)` testa paridade: resto **0** indica número par; resto **1**, ímpar. Cuidado para não confundir **MOD** (resto) com **MODO** (valor mais repetido).
 
 ## Métodos de Ajuste Numérico: ARRED, INT e TRUNCAR
 
-Muitas operações de folha de pagamento e perícia técnica exigem controlar casas decimais:
+Essas funções reduzem casas decimais, cada uma com sua regra. Formatar a célula para mostrar menos casas **não** altera o valor guardado; as funções alteram.
 
-### Função ARRED
-A função `=ARRED(número; cont_dígitos)` executa arredondamento simétrico formal:
-- Se o dígito após o corte for 5 ou superior, arredonda para cima. Se menor que 5, mantém.
-- **Dígitos Positivos**: arredonda casas decimais. Exemplo: `=ARRED(5,456; 2)` resulta em `5,46`. Já `=ARRED(5,454; 2)` resulta em `5,45`.
-- **Dígito Zero**: arredonda para inteiro. Exemplo: `=ARRED(7,6; 0)` resulta em 8; `=ARRED(7,4; 0)` resulta em 7.
-- **Dígitos Negativos**: arredonda dezenas e centenas. Exemplo: `=ARRED(1264; -2)` arredonda na centena para `1300`. A fórmula `=ARRED(1234; -2)` resulta em `1200`.
+**ARRED(número; casas)** arredonda: se o primeiro algarismo descartado for 5 ou mais, a casa mantida sobe uma unidade; se for menor, fica como está. Sem o segundo argumento, arredonda para inteiro. Com **casas negativas**, arredonda à esquerda da vírgula: −1 para dezenas, −2 para centenas, −3 para milhares.
 
-### Função TRUNCAR
-A função `=TRUNCAR(número; [núm_dígitos])` elimina os dígitos excedentes sem arredondar:
-- O segundo parâmetro é opcional. Se omitido, o Calc assume 0 e descarta os decimais.
-- Exemplo: a chamada `=TRUNCAR(8,799; 1)` corta os números após o primeiro decimal, resultando em `8,7`.
+| Fórmula | Resultado | Leitura |
+|---|---|---|
+| `=ARRED(7,346;2)` | 7,35 | O 6 descartado sobe o 4 |
+| `=ARRED(7,344;2)` | 7,34 | O 4 descartado não altera |
+| `=ARRED(4,5)` | 5 | Metade sobe, afastando-se do zero |
+| `=ARRED(4738;-2)` | 4700 | Centena mais próxima |
+| `=ARRED(4750;-2)` | 4800 | Metade sobe |
+| `=ARRED(38;-3)` | 0 | 38 está mais perto de 0 que de 1000 |
 
-### Função INT
-A função `=INT(número)` reduz o valor ao número inteiro imediatamente inferior:
-- Para positivos, coincide com o truncamento: `=INT(8,9)` resulta em 8.
-- Para negativos, arredonda para o inteiro menor: `=INT(-8,2)` resulta em `-9`.
+Há duas variantes que ignoram a regra do 5: **ARREDONDAR.PARA.CIMA** leva sempre para longe do zero, e **ARREDONDAR.PARA.BAIXO**, sempre em direção ao zero.
 
-| Valor | `=ARRED(valor; 0)` | `=TRUNCAR(valor; 0)` | `=INT(valor)` |
+**TRUNCAR(número; casas)** apenas **corta** os algarismos excedentes, sem arredondar. Sem o segundo argumento, sobra a parte inteira: `=TRUNCAR(9,99)` é 9, e `=TRUNCAR(5,678;2)` é 5,67.
+
+**INT(número)** devolve o inteiro **menor ou igual** ao número, ou seja, arredonda sempre para baixo na reta numérica. Para positivos, o resultado coincide com TRUNCAR. Para negativos, não: o inteiro abaixo de −6,3 é −7.
+
+A tabela compara as três com o segundo argumento omitido.
+
+| Valor | `ARRED` | `TRUNCAR` | `INT` |
 |---|---|---|---|
-| **`8,7`** | `9` | `8` | `8` |
-| **`8,2`** | `8` | `8` | `8` |
-| **`-8,2`** | `-8` | `-8` | **`-9`** |
-| **`-8,7`** | `-9` | `-8` | **`-9`** |
-
-```mermaid Comparativo entre ARRED, TRUNCAR e INT
-flowchart TD
-    VAL["Entrada Positiva: 8,75"]
-    VAL --> A_POS["=ARRED(8,75; 1) -> 8,8 (Arredonda)"]
-    VAL --> T_POS["=TRUNCAR(8,75; 1) -> 8,7 (Corta)"]
-    VAL --> I_POS["=INT(8,75) -> 8 (Inteiro inferior)"]
-    
-    VAL_NEG["Entrada Negativa: -8,2"]
-    VAL_NEG --> I_NEG["=INT(-8,2) -> -9 (Atenção ao negativo!)"]
-```
+| 6,8 | 7 | 6 | 6 |
+| 6,3 | 6 | 6 | 6 |
+| −6,3 | −6 | −6 | **−7** |
+| −6,8 | −7 | −6 | **−7** |
 
 > [!pegadinha]
-> **Ponto de Atenção das Páginas 39 e 40 (INT versus TRUNCAR)**: preste atenção máxima a números negativos. Ao avaliar `=TRUNCAR(-4,8)`, o resultado é `-4`. Ao avaliar `=INT(-4,8)`, o resultado é `-5`. Na reta real, o inteiro inferior a `-4,8` é o `-5`.
+> Com número **negativo**, `INT` afasta do zero e `TRUNCAR` aproxima. `=INT(-2,1)` é −3; `=TRUNCAR(-2,1)` é −2.
 
----
+### Arredondar para um múltiplo
+
+**TETO(número; múltiplo)** arredonda para o **múltiplo** indicado, para cima quando os dois são positivos: `=TETO(23;5)` é 25. Serve para comprar em embalagens fechadas: para 50 pilhas em cartelas de 12, `=TETO(50;12)` indica 60. A função oposta, que desce até o múltiplo, chama-se **ARREDMULTB** em português (`FLOOR` em inglês): `=ARREDMULTB(23;5)` é 20.
 
 ## Funções de Paridade: PAR e ÍMPAR
 
-O Calc disponibiliza duas funções para converter valores para o próximo inteiro par ou ímpar:
+**PAR(número)** e **ÍMPAR(número)** arredondam para o próximo inteiro par ou ímpar, sempre **afastando-se do zero**. Se o número já tem a paridade pedida e é inteiro, ele não muda.
 
-### Função PAR
-A função `=PAR(número)` arredonda o número para o próximo inteiro par, afastando-se do zero:
-- Se já for par, é mantido: `=PAR(6)` resulta em 6.
-- Se for ímpar, arredonda para o par superior: `=PAR(5)` resulta em 6.
-- Se for decimal, arredonda: `=PAR(2,1)` resulta em 4.
-- Para negativos, afasta-se de zero: `=PAR(-3)` resulta em `-4`.
+| Valor | `=PAR(valor)` | `=ÍMPAR(valor)` |
+|---|---|---|
+| 4 | 4 | 5 |
+| 7 | 8 | 7 |
+| 4,2 | 6 | 5 |
+| −3 | −4 | −3 |
+| −0,5 | −2 | −1 |
+| 0 | 0 | 1 |
 
-### Função ÍMPAR
-A função `=ÍMPAR(número)` arredonda para o próximo inteiro ímpar, afastando-se do zero:
-- Se já for ímpar, preserva o valor: `=ÍMPAR(7)` resulta em 7.
-- Se for par, avança para o próximo ímpar: `=ÍMPAR(6)` resulta em 7.
-- Se for decimal, avança: `=ÍMPAR(3,2)` resulta em 5.
-- Para negativos, afasta-se de zero: `=ÍMPAR(-2)` resulta em `-3`.
+Repare que `PAR(4,2)` não volta para 4, embora 4 seja o par mais próximo: o movimento é só para longe do zero. Nos negativos, "para longe do zero" significa um número menor, como de −3 para −4. As duas funções aceitam um único argumento; não há número de casas.
 
 > [!bizu]
-> **Afastamento do Zero (Páginas 34 e 36)**: as funções PAR e ÍMPAR sempre arredondam valores decimais para longe do zero. Elas nunca arredondam para baixo em grandeza absoluta.
-
----
+> Pense numa seta saindo do zero: **PAR** e **ÍMPAR** só andam no sentido da seta, até achar o primeiro inteiro da paridade pedida.
 
 ## Agregações Condicionais: Funções SOMASE e SOMASES
 
-As funções de soma condicional totalizam registros em tabelas com base em testes lógicos:
+**SOMASE** soma apenas os valores que atendem a **uma** condição. A sintaxe é `=SOMASE(intervalo; critério; intervalo_de_soma)`:
 
-### Função SOMASE (Condição Única)
-A função `=SOMASE(intervalo_critério; critério; [intervalo_soma])` totaliza células sob um critério:
-1. `intervalo_critério`: células avaliadas contra a condição lógica.
-2. `critério`: regra de teste numérico (`100`), textual (`"Oficial"`) ou lógico (`">50"`).
-3. `[intervalo_soma]`: células com os valores a somar. Se omitido, soma o próprio intervalo de teste.
+1. **intervalo**: onde a condição é testada;
+2. **critério**: a condição, que pode ser um número, um texto, uma célula ou uma comparação entre aspas, como `">=40"`;
+3. **intervalo de soma** (opcional): de onde vêm os valores somados. Se for omitido, soma o próprio intervalo testado.
 
-Exemplo: com patentes em `A2:A20` e soldos em `B2:B20`, a fórmula `=SOMASE(A2:A20; "Capitão"; B2:B20)` soma apenas os soldos de quem é Capitão.
+**SOMASES** aceita **várias** condições e muda a ordem: `=SOMASES(intervalo_de_soma; intervalo1; critério1; intervalo2; critério2; …)`. Só entra na conta a linha que cumpre **todas** as condições.
 
-### Função SOMASES (Múltiplas Condições)
-A função `=SOMASES(intervalo_soma; intervalo_critério1; critério1; ...)` soma valores sob várias condições simultâneas:
-- **Inversão de Sintaxe**: no SOMASES, o **`intervalo_soma` vem em primeiro lugar**.
-- Em seguida, alternam-se os pares de intervalos de teste e critérios.
-- Todas as condições devem ocorrer juntas na linha para que o valor seja somado.
+Considere o quadro de horas extras abaixo, usado nos exemplos.
 
-```mermaid Comparativo de Sintaxe entre SOMASE e SOMASES
-flowchart TD
-    S1["SOMASE: Condicao Unica"] --> S1_ORDEM["Sintaxe: =SOMASE(intervalo_teste; criterio; [intervalo_soma])<br>O intervalo de soma fica no FINAL"]
-    S2["SOMASES: Multiplas Condicoes"] --> S2_ORDEM["Sintaxe: =SOMASES(intervalo_soma; teste1; crit1; teste2; crit2)<br>O intervalo de soma fica no INICIO"]
-```
+| Linha | A (posto) | B (turno) | C (horas) |
+|---|---|---|---|
+| 2 | Cabo | Noite | 12 |
+| 3 | Supervisor | Dia | 8 |
+| 4 | Cabo | Dia | 6 |
+| 5 | Supervisor | Noite | 10 |
+| 6 | Cabo | Noite | 4 |
 
-> [!atencao]
-> **Inversão entre SOMASE e SOMASES (Página 38)**: memorize com precisão. No SOMASE comum, o intervalo de soma fica no fim. No SOMASES com múltiplos critérios, o intervalo de soma fica no início da função. Essa inversão cai em quase todas as provas.
+> [!resolvido] Somas com condição
+> 1. Horas dos cabos: `=SOMASE(A2:A6;"Cabo";C2:C6)` soma 12 + 6 + 4 = **22**.
+> 2. Lançamentos acima de 7 horas: `=SOMASE(C2:C6;">7")`, sem terceiro argumento, soma 12 + 8 + 10 = **30**.
+> 3. Cabos no turno da noite: `=SOMASES(C2:C6;A2:A6;"Cabo";B2:B6;"Noite")` soma 12 + 4 = **16**.
+> 4. Todos menos cabos: `=SOMASE(A2:A6;"<>Cabo";C2:C6)` soma 8 + 10 = **18**.
 
----
+Os intervalos de teste e de soma devem ter o mesmo tamanho e começar na mesma linha, para que cada condição se refira ao valor correto. Para buscar o limite escrito em uma célula, una o operador ao endereço: `">"&E1`.
 
-## Exercícios Práticos e Questões Comentadas
-
-### Questão 1 (Prova anterior)
-No LibreOffice Calc, um operador digitou na célula C1 a fórmula `=MOD(23; 5) + FATORIAL(4)`. O resultado numérico apresentado na célula foi:
-A) 27
-B) 28
-C) 24
-D) 123
-E) 19
-
-**Gabarito: A**
-
-**Comentário detalhado:**
-Calculando os termos:
-1. `MOD(23; 5)`: 23 dividido por 5 dá quociente 4 com resto 3 (4 × 5 = 20). Retorna 3.
-2. `FATORIAL(4)`: 4! = 4 × 3 × 2 × 1 = 24.
-3. Somando as parcelas: 3 + 24 = 27.
-A alternativa correta é a A.
-
----
-
-### Questão 2 (Prova anterior)
-Assinale a alternativa que indica o resultado produzido pela fórmula `=INT(-7,3) + TRUNCAR(8,75; 1)` no LibreOffice Calc:
-A) `0,7`
-B) `0,45`
-C) `1,45`
-D) `1,7`
-E) `0,75`
-
-**Gabarito: A**
-
-**Comentário detalhado:**
-Avaliando os termos da fórmula:
-1. `INT(-7,3)`: reduz ao inteiro inferior na reta real, resultando em `-8`.
-2. `TRUNCAR(8,75; 1)`: descarta decimais além da primeira casa, resultando em `8,7`.
-3. Somando: `-8 + 8,7 = 0,7`.
-A alternativa correta é a A.
-
----
-
-### Questão 3 (Inédita)
-Em uma planilha do Calc, a coluna B registra os postos militares e a coluna C as horas de plantão. Deseja-se somar as horas cumpridas exclusivamente por militares de posto "Tenente". A sintaxe correta é:
-A) `=SOMASE(B2:B10; "Tenente"; C2:C10)`
-B) `=SOMASE(C2:C10; "Tenente"; B2:B10)`
-C) `=SOMASES(B2:B10; "Tenente"; C2:C10)`
-D) `=SOMA(B2:B10 = "Tenente"; C2:C10)`
-E) `=SOMASE("Tenente"; B2:B10; C2:C10)`
-
-**Gabarito: A**
-
-**Comentário detalhado:**
-A sintaxe do SOMASE é `=SOMASE(intervalo_critério; critério; [intervalo_soma])`. Passa-se primeiro a coluna de verificação (B2:B10), depois o critério ("Tenente") e por fim a coluna dos valores a somar (C2:C10). A opção correta é a A.
-
----
+> [!pegadinha]
+> No **SOMASE**, o intervalo de soma é o **último** argumento. No **SOMASES**, é o **primeiro**. As alternativas erradas trocam essas posições ou usam um critério de texto sem aspas.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual da seção
-flowchart TD
-    M3["Funcoes Matematicas no Calc"]
-    M3 --> M_BAS["Basicas: SOMA (Adicao), MULT (Multiplicacao), SOMAQUAD (Quadrados)"]
-    M3 --> M_ESP["Especiais: FATORIAL (n!), MOD (Resto da divisao), PI (Constante 3,1415...)"]
-    M3 --> M_AJU["Ajustes: ARRED (Simetrico), TRUNCAR (Corta casas), INT (Inteiro inferior)"]
-    M3 --> M_PAR["Paridade: PAR e IMPAR (Afasta de zero para o proximo inteiro)"]
-    M3 --> M_COND["Condicionais: SOMASE (Soma no fim) e SOMASES (Soma no inicio)"]
-```
+A tabela resume as funções e sua marca principal.
 
----
+| Grupo | Funções | Marca para a prova |
+|---|---|---|
+| Agregação | SOMA, MULT, SOMAQUAD | Ignoram texto em intervalos |
+| Cálculo | ABS, FATORIAL, RAIZ, POTÊNCIA, MDC, PI, ALEATÓRIO | `FATORIAL(0)` = 1 |
+| Resto | MOD | Sinal do divisor |
+| Corte e arredondamento | ARRED, TRUNCAR, INT, TETO | INT desce nos negativos |
+| Paridade | PAR, ÍMPAR | Afastam do zero |
+| Condição | SOMASE, SOMASES | Posição do intervalo de soma |
 
 ### Para fixar
 
-- **Separador de argumentos**: utiliza-se o ponto e vírgula (`;`) entre os parâmetros das funções.
-- **Função SOMA**: adiciona números, ignorando células vazias e textos em intervalos.
-- **Função MULT**: calcula a multiplicação contínua de todos os argumentos informados.
-- **Função SOMAQUAD**: eleva cada argumento ao quadrado e soma os resultados obtidos.
-- **Função MOD**: retorna o resto da divisão inteira entre dividendo e divisor.
-- **Função ARRED**: faz o arredondamento simétrico formal em decimais ou inteiros.
-- **Função INT**: reduz o número ao inteiro inferior da reta real (`-8,2` vira `-9`).
-- **Função TRUNCAR**: corta os dígitos decimais sem realizar aproximação numérica.
-- **Sintaxe SOMASE e SOMASES**: no SOMASE o intervalo de soma fica no fim; no SOMASES fica no início.
+- Argumentos são separados por ponto e vírgula, e os parênteses são obrigatórios.
+- SOMA e MULT ignoram textos e células vazias de um intervalo.
+- SOMAQUAD soma os quadrados, e não eleva a soma ao quadrado.
+- MOD devolve o resto da divisão, com o sinal do divisor.
+- ARRED com casas negativas arredonda para dezenas, centenas ou milhares.
+- TRUNCAR só corta casas; INT vai ao inteiro de baixo, por isso diferem nos negativos.
+- PAR e ÍMPAR arredondam sempre para longe do zero.
+- TETO leva ao múltiplo indicado, para cima quando os valores são positivos.
+- No SOMASE o intervalo de soma vem no fim; no SOMASES, no começo.

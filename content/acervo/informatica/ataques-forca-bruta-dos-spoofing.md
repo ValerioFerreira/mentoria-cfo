@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "informatica/a03/s05", "partes": "todas"}]
 blocos: [{"titulo": "Engenharia Social: A Manipulação da Fraqueza Humana", "trecho": "informatica/a03/s05"}, {"titulo": "Ataques de Força Bruta (Brute Force)", "trecho": "informatica/a03/s05"}, {"titulo": "Ferramentas Automatizadas e Técnicas de Dicionário", "trecho": "informatica/a03/s05"}, {"titulo": "Ataques de Negação de Serviço (Denial of Service - DoS)", "trecho": "informatica/a03/s05"}, {"titulo": "O Ataque SYN Flooding e o Aperto de Mão do TCP", "trecho": "informatica/a03/s05"}, {"titulo": "Negação de Serviço Distribuída (DDoS)", "trecho": "informatica/a03/s05"}, {"titulo": "Falsificação de Endereço IP (IP Spoofing)", "trecho": "informatica/a03/s05"}, {"titulo": "Falsificação de E-mail (E-mail Spoofing)", "trecho": "informatica/a03/s05"}, {"titulo": "Termos Vizinhos: Honeypot e Defacement", "trecho": "informatica/a03/s05"}]
 ---
-A segurança dos sistemas informatizados nas forças policiais e corpos de bombeiros militares enfrenta investidas cibernéticas que combinam exploração de falhas técnicas com manipulação psicológica. Servidores governamentais que coordenam despachos operacionais, bancos de dados de mandados de prisão e canais de comunicação de emergência constituem alvos preferenciais de ataques de indisponibilidade e tentativas de invasão por quebra de senhas. O conhecimento das táticas de força bruta, dos ataques de negação de serviço (DoS/DDoS), da falsificação de cabeçalhos por spoofing e dos ardis de engenharia social é basilar para a atividade policial e para a prova.
+A segurança dos sistemas informatizados nas forças policiais e órgãos de defesa civil enfrenta investidas cibernéticas que combinam exploração de falhas técnicas com manipulação psicológica. Servidores governamentais que coordenam despachos operacionais, bancos de dados de mandados de prisão e canais de comunicação de emergência constituem alvos preferenciais de ataques de indisponibilidade e tentativas de invasão por quebra de senhas. O conhecimento das táticas de força bruta, dos ataques de negação de serviço (DoS/DDoS), da falsificação de cabeçalhos por spoofing e dos ardis de engenharia social é basilar para a atividade policial e para a prova.
 
 > [!objetivos]
 > - Compreender a dinâmica da engenharia social e os mecanismos de exploração da psicologia humana.
@@ -38,15 +38,10 @@ Os criminosos exploram sentimentos e traços psicológicos universais:
 
 ```mermaid Vetores psicológicos da engenharia social
 flowchart TD
-    ENG["Engenharia Social:
-Manipulação do Fator Humano"] --> V1["Autoridade:
-Falsa identidade de chefia ou auditor"]
-    ENG --> V2["Urgência e Medo:
-Ameaça de cancelamento ou punição imediata"]
-    ENG --> V3["Boa-fé:
-Falso suporte técnico solicitando senhas"]
-    ENG --> V4["Ganância e Curiosidade:
-Prêmios fictícios e promessas de vantagens"]
+    ENG["Engenharia Social:<br>Manipulação do Fator Humano"] --> V1["Autoridade:<br>Falsa identidade de chefia ou auditor"]
+    ENG --> V2["Urgência e Medo:<br>Ameaça de cancelamento ou punição imediata"]
+    ENG --> V3["Boa-fé:<br>Falso suporte técnico solicitando senhas"]
+    ENG --> V4["Ganância e Curiosidade:<br>Prêmios fictícios e promessas de vantagens"]
 ```
 
 > [!atencao]
@@ -68,17 +63,17 @@ As principais modalidades de força bruta compreendem:
 - Força bruta simples ou exaustiva: testa todas as combinações matemáticas possíveis de caracteres (letras maiúsculas, minúsculas, dígitos e símbolos) a partir de determinado comprimento. É altamente demorada para senhas longas.
 - Ataque por dicionário: testa palavras reais constantes em vocabulários e listas predefinidas de termos comuns (wordlists), nomes próprios, gírias e datas calendárias conhecidas da vítima.
 - Força bruta híbrida: combina palavras de dicionários com substituições de caracteres comuns (como trocar a letra a pelo número 4 ou a letra e pelo número 3 - padrão leet speak) e acréscimo de números ao final da palavra.
-- Pulverização de senhas (password spraying): o invasor testa uma única senha comum (como Senha123) contra centenas de nomes de usuários diferentes na corporação, evitando acionar o bloqueio de conta por tentativas repetidas no mesmo usuário.
+- Pulverização de senhas (password spraying): o invasor testa uma única senha comum (como Senha123) contra centenas de nomes de usuários diferentes na instituição, evitando acionar o bloqueio de conta por tentativas repetidas no mesmo usuário.
 
 ```mermaid Comparativo de métodos de quebra de senhas
 flowchart LR
-    subgraph Força Bruta Exaustiva
+    subgraph SG1["Força Bruta Exaustiva"]
     A1["Testa todas as combinações matemáticas de caracteres possíveis"]
     end
-    subgraph Ataque por Dicionário
+    subgraph SG2["Ataque por Dicionário"]
     B1["Testa listas de palavras reais e termos frequentes"]
     end
-    subgraph Pulverização (Spraying)
+    subgraph SG3["Pulverização (Spraying)"]
     C1["Testa uma única senha comum contra milhares de usuários"]
     end
 ```
@@ -91,7 +86,7 @@ flowchart LR
 | Automatização por scripts | Esgotamento de conexões ativas | Uso de desafios interativos (CAPTCHA) |
 
 > [!pegadinha]
-> O ataque de força bruta pode produzir um efeito colateral inesperado: a negação de serviço. Quando milhares de robôs testam senhas em massa contra um servidor corporativo, a fila de processamento fica congestionada, impedindo o logon dos servidores legítimos. Além disso, se a política corporativa determinar o bloqueio após três erros, as contas de toda a corporação podem amanhecer bloqueadas.
+> O ataque de força bruta pode produzir um efeito colateral inesperado: a negação de serviço. Quando milhares de robôs testam senhas em massa contra um servidor corporativo, a fila de processamento fica congestionada, impedindo o logon dos servidores legítimos. Além disso, se a política corporativa determinar o bloqueio após três erros, as contas de toda a instituição podem amanhecer bloqueadas.
 
 > [!bizu]
 > As defesas essenciais contra força bruta são quatro: políticas de senhas fortes com tamanho mínimo de doze caracteres, bloqueio temporário após poucas tentativas incorretas, implementação de CAPTCHA e adoção obrigatória de autenticação multifatorial (MFA).
@@ -116,10 +111,8 @@ O atacante busca esgotar os recursos vitais do alvo até que ele colapse:
 
 ```mermaid Mecânica do ataque DoS
 flowchart LR
-    ATACANTE["Atacante Único
-(Máquina Potente)"] -->|Inundação de Requisições Maliciosas em Massa| SERVIDOR["Servidor Web da Corporação"]
-    SERVIDOR -->|Recursos de Banda e CPU Esgotados| COLAPSO["Colapso de Atendimento:
-Serviço Fora do Ar para Usuários Legítimos"]
+    ATACANTE["Atacante Único<br>(Máquina Potente)"] -->|Inundação de Requisições Maliciosas em Massa| SERVIDOR["Servidor Web da Instituição"]
+    SERVIDOR -->|Recursos de Banda e CPU Esgotados| COLAPSO["Colapso de Atendimento:<br>Serviço Fora do Ar para Usuários Legítimos"]
 ```
 
 ## O Ataque SYN Flooding e o Aperto de Mão do TCP
@@ -163,7 +156,7 @@ O ataque de Negação de Serviço Distribuída (Distributed Denial of Service - 
 Enquanto o DoS parte de um único computador contra a vítima (sendo facilmente neutralizado pelo bloqueio do endereço IP do atacante), o DDoS parte simultaneamente de centenas de milhares ou milhões de computadores espalhados pelo mundo.
 
 O atacante remoto (botmaster) utiliza sua rede de computadores zumbis (botnet) para desferir a ofensiva:
-- Ação coordenada: ao receber o comando de disparo, todas as máquinas zumbis começam a emitir requisições simultâneas para o mesmo endereço IP ou domínio da corporação vítima.
+- Ação coordenada: ao receber o comando de disparo, todas as máquinas zumbis começam a emitir requisições simultâneas para o mesmo endereço IP ou domínio da instituição vítima.
 - Impossibilidade de filtragem simples: como o ataque provém de milhares de fontes geográficas distintas com endereços IP legítimos de usuários domésticos, firewalls tradicionais não conseguem distinguir o tráfego legítimo do tráfego do ataque.
 - Volume descomunal: ataques DDoS modernos alcançam taxas de tráfego de múltiplos terabits por segundo (Tbps), ultrapassando a capacidade de links de telecomunicações de governos e grandes operadoras.
 
@@ -227,12 +220,9 @@ O E-mail Spoofing é amplamente empregado em:
 ```mermaid Mecanismos de autenticação de correio eletrônico
 flowchart LR
     EMAIL["E-mail com Remetente Forjado"] --> CHEC["Mecanismos de Validação Defensiva"]
-    CHEC --> SPF["SPF:
-Valida quais servidores IP estão autorizados a enviar e-mails pelo domínio"]
-    CHEC --> DKIM["DKIM:
-Aplica assinatura digital criptográfica no cabeçalho da mensagem"]
-    CHEC --> DMARC["DMARC:
-Define a política de bloqueio caso SPF e DKIM falhem"]
+    CHEC --> SPF["SPF:<br>Valida quais servidores IP estão autorizados a enviar e-mails pelo domínio"]
+    CHEC --> DKIM["DKIM:<br>Aplica assinatura digital criptográfica no cabeçalho da mensagem"]
+    CHEC --> DMARC["DMARC:<br>Define a política de bloqueio caso SPF e DKIM falhem"]
 ```
 
 > [!atencao]
@@ -253,23 +243,11 @@ O defacement (desfiguração de página web ou pichação virtual) consiste na a
 
 ```mermaid Síntese estrutural da seção
 flowchart TD
-    GOLPES["Ataques e Golpes Cibernéticos"] --> ENG["Engenharia Social:
-Manipulação da confiança e boa-fé humana
-Dumpster diving (lixo corporativo)"]
-    GOLPES --> BRUTE["Força Bruta:
-Tentativa e erro automatizada de senhas
-Dicionários e pulverização (spraying)"]
-    GOLPES --> DOS["Negação de Serviço:
-DoS (máquina única visando disponibilidade)
-DDoS (rede zumbi com botnets em massa)
-SYN Flooding (ataque a conexões TCP)"]
-    GOLPES --> SPOOF["Falsificação de Identidade:
-IP Spoofing (adulteração de IP de origem)
-E-mail Spoofing (falsificação de remetente SMTP)
-Proteção por SPF, DKIM e DMARC"]
-    GOLPES --> DEF["Conceitos Correlatos:
-Honeypot (armadilha defensiva de monitoramento)
-Defacement (pichação e desfiguração de sítios)"]
+    GOLPES["Ataques e Golpes Cibernéticos"] --> ENG["Engenharia Social:<br>Manipulação da confiança e boa-fé humana<br>Dumpster diving (lixo corporativo)"]
+    GOLPES --> BRUTE["Força Bruta:<br>Tentativa e erro automatizada de senhas<br>Dicionários e pulverização (spraying)"]
+    GOLPES --> DOS["Negação de Serviço:<br>DoS (máquina única visando disponibilidade)<br>DDoS (rede zumbi com botnets em massa)<br>SYN Flooding (ataque a conexões TCP)"]
+    GOLPES --> SPOOF["Falsificação de Identidade:<br>IP Spoofing (adulteração de IP de origem)<br>E-mail Spoofing (falsificação de remetente SMTP)<br>Proteção por SPF, DKIM e DMARC"]
+    GOLPES --> DEF["Conceitos Correlatos:<br>Honeypot (armadilha defensiva de monitoramento)<br>Defacement (pichação e desfiguração de sítios)"]
 ```
 
 ### Para fixar

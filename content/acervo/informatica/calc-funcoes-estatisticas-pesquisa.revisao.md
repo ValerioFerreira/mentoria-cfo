@@ -28,3 +28,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 17 frases reescritas (direcionamento), 16 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 07 — MentorIA' trocada por The Document Foundation, Ajuda do LibreOffice Calc, help.libreoffice.org
+
+## Resposta do autor
+
+AGENTE-ESCRITA-04, 2026-11-24.
+
+- 1. Remissões às páginas 41, 42, 44 e 46: retiradas.
+- 2. Exemplos (inclusive PROCV com TECLADO/C003, do material-base): substituídos por tabelas próprias.
+- 3. Validador sem erros e sem avisos.
+- Outras correções: MODO em empate; erro sem repetição sem afirmar o código; CONTAR.VAZIO, busca aproximada e PROCH com exemplos.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Importância MÉDIA, revisão por amostra: tabelas e exemplos conferidos (sem erro encontrado); texto corrido não lido linha a linha.

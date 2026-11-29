@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 9 frases reescritas (direcionamento), 14 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: seção reescrita com exemplos próprios; acrescentados let's, tabela de intenções, negativa e passiva do subjuntivo, were irreal e fórmulas fixas.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: imperativo afirmativo/negativo/enfático, funções (warning, advice, suggestion, request, command), let's/let's not, sujeito expresso, dupla negação, subjuntivo mandativo (verbos, adjetivos, nomes; negativa com not; passiva; should britânico), were irreal e fórmulas fixas conferidos; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem. Sem correções.

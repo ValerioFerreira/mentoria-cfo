@@ -25,3 +25,18 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Objetivo reescrito. Acrescentada a parte ÍNDICE com CORRESP (cobrada nas questões) e os erros #N/D e #REF! do PROCV. Corrigido o exemplo do PROCH (linha 4 da matriz, e não quatro linhas abaixo). PROCX e ÚNICO: indicada a ausência no Excel 2019. Retiradas legendas numeradas. Fixação refeita: saíram duas questões de precedência; entraram cinco.
+
+Para o revisor: ÍNDICE e CORRESP não estavam na ficha: confirmar se ficam nesta seção.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Sintaxes e comportamentos conferidos: PROCV/PROCH (aproximada por padrão, #N/D, #REF!), PROCX (modos de correspondência e pesquisa; Excel 2021+), ESCOLHER (#VALOR!, referência dinâmica), ÚNICO (#DESPEJAR!), ÍNDICE com CORRESP. Estilo ainda rebuscado em alguns parágrafos, sem erro de conteúdo.

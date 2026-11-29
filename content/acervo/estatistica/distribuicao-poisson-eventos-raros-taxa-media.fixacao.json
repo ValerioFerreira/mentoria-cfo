@@ -1,0 +1,62 @@
+{
+  "secao": "estatistica/distribuicao-poisson-eventos-raros-taxa-media",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-49",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m08/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2919672",
+      "banca": "AOCP",
+      "ano": 2024,
+      "cargo": "Of BM (CBM PE)",
+      "enunciado": "O número de chamadas telefônicas, X, que chegam à Central de Atendimento de uma equipe do Corpo de Bombeiros, em determinado período de tempo, solicitando auxílio segue a distribuição de Poisson com parâmetro = 2. Então, é correto afirmar que a probabilidade de ocorrer pelo menos 2 chamadas no período, aθ média μ e o desvio -padrão σ da variável aleatória X são, respectivamente:",
+      "alternativas": {
+        "A": "Incorreta. 0,406006 é P(X < 2), e o desvio padrão de Poisson é √2 ≈ 1,414, não 2.",
+        "B": "Incorreta. Inverteu a média (que é 2) com o desvio padrão (que é 1,414).",
+        "C": "Correta. P(X ≥ 2) = 1 − 0,406006 = 0,593994, com média μ = 2 e desvio padrão σ = √2 ≈ 1,41421.",
+        "D": "Incorreta. O desvio padrão apresentado (2) iguala-se à variância, esquecendo de extrair a raiz.",
+        "E": "Incorreta. 0,270671 = 2 · e⁻² é P(X = 2), e não P(X ≥ 2); além disso, a letra troca a média (2) pelo desvio-padrão (1,414)."
+      },
+      "gabarito": "C",
+      "comentario": "X segue a distribuição de Poisson com λ = 2, em que P(X = k) = e⁻² · 2ᵏ/k!. Nela, a média e a variância são iguais a λ: μ = 2 e σ² = 2, logo o desvio-padrão é σ = √2 ≈ 1,41421. Pelo menos 2 chamadas é o complementar de 0 ou 1 chamada: P(X ≥ 2) = 1 − [P(X = 0) + P(X = 1)] = 1 − [e⁻² + 2 · e⁻²] = 1 − 3 · e⁻². Com e⁻² ≈ 0,135335, 3 · 0,135335 = 0,406006 e P(X ≥ 2) = 1 − 0,406006 = 0,593994.",
+      "trecho": "estatistica/a08/s05"
+    },
+    {
+      "id": "tec_1014343",
+      "banca": "AOCP",
+      "ano": 2019,
+      "cargo": "AC (IBGE)",
+      "enunciado": "Suponha que, em determinada esquina de uma rua, ocorram acidentes de carro aleatoriamente e independente um do outro, em uma taxa média de três por semana. Então, a probabilidade de que ocorra exatamente um acidente na primeira semana de agosto é",
+      "alternativas": {
+        "A": "Incorreta. 0,5976 não é P(X = 1); com λ = 3, a fórmula dá 3 · e⁻³ ≈ 0,1494.",
+        "B": "Correta. P(X = 1) = 3 · e⁻³ = 3 · 0,0498 ≈ 0,1494.",
+        "C": "Incorreta. 0,4024 não é P(X = 1); com λ = 3, P(X = 1) = 3 · e⁻³ ≈ 0,1494.",
+        "D": "Incorreta. 0,8506 seria o complementar 1 − 0,1494.",
+        "E": "Incorreta. 0,3528 não corresponde a 3 · e⁻³; o valor correto é ≈ 0,1494."
+      },
+      "gabarito": "B",
+      "comentario": "Acidentes que ocorrem ao acaso e de forma independente, a uma taxa média de 3 por semana, seguem a distribuição de Poisson com λ = 3 para o período de uma semana. A fórmula é P(X = k) = e⁻³ · 3ᵏ/k!. Para exatamente um acidente: P(X = 1) = e⁻³ · 3¹/1! = 3 · e⁻³. Com e⁻³ ≈ 0,0498, P(X = 1) = 3 · 0,0498 ≈ 0,1494, ou 14,94%.",
+      "trecho": "estatistica/a08/s05"
+    },
+    {
+      "id": "tec_1423187",
+      "banca": "AOCP",
+      "ano": 2014,
+      "cargo": "Ana (EBSERH HU-UFS)",
+      "enunciado": "Uma companhia de planos de saúde está considerando a inclusão de cobertura de uma doença relativamente rara. A probabilidade de que um indivíduo selecionado aleatoriamente venha a contrair a doença é 0,001, sendo que o grupo de conveniados nessa companhia é de 3000 pessoas. Qual é a probabilidade de que nenhuma das 3000 pessoas do grupo conveniado contraia a doença?",
+      "alternativas": {
+        "A": "Incorreta. e elevado a −0,03 usaria λ = 0,03, mas a média de casos é λ = n · p = 3000 · 0,001 = 3.",
+        "B": "Incorreta. 0,001 é a probabilidade individual p de contrair a doença.",
+        "C": "Correta. A taxa média é λ = n · p = 3000 · 0,001 = 3, e a probabilidade de zero casos é P(X = 0) = e⁻³.",
+        "D": "Incorreta. 0,0000033 está longe de e⁻³ ≈ 0,0498; a chance de ninguém adoecer é de quase 5%.",
+        "E": "Incorreta. é possível calcular: exatamente, 0,999³⁰⁰⁰, ou pela aproximação de Poisson, e⁻³ ≈ 0,0498."
+      },
+      "gabarito": "C",
+      "comentario": "Cada uma das 3000 pessoas contrai a doença com probabilidade p = 0,001, de forma independente. O número de doentes é binomial, mas, com n grande e p pequeno, aproxima-se pela distribuição de Poisson com λ = n · p = 3000 · 0,001 = 3 casos esperados. Nenhum doente é X = 0: P(X = 0) = e⁻³ · 3⁰/0! = e⁻³ ≈ 0,0498. O cálculo binomial exato, 0,999³⁰⁰⁰, dá praticamente o mesmo valor.",
+      "trecho": "estatistica/a08/s05"
+    }
+  ]
+}

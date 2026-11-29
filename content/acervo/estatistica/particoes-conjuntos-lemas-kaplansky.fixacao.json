@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/particoes-conjuntos-lemas-kaplansky",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m05/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3646264",
+      "gabarito": "D",
+      "comentario": "A questão pede a chance de que toda vela fique acesa ou tenha ao menos uma vizinha acesa. Cada vela fica acesa com probabilidade 1/3 e apaga com 2/3, de forma independente, então um arranjo com k velas acesas tem probabilidade (1/3)ᵏ × (2/3)⁵⁻ᵏ, ou seja, 2⁵⁻ᵏ ÷ 243. A condição falha quando alguma vela apagada tem as duas vizinhas apagadas. Com 0 ou 1 vela acesa, sempre falha. Com 2 acesas, elas não podem ser vizinhas; separadas por uma vela, cobrem as cinco, e há 5 arranjos assim. Com 3, 4 ou 5 acesas, sempre dá certo: 10, 5 e 1 arranjos. Somando: 5 × 2³ + 10 × 2² + 5 × 2 + 1 = 40 + 40 + 10 + 1 = 91. A probabilidade é 91/243.",
+      "alternativas": {
+        "A": "Incorreta. 17/81 = 51/243 não sai da contagem; os arranjos favoráveis somam 91/243.",
+        "B": "Incorreta. 32/81 = 96/243 não corresponde à soma dos casos favoráveis, que dá 91/243.",
+        "C": "Incorreta. 64/81 é alto demais; como cada vela apaga com chance 2/3, a condição só vale em 91/243, cerca de 37% dos casos.",
+        "D": "Correta. Com 2 acesas não vizinhas (5 × 8), 3 acesas (10 × 4), 4 acesas (5 × 2) e 5 acesas (1), somam-se 91 casos em 243.",
+        "E": "Incorreta. 152/243 é o complemento, 1 − 91/243, ou seja, a probabilidade de a condição falhar."
+      },
+      "trecho": "estatistica/a05/s05"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_073_48a0e5",
+      "gabarito": "C",
+      "comentario": "O enunciado trata da partição ordenada de um conjunto de 8 policiais civis em três equipes com atribuições perfeitamente distintas: a equipe de investigação Alfa (3 vagas), a equipe tática Beta (3 vagas) e a equipe de inteligência Gama (2 vagas). Como as equipes desempenham funções diferentes e possuem nomes próprios, a partição é ordenada e calculada pelo coeficiente multinomial: Total = 8! / (3! · 3! · 2!) = 40.320 / (6 · 6 · 2) = 40.320 / 72 = 560 maneiras distintas de constituir as equipes.",
+      "alternativas": {
+        "A": "Incorreta. O total de 120 maneiras resultaria de uma contagem simples sem os outros grupos.",
+        "B": "Incorreta. O valor 280 representa a metade do total correto de partições ordenadas.",
+        "C": "Correta. Como as 3 equipes têm atribuições distintas, o total é 8! / (3! · 3! · 2!) = 560.",
+        "D": "Incorreta. O valor 1.120 decorreria de uma divisão incorreta pelos fatoriais dos grupos.",
+        "E": "Incorreta. O número 3.360 não considera as permutações internas de cada equipe."
+      },
+      "trecho": "estatistica/a05/s05"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_075_188340",
+      "gabarito": "A",
+      "comentario": "O Primeiro Lema de Kaplansky determina o número de maneiras de escolher p elementos de um conjunto de n elementos ordenados em fila linear, de modo que nunca se escolham dois elementos consecutivos. Pelo método dos espaços (lacunas), os n - p elementos não escolhidos formam n - p + 1 posições intercaladas. Para garantir a não adjacência, cada um dos p elementos escolhidos deve ocupar um espaço distinto. Assim, o total de seleções válidas é dado pela combinação simples f(n, p) = C(n - p + 1, p).",
+      "alternativas": {
+        "A": "Correta. Pelo método dos espaços lineares, a fórmula fechada é f(n, p) = C(n - p + 1, p).",
+        "B": "Incorreta. A expressão C(n - p, p) omite o espaço adicional após o último elemento não escolhido.",
+        "C": "Incorreta. A fórmula C(n - 1, p - 1) calcula soluções inteiras positivas de equações lineares.",
+        "D": "Incorreta. A expressão com fator n / (n - p) corresponde ao Segundo Lema de Kaplansky circular.",
+        "E": "Incorreta. A expressão C(n + p - 1, p) representa a combinação completa com repetição."
+      },
+      "trecho": "estatistica/a05/s05"
+    }
+  ]
+}

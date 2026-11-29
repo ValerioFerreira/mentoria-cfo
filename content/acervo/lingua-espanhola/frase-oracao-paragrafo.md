@@ -72,7 +72,7 @@ Classificação fundamental das frases:
   - *¡Fuego!* (Fogo!)
 - **Frase Verbal**: Estrutura-se em torno de uma ou mais formas verbais, coincidindo com a noção gramatical de oração:
   - *El destacamento avanzó hacia el norte.* (O destacamento avançou em direção ao norte.)
-  - *Los bomberos controlaron las llamas.* (Os bombeiros controlaram as chamas.)
+  - *Los vecinos controlaron las llamas.* (Os vizinhos controlaram as chamas.)
 
 ### Frases Exclamativas e a Entonação Gráfica
 
@@ -113,12 +113,11 @@ A gramática espanhola classifica também as frases pelo propósito comunicativo
 
 A oração organiza-se em torno de um verbo finito. Ela pode funcionar de forma autônoma como oração independente, ou articular-se a outros blocos como oração principal e orações coordenadas ou subordinadas. O conhecimento dessa arquitetura impede que o estudante confunda simples orações intercaladas com o núcleo temático do período.
 
-
 A oração é a unidade sintática que se organiza obrigatoriamente em torno de um **verbo finito** ou de uma **locução verbal**.
 
 Diferente da frase nominal pura, a oração possui uma estrutura preditiva, estabelecendo uma relação de atribuição entre um sujeito (expresso ou oculto) e um predicado:
 
-- *El comandante **firmó** la orden de operaciones.* (Verbo simples *firmó*).
+- *El director **firmó** la orden de operaciones.* (Verbo simples *firmó*).
 - *Las brigadas **están realizando** tareas de búsqueda.* (Locução verbal *están realizando*).
 
 Na sintaxe espanhola, a oração pode ser classificada quanto à dependência funcional:
@@ -137,7 +136,7 @@ Conforme a quantidade de núcleos verbais, o período divide-se em:
   - *La defensa civil emitió un alerta meteorológico.*
 - **Período Composto**: Formado por duas ou mais orações. A relação entre elas pode ocorrer por:
   - **Coordenação**: Orações sintaticamente autônomas ligadas por conjunções coordenativas (*y, pero, o, sino*):
-    - *La sirena sonó **y** los camiones salieron del cuartel.*
+    - *La sirena sonó **y** los camiones salieron del hospital.*
   - **Subordinação**: Uma oração exerce função sintática em relação à oração principal (*que, cuando, si, porque*):
     - *El oficial ordenó **que** evacuaran el edificio.*
 
@@ -147,6 +146,7 @@ Conforme a quantidade de núcleos verbais, o período divide-se em:
 | **Frase Verbal / Oração** | Estruturada em torno de um verbo | *El vehículo patrullaba la carretera.* |
 | **Período Simples** | Contém uma única oração absoluta | *El perito analizó las pruebas balísticas.* |
 | **Período Composto** | Contém duas ou mais orações articuladas | *Llegó la brigada **y** comenzaron el rescate.* |
+
 *Tabela 1: Síntese das unidades sintáticas em língua espanhola.*
 
 ## Estudo de Caso de Prova: Análise Textual e Vocabulário Contextualizado

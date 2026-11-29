@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/probabilidade-total-bayes",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2251909",
+      "gabarito": "E",
+      "comentario": "Pela probabilidade total, com os cenários chuva e não chuva: P(faltar) = P(chuva) · P(faltar | chuva) + P(não chuva) · P(faltar | não chuva) = 0,40 · 0,12 + 0,60 · 0,02 = 0,048 + 0,012 = 0,060, ou 6%. O resultado é uma média das duas taxas, ponderada pelas probabilidades dos cenários.",
+      "alternativas": {
+        "A": "Incorreta. 4% não decorre da média ponderada.",
+        "B": "Incorreta. 4,8% considera só o cenário de chuva, sem somar o outro.",
+        "C": "Incorreta. 5,2% não decorre dos dados.",
+        "D": "Incorreta. 5,6% não decorre dos dados.",
+        "E": "Correta. 0,40 · 0,12 + 0,60 · 0,02 = 0,06, ou 6%."
+      },
+      "trecho": "estatistica/a06/s05"
+    },
+    {
+      "id": "tec_1674233",
+      "gabarito": "A",
+      "comentario": "É um problema de Bayes. A probabilidade de assalto é P(A) = 0,3 · 0,4 + 0,7 · 0,6 = 0,12 + 0,42 = 0,54. A probabilidade de ter chovido, dado o assalto, é 0,12/0,54 = 2/9, cerca de 22,2%. O erro comum é responder 40%, a probabilidade de assalto dado chuva, que inverte a condicional.",
+      "alternativas": {
+        "A": "Correta. P(chuva | assalto) = 0,12/0,54 = 22,2%.",
+        "B": "Incorreta. 54,0% é a probabilidade total de assalto, e não a de ter chovido.",
+        "C": "Incorreta. 31,2% não decorre da fórmula de Bayes.",
+        "D": "Incorreta. 12,0% é o numerador, sem dividir pela probabilidade total.",
+        "E": "Incorreta. 18,0% não decorre dos dados."
+      },
+      "trecho": "estatistica/a06/s05"
+    },
+    {
+      "id": "tec_616408",
+      "gabarito": "A",
+      "comentario": "O equipamento Alfa produz 55% das cópias e desperdiça 8%; o Beta produz 45% e desperdiça 12%. A probabilidade de desperdício é 0,55 · 0,08 + 0,45 · 0,12 = 0,044 + 0,054 = 0,098. Pela regra de Bayes, P(Beta | desperdiçada) = 0,054/0,098 ≈ 0,551, ou 55,1%. Mesmo produzindo menos, o Beta responde pela maior parte dos desperdícios, porque sua taxa é maior.",
+      "alternativas": {
+        "A": "Correta. 0,054/0,098, cerca de 55,1%.",
+        "B": "Incorreta. 45,0% é a participação do Beta na produção, e não nos desperdícios.",
+        "C": "Incorreta. 44,9% é a participação do Alfa nos desperdícios (0,044/0,098), o complementar.",
+        "D": "Incorreta. 20,0% não decorre dos dados.",
+        "E": "Incorreta. 5,4% é o numerador em centésimos, sem dividir pelo total."
+      },
+      "trecho": "estatistica/a06/s05"
+    }
+  ]
+}

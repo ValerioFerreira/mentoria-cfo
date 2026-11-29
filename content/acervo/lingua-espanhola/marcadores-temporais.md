@@ -91,7 +91,7 @@ A oposição entre essas duas formas verbais assenta-se na conexão psicológica
    - *este mes* / *este año* (este mês / este ano)
    - *últimamente* (ultimamente)
    - *alguna vez* / *nunca* (em experiências de vida)
-   - Exemplo: *Este mes el cuartel ha recibido dos camiones nuevos*. Como o mês corrente ainda não terminou, a forma composta *ha recibido* é obrigatória.
+   - Exemplo: *Este mes el hospital ha recibido dos camiones nuevos*. Como o mês corrente ainda não terminou, a forma composta *ha recibido* é obrigatória.
 2. **Pretérito Indefinido Simples (*canté*)**: relata uma ação pontual e consumada em um período de tempo **completamente encerrado**, sem ligação com a atualidade. Os marcadores típicos do pretérito indefinido compreendem:
    - *ayer* (ontem)
    - *anoche* (ontem à noite)
@@ -100,7 +100,7 @@ A oposição entre essas duas formas verbais assenta-se na conexão psicológica
    - *la semana pasada* (na semana passada)
    - *el año pasado* (no ano passado)
    - *en 1990* (data histórica fechada)
-   - Exemplo: *Ayer el cuartel recibió dos camiones nuevos*. Sendo *ayer* um dia totalmente acabado, impõe-se a forma simples *recibió*.
+   - Exemplo: *Ayer el hospital recibió dos camiones nuevos*. Sendo *ayer* um dia totalmente acabado, impõe-se a forma simples *recibió*.
 
 ```mermaid Oposição entre os pretéritos em espanhol
 flowchart LR
@@ -130,10 +130,10 @@ A distinção sintática e semântica entre as partículas temporais *desde*, *h
 A preposição *desde* assinala o **ponto de partida cronológico** (o marco inicial) de uma ação que teve início no passado e se estende até o momento em que se fala:
 
 - Exige como complemento um **marco temporal específico**: uma data de calendário, um ano determinado, um mês ou um evento pontual.
-  - Exemplo: *Desde marzo de 2024 trabajo en el cuartel*.
-  - Exemplo: *Trabaja como bombero desde 2018*.
+  - Exemplo: *Desde marzo de 2024 trabajo en el hospital*.
+  - Exemplo: *Trabaja como enfermero desde 2018*.
 - Admite a combinação com a conjunção *que* seguida de oração verbal (*desde que* + verbo conjugado):
-  - Exemplo: *Desde que me mudé a Recife trabajo en el cuartel*.
+  - Exemplo: *Desde que me mudé a Recife trabajo en el hospital*.
   - Exemplo: *No nos vemos desde que terminó el curso*.
 
 ### O Emprego de Hace
@@ -145,14 +145,14 @@ O vocábulo *hace* decorre da fossilização impessoal do verbo *hacer* empregad
    - Exemplo: *Hace dos años trabajé en esa comisaría*.
    - O fato está integralmente encerrado no passado.
 2. **Na estrutura contínua *hace... que* + presente**: expressa que uma ação teve início no passado e prossegue na atualidade:
-   - Exemplo: *Hace dos años que trabajo en este cuerpo de bomberos*.
+   - Exemplo: *Hace dos años que trabajo en este hospital*.
 
 ### O Emprego de Desde Hace
 
 A locução prepositiva *desde hace* expressa a **duração temporal acumulada** de uma ação que começou no passado e continua ocorrendo no presente:
 
 - Exige obrigatoriamente como complemento uma **quantidade ou extensão de tempo** (minutos, horas, dias, meses ou anos).
-  - Exemplo: *Desde hace tres años trabajo en el cuartel*.
+  - Exemplo: *Desde hace tres años trabajo en el hospital*.
   - Exemplo: *Vivo en Recife desde hace cinco meses*.
 - **Regra de ouro de concurso**: jamais se utiliza uma data fixa ou ano de calendário após a locução *desde hace*!
   - Construção incorreta: *Desde hace 2016 vivo aquí*.
@@ -182,7 +182,6 @@ flowchart TD
 | *desde que* | Oração subordinada | Evento marco inicial | *desde que salí de casa* | *desde que 2020* (errado) |
 | *hace* | Extensão temporal | Tempo decorrido no passado | *llegó hace dos días* | *hace el año 2020* (errado) |
 | *desde hace* | Quantidade numérica de tempo | Duração contínua acumulada | *desde hace tres meses* | *desde hace 2015* (errado) |
-
 
 > [!exemplo]
 > Dentre as particularidades de prova, destacamos que a língua espanhola não admite o acento indicativo de crase diante da indicação de horas (*a las ocho* e nunca à craseado). Analise os seguintes enunciados cotidianos e suas correlações verbais:

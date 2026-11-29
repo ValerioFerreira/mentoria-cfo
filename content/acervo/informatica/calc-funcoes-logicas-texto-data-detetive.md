@@ -1,241 +1,246 @@
 ---
 id: "informatica/calc-funcoes-logicas-texto-data-detetive"
 titulo: "Calc: funções lógicas, de texto, de data e hora e ferramenta Detetive"
-objetivo: "Identificar as etapas de criação de gráficos e os formatos de exportação segura do Calc."
+objetivo: "Resolver fórmulas lógicas, de texto e de data e usar o Detetive, o assistente de gráficos e os principais atalhos do Calc."
 materias: ["informatica"]
 base: [{"aula": "informatica/a07", "paginas": "50-64"}]
 edital: ["geral:7.5"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-75"
-fontes: ["The Document Foundation. Ajuda do LibreOffice Calc — https://help.libreoffice.org/latest/pt-BR/text/scalc/main0000.html — consultado em 2026-11-02"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-04"
+fontes: ["Ajuda do LibreOffice, Funções lógicas — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060105.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções de texto — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060110.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Funções de data e hora — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/04060102.html — consultado em 2026-11-24", "Ajuda do LibreOffice, DIA.DA.SEMANA — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/func_weekday.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Detetive — https://help.libreoffice.org/latest/pt-BR/text/scalc/01/06030000.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Assistente de gráfico — https://help.libreoffice.org/latest/pt-BR/text/schart/01/wiz_chart_type.html — consultado em 2026-11-24", "Ajuda do LibreOffice, Teclas de atalho para planilhas — https://help.libreoffice.org/latest/pt-BR/text/scalc/04/01020000.html — consultado em 2026-11-24"]
+notas: "Texto reescrito por inteiro (mantidos os títulos ## de blocos); removida a parte 'Exercícios Práticos e Questões Comentadas' (questões dentro da teoria), também retirada de blocos. Parte nova 'Atalhos de teclado do Calc' (em blocos) cobre as páginas-base de atalhos. Detetive: precedentes com Shift+F9 conforme a ajuda 7.0 a atual (material antigo traz Shift+F7). Gráficos e exportação resumidos; os recursos de tabela estão em calc-interface-menus."
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a07/s05", "partes": "todas"}]
-blocos: [{"titulo": "Funções Lógicas: SE, E e OU", "trecho": "informatica/a07/s05"}, {"titulo": "Funções de Texto: ESQUERDA, DIREITA, CONCATENAR e Ajuste de Caixa", "trecho": "informatica/a07/s05"}, {"titulo": "Funções de Data e Hora: HOJE, AGORA, DIA, MÊS, ANO e DIA.DA.SEMANA", "trecho": "informatica/a07/s05"}, {"titulo": "Conceitos Avançados: Detetive, Gráficos e Exportação", "trecho": "informatica/a07/s05"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "informatica/a07/s05"}]
+blocos: [{"titulo": "Funções Lógicas: SE, E e OU", "trecho": "informatica/a07/s05"}, {"titulo": "Funções de Texto: ESQUERDA, DIREITA, CONCATENAR e Ajuste de Caixa", "trecho": "informatica/a07/s05"}, {"titulo": "Funções de Data e Hora: HOJE, AGORA, DIA, MÊS, ANO e DIA.DA.SEMANA", "trecho": "informatica/a07/s05"}, {"titulo": "Conceitos Avançados: Detetive, Gráficos e Exportação", "trecho": "informatica/a07/s05"}, {"titulo": "Atalhos de teclado do Calc", "trecho": "informatica/a07/s05"}]
 ---
-O processamento avançado de dados no LibreOffice Calc vai muito além das quatro operações aritméticas. Em ambientes de gestão operacional policial e de bombeiros militares, relatórios exigem testes de aptidão condicional. Exigem também limpeza e padronização de cadastros textuais. Demandam ainda cronometria exata de escalas de serviço e auditoria gráfica de fórmulas.
-
-Nesta seção conclusivo do volume, estudaremos as funções lógicas SE, E e OU. Veremos o tratamento de textos com ESQUERDA, DIREITA, MINÚSCULA, MAIÚSCULA e PRI.MAIÚSCULA. Em seguida, analisaremos a aritmética de datas e horas com DIA, MÊS, ANO, HOJE, AGORA e DIA.DA.SEMANA. Por fim, exploraremos recursos avançados como a ferramenta Detetive, gráficos e exportação documental.
+Além de somar e contar, uma planilha **decide**, ajusta textos e calcula prazos. Com as funções lógicas do LibreOffice Calc, uma célula responde "apto" ou "inapto"; com as de texto, um cadastro é padronizado; com as de data, descobre-se o dia da semana de um plantão. O programa ainda oferece o **Detetive**, que mostra de onde vem cada resultado, os gráficos e muitos atalhos. Tudo isso aparece em provas, sobretudo a função SE.
 
 > [!objetivos]
-> - Dominar a estrutura condicional da função SE simples e encadeada em conjunto com E e OU.
-> - Aplicar as funções de manipulação de cadeias de texto e ajuste de maiúsculas e minúsculas.
-> - Compreender o sistema de contagem serial de data e hora e suas funções de extração cronológica.
-> - Conhecer os métodos de auditoria de dependências com a ferramenta Detetive.
-> - Identificar as etapas de criação de gráficos e os formatos de exportação segura do Calc.
+> - Resolver fórmulas com SE, E, OU e NÃO, inclusive aninhadas.
+> - Extrair, juntar e padronizar textos.
+> - Interpretar datas como números e usar HOJE, AGORA, DIA, MÊS, ANO e DIA.DA.SEMANA.
+> - Rastrear precedentes e dependentes e reconhecer as etapas de um gráfico.
+> - Identificar os atalhos de navegação, edição e formatação.
 
 ## Funções Lógicas: SE, E e OU
 
-As funções lógicas avaliam testes relacionais para decidir qual caminho de cálculo ou mensagem deve ser retornado na célula:
+Uma função lógica trabalha com **VERDADEIRO** e **FALSO**. Os testes usam os operadores de comparação (`=`, `<>`, `>`, `<`, `>=`, `<=`). Nesse contexto, o número **0** equivale a FALSO, e qualquer outro número, a VERDADEIRO.
 
-### Função SE (Condicional Simples e Aninhada)
-A função `=SE(teste_lógico; valor_se_verdadeiro; [valor_se_falso])` possui estrutura tripartite:
-1. `teste_lógico`: expressão comparativa que resulta em `VERDADEIRO` ou `FALSO` (como `A1 >= 7`, `B2 = "Apto"` ou `C3 <> 0`).
-2. `valor_se_verdadeiro`: valor ou fórmula devolvido caso o teste seja verdadeiro.
-3. `[valor_se_falso]`: valor retornado caso o teste resulte em falso. Se for omitido, o Calc exibe a palavra `FALSO`.
+### A função SE
 
-Exemplo prático: em uma planilha de avaliação física, a fórmula `=SE(B2>=50; "Aprovado"; "Reprovado")` confere se o militar atingiu a nota mínima. Quando existem mais de dois desfechos possíveis, aninham-se novas funções SE no terceiro argumento: `=SE(B2>=70; "Excelente"; SE(B2>=50; "Regular"; "Reprovado"))`.
+`=SE(teste; valor_se_verdadeiro; valor_se_falso)` avalia o teste e devolve um de dois resultados. Textos vão entre aspas.
 
-### Funções E e OU (Operadores Booleanos de Apoio)
-As funções `E` e `OU` combinam múltiplas condições dentro do teste lógico da função SE:
-- **Função E**: `=E(condição1; condição2; ...)`. Retorna `VERDADEIRO` apenas se **todas as condições forem verdadeiras**. Se uma única condição for falsa, o retorno será `FALSO`.
-- **Função OU**: `=OU(condição1; condição2; ...)`. Retorna `VERDADEIRO` se **pelo menos uma das condições for satisfeita**. Ela só resulta em `FALSO` quando todas as condições forem falsas.
+    =SE(B2>=7; "Aprovado"; "Reprovado")
 
-```mermaid Estrutura da Decisao com a Funcao SE
-flowchart TD
-    TESTE{"Teste Logico:<br>Ex: A1 >= 7"}
-    TESTE -->|Verdadeiro| V["Retorna 2º Argumento:<br>'Aprovado'"]
-    TESTE -->|Falso| F["Retorna 3º Argumento:<br>'Reprovado'"]
-```
+Se `B2` tiver 7,5, a célula exibe `Aprovado`. Os dois últimos argumentos são opcionais: sem o terceiro, um teste falso faz a célula exibir `FALSO`.
 
-> [!exemplo]
-> **Ponto de Atenção das Páginas 50 e 51 (OU e SE combinados)**: considere a fórmula `=SE(OU(A1="Oficial"; B1>=10); 500; 100)`. Se a célula A1 contiver "Soldado", mas a célula B1 registrar o tempo de serviço 12, a função `OU` retornará `VERDADEIRO` (pois a segunda condição foi cumprida). Consequentemente, a função `SE` retornará o valor 500.
+Para mais de duas saídas, coloca-se um SE **dentro** de outro (aninhamento):
 
----
+    =SE(B2>=9; "Ótimo"; SE(B2>=7; "Bom"; "Recuperar"))
+
+O Calc testa de fora para dentro e para na primeira condição verdadeira. Com 9,3 sai `Ótimo`; com 8, `Bom`; com 5, `Recuperar`.
+
+### E, OU e NÃO
+
+Essas funções combinam ou invertem condições, quase sempre dentro do teste do SE.
+
+| Função | Devolve VERDADEIRO quando | Exemplo | Resultado |
+|---|---|---|---|
+| **E** | **Todas** as condições são verdadeiras | `=E(5>2; 4=4)` | VERDADEIRO |
+| **OU** | **Pelo menos uma** é verdadeira | `=OU(5<2; 4=4)` | VERDADEIRO |
+| **NÃO** | A condição informada é falsa | `=NÃO(4=4)` | FALSO |
+
+Há ainda o **XOU** (ou exclusivo) e o **SEERRO**, que devolve um valor alternativo quando a fórmula resulta em erro: `=SEERRO(A1/B1; 0)` evita a mensagem de divisão por zero.
+
+> [!resolvido] Condições combinadas
+> Em `A2` está o cargo `Auxiliar`, em `B2` o tempo de serviço `12` e em `C2` a nota `6`. Calcule `=SE(E(OU(A2="Técnico"; B2>=10); C2>=7); "Indicado"; "Aguardar")`.
+> 1. `OU(A2="Técnico"; B2>=10)`: o primeiro é falso, o segundo é verdadeiro; resultado VERDADEIRO.
+> 2. `C2>=7`: 6 não atende; FALSO.
+> 3. `E(VERDADEIRO; FALSO)`: FALSO.
+>
+> Resposta: **Aguardar**.
+
+> [!pegadinha]
+> Trocar **E** por **OU** inverte o resultado de muitas fórmulas. "Menor de 6 **ou** maior de 59" pede OU; "entre 18 e 30" pede E. Um número não pode ser, ao mesmo tempo, menor que 6 e maior que 59.
 
 ## Funções de Texto: ESQUERDA, DIREITA, CONCATENAR e Ajuste de Caixa
 
-A manipulação de cadeias de caracteres viabiliza a higienização de nomes, matrículas e prefixos de viaturas:
+Essas funções tratam cadeias de caracteres. Cada espaço também conta como caractere.
 
-### Funções ESQUERDA e DIREITA (Extração de Caracteres)
-Essas funções fatiam partes de um texto com base na quantidade de caracteres desejada:
-- **Função ESQUERDA**: `=ESQUERDA(texto; [quantidade])`. Extrai os primeiros caracteres da esquerda para a direita. Se a quantidade for omitida, o Calc extrai apenas o primeiro caractere. Exemplo: `=ESQUERDA("PERNAMBUCO"; 3)` retorna `"PER"`.
-- **Função DIREITA**: `=DIREITA(texto; [quantidade])`. Extrai os últimos caracteres posicionados na ponta direita do texto. Exemplo: `=DIREITA("RECIFE"; 4)` resulta em `"CIFE"`.
+| Função | Faz | Exemplo | Resultado |
+|---|---|---|---|
+| `ESQUERDA(texto; n)` | Pega os `n` primeiros caracteres | `=ESQUERDA("Caruaru";3)` | Car |
+| `DIREITA(texto; n)` | Pega os `n` últimos | `=DIREITA("Caruaru";4)` | uaru |
+| `EXT.TEXTO(texto; início; n)` | Pega `n` caracteres a partir de uma posição | `=EXT.TEXTO("Caruaru";2;3)` | aru |
+| `CONCATENAR(t1; t2; …)` | Junta textos | `=CONCATENAR("Posto";" ";"3")` | Posto 3 |
+| `MAIÚSCULA(texto)` | Passa tudo para maiúsculas | `=MAIÚSCULA("olinda")` | OLINDA |
+| `MINÚSCULA(texto)` | Passa tudo para minúsculas | `=MINÚSCULA("OLINDA")` | olinda |
+| `PRI.MAIÚSCULA(texto)` | Maiúscula na primeira letra de cada palavra | `=PRI.MAIÚSCULA("serra talhada")` | Serra Talhada |
+| `NÚM.CARACT(texto)` | Conta os caracteres | `=NÚM.CARACT("Boa Vista")` | 9 |
+| `ARRUMAR(texto)` | Remove espaços sobrando | `=ARRUMAR("  Boa   Vista ")` | Boa Vista |
 
-### Padronização de Caixa: MAIÚSCULA, MINÚSCULA e PRI.MAIÚSCULA
-O Calc oferece funções para regularizar nomes digitados fora do padrão institucional:
-- **MAIÚSCULA**: `=MAIÚSCULA(texto)`. Converte todas as letras alfabéticas para caixa alta (`=MAIÚSCULA("bombeiro")` vira `"BOMBEIRO"`).
-- **MINÚSCULA**: `=MINÚSCULA(texto)`. Converte todas as letras para caixa baixa (`=MINÚSCULA("POLÍCIA")` vira `"polícia"`).
-- **PRI.MAIÚSCULA**: `=PRI.MAIÚSCULA(texto)`. Converte em maiúscula apenas a primeira letra de cada palavra, mantendo as demais em minúsculas (`=PRI.MAIÚSCULA("corpo de bombeiros")` resulta em `"Corpo De Bombeiros"`).
+Em ESQUERDA e DIREITA, se `n` for omitido, o Calc extrai **um** caractere. O operador `&` faz o mesmo papel da CONCATENAR: `=A2&" "&B2` une o conteúdo de duas células com um espaço entre eles.
 
-```mermaid Processamento de Texto no Calc
-flowchart TD
-    ORIG["Texto de Entrada: 'corpo de bombeiros'"]
-    ORIG --> F_MAI["=MAIUSCULA() -> 'CORPO DE BOMBEIROS'"]
-    ORIG --> F_MIN["=MINUSCULA() -> 'corpo de bombeiros'"]
-    ORIG --> F_PRI["=PRI.MAIUSCULA() -> 'Corpo De Bombeiros'"]
-    ORIG --> F_ESQ["=ESQUERDA(texto; 5) -> 'corpo'"]
-    ORIG --> F_DIR["=DIREITA(texto; 9) -> 'bombeiros'"]
-```
+As funções podem ser **combinadas**. Com `maria souza` em `A1`, a fórmula `=DIREITA(PRI.MAIÚSCULA(A1);5)` primeiro produz `Maria Souza` e depois recorta `Souza`.
 
-> [!bizu]
-> **Ponto de Atenção das Páginas 52 a 54 (Ajuste Textual)**: a função `PRI.MAIÚSCULA` atua sobre cada palavra separada por espaços ou pontuações. Em nomes compostos, preposições como "de" ou "da" também recebem a letra inicial maiúscula. Essa característica é frequentemente explorada em questões de prova.
-
----
+> [!pegadinha]
+> `PRI.MAIÚSCULA` age em **todas** as palavras, inclusive nas preposições: "rio das flores" vira "Rio Das Flores". E quem escreve só a primeira letra da **frase** em maiúscula está errando o resultado.
 
 ## Funções de Data e Hora: HOJE, AGORA, DIA, MÊS, ANO e DIA.DA.SEMANA
 
-No LibreOffice Calc, as datas são armazenadas internamente como números inteiros sequenciais. O dia número 1 equivale a 30 de dezembro de 1899 na configuração padrão do sistema:
-- O número 2 equivale a 31 de dezembro de 1899. O número 3 equivale a 01 de janeiro de 1900.
-- Somar o número 1 a uma data avança a contagem em exatamente um dia corrido (`=A1 + 1`).
-- As horas, minutos e segundos são registrados como frações decimais de um dia de 24 horas. Doze horas equivalem a `0,5` dia. Seis horas equivalem a `0,25` dia.
+O Calc guarda datas como **números seriais**: cada dia vale 1, contado a partir de uma data base. No padrão, o dia zero é **30/12/1899**; assim, 31/12/1899 é o número 1, e 01/01/1900, o número 2. A parte decimal representa a **hora**: 0,5 é meio-dia e 0,25 são seis da manhã.
 
-### Funções Dinâmicas: HOJE e AGORA
-- **Função HOJE**: `=HOJE()`. Retorna a data atual do sistema operacional, formatada como dia, mês e ano. Ela não aceita argumentos. Recalcula automaticamente sempre que a planilha for aberta ou recalculada.
-- **Função AGORA**: `=AGORA()`. Retorna a data e o horário correntes do relógio do sistema, combinando data e fração de hora.
+Essa forma de guardar permite fazer contas. Se `A1` contém uma data, `=A1+30` informa a data 30 dias depois, e `=B1-A1` informa quantos dias separam duas datas. Se uma célula com data passa ao formato número, aparece o serial.
 
-### Funções de Decomposição: DIA, MÊS e ANO
-Permitem extrair os componentes isolados de uma data válida:
-- **Função DIA**: `=DIA(data)`. Retorna o dia do mês como um número inteiro de 1 a 31. Exemplo: para a data 15/11/2026, a fórmula `=DIA("15/11/2026")` retorna o número 15.
-- **Função MÊS**: `=MÊS(data)`. Devolve o mês do ano como um número de 1 a 12 (`=MÊS("15/11/2026")` retorna 11).
-- **Função ANO**: `=ANO(data)`. Retorna o ano com quatro dígitos inteiros (`=ANO("15/11/2026")` devolve 2026).
+| Função | Devolve | Observação |
+|---|---|---|
+| `HOJE()` | Data atual | Sem argumentos; muda quando a planilha é recalculada |
+| `AGORA()` | Data e hora atuais | Sem argumentos; idem |
+| `DIA(data)` | Dia do mês, de 1 a 31 | Extrai uma parte da data |
+| `MÊS(data)` | Mês, de 1 a 12 | Número, e não o nome |
+| `ANO(data)` | Ano com quatro algarismos | Extrai uma parte da data |
+| `DATA(ano; mês; dia)` | Monta uma data | Evita ambiguidade de formato |
 
-### Função DIA.DA.SEMANA
-A função `=DIA.DA.SEMANA(data; [tipo])` converte uma data em um número que representa o dia da semana:
-- No padrão brasileiro tradicional (tipo 1 ou omitido): **1 = Domingo**, **2 = Segunda-feira**, **3 = Terça-feira**, ..., **7 = Sábado**.
-- No tipo 2: 1 = Segunda-feira até 7 = Domingo.
-- No tipo 3: 0 = Segunda-feira até 6 = Domingo.
+`HOJE` e `AGORA` usam o relógio do computador. Para registrar uma data que não mude, digite o valor na célula, sem usar função.
 
-```mermaid Decomposicao Cronologica de Datas
-flowchart TD
-    DATA["Data: 15/11/2026"]
-    DATA --> F_DIA["=DIA() -> 15"]
-    DATA --> F_MES["=MES() -> 11"]
-    DATA --> F_ANO["=ANO() -> 2026"]
-    DATA --> F_SEM["=DIA.DA.SEMANA() -> 1 (Domingo no Tipo 1)"]
-```
+Dentro de fórmulas, escreva a data com uma referência a célula ou com `DATA`. Digitada solta, como `24/11/2026`, ela seria lida como duas divisões. Entre aspas, o formato internacional `"2026-11-24"` é reconhecido sem ambiguidade.
+
+### Dia da semana
+
+`=DIA.DA.SEMANA(data; tipo)` devolve um número que representa o dia da semana. O segundo argumento define a contagem.
+
+| Tipo | Numeração | Domingo vale |
+|---|---|---|
+| 1 ou omitido | 1 (domingo) a 7 (sábado) | 1 |
+| 2 | 1 (segunda) a 7 (domingo) | 7 |
+| 3 | 0 (segunda) a 6 (domingo) | 6 |
+
+Há outros tipos, de 11 a 17, que mudam o dia inicial. Como 24/11/2026 é uma terça-feira, `=DIA.DA.SEMANA(DATA(2026;11;24))` devolve **3**, e com tipo 2 devolve **2**. O argumento também pode ser um serial: `=DIA.DA.SEMANA(3)` trata 3 como 02/01/1900, uma terça-feira, e devolve 3.
 
 > [!pegadinha]
-> **Ponto de Atenção das Páginas 55 a 57 (DIA.DA.SEMANA e Função DIA)**:
-> 1. No padrão do Calc, o primeiro dia da semana é o **Domingo**, representado pelo número **1**. A Segunda-feira é o número 2, e o Sábado é o número 7.
-> 2. Se a data informada na função `DIA()` for inválida ou estiver em formato de texto não reconhecido, o Calc exibirá o erro `#VALOR!`.
+> No padrão, a semana começa no **domingo**, que vale 1; a segunda-feira vale **2**. Só mude essa leitura se a fórmula informar o tipo.
 
----
+> [!atencao] Texto não é data
+> Se a função de data receber um texto que o Calc não reconhece como data, o resultado é o erro `#VALOR!`.
 
 ## Conceitos Avançados: Detetive, Gráficos e Exportação
 
-O LibreOffice Calc disponibiliza ferramentas visuais avançadas para auditoria analítica e apresentação de dados:
+### Ferramenta Detetive
 
-### Ferramenta Detetive e Navegação por Atalhos
-Localizada no menu **Ferramentas -> Detetive**, essa ferramenta desenha setas gráficas e traços com círculo ou bola na ponta para inspecionar relações entre células:
-- **Rastrear Precedentes (`Shift+F7`)**: traça uma seta apontando para a célula ativa a partir das coordenadas que alimentam sua fórmula. O traço conecta as células que fornecem dados diretos.
-- **Rastrear Dependentes (`Shift+F5`)**: exibe uma seta partindo da célula ativa em direção a todas as outras células que referenciam seu resultado na planilha.
-- **Rastrear Erros**: localiza a célula original causadora de erro na cadeia de cálculo, desenhando uma seta vermelha com uma pequena bola ou círculo no ponto de falha.
-- **Remover Rastreadoras**: reverte a exibição visual e apaga todas as setas desenhadas na tela.
+O **Detetive**, no menu *Ferramentas*, desenha setas que mostram as ligações entre fórmulas. Dois conceitos sustentam a ferramenta, ilustrados com a fórmula `=B5*2` escrita em `D10`:
 
-Na movimentação rápida pela planilha, o cursor move-se com eficiência por meio de atalhos de teclado consagrados:
-- A tecla **Home** move o cursor diretamente para a primeira coluna da linha ativa (coluna A).
-- O atalho `Ctrl+Home` move o cursor para a célula inicial `A1`, enquanto `Ctrl+End` salta para a última célula com conteúdo na matriz.
-- As teclas **Page Up** e **Page Down** deslocam a visualização uma tela inteira para cima ou para baixo.
-- Em caixas de diálogo e no campo de fórmulas, pressionar `Esc` cancela a edição e reverte o valor para o estado anterior sem salvar modificações indevidas.
+- **Precedente** é a célula usada pela fórmula: `B5` é precedente de `D10`.
+- **Dependente** é a célula cuja fórmula usa outra: `D10` é dependente de `B5`.
 
-### Assistente de Gráficos
-Gráficos transformam linhas numéricas em recursos visuais elucidativos para o comando. A caixa de diálogo do assistente é estruturada em 4 etapas sequenciais:
-1. **Tipo de Gráfico**: escolha da geometria visual (Colunas, Barras, Pizza, Linhas, Dispersão XY, Área).
-2. **Intervalo de Dados**: seleção da matriz com rótulos de linhas e colunas.
-3. **Séries de Dados**: ajuste de dados em eixos primários e secundários em cada campo de série.
-4. **Elementos do Gráfico**: inclusão de título, subtítulo, legendas e eixos X e Y.
+A seta parte do precedente, marcado por um ponto, e aponta para o dependente.
 
-### Exportação Segura em PDF
-O Calc integra conversor direto para o formato PDF no menu *Arquivo -> Exportar como -> Exportar como PDF*. A caixa de diálogo desse módulo permite configurar compactação sem perdas, criptografia com senha de abertura e restrição contra impressão ou cópia de texto desautorizada.
-
-```mermaid Etapas do Assistente de Graficos
+```mermaid Sentido da seta do Detetive
 flowchart LR
-    ET1["1. Tipo de Grafico:<br>Colunas, Pizza, Linhas"] --> ET2["2. Intervalo de Dados:<br>Matriz de celulas da grade"]
-    ET2 --> ET3["3. Series de Dados:<br>Configuracao de eixos"]
-    ET3 --> ET4["4. Elementos do Grafico:<br>Titulos, legendas e rotulos"]
+  P["B5: precedente"] -->|seta| D["D10: =B5*2, dependente"]
 ```
 
+| Comando | Efeito | Atalho |
+|---|---|---|
+| **Rastrear precedentes** | Mostra as células que alimentam a célula ativa | `Shift+F9` |
+| **Rastrear dependentes** | Mostra as fórmulas que usam a célula ativa | `Shift+F5` |
+| **Rastrear erro** | Liga a célula com erro às precedentes que o causam | — |
+| **Remover precedentes** ou **dependentes** | Apaga um nível de setas | — |
+| **Remover todos os rastros** | Apaga todas as setas | — |
+| **Marcar dados inválidos** | Destaca valores fora das regras de validação | — |
+
+Materiais antigos indicam `Shift+F7` para precedentes; a ajuda atual traz `Shift+F9`. O Detetive só desenha: não altera valores, não corrige fórmulas e não protege células.
+
+> [!pegadinha]
+> Questões atribuem ao Detetive a função de **proteger** planilhas ou de verificar ortografia. Proteção é *Ferramentas > Proteger planilha*; o Detetive apenas **rastreia** relações entre células.
+
+### Gráficos
+
+Selecionados os dados, use **Inserir > Gráfico**. O **assistente** tem quatro etapas:
+
+1. **Tipo de gráfico**: colunas, barras, pizza, área, linhas, dispersão XY, entre outros.
+2. **Intervalo de dados**: quais células e se a primeira linha ou coluna traz rótulos.
+3. **Série de dados**: ajuste do intervalo de cada série e das categorias.
+4. **Elementos do gráfico**: título, subtítulo, nomes dos eixos e legenda.
+
+O gráfico permanece ligado às células e se atualiza quando os valores mudam. A pizza serve a partes de um todo; linhas, a evolução no tempo; colunas, a comparação entre categorias.
+
+### Exportação
+
+**Arquivo > Exportar como > Exportar como PDF** gera um documento para distribuição. É possível escolher o que exportar, como a seleção ou todo o arquivo, e definir senhas e permissões para abertura, impressão, alteração e cópia.
+
+## Atalhos de teclado do Calc
+
+A tabela reúne os atalhos de **movimento e seleção**.
+
+| Atalho | Ação |
+|---|---|
+| `Home` / `End` | Primeira célula da linha / última coluna com dados |
+| `Ctrl+Home` | Célula `A1` |
+| `Ctrl+End` | Última célula com dados da planilha |
+| `Ctrl+setas` | Salta para a borda de um bloco de dados |
+| `Shift+Home` / `Shift+End` | Seleciona até o início / fim dos dados da linha |
+| `Alt+Page Up` / `Alt+Page Down` | Uma tela à esquerda / à direita |
+| `Ctrl+Page Up` / `Ctrl+Page Down` | Planilha à esquerda / à direita |
+| `Ctrl+Shift+Page Up` ou `Page Down` | Soma a planilha vizinha à seleção |
+| `Ctrl+*` (teclado numérico) | Seleciona o bloco de dados em volta da célula ativa |
+| `Enter` num intervalo selecionado | Desce uma célula dentro da seleção |
+
+Os atalhos de **edição e recálculo** vêm a seguir.
+
+| Atalho | Ação |
+|---|---|
+| `F2` | Editar a célula |
+| `F4` | Alternar o tipo de referência |
+| `F5` | Navegador |
+| `F7` / `Ctrl+F7` | Ortografia / dicionário de sinônimos |
+| `F9` | Recalcular fórmulas modificadas |
+| `Ctrl+Shift+F9` | Recalcular todas as planilhas |
+| `Ctrl+F1` | Exibir a anotação da célula |
+| `Ctrl+F2` / `Ctrl+F3` | Assistente de funções / definir nomes |
+| `F12` / `Ctrl+F12` | Agrupar / desagrupar |
+| `Esc` | Cancelar a entrada em andamento |
+
+Para a **formatação**, use `Ctrl` com os números da fileira superior do teclado, e não os do teclado numérico.
+
+| Atalho | Formato aplicado |
+|---|---|
+| `Ctrl+1` | Abre Formatar células |
+| `Ctrl+Shift+1` | Duas casas decimais e separador de milhar |
+| `Ctrl+Shift+2` | Científico (exponencial) |
+| `Ctrl+Shift+3` | Data |
+| `Ctrl+Shift+4` | Moeda |
+| `Ctrl+Shift+5` | Porcentagem com duas casas |
+| `Ctrl+Shift+6` | Padrão |
+| `Ctrl+F8` | Realce de valores |
+| `F11` | Estilos |
+
 > [!bizu]
-> **Auditoria com o Detetive**: o Detetive não altera os valores nem as fórmulas das células. As setas são elementos gráficos puramente informativos e não aparecem na impressão em papel nem nos arquivos exportados em PDF.
-
----
-
-## Exercícios Práticos e Questões Comentadas
-
-### Questão 1 (Prova anterior)
-No LibreOffice Calc, a célula A1 contém o valor 10 e a célula B1 contém o texto "Bombeiro". Ao avaliar na célula C1 a fórmula `=SE(E(A1>=10; B1="Policial"); 50; SE(OU(A1<5; B1="Bombeiro"); 100; 200))`, o resultado exibido será:
-A) 50
-B) 100
-C) 200
-D) FALSO
-E) `#VALOR!`
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-Avaliando a fórmula por etapas:
-1. Primeiro teste lógico: `E(A1>=10; B1="Policial")`. A1 é 10 (verdadeiro), mas B1 é "Bombeiro" e não "Policial" (falso). A função `E` retorna `FALSO`.
-2. O fluxo segue para o valor se falso, que é um novo `SE`: `SE(OU(A1<5; B1="Bombeiro"); 100; 200)`.
-3. Teste do segundo SE: `OU(A1<5; B1="Bombeiro")`. A1<5 é falso, mas B1="Bombeiro" é verdadeiro. A função `OU` retorna `VERDADEIRO`.
-4. Como o teste foi verdadeiro, a função retorna o valor 100.
-Portanto, a alternativa correta é a B.
-
----
-
-### Questão 2 (Prova anterior)
-Assinale a alternativa que indica a função do LibreOffice Calc utilizada para converter a primeira letra de cada palavra em maiúscula, mantendo as demais em minúsculas:
-A) `=MAIÚSCULA()`
-B) `=PRIMEIRA()`
-C) `=PRI.MAIÚSCULA()`
-D) `=CAPITALIZAR()`
-E) `=INICIAL.MAIÚSCULA()`
-
-**Gabarito: C**
-
-**Comentário detalhado:**
-A função oficial do Calc para colocar em maiúscula a letra inicial de cada palavra é `=PRI.MAIÚSCULA()`. A função `MAIÚSCULA` converte todas as letras, enquanto os demais nomes não existem no programa. A opção correta é a C.
-
----
-
-### Questão 3 (Inédita)
-No LibreOffice Calc, a data de 08/11/2026 cai em um domingo. Ao aplicar a fórmula `=DIA.DA.SEMANA("08/11/2026")` sem especificar o segundo argumento, o número inteiro retornado será:
-A) 1
-B) 2
-C) 7
-D) 0
-E) 8
-
-**Gabarito: A**
-
-**Comentário detalhado:**
-Na configuração padrão da função `DIA.DA.SEMANA` (tipo 1 ou omitido), os dias são numerados de 1 (Domingo) a 7 (Sábado). Sendo 08/11/2026 um domingo, o resultado devolvido é exatamente 1. A alternativa correta é a A.
-
----
+> Nos formatos, o `4` lembra o cifrão (**moeda**) e o `5`, o símbolo de **porcentagem**, como na posição desses sinais no teclado americano.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual da seção
-flowchart TD
-    M5["Funcoes Logicas, Texto, Data e Recursos"]
-    M5 --> M_LOG["Logicas: SE (Condicional), E (Conjuncao estrita) e OU (Disjuncao flexivel)"]
-    M5 --> M_TXT["Texto: ESQUERDA e DIREITA (Fatiamento), MAIUSCULA, MINUSCULA, PRI.MAIUSCULA"]
-    M5 --> M_DATA["Data e Hora: HOJE e AGORA (Dinamicas), DIA, MES, ANO, DIA.DA.SEMANA (1=Domingo)"]
-    M5 --> M_AVAN["Avancados: Detetive (Rastrear Precedentes Shift+F7), Graficos e PDF Seguro"]
-```
+O quadro relaciona o problema à ferramenta.
 
----
+| Preciso de | Ferramenta |
+|---|---|
+| Decidir entre resultados | SE, com E, OU e NÃO |
+| Recortar ou padronizar texto | ESQUERDA, DIREITA, MAIÚSCULA, PRI.MAIÚSCULA |
+| Juntar textos | CONCATENAR ou `&` |
+| Data de hoje e partes de uma data | HOJE, AGORA, DIA, MÊS, ANO |
+| Dia da semana | DIA.DA.SEMANA |
+| Ver de onde vem um resultado | Detetive |
+| Representar dados em figura | Inserir > Gráfico |
 
 ### Para fixar
 
-- **Função SE**: avalia teste lógico e bifurca o retorno entre valor se verdadeiro e se falso.
-- **Função E**: exige que todas as proposições sejam verdadeiras para retornar VERDADEIRO.
-- **Função OU**: requer apenas uma condição verdadeira para aprovar o teste.
-- **Funções ESQUERDA e DIREITA**: extraem caracteres a contar da ponta esquerda ou direita do texto.
-- **Função PRI.MAIÚSCULA**: torna maiúscula a primeira letra de cada palavra de um texto.
-- **Contagem serial de datas**: cada dia equivale a um número inteiro; horas são frações decimais.
-- **Funções HOJE e AGORA**: HOJE devolve a data corrente; AGORA traz a data e o horário com minutos e segundos.
-- **Função DIA.DA.SEMANA**: no modo padrão, representa o Domingo como 1 e o Sábado como 7.
-- **Ferramenta Detetive**: desenha setas de precedentes e dependentes para auditar o fluxo de fórmulas.
-- **Exportação em PDF**: permite gerar relatórios protegidos contra modificação diretamente pelo menu Arquivo.
+- SE devolve um valor quando o teste é verdadeiro e outro quando é falso.
+- E exige todas as condições; OU se satisfaz com uma; NÃO inverte.
+- ESQUERDA e DIREITA extraem um caractere quando a quantidade é omitida.
+- PRI.MAIÚSCULA põe maiúscula na primeira letra de cada palavra.
+- Datas são números seriais, e o dia zero padrão é 30/12/1899.
+- HOJE devolve só a data; AGORA, data e hora; ambas sem argumentos.
+- Em DIA.DA.SEMANA sem tipo, domingo é 1 e sábado é 7.
+- No Detetive, `Shift+F9` rastreia precedentes e `Shift+F5`, dependentes.
+- O assistente de gráfico segue tipo, intervalo, séries e elementos.
+- `Ctrl+Shift+4` aplica moeda, e `Ctrl+Home` leva a `A1`.

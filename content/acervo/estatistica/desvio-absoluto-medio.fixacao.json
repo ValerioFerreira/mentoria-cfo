@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/desvio-absoluto-medio",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-37",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_067_7df59e",
+      "gabarito": "B",
+      "comentario": "A soma dos desvios em relação à média, sem módulo, é sempre zero, porque os positivos anulam os negativos. Por isso o desvio médio usa o módulo de cada desvio: a média dos módulos mede o afastamento típico em relação à média. O módulo não eleva a potências, não transforma a medida em adimensional e não se confunde com a variância. E o desvio médio pode ser calculado mesmo que existam valores abaixo da média, que são justamente a maioria dos casos.",
+      "alternativas": {
+        "A": "Errada: o módulo não eleva a potências. Quem usa potências é a variância, com os quadrados.",
+        "B": "Correta: sem o módulo, a soma dos desvios é sempre nula, e por isso se usa o valor absoluto.",
+        "C": "Errada: o desvio médio continua na unidade dos dados e não é medida de assimetria.",
+        "D": "Errada: o desvio médio pode ser calculado normalmente com observações abaixo da média.",
+        "E": "Errada: o desvio médio e a variância são medidas diferentes, e o módulo não as iguala."
+      },
+      "trecho": "estatistica/a04/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_068_ec7543",
+      "gabarito": "C",
+      "comentario": "A média das observações 4, 6, 8, 10 e 12 é 8. Os desvios são −4, −2, 0, +2 e +4, e seus módulos são 4, 2, 0, 2 e 4, que somam 12. O desvio médio é 12/5 = 2,4. Não se divide por 4, porque o desvio médio usa o número de observações, e não n − 1. Os valores 1,6, 2,0, 2,8 e 3,2 resultam de erros de soma ou de divisão.",
+      "alternativas": {
+        "A": "Errada: 1,6 corresponderia a uma soma de módulos de 8, o que não confere com o cálculo.",
+        "B": "Errada: 2,0 corresponderia a uma soma de módulos de 10, e a soma correta é 12.",
+        "C": "Correta: os módulos 4, 2, 0, 2 e 4 somam 12, e 12/5 = 2,4.",
+        "D": "Errada: 2,8 corresponderia a uma soma de módulos de 14, o que não confere.",
+        "E": "Errada: 3,2 corresponderia a uma soma de módulos de 16, o que não confere."
+      },
+      "trecho": "estatistica/a04/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_072_1bee6c",
+      "gabarito": "B",
+      "comentario": "Em uma transformação y = a·x + b, a soma da constante b não altera o desvio médio, e a multiplicação por a multiplica o desvio médio pelo módulo de a. Aqui, a = 3 e b = 10, e o desvio médio original é 6,0. O novo desvio médio é 3 · 6,0 = 18,0. O acréscimo de 10 unidades desloca a média, mas os desvios continuam os mesmos.",
+      "alternativas": {
+        "A": "Errada: 28,0 resultaria de somar 10 e depois multiplicar de forma indevida. A soma não altera o desvio médio.",
+        "B": "Correta: o desvio médio é multiplicado por 3, e a soma de 10 não o altera. Logo, 3 · 6,0 = 18,0.",
+        "C": "Errada: 8,0 resultaria de somar 2 ao desvio médio, o que não corresponde a nenhuma propriedade.",
+        "D": "Errada: 6,0 desconsideraria a multiplicação por 3, que escala o desvio médio.",
+        "E": "Errada: 24,0 resultaria de multiplicar por 4, e o fator correto é 3."
+      },
+      "trecho": "estatistica/a04/s03"
+    }
+  ]
+}

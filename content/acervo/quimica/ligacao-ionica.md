@@ -8,13 +8,13 @@ edital: ["geral:1.4a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-83"
-fontes: ["material-base: quimica/a04"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a04/s01", "partes": "todas"}]
 blocos: [{"titulo": "Por que os átomos se ligam: regras do octeto e do dueto", "trecho": "quimica/a04/s01"}, {"titulo": "Eletronegatividade e tendências periódicas", "trecho": "quimica/a04/s01"}, {"titulo": "Mecanismo e características da ligação iônica", "trecho": "quimica/a04/s01"}, {"titulo": "Fórmula química dos compostos iônicos", "trecho": "quimica/a04/s01"}, {"titulo": "Arranjo estrutural e retículo cristalino", "trecho": "quimica/a04/s01"}, {"titulo": "Propriedades físicas e químicas dos compostos iônicos", "trecho": "quimica/a04/s01"}]
 ---
-As ligações químicas constituem as forças atrativas que unem átomos e íons na formação de todas as substâncias da natureza. Na atividade profissional de bombeiros, compreender a estrutura dos compostos iônicos é indispensável para avaliar riscos de choque elétrico em combate a incêndios, interpretar a reatividade de produtos químicos perigosos e entender o comportamento de materiais refratários e agentes extintores.
+As ligações químicas constituem as forças atrativas que unem átomos e íons na formação de todas as substâncias da natureza. Na atividade profissional de servidores, compreender a estrutura dos compostos iônicos é indispensável para avaliar riscos de choque elétrico em combate a incêndios, interpretar a reatividade de produtos químicos perigosos e entender o comportamento de materiais refratários e agentes extintores.
 
 A formação dessas ligações decorre da busca espontânea dos sistemas atômicos por configurações eletrônicas de menor energia e maior estabilidade termodinâmica.
 
@@ -246,7 +246,7 @@ flowchart TD
 > 1. No estado líquido (fundido), mediante rompimento térmico do retículo.
 > 2. Em solução aquosa, por meio do processo de dissociação iônica que libera íons hidratados móveis.
 
-No contexto operacional dos bombeiros militares, esse conhecimento é crítico: o lançamento de água sobre equipamentos elétricos energizados acarreta risco severo de eletrocussão devido à presença de sais dissolvidos que transformam a água comum em condutora eletrolítica.
+No contexto operacional dos servidores, esse conhecimento é crítico: o lançamento de água sobre equipamentos elétricos energizados acarreta risco severo de eletrocussão devido à presença de sais dissolvidos que transformam a água comum em condutora eletrolítica.
 
 ## Mapa da seção
 

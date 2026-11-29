@@ -1,7 +1,7 @@
 ---
 id: "lingua-inglesa/oracoes-condicionais"
 titulo: "Orações condicionais"
-objetivo: ""
+objetivo: "Identificar os tipos de oração condicional e escolher os tempos verbais e conectivos de cada um."
 materias: ["lingua-inglesa"]
 base: [{"complemento": "ing-estruturas-complementares.md", "parte": "2. Orações condicionais (conditional sentences)"}, {"aula": "lingua-inglesa/a06", "paginas": "40-42"}]
 edital: ["geral:3.12"]
@@ -10,19 +10,19 @@ status: "APROVADO"
 autor: "AGENTE-MATC-70"
 fontes: ["Gramática Pedagógica da Língua Inglesa — MentorIA — consultado em 2026-11-01"]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/c01/s01", "partes": ["Orações condicionais (conditional sentences)"]}]
-blocos: [{"titulo": "Orações condicionais (conditional sentences)", "trecho": "lingua-inglesa/c01/s01"}]
+blocos: [{"titulo": "Os cinco tipos de oração condicional", "trecho": "lingua-inglesa/c01/s01"}, {"titulo": "Observações, conectivos e inversões", "trecho": "lingua-inglesa/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+As orações condicionais ligam uma condição a uma consequência. Em inglês, cada tipo combina tempos verbais fixos, e é isso que as questões cobram: completar a frase com o tempo certo, reconhecer o sentido de uma condicional ou trocar *if* por outro conectivo sem mudar o sentido.
 
-## Orações condicionais (conditional sentences)
-
-
+> [!objetivos]
+> - Reconhecer as condicionais zero, primeira, segunda, terceira e mista.
+> - Escolher os tempos verbais da *if clause* e da oração principal.
+> - Usar *unless*, *provided that*, *as long as* e as inversões formais.
+## Os cinco tipos de oração condicional
 
 Estrutura: ***if* clause** (a condição) + **main clause** (a consequência). Se a *if clause* vem primeiro, usa-se **vírgula**.
-
-
 
 | Tipo | Ideia | *If clause* | Oração principal | Exemplo |
 |---|---|---|---|---|
@@ -32,11 +32,7 @@ Estrutura: ***if* clause** (a condição) + **main clause** (a consequência). S
 | **Third (3ª)** | Condição **irreal no passado** (não aconteceu) | **past perfect** | **would have + particípio** | *If I **had studied**, I **would have passed**.* |
 | **Mixed (mista)** | Mistura os tempos | veja abaixo | veja abaixo | *If I **had studied** medicine, I **would be** a doctor now.* |
 
-
-
-### Observações importantes
-
-
+## Observações, conectivos e inversões
 
 - **Segunda condicional:** com o verbo *to be*, usa-se **were** para todas as pessoas (formal): ***If I were you**, I would accept.* (Se eu fosse você...)
 
@@ -50,8 +46,6 @@ Estrutura: ***if* clause** (a condição) + **main clause** (a consequência). S
 
 - **Palavras que substituem *if*:**
 
-
-
 | Palavra | Sentido | Exemplo |
 |---|---|---|
 | ***unless*** | se... não (= *if not*) | ***Unless** you hurry, you'll miss the bus.* (= *If you don't hurry...*) |
@@ -60,18 +54,28 @@ Estrutura: ***if* clause** (a condição) + **main clause** (a consequência). S
 | ***suppose / supposing*** | suponha que | ***Suppose** you won the lottery, what would you do?* |
 | ***otherwise / or else*** | caso contrário | *Hurry up, **otherwise** you'll be late.* |
 
-
-
 - **Inversões formais (sem *if*):** ***Had** I known* (= *If I had known*), ***Were** I you* (= *If I were you*), ***Should** you need help* (= *If you should need*).
 
-
+> [!pegadinha]
+> ***would* dentro da *if clause*:** [Incorreto] *If I **would** have time, I'd go.* [Correto] *If I **had** time, I **would** go.* (Não se usa *would* na *if clause*, salvo pedidos educados: *if you would help me...*.)
 
 > [!pegadinha]
-> **Pegadinha nº 5 — *would* dentro da *if clause*:** [Incorreto] *If I **would** have time, I'd go.* [Correto] *If I **had** time, I **would** go.* (Não se usa *would* na *if clause*, salvo pedidos educados: *if you would help me...*.)
+> ***unless* e negativa:** *Unless* já traz **negação**; não coloque *not* depois: [Incorreto] *Unless you don't hurry...* [Correto] *Unless you hurry...*
 
+## Mapa da seção
 
+| Tipo | *If clause* | Oração principal | Sentido |
+| --- | --- | --- | --- |
+| Zero | *simple present* | *simple present* | Verdade geral |
+| Primeira | *simple present* | *will* + verbo | Possível no futuro |
+| Segunda | *simple past* (*were*) | *would* + verbo | Hipótese no presente |
+| Terceira | *past perfect* | *would have* + particípio | Irreal no passado |
+| Mista | *past perfect* | *would* + verbo | Passado irreal com efeito no presente |
 
-> [!pegadinha]
-> **Pegadinha nº 6 — *unless* e negativa:** *Unless* já traz **negação**; não coloque *not* depois: [Incorreto] *Unless you don't hurry...* [Correto] *Unless you hurry...*
+### Para fixar
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+- Na *if clause*, não se usa *would* nem *will*.
+- Na segunda condicional, *were* serve para todas as pessoas.
+- A terceira condicional fala do que não aconteceu.
+- *Unless* equivale a *if not* e já tem sentido negativo.
+- *Had I known* equivale a *If I had known*.

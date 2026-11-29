@@ -1,7 +1,7 @@
 ---
 id: "informatica/perifericos-instalacao"
 titulo: "Instalação e configuração de periféricos"
-objetivo: ""
+objetivo: "Instalar e configurar periféricos no Windows 11, entendendo o papel do driver e do Gerenciador de Dispositivos."
 materias: ["informatica"]
 base: [{"complemento": "inf-navegadores-cmd-perifericos.md", "parte": "3. Instalação e configuração de periféricos"}]
 edital: ["geral:5.5"]
@@ -10,15 +10,18 @@ status: "APROVADO"
 autor: "AGENTE-MATC-53"
 fontes: ["KUROSE, James F.; ROSS, Keith W. Redes de Computadores e a Internet: Uma Abordagem Top-Down. 8. ed. São Paulo: Pearson, 2021. · Pearson · consultado em 2026-10-31", "TANENBAUM, Andrew S.; WETHERALL, David J. Redes de Computadores. 5. ed. São Paulo: Pearson, 2011. · Pearson · consultado em 2026-10-31"]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "informatica/c01/s01", "partes": ["Instalação e Configuração de Periféricos"]}]
-blocos: [{"titulo": "Instalação e Configuração de Periféricos", "trecho": "informatica/c01/s01"}]
+blocos: [{"titulo": "O que é periférico e como se classifica", "trecho": "informatica/c01/s01"}, {"titulo": "Conexões mais comuns", "trecho": "informatica/c01/s01"}, {"titulo": "Controladores de Dispositivos e Plug and Play", "trecho": "informatica/c01/s01"}, {"titulo": "Gerenciador de Dispositivos", "trecho": "informatica/c01/s01"}, {"titulo": "Configurações do Windows 11 para periféricos", "trecho": "informatica/c01/s01"}, {"titulo": "Impressoras", "trecho": "informatica/c01/s01"}, {"titulo": "Remover dispositivos com segurança", "trecho": "informatica/c01/s01"}, {"titulo": "O dispositivo não funciona: roteiro de solução", "trecho": "informatica/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Periféricos são os aparelhos que se ligam ao computador para enviar ou receber dados, como teclado, impressora e disco externo. Para funcionar, cada um precisa de um driver, e o Windows tenta instalá-lo sozinho. As provas cobram a classificação dos periféricos, os tipos de conexão, o papel do Gerenciador de Dispositivos e o caminho das configurações no Windows 11.
 
-## Instalação e Configuração de Periféricos
-
-### O que é periférico e como se classifica
+> [!objetivos]
+> - Classificar periféricos em entrada, saída e entrada e saída.
+> - Reconhecer as conexões mais comuns, como USB, HDMI e Bluetooth.
+> - Explicar o driver e o Plug and Play.
+> - Usar o Gerenciador de Dispositivos e as configurações de impressoras.
+## O que é periférico e como se classifica
 
 **Periférico** é todo dispositivo **externo à placa-mãe/CPU** que se comunica com o computador. Classificação clássica:
 
@@ -32,7 +35,7 @@ blocos: [{"titulo": "Instalação e Configuração de Periféricos", "trecho": "
 > [!pegadinha] Classificação de Periféricos de Armazenamento
 > Dispositivos de **armazenamento** (HD, SSD, pendrive) são periféricos de **entrada e saída**, porque o computador **lê e grava** neles. A **impressora** é só de **saída**; a **multifuncional** (imprime e digitaliza) é **mista**.
 
-### Conexões mais comuns
+## Conexões mais comuns
 
 *Tabela 11: Descrição operacional.*
 | Conexão | Característica |
@@ -60,7 +63,7 @@ blocos: [{"titulo": "Instalação e Configuração de Periféricos", "trecho": "
 
 Os padrões são **compatíveis entre si** (um pendrive USB 3.0 funciona em porta USB 2.0), mas a velocidade fica limitada pelo **elo mais lento** (porta, cabo ou dispositivo).
 
-### Controladores de Dispositivos e Plug and Play
+## Controladores de Dispositivos e Plug and Play
 ```mermaid Ciclo de deteccao e instalacao Plug and Play
 flowchart LR
     Conexao["Periférico Conectado na Porta USB"] --> Deteccao["Windows Detecta Sinal Elétrico (PnP)"]
@@ -76,7 +79,10 @@ flowchart LR
 - **Driver genérico** funciona para o básico (ex.: mouse e teclado). Recursos especiais (teclas extras, alta resolução, impressora multifuncional) exigem o **driver do fabricante**.
 - **Boas práticas:** baixar drivers **do site do fabricante** (evitar sites de terceiros: podem trazer *malware*); preferir drivers com **assinatura digital**.
 
-### Gerenciador de Dispositivos
+> [!atencao] Driver não é o aparelho
+> O driver é um programa. Instalar o driver certo não substitui o aparelho, e um aparelho sem driver adequado pode não funcionar mesmo conectado corretamente.
+
+## Gerenciador de Dispositivos
 
 Ferramenta que **lista todo o hardware** e permite gerenciar drivers. Para abrir: clique com o botão direito no botão **Iniciar** (ou **Win + X**) > **Gerenciador de Dispositivos**; ou **Win + R** > `devmgmt.msc`.
 
@@ -95,7 +101,7 @@ Ferramenta que **lista todo o hardware** e permite gerenciar drivers. Para abrir
 - **Desinstalar dispositivo:** remove o driver. ao reiniciar, o PnP pode reinstalá-lo;
 - **Verificar alterações de hardware:** força o sistema a procurar novos dispositivos.
 
-### Configurações do Windows 11 para periféricos
+## Configurações do Windows 11 para periféricos
 
 *Tabela 14: Descrição operacional.*
 | Periférico | Onde configurar (Configurações) |
@@ -110,7 +116,7 @@ Ferramenta que **lista todo o hardware** e permite gerenciar drivers. Para abrir
 
 **Vários monitores:** o atalho **Win + P** abre as opções de projeção: **Somente a tela do PC**, **Duplicar**, **Estender** (a área de trabalho ocupa as duas telas) e **Somente a segunda tela**.
 
-### Impressoras
+## Impressoras
 
 - **Instalar:** conectar por USB (o PnP instala) ou, em **rede**, adicionar pelo **nome/endereço IP** em Impressoras e scanners > **Adicionar dispositivo**.
 - **Impressora padrão:** a que recebe os trabalhos quando o usuário **não escolhe** outra. O Windows 11 pode gerenciá-la automaticamente (usa a última impressora utilizada no local); essa opção pode ser desligada.
@@ -118,11 +124,11 @@ Ferramenta que **lista todo o hardware** e permite gerenciar drivers. Para abrir
 - **Compartilhamento:** a impressora pode ser compartilhada para outros computadores da rede.
 - **Imprimir em arquivo:** **Microsoft Print to PDF** é uma "impressora virtual" que gera um PDF.
 
-### Remover dispositivos com segurança
+## Remover dispositivos com segurança
 
 Antes de retirar uma unidade externa, use **Remover Hardware com Segurança e Ejetar Mídia** (ícone na área de notificação) ou **Ejetar** no Explorador de Arquivos. No Windows moderno as unidades removíveis costumam usar a política de **Remoção rápida**, que reduz o risco de perda de dados. **mesmo assim**, ejetar corretamente é a prática correta e o que a banca considera certo, sobretudo se houver cópia em andamento.
 
-### O dispositivo não funciona: roteiro de solução
+## O dispositivo não funciona: roteiro de solução
 
 1. Conferir **cabo e porta** (testar **outra porta USB** e outro cabo);
 2. Conferir **energia** (ligado, pilhas, bateria);
@@ -131,13 +137,24 @@ Antes de retirar uma unidade externa, use **Remover Hardware com Segurança e Ej
 5. Rodar a **Solução de problemas** do Windows;
 6. Verificar o **Windows Update** e o **site do fabricante**.
 
-### Resumo rápido: periféricos
+## Mapa da seção
 
-- **Entrada** (teclado, mouse, scanner) · **saída** (monitor, impressora) · **mistos** (touch, multifuncional, HD externo).
-- **Driver** = software que permite ao SO usar o hardware · **Plug and Play** = detecção e instalação automáticas.
-- **Gerenciador de Dispositivos** (`devmgmt.msc`): atualizar, **reverter**, desabilitar, desinstalar; "!" = problema.
-- **USB 2.0** = 480 Mbps · **USB 3.x** = 5/10/20 Gbps · **USB4** = até 40 Gbps · **Type-C** = formato do conector.
-- **HDMI/DisplayPort** = vídeo + áudio · **VGA** = analógico, sem áudio.
-- **Win + P** = modos de projeção · Impressoras: **Configurações > Bluetooth e dispositivos > Impressoras e scanners**.
+A tabela resume os pontos centrais.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+| Tema | Ponto principal |
+| --- | --- |
+| Classificação | Entrada, saída ou entrada e saída |
+| Driver | Programa que permite ao sistema usar o aparelho |
+| Plug and Play | Reconhecimento e instalação automáticos |
+| Gerenciador de Dispositivos | Atualizar, reverter, desabilitar ou desinstalar drivers |
+| USB | 2.0 a 480 Mbps; 3.x a 5, 10 ou 20 Gbps; USB4 até 40 Gbps |
+| Vídeo | HDMI e DisplayPort levam imagem e som; VGA é analógico |
+
+### Para fixar
+
+- Teclado e scanner são de entrada, monitor e impressora são de saída, e a tela sensível ao toque é de entrada e saída.
+- O driver é o software que permite ao sistema operacional usar o aparelho.
+- Plug and Play é a detecção e a instalação automáticas do aparelho.
+- O Gerenciador de Dispositivos (devmgmt.msc) permite reverter um driver que causou problema.
+- O Tipo C é um formato de conector, e não uma velocidade.
+- Impressoras ficam em Configurações > Bluetooth e dispositivos > Impressoras e scanners.

@@ -1,21 +1,25 @@
 ---
 id: "matematica/potencias-de-dez-notacao-cientifica"
 titulo: "Potências de dez e notação científica"
-objetivo: ""
+objetivo: "Operar com potências de dez e escrever números em notação científica."
 materias: ["matematica"]
 base: [{"aula": "matematica/a02", "paginas": "6-9"}]
 edital: ["geral:1.1", "geral:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a02"]
+fontes: ["Inmetro. Sistema Internacional de Unidades (SI). Tradução da 9ª edição do BIPM (gov.br/inmetro).", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a02/s01", "partes": ["Potências de dez e propriedades operatórias", "Notação científica e normalização"]}]
 blocos: [{"titulo": "Potências de dez e propriedades operatórias", "trecho": "matematica/a02/s01"}, {"titulo": "Notação científica e normalização", "trecho": "matematica/a02/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Números muito grandes ou muito pequenos, como a distância até o Sol ou o tamanho de uma bactéria, ficam mais fáceis de ler e de comparar com potências de dez. A notação científica escreve qualquer número como um valor entre 1 e 10 multiplicado por uma potência de dez. As provas pedem a conversão e as operações com esses números.
 
+> [!objetivos]
+> - Aplicar as propriedades das potências de dez em multiplicações e divisões.
+> - Escrever números na forma de notação científica normalizada.
+> - Comparar ordens de grandeza.
 ## Potências de dez e propriedades operatórias
 
 As potências de base dez fundamentam o sistema posicional decimal. Uma potência de dez com expoente inteiro positivo expressa a unidade seguida de zeros correspondentes ao número do expoente. Dessa forma, 10¹ vale 10, 10² resulta em 100, 10³ representa 1.000 e 10⁶ atinge 1.000.000. O expoente zero resulta na unidade (10⁰ = 1).
@@ -46,4 +50,36 @@ Para normalizar um valor, desloca-se a vírgula até restar um único algarismo 
 
 Em operações de produto e quociente, multiplicam-se ou dividem-se primeiramente as mantissas e depois ajusta-se a potência de dez para manter a mantissa no intervalo [1, 10). Por exemplo, (4 · 10⁵) · (5 · 10⁴) = 20 · 10⁹ = 2,0 · 10¹⁰. As regras principais da aritmética preservam a coerência básica do cálculo.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+> [!resolvido] Produto em notação científica
+> **Enunciado:** calcule (3 · 10⁵) · (4 · 10⁻²) e escreva o resultado em notação científica.
+>
+> 1. Coeficientes: 3 · 4 = 12.
+> 2. Potências: 10⁵ · 10⁻² = 10³.
+> 3. Resultado parcial: 12 · 10³.
+> 4. Normalização: 12 = 1,2 · 10¹, logo 1,2 · 10⁴.
+>
+> **Resposta:** 1,2 · 10⁴, ou seja, 12.000.
+
+> [!pegadinha] Coeficiente fora da faixa
+> 12 · 10³ está correto como valor, mas não está em notação científica, porque o coeficiente passou de 10. É preciso ajustar o expoente.
+
+## Mapa da seção
+
+A tabela resume as regras.
+
+| Situação | Regra | Exemplo |
+| --- | --- | --- |
+| Multiplicação | somam-se os expoentes | 10³ · 10⁴ = 10⁷ |
+| Divisão | subtraem-se os expoentes | 10⁵ ÷ 10² = 10³ |
+| Potência de potência | multiplicam-se os expoentes | (10²)³ = 10⁶ |
+| Expoente negativo | inverso da potência | 10⁻³ = 0,001 |
+| Notação científica | a · 10ⁿ com 1 ≤ a < 10 | 45.000 = 4,5 · 10⁴ |
+
+### Para fixar
+
+- Na notação científica, o coeficiente fica entre 1 e 10, podendo ser 1 e nunca 10.
+- Andar a vírgula uma casa para a esquerda aumenta o expoente em 1.
+- Andar a vírgula uma casa para a direita diminui o expoente em 1.
+- Números menores que 1 têm expoente negativo: 0,00072 = 7,2 · 10⁻⁴.
+- Na multiplicação, multiplicam-se os coeficientes e somam-se os expoentes.
+- 10⁰ vale 1.

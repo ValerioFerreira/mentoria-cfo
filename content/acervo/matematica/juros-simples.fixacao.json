@@ -1,0 +1,82 @@
+{
+  "secao": "matematica/juros-simples",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-14",
+  "notas": "Fixação criada em 26/11/2026 (AGENTE-ESCRITA-14). O banco não tem questão real classificada nos trechos desta seção: as 14 candidatas são inéditas MentorIA já gravadas, todas com gabarito conferido conta a conta. Escolhi 6 que cobrem montante, taxa, capital a partir do montante, duplicação de capital, taxa proporcional e juros comerciais × exatos. Ficaram de fora por excesso, sem dúvida de gabarito: _237 e _240 (cálculos parecidos com a _238 e a _239), _243 (proporcionalidade ao prazo), _245 e _246 (outras conversões de taxa proporcional), _247 e _248 (cada critério isolado, já reunidos na _249) e _250 (taxa proporcional aplicada). Nenhuma inédita nova.",
+  "questoes": [
+    {
+      "id": "mentoria_mcn_matematica_238_59c5f6",
+      "gabarito": "A",
+      "comentario": "No regime simples, os juros saem de J = C · i · t, com a taxa na forma unitária e o prazo na mesma unidade da taxa. Aqui, taxa e prazo estão em meses: J = 2.500 · 0,03 · 8 = 2.500 · 0,24 = R$ 600,00. O montante soma capital e juros: M = 2.500 + 600 = R$ 3.100,00. Dá para fazer direto pela fórmula do montante: M = C · (1 + i · t) = 2.500 · 1,24 = 3.100. A questão pede o montante, então a opção com 600 reais é armadilha: ela traz só os juros.",
+      "alternativas": {
+        "A": "Correta: J = 2.500 · 0,03 · 8 = 600 reais, e M = 2.500 + 600 = 3.100 reais.",
+        "B": "Errada: 2.575 reais correspondem a um único mês de juros (75 reais), sem multiplicar pelos 8 meses.",
+        "C": "Errada: 3.250 reais exigiriam 750 reais de juros, ou seja, 10 meses à mesma taxa.",
+        "D": "Errada: 2.800 reais exigiriam 300 reais de juros, metade do que rendem os 8 meses.",
+        "E": "Errada: 600 reais são os juros da aplicação; o montante pedido soma o capital a eles."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_239_1ac802",
+      "gabarito": "C",
+      "comentario": "Para achar a taxa, isole i na fórmula dos juros simples: i = J ÷ (C · t). O prazo está em meses, então a taxa sai mensal: i = 840 ÷ (3.500 · 6) = 840 ÷ 21.000 = 0,04, isto é, 4% ao mês. Confira: 4% de 3.500 são 140 reais por mês, e 140 · 6 = 840, os juros do enunciado. Um erro comum é esquecer de dividir pelo prazo: 840 ÷ 3.500 = 0,24 dá a taxa do período inteiro de 6 meses, e não a mensal.",
+      "alternativas": {
+        "A": "Errada: a 6% ao mês, os juros seriam 3.500 · 0,06 · 6 = 1.260 reais, e não 840.",
+        "B": "Errada: a 14% ao mês, os juros de 6 meses passariam de 2.900 reais.",
+        "C": "Correta: i = 840 ÷ (3.500 · 6) = 0,04, ou 4% ao mês.",
+        "D": "Errada: 2,4% ao mês dariam só 504 reais de juros em 6 meses.",
+        "E": "Errada: 24% é a taxa acumulada nos 6 meses (840 ÷ 3.500); falta dividir pelo prazo."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_241_77d850",
+      "gabarito": "C",
+      "comentario": "Quando o dado é o montante, use M = C · (1 + i · t) e isole o capital. Os juros de 5 meses a 3% ao mês somam 15% do capital: 1 + 0,03 · 5 = 1,15. Então C = M ÷ 1,15 = 2.300 ÷ 1,15 = R$ 2.000,00. Confira: 15% de 2.000 são 300 reais, e 2.000 + 300 = 2.300. O erro clássico é tirar 15% do montante (2.300 − 345 = 1.955), mas os juros incidem sobre o capital, que ainda é desconhecido, e não sobre o valor final.",
+      "alternativas": {
+        "A": "Errada: com capital de 2.100 reais, o montante seria 2.100 · 1,15 = 2.415 reais.",
+        "B": "Errada: 2.145 reais dariam montante de cerca de 2.467 reais, acima do valor dado.",
+        "C": "Correta: C = 2.300 ÷ (1 + 0,03 · 5) = 2.300 ÷ 1,15 = 2.000 reais.",
+        "D": "Errada: com 1.800 reais aplicados, o montante seria 1.800 · 1,15 = 2.070 reais.",
+        "E": "Errada: 1.955 reais saem de tirar 15% do montante; os juros incidem sobre o capital."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_242_fcec9c",
+      "gabarito": "D",
+      "comentario": "Dobrar o capital significa que os juros ficam iguais ao próprio capital: M = 2C, logo J = C. Na fórmula J = C · i · t, isso dá C = C · i · t, e o capital se cancela: i · t = 1. Com i = 5% ao ano = 0,05, o prazo é t = 1 ÷ 0,05 = 20 anos. O atalho vale para qualquer capital: no regime simples, o capital dobra quando a taxa acumulada chega a 100% (5% · 20 = 100%). Para triplicar, a taxa acumulada teria de chegar a 200%.",
+      "alternativas": {
+        "A": "Errada: em 5 anos, a 5% ao ano, a taxa acumulada é só 25% do capital.",
+        "B": "Errada: em 25 anos a taxa acumulada seria 125%, e o capital já teria mais que dobrado.",
+        "C": "Errada: em 15 anos a taxa acumulada é 75%; ainda faltam 25 pontos percentuais.",
+        "D": "Correta: i · t = 1, então t = 1 ÷ 0,05 = 20 anos, quando os juros igualam o capital.",
+        "E": "Errada: em 10 anos a taxa acumulada é 50%, o que só aumenta o capital pela metade."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_244_20af53",
+      "gabarito": "E",
+      "comentario": "Taxas proporcionais são as que mantêm a mesma razão que os prazos a que se referem; no regime simples, são também equivalentes. Para converter uma taxa anual em mensal, basta dividir pelo número de meses do ano: 18% ÷ 12 = 1,5% ao mês. Confira na volta: 1,5% · 12 = 18% ao ano. Repare que essa divisão simples só vale para a proporcionalidade; no regime composto, a taxa equivalente se calcula de outro modo, com potências, e dá um número diferente.",
+      "alternativas": {
+        "A": "Errada: 3% ao mês corresponderia a 36% ao ano, o dobro da taxa dada.",
+        "B": "Errada: 1,8% ao mês sai de dividir por 10, e o ano tem 12 meses.",
+        "C": "Errada: 15% ao mês seria uma taxa anual de 180%, dez vezes maior que a dada.",
+        "D": "Errada: 2% ao mês equivaleria a 24% ao ano, e não a 18%.",
+        "E": "Correta: 18% ÷ 12 = 1,5% ao mês, taxa proporcional à anual dada."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_249_1f89e1",
+      "gabarito": "C",
+      "comentario": "Os dois critérios usam a mesma fórmula, J = C · i · d ÷ (dias do ano), e mudam só o denominador: 360 nos juros comerciais e 365 nos exatos. Comerciais: 7.300 · 0,10 · 90 ÷ 360 = 730 · 0,25 = R$ 182,50. Exatos: 7.300 · 0,10 · 90 ÷ 365 = 730 · 90 ÷ 365 = 2 · 90 = R$ 180,00. A diferença é 182,50 − 180,00 = R$ 2,50, a favor dos comerciais. A regra geral confirma a conta: dividir por 360, número menor, sempre produz juros maiores, na razão de 73 para 72.",
+      "alternativas": {
+        "A": "Errada: os comerciais são maiores, mas a diferença é 2,50 reais, e não 25 reais.",
+        "B": "Errada: os juros exatos são os menores, porque dividem por 365, número maior que 360.",
+        "C": "Correta: 182,50 reais nos comerciais contra 180,00 nos exatos, diferença de 2,50 reais.",
+        "D": "Errada: os denominadores diferentes (360 e 365) produzem juros diferentes para o mesmo prazo em dias.",
+        "E": "Errada: os exatos ficam abaixo dos comerciais, e a diferença real é de 2,50 reais."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

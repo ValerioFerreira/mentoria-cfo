@@ -30,7 +30,7 @@ def page_map(info: dict, pages: dict) -> dict:
     for i, c in enumerate(chapters):
         start = ids.get(c["anchor"])
         nxt = ids.get(chapters[i + 1]["anchor"]) if i + 1 < len(chapters) else after
-        mapa = next((ids.get(a) for _, t, a in reversed(c["sections"]) if t.lower().startswith("mapa do cap")), None)
+        mapa = next((ids.get(a) for _, t, a in reversed(c["sections"]) if t.lower().startswith(("mapa do cap", "mapa da se"))), None)
         q = None
         for j, (t, p) in enumerate(qstarts):
             if t == c["trecho"]:
@@ -58,20 +58,22 @@ def finish(pdf_path: Path, v: Volume, info: dict, pages: dict, sample_stamp: boo
         errors.append(f"o PDF tem {doc.page_count} páginas e o Paged.js informou {pm['total']}")
 
     # outline
+    w = v.words
     toc = [[1, "Capa", 1]]
     if pm.get("apresentacao"):
-        toc.append([1, "Apresentação do volume", pm["apresentacao"]])
+        toc.append([1, f"Apresentação {w['do_vol']}", pm["apresentacao"]])
     for c in info["chapters"]:
         p = pm["capitulos"][c["trecho"]]["pagina"] or 1
-        toc.append([1, f"Capítulo {c['number']} · {c['title']}", p])
+        toc.append([1, f"{w['Cap']} {c['number']} · {c['title']}", p])
         for num, title, a in c["sections"]:
             toc.append([2, f"{num} {title}", pm["secoes"].get(a) or p])
-    for k, label in (("questoes", "Questões comentadas"), ("mapa", "Mapa de revisão do volume")):
+    for k, label in (("questoes", "Questões comentadas"), ("mapa", f"Mapa de revisão {w['do_vol']}")):
         if pm.get(k):
             toc.append([1, label, pm[k]])
     doc.set_toc(toc)
     doc.set_metadata({
-        "title": f"{v.subject_name} · {v.label} · {v.title}", "author": "MentorIA", "subject": v.id,
+        "title": f"{v.subject_name} · {v.title}" if v.kind == "acervo" else f"{v.subject_name} · {v.label} · {v.title}",
+        "author": "MentorIA", "subject": v.id,
         "keywords": f"MentorIA; material próprio; {v.subject_name}", "creator": "MentorIA build_material.py",
         "producer": "MentorIA", "creationDate": pymupdf.get_pdf_now(), "modDate": pymupdf.get_pdf_now(),
     })

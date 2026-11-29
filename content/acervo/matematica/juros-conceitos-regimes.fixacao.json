@@ -1,0 +1,82 @@
+{
+  "secao": "matematica/juros-conceitos-regimes",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-14",
+  "notas": "Fixação criada em 26/11/2026 (AGENTE-ESCRITA-14). O banco não tem questão real classificada nos trechos desta seção: as 14 candidatas são inéditas MentorIA já gravadas, todas com gabarito conferido conta a conta. Escolhi 6 que cobrem elementos da operação, cálculo de juros e taxa, regimes, progressões e as três comparações entre montante simples e composto (t < 1, t = 1 implícito na 232 e t > 1). Ficaram de fora por excesso, sem dúvida de gabarito: _225 (taxa unitária), _226, _227, _228, _229 (cálculos parecidos com a _223), _231 e _233 (repetem a comparação de montantes) e _235 (juros do segundo período, próxima da _234). Nenhuma inédita nova.",
+  "questoes": [
+    {
+      "id": "mentoria_mcn_matematica_224_cdf48b",
+      "gabarito": "B",
+      "comentario": "Toda operação de juros tem quatro elementos. O capital (C) é o valor aplicado ou emprestado no início. Os juros (J) são a remuneração desse capital, em reais. A taxa (i) é a razão entre os juros e o capital num período, escrita em porcentagem ou na forma unitária. O montante (M) é o valor final, que soma capital e juros: M = C + J. Por exemplo, um capital de R$ 2.000,00 que rende R$ 300,00 termina com montante de R$ 2.300,00. Basta ter essa soma em mente para descartar as definições trocadas.",
+      "alternativas": {
+        "A": "Errada: o valor aplicado ou emprestado no início é o capital; os juros são a remuneração dele.",
+        "B": "Correta: o montante é o capital somado aos juros produzidos no prazo, M = C + J.",
+        "C": "Errada: a taxa é uma razão, expressa em porcentagem ou forma unitária; em reais estão os juros.",
+        "D": "Errada: o montante é a soma, e não a diferença, entre o capital e os juros.",
+        "E": "Errada: o valor recebido no final, já com a remuneração, é o montante, e não o capital."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_223_e706b3",
+      "gabarito": "A",
+      "comentario": "Os juros são a diferença entre o montante e o capital: J = M − C = 4.600 − 4.000 = R$ 600,00. A taxa do período compara esses juros com o capital, e não com o montante: i = J ÷ C = 600 ÷ 4.000 = 0,15, ou seja, 15%. Para conferir, 15% de 4.000 são 600, e 4.000 + 600 = 4.600, o montante dado. O erro mais comum é dividir os juros pelo montante (600 ÷ 4.600 ≈ 13%), número que aparece numa das opções.",
+      "alternativas": {
+        "A": "Correta: J = 4.600 − 4.000 = 600 reais, e i = 600 ÷ 4.000 = 0,15, isto é, 15%.",
+        "B": "Errada: os juros são a diferença entre montante e capital, 600 reais, e não 400.",
+        "C": "Errada: 460 reais seriam 10% do montante, e não a diferença entre montante e capital.",
+        "D": "Errada: R$ 4.600,00 é o montante, a soma do capital com os juros, e não os juros.",
+        "E": "Errada: 13% vem de dividir 600 pelo montante; a taxa se calcula sobre o capital, 600 ÷ 4.000."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_230_689c77",
+      "gabarito": "A",
+      "comentario": "O que separa os regimes é a base sobre a qual a taxa incide em cada período. No regime simples, a base é sempre o capital inicial: os juros de todos os períodos são iguais e não rendem novos juros. No regime composto, os juros de cada período se somam ao saldo, e a taxa do período seguinte incide sobre esse montante, o que gera juros sobre juros. Com R$ 1.000,00 a 10% ao mês, o simples rende 100 reais por mês; o composto rende 100 no primeiro mês, 110 no segundo e 121 no terceiro.",
+      "alternativas": {
+        "A": "Correta: no regime simples, a taxa de cada período incide só sobre o capital aplicado no início.",
+        "B": "Errada: no regime composto o montante cresce de forma exponencial; o crescimento linear é o do simples.",
+        "C": "Errada: incorporar os juros ao capital a cada período é a marca do regime composto.",
+        "D": "Errada: juros calculados sobre o montante do período anterior caracterizam o regime composto.",
+        "E": "Errada: no regime composto a base muda a cada período; só no simples ela fica no capital inicial."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_236_65a990",
+      "gabarito": "B",
+      "comentario": "No regime simples, o montante recebe a mesma parcela de juros a cada período, C · i. Somar sempre a mesma quantidade é a definição de progressão aritmética, cuja razão é C · i. No regime composto, o montante de cada período é o anterior multiplicado por (1 + i). Multiplicar sempre pelo mesmo fator é a definição de progressão geométrica, cuja razão é 1 + i. Exemplo: R$ 500,00 a 20% por período dá 500, 600, 700, 800 no simples (soma de 100) e 500, 600, 720, 864 no composto (multiplicação por 1,2).",
+      "alternativas": {
+        "A": "Errada: só o regime simples cresce em progressão aritmética; o composto cresce em progressão geométrica.",
+        "B": "Correta: o simples soma C · i a cada período (PA), e o composto multiplica por 1 + i (PG).",
+        "C": "Errada: a alternativa troca os regimes; a soma constante é do simples, e o fator constante, do composto.",
+        "D": "Errada: com taxa positiva, o montante composto cresce a cada período e nunca fica parado.",
+        "E": "Errada: o regime simples soma parcelas iguais; ele não multiplica o saldo por um fator constante."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_232_919311",
+      "gabarito": "B",
+      "comentario": "A comparação entre os regimes depende do prazo. Para t = 1, os montantes são iguais. Para t > 1, o composto supera o simples. Para 0 < t < 1, a relação se inverte e o simples fica maior. Exemplo com C = 100 e i = 21% ao período, por meio período: no simples, M = 100 · (1 + 0,21 · 0,5) = 110,50; no composto pela convenção exponencial, M = 100 · √1,21 = 100 · 1,10 = 110,00. O fator exponencial de expoente fracionário fica abaixo do fator linear.",
+      "alternativas": {
+        "A": "Errada: no prazo fracionário os montantes ficam próximos; o composto não chega ao dobro do simples.",
+        "B": "Correta: com 0 < t < 1, o fator linear 1 + i · t supera o fator (1 + i)ᵗ, e o simples rende mais.",
+        "C": "Errada: os juros compostos só superam os simples quando o prazo passa de um período.",
+        "D": "Errada: os montantes só coincidem em t = 0 e em t = 1, e não em meio período.",
+        "E": "Errada: o composto fica maior apenas para t > 1; abaixo de um período ocorre o contrário."
+      }
+    },
+    {
+      "id": "mentoria_mcn_matematica_234_811b50",
+      "gabarito": "A",
+      "comentario": "Calcule cada regime e subtraia. No simples, M = C · (1 + i · t) = 1.000 · (1 + 0,10 · 2) = 1.000 · 1,20 = R$ 1.200,00. No composto, M = C · (1 + i)ᵗ = 1.000 · 1,10² = 1.000 · 1,21 = R$ 1.210,00. A diferença é 1.210 − 1.200 = R$ 10,00. Esses 10 reais são exatamente os juros sobre juros: no segundo período, o composto cobra 10% também sobre os 100 reais de juros do primeiro período.",
+      "alternativas": {
+        "A": "Correta: 1.000 · 1,21 = 1.210 no composto e 1.000 · 1,20 = 1.200 no simples; a diferença é 10 reais.",
+        "B": "Errada: os montantes só seriam iguais com um único período; em dois períodos o composto já rende mais.",
+        "C": "Errada: 100 reais são os juros de um período no simples, e não a diferença entre os montantes.",
+        "D": "Errada: 20 reais seria o dobro da diferença; os juros sobre juros do segundo período são só 10 reais.",
+        "E": "Errada: 210 reais são os juros totais do composto, e não a diferença entre os dois montantes."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

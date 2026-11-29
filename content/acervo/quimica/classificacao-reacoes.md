@@ -1,142 +1,141 @@
 ---
 id: "quimica/classificacao-reacoes"
 titulo: "Classificação das reações inorgânicas"
-objetivo: "Identificar as forças motrizes da dupla troca: precipitado, gás ou eletrólito fraco."
+objetivo: "Classificar reações inorgânicas e prever se uma simples troca ou uma dupla troca acontece."
 materias: ["quimica"]
 base: [{"aula": "quimica/a00", "paginas": "112-115"}]
 edital: ["geral:2.1a"]
-prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-77"
-fontes: ["ATKINS, P.; JONES, L. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. — Porto Alegre: Bookman, 2012 — referência conferida em 2026-11-02"]
-notas: ""
+prerequisitos: ["quimica/numero-de-oxidacao"]
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-16"
+fontes: ["OpenStax, Chemistry 2e, 4.2 Classifying Chemical Reactions — https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions — consultado em 2026-11-25", "OpenStax, Chemistry 2e, 4.1 Writing and Balancing Chemical Equations — https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations — consultado em 2026-11-25"]
+notas: "Tamanho um pouco acima da faixa (1171 de 960): foram incluídas as regras de solubilidade e a classificação por oxirredução, pedida no edital. Correção reescreveu os blocos mantendo os títulos."
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a00/s05", "partes": "todas"}]
 blocos: [{"titulo": "Reações de Síntese (Adição) e Reações de Análise (Decomposição)", "trecho": "quimica/a00/s05"}, {"titulo": "Reações de Deslocamento (Simples Troca) e Reatividade", "trecho": "quimica/a00/s05"}, {"titulo": "Reações de Dupla Troca (Metátese) e Forças Motrizes", "trecho": "quimica/a00/s05"}, {"titulo": "Exercício Resolvido: Identificação e Ocorrência", "trecho": "quimica/a00/s05"}]
 ---
-A classificação das reações inorgânicas organiza as transformações pelo número e tipo de reagentes e produtos. No Corpo de Bombeiros, reconhecer o tipo de reação permite prever desprendimento de gases inflamáveis e neutralizar produtos químicos derramados em sinistros.
-
-Nesta seção, estudaremos os quatro padrões clássicos de reações: síntese, decomposição, simples troca e dupla troca. Analisaremos também a série de reatividade dos metais e as forças motrizes da dupla troca em solução aquosa.
+Uma reação química transforma substâncias, chamadas reagentes, em outras, os produtos. Classificar a reação é reconhecer o desenho dessa transformação: quantas substâncias entram, quantas saem e quais delas são simples ou compostas. As provas pedem o nome do tipo de reação e a previsão de que ela realmente acontece.
 
 > [!objetivos]
-> - Classificar reações inorgânicas em síntese, decomposição, simples troca e dupla troca.
-> - Diferenciar pirólise, fotólise e eletrólise nas reações de análise.
-> - Prever a ocorrência de simples troca pela série de reatividade dos metais.
-> - Identificar as forças motrizes da dupla troca: precipitado, gás ou eletrólito fraco.
+> - Distinguir síntese, decomposição, simples troca e dupla troca.
+> - Prever uma simples troca pela ordem de reatividade.
+> - Reconhecer o que faz uma dupla troca acontecer.
+> - Separar as reações com oxirredução das demais.
 
 ## Reações de Síntese (Adição) e Reações de Análise (Decomposição)
 
-As transformações inorgânicas fundamentais dividem-se em processos de união e de fragmentação molecular:
+Substância **simples** é formada por um só elemento (O₂, Fe, H₂). Substância **composta** reúne dois ou mais elementos (H₂O, CaCO₃). Essa diferença aparece em quase toda a classificação.
 
-### Reação de Síntese ou Adição
-Ocorre quando dois ou mais reagentes combinam-se para formar um **produto único**:
-**`A + B → AB`**
-- **Síntese Total**: reagentes são substâncias simples. Exemplo: queima do hidrogênio: `2 H₂ + O₂ → 2 H₂O`.
-- **Síntese Parcial**: ao menos um reagente é substância composta. Exemplo: hidratação da cal viva: `CaO + H₂O → Ca(OH)₂`.
+### Síntese ou adição
 
-### Reação de Análise ou Decomposição
-Ocorre quando um **único reagente composto** é desmembrado em dois ou mais produtos:
-**`AB → A + B`**
-Conforme a fonte de energia empregada, a decomposição recebe nomes específicos:
-- **Pirólise**: decomposição pelo calor. Exemplo da calcinação do carbonato de cálcio: `CaCO₃ (s) + calor → CaO (s) + CO₂ (g)`.
-- **Fotólise**: decomposição pela luz. Exemplo da degradação da água oxigenada: `2 H₂O₂ + luz → 2 H₂O + O₂`.
-- **Eletrólise**: decomposição por corrente elétrica contínua: `2 H₂O + eletricidade → 2 H₂ + O₂`.
+Dois ou mais reagentes formam **um único produto**:
 
-```mermaid Sintese versus Decomposicao
-flowchart LR
-    SINT["Sintese (Adicao):<br>Varios Reagentes -> 1 Produto Unico"]
-    DECOMP["Decomposicao (Analise):<br>1 Reagente Unico -> Varios Produtos"]
-    DECOMP --> PIRO["Pirolise (Calor)"]
-    DECOMP --> FOTO["Fotolise (Luz)"]
-    DECOMP --> ELET["Eletrolise (Corrente Eletrica)"]
-```
+    A + B → AB
 
----
+A síntese é **total** quando só há substâncias simples entre os reagentes, como em 2 H₂ + O₂ → 2 H₂O. É **parcial** quando pelo menos um reagente já é composto: a cal viva se hidrata em CaO + H₂O → Ca(OH)₂.
+
+### Decomposição ou análise
+
+É o caminho inverso: **um único reagente** se divide em dois ou mais produtos (AB → A + B). Ela é **total** quando todos os produtos são simples e **parcial** quando ao menos um continua composto. O nome muda conforme o agente que provoca a quebra.
+
+A tabela a seguir compara os três casos mais cobrados.
+
+| Nome | Agente | Exemplo |
+| --- | --- | --- |
+| Pirólise | calor (Δ) | CaCO₃ → CaO + CO₂ |
+| Fotólise | luz | 2 H₂O₂ → 2 H₂O + O₂ |
+| Eletrólise | corrente elétrica | 2 H₂O → 2 H₂ + O₂ |
+
+A pirólise do calcário também se chama **calcinação**, nome usado para a decomposição pelo calor de carbonatos e de sais hidratados. Já a água oxigenada vem em frasco escuro porque a luz acelera a sua decomposição.
 
 ## Reações de Deslocamento (Simples Troca) e Reatividade
 
-A reação de **simples troca** ou **deslocamento** ocorre quando uma substância simples reage com uma composta, desalojando um de seus elementos e assumindo seu lugar:
-**`A + BC → AC + B`**
+Na **simples troca**, uma substância simples reage com uma composta, toma o lugar de um dos elementos e libera outra substância simples:
 
-### Critério de Espontaneidade: Série de Reatividade
-A simples troca só ocorre se o elemento livre (`A`) for **mais reativo** do que o elemento ligado (`B`):
-- **Fila de Reatividade dos Metais**:
-  `Metais Alcalinos > Alcalino-Terrosos > Al > Zn > Fe > Ni > Pb > [H] > Cu > Hg > Ag > Pt > Au`.
-- **Exemplo com Zinco e Cobre**: lâmina de zinco em solução de sulfato de cobre:
-  `Zn (s) + CuSO₄ (aq) → ZnSO₄ (aq) + Cu (s)`.
-  Como o zinco é mais reativo que o cobre (`Zn > Cu`), o zinco desloca o cobre. A cor azul diminui e forma-se cobre metálico.
-- **Caso sem Reação**: lâmina de chumbo em sulfato de zinco:
-  `Pb (s) + ZnSO₄ (aq) → Não Ocorre Reação`. O chumbo é menos reativo que o zinco (`Pb < Zn`).
+    A + BC → AC + B
 
-```mermaid Regra de Ocorrencia da Simples Troca
-flowchart TD
-    SIMP["Simples Troca: A + BC -> AC + B"]
-    SIMP --> TESTE{"O elemento A e mais reativo que B?"}
-    TESTE -- "Sim" --> OCORRE["A reacao ocorre: A desloca B"]
-    TESTE -- "Nao" --> NADA["Nao Ocorre Reacao"]
-```
+A reação só ocorre se A for **mais reativo** que B. Para os metais, vale a fila abaixo, do mais reativo para o menos reativo. O hidrogênio entra como referência.
 
-> [!bizu]
-> **Ataque a Ácidos**: todo metal posicionado à esquerda do hidrogênio `[H]` na fila (como zinco e ferro) reage com ácidos minerais (`HCl`), liberando gás hidrogênio (`H₂`): `Fe + 2 HCl → FeCl₂ + H₂ ↑`. Metais nobres à direita de `[H]` (como cobre, prata e ouro) não atacam ácidos por deslocamento.
+    K > Ba > Ca > Na > Mg > Al > Zn > Fe > Ni > Sn > Pb > H > Cu > Hg > Ag > Pt > Au
 
----
+Um prego de ferro mergulhado em solução azul de sulfato de cobre fica coberto de cobre avermelhado: Fe + CuSO₄ → FeSO₄ + Cu. O ferro está antes do cobre na fila. O contrário não acontece: um fio de cobre em solução de sulfato de zinco permanece como estava.
+
+Três consequências caem muito:
+
+- Metais antes do H deslocam o hidrogênio dos ácidos comuns: Mg + 2 HCl → MgCl₂ + H₂.
+- Cobre, prata, platina e ouro não liberam H₂ dessa forma.
+- Metais muito reativos, como o sódio, deslocam o hidrogênio até da água: 2 Na + 2 H₂O → 2 NaOH + H₂. A reação libera calor e deixa o meio básico. Por isso o sódio é guardado longe da água e do ar úmido.
+
+Os ametais seguem fila própria: F > O > Cl > Br > I > S. Assim, o gás cloro desloca o brometo (Cl₂ + 2 NaBr → 2 NaCl + Br₂), mas o iodo não desloca o cloreto.
 
 ## Reações de Dupla Troca (Metátese) e Forças Motrizes
 
-A reação de **dupla troca** ou **metátese** ocorre quando duas substâncias compostas reagem entre si em solução aquosa. Os reagentes permutam seus cátions e ânions, formando dois novos compostos químicos:
-**`AB + CD → AD + CB`**
+Duas substâncias compostas trocam entre si os seus íons e formam duas novas:
 
-Contudo, a troca de pares iônicos só se concretiza se houver uma **força motriz** que retire íons do meio aquoso. Em solução, se todos os íons permanecerem solúveis, temos apenas uma mistura homogênea sem reação real. A transformação ocorre de forma irreversível quando pelo menos um dos produtos atender a uma das três condições fundamentais:
-- **Formação de Precipitado (Sólido Insolúvel)**: quando um dos sais formados é insolúvel em água e se deposita no fundo. Exemplo: mistura aquosa de nitrato de prata com cloreto de sódio: `AgNO₃ (aq) + NaCl (aq) → AgCl (s) ↓ + NaNO₃ (aq)`. O cloreto de prata (`AgCl`) precipita como sólido branco leitoso.
-- **Formação de Gás ou Composto Volátil**: liberação imediata de bolhas de gás que escapam da solução. Exemplo: reação do ácido clorídrico com bicarbonato de sódio: `HCl (aq) + NaHCO₃ (aq) → NaCl (aq) + H₂O (l) + CO₂ (g) ↑`.
-- **Formação de Água ou Eletrólito Fraco (Neutralização)**: síntese de moléculas pouco ionizadas. A neutralização clássica entre um ácido e uma base forma sal e água: `HCl (aq) + NaOH (aq) → NaCl (aq) + H₂O (l)`.
+    AB + CD → AD + CB
 
-```mermaid Forcas Motrizes da Dupla Troca
-flowchart TD
-    MET["Dupla Troca: AB + CD -> AD + CB"]
-    MET --> FORCA["Forcas Motrizes Obrigatorias"]
-    FORCA --> PREC["1. Solido Insoluvel (Precipitado AgCl)"]
-    FORCA --> GAS["2. Gas Volatil (Desprendimento CO2)"]
-    FORCA --> ELETR["3. Agua ou Eletrolito Fraco (Neutralizacao H2O)"]
-```
+Em água, a simples mistura de íons que continuam dissolvidos não muda nada. A reação se completa quando algum produto **sai da solução** ou quase não libera íons:
 
----
+- **Precipitado**, sólido pouco solúvel: AgNO₃ + NaCl → AgCl↓ + NaNO₃.
+- **Gás ou produto volátil**: NaHCO₃ + HCl → NaCl + H₂O + CO₂↑. O ácido carbônico (H₂CO₃) que se formaria é instável e se desfaz em água e gás carbônico. O mesmo vale para o hidróxido de amônio, que libera NH₃.
+- **Água ou outro eletrólito fraco**, que quase não se ioniza: HCl + NaOH → NaCl + H₂O. Essa é a **neutralização** entre ácido e base.
+
+As regras de solubilidade abaixo permitem prever o precipitado.
+
+| Íons | Regra em água | Principais exceções |
+| --- | --- | --- |
+| Na⁺, K⁺, NH₄⁺, NO₃⁻ | solúveis | praticamente nenhuma |
+| Cl⁻, Br⁻, I⁻ | solúveis | com Ag⁺, Pb²⁺ e Hg₂²⁺ |
+| SO₄²⁻ | solúveis | com Ba²⁺, Sr²⁺, Pb²⁺; Ca²⁺ e Ag⁺, pouco |
+| CO₃²⁻, PO₄³⁻, S²⁻ | insolúveis | com metais alcalinos e NH₄⁺ |
+| OH⁻ | insolúveis | alcalinos, NH₄⁺, Ba²⁺; Ca²⁺ e Sr²⁺, pouco |
+
+Os sulfetos de metais alcalinoterrosos também costumam aparecer como solúveis nas tabelas escolares.
+
+> [!bizu] Sinais de que houve reação
+> Turvação ou depósito, bolhas, mudança de cor e variação de temperatura indicam transformação química. Numa dupla troca, o precipitado amarelo de PbI₂ mostra ao mesmo tempo sólido e cor nova.
+
+## Oxirredução: uma segunda classificação
+
+A classificação por tipo convive com outra: há ou não **transferência de elétrons**? Se o número de oxidação (Nox, a carga real ou atribuída a um átomo) de algum elemento muda, a reação é de **oxirredução**.
+
+- **Simples troca** é sempre oxirredução, porque um elemento sai da forma livre e outro entra nela.
+- **Dupla troca** não é oxirredução: os íons só mudam de par.
+- **Síntese e decomposição** podem ser ou não. Em CaO + H₂O → Ca(OH)₂ nenhum Nox muda; em 2 Mg + O₂ → 2 MgO, muda.
+
+A **combustão** é uma oxirredução com liberação de calor, em geral com O₂. A queima completa do metano é CH₄ + 2 O₂ → CO₂ + 2 H₂O. Ela não se encaixa nos quatro desenhos anteriores.
+
+> [!pegadinha] Armadilhas comuns
+> Número de átomos e massa se conservam em toda reação balanceada. Número de moléculas, não: em 2 H₂ + O₂ → 2 H₂O, três moléculas viram duas. Outra troca frequente é chamar de síntese qualquer reação que use O₂, mesmo quando saem dois produtos.
 
 ## Exercício Resolvido: Identificação e Ocorrência
 
-> [!resolvido]
-> **Exercício Resolvido: Classificação de Reações e Previsão de Ocorrência Passo a Passo**:
-> Analise as quatro transformações químicas representadas abaixo e determine a classificação e a viabilidade de cada uma:
-> I. `2 Mg (s) + O₂ (g) → 2 MgO (s)`
-> II. `Cu (s) + 2 AgNO₃ (aq) → Cu(NO₃)₂ (aq) + 2 Ag (s)`
-> III. `2 KClO₃ (s) + calor → 2 KCl (s) + 3 O₂ (g)`
-> IV. `H₂SO₄ (aq) + 2 KOH (aq) → K₂SO₄ (aq) + 2 H₂O (l)`
-> 
-> **Resolução passo a passo:**
-> 1. Equação I: dois reagentes geram produto único. Trata-se de **síntese ou adição**.
-> 2. Equação II: cobre simples reage com sal de prata. Como `Cu > Ag` na série de reatividade, a reação é espontânea. Classifica-se como **simples troca ou deslocamento**.
-> 3. Equação III: reagente único é decomposto por calor em dois produtos. Trata-se de **análise ou decomposição (pirólise)**.
-> 4. Equação IV: ácido reage com base formando sal e água líquida. Trata-se de **dupla troca (neutralização ácido-base)**.
+O método é contar reagentes e produtos, procurar substâncias simples e, nas trocas, testar a condição de ocorrência.
 
----
+> [!resolvido] Classificar e prever
+> **Enunciado.** Numa aula de instrução, foram propostas: (I) 2 KClO₃ → 2 KCl + 3 O₂, com aquecimento; (II) Zn + 2 AgNO₃ → Zn(NO₃)₂ + 2 Ag; (III) Cu + MgCl₂; (IV) BaCl₂ + Na₂SO₄.
+> 1. Em I, um reagente gera dois produtos: **decomposição** por calor (pirólise), parcial, pois o KCl é composto.
+> 2. Em II, o zinco vem antes da prata na fila: **simples troca**, e ocorre.
+> 3. Em III, o cobre é menos reativo que o magnésio: **não há reação**.
+> 4. Em IV, as duas substâncias são compostas. A troca gera BaSO₄, insolúvel: **dupla troca** com precipitado, BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2 NaCl.
 
 ## Mapa da seção
 
-```mermaid Síntese da Classificação de Reações
-flowchart TD
-    MAPA["Classificação das Reações Inorgânicas"]
-    MAPA --> SINT["Síntese: A + B -> AB (Adição de reagentes)"]
-    MAPA --> DECOMP["Decomposição: AB -> A + B (Pirólise, Fotólise, Eletrólise)"]
-    MAPA --> SIMP["Simples Troca: A + BC -> AC + B (Exige A mais reativo que B)"]
-    MAPA --> DUP["Dupla Troca: AB + CD -> AD + CB (Exige precipitado, gás ou água)"]
-```
+A tabela reúne os tipos e a condição de cada um.
+
+| Tipo | Desenho | Ponto de decisão |
+| --- | --- | --- |
+| Síntese | A + B → AB | um só produto |
+| Decomposição | AB → A + B | um só reagente |
+| Simples troca | A + BC → AC + B | A mais reativo que B |
+| Dupla troca | AB + CD → AD + CB | precipitado, gás ou eletrólito fraco |
 
 ### Para fixar
-- Na reação de síntese, vários reagentes reúnem-se para originar um produto composto único.
-- A decomposição decompõe um único reagente em dois ou mais produtos mais simples.
-- A pirólise utiliza calor, a fotólise emprega luz e a eletrólise utiliza corrente elétrica.
-- Em reações de simples troca, o elemento livre só desloca o elemento combinado se for mais reativo.
-- O zinco desloca o cobre do sulfato de cobre; o chumbo não desloca o zinco por ser menos reativo.
-- Reações de dupla troca exigem força motriz: formação de precipitado sólido, gás volátil ou água líquida.
-- A neutralização ácido-base entre ácido clorídrico e hidróxido de sódio exemplifica a dupla troca.
-- Metais posicionados antes do hidrogênio atacam ácidos liberando gás hidrogênio combustível.
+
+- Síntese tem um único produto; decomposição tem um único reagente.
+- Pirólise usa calor, fotólise usa luz e eletrólise usa corrente elétrica.
+- Simples troca exige elemento livre mais reativo que o deslocado.
+- Cobre, prata e ouro não deslocam o hidrogênio dos ácidos comuns.
+- Dupla troca avança com precipitado, gás ou formação de eletrólito fraco, como a água.
+- Cloretos são solúveis, exceto os de Ag⁺, Pb²⁺ e Hg₂²⁺.
+- Simples troca é sempre oxirredução; dupla troca não é.

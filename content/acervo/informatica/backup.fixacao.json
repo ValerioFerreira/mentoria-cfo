@@ -1,7 +1,7 @@
 {
   "secao": "informatica/backup",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-02",
   "notas": "",
   "origemFixacao": [
     "content/material/informatica/m04/fixacao.json"
@@ -12,14 +12,14 @@
       "classificacao": "AOCP - 2018 - SUSIPE-PA - Assistente de Informática",
       "enunciado": "Uma forma de evitar falhas em arquivos é utilizar um sistema, no qual haja dois HDs, e o segundo armazene uma cópia atualizada do conteúdo do primeiro.\n\nAssinale a alternativa que apresenta essa tecnologia.",
       "alternativas": {
-        "A": "Incorreta. Partições ocultas apenas omitem volumes do sistema operacional, sem prover replicação contínua de segurança.",
-        "B": "Incorreta. O backup em nuvem realiza cópias remotas através da internet e não pelo pareamento físico de dois discos rígidos.",
-        "C": "Correta. O arranjo RAID 1 (espelhamento) utiliza dois discos rígidos idênticos, gravando dados simultaneamente em ambos.",
-        "D": "Incorreta. Um HD externo simples é um periférico de conexão avulsa e não um arranjo automático de tolerância a falhas.",
-        "E": "Incorreta. A recuperação do sistema restaura arquivos essenciais de sistema, sem atuar no espelhamento físico em tempo real."
+        "A": "Errada: partições ocultas apenas omitem volumes do sistema operacional, sem prover replicação contínua de segurança.",
+        "B": "Errada: o backup em nuvem realiza cópias remotas através da internet e não pelo pareamento físico de dois discos rígidos.",
+        "C": "Correta: o arranjo RAID 1 (espelhamento) utiliza dois discos rígidos idênticos, gravando dados simultaneamente em ambos.",
+        "D": "Errada: um HD externo simples é um periférico de conexão avulsa e não um arranjo automático de tolerância a falhas.",
+        "E": "Errada: a recuperação do sistema restaura arquivos essenciais de sistema, sem atuar no espelhamento físico em tempo real."
       },
       "gabarito": "C",
-      "comentario": "A arquitetura computacional que utiliza dois discos rígidos físicos onde o segundo equipamento armazena uma duplicata idêntica e em tempo real do primeiro disco rígido é o RAID 1 (espelhamento ou mirroring). Essa tecnologia assegura tolerância física a falhas: caso o disco primário sofra colapso elétrico ou mecânico, o sistema continua funcionando pelo espelho. A resposta correta da questão é a letra C.",
+      "comentario": "A arquitetura computacional que utiliza dois discos rígidos físicos onde o segundo equipamento armazena uma duplicata idêntica e em tempo real do primeiro disco rígido é o RAID 1 (espelhamento ou mirroring). Essa tecnologia assegura tolerância física a falhas: caso o disco primário sofra colapso elétrico ou mecânico, o sistema continua funcionando pelo espelho.",
       "trecho": "informatica/a05/s01"
     },
     {
@@ -27,14 +27,14 @@
       "classificacao": "AOCP - 2013 - EBSERH HUPAA-UFAL - Assistente Administrativo",
       "enunciado": "Um usuário deseja fazer uma cópia somente dos arquivos que foram criados ou modificados desde a última cópia que ele fez. Na informática, qual é o nome dessa cópia que o usuário precisa fazer?",
       "alternativas": {
-        "A": "Correta. O backup incremental copia exclusivamente os arquivos criados ou modificados desde a última cópia realizada.",
-        "B": "Incorreta. O backup normal copia todos os arquivos selecionados, estejam ou não modificados recentemente na máquina.",
-        "C": "Incorreta. O backup de cópia grava todos os arquivos selecionados sem desmarcar a flag de arquivamento dos arquivos.",
-        "D": "Incorreta. O backup diário baseia-se exclusivamente na data do calendário e não no intervalo desde a última cópia de segurança.",
-        "E": "Incorreta. A expressão backup mensal refere-se à periodicidade cronológica da rotina e não a uma modalidade técnica de gravação."
+        "A": "Correta: o backup incremental copia exclusivamente os arquivos criados ou modificados desde a última cópia realizada.",
+        "B": "Errada: o backup normal copia todos os arquivos selecionados, estejam ou não modificados recentemente na máquina.",
+        "C": "Errada: o backup de cópia grava todos os arquivos selecionados sem desmarcar a flag de arquivamento dos arquivos.",
+        "D": "Errada: o backup diário baseia-se exclusivamente na data do calendário e não no intervalo desde a última cópia de segurança.",
+        "E": "Errada: a expressão backup mensal refere-se à periodicidade cronológica da rotina e não a uma modalidade técnica de gravação."
       },
       "gabarito": "A",
-      "comentario": "A modalidade técnica de backup que realiza a cópia exclusivamente dos arquivos que foram criados ou sofreram alterações desde o último procedimento de cópia realizado (seja ele completo ou incremental) é denominada Backup Incremental. Ele desmarca o atributo de arquivamento após a gravação, garantindo que o próximo incremental processe apenas as novidades. Portanto, a alternativa correta é a letra A.",
+      "comentario": "A modalidade técnica de backup que realiza a cópia exclusivamente dos arquivos que foram criados ou sofreram alterações desde o último procedimento de cópia realizado (seja ele completo ou incremental) é denominada Backup Incremental. Ele desmarca o atributo de arquivamento após a gravação, garantindo que o próximo incremental processe apenas as novidades.",
       "trecho": "informatica/a05/s01"
     },
     {
@@ -42,15 +42,60 @@
       "classificacao": "Inédita MentorIA - 2026 - Carreira Militar e Policial",
       "enunciado": "A preservação da memória corporativa e a resiliência contra desastres dependem de políticas regulares de realização de cópias de segurança de dados. Com relação ao Backup Completo (ou Total), assinale a opção correta.",
       "alternativas": {
-        "A": "Incorreta. O backup completo processa toda a base selecionada e não se restringe a alterações ocorridas nas últimas horas.",
-        "B": "Correta. O backup completo grava todos os arquivos selecionados e desmarca o atributo de arquivamento dos dados processados.",
-        "C": "Incorreta. Procedimentos de cópia de segurança exigem o armazenamento persistente em mídias não voláteis e seguras.",
-        "D": "Incorreta. O backup completo serve como alicerce fundamental para a execução subsequente de rotinas incrementais e diferenciais.",
-        "E": "Incorreta. Por copiar todos os dados da base, o backup completo é o mais demorado e o que mais consome armazenamento."
+        "A": "Errada: o backup completo processa toda a base selecionada e não se restringe a alterações ocorridas nas últimas horas.",
+        "B": "Correta: o backup completo grava todos os arquivos selecionados e desmarca o atributo de arquivamento dos dados processados.",
+        "C": "Errada: procedimentos de cópia de segurança exigem o armazenamento persistente em mídias não voláteis e seguras.",
+        "D": "Errada: o backup completo serve como alicerce fundamental para a execução subsequente de rotinas incrementais e diferenciais.",
+        "E": "Errada: por copiar todos os dados da base, o backup completo é o mais demorado e o que mais consome armazenamento."
       },
       "gabarito": "B",
-      "comentario": "O backup completo (também designado como normal, total ou full) é a base de qualquer política de salvaguarda. Ele copia absolutamente todos os arquivos selecionados pelo administrador, independentemente do estado anterior da flag de arquivamento, e desmarca o atributo A ao final da gravação. É a modalidade que propicia a restauração mais rápida e segura em caso de desastre. A resposta correta é a letra B.",
+      "comentario": "O backup completo (também designado como normal, total ou full) é a base de qualquer política de salvaguarda. Ele copia absolutamente todos os arquivos selecionados pelo administrador, independentemente do estado anterior da flag de arquivamento, e desmarca o atributo A ao final da gravação. É a modalidade que propicia a restauração mais rápida e segura em caso de desastre.",
       "trecho": "informatica/a05/s01"
+    },
+    {
+      "id": "tec_4029118",
+      "gabarito": "C",
+      "trecho": "informatica/a05/s01",
+      "comentario": "O backup completo copia tudo o que foi selecionado, com ou sem alteração. O incremental copia o que mudou desde o último backup que limpou o atributo de arquivamento, e a restauração exige a sequência inteira de conjuntos. O diferencial toma como referência o último completo, acumula as mudanças e dispensa os diferenciais anteriores: bastam o completo e o diferencial mais recente.",
+      "alternativas": {
+        "A": "Errada: troca a ordem; a primeira lacuna descreve a cópia de todos os dados, que é o completo.",
+        "B": "Errada: o diferencial não copia tudo a cada execução, e o completo não acumula a partir de referência.",
+        "C": "Correta: completo, incremental e diferencial correspondem, nessa ordem, às três descrições.",
+        "D": "Errada: inverte incremental e diferencial; quem exige vários conjuntos em sequência é o incremental.",
+        "E": "Errada: a primeira lacuna é o completo, e quem acumula desde a referência fixa é o diferencial."
+      }
+    },
+    {
+      "id": "tec_1868352",
+      "gabarito": "E",
+      "trecho": "informatica/a05/s01",
+      "comentario": "O item está errado porque descreve o diferencial. O incremental copia os arquivos criados ou modificados desde o último backup completo **ou incremental**, pois ambos limpam o atributo de arquivamento. Só no primeiro incremental depois de um completo a referência coincide com o completo. A partir do segundo, ela passa a ser o incremental anterior."
+    },
+    {
+      "id": "tec_2702979",
+      "gabarito": "E",
+      "trecho": "informatica/a05/s01",
+      "comentario": "O backup completo copia tudo, por isso ocupa mais espaço e leva mais tempo que os demais. O incremental é o mais rápido de gerar, e o diferencial acumula o que mudou desde o último completo, sem limpar o atributo de arquivamento. Na rotina usual de completo e diferencial, basta comparar com o último completo.",
+      "alternativas": {
+        "A": "Errada: o completo é o que mais consome espaço, justamente por copiar todos os dados.",
+        "B": "Errada: o incremental copia menos dados e, por isso, é mais rápido que o completo.",
+        "C": "Errada: o diferencial não se encadeia no diferencial anterior; ele recopia tudo o que mudou desde o completo.",
+        "D": "Errada: o completo é mais lento, e não mais rápido, que o diferencial.",
+        "E": "Correta: o diferencial toma o último completo como referência para saber o que mudou."
+      }
+    },
+    {
+      "id": "tec_2919661",
+      "gabarito": "B",
+      "trecho": "informatica/a12/s15",
+      "comentario": "A pergunta pede uma solução integrada ao Windows, fácil e adequada a backups regulares de arquivos não críticos. O recurso de Backup e Restauração do próprio sistema atende a isso, sem instalar produtos de terceiros. Serviços de sincronização, como Dropbox e Google Drive, não são parte do sistema operacional e propagam alterações em vez de guardar um conjunto de backup.",
+      "alternativas": {
+        "A": "Errada: o Dropbox é de terceiros e sua sincronização em tempo real não equivale a backup.",
+        "B": "Correta: o Backup e Restauração é a ferramenta integrada ao Windows para cópias regulares.",
+        "C": "Errada: o Google Drive é um serviço externo de armazenamento e compartilhamento.",
+        "D": "Errada: o Acronis é um produto de terceiros, fora do requisito de integração ao sistema.",
+        "E": "Errada: o Time Machine é recurso do macOS, da Apple, e não do Windows."
+      }
     }
   ]
 }

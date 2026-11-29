@@ -75,7 +75,7 @@ Não escreva o comentário e registre em `descartes` `{"id": "...", "motivo": "Q
 - a resposta depender de figura, tabela ou texto que não está no pacote;
 - o enunciado estiver truncado ou ilegível a ponto de não dar para resolver.
 
-Na dúvida sobre o gabarito, confira a lei e refaça o raciocínio duas vezes antes de descartar. Nenhuma questão é rebaixada no banco sem decisão do dono: o descarte só a manda para a lista dele.
+Na dúvida sobre o gabarito, confira a lei e refaça o raciocínio duas vezes antes de descartar. Regra do sistema (26/11/2026): questão com dúvida sobre o gabarito ou o enunciado SAI DO SISTEMA. Todo descarte por gabarito, enunciado, lei mudada ou figura ausente é retirado do banco (RETIRED) pela rotina pipeline/questoes/duvidosas.py + web/scripts/questoes-retirar-duvidosas.ts; por isso registre o motivo com precisão.
 
 ## Ao terminar cada lote
 

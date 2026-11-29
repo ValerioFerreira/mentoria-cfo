@@ -1,0 +1,63 @@
+{
+  "secao": "informatica/placa-mae-bios-barramentos",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-06",
+  "notas": "",
+  "questoes": [
+    {
+      "id": "tec_3452013",
+      "gabarito": "E",
+      "comentario": "O componente descrito é o chipset, conjunto de circuitos integrados da placa-mãe que controla a troca de dados entre processador, memória e demais dispositivos. No arranjo clássico divide-se em ponte norte e ponte sul; nos computadores atuais, parte dessas funções passou ao processador e o restante ficou em um único chip. As outras opções são barramento, memória ou firmware.",
+      "alternativas": {
+        "A": "Errada: PCI é um barramento de expansão, não o controlador geral.",
+        "B": "Errada: CMOS é a memória que guarda configurações, mantida pela bateria.",
+        "C": "Errada: UEFI é o firmware que inicializa o computador.",
+        "D": "Errada: a BIOS é o firmware de partida e não gerencia a comunicação contínua.",
+        "E": "Correta: o chipset coordena a comunicação entre os componentes da placa."
+      }
+    },
+    {
+      "id": "tec_3136044",
+      "gabarito": "D",
+      "comentario": "Analisa-se cada item. O Socket R4 é um soquete de processador, e a memória RAM é instalada em slots próprios, logo o primeiro item é falso. O chipset de fato permite a comunicação entre o processador e os demais componentes. BIOS ou UEFI é o firmware que inicializa o hardware e dá início ao sistema operacional. O slot PCI Express recebe placas de expansão, como as de vídeo e som. A sequência é F, V, V, V.",
+      "alternativas": {
+        "A": "Errada: aceita o soquete como encaixe de RAM e nega o item do firmware.",
+        "B": "Errada: três das afirmativas são verdadeiras.",
+        "C": "Errada: aceita o primeiro item e rejeita o uso correto do PCI Express.",
+        "D": "Correta: só a primeira afirmativa é falsa.",
+        "E": "Errada: o Socket R4 é conector de processador, não de memória RAM."
+      }
+    },
+    {
+      "id": "tec_2251921",
+      "gabarito": "A",
+      "comentario": "IDE, SCSI e SATA são interfaces usadas para ligar discos e unidades ao computador. O IDE, também chamado de ATA ou PATA, é paralelo e antigo; o SCSI é tradicional em servidores; o SATA é serial e sucedeu o IDE nos computadores pessoais. Nenhum deles é memória, rede sem fio ou modelo de placa.",
+      "alternativas": {
+        "A": "Correta: os três são interfaces para conectar dispositivos de armazenamento.",
+        "B": "Errada: tipos de RAM são, por exemplo, os módulos da família DDR.",
+        "C": "Errada: o pendrive usa memória flash e conexão USB.",
+        "D": "Errada: redes sem fio usam padrões como Wi-Fi e Bluetooth.",
+        "E": "Errada: os termos nomeiam interfaces, não modelos de placa-mãe."
+      }
+    },
+    {
+      "id": "tec_736483",
+      "gabarito": "E",
+      "comentario": "A explicação sobre a transmissão serial está correta: o SATA envia um bit por vez em cada sentido, o que reduz problemas de sincronização e interferência e permite frequências mais altas que as interfaces paralelas. O erro está no número final: o cabo de dados SATA tem sete contatos, e não seis. Por isso o item deve ser julgado errado."
+    },
+    {
+      "id": "tec_2609550",
+      "gabarito": "A",
+      "comentario": "A inicialização do hardware e o carregamento do sistema operacional são tarefas do firmware da placa-mãe, tradicionalmente chamado BIOS, hoje substituído em muitos computadores pela UEFI. Ele executa o autoteste de partida, identifica os dispositivos e passa o controle ao carregador do sistema. As demais opções são memória, armazenamento, encaixe ou protocolo de rede.",
+      "alternativas": {
+        "A": "Correta: a BIOS inicia o hardware e dá partida ao sistema.",
+        "B": "Errada: a RAM guarda temporariamente programas e dados em execução.",
+        "C": "Errada: o SSD é uma unidade de armazenamento permanente.",
+        "D": "Errada: o slot PCI é um encaixe para placas de expansão.",
+        "E": "Errada: DHCP é um protocolo que distribui endereços em redes."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

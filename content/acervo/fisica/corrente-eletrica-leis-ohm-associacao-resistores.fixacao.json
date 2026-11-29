@@ -1,0 +1,62 @@
+{
+  "secao": "fisica/corrente-eletrica-leis-ohm-associacao-resistores",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-50",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_fisica_114_5f23bd",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Em um fio condutor passa uma quantidade de carga de 120 C durante 1 minuto, de forma constante. Assinale a opção que apresenta a intensidade da corrente elétrica.",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,5 A inverte incorretamente a razão matemática dividindo tempo por carga elétrica.",
+        "B": "Incorreta. O valor 60 A emprega de modo inadequado o valor numérico dos segundos no numerador.",
+        "C": "Incorreta. O valor 120 A decorre de esquecer de converter a unidade de 1 minuto em 60 segundos.",
+        "D": "Correta. Dividindo a carga de 120 C pelo intervalo de 60 segundos, obtém-se exatamente a corrente de 2 A.",
+        "E": "Incorreta. O resultado 7 200 A multiplica erroneamente a carga pelo intervalo de tempo em segundos."
+      },
+      "gabarito": "D",
+      "comentario": "A intensidade da corrente elétrica média é definida como a quantidade de carga líquida que atravessa uma seção reta do condutor por unidade de tempo: i = ΔQ / Δt. O tempo fornecido de 1 minuto deve ser convertido para a unidade padrão do SI, que é o segundo: Δt = 60 s. Aplicando a definição matemática: i = 120 C / 60 s = 2 C/s = 2 A. A alternativa D é a correta.",
+      "trecho": "fisica/a15/s01"
+    },
+    {
+      "id": "mentoria_mcn_fisica_115_26178c",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Um chuveiro elétrico de potência 4 400 W é projetado para funcionar sob tensão de 220 V. Assinale a opção que apresenta a resistência elétrica de seu resistor.",
+      "alternativas": {
+        "A": "Correta. O cálculo de U² dividido por P estabelece perfeitamente o valor de resistência igual a 11 Ω.",
+        "B": "Incorreta. O valor 44 Ω resulta de erro de divisão por fator quatro adicional no denominador.",
+        "C": "Incorreta. O resultado 5,5 Ω calcula a metade da resistência ôhmica necessária para essa potência.",
+        "D": "Incorreta. O valor 20 Ω confunde o valor da resistência com a intensidade da corrente elétrica de 20 A.",
+        "E": "Incorreta. O valor 22 Ω decorre de divisão linear simplória de 220 por 10 sem aplicar o quadrado da tensão."
+      },
+      "gabarito": "A",
+      "comentario": "A relação entre potência elétrica P, tensão U e resistência ôhmica R é dada pela expressão P = U² / R. Isolando a resistência elétrica: R = U² / P. Substituindo os dados nominais de funcionamento do chuveiro elétrico: U = 220 V e P = 4 400 W. Temos R = (220)² / 4400 = 48 400 / 4 400. Efetuando a simplificação dos termos: R = 484 / 44 = 11 Ω. A alternativa A é a correta.",
+      "trecho": "fisica/a15/s01"
+    },
+    {
+      "id": "mentoria_mcn_fisica_116_15864e",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Dois resistores, de 12 Ω e 4 Ω, são associados em paralelo. Assinale a opção que apresenta a resistência equivalente da associação.",
+      "alternativas": {
+        "A": "Correta. O produto 48 dividido pela soma 16 resulta exatamente na resistência equivalente de 3 Ω.",
+        "B": "Incorreta. O valor 16 Ω seria o resultado se os resistores estivessem associados em série.",
+        "C": "Incorreta. O valor 8 Ω representa a média aritmética simples, que não possui fundamentação física aqui.",
+        "D": "Incorreta. O valor 48 Ω representa apenas o produto dos resistores sem efetuar a divisão pela soma.",
+        "E": "Incorreta. O valor 6 Ω é a metade da maior resistência e não corresponde à formulação de paralelo."
+      },
+      "gabarito": "A",
+      "comentario": "Para dois resistores associados em paralelo, a resistência elétrica equivalente pode ser calculada pela clássica relação do produto dividido pela soma: Req = (R1 · R2) / (R1 + R2). Substituindo os resistores ôhmicos de 12 Ω e 4 Ω: Req = (12 · 4) / (12 + 4) = 48 / 16 = 3 Ω. Como esperado em associações em paralelo, o valor obtido é estritamente menor do que a menor das resistências individuais do circuito. A alternativa A expressa o gabarito.",
+      "trecho": "fisica/a15/s01"
+    }
+  ]
+}

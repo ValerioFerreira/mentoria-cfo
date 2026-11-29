@@ -94,6 +94,17 @@ describe("diretriz pelo material próprio MentorIA", () => {
     expect(fixacaoMentoria([ch()])[0]).toContain("capítulo 1 (págs. 40 a 42)");
     expect(fixacaoMentoria([ch({ questions: null })])).toEqual([]);
   });
+  it("PDF do acervo: fala em seção, sem número de volume, com o link da rota do acervo", () => {
+    const s = ch({ volumeId: "acervo/fisica/optica", volumeNumber: 0, volumeTitle: "Óptica geométrica", subjectName: "Física",
+      trecho: "fisica/optica-geometrica", title: "Espelhos e lentes", unit: "seção", label: "Óptica geométrica" });
+    const [b] = teoriaMentoria([s]);
+    expect(b.heading).toBe("Física · Material MentorIA · Óptica geométrica");
+    expect(b.steps[0]).toContain("Leia a seção 1, “Espelhos e lentes”");
+    expect(b.steps[0]).toContain("“Mapa da seção” (pág. 14)");
+    expect(materialHref(b, 4)).toBe("/material/acervo/fisica/optica#page=4");
+    expect(revisaoMentoria([s])[0]).toBe("Óptica geométrica · seção 1, “Espelhos e lentes”: Mapa da seção na pág. 14; resumo no Mapa de revisão do material, pág. 50.");
+    expect(fixacaoMentoria([s])[0]).toContain("seção 1 (págs. 40 a 42)");
+  });
 });
 
 describe("withAnchor: o texto e as páginas vêm do que está impresso", () => {

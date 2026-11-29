@@ -1,7 +1,7 @@
 ---
 id: "lingua-espanhola/substantivos-grau"
 titulo: "Grau do substantivo: aumentativo e diminutivo"
-objetivo: ""
+objetivo: "Formar diminutivos, aumentativos e pejorativos em espanhol com as mudanças de grafia exigidas."
 materias: ["lingua-espanhola"]
 base: [{"complemento": "esp-grau-verbos-heterograficos.md", "parte": "1. Grau do substantivo"}]
 edital: ["geral:2.3"]
@@ -10,17 +10,20 @@ status: "APROVADO"
 autor: "AGENTE-MATC-58"
 fontes: ["Real Academia Española (RAE). Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española (RAE). Ortografía de la lengua española. Madrid: Espasa, 2010.", "Instituto Cervantes. Plan curricular del Instituto Cervantes: Niveles de referencia para el español. Madrid: Biblioteca Nueva, 2006."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/c01/s01", "partes": ["Grau do substantivo"]}]
-blocos: [{"titulo": "Grau do substantivo", "trecho": "lingua-espanhola/c01/s01"}]
+blocos: [{"titulo": "Diminutivos: -ito/-ita e família", "trecho": "lingua-espanhola/c01/s01"}, {"titulo": "Aumentativos", "trecho": "lingua-espanhola/c01/s01"}, {"titulo": "Pejorativos (despectivos)", "trecho": "lingua-espanhola/c01/s01"}, {"titulo": "O superlativo sintético (grau do adjetivo, revisão rápida)", "trecho": "lingua-espanhola/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+O grau do substantivo em espanhol depende quase só de sufixos.
 
-## Grau do substantivo
-
+> [!objetivos]
+> - Escolher o sufixo diminutivo conforme a terminação da palavra.
+> - Aplicar as mudanças de grafia c → qu, g → gu e z → c.
+> - Reconhecer aumentativos que mudam de gênero ou de sentido.
+> - Identificar os sufixos pejorativos e o superlativo em *-ísimo*.
 Em espanhol, o grau é feito por **sufixos** (*sufijos apreciativos*). Eles podem indicar **tamanho**, **afeto** ou **desprezo**, e valem também para adjetivos, advérbios e nomes próprios (*Juanito*, *cerquita*, *ahorita*).
 
-### Diminutivos: -ito/-ita e família
+## Diminutivos: -ito/-ita e família
 
 | Sufixo | Exemplo | Observação |
 |---|---|---|
@@ -59,7 +62,7 @@ Em espanhol, o grau é feito por **sufixos** (*sufijos apreciativos*). Eles pode
 > [!bizu]
 > Na morfologia dos diminutivos, lembre-se da mudança de z para c antes da terminação -ito: lápiz vira lapicito, pez vira pececito e cruz vira crucecita. Essa alteração gráfica mantém a coerência fonética do castelhano.
 
-### Aumentativos
+## Aumentativos
 
 | Sufixo | Exemplo | Observação |
 |---|---|---|
@@ -73,7 +76,7 @@ Em espanhol, o grau é feito por **sufixos** (*sufijos apreciativos*). Eles pode
 > [!atencao]
 > O sufixo pejorativo -ucho/-ucha adiciona matiz de desdém ou decadência física: casucha (casa decrépita), cuartucho (quarto minúsculo e sujo). Não confunda com aumentativos neutros.
 
-### Pejorativos (despectivos)
+## Pejorativos (despectivos)
 
 | Sufixo | Exemplo |
 |---|---|
@@ -85,15 +88,24 @@ Em espanhol, o grau é feito por **sufixos** (*sufijos apreciativos*). Eles pode
 
 O sufixo **-ote** e os diminutivos em **-uelo** também podem ser depreciativos. O valor (afetivo ou desprezo) depende do **contexto**: *un casucho viejo* (pejorativo) × *mi casita* (carinhoso).
 
-### O superlativo sintético (grau do adjetivo, revisão rápida)
+## O superlativo sintético (grau do adjetivo, revisão rápida)
 
 O sufixo **-ísimo/-ísima** (= "muito") forma o superlativo absoluto: grande → grand**ísimo**, rápido → rapid**ísimo**. Mudanças comuns: rico → ri**qu**ísimo, largo → lar**gu**ísimo, feliz → fel**ic**ísimo, amable → amab**il**ísimo. Alguns têm forma culta: pobre → pobrísimo / **paupérrimo**, célebre → **celebérrimo**, nuevo → **novísimo**. **Não se combina** *muy* com *-ísimo* (*muy grandísimo* é erro).
 
-### Resumo rápido: grau do substantivo
+## Mapa da seção
 
-- **Diminutivo:** -ito (o mais usado), -illo, -ico, -uelo. Regras: **-o/-a** troca a vogal; **-n/-r/-e** pede **-cito**; **monossílabas** pedem **-ecito**; **c→qu, g→gu, z→c**.
-- **Aumentativo:** -ón, -azo, -ote. **Pejorativo:** -ucho, -aco, -astro, -uzo.
-- O sufixo **concorda** em gênero e número; aumentativo em **-ón** pode **masculinizar** (*silla → sillón*).
-- **Não existe -inho** em espanhol.
+| Grau | Sufixos | Exemplos |
+| --- | --- | --- |
+| Diminutivo | *-ito*, *-cito*, *-ecito*, *-illo*, *-ico*, *-uelo* | *casita*, *camioncito*, *panecito* |
+| Aumentativo | *-ón*, *-azo*, *-ote*, *-acho* | *hombrón*, *perrazo*, *grandote* |
+| Pejorativo | *-ucho*, *-aco*, *-ejo*, *-astro*, *-uzo* | *casucha*, *libraco*, *gentuza* |
+| Superlativo | *-ísimo* | *grandísimo*, *riquísimo* |
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+### Para fixar
+
+- Terminada em *-o* ou *-a*: troca a vogal por *-ito/-ita*.
+- Polissílaba em *-n*, *-r* ou *-e*: acrescenta *-cito*.
+- Monossílaba: acrescenta *-ecito* (*pan* → *panecito*).
+- Grafias mudam para manter o som: *poquito*, *amiguito*, *lapicito*.
+- O diminutivo mantém o gênero: *la manita*.
+- Alguns aumentativos mudam o sentido: *cajón* é gaveta.

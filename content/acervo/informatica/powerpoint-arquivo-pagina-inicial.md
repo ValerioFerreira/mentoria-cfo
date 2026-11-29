@@ -8,7 +8,7 @@ edital: ["geral:7.3", "pcpe:2.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-84"
-fontes: ["material-base: informatica/a10"]
+fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s03", "partes": "todas"}]
@@ -176,7 +176,7 @@ Facilita buscas e substituições em todo o documento em edição.
 
 > [!resolvido]
 > **Exercício Resolvido: Atalhos de Edição e Criação**
-> Durante a elaboração de um relatório de ocorrência no quartel, o militar deseja: (1) inserir um novo slide na apresentação ativa; (2) aplicar estilo negrito ao título selecionado; e (3) salvar as modificações feitas no arquivo. Quais atalhos de teclado devem ser acionados no PowerPoint em português?
+> Durante a elaboração de um relatório de ocorrência no escritório, o funcionário deseja: (1) inserir um novo slide na apresentação ativa; (2) aplicar estilo negrito ao título selecionado; e (3) salvar as modificações feitas no arquivo. Quais atalhos de teclado devem ser acionados no PowerPoint em português?
 >
 > **Resolução passo a passo:**
 > 1. *Inserir novo slide:* o comando oficial é `Ctrl + M` (pertencente ao grupo Slides da Página Inicial).

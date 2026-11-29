@@ -1,0 +1,79 @@
+{
+  "secao": "estatistica/conceitos-fundamentais-funcao-densidade-probabilidade",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-52",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m09/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_248_3aee25",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem função densidade f(x) = c, constante, para 0 ≤ x ≤ 4, e f(x) = 0 fora desse intervalo. Assinale a opção que indica o valor de c.",
+      "alternativas": {
+        "A": "Correta. A condição de normalização exige que a área total do retângulo de base 4 e altura c seja igual a 1, resultando em c = 0,25.",
+        "B": "Incorreta. O valor c = 1,00 geraria uma área total de 4 · 1 = 4 sob o gráfico, violando o axioma de probabilidade máxima.",
+        "C": "Incorreta. O valor c = 0,50 resultaria em área total 4 · 0,5 = 2, valor que ultrapassa a probabilidade unitária do espaço amostral.",
+        "D": "Incorreta. O valor c = 4,00 confunde a altura da densidade com a largura da base do suporte da distribuição contínua.",
+        "E": "Incorreta. O valor c = 0,125 geraria uma área acumulada de apenas 0,5 sob a curva, caracterizando probabilidade incompleta."
+      },
+      "gabarito": "A",
+      "comentario": "Para que uma função seja uma função densidade de probabilidade (f.d.p.) legítima, a área total sob a curva ao longo de todo o suporte deve ser igual a 1. A função f(x) = c é constante no intervalo [0, 4], formando um retângulo de base 4 (de 0 a 4) e altura c. A área do retângulo vale base · altura = 4 · c. Impondo a condição de normalização: 4c = 1 => c = 1/4 = 0,25. A alternativa A é a única matematicamente correta.",
+      "trecho": "estatistica/a09/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_249_4f3784",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem função densidade f(x) = 2x para 0 ≤ x ≤ 1, e f(x) = 0 fora desse intervalo. Assinale a opção que indica o valor de P(X ≤ 0,5).",
+      "alternativas": {
+        "A": "Incorreta. O valor 1,00 representa a probabilidade de todo o suporte de 0 até 1 e não apenas do intervalo até 0,5.",
+        "B": "Correta. A integral de 2x de 0 até 0,5 resulta na primitiva x², que avaliada em 0,5 fornece exatamente 0,25.",
+        "C": "Incorreta. O valor 0,50 confunde a abscissa do ponto x = 0,5 com a área acumulada pela função densidade triangular.",
+        "D": "Incorreta. O valor 0,75 corresponderia à probabilidade complementar superior P(X > 0,5) = 1 − 0,25 = 0,75.",
+        "E": "Incorreta. O valor 0,125 decorre de dividir erroneamente o resultado correto por dois sem justificativa matemática."
+      },
+      "gabarito": "B",
+      "comentario": "A probabilidade de uma variável contínua pertencer a um intervalo corresponde à integral definida de sua densidade f(x). Para f(x) = 2x no suporte [0, 1], calculamos P(X ≤ 0,5): P(X ≤ 0,5) = ∫ (2x) dx de 0 até 0,5. A primitiva é F(x) = x². Aplicando os limites de integração: P(X ≤ 0,5) = F(0,5) − F(0) = (0,5)² − 0 = 0,25. Geometricamente, trata-se de um triângulo de base 0,5 e altura f(0,5) = 2(0,5) = 1, cuja área é (0,5 · 1) / 2 = 0,25. A alternativa B é a correta.",
+      "trecho": "estatistica/a09/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_250_4ef428",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Acerca de uma variável aleatória contínua X com função densidade f, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. A densidade f(x) pode assumir valores estritamente maiores do que 1 em intervalos de base estreita.",
+        "B": "Incorreta. Para variáveis contínuas a integral da densidade vale 1, mas a soma pontual de densidades não se aplica.",
+        "C": "Incorreta. O valor f(a) é uma ordenada de densidade linear e não representa a probabilidade pontual P(X = a), que é nula.",
+        "D": "Correta. Como a probabilidade em pontos isolados é nula, intervalos com extremos abertos ou fechados possuem probabilidades idênticas.",
+        "E": "Incorreta. Os pontos extremos têm medida de probabilidade nula, tornando P(a ≤ X ≤ b) rigorosamente idêntico a P(a < X < b)."
+      },
+      "gabarito": "D",
+      "comentario": "Em qualquer variável aleatória contínua, o conjunto de valores possíveis é infinito e não enumerável. Desse modo, a probabilidade atribuída a qualquer ponto individual e isolado é estritamente nula: P(X = a) = 0 para todo a real. Como os pontos extremos têm probabilidade zero, a inclusão ou exclusão de extremidades em desigualdades intervalares não altera o valor numérico da probabilidade calculada: P(a ≤ X ≤ b) = P(a < X < b). A alternativa D está correta.",
+      "trecho": "estatistica/a09/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_253_971b38",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem função densidade f(x) = 3x² para 0 ≤ x ≤ 1, e f(x) = 0 fora desse intervalo. Assinale a opção que indica o valor de P(X > 0,5).",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,125 representa a probabilidade acumulada à esquerda P(X ≤ 0,5) = (0,5)³ e não a cauda superior.",
+        "B": "Incorreta. O valor 0,500 supõe equivocadamente uma distribuição simétrica em torno do ponto médio do intervalo.",
+        "C": "Incorreta. O resultado 0,250 decorre de aplicar a integral de função linear 2x em vez da densidade quadrática 3x².",
+        "D": "Incorreta. O valor 0,750 decorre de erro na subtração da potência decimal 0,5 elevado ao cubo.",
+        "E": "Correta. A integral da densidade 3x² de 0,5 até 1 resulta em 1 − 0,125 = 0,875, confirmando a alternativa."
+      },
+      "gabarito": "E",
+      "comentario": "Para a variável com função densidade f(x) = 3x² definida no intervalo [0, 1], calculamos P(X > 0,5) por integração ou pelo evento complementar: P(X > 0,5) = ∫ (3x²) dx de 0,5 até 1. A primitiva de 3x² é F(x) = x³. Avaliando nos limites: F(1) − F(0,5) = (1)³ − (0,5)³ = 1 − 0,125 = 0,875. Pelo complementar: P(X > 0,5) = 1 − P(X ≤ 0,5) = 1 − 0,125 = 0,875. A alternativa E é a correta.",
+      "trecho": "estatistica/a09/s01"
+    }
+  ]
+}

@@ -1,22 +1,20 @@
 ---
 id: "lingua-inglesa/preposicoes"
 titulo: "Preposições"
-objetivo: "Empregar os conectivos concessivos *despite* e *in spite of*, reconhecendo suas restrições sintáticas."
+objetivo: "Escolher preposições de tempo, lugar, movimento e finalidade e usar corretamente despite e in spite of."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a01", "paginas": "58-70"}]
 edital: ["geral:3.4"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-66"
-fontes: ["Practical English Usage - Michael Swan", "English Grammar in Use - Raymond Murphy"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-09"
+fontes: ["At, on and in (time), Cambridge Grammar — https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-time — consultado em 2026-11-25"]
+notas: "AVISO de cobertura: os termos restantes vêm de exemplos e exercícios do material-base, não reaproveitados. Corrigido entered into the room; suavizadas regras absolutas de above e over; retirados trecho sem relação (taxa de juros e anos soltos) e exemplo herdado do material-base. Acrescentadas duração e prazo e preposições fixas."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a01/s05", "partes": "todas"}]
 blocos: [{"titulo": "Distinção entre as Preposições For e To", "trecho": "lingua-inglesa/a01/s05"}, {"titulo": "Distinção Espacial e Semântica: Above e Over", "trecho": "lingua-inglesa/a01/s05"}, {"titulo": "O Sistema Dimensional e Temporal: In, On e At", "trecho": "lingua-inglesa/a01/s05"}, {"titulo": "Preposições de Movimento e Posições Relativas", "trecho": "lingua-inglesa/a01/s05"}, {"titulo": "Conectivos Concessivos: Despite e In Spite Of", "trecho": "lingua-inglesa/a01/s05"}]
 ---
-As preposições estabelecem relações sintáticas e semânticas cruciais na oração. Nas provas, as bancas avaliam a regência nominal e verbal. Também cobram o uso de conectivos de lugar e tempo e os pares contrastivos que induzem a erros de tradução.
-
-Compreender o emprego exato das partículas preposicionais assegura precisão interpretativa. Esta seção disseca os pares fundamentais *for* versus *to* e *above* versus *over*. Analisa também o sistema *in, on, at*, as preposições de movimento e os conectivos concessivos *despite* e *in spite of*.
+Preposições são palavras curtas que ligam um nome ou pronome ao resto da frase e indicam lugar, tempo, direção, finalidade ou contraste. Como a escolha em inglês nem sempre coincide com a do português, elas aparecem muito em lacunas e em itens de correção. Esta seção trata dos pares que mais confundem, do trio *in*, *on* e *at*, das preposições de movimento e de conectivos como *despite*.
 
 > [!objetivos]
 > - Distinguir o emprego das preposições *for* e *to* com base em finalidade, direção e tipo de complemento.
@@ -34,7 +32,7 @@ A escolha entre *for* e *to* gera dúvidas frequentes entre estudantes lusófono
 A preposição *for* expressa finalidade, benefício, duração temporal ou objetivo associado a substantivos:
 - **Finalidade com substantivo:** *He came for dinner.* (Ele veio para o jantar).
 - **Propósito de um objeto:** *What is this box for? It is for tools.* (Para que serve esta caixa? Serve para ferramentas).
-- **Tempo e duração:** *The soldiers trained for five hours.* (Os soldados treinaram por cinco horas).
+- **Tempo e duração:** *The athletes trained for five hours.* (Os atletas treinaram por cinco horas).
 - **Favor ou benefício:** *He cooked dinner for me.* (Ele cozinhou para mim; em meu benefício).
 
 ### O Emprego da Preposição To
@@ -42,7 +40,7 @@ A preposição *for* expressa finalidade, benefício, duração temporal ou obje
 A preposição *to* expressa direção, destino, transferência material ou objetivo seguido de verbo no infinitivo:
 - **Destino e deslocamento no espaço:** *They are going to the library.* (Eles estão indo para a biblioteca).
 - **Transferência material:** *She gave the official report to me.* (Ela entregou o relatório para mim).
-- **Troca comunicativa:** *The commander will talk to you.* (O comandante falará com você em uma troca de informações).
+- **Troca comunicativa:** *The director will talk to you.* (O diretor falará com você em uma troca de informações).
 - **Finalidade com verbo no infinitivo:** *He came to have dinner.* (Ele veio para jantar).
 
 > [!bizu]
@@ -66,18 +64,22 @@ flowchart TD
 
 Tanto *above* quanto *over* traduzem-se habitualmente por "acima" ou "sobre". Todavia, o uso de cada partícula obedece a noções geométricas específicas:
 
-Observe o exemplo clássico do bebê (*baby / bebê*). Se colocamos um cobertor cobrindo a criança, dizemos *put a blanket over the baby*. Há contato físico direto e cobertura. Por outro lado, imagine um móbile suspenso no ar acima do berço. Dizemos *the mobile is hanging above the baby*. Não há nenhum contato físico.
+Compare duas situações. *A tarp was spread over the equipment* indica uma lona que cobre e toca o material. *A lamp hangs above the desk* indica uma luminária mais alta que a mesa, sem tocá-la. A tabela resume as tendências de uso, que na prática se sobrepõem quando não há contato nem cobertura.
 
 | Critério de Uso | Preposição Above | Preposição Over |
 | :--- | :--- | :--- |
-| **Contato Físico** | Nunca há contato físico entre os corpos | Implica cobertura direta ou contato (*a sheet over the baby*) |
+| **Contato Físico** | Em geral não há contato | Pode haver cobertura ou contato (*a tarp over the tools*) |
 | **Movimento** | Estático; sem deslocamento horizontal (*hovered above*) | Movimento de um lado a outro por cima (*flew over the city*) |
-| **Escala e Nível** | Ponto mais alto em escalas numéricas (*above average*) | Não expressa posições em tabelas ou escalas térmicas |
-| **Quantidades** | Não expressa quantidade superior numérica | Equivale a *more than* (*over 60% of citizens; over two hours*) |
+| **Escala e Nível** | Ponto mais alto em uma escala (*above average*) | Pouco usado para níveis e temperaturas |
+| **Quantidades** | Usado em limites de escala (*above 18*) | Equivale a *more than* (*over 60% of citizens; over two hours*) |
 | **Altitude / Mar** | Nível absoluto (*700 meters above sea level*) | Não se usa para altitude padrão acima do nível do mar |
 | **Sentido Figurado** | Superioridade moral ou legal (*above the law*) | Domínio, autoridade ou término (*game over; control over*) |
 
-Em temperaturas atmosféricas positivas, emprega-se estritamente *above*: *ten degrees above zero*. Quando *over* surge no início de palavras compostas (*overtime, overdose*), atua como prefixo e não como preposição autônoma.
+Em temperaturas medidas a partir de zero, o usual é *above*: *ten degrees above zero*. Quando *over* surge no início de palavras compostas (*overtime, overdose*), atua como prefixo e não como preposição autônoma.
+
+### Below e under
+
+O par contrário segue lógica parecida. *Below* indica um nível mais baixo, sobretudo em escalas, medidas e temperaturas (*below zero*, *below average*). *Under* indica algo que fica por baixo, muitas vezes coberto (*under the blanket*, *under the bridge*), e também "menos de" em idades e quantidades (*under eighteen*).
 
 ```mermaid Comparativo entre as preposições Above e Over
 flowchart LR
@@ -86,7 +88,7 @@ flowchart LR
     Ab --> A1["Altitude: 700 meters above sea level"]
     Ab --> A2["Temperatura: 10 degrees above zero"]
     Ab --> A3["Moral: No one is above the law"]
-    Ov --> O1["Cobertura: Put a blanket over the baby"]
+    Ov --> O1["Cobertura: A tarp over the tools"]
     Ov --> O2["Movimento: The helicopter flew over the bridge"]
     Ov --> O3["Quantidade: Over 100 officers deployed"]
 ```
@@ -113,9 +115,9 @@ A localização física distribui-se em três níveis de precisão dimensional:
 ### Aplicação Cronológica de Tempo
 
 A localização temporal segue a mesma hierarquia de precisão:
-- **In (períodos amplos, anos, estações climáticas, meses e séculos):**
+- **In (períodos amplos, anos, estações, meses, séculos e partes do dia):**
   - Meses e estações: *in September, in the spring* (na primavera).
-  - Anos históricos e décadas: *in 1930, in 1962, in 1966, in 2026*.
+  - Anos e décadas: *in 2008*, *in the 1990s*.
   - Séculos e períodos: *in the 21st century, in the morning*.
 - **On (dias específicos da semana e datas com dia):**
   - Dias da semana: *on Monday* (na segunda-feira), *on Saturday* (no sábado).
@@ -123,9 +125,21 @@ A localização temporal segue a mesma hierarquia de precisão:
   - Datas completas: *on the 15th of November, on September 7th*.
 - **At (horários pontuais e momentos exatos do relógio):**
   - *At 3 p.m., at midnight, at noon, at dawn*.
-  - Momentos festivos: *at the weekend, at Christmas, at Easter, at night*.
+  - Festas e expressões fixas: *at Christmas, at Easter, at night*, *at the weekend* (britânico).
 
-Em textos econômicos sobre variações da taxa Selic fixada pelo Copom, analisam-se índices históricos definidos em reuniões anuais. O uso de preposições adequadas garante a precisão de relatórios governamentais.
+Antes de *next*, *last*, *every*, *each* e *this*, não se usa preposição: *We met last Friday*, *The team trains every morning*. Para períodos do dia, usa-se *in the morning*, *in the afternoon* e *in the evening*, mas *at night*. No inglês americano, é comum *on the weekend*.
+
+### Duração e prazo
+
+Outras preposições medem o tempo. A tabela compara as que mais se confundem.
+
+| Preposição | Sentido | Exemplo |
+| --- | --- | --- |
+| *for* | Duração | *We waited for two hours.* |
+| *since* | Ponto de início | *She has worked here since 2020.* |
+| *during* | Dentro de um período nomeado | *No one left during the drill.* |
+| *until* | Até um momento | *The post stays open until noon.* |
+| *by* | No máximo até um prazo | *Send the report by Friday.* |
 
 > [!bizu]
 > Observe duas distinções clássicas muito cobradas em concursos:
@@ -142,14 +156,14 @@ Em textos econômicos sobre variações da taxa Selic fixada pelo Copom, analisa
 
 As preposições de movimento indicam a trajetória física de um corpo no espaço:
 - **To / Towards:** *To* expressa destino definitivo (*go to the base*). *Towards* indica direção aproximada sem garantia de chegada (*walked towards the exit*).
-- **Into / Out of:** *Into* indica movimento de fora para dentro (*entered into the room*). *Out of* expressa movimento de dentro para fora (*ran out of the building*).
+- **Into / Out of:** *Into* indica movimento de fora para dentro (*ran into the room*); o verbo *enter*, porém, dispensa preposição (*entered the room*). *Out of* expressa movimento de dentro para fora (*ran out of the building*).
 - **Across / Through:** *Across* expressa travessia sobre superfície bidimensional de um lado a outro (*swam across the river*). *Through* indica travessia pelo interior de um espaço tridimensional cercado (*walked through the forest; passed through the tunnel*).
 - **Along / Past:** *Along* indica deslocamento contínuo ao longo de uma linha (*walked along the avenue*). *Past* expressa ultrapassagem ao passar ao lado de algo (*drove past the station*).
 
 No plano posicional estático de proximidade, as preposições indicam posição relativa junto (*junto de*) a outros elementos:
 - *Beside, next to, by:* Significam ao lado de, junto a (*The officer stood next to the car*).
 - *Between:* Emprega-se para indicar localização entre dois elementos individualizados (*The squad car was parked between the two ambulances*).
-- *Among (ou Amid):* Emprega-se para indicar localização em meio a um grupo de três ou mais elementos (*The commander stood among the soldiers*).
+- *Among (ou Amid):* Emprega-se para indicar localização em meio a um grupo de três ou mais elementos (*The teacher stood among the students*).
 
 ```mermaid Preposições de movimento e travessia
 flowchart LR
@@ -163,6 +177,23 @@ flowchart LR
     Lin --> L1["Along: Ao longo de uma extensão (Along the avenue)"]
     Lin --> L2["Towards: Em direção a um alvo (Towards the base)"]
 ```
+
+### Preposições fixas depois de verbos e adjetivos
+
+Alguns verbos e adjetivos pedem uma preposição determinada, que precisa ser memorizada junto com a palavra. O verbo que vem depois de preposição vai para a forma em *-ing*.
+
+| Expressão | Sentido | Exemplo |
+| --- | --- | --- |
+| *depend on* | depender de | *It depends on the weather.* |
+| *listen to* | escutar | *Listen to the radio.* |
+| *wait for* | esperar | *Wait for the signal.* |
+| *interested in* | interessado em | *She is interested in rescue work.* |
+| *good at* | bom em | *He is good at swimming.* |
+| *afraid of* | com medo de | *They are afraid of heights.* |
+| *responsible for* | responsável por | *Who is responsible for the keys?* |
+| *arrive in* ou *at* | chegar a cidade ou a ponto | *We arrived in Olinda and then at the station.* |
+
+Nas perguntas informais, a preposição pode ficar no fim: *Who are you waiting for?*
 
 ## Conectivos Concessivos: Despite e In Spite Of
 
@@ -178,7 +209,7 @@ Por atuarem como preposições e locuções prepositivas, esses termos exigem co
 3. **Seguidos da locução the fact that:** Para introduzir uma oração com sujeito e verbo, usa-se obrigatoriamente *the fact that*: *In spite of the fact that the weather was bad, the helicopter took off.*
 
 > [!pegadinha]
-> A banca examinadora costuma inventar a construção "despite of", que é um erro gramatical inexistente na língua inglesa! Lembre-se: use *despite* (sem preposição of) ou *in spite of* (com três palavras separadas). Jamais misture as duas formas em uma prova!
+> A alternativa errada costuma trazer a construção *despite of*, que não existe em inglês. Lembre-se: use *despite* (sem preposição of) ou *in spite of* (com três palavras separadas). Jamais misture as duas formas em uma prova!
 
 Outra particularidade reside na expressão idiomática *in spite of oneself*. Ela traduz-se por "involuntariamente" ou "contra a própria vontade": *He laughed in spite of himself* (ele riu contra a própria vontade).
 
@@ -202,4 +233,4 @@ flowchart TD
 - O termo *between* aplica-se à relação entre dois elementos; *among* indica inserção em um conjunto ou grupo numeroso.
 - A preposição *through* indica passagem pelo interior tridimensional de um corpo; *across* expressa travessia sobre superfície bidimensional.
 - Os conectivos concessivos *despite* e *in spite of* possuem significado idêntico e exigem substantivo, pronome ou verbo com terminação em *-ing*.
-- A forma híbrida "despite of" constitui erro gramatical absoluto, vedado pela norma culta da língua inglesa.
+- Não existe *despite of*; o verbo depois de preposição vai para a forma em *-ing*.

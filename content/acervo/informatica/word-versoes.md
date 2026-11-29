@@ -8,13 +8,13 @@ edital: ["geral:7.1", "pcpe:2.1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-78"
-fontes: ["material-base: informatica/a08"]
+fontes: ["Microsoft. Suporte do Word (support.microsoft.com/word)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a08/s01", "partes": "todas"}]
 blocos: [{"titulo": "Conceitos Básicos de Processamento de Texto", "trecho": "informatica/a08/s01"}, {"titulo": "Contexto Histórico e Padrões de Arquivos", "trecho": "informatica/a08/s01"}, {"titulo": "Novidades Estruturais do Microsoft Word 2010", "trecho": "informatica/a08/s01"}, {"titulo": "Novidades Estruturais do Microsoft Word 2013", "trecho": "informatica/a08/s01"}, {"titulo": "Novidades Estruturais do Microsoft Word 2016", "trecho": "informatica/a08/s01"}]
 ---
-O Microsoft Word é o processador de textos mais difundido no setor público e nas corporações privadas. Integrante fundamental da suíte Microsoft Office e do serviço de assinatura em nuvem Microsoft 365, o aplicativo é cobrado com grande constância em concursos.
+O Microsoft Word é o processador de textos mais difundido no setor público e nas instituições privadas. Integrante fundamental da suíte Microsoft Office e do serviço de assinatura em nuvem Microsoft 365, o aplicativo é cobrado com grande constância em concursos.
 
 Nesta seção, você conhecerá os alicerces teóricos da ferramenta. Analisaremos a fronteira técnica entre editores e processadores de texto, o formato aberto Open XML e o salto evolutivo das versões 2010, 2013 e 2016. Cada detalhe foi estruturado com foco nas exigências práticas do seu edital.
 

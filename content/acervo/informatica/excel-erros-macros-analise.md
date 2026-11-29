@@ -1,42 +1,50 @@
 ---
 id: "informatica/excel-erros-macros-analise"
 titulo: "Excel: tipos de erro, macros e análise de dados"
-objetivo: ""
+objetivo: "Identificar a causa dos erros de fórmula, usar macros com segurança e preparar dados para análise no Excel."
 materias: ["informatica"]
 base: [{"aula": "informatica/a06", "paginas": "170-181"}]
 edital: ["geral:7.2", "pcpe:2.2"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-71"
-fontes: ["Microsoft. Funções do Excel (por categoria) — https://support.microsoft.com/pt-br/office/funções-do-excel-por-categoria-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb — consultado em 2026-11-02"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-MATC-71, AGENTE-ESCRITA-03"
+fontes: ["Microsoft. Funções do Excel (por categoria) — https://support.microsoft.com/pt-br/office/funções-do-excel-por-categoria-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb — consultado em 2026-11-02", "Microsoft. Função TAXA — https://support.microsoft.com/pt-br/office/taxa-função-taxa-9f665657-4a7e-4bb7-a030-83fc59e748ce — consultado em 2026-11-24"]
+notas: "O material-base manda habilitar a guia Desenvolvedor pela Central de Confiabilidade, o que está errado (é em Personalizar Faixa de Opções); mantive o caminho certo."
+costura: "feita"
 origem: [{"trecho": "informatica/a06/s12", "partes": ["Diagnóstico e Resolução de Códigos de Erro no Excel", "Macros e Automação em Visual Basic for Applications (VBA)", "Integração de Dados Externos via Conexão ODBC", "Higienização e Análise Exploratória de Dados (AED)", "Questões Comentadas"]}]
-blocos: [{"titulo": "Diagnóstico e Resolução de Códigos de Erro no Excel", "trecho": "informatica/a06/s12"}, {"titulo": "Macros e Automação em Visual Basic for Applications (VBA)", "trecho": "informatica/a06/s12"}, {"titulo": "Integração de Dados Externos via Conexão ODBC", "trecho": "informatica/a06/s12"}, {"titulo": "Higienização e Análise Exploratória de Dados (AED)", "trecho": "informatica/a06/s12"}, {"titulo": "Questões Comentadas", "trecho": "informatica/a06/s12"}]
+blocos: [{"titulo": "Diagnóstico e Resolução de Códigos de Erro no Excel", "trecho": "informatica/a06/s12"}, {"titulo": "Macros e Automação em Visual Basic for Applications (VBA)", "trecho": "informatica/a06/s12"}, {"titulo": "Integração de Dados Externos via Conexão ODBC", "trecho": "informatica/a06/s12"}, {"titulo": "Higienização e Análise Exploratória de Dados (AED)", "trecho": "informatica/a06/s12"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Quando uma fórmula falha, o Excel responde com um código iniciado por `#`, e cada código aponta uma causa. Para repetir tarefas, o programa grava **macros**. Para trabalhar com bases grandes ou sujas, conecta-se a bancos de dados e oferece ferramentas de limpeza e de análise. As provas pedem a causa de cada erro, o formato de arquivo que guarda macros, os atalhos do ambiente de programação e o efeito de comandos como *Remover Duplicatas*. As descrições seguem o Excel do Microsoft 365 em português.
+
+> [!objetivos]
+> - Associar cada código de erro à sua causa e à correção.
+> - Gravar, executar e salvar macros, reconhecendo o papel do VBA.
+> - Explicar para que serve a conexão ODBC.
+> - Tratar células vazias e registros duplicados antes de analisar os dados.
 
 ## Diagnóstico e Resolução de Códigos de Erro no Excel
 
-Durante o desenvolvimento de planilhas complexas, falhas sintáticas, referências inconsistentes ou tipos de dados incompatíveis interrompem a avaliação normal das fórmulas. Quando isso ocorre, o Microsoft Excel exibe códigos de erro específicos iniciados pelo caractere `#`.
+Nomes digitados errado, referências perdidas ou tipos de dados incompatíveis impedem o cálculo. Nesses casos, o Excel mostra um código iniciado pelo caractere `#`.
 
-Compreender o significado exato de cada código e saber como solucioná-lo é uma das competências mais exigidas em certames públicos.
+Saber o que cada código significa permite corrigir a fórmula sem tentativa e erro.
 
-```mermaid Taxonomia de Erros no Microsoft Excel
+O esquema reúne os códigos mais cobrados.
+
+```mermaid Códigos de erro do Excel
 flowchart TD
-    E["Codigos de Erro no Excel"] --> E1["#DIV/0!: divisor zero ou vazio"]
-    E --> E2["#VALOR!: tipo de dado incompativel"]
-    E --> E3["#REF!: referencia de celula excluida"]
-    E --> E4["#NOME?: funcao ou texto nao reconhecido"]
-    E --> E5["#N/D: valor nao localizado na busca"]
-    E --> E6["#NUM!: calculo invalido ou extrapolacao"]
-    E --> E7["#NULO!: intersecao de intervalos inexistente"]
+    E["Códigos de erro"] --> E1["#DIV/0!: divisor zero ou vazio"]
+    E --> E2["#VALOR!: tipo de dado incompatível"]
+    E --> E3["#REF!: referência de célula excluída"]
+    E --> E4["#NOME?: nome não reconhecido"]
+    E --> E5["#N/D: valor não localizado"]
+    E --> E6["#NÚM!: número inválido"]
+    E --> E7["#NULO!: interseção vazia"]
     E --> E8["#####: coluna estreita ou data negativa"]
 ```
 
 ### O Alerta Visual `#####`
 
-O preenchimento da célula por caracteres cardinais (`#####`) não configura tecnicamente uma falha sintática na fórmula, mas sim um alerta visual de exibição da interface gráfica.
+A célula preenchida com cerquilhas (`#####`) não indica erro de escrita na fórmula. É um aviso de que o valor não pode ser exibido.
 
 Existem duas causas fundamentais para o surgimento de `#####`:
 1. **Largura insuficiente da coluna**: a célula abriga um número formatado, uma data ou um percentual cujo comprimento visual excede a largura física da coluna. Para corrigir, basta dar um clique duplo sobre a divisória direita do cabeçalho da coluna (AutoAjuste) ou arrastá-la manualmente para a direita.
@@ -44,16 +52,16 @@ Existem duas causas fundamentais para o surgimento de `#####`:
 
 ### O Erro `#DIV/0!` (Divisão por Zero)
 
-O código `#DIV/0!` denuncia uma violação aritmética clássica: uma fórmula tenta dividir um número por zero ou aponta para uma célula que se encontra totalmente em branco ou sem conteúdo numérico.
+O código `#DIV/0!` aparece quando uma fórmula tenta dividir um número por zero ou aponta para uma célula que se encontra totalmente em branco ou sem conteúdo numérico.
 
 No Excel, uma célula vazia é interpretada como número zero quando utilizada em operações puramente matemáticas. Portanto, se a fórmula `=A1/B1` for executada com a célula `B1` em branco, o programa acusará `#DIV/0!`.
 
-Para prevenir a exibição desse código em relatórios oficiais, o operador deve blindar a fórmula com funções lógicas:
+Para evitar que o código apareça em relatórios, use funções lógicas:
 - Utilizando a função `SEERRO`: `=SEERRO(A1/B1; 0)` ou `=SEERRO(A1/B1; "Não aplicável")`.
 - Utilizando a função `SE`: `=SE(B1=0; "Pendente"; A1/B1)`.
 
 > [!atencao]
-> Uma célula em branco no denominador atua como zero e dispara `#DIV/0!`. Para relatórios profissionais, sempre envolva operações divisionais na função `=SEERRO()`, preservando a estética da planilha.
+> Uma célula em branco no divisor vale zero e gera `#DIV/0!`. `SEERRO` esconde qualquer erro, inclusive um nome digitado errado; teste o divisor com `SE` quando quiser tratar só a divisão por zero.
 
 ### O Erro `#VALOR!` (Incompatibilidade de Tipos)
 
@@ -62,7 +70,7 @@ O erro `#VALOR!` manifesta-se quando um operador aritmético recebe argumentos d
 Ocorre comumente nas seguintes situações:
 - Tentar somar algebricamente um numeral com uma cadeia de texto puro: `=10 + "viatura"`.
 - Fornecer um texto alfanumérico longo para uma função que exige rigorosamente valores lógicos ou matrizes numéricas.
-- Deixar de fornecer o ponto e vírgula delimitador entre argumentos em chamadas manuais.
+- Informar um texto onde a função espera um número, como em `=RAIZ("abc")`.
 
 Para evitar o erro `#VALOR!` em somatórios, recomenda-se utilizar funções nativas em vez de operadores diretos. A expressão `=SOMA(A1; B1)` ignora células que contenham textos, ao passo que a fórmula direta `=A1 + B1` retornará `#VALOR!` se `B1` contiver texto.
 
@@ -75,23 +83,24 @@ Situações típicas geradoras de `#REF!`:
 - Copiar e colar uma fórmula com referências relativas para uma posição que extrapolaria os limites da grade da planilha (por exemplo, copiar uma fórmula que referencia uma célula acima para a linha 1).
 
 > [!pegadinha]
-> Cuidado: limpar o conteúdo de uma célula (pressionando a tecla `Delete`) não gera `#REF!`. Ao apagar o conteúdo, a célula continua existindo na coordenada e passa a valer zero. O erro `#REF!` só se manifesta quando a célula, linha ou coluna é **excluída estruturalmente** da grade (ou movida de forma a romper o apontamento).
+> Limpar o conteúdo de uma célula (pressionando a tecla `Delete`) não gera `#REF!`. Ao apagar o conteúdo, a célula continua existindo na coordenada e passa a valer zero. O erro `#REF!` só se manifesta quando a célula, linha ou coluna é **excluída estruturalmente** da grade (ou movida de forma a romper o apontamento).
 
 ### O Erro `#NOME?` (Termo Desconhecido)
 
-O erro `#NOME?` informa que o interpretador do Excel não reconheceu uma palavra escrita na fórmula.
+O erro `#NOME?` informa que o Excel não reconheceu uma palavra da fórmula.
 
 As causas mais frequentes envolvem:
 1. **Erro de digitação no nome de uma função nativa**: digitar `=SOM(A1:A10)` em vez de `=SOMA(A1:A10)`, ou `=PROCVV(...)` em vez de `=PROCV(...)`.
 2. **Omissão de aspas duplas em textos**: digitar `=SE(A1=Aprovado; 1; 0)` sem aspas em torno da palavra "Aprovado". O Excel assume que "Aprovado" é o nome de um intervalo nomeado inexistente na planilha e dispara `#NOME?`.
 3. **Erros ortográficos em intervalos nomeados**: referenciar uma tabela pelo nome `TabelaVendas` quando o nome formalmente cadastrado no Gerenciador de Nomes é `TabVendas`.
-4. **Omissão de dois-pontos em intervalos contínuos**: escrever `=SOMA(A1 A10)` sem pontuação intermediária pode gerar `#NULO!` ou `#NOME?` a depender da sintaxe.
+
+Já a falta dos dois-pontos, como em `=SOMA(A1 A10)`, não gera `#NOME?`: o espaço é lido como operador de interseção, e o resultado é `#NULO!`.
 
 ### O Erro `#N/D` (Dado Não Disponível)
 
 O identificador `#N/D` (*Não Disponível* ou *Not Available*) surge predominantemente em funções de pesquisa e referência, como `PROCV`, `PROCH`, `PROCX` e `CORRESP`.
 
-Indica que o algoritmo de busca funcionou perfeitamente, mas o valor procurado simplesmente não foi localizado dentro da matriz de consulta selecionada.
+Indica que o valor procurado não foi encontrado na área de consulta.
 
 Para contornar o impacto visual do erro `#N/D`, o operador utiliza:
 - A função específica `É.NÃO.DISP()` em testes lógicos.
@@ -100,8 +109,10 @@ Para contornar o impacto visual do erro `#N/D`, o operador utiliza:
 
 ### Os Erros `#NÚM!` e `#NULO!`
 
-- **`#NÚM!`**: aponta argumentos numéricos inválidos ou cálculos que extrapolam a capacidade computacional do Excel. Ocorre ao tentar calcular a raiz quadrada de um número negativo por meio de `=RAIZ(-25)` sem suporte a números complexos, ou quando uma rotina iterativa (como a função `TAXA`) não converge após centenas de tentativas lógicas.
-- **`#NULO!`**: manifesta-se quando a fórmula tenta apurar a interseção espacial entre dois intervalos geométricos que não possuem nenhuma célula em comum. No Excel, o operador de interseção é o caractere de **espaço em branco**. A fórmula `=SOMA(A1:B2 C3:D4)` resulta em `#NULO!`, pois as áreas `A1:B2` e `C3:D4` não se tocam.
+- **`#NÚM!`**: indica argumento numérico inválido ou resultado fora dos limites do Excel. Ocorre em `=RAIZ(-25)` ou quando um cálculo por tentativas, como o da função `TAXA`, não chega a uma resposta em 20 iterações.
+- **`#NULO!`**: aparece quando a fórmula pede a interseção de dois intervalos que não têm célula em comum. No Excel, o operador de interseção é o caractere de **espaço em branco**. A fórmula `=SOMA(A1:B2 C3:D4)` resulta em `#NULO!`, pois as áreas `A1:B2` e `C3:D4` não se tocam.
+
+A tabela liga código, causa e correção.
 
 | Código de Erro | Causa Primária | Cenário Prático Típico | Ação Corretiva Recomendada |
 |---|---|---|---|
@@ -114,30 +125,30 @@ Para contornar o impacto visual do erro `#N/D`, o operador utiliza:
 | `#NÚM!` | Número inválido ou cálculo infinito | Raiz de negativo ou iteração divergente | Validar limites e sinais dos argumentos |
 | `#NULO!` | Interseção geométrica vazia | Espaço entre intervalos que não se tocam | Substituir espaço por ponto e vírgula |
 
----
-
 ## Macros e Automação em Visual Basic for Applications (VBA)
 
-A rotina de servidores públicos envolve tarefas repetitivas, como importar relatórios diários de boletins de ocorrência, aplicar formatações padronizadas e gerar tabelas consolidadas. O Microsoft Excel disponibiliza mecanismos avançados de automação que eliminam retrabalho e reduzem falhas operacionais.
+Quem monta o mesmo relatório toda semana repete os mesmos cliques. A macro faz essa repetição por você, com menos erros e resultado padronizado.
 
 ### O Que É uma Macro?
 
 Uma **Macro** é uma sequência gravada de comandos e instruções que executa automaticamente ações previamente definidas pelo usuário. Ela permite que uma sequência complexa de dezenas de cliques e formatações seja disparada instantaneamente por meio de um único atalho de teclado ou clique em um botão gráfico.
 
-```mermaid Ciclo de Criacao e Execucao de Macros
+O fluxo vai da gravação à execução.
+
+```mermaid Criação e execução de uma macro
 flowchart TD
-    M["Necessidade de Automacao"] --> G["Ativar Guia Desenvolvedor"]
-    G --> R["Acionar Gravador de Macros"]
-    R --> A["Executar Acoes na Planilha"]
-    A --> S["Parar Gravacao"]
-    S --> C["Excel Gera Codigo VBA Automatico"]
-    C --> E["Salvar como Arquivo .xlsm"]
-    E --> X["Disparo via Atalho ou Botao"]
+    M["Tarefa repetitiva"] --> G["Exibir a guia Desenvolvedor"]
+    G --> R["Gravar Macro"]
+    R --> A["Executar as ações"]
+    A --> S["Parar Gravação"]
+    S --> C["Excel gera o código VBA"]
+    C --> E["Salvar como .xlsm"]
+    E --> X["Executar por atalho ou botão"]
 ```
 
 ### A Guia Desenvolvedor e o Atalho `Alt + F11`
 
-Por padrão de instalação do Microsoft Office, a guia **Desenvolvedor** vem **oculta** na Faixa de Opções para evitar que usuários leigos alterem scripts do sistema. 
+Por padrão de instalação do Microsoft Office, a guia **Desenvolvedor** vem **oculta** na Faixa de Opções e precisa ser ativada. 
 
 Para torná-la visível:
 1. Acesse o menu **Arquivo** > **Opções**.
@@ -145,7 +156,7 @@ Para torná-la visível:
 3. Na coluna de guias principais, marque a caixa de seleção correspondente à guia **Desenvolvedor** e confirme com **OK**.
 
 No grupo **Código** da guia Desenvolvedor, o usuário encontra os botões:
-- **Visual Basic**: abre o editor integrado de desenvolvimento. O atalho de teclado universal para invocar o ambiente Visual Basic é **`Alt + F11`**.
+- **Visual Basic**: abre o editor integrado de desenvolvimento. O atalho para abri-lo é **`Alt + F11`**.
 - **Macros**: lista as macros gravadas na pasta de trabalho e permite executá-las, editá-las ou excluí-las (atalho **`Alt + F8`**).
 - **Gravar Macro**: inicia a gravação passo a passo de todas as ações executadas na interface.
 - **Usar Referências Relativas**: define se a macro atuará nas coordenadas físicas fixas da gravação ou em relação à célula ativa.
@@ -153,16 +164,24 @@ No grupo **Código** da guia Desenvolvedor, o usuário encontra os botões:
 > [!bizu]
 > Memorize os dois atalhos centrais da automação: `Alt + F11` abre o editor do Visual Basic (VBE), enquanto `Alt + F8` abre a janela para executar ou gerenciar macros existentes.
 
-### O Formato de Arquivo Obrigatório: `.xlsm`
+Ao iniciar a gravação, o Excel pede o **nome da macro** (sem espaços), uma **tecla de atalho** opcional, o **local de armazenamento** (esta pasta de trabalho, uma nova pasta ou a Pasta de Trabalho Pessoal de Macros) e uma descrição. Tudo o que for feito depois é registrado até o comando *Parar Gravação*.
 
-A segurança do ambiente corporativo exige blindagem contra códigos maliciosos que possam ser embutidos em pastas de trabalho. Por essa razão, a Microsoft adota uma política rigorosa de extensão de arquivos:
+### Segurança e modo de segurança
+
+Macros podem carregar código malicioso. Por isso, o Excel controla a execução delas na **Central de Confiabilidade** (*Arquivo > Opções*), em *Configurações de Macro*. Habilite apenas macros de origem conhecida.
+
+Se o Excel travar por causa de um suplemento ou arquivo de inicialização, é possível abri-lo em **modo de segurança**: mantenha a tecla `Ctrl` pressionada ao iniciar o programa, ou use o comando `excel.exe /safe`.
+
+### O Formato de Arquivo para Macros: `.xlsm`
+
+A extensão do arquivo mostra se ele pode guardar macros:
 
 - **`.xlsx`**: formato padrão do Excel moderno. Suporta planilhas, tabelas, fórmulas e gráficos, mas **bloqueia compulsoriamente** o armazenamento de códigos de macro. Se um usuário gravar uma macro em uma planilha comum e salvá-la como `.xlsx`, o Excel exibirá um aviso enfático e **descartará definitivamente todo o código VBA gravado**.
-- **`.xlsm`**: Pasta de Trabalho Habilitada para Macro do Excel. É o único formato padrão aberto que preserva integralmente as rotinas de macro e módulos de código VBA para execuções futuras.
+- **`.xlsm`**: Pasta de Trabalho Habilitada para Macro do Excel. É o formato usual para guardar macros e módulos de VBA.
 - **`.xlsb`**: Pasta de Trabalho Binária do Excel. Também aceita macros e apresenta carregamento acelerado para matrizes de dados de grande porte.
 
 > [!pegadinha]
-> Esta é uma das pegadinhas mais clássicas de informática em concursos: a banca afirma que o formato padrão `.xlsx` preserva scripts e macros desenvolvidos no VBA. Isso é incorreto. Para armazenar e executar rotinas de macro, o arquivo precisa ser formalmente gravado na extensão `.xlsm`.
+> Um item clássico afirma que o formato padrão `.xlsx` preserva macros. Está errado. Para guardar macros, salve em um formato habilitado, como `.xlsm` ou `.xlsb`.
 
 ### O Ambiente Visual Basic for Applications (VBA)
 
@@ -170,31 +189,36 @@ Quando uma macro é gravada ou editada, o Excel converte as ações do usuário 
 
 Ao pressionar `Alt + F11`, o usuário é apresentado ao ambiente VBE (*Visual Basic Editor*), composto por três áreas principais:
 
-```mermaid Estrutura da Janela do Editor VBA
+O esquema mostra as áreas do editor.
+
+```mermaid Áreas do editor VBA
 flowchart TD
     VBE["Ambiente VBE (Alt + F11)"] --> PE["Project Explorer"]
     VBE --> PW["Properties Window"]
     VBE --> CW["Code Window"]
-    PE --> PE1["Hierarquia de pastas, abas e modulos"]
-    PW --> PW1["Propriedades visuais e comportamentais"]
-    CW --> CW1["Editor de texto dos procedimentos Sub e Function"]
+    PE --> PE1["Pastas, planilhas e módulos"]
+    PW --> PW1["Propriedades do item selecionado"]
+    CW --> CW1["Código dos procedimentos Sub e Function"]
 ```
 
 1. **Project Explorer**: painel hierárquico com pastas, abas de planilha e a pasta `Módulos` com os scripts de macro.
 2. **Properties Window**: janela para configurar atributos visuais e operacionais de formulários e componentes.
 3. **Code Window**: editor textual onde rotinas delimitadas por `Sub` e `End Sub` são escritas.
 
-O VBA suporta variáveis, laços (`For...Next`), estruturas condicionais (`If...Then`) e caixas interativas (`MsgBox` e `InputBox`).
+O VBA é uma linguagem de programação: tem variáveis, laços (`For...Next`), condições (`If...Then`) e caixas de diálogo (`MsgBox` e `InputBox`). Fórmulas calculam dentro das células; o VBA também formata, cria relatórios e interage com o usuário.
 
----
+> [!exemplo]
+> Uma macro simples pode ser escrita assim no editor: um procedimento que começa em `Sub Destacar()`, contém a instrução que pinta a seleção e termina em `End Sub`. Atribuída a um botão, ela repete a formatação com um clique.
 
 ## Integração de Dados Externos via Conexão ODBC
 
-Em ambientes corporativos e centros de computação das polícias civis e militares, os dados operacionais volumosos raramente residem em simples arquivos locais de planilha. Eles são gerenciados por Sistemas Gerenciadores de Bancos de Dados (SGBD) robustos, como Oracle, PostgreSQL, Microsoft SQL Server e MySQL.
+Grandes volumes de dados costumam ficar em um **Sistema Gerenciador de Banco de Dados** (SGBD), o programa que armazena e controla as bases, como Oracle, PostgreSQL, Microsoft SQL Server ou MySQL.
 
-Para interligar a planilha a essas matrizes corporativas sem exigir transcrição manual ou exportações diárias estáticas, o Microsoft Excel implementa a tecnologia **ODBC**.
+Para analisar esses dados sem digitá-los de novo, o Excel pode usar a tecnologia **ODBC**.
 
-```mermaid Arquitetura de Integracao ODBC
+O esquema mostra o caminho entre a planilha e o banco.
+
+```mermaid Caminho da conexão ODBC
 flowchart LR
     A["Microsoft Excel"] <-->|Driver ODBC Padronizado| B["Gerenciador de Driver ODBC"]
     B <-->|Rede / TCP-IP| C["Banco de Dados Corporativo"]
@@ -202,108 +226,94 @@ flowchart LR
 
 ### O Que É a Conectividade ODBC?
 
-A sigla **ODBC** (*Open Database Connectivity*) designa uma interface de software de padrão aberto desenvolvida para permitir que aplicações tabulares e de análise se comuniquem com sistemas de bancos de dados heterogêneos.
+**ODBC** (*Open Database Connectivity*) é uma interface padronizada, lançada pela Microsoft, que permite a um aplicativo acessar bancos de dados de fabricantes diferentes.
 
-Por meio de drivers específicos instalados no sistema operacional (como o Driver ODBC do PostgreSQL ou do SQL Server), o Excel envia requisições em linguagem SQL para o servidor remoto e traz tabelas inteiras para a memória da planilha.
+A ligação depende de um **driver** do banco instalado no computador. Com ele, o Excel envia consultas, em geral em linguagem SQL, e recebe as tabelas para análise.
 
 ### Benefícios Operacionais da Conexão ODBC
 
-- **Desacoplamento e Segurança**: a planilha consome consultas sem sobrecarregar o banco corporativo.
+- **Dados na origem**: a planilha consulta o banco sem que alguém precise copiar os registros à mão.
 - **Atualização Dinâmica**: na guia **Dados**, o botão **Atualizar Tudo** (`Ctrl + Alt + F5`) sincroniza os números com a base remota.
 - **Integração com Power Query**: no Excel moderno, o grupo **Obter e Transformar Dados** permite filtrar e transformar dados antes da carga na planilha.
 
----
-
 ## Higienização e Análise Exploratória de Dados (AED)
 
-A atividade de inteligência policial e o planejamento governamental exigem a manipulação de matrizes de dados antes de sua submissão a modelos estatísticos e decisões de comando. Dados brutos frequentemente apresentam campos vazios, registros duplicados e inconsistências de preenchimento.
+Dados recém-coletados costumam ter campos vazios, registros repetidos e grafias diferentes. Analisar sem corrigir isso leva a conclusões erradas.
 
 A esse processo inicial dá-se o nome de **higienização** (*data cleaning*), etapa preparatória indispensável para a **Análise Exploratória de Dados** (AED ou *Exploratory Data Analysis - EDA*).
 
-```mermaid Fluxo de Higienizacao e Analise Exploratoria
+O fluxo mostra a ordem usual do trabalho.
+
+```mermaid Limpeza e análise exploratória
 flowchart LR
-    A["Dados Brutos Incompletos"] --> B["Tratamento de Celulas Vazias"]
-    B --> C["Remocao de Duplicatas"]
-    C --> D["Estatistica Descritiva (Media, Mediana)"]
-    D --> E["Tabelas Dinamicas e Graficos Diagnosticos"]
+    A["Dados Brutos Incompletos"] --> B["Tratar células vazias"]
+    B --> C["Remover duplicatas"]
+    C --> D["Estatística descritiva"]
+    D --> E["Tabelas dinâmicas e gráficos"]
 ```
 
 ### Tratamento de Células Vazias e Incompletas
 
 Registros nulos ou em branco comprometem cálculos de médias aritméticas e filtros consolidados. O Excel oferece ferramentas dedicadas para localizar e tratar essas ocorrências:
 
-1. **Localização Rápida**: por meio do atalho `Ctrl + G` (comando *Ir Para*), clicando no botão **Especial** e marcando a opção **Em branco**. O Excel seleciona simultaneamente todas as células vazias da tabela, permitindo preenchê-las com zero ou texto padronizado em lote pressionando `Ctrl + Enter`.
+1. **Localização Rápida**: por meio do atalho `Ctrl + G` (comando *Ir Para*), clicando no botão **Especial** e marcando a opção **Em branco**. O Excel seleciona simultaneamente todas as células vazias da tabela. Digitando um valor e confirmando com `Ctrl + Enter`, todas recebem o mesmo conteúdo.
 2. **Funções Lógicas e Estatísticas**:
    - `=ÉCÉL.VAZIA(célula)`: retorna `VERDADEIRO` se a coordenada especificada estiver completamente sem dados.
    - `=CONTAR.VAZIO(intervalo)`: totaliza a quantidade de células vazias dentro de uma matriz delimitada.
-3. **Filtragem por Vazios**: os filtros automáticos de coluna incluem a opção "(Vazias)" na parte inferior da lista de seleção, permitindo isolar e corrigir registros faltantes de forma imediata.
+3. **Filtragem por Vazios**: os filtros de coluna incluem a opção "(Vazias)" na lista de seleção, o que isola os registros incompletos.
+4. **Formatação Condicional**: uma regra com a fórmula `=ÉCÉL.VAZIA(A2)` colore as células sem conteúdo.
+5. **Substituição por fórmula**: `=SE(A2=""; "Sem registro"; A2)` mostra um texto padrão em outra coluna quando A2 está vazia.
 
 ### Identificação e Remoção de Registros Duplicados
 
-A inserção inadvertida de boletins de ocorrência idênticos distorce a contabilidade das estatísticas criminais.
+Um mesmo registro lançado duas vezes infla somas e contagens.
 
-O Excel dispõe de dois métodos principais para tratar duplicidades:
+Há várias formas de tratar duplicidades:
 - **Identificação Visual via Formatação Condicional**: na guia Página Inicial, o comando *Regras de Realce das Células > Valores Duplicados* pinta as células com registros repetidos com fundo colorido, permitindo auditoria visual antes da exclusão física.
-- **Exclusão Definitiva via Ferramenta Nativa**: na guia **Dados**, grupo Ferramentas de Dados, o botão **Remover Duplicatas** abre uma caixa de diálogo na qual o usuário seleciona quais colunas devem ser comparadas para atestar a identidade de um registro. O programa compara as linhas selecionadas, apaga compulsoriamente os registros idênticos posteriores e mantém apenas a primeira ocorrência encontrada, exibindo um balanço final com o total de linhas excluídas e remanescentes.
+- **Exclusão Definitiva via Ferramenta Nativa**: na guia **Dados**, grupo Ferramentas de Dados, o botão **Remover Duplicatas** abre uma caixa de diálogo na qual o usuário seleciona quais colunas devem ser comparadas para atestar a identidade de um registro. O programa apaga as repetições posteriores, mantém a primeira ocorrência e informa quantas linhas foram removidas e quantas restaram.
+- **Contagem com CONT.SE**: `=CONT.SE(A:A; A2)` maior que 1 mostra que o valor de A2 se repete.
+- **Primeira ocorrência**: `=SE(CONT.SE(A$2:A2; A2)=1; "Único"; "Repetido")`, copiada para baixo, marca como único só o primeiro aparecimento. Depois, basta filtrar.
+- **Tabela dinâmica**: colocando o mesmo campo em Linhas e em Valores, com contagem, os itens com total maior que 1 são repetidos.
+
+> [!atencao]
+> *Remover Duplicatas* **exclui** dados; o filtro e a formatação condicional apenas os escondem ou destacam. Confira as colunas escolhidas antes de confirmar.
+
+### Padronização e relacionamento de dados
+
+Antes da análise, `ARRUMAR` retira espaços excedentes e `SUBSTITUIR` troca caracteres indesejados. Funções como `ESQUERDA`, `DIREITA` e `DATA` ajudam a separar e a converter conteúdos. Para juntar informações de tabelas diferentes, usam-se funções de pesquisa, como `PROCV`, ou o **Power Query**, que importa, transforma e combina fontes externas.
 
 ### Métodos de Análise Exploratória de Dados (AED)
 
-Uma vez higienizada a matriz, o analista procede à caracterização estatística das variáveis por meio de técnicas descritivas:
+Com os dados limpos, a análise exploratória resume e mostra o comportamento deles:
 
-- **Medidas de Tendência Central**: cálculo de `=MÉDIA()` e `=MED()` para compreender o centro da distribuição. Em distribuições assimétricas com valores extremos discrepantes (outliers), a mediana retrata a realidade operacional com maior fidedignidade que a média.
+- **Medidas de Tendência Central**: cálculo de `=MÉDIA()` e `=MED()` para compreender o centro da distribuição. Em distribuições assimétricas com valores extremos discrepantes (outliers), a mediana representa melhor o valor típico que a média.
 - **Medidas de Dispersão**: uso de `=DESVPAD.A()` e `=DESVPAD.P()` para apurar a variabilidade em torno da média amostral.
-- **Segmentação por Tabelas Dinâmicas**: cruzamento multifatorial instantâneo de categorias para identificar tendências históricas de atendimento e sazonalidades criminais.
+- **Segmentação por Tabelas Dinâmicas**: cruzamento multifatorial instantâneo de categorias para identificar tendências e variações por época.
 - **Representação Gráfica Diagnóstica**: geração de histogramas para visualizar a frequência dos dados em classes uniformes e diagramas de caixa (boxplots) para identificar visualmente discrepâncias e valores atípicos.
 
----
+## Mapa da seção
 
-## Questões Comentadas
+A tabela resume os pontos cobrados de cada assunto.
 
-### Questão 1 (Adaptada)
-Durante o preenchimento de uma planilha orçamentária do Corpo de Bombeiros Militar, um operador digitou a fórmula `=SOMA(B2:B10)` em uma determinada célula. Ao pressionar a tecla Enter, a célula passou a exibir imediatamente a representação textual `#####`. O operador verificou que os números contidos no intervalo de soma eram todos positivos. Diante desse cenário, a conduta técnica correta para solucionar o problema visual consiste em:
-A) Inserir uma função SEERRO envolvendo a fórmula, pois houve divisão por zero.
-B) Ajustar a largura física da coluna para a direita, pois o espaço é estreito para acomodar o numeral formatado.
-C) Habilitar a execução de macros no arquivo salvando-o na extensão `.xlsm`.
-D) Excluir as linhas que contenham textos alfanuméricos incompatíveis com o operador de adição.
-E) Reconfigurar os drivers de conexão ODBC com o banco corporativo do órgão.
+| Assunto | Ponto central | Onde ou como |
+| --- | --- | --- |
+| Erros | Cada código indica uma causa | Célula com a fórmula |
+| Macro | Grava e repete ações | Guia Desenvolvedor, `Alt + F8` |
+| VBA | Linguagem das macros | Editor aberto com `Alt + F11` |
+| Formatos | `.xlsx` não guarda macros | Usar `.xlsm` ou `.xlsb` |
+| ODBC | Acesso a bancos de dados | Exige driver |
+| Células vazias | Localizar e tratar | Ir Para Especial, filtro, funções |
+| Duplicatas | Identificar ou excluir | Formatação, `CONT.SE`, Remover Duplicatas |
+| Análise exploratória | Resumir e visualizar | Funções, tabela dinâmica, gráficos |
 
-**Gabarito: B**
+### Para fixar
 
-**Comentário detalhado:**
-A exibição de uma sequência de caracteres cardinais (`#####`) ocorre quando a coluna da planilha é fisicamente estreita demais para acomodar dígitos numéricos, datas ou percentuais formatados, ou quando uma operação resulta em datas negativas no sistema 1900. Como o enunciado esclarece que todos os números somados eram positivos, o resultado da soma é positivo e o erro decorre unicamente de limitação de largura da coluna. Para corrigir, basta alargar a coluna, efetuando um clique duplo na divisória do cabeçalho ou arrastando-a. As demais alternativas tratam de erros distintos (`#DIV/0!`, `#VALOR!`, etc.).
-
----
-
-### Questão 2 (Adaptada)
-Um analista desenvolveu uma macro complexa no Microsoft Excel para automatizar a consolidação de relatórios mensais de ocorrências. Ele gravou os procedimentos de formatação, testou o funcionamento da rotina com sucesso e, em seguida, salvou a pasta de trabalho utilizando a extensão padrão `.xlsx`. No dia seguinte, ao reabrir o arquivo para dar continuidade aos trabalhos, o analista constatou que a macro não constava mais no menu de execução. O que causou essa perda do script automatizado?
-A) O Excel exige obrigatoriamente permissão de administrador no Windows para gravar macros.
-B) O formato `.xlsx` bloqueia códigos de macro e descarta compulsoriamente rotinas VBA ao salvar o arquivo.
-C) O editor VBE corrompeu os módulos de código devido ao atalho de teclado `Alt + F11`.
-D) Faltou configurar a conexão ODBC para sincronizar a macro com o banco de dados.
-E) O aplicativo entrou em modo de compatibilidade binária descartando a guia Desenvolvedor.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-O formato de arquivo padrão do Microsoft Excel moderno (`.xlsx`) foi concebido sem suporte a códigos executáveis como medida fundamental de segurança da informação contra scripts maliciosos. Quando um usuário salva um arquivo que contém rotinas em VBA com a extensão `.xlsx`, o aplicativo exibe uma janela de alerta e, caso o salvamento continue nesse padrão, descarta de forma irrevogável todas as macros gravadas. Para que as instruções automatizadas e procedimentos do VBA sejam armazenados de maneira íntegra, a pasta de trabalho deve ser formalmente salva com a extensão `.xlsm` (Pasta de Trabalho Habilitada para Macro).
-
----
-
-### Questão 3 (Inédita)
-Em uma planilha do Excel, o servidor executou a seguinte fórmula financeira:
-`=TAXA(12; -1000; 10000)`
-Considerando que a operação foi calculada com sucesso sem mensagens de erro, assinale a alternativa que descreve com exatidão o significado e o retorno dessa expressão:
-A) Calcula o total de meses necessários para acumular dez mil reais investindo mil reais mensais, retornando 10 meses.
-B) Apura o valor da prestação mensal devida em um financiamento de dez mil reais a doze por cento ao ano, retornando mil reais negativos.
-C) Determina a taxa periódica mensal de juros de uma anuidade de doze parcelas mensais de mil reais sobre o capital presente de dez mil reais, retornando cerca de 3% ao mês.
-D) Trata-se de uma anuidade antecipada que calcula o saldo residual futuro, retornando o erro `#NÚM!`.
-E) Executa um desconto financeiro comercial projetando o valor presente descontado, retornando aproximadamente 34.885 reais.
-
-**Gabarito: C**
-
-**Comentário detalhado:**
-A função `=TAXA(nper; pgto; vp; [vf]; [tipo]; [estimativa])` calcula a taxa de juros periódica de uma anuidade constante. No caso da fórmula `=TAXA(12; -1000; 10000)`, os parâmetros correspondem a 12 períodos mensais (`nper`), saída de caixa de 1.000 reais por mês (`pgto` com sinal negativo) e captação inicial presente de 10.000 reais (`vp` positivo). O resultado retornado pela avaliação iterativa do software aponta a taxa periódica mensal correspondente de equilíbrio financeiro, que é de aproximadamente 3,00% ao mês. A alternativa C sintetiza com exatidão matemática e conceitual a aplicação da função.
-
----
-
-[COSTURA: ## Mapa da seção e ### Para fixar]
+- `#DIV/0!` indica divisão por zero ou por célula vazia.
+- `#VALOR!` indica tipo de argumento inadequado; `#NOME?`, nome não reconhecido.
+- `#REF!` surge quando a célula referenciada é excluída, e não quando o conteúdo é apagado.
+- `#N/D` informa que o valor procurado não foi encontrado.
+- `#NULO!` resulta de interseção sem células em comum; `#####` pede coluna mais larga ou indica data negativa.
+- `Alt + F11` abre o editor do VBA e `Alt + F8` abre a lista de macros.
+- Salvar em `.xlsx` descarta as macros.
+- A conexão ODBC liga o Excel a bancos de dados por meio de um driver.
+- *Remover Duplicatas* exclui as repetições e mantém a primeira ocorrência.

@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/probabilidade-condicional",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-41",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m06/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3625973",
+      "gabarito": "A",
+      "comentario": "A condição é \"não é do sexo masculino\", isto é, mulher. Se 40% são homens, 60% são mulheres. Nutricionistas são 20% do total, dos quais 5% são homens, logo 15% são mulheres nutricionistas. A probabilidade condicional é P(nutricionista | mulher) = 15%/60% = 0,25, ou 25%. Note que a condição reduz o espaço amostral às mulheres, e por isso o denominador é 60%, e não 100%.",
+      "alternativas": {
+        "A": "Correta. Mulheres nutricionistas são 20% − 5% = 15%, e mulheres são 60%: 15/60 = 25%.",
+        "B": "Incorreta. 30% não decorre da divisão correta.",
+        "C": "Incorreta. 45% não decorre dos dados.",
+        "D": "Incorreta. 50% resultaria de dividir por 30% em vez de 60%.",
+        "E": "Incorreta. 55% não decorre dos dados."
+      },
+      "trecho": "estatistica/a06/s04"
+    },
+    {
+      "id": "tec_3631614",
+      "gabarito": "E",
+      "comentario": "O espaço amostral reduzido é o dos estudantes que praticam esporte, 120. Entre eles, 30 também tocam instrumento. A probabilidade condicional é 30/120 = 0,25, ou 25%. Não se usa o total de 200, pois a condição \"pratica esporte\" já restringe o espaço. A probabilidade sem condição de tocar instrumento seria 80/200 = 40%.",
+      "alternativas": {
+        "A": "Incorreta. 5% não decorre da razão 30/120.",
+        "B": "Incorreta. 10% não é a razão pedida; a condição restringe o espaço aos 120 que praticam esporte, e 30/120 = 25%.",
+        "C": "Incorreta. 15% é 30/200, que usa o total geral em vez dos praticantes de esporte.",
+        "D": "Incorreta. 20% não decorre da razão 30/120.",
+        "E": "Correta. P(instrumento | esporte) = 30/120 = 25%."
+      },
+      "trecho": "estatistica/a06/s04"
+    },
+    {
+      "id": "tec_3706527",
+      "gabarito": "E",
+      "comentario": "Para o projeto ser completamente aprovado, é preciso passar nas duas fases. Pela regra da multiplicação, P(F1 ∩ F2) = P(F1) · P(F2 | F1) = 0,80 · 0,75 = 0,60, ou 60%. A probabilidade nunca pode ser a soma 155%, pois passa de 100%. O valor 75% é só a probabilidade condicional da fase 2.",
+      "alternativas": {
+        "A": "Incorreta. 155% é a soma das duas probabilidades e passa de 100%, o que é impossível.",
+        "B": "Incorreta. 80% é a probabilidade só da fase 1.",
+        "C": "Incorreta. 75% é a probabilidade da fase 2 dada a aprovação na fase 1, e não a de aprovação completa.",
+        "D": "Incorreta. 70% não decorre do produto das duas probabilidades.",
+        "E": "Correta. 0,80 · 0,75 = 0,60, ou 60%."
+      },
+      "trecho": "estatistica/a06/s04"
+    }
+  ]
+}

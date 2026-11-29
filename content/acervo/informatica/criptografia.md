@@ -12,7 +12,7 @@ fontes: ["ISO/IEC 27001: Tecnologia da Informação - Técnicas de Segurança. A
 notas: ""
 costura: "pendente"
 origem: [{"trecho": "informatica/a02/s03", "partes": "todas"}, {"trecho": "informatica/a02/s04", "partes": ["Principais Algoritmos Criptográficos"]}]
-blocos: [{"titulo": "RIPTOLOGIA: Fundamentos da Ciência Criptológica", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia e Criptoanálise: Técnicas Clássicas de Cifragem", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia Simétrica (Chave Secreta ou Chave Privada)", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia Assimétrica (Chave Pública)", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia Híbrida: A Solução de Alta Performance na Internet", "trecho": "informatica/a02/s03"}, {"titulo": "Principais Algoritmos Criptográficos", "trecho": "informatica/a02/s04"}]
+blocos: [{"titulo": "Criptologia: fundamentos da ciência criptológica", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia e Criptoanálise: Técnicas Clássicas de Cifragem", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia Simétrica (Chave Secreta ou Chave Privada)", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia Assimétrica (Chave Pública)", "trecho": "informatica/a02/s03"}, {"titulo": "Criptografia Híbrida: A Solução de Alta Performance na Internet", "trecho": "informatica/a02/s03"}, {"titulo": "Principais Algoritmos Criptográficos", "trecho": "informatica/a02/s04"}]
 ---
 A proteção de dados sigilosos e a garantia de autenticidade documental nas instituições policiais e de emergência exigem o domínio das ciências criptográficas. Seja no envio de mandados de busca e apreensão pelas redes policiais, seja na preservação de laudos periciais eletrônicos, o sigilo das comunicações repousa sobre algoritmos matemáticos complexos. Esta seção disseca os fundamentos da criptologia, contrastando as técnicas de ocultação de mensagens, o paradigma clássico de chave secreta compartilhada e a revolução matemática da criptografia assimétrica de chaves públicas.
 
@@ -23,9 +23,9 @@ A proteção de dados sigilosos e a garantia de autenticidade documental nas ins
 > - Compreender a criptografia assimétrica: dinâmica do par de chaves pública e privada, propriedades de sigilo e não repúdio.
 > - Analisar a arquitetura da criptografia híbrida aplicada em protocolos como TLS e HTTPS.
 
-## RIPTOLOGIA: Fundamentos da Ciência Criptológica
+## Criptologia: fundamentos da ciência criptológica
 
-A Criptologia (frequentemente grafada nos manuais históricos e apostilas sob a rubrica RIPTOLOGIA devido à omissão da letra capitular em diagramações antigas) é a ciência abrangente dedicada ao estudo das comunicações secretas e à salvaguarda dos fluxos de dados contra acessos indevidos. O vocábulo tem origem grega: decorre da junção de kryptos (oculto, escondido) e logos (estudo, tratado). Ela subdivide-se em dois ramos teóricos e práticos complementares:
+A Criptologia é a ciência abrangente dedicada ao estudo das comunicações secretas e à salvaguarda dos fluxos de dados contra acessos indevidos. O vocábulo tem origem grega: decorre da junção de kryptos (oculto, escondido) e logos (estudo, tratado). Ela subdivide-se em dois ramos teóricos e práticos complementares:
 
 1. **Criptografia**: arte e técnica de transformar uma mensagem legível (texto claro ou texto puro) em uma mensagem cifrada e incompreensível (texto cifrado ou criptograma), de modo que somente os destinatários legítimos que possuam a chave de decifragem correspondente consigam ler o texto original. Codificar e encriptar dados constituem os objetivos centrais deste ramo.
 2. **Criptoanálise**: estudo analítico e dedutivo de princípios e técnicas para recuperar o texto claro ou decifrar e decodificar mensagens sem o conhecimento legítimo prévio da chave secreta. Os criptoanalistas procuram vulnerabilidades matemáticas, padrões estatísticos ou falhas operacionais nos algoritmos implementados.
@@ -175,7 +175,7 @@ Quantidade de chaves = n * (n - 1) / 2
 | 100 usuários | 100 * 99 / 2 | 4.950 chaves secretas |
 | 1.000 usuários | 1.000 * 999 / 2 | 499.500 chaves secretas |
 
-O gerenciamento de quinhentas mil chaves secretas em uma corporação com mil agentes policiais torna o modelo simétrico puro inviável em redes abertas.
+O gerenciamento de quinhentas mil chaves secretas em uma instituição com mil agentes policiais torna o modelo simétrico puro inviável em redes abertas.
 
 ### Principais Algoritmos Simétricos
 
@@ -225,12 +225,12 @@ Quando Alice deseja enviar uma mensagem sigilosa para Bob:
 
 **Operação 2: Cifrar com a Chave Privada do Emissor (Garante Autenticidade e Não Repúdio)**
 
-Quando o comandante da operação precisa expedir uma ordem oficial para as guarnições policiais:
+Quando o gerente da operação precisa expedir uma ordem oficial para as equipes policiais:
 
 1. O emissor cifra o documento (ou o resumo criptográfico dele) utilizando a sua chave privada exclusiva.
-2. As guarnições recebem o arquivo e utilizam a chave pública do emissor (que todos conhecem) para decifrar o conteúdo.
+2. As equipes recebem o arquivo e utilizam a chave pública do emissor (que todos conhecem) para decifrar o conteúdo.
 3. Se a decifragem for bem-sucedida, resta comprovado que a mensagem partiu de fato do titular da chave privada, pois nenhuma outra chave do mundo conseguiria fazer a chave pública dele funcionar.
-4. **Resultado obtido**: garantia de **autenticidade** e, somada à verificação de integridade, garantia de **não repúdio (irretratabilidade)**. Ressalte-se que essa operação não proporciona sigilo (confidencialidade), uma vez que qualquer pessoa que disponha da chave pública do comandante poderá ler a ordem expedida.
+4. **Resultado obtido**: garantia de **autenticidade** e, somada à verificação de integridade, garantia de **não repúdio (irretratabilidade)**. Ressalte-se que essa operação não proporciona sigilo (confidencialidade), uma vez que qualquer pessoa que disponha da chave pública do gerente poderá ler a ordem expedida.
 
 > [!pegadinha]
 > Esta regra é cobrada intensamente em bancas examinadoras:
@@ -249,7 +249,7 @@ Ao contrário do modelo simétrico, o paradigma de chave pública simplifica eno
 
 Quantidade de chaves = 2 * n
 
-Em uma corporação policial com 1.000 oficiais:
+Em uma instituição policial com 1.000 servidores:
 - No modelo simétrico: seriam necessárias 499.500 chaves secretas compartilhadas.
 - No modelo assimétrico: são necessárias apenas 2.000 chaves no total (1.000 públicas disponibilizadas no catálogo e 1.000 privadas guardadas pelos respectivos donos).
 
@@ -305,7 +305,7 @@ sequenceDiagram
 ```
 
 > [!resolvido]
-> Questão de Concurso: Em uma corporação com 20 delegados de polícia, planeja-se adotar criptografia para comunicações individuais seguras entre quaisquer pares de delegados. Quantas chaves devem ser gerenciadas se for adotado (I) um sistema puramente simétrico e (II) um sistema puramente assimétrico?
+> Questão de Concurso: Em uma instituição com 20 delegados de polícia, planeja-se adotar criptografia para comunicações individuais seguras entre quaisquer pares de delegados. Quantas chaves devem ser gerenciadas se for adotado (I) um sistema puramente simétrico e (II) um sistema puramente assimétrico?
 > **Resolução Passo a Passo**:
 > 1. Para o sistema simétrico: aplica-se a fórmula de combinação simples n * (n - 1) / 2. Sendo n = 20, temos: 20 * 19 / 2 = 380 / 2 = 190 chaves secretas distintas.
 > 2. Para o sistema assimétrico: aplica-se a regra de par de chaves por participante, ou seja, 2 * n chaves. Sendo n = 20, temos: 2 * 20 = 40 chaves no total (20 chaves públicas e 20 chaves privadas).

@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "informatica/a02/s01", "partes": "todas"}]
 blocos: [{"titulo": "O Escopo Institucional da Segurança da Informação", "trecho": "informatica/a02/s01"}, {"titulo": "Arquitetura de Controles e Mecanismos de Proteção", "trecho": "informatica/a02/s01"}, {"titulo": "Terminologia Básica e Taxonomia de Riscos", "trecho": "informatica/a02/s01"}]
 ---
-A segurança da informação compreende a preservação das propriedades nucleares de disponibilidade, integridade, confidencialidade e autenticidade dos dados institucionais contra acessos indevidos, interceptações ilícitas e desastres operacionais. No serviço policial e militar, a salvaguarda de prontuários, ordens de operações e redes táticas exige defesas físicas, lógicas e administrativas integradas contra ataques cibernéticos modernos.
+A segurança da informação compreende a preservação das propriedades nucleares de disponibilidade, integridade, confidencialidade e autenticidade dos dados institucionais contra acessos indevidos, interceptações ilícitas e desastres operacionais. No serviço público, a salvaguarda de prontuários, ordens de operações e redes táticas exige defesas físicas, lógicas e administrativas integradas contra ataques cibernéticos modernos.
 
 > [!objetivos]
 > - Compreender a definição normativa da segurança da informação segundo a família ISO/IEC 27000 e o Decreto nº 9.637.
@@ -25,14 +25,14 @@ A segurança da informação compreende a preservação das propriedades nuclear
 
 ## O Escopo Institucional da Segurança da Informação
 
-A disciplina de Segurança da Informação, grafada em materiais de referência histórica e registros de digitalização como EGURANÇA DA NFORMAÇÃO, vai muito além da simples proteção de arquivos digitais em discos rígidos locais. Ela atua como um sistema integrado de governança corporativa. Sua meta primordial consiste em resguardar qualquer patrimônio informativo que possua valor estratégico para a corporação militar e órgãos públicos.
+A disciplina de Segurança da Informação, grafada em materiais de referência histórica e registros de digitalização como EGURANÇA DA NFORMAÇÃO, vai muito além da simples proteção de arquivos digitais em discos rígidos locais. Ela atua como um sistema integrado de governança corporativa. Sua meta primordial consiste em resguardar qualquer patrimônio informativo que possua valor estratégico para a instituição pública e órgãos públicos.
 
 Essa salvaguarda metodológica engloba diferentes formas de suporte material e imaterial:
 
 - Documentos impressos em papel custodiados em repartições públicas e arquivos mortos.
 - Bancos de dados relacionais, prontuários eletrônicos e servidores corporativos em nuvem.
 - Canais de comunicação de voz por rádio transceptor VHF e troncalizados.
-- O conhecimento intelectual, a experiência tática e a memória técnica de servidores e militares.
+- O conhecimento intelectual, a experiência tática e a memória técnica de servidores públicos.
 
 No âmbito da administração pública federal e estadual, o Decreto nº 9.637 institui formalmente a Política Nacional de Segurança da Informação (PNSI). O diploma normativo estabelece que a segurança da informação abrange a segurança cibernética em redes abertas, a defesa cibernética das infraestruturas críticas, a segurança física de instalações operacionais e a proteção perene de dados organizacionais. O compromisso contínuo reside em assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade dos dados.
 

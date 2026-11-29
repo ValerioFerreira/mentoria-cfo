@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 13 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-25.
+
+1. Fonte "Apostila teórica Aula 09" removida; `fontes` traz o DPD (deber) e o quadro de conjugação da RAE.
+2. Exemplos próprios.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: costura concluída; objetivo preenchido; incluídos auxiliares, voz reflexiva, mais perífrases de fase; corrigidas a regra de deber e deber de, a passiva reflexa com pessoa e os diagramas inválidos; exercícios próprios; Fixação refeita (7 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: tempos compostos com haber (particípio invariável, posição do advérbio e do pronome), auxiliares haber/ser/estar, traduções, perífrases de obrigação (tener que, deber x deber de conforme o DPD, haber de, hay que impessoal), de fase (ir a, ponerse a, seguir/llevar + gerúndio, acabar de, dejar de, acabar por, volver a, soler, estar a punto de), perífrase de particípio, passiva com ser e estar, passiva reflexa e se impessoal com a pessoal, haber existencial no singular e dois itens resolvidos (gabaritos B e A conferem) conferidos; exemplos corretos. Parecer antigo atendido. Corrigido: exemplo do mais-que-perfeito do subjuntivo 'Si hubiera sabido, venía' (coloquial) → 'Si hubiera sabido, habría venido'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 7 questões resolvidas, gabaritos conferem.

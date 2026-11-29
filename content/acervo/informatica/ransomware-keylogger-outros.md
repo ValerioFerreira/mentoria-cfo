@@ -212,7 +212,7 @@ No ciclo de vida das vulnerabilidades, destaca-se o conceito de Zero-Day (Dia Ze
 - Ataque de Dia Zero: exploração ativa da brecha de segurança antes que o fabricante tome conhecimento do fato e lance um patch oficial de correção.
 
 > [!atencao]
-> Os ataques baseados em exploits de dia zero são os mais perigosos para a segurança pública e instalações militares. Como não existe atualização de segurança disponível no momento da exploração, a defesa depende da análise heurística avançada, isolamento de rede, firewalls de aplicação e monitoramento de comportamentos anômalos.
+> Os ataques baseados em exploits de dia zero são os mais perigosos para a segurança pública e infraestruturas críticas. Como não existe atualização de segurança disponível no momento da exploração, a defesa depende da análise heurística avançada, isolamento de rede, firewalls de aplicação e monitoramento de comportamentos anômalos.
 
 ```mermaid Ciclo de uma vulnerabilidade de Dia Zero
 flowchart LR

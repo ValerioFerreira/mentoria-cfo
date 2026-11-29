@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "informatica/a02/s02", "partes": "todas"}]
 blocos: [{"titulo": "Princípios Fundamentais: A Tríade CID", "trecho": "informatica/a02/s02"}, {"titulo": "Princípios Adicionais e Extensões Modernas", "trecho": "informatica/a02/s02"}, {"titulo": "Irretratabilidade e Não Repúdio", "trecho": "informatica/a02/s02"}, {"titulo": "Rastreabilidade, Auditoria e Logs de Segurança", "trecho": "informatica/a02/s02"}, {"titulo": "Ataques aos Princípios e Classificação de Ameaças: O Desafio Prático", "trecho": "informatica/a02/s02"}]
 ---
-A segurança da informação apoia-se em princípios fundamentais que orientam as políticas de proteção em organizações públicas e privadas. No contexto da atividade policial e dos serviços de bombeiros, a preservação desses pilares assegura que relatórios de inteligência, despachos de viaturas e registros periciais mantenham sigilo legal, exatidão dos fatos apurados e acesso contínuo aos operadores da lei. Compreender cada pilar e suas relações com os vetores de ameaça é essencial para solucionar questões de prova e aplicar defesas eficazes.
+A segurança da informação apoia-se em princípios fundamentais que orientam as políticas de proteção em organizações públicas e privadas. No contexto da atividade policial e dos serviços de emergência, a preservação desses pilares assegura que relatórios de inteligência, despachos de viaturas e registros periciais mantenham sigilo legal, exatidão dos fatos apurados e acesso contínuo aos operadores da lei. Compreender cada pilar e suas relações com os vetores de ameaça é essencial para solucionar questões de prova e aplicar defesas eficazes.
 
 > [!objetivos]
 > - Dominar os pilares da tríade clássica: Confidencialidade, Integridade e Disponibilidade (CID).
@@ -57,7 +57,7 @@ O mecanismo técnico elementar destinado a assegurar a confidencialidade é a cr
 
 | Atributo de Segurança | Foco Principal | Exemplo Prático | Falha Típica |
 |---|---|---|---|
-| Confidencialidade | Restrição de visualização aos usuários e processos autorizados | Prontuário médico de bombeiro visível apenas ao médico perito | Vazamento de senhas ou envio de relatório para destinatário errado |
+| Confidencialidade | Restrição de visualização aos usuários e processos autorizados | Prontuário médico de funcionário visível apenas ao médico perito | Vazamento de senhas ou envio de relatório para destinatário errado |
 | Confiabilidade | Funcionamento estável, contínuo e sem panes lógicas do sistema | Servidor de banco de dados que opera 365 dias sem reiniciar | Queda súbita de energia ou travamento de software por falha de memória |
 
 ### Integridade
@@ -78,7 +78,7 @@ Os mecanismos tecnológicos aplicados à integridade envolvem funções de dispe
 
 ### Disponibilidade
 
-A disponibilidade assegura que a informação, os sistemas computacionais e os serviços correlatos estejam prontos e acessíveis para uso pelos usuários legítimos sempre que estes demandarem o acesso. Não tem valor prático possuir informações seguras e íntegras se os servidores estiverem fora do ar no momento em que a guarnição necessitar checar mandados de prisão.
+A disponibilidade assegura que a informação, os sistemas computacionais e os serviços correlatos estejam prontos e acessíveis para uso pelos usuários legítimos sempre que estes demandarem o acesso. Não tem valor prático possuir informações seguras e íntegras se os servidores estiverem fora do ar no momento em que a equipe necessitar checar mandados de prisão.
 
 O principal vetor de agressão contra a disponibilidade reside nos ataques de Negação de Serviço (DoS) e Negação de Serviço Distribuída (DDoS). Nesses ataques, computadores zumbis sobrecarregam os canais de rede ou os processadores da vítima, tornando as páginas inacessíveis ao público.
 
@@ -122,7 +122,7 @@ Em resposta às limitações da tríade clássica, Donn B. Parker propôs em 199
 | Utilidade | O valor prático, aplicabilidade e compreensibilidade dos dados pelo titular | Um arquivo foi cifrado com chave extraviada ou gravado em formato obsoleto. O dado existe e está íntegro, mas é inútil |
 
 > [!bizu]
-> No Hexagrama de Parker, a violação de posse ou controle ocorre mesmo quando a confidencialidade permanece íntegra. Quando um pen drive criptografado com dados de inteligência é perdido em uma operação, o invasor não consegue ler as tabelas. Contudo, a corporação perdeu a posse do ativo, configurando incidente formal de segurança física e patrimonial.
+> No Hexagrama de Parker, a violação de posse ou controle ocorre mesmo quando a confidencialidade permanece íntegra. Quando um pen drive criptografado com dados de inteligência é perdido em uma operação, o invasor não consegue ler as tabelas. Contudo, a instituição perdeu a posse do ativo, configurando incidente formal de segurança física e patrimonial.
 
 ## Irretratabilidade e Não Repúdio
 

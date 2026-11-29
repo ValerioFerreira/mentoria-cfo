@@ -8,13 +8,13 @@ edital: ["geral:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-81"
-fontes: ["material-base: informatica/a09"]
+fontes: ["The Document Foundation. Ajuda do LibreOffice Writer (help.libreoffice.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a09/s05", "partes": "todas"}]
 blocos: [{"titulo": "Numeração de Linhas e gestão de notas de rodapé e de fim", "trecho": "informatica/a09/s05"}, {"titulo": "O Assistente de Mala Direta e opções da suíte", "trecho": "informatica/a09/s05"}, {"titulo": "Técnicas de seleção de texto por mouse e teclado", "trecho": "informatica/a09/s05"}, {"titulo": "Operações com texto: mover, copiar e colar", "trecho": "informatica/a09/s05"}, {"titulo": "Tabela geral de atalhos indispensáveis do LibreOffice Writer", "trecho": "informatica/a09/s05"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s05"}]
 ---
-A conclusão do estudo do LibreOffice Writer consolida o domínio sobre recursos administrativos de grande porte e a fixação das teclas de atalho mais incidentes em concursos públicos. Nas corporações militares, como o Corpo de Bombeiros Militar e a Polícia Militar de Pernambuco, a expedição de convocações em massa, a formatação de peças judiciais numeradas linha por linha e a personalização de preferências de segurança do sistema compõem rotinas operacionais indispensáveis.
+A conclusão do estudo do LibreOffice Writer consolida o domínio sobre recursos administrativos de grande porte e a fixação das teclas de atalho mais incidentes em concursos públicos. Nos órgãos públicos, a expedição de convocações em massa, a formatação de peças judiciais numeradas linha por linha e a personalização de preferências de segurança do sistema compõem rotinas operacionais indispensáveis.
 
 As bancas dedicam atenção especial aos utilitários avançados alocados no Menu Ferramentas, às regras ergonômicas de seleção de texto por mouse e teclado e às correspondências de atalhos de teclado do Writer em língua portuguesa. A banca formula questões explorando a exata localização de recursos institucionais como a Mala Direta e a Numeração de Linhas, as distinções entre notas de rodapé e de término e os comandos de seleção em bloco. Nesta seção final, examinaremos a Numeração de Linhas, o Assistente de Mala Direta, as configurações do programa, a manipulação de texto e a compilação exaustiva de atalhos do Writer.
 
@@ -27,7 +27,7 @@ As bancas dedicam atenção especial aos utilitários avançados alocados no Men
 
 ## Numeração de Linhas e gestão de notas de rodapé e de fim
 
-Em documentos formais de natureza jurídica, processos administrativos disciplinares militares (PAD) e minutas contratuais, a identificação exata de cada linha de texto é requisito indispensável para permitir citações pontuais em audiências e despachos. No LibreOffice Writer, a numeração automática de linhas é gerenciada exclusivamente pelo caminho `Ferramentas → Numeração de Linhas...`.
+Em documentos formais de natureza jurídica, processos administrativos disciplinares (PAD) e minutas contratuais, a identificação exata de cada linha de texto é requisito indispensável para permitir citações pontuais em audiências e despachos. No LibreOffice Writer, a numeração automática de linhas é gerenciada exclusivamente pelo caminho `Ferramentas → Numeração de Linhas...`.
 
 ```mermaid Configuração da Numeração de Linhas no Writer
 flowchart TD
@@ -76,7 +76,7 @@ flowchart LR
     E --> F["5. Ajustar Layout e Mesclar Registros"]
 ```
 
-No LibreOffice Writer, o processo é conduzido pelo caminho `Ferramentas → Assistente de Mala Direta...`. O assistente orienta o militar por meio de cinco etapas lógicas:
+No LibreOffice Writer, o processo é conduzido pelo caminho `Ferramentas → Assistente de Mala Direta...`. O assistente orienta o funcionário por meio de cinco etapas lógicas:
 1. *Seleção do documento inicial:* Escolhe se a base do modelo será o documento ativo no momento ou um novo arquivo carregado a partir de um modelo.
 2. *Tipo de documento:* Define se a saída será gerada na forma de carta impressa física ou mensagem de correio eletrônico.
 3. *Bloco de endereços:* Conecta o documento a uma fonte de dados externa (tabela do Calc `.ods`, catálogo de endereços do sistema ou banco de dados `.odb`), mapeando campos como Nome, Cargo e Endereço.
@@ -84,7 +84,7 @@ No LibreOffice Writer, o processo é conduzido pelo caminho `Ferramentas → Ass
 5. *Ajuste de layout e conclusão:* Posiciona os campos dinâmicos no corpo do documento e executa a mesclagem, gerando um documento combinado para impressão ou envio.
 
 O diálogo de **Opções** (`Ferramentas → Opções...` ou atalho **Alt + F12**) reúne as configurações estruturais de toda a suíte LibreOffice:
-- *Dados do usuário:* Nome, iniciais e corporação, utilizados para identificar o autor de revisões e anotações.
+- *Dados do usuário:* Nome, iniciais e instituição, utilizados para identificar o autor de revisões e anotações.
 - *Caminhos:* Define as pastas padrão de gravação de arquivos, modelos, imagens e cópias de segurança.
 - *Carregar/Salvar:* Configura o salvamento automático de informações de autorrecuperação a cada intervalo de minutos (por padrão, a cada 10 minutos) e o formato padrão de gravação (ODF).
 - *Segurança:* Gerencia níveis de execução de macros e proteção por senhas.
@@ -146,7 +146,7 @@ Seleções especiais com teclas modificadoras:
 > Quantidade de cliques no Word e no Writer: No Microsoft Word, três cliques selecionam o parágrafo inteiro. No LibreOffice Writer, **três cliques selecionam a frase**, e são necessários **quatro cliques para selecionar o parágrafo**. Essa distinção numérica é uma das armadilhas prediletas das bancas.
 
 > [!exemplo]
-> Para copiar apenas os primeiros dígitos de uma lista de códigos funcionais organizados em linhas verticais sem capturar os nomes dos servidores, o militar mantém a tecla **Alt** pressionada e arrasta o mouse sobre a coluna de números, acionando a seleção em bloco.
+> Para copiar apenas os primeiros dígitos de uma lista de códigos funcionais organizados em linhas verticais sem capturar os nomes dos servidores, o funcionário mantém a tecla **Alt** pressionada e arrasta o mouse sobre a coluna de números, acionando a seleção em bloco.
 
 ## Operações com texto: mover, copiar e colar
 
@@ -238,7 +238,7 @@ A memorização dos atalhos de teclado do LibreOffice Writer na versão em portu
 Vejamos a resolução de uma questão focada em atalhos e utilitários do Menu Ferramentas.
 
 > [!resolvido]
-> **Questão contextualizada:** Um escrivão da Polícia Militar redige um auto de prisão em flagrante utilizando o processador de textos LibreOffice Writer 7 em língua portuguesa. Considerando as técnicas operacionais de edição, atalhos de teclado e recursos do aplicativo, analise as afirmativas a seguir:
+> **Questão contextualizada:** Um escrivão da polícia redige um auto de prisão em flagrante utilizando o processador de textos LibreOffice Writer 7 em língua portuguesa. Considerando as técnicas operacionais de edição, atalhos de teclado e recursos do aplicativo, analise as afirmativas a seguir:
 >
 > I. O atalho de teclado `Ctrl + B` aplica a formatação em Negrito ao texto selecionado, enquanto a combinação `Ctrl + L` alinha o parágrafo à esquerda.
 > II. O recurso Assistente de Mala Direta, que automatiza o envio de cartas ou mensagens padronizadas para múltiplos destinatários, localiza-se no Menu Inserir.

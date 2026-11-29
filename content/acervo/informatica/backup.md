@@ -1,29 +1,28 @@
 ---
 id: "informatica/backup"
 titulo: "Cópias de segurança (backup) e restauração"
-objetivo: "Aplicar a regra de proteção 3-2-1 e as melhores práticas de restauração e métricas de contingência."
+objetivo: "Distinguir os tipos de backup, restaurar dados em cada rotina e aplicar a regra 3-2-1 e os recursos do Windows."
 materias: ["informatica"]
 base: [{"aula": "informatica/a05", "paginas": "4-20"}, {"aula": "informatica/a12", "paginas": "173-175"}]
 edital: ["geral:4.1", "geral:4.2", "geral:4.3", "pcpe:3.5"]
 prerequisitos: []
-status: "DEVOLVIDO"
+status: "APROVADO"
 autor: "AGENTE-MATC-64"
-fontes: ["Cartilha de Segurança para Internet - CERT.br", "Segurança de Computadores - William Stallings"]
-notas: ""
+fontes: ["Microsoft, Opções de recuperação no Windows — https://support.microsoft.com/pt-br/windows/experience/backup-recovery/recovery-options-in-windows — consultado em 2026-11-24", "Microsoft, Ambiente de Recuperação do Windows — https://support.microsoft.com/pt-br/windows/experience/backup-recovery/windows-recovery-environment — consultado em 2026-11-24"]
+notas: "A parte Backup e restauração no Windows é nova e não está em blocos. A parte de nuvem toca informatica/armazenamento-nuvem."
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a05/s01", "partes": "todas"}]
-blocos: [{"titulo": "Conceitos Básicos de Cópia de Segurança", "trecho": "informatica/a05/s01"}, {"titulo": "O Atributo de Arquivamento (Bit Archive)", "trecho": "informatica/a05/s01"}, {"titulo": "As Cinco Modalidades de Backup", "trecho": "informatica/a05/s01"}, {"titulo": "Comparativo Passo a Passo: Rotina Incremental versus Diferencial", "trecho": "informatica/a05/s01"}, {"titulo": "Diretrizes e Procedimentos de Restauração de Desastres", "trecho": "informatica/a05/s01"}, {"titulo": "A Regra de Proteção 3-2-1 e Melhores Práticas Corporativas", "trecho": "informatica/a05/s01"}, {"titulo": "Armazenamento de Backup em Nuvem (*Cloud Backup*)", "trecho": "informatica/a05/s01"}, {"titulo": "Exercício Prático Resolvido", "trecho": "informatica/a05/s01"}]
+blocos: [{"titulo": "Conceitos Básicos de Cópia de Segurança", "trecho": "informatica/a05/s01"}, {"titulo": "O Atributo de Arquivamento (Bit Archive)", "trecho": "informatica/a05/s01"}, {"titulo": "As Cinco Modalidades de Backup", "trecho": "informatica/a05/s01"}, {"titulo": "Comparativo Passo a Passo: Rotina Incremental versus Diferencial", "trecho": "informatica/a05/s01"}, {"titulo": "Diretrizes e Procedimentos de Restauração de Desastres", "trecho": "informatica/a05/s01"}, {"titulo": "A Regra de Proteção 3-2-1 e Melhores Práticas Corporativas", "trecho": "informatica/a05/s01"}, {"titulo": "Armazenamento de Backup em Nuvem (*Cloud Backup*)", "trecho": "informatica/a05/s01"}, {"titulo": "Exercício resolvido sobre rotinas e restauração", "trecho": "informatica/a05/s01"}]
 ---
 A perda de dados institucionais decorrente de desastres físicos, falhas mecânicas em discos, ataques de sequestro digital (*ransomware*) ou exclusão humana acidental pode inviabilizar a atuação das forças de segurança pública e defesa civil. A salvaguarda periódica de bases cadastrais, registros periciais e despachos operacionais constitui o núcleo indispensável da continuidade de negócios.
 
-O **Backup** (ou cópia de segurança) é o procedimento sistemático que garante a recuperação fidedigna e tempestiva das informações corporativas após um incidente destrutivo. Esta seção disseca os princípios fundamentais de contingência de dados, o funcionamento do atributo de arquivamento (*Archive Bit*), as cinco modalidades clássicas de cópia, os métodos de restauração emergencial e a consagrada regra corporativa 3-2-1.
+O **Backup** (ou cópia de segurança) é o procedimento sistemático que garante a recuperação fidedigna e tempestiva das informações corporativas após um incidente destrutivo. Esta seção apresenta os princípios fundamentais de contingência de dados, o atributo de arquivamento (*archive bit*), as cinco modalidades clássicas de cópia, os métodos de restauração emergencial e a consagrada regra corporativa 3-2-1.
 
 > [!objetivos]
-> - Compreender o conceito de cópia de segurança, diferenciando integridade e disponibilidade.
-> - Conhecer as características e limitações das principais mídias de armazenamento físico e em nuvem.
+> - Explicar a finalidade do backup, escolher a mídia e distinguir cópia local de cópia remota.
 > - Dominar o funcionamento do atributo de arquivamento (Bit Archive) na marcação de arquivos.
 > - Diferenciar detalhadamente as cinco modalidades de backup: completo, incremental, diferencial, cópia e diário.
-> - Aplicar a regra de proteção 3-2-1 e as melhores práticas de restauração e métricas de contingência.
+> - Aplicar a regra 3-2-1, as boas práticas e os recursos de restauração do Windows.
 
 ## Conceitos Básicos de Cópia de Segurança
 
@@ -31,9 +30,14 @@ O termo **backup** (frequentemente aportuguesado em certames públicos como "bec
 
 ### Princípios de Segurança e Limites do Backup
 
-Na teoria clássica da segurança da informação, o backup atua diretamente na salvaguarda da **Integridade** e da **Autenticidade** dos dados corporativos:
-- Ao restaurar uma cópia fidedigna gerada antes de um incidente, a organização reconstitui o estado exato dos dados sem adulterações indevidas.
-- **Atenção doutrinária**: O backup, isoladamente, **não garante a disponibilidade imediata contínua** de um serviço em tempo real. A restauração de terabytes de dados exige horas de processamento. A alta disponibilidade ininterrupta é atributo de sistemas redundantes em alta escala (*clusters* e espelhamento em tempo real), e não da cópia de segurança em si.
+O backup serve principalmente à **integridade**: permite trazer de volta uma versão correta dos dados depois de corrupção, exclusão ou ataque. Sobre a **disponibilidade**, os autores divergem. Uma cópia guardada em outro local pode contribuir para ela, mas isso depende do contexto, e restaurar grandes volumes leva tempo.
+
+- O backup, sozinho, **não mantém o serviço funcionando sem interrupção**.
+- A alta disponibilidade vem de recursos redundantes, como servidores em *cluster* e discos espelhados.
+- O **RAID 1** (espelhamento) grava ao mesmo tempo em dois discos e mantém o sistema ativo se um deles falhar. Não substitui o backup, porque a exclusão ou a infecção também se repete no espelho.
+
+> [!pegadinha] Backup garante a disponibilidade?
+> Itens que afirmam, sem ressalva, que o backup periódico **garante** a disponibilidade costumam ser contestados. O ponto de consenso é a recuperação e a integridade dos dados.
 
 > [!atencao]
 > **Backup não é sincronização de arquivos:**
@@ -48,7 +52,7 @@ A dispersão geográfica dos dados é uma das salvaguardas mais críticas para a
 1. **Cópias Locais (*On-Site*)**:
    O dispositivo de armazenamento da cópia permanece instalado no mesmo prédio ou sala de servidores dos computadores de produção. Apresenta alta velocidade de gravação e restauração rápida em falhas corriqueiras de hardware. No entanto, fica vulnerável a incêndios, inundações, desabamentos ou furtos no edifício principal.
 2. **Cópias Remotas (*Off-Site*)**:
-   O dispositivo de armazenamento é transportado ou transmitido para um local geograficamente distante do centro de processamento primário. É a abordagem recomendada para contingências severas. Um sinistro físico que destrua completamente a sede da corporação não atingirá a cópia remota dos dados.
+   O dispositivo de armazenamento é transportado ou transmitido para um local geograficamente distante do centro de processamento primário. É a abordagem recomendada para contingências severas. Um sinistro físico que destrua completamente a sede da instituição não atingirá a cópia remota dos dados.
 
 | Modalidade de Guarda | Local de Armazenamento | Velocidade de Restauração | Proteção Contra Desastres Físicos |
 |---|---|---|---|
@@ -58,23 +62,23 @@ A dispersão geográfica dos dados é uma das salvaguardas mais críticas para a
 
 ### Comparativo de Mídias de Armazenamento
 
-A escolha do meio de gravação balanceia custo financeiro, capacidade volumétrica, velocidade de acesso e durabilidade física:
+A escolha do meio considera o volume de dados, o tempo de gravação e de restauração, o custo e a durabilidade. *Pen drives* e cartões de memória servem a cópias domésticas pequenas, mas não são os mais indicados em organizações. Também são comuns as soluções **híbridas**, que combinam cópia local e nuvem. Compare as principais mídias:
 
 - **Memória RAM Não Serve para Backup**:
   A memória principal do computador é volátil. Ela perde todo o conteúdo armazenado no instante em que o fornecimento de energia elétrica é interrompido. O backup exige mídias não voláteis persistentes.
 - **Fitas Magnéticas (LTO - *Linear Tape-Open*)**:
-  Mídia clássica de altíssima densidade e baixo custo unitário por terabyte. É excelente para arquivamento frio de longo prazo (durabilidade superior a 30 anos). Sua desvantagem é o acesso puramente sequencial, que torna a recuperação de arquivos individuais excessivamente lenta.
+  Mídia clássica de altíssima densidade e baixo custo unitário por terabyte. É excelente para arquivamento frio de longo prazo (durabilidade superior a 30 anos). Sua desvantagem é o acesso sequencial: para chegar a um arquivo, a unidade percorre a fita, o que torna lenta a recuperação de arquivos isolados. Discos, de acesso aleatório, são melhores para isso.
 - **Discos Rígidos Externos (HD) e Mídias SSD**:
   Oferecem acesso aleatório rápido e grande conveniência operacional. São amplamente utilizados em cópias intermediárias diárias e semanais.
 - **Armazenamento em Nuvem Corporativa (*Cloud Storage*)**:
-  Consolida-se como o padrão moderno predominante. Oferece infraestrutura física profissional, redundância geográfica automatizada, replicação em múltiplos continentes e suporte a chaves robustas de criptografia em trânsito e em repouso.
+  Consolida-se como o padrão moderno predominante. Oferece infraestrutura física protegida contra incêndios, quedas de energia e enchentes, réplicas em locais distantes, conforme o serviço contratado, e criptografia. Para dados sensíveis, vale cifrar o backup antes do envio.
 
 | Mídia de Armazenamento | Método de Leitura | Durabilidade Média | Vantagem Central | Principal Desvantagem |
 |---|---|---|---|---|
 | **Fita Magnética (LTO)** | Acesso Sequencial | Superior a 30 anos | Baixíssimo custo para arquivamento | Restauração pontual muito lenta |
 | **Disco Rígido Externo (HD)** | Acesso Aleatório | 3 a 7 anos | Grande capacidade e custo moderado | Sensível a choques mecânicos e quedas |
 | **Unidade de Estado Sólido (SSD)** | Acesso Eletrônico | 5 a 10 anos | Altíssima velocidade de transferência | Custo financeiro por terabyte mais elevado |
-| **Armazenamento em Nuvem** | Acesso Remoto TCP/IP | Indeterminada (provedor) | Resiliência e isolamento off-site nativo | Dependência de conexão de internet veloz |
+| **Armazenamento em Nuvem** | Acesso remoto pela rede | Indeterminada (provedor) | Resiliência e isolamento off-site nativo | Dependência de conexão de internet veloz |
 
 > [!exemplo]
 > Em um departamento de polícia científica, o arquivo morto com laudos periciais de mais de vinte anos fica gravado em fitas magnéticas LTO guardadas em cofres secos. O custo de custódia é reduzido e a fita resiste por décadas.
@@ -82,13 +86,13 @@ A escolha do meio de gravação balanceia custo financeiro, capacidade volumétr
 
 ## O Atributo de Arquivamento (Bit Archive)
 
-Nos sistemas de arquivos modernos (como NTFS em ambientes Windows e ext4 em sistemas Linux), cada arquivo possui metadados denominados atributos de sistema.
+No Windows (sistema de arquivos NTFS, por exemplo), cada arquivo tem metadados chamados atributos.
 
 Entre os atributos mais comuns estão o atributo **R** (*Read-Only* / Somente Leitura), **H** (*Hidden* / Oculto), **S** (*System* / Sistema) e o atributo **A** (**Archive** / Arquivamento).
 
 ### O Papel do Atributo A na Lógica de Backup
 
-O **Atributo A** (também denominado tecnicamente como **Bit Archive** ou *Flag de Arquivamento*) é uma marca lógica binária de 1 bit que informa aos softwares de cópia se determinado arquivo foi modificado e precisa passar por backup:
+No prompt de comando, o comando `attrib` mostra e altera esses atributos. O **Atributo A** (também denominado tecnicamente como **Bit Archive** ou *Flag de Arquivamento*) é uma marca lógica binária de 1 bit que informa aos softwares de cópia se determinado arquivo foi modificado e precisa passar por backup:
 
 1. **Quando o arquivo é criado ou modificado**:
    Sempre que o usuário cria um novo documento ou altera o conteúdo de um arquivo existente e o salva em disco, o sistema operacional automaticamente **ativa o atributo A** (`Bit Archive = 1` / Marcado).
@@ -139,13 +143,16 @@ O **Backup Completo** é a pedra angular sobre a qual se estruturam todas as pol
 ### Backup Incremental
 
 O **Backup Incremental** foi concebido especificamente para solucionar a lentidão e o desperdício de espaço do backup completo:
-- **Abrangência**: Copia exclusivamente os arquivos que foram **criados ou modificados desde o último backup de qualquer tipo (seja ele completo ou incremental)**.
+- **Abrangência**: Copia só **o que foi criado ou alterado a partir do último backup completo ou incremental**.
 - **Mecanismo do Atributo**: O software procura arquivos com o atributo A marcado (`Bit Archive = 1`). Ele copia esses arquivos e, imediatamente após a gravação, **desmarca o atributo A** (`Bit Archive = 0`).
 - **Comportamento no Tempo**: Como o atributo A é limpo a cada execução diária, o próximo backup incremental copiará apenas o que foi alterado nas últimas 24 horas. Ele nunca recopia dados que já foram salvos no dia anterior.
 - **Vantagens**: É a modalidade **mais rápida de ser executada** e a que **menos espaço de armazenamento consome** no dia a dia.
 - **Desvantagens**: É a modalidade **mais lenta, complexa e arriscada para restauração de desastres**. Para recuperar o sistema após uma pane completa, o administrador precisa restaurar o último backup completo e, em seguida, **todos os backups incrementais intermediários, um a um, rigorosamente na mesma ordem cronológica** em que foram gerados. Se uma única fita ou arquivo intermediário estiver corrompido, a cadeia de restauração é interrompida.
 
 ---
+
+> [!atencao] "Último backup de qualquer tipo"
+> A frase só é exata em rotinas com completo e incremental. Se houver um diferencial no meio, ele não limpa o atributo A, e o incremental seguinte volta a copiar o que ele copiou. A referência do incremental é o último backup que **limpou o atributo**: completo ou incremental. Definir o incremental como cópia do que mudou apenas desde o último completo está errado.
 
 ### Backup Diferencial (Incremental Cumulativo)
 
@@ -155,6 +162,9 @@ O **Backup Diferencial** estabelece um ponto de equilíbrio técnico entre o con
 - **Comportamento no Tempo**: Como a flag de arquivamento permanece marcada após a cópia, o backup diferencial seguinte copiará novamente tudo o que já havia sido copiado no dia anterior, mais as novas alterações ocorridas na data de hoje. O tamanho do arquivo diferencial cresce cumulativamente a cada dia ao longo da semana.
 - **Vantagens**: A restauração é significativamente **mais rápida e confiável do que a do incremental**. Para restabelecer o ambiente após uma falha total, são necessários **apenas dois conjuntos de arquivos**: o **último backup completo** e o **último backup diferencial gerado**. Todos os backups diferenciais anteriores tornam-se descartáveis para a recuperação.
 - **Desvantagens**: Exige mais tempo de gravação diária e mais espaço em disco do que o incremental, uma vez que acumula redundâncias sucessivas ao longo dos dias.
+
+> [!pegadinha] Referência do diferencial
+> A definição usual diz que o diferencial copia o que mudou desde o último **completo**, e ela vale para rotinas de completo e diferencial. Se houver um incremental no intervalo, o diferencial seguinte parte dele, porque o incremental limpou o atributo. Por isso algumas definições dizem "desde o último completo ou incremental".
 
 > [!bizu]
 > Na rotina com backup diferencial, os arquivos diferenciais dos dias intermediários não são utilizados na recuperação de desastres.
@@ -262,7 +272,7 @@ Para garantir que nenhuma falha isolada provoque a destruição permanente dos a
 
 - **3 Cópias dos Dados**: Manter o dado de produção original mais pelo menos duas cópias de segurança adicionais independentes;
 - **2 Mídias de Tipos Diferentes**: Gravar as cópias em tecnologias de armazenamento fisicamente distintas (por exemplo, uma cópia em disco rígido corporativo local e outra cópia em fita magnética ou matriz SSD), evitando que falhas de lote de fabricação atinjam todas as mídias simultaneamente;
-- **1 Cópia Fora do Local (*Off-Site* / Nuvem)**: Manter obrigatoriamente pelo menos uma das cópias armazenada em localização geograficamente isolada da sede da corporação (como cofre externo de custódia ou provedor de computação em nuvem).
+- **1 Cópia Fora do Local (*Off-Site* / Nuvem)**: Manter obrigatoriamente pelo menos uma das cópias armazenada em localização geograficamente isolada da sede da instituição (como cofre externo de custódia ou provedor de computação em nuvem).
 
 ```mermaid Arquitetura da Regra 3-2-1
 flowchart TD
@@ -289,13 +299,45 @@ flowchart TD
 > 4. **Testes Periódicos de Restauração**: Executar simulações periódicas de desastre em ambiente de homologação. O jargão profissional adverte: *"Backup que nunca foi testado na restauração não existe"*;
 > 5. **Documentação Formal**: Manter manuais atualizados com a árvore de dependência de arquivos e as senhas mestre em custódia segura.
 
+### Periodicidade e acompanhamento
+
+A frequência depende da importância dos dados e da velocidade com que mudam. Uma planilha de escala alterada várias vezes ao dia pede cópias mais frequentes que um arquivo de fotos antigas. Além de agendar, é preciso acompanhar a rotina:
+
+1. Conferir se cada execução terminou com sucesso.
+2. Vigiar o espaço disponível no destino e configurar alertas.
+3. Copiar todos os dados relevantes, e não só os recentes.
+4. Reservar, se possível, equipamentos dedicados às cópias.
+5. Orientar os usuários sobre o risco de perder dados.
+
+## Backup e restauração no Windows
+
+O Windows reúne recursos diferentes, que não se confundem. A tabela a seguir mostra o que cada um protege.
+
+| Recurso | O que faz | O que atinge |
+|---|---|---|
+| **Backup do Windows** | Salva na nuvem arquivos, aplicativos e configurações escolhidos | Dados e preferências do usuário |
+| **Histórico de Arquivos** | Copia periodicamente pastas para outra unidade e guarda versões | Arquivos pessoais |
+| **Backup e Restauração (Windows 7)** | Faz cópias de arquivos e imagem do sistema | Arquivos e o computador inteiro |
+| **Restauração do Sistema** | Volta a um ponto de restauração | Arquivos e configurações do sistema |
+| **Unidade de recuperação** | *Pen drive* para iniciar e reinstalar o Windows | Recuperação do sistema |
+
+No Windows 11, o Backup do Windows fica em **Configurações > Contas > Backup do Windows**. O **OneDrive** sincroniza pastas com a nuvem, o que ajuda contra a perda do equipamento, mas a sincronização sozinha não equivale a um backup.
+
+> [!atencao] Restauração do Sistema não é backup
+> A **Restauração do Sistema** desfaz mudanças em programas, drivers, atualizações e configurações posteriores ao ponto escolhido, **sem alterar os arquivos pessoais**. Por isso ela não recupera um documento apagado.
+
+Versões recentes do Windows 11 (24H2 em diante) também oferecem a **restauração pontual**, que volta todo o computador, inclusive arquivos pessoais, a um ponto automático dos últimos três dias. Alterações feitas depois desse ponto se perdem.
+
+> [!exemplo]
+> Depois de instalar um driver, o notebook de um plantonista passou a travar. Ele usa a Restauração do Sistema para voltar ao ponto anterior, e os relatórios da pasta Documentos continuam intactos. Se o problema fosse um relatório apagado, ele recorreria ao Histórico de Arquivos ou à cópia externa.
+
 ## Armazenamento de Backup em Nuvem (*Cloud Backup*)
 
 O armazenamento em nuvem revolucionou a gestão de contingência nas instituições públicas. Provedores corporativos de computação em nuvem disponibilizam infraestruturas altamente protegidas com certificados internacionais de segurança:
 
-- **Escalabilidade Elástica**: A corporação expande ou reduz o volume de armazenamento contratado sob demanda, eliminando a necessidade de adquirir dezenas de gavetas físicas de discos.
-- **Isolamento Geográfico Automático**: O provedor distribui as réplicas em múltiplos centros de processamento (*data centers*) geograficamente dispersos. Uma tempestade ou falha elétrica em um estado não afeta o funcionamento do centro de dados secundário.
-- **Defesa Contra Ransomware com Versionamento**: Sistemas de armazenamento em nuvem oferecem versionamento nativo imutável. Se arquivos forem criptografados localmente por um criminoso cibernético, o administrador simplesmente reverte a base para a versão do snapshot gravada minutos antes da invasão.
+- **Escalabilidade Elástica**: A instituição expande ou reduz o volume de armazenamento contratado sob demanda, eliminando a necessidade de adquirir dezenas de gavetas físicas de discos.
+- **Isolamento Geográfico Automático**: O provedor pode distribuir as réplicas em múltiplos centros de processamento (*data centers*) geograficamente dispersos. Uma tempestade ou falha elétrica em um estado não afeta o funcionamento do centro de dados secundário.
+- **Defesa Contra Ransomware com Versionamento**: Muitos serviços de backup em nuvem guardam versões anteriores e permitem torná-las imutáveis por um período. Se arquivos forem criptografados localmente por um criminoso cibernético, o administrador simplesmente reverte a base para a versão do snapshot gravada minutos antes da invasão.
 
 | Vantagem da Nuvem | Benefício Direto para a Instituição |
 |---|---|
@@ -304,7 +346,7 @@ O armazenamento em nuvem revolucionou a gestão de contingência nas instituiç�
 | **Criptografia em Camadas** | Aplica cifras robustas (AES-256) antes do envio e no repouso dos servidores |
 | **Controle de Acesso Granular** | Integração com políticas de privilégio mínimo e auditoria contínua de acessos |
 
-## Exercício Prático Resolvido
+## Exercício resolvido sobre rotinas e restauração
 
 A aplicação prática do raciocínio analítico consolida os tópicos cobrados pelas principais bancas de concurso.
 
@@ -343,6 +385,8 @@ flowchart TD
     A --> C["Modalidades de Backup"]
     A --> D["Métricas de Continuidade"]
     A --> E["Melhores Práticas Corporativas"]
+    A --> R["Recursos do Windows"]
+    R --> S["Histórico, Backup do Windows e Restauração do Sistema"]
 
     B --> F["Bit = 1: Modificado (Precisa de Cópia)"]
     B --> G["Bit = 0: Arquivado (Já Copiado)"]
@@ -363,7 +407,8 @@ flowchart TD
 
 | Tópico Estruturante | Conceito Crítico para a Prova |
 |---|---|
-| **Finalidade Central** | Recuperar dados íntegros após desastres; não garante alta disponibilidade em tempo real |
+| **Finalidade Central** | Recuperar dados íntegros; não assegura disponibilidade contínua |
+| **Restauração do Sistema** | Reverte o sistema sem mexer nos arquivos pessoais |
 | **Bit Archive (Flag A)** | Marcado (1) indica necessidade de backup; desmarcado (0) indica arquivo já resguardado |
 | **Backup Completo** | Base de tudo; copia todos os dados selecionados e limpa o atributo A |
 | **Backup Incremental** | Copia novidades desde o último backup e limpa A; criação rápida e restauração lenta |
@@ -376,8 +421,8 @@ flowchart TD
 
 ### Para fixar
 
-- O backup atua prioritariamente na garantia da integridade e na recuperação tempestiva de dados após falhas e sinistros.
-- A memória RAM é volátil e não serve como meio de armazenamento de cópias de segurança.
+- O backup serve à integridade e à recuperação, e a memória RAM, volátil, não serve para guardá-lo.
+- A Restauração do Sistema do Windows não substitui o backup nem recupera arquivos pessoais apagados.
 - O atributo de arquivamento (Flag A = 1) indica modificação e necessidade de inclusão em nova cópia de segurança.
 - O backup completo copia toda a base de arquivos selecionada e desmarca o atributo de arquivamento.
 - O backup incremental copia apenas as novidades diárias e limpa o atributo A, exigindo todas as mídias da cadeia para a restauração.

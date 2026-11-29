@@ -8,7 +8,7 @@ edital: ["geral:1.3c"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-80"
-fontes: ["material-base: quimica/a02"]
+fontes: ["IUPAC. Periodic Table of the Elements (iupac.org).", "Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a02/s03", "partes": "todas"}]
@@ -189,7 +189,7 @@ flowchart TD
     A --> F["Gases nobres não exibem caráter metálico"]
 ```
 
-Os metais alcalinos césio e frâncio apresentam a maior eletropositividade conhecida. No contexto dos bombeiros militares, metais com grande caráter metálico, como sódio e magnésio, exigem cautela operacional máxima. Ao entrarem em contato com água, eles reduzem a molécula d'água violentamente, gerando gás hidrogênio que entra em ignição instantânea.
+Os metais alcalinos césio e frâncio apresentam a maior eletropositividade conhecida. No contexto dos servidores, metais com grande caráter metálico, como sódio e magnésio, exigem cautela operacional máxima. Ao entrarem em contato com água, eles reduzem a molécula d'água violentamente, gerando gás hidrogênio que entra em ignição instantânea.
 
 | Propriedade química | Sentido na tabela | Relação com o raio | Destaque máximo |
 | :--- | :--- | :--- | :--- |
@@ -281,7 +281,7 @@ Nessa fórmula, M é a massa molar e d é a densidade absoluta.
 Vejamos agora uma aplicação prática detalhada dos temas periódicos no perfil de cobrança das bancas.
 
 > [!resolvido]
-> **Questão contextualizada:** Durante uma intervenção técnica de prevenção contra incêndios em depósitos de reagentes laboratoriais, os bombeiros militares organizaram o descarte de materiais com base em suas propriedades periódicas. Analise as seguintes proposições:
+> **Questão contextualizada:** Durante uma intervenção técnica de prevenção contra incêndios em depósitos de reagentes laboratoriais, os servidores organizaram o descarte de materiais com base em suas propriedades periódicas. Analise as seguintes proposições:
 >
 > I. O cloro (₁₇Cl) apresenta afinidade eletrônica mais favorável e exotérmica que o flúor (₉F), pois o reduzido raio atômico do flúor concentra carga negativa e gera intensa repulsão intereletrônica ao acolher um elétron adicional.
 > II. Dentre as espécies isoeletrônicas Al³⁺ (Z = 13), Mg²⁺ (Z = 12), Na⁺ (Z = 11), F⁻ (Z = 9) e O²⁻ (Z = 8), o cátion alumínio possui o menor raio e o ânion óxido apresenta o maior raio.

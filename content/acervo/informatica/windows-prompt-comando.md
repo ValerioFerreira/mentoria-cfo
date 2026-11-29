@@ -1,7 +1,7 @@
 ---
 id: "informatica/windows-prompt-comando"
 titulo: "Prompt de Comando no Windows 11"
-objetivo: ""
+objetivo: "Reconhecer os comandos do Prompt de Comando para arquivos, rede e processos no Windows 11."
 materias: ["informatica"]
 base: [{"complemento": "inf-navegadores-cmd-perifericos.md", "parte": "2. Prompt de Comando (CMD) no Windows 11"}]
 edital: ["geral:6.5"]
@@ -10,15 +10,18 @@ status: "APROVADO"
 autor: "AGENTE-MATC-53"
 fontes: ["KUROSE, James F.; ROSS, Keith W. Redes de Computadores e a Internet: Uma Abordagem Top-Down. 8. ed. São Paulo: Pearson, 2021. · Pearson · consultado em 2026-10-31", "TANENBAUM, Andrew S.; WETHERALL, David J. Redes de Computadores. 5. ed. São Paulo: Pearson, 2011. · Pearson · consultado em 2026-10-31"]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "informatica/c01/s01", "partes": ["Prompt de Comando no Windows 11"]}]
-blocos: [{"titulo": "Prompt de Comando no Windows 11", "trecho": "informatica/c01/s01"}]
+blocos: [{"titulo": "O que é e como abrir", "trecho": "informatica/c01/s01"}, {"titulo": "Arquivos e pastas", "trecho": "informatica/c01/s01"}, {"titulo": "Redirecionamento e encadeamento", "trecho": "informatica/c01/s01"}, {"titulo": "Utilitários de Diagnóstico de Rede", "trecho": "informatica/c01/s01"}, {"titulo": "Processos e sistema", "trecho": "informatica/c01/s01"}, {"titulo": "Atalhos de \"Executar\" (Win + R) que abrem ferramentas", "trecho": "informatica/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+O Prompt de Comando permite operar o Windows digitando instruções, sem usar o mouse. Ele é útil para tarefas repetitivas, para diagnosticar a rede e para administrar processos. As provas apresentam um comando e perguntam o que ele faz, ou descrevem uma tarefa e pedem o comando certo.
 
-## Prompt de Comando no Windows 11
-
-### O que é e como abrir
+> [!objetivos]
+> - Abrir o Prompt de Comando e pedir ajuda sobre um comando.
+> - Usar os comandos de arquivos e pastas, inclusive com curingas.
+> - Redirecionar e encadear a saída de comandos.
+> - Reconhecer os utilitários de rede e de processos.
+## O que é e como abrir
 
 O **Prompt de Comando** (`cmd.exe`) é o **interpretador de comandos** do Windows: o usuário digita instruções de texto e o sistema as executa. Para abrir: **Win + R**, digitar `cmd` e **Enter**; ou pesquisar "Prompt de Comando" no menu **Iniciar**. Para executar **como administrador**: botão direito > **Executar como administrador** (ou **Ctrl + Shift + Enter** ao abrir pela pesquisa do Iniciar).
 
@@ -31,7 +34,7 @@ No Windows 11 o Prompt de Comando costuma abrir dentro do **Terminal do Windows*
 - **Setas ↑ / ↓** repetem comandos digitados. **Tab** completa nomes de pastas e arquivos. **Ctrl + C** interrompe o comando em execução. **`cls`** limpa a tela. **`exit`** fecha o prompt;
 - Caminhos com **espaços** vão entre **aspas**: `cd "C:\Meus Documentos"`.
 
-### Arquivos e pastas
+## Arquivos e pastas
 
 *Tabela 5: Descrição operacional.*
 | Comando | Função | Parâmetros e exemplos |
@@ -62,7 +65,10 @@ No Windows 11 o Prompt de Comando costuma abrir dentro do **Terminal do Windows*
 - `dir ?ota.txt` lista `nota.txt`, `rota.txt`, `mota.txt` etc. (uma letra qualquer no lugar do `?`), mas **não** `protota.txt`;
 - `del rel*.docx` apaga todos os arquivos `.docx` cujo nome **começa** com `rel`.
 
-### Redirecionamento e encadeamento
+> [!pegadinha] rd sem /s
+> O comando rd sozinho só remove pasta vazia. Para apagar a pasta com tudo o que há dentro, é preciso rd /s. Também não existe deltree no Windows atual.
+
+## Redirecionamento e encadeamento
 
 *Tabela 6: Descrição operacional.*
 | Símbolo | Significado | Exemplo |
@@ -74,7 +80,7 @@ No Windows 11 o Prompt de Comando costuma abrir dentro do **Terminal do Windows*
 | **`&`** | Executa um comando **e depois** o outro | `cd .. & dir` |
 | **`&&`** | Executa o segundo **só se o primeiro der certo** | `md teste && cd teste` |
 
-### Utilitários de Diagnóstico de Rede
+## Utilitários de Diagnóstico de Rede
 ```mermaid Hierarquia de comandos de diagnostico de redes no Prompt
 flowchart TD
     CMD["Diagnóstico de Rede no CMD"] --> IP["ipconfig /all: Mostra IP, Máscara, Gateway e MAC"]
@@ -96,7 +102,7 @@ flowchart TD
 | **`getmac`** | Mostra o endereço **MAC** | |
 | **`hostname`** | Mostra o **nome** do computador | |
 
-### Processos e sistema
+## Processos e sistema
 
 *Tabela 8: Descrição operacional.*
 | Comando | Função | Exemplo |
@@ -116,7 +122,7 @@ flowchart TD
 | **`format`** | **Formata** uma unidade (apaga tudo!) | `format D: /fs:ntfs` |
 | **`diskpart`** | Gerencia **discos e partições** (interativo) | |
 
-### Atalhos de "Executar" (Win + R) que abrem ferramentas
+## Atalhos de "Executar" (Win + R) que abrem ferramentas
 
 *Tabela 9: Descrição operacional.*
 | Digite | Abre |
@@ -137,12 +143,23 @@ flowchart TD
 > [!bizu]
 > O utilitário `ping` envia pacotes de eco do protocolo ICMP (Internet Control Message Protocol). O parâmetro `-t` dispara requisições contínuas até ser interrompido manualmente pelo comando Ctrl + C.
 
-### Resumo Rápido de Prompt de Comando
+## Mapa da seção
 
-- `dir` lista · `cd` muda de pasta (`cd ..` sobe. `cd /d` troca de unidade) · `md` cria · **`rd /s`** remove pasta com conteúdo · `copy`/`xcopy`/`robocopy` copiam · `move` move · `ren` renomeia · `del` apaga arquivos.
-- **`DELTREE` não existe** no Windows 11.
-- `ipconfig /all`, `ping`, `tracert`, `nslookup`, `netstat` = rede. `tasklist`/`taskkill` = processos. `chkdsk`, `sfc /scannow` = verificação/reparo.
-- `>` sobrescreve, `>>` acrescenta, `|` encadeia; `*` e `?` são curingas.
-- Ajuda: `comando /?`.
+A tabela reúne os comandos mais cobrados.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+| Comando | Função |
+| --- | --- |
+| dir, cd, md, rd /s | Listar, mudar de pasta, criar e remover pasta com conteúdo |
+| copy, xcopy, robocopy, move, ren, del | Copiar, mover, renomear e apagar arquivos |
+| ipconfig /all, ping, tracert, nslookup, netstat | Diagnóstico de rede |
+| tasklist, taskkill | Listar e encerrar processos |
+| chkdsk, sfc /scannow | Verificar disco e reparar arquivos do sistema |
+
+### Para fixar
+
+- O comando seguido de /? mostra a ajuda dele.
+- rd /s remove uma pasta com todo o conteúdo, e o antigo deltree não existe no Windows 11.
+- O sinal > grava a saída num arquivo, substituindo o conteúdo, e >> acrescenta ao final.
+- A barra vertical | envia a saída de um comando para outro.
+- ping testa a comunicação com outro computador, e tracert mostra o caminho até ele.
+- Arquivos apagados com del não vão para a Lixeira.

@@ -25,3 +25,17 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 13 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-25.
+
+1. Fonte "Apostila teórica Aula 09" removida; `fontes` traz o quadro de conjugação da RAE e o apêndice do DPD.
+2. Sem remissões por página no texto.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: objetivo reescrito; incluídos o paradigma do imperativo e o quadro dos tempos compostos, que faltavam; diagramas com acentos; corrigido o comentário da questão 2 (-ó e -ió) e a tradução do perfeito composto; Fixação refeita (8 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: segmentação raiz/vogal temática/desinências, quadro das 22 formas, tabelas de desinências do indicativo e do subjuntivo (inclusive -ra/-se e futuro arcaico), imperativo (sentaos, idos), tempos compostos, distinção -aron/-aran/-arán/-arían, -ó, -d, -ía imperfeito x condicional, equivalências de tradução e as três questões comentadas no texto (gabaritos B, C, C conferem) conferidos com o quadro da RAE; formas corretas. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 8 questões resolvidas, gabaritos conferem. Sem correções.

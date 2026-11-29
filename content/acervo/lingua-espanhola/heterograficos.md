@@ -1,7 +1,7 @@
 ---
 id: "lingua-espanhola/heterograficos"
 titulo: "Heterográficos e outras divergências entre português e espanhol"
-objetivo: ""
+objetivo: "Reconhecer os padrões de grafia que separam palavras de mesmo sentido em espanhol e em português."
 materias: ["lingua-espanhola"]
 base: [{"complemento": "esp-grau-verbos-heterograficos.md", "parte": "6. Heterográficos e outras divergências português × espanhol"}]
 edital: ["geral:11.1"]
@@ -10,15 +10,17 @@ status: "APROVADO"
 autor: "AGENTE-MATC-58"
 fontes: ["Real Academia Española (RAE). Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española (RAE). Ortografía de la lengua española. Madrid: Espasa, 2010.", "Instituto Cervantes. Plan curricular del Instituto Cervantes: Niveles de referencia para el español. Madrid: Biblioteca Nueva, 2006."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/c01/s01", "partes": ["Heterográficos e outras divergências português × espanhol"]}]
-blocos: [{"titulo": "Heterográficos e outras divergências português × espanhol", "trecho": "lingua-espanhola/c01/s01"}]
+blocos: [{"titulo": "Heterográficos: os padrões que ajudam a reconhecer", "trecho": "lingua-espanhola/c01/s01"}, {"titulo": "Revisão relâmpago: heterotônicos", "trecho": "lingua-espanhola/c01/s01"}, {"titulo": "Revisão relâmpago: heterogenéricos", "trecho": "lingua-espanhola/c01/s01"}, {"titulo": "Revisão relâmpago: heterossemânticos (falsos amigos)", "trecho": "lingua-espanhola/c01/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Muitas palavras têm a mesma origem e o mesmo sentido nos dois idiomas, mas são escritas de outro jeito.
 
-## Heterográficos e outras divergências português × espanhol
-
-O item 11 do edital trata de quatro tipos de "palavras que se parecem, mas divergem". O quadro-resumo:
+> [!objetivos]
+> - Reconhecer as correspondências de grafia mais regulares, como *h-* e *f-*, *ll-* e *ch-*, *j* e *lh*.
+> - Escrever corretamente as palavras gramaticais que o aluno mais erra.
+> - Distinguir heterográficos de heterotônicos, heterogenéricos e heterossemânticos.
+Quatro tipos de palavras se parecem nos dois idiomas, mas divergem em algum ponto. O quadro-resumo:
 
 | Tipo | O que diverge | Exemplo |
 |---|---|---|
@@ -27,13 +29,13 @@ O item 11 do edital trata de quatro tipos de "palavras que se parecem, mas diver
 | **Heterogenéricos** | O **gênero** gramatical | *el puente* × a ponte · *la leche* × o leite |
 | **Heterossemânticos** ("falsos amigos") | O **significado** | *exquisito* (delicioso) × esquisito (estranho) |
 
-### Heterográficos: os padrões que ajudam a reconhecer
+## Heterográficos: os padrões que ajudam a reconhecer
 
 | Espanhol | Português | Exemplos |
 |---|---|---|
 | **h-** inicial | **f-** | **h**ijo / **f**ilho · **h**acer / **f**azer · **h**oja / **f**olha · **h**arina / **f**arinha · **h**ierro / **f**erro · **h**ormiga / **f**ormiga · **h**umo / **f**umo · **h**ambre / **f**ome · **h**ermoso / **f**ormoso · **h**orno / **f**orno |
 | **ll-** inicial | **ch-** | **ll**ave / **ch**ave · **ll**amar / **ch**amar · **ll**eno / **ch**eio · **ll**uvia / **ch**uva · **ll**egar / **ch**egar · **ll**orar / **ch**orar |
-| **ll** (no meio) | **lh** ou **l** | bata**ll**a / bata**lh**a · meda**ll**a / meda**lh**a · toa**ll**a / toa**lh**a · ga**ll**ina / ga**lh**ina · bri**ll**ar / bri**lh**ar · maravi**ll**a / maravi**lh**a · caba**ll**o / cava**l**o · e**ll**a / e**l**a · estre**ll**a / estre**l**a |
+| **ll** (no meio) | **lh** ou **l** | bata**ll**a / bata**lh**a · meda**ll**a / meda**lh**a · toa**ll**a / toa**lh**a · ma**ll**a / ma**lh**a · bri**ll**ar / bri**lh**ar · maravi**ll**a / maravi**lh**a · caba**ll**o / cava**l**o · e**ll**a / e**l**a · estre**ll**a / estre**l**a |
 | **j** | **lh** | o**j**o / o**lh**o · mu**j**er / mu**lh**er · traba**j**o / traba**lh**o · a**j**o / a**lh**o · abe**j**a / abe**lh**a · ove**j**a / ove**lh**a · conse**j**o / conse**lh**o · espe**j**o / espe**lh**o · vie**j**o / ve**lh**o |
 | **ñ** | **nh** ou **n** | monta**ñ**a / monta**nh**a · se**ñ**or / se**nh**or · ba**ñ**o / ba**nh**o · u**ñ**a / u**nh**a · ara**ñ**a / ara**nh**a · a**ñ**o / a**n**o · oto**ñ**o / out**o**no |
 | **ch** | **it** (ou **t**) | no**ch**e / no**it**e · le**ch**e / le**it**e · o**ch**o / o**it**o · mu**ch**o / mu**it**o · he**ch**o / fe**it**o · dere**ch**o / dire**it**o · pe**ch**o / pe**it**o · te**ch**o / te**t**o · lu**ch**a / lu**t**a |
@@ -55,10 +57,10 @@ O item 11 do edital trata de quatro tipos de "palavras que se parecem, mas diver
 | **entonces** | então | **todavía / aún** | ainda |
 | **casi** | quase | **tampoco** | tampouco |
 
-> [!atencao]
+> [!pegadinha]
 > (a) ***Sin*** é "sem", não "sim" (em espanhol, "sim" é ***sí***); (b) ***Pero*** é "mas" (conjunção adversativa); (c) ***Muy*** é invariável e vem antes de **adjetivo ou advérbio** (*muy bueno, muy bien*); ***mucho*** acompanha **substantivo** (*mucho trabajo, muchas personas*), vem depois do **verbo** (*trabaja mucho*) e antes de **comparativos** (*mucho más, mucho mejor*).
 
-### Revisão relâmpago: heterotônicos
+## Revisão relâmpago: heterotônicos
 
 A tônica difere (e, por isso, o acento gráfico também):
 
@@ -75,7 +77,7 @@ A tônica difere (e, por isso, o acento gráfico também):
 | **ré**cord | re**cor**de |
 | alco**hol** | **ál**cool |
 
-### Revisão relâmpago: heterogenéricos
+## Revisão relâmpago: heterogenéricos
 
 | Espanhol | Português |
 |---|---|
@@ -96,7 +98,7 @@ A tônica difere (e, por isso, o acento gráfico também):
 | **la** costumbre (f.) | **o** costume (m.) |
 | **la** señal (f.) | **o** sinal (m.) |
 
-### Revisão relâmpago: heterossemânticos (falsos amigos)
+## Revisão relâmpago: heterossemânticos (falsos amigos)
 
 | Espanhol | Significa (em português) | A palavra parecida do português corresponde, em espanhol, a... |
 |---|---|---|
@@ -117,14 +119,25 @@ A tônica difere (e, por isso, o acento gráfico também):
 | **rojo** | vermelho | roxo = *morado* |
 | **carpeta** | pasta (de papéis) | carpete = *moqueta, alfombra* |
 
-> **metodologia:** os falsos amigos são cobrados em **frases contextualizadas**. Decore o **significado em espanhol** (coluna do meio) e, na prova, traduza a frase inteira antes de escolher.
+> [!bizu]
+> Os falsos amigos são cobrados em **frases contextualizadas**. Decore o **significado em espanhol** (coluna do meio) e, na prova, traduza a frase inteira antes de escolher.
 
-### Resumo rápido: heterográficos e divergências
+## Mapa da seção
 
-- **Heterográficos:** mesmo sentido, **grafia diferente**. Padrões: **h→f**, **ll→ch**, **j→lh**, **ñ→nh/n**, **ch→it**, **-ción→-ção**, **z→ç**, **-dad→-dade**, ditongos **ie/ue → e/o**.
-- **Heterotônicos:** muda a **sílaba tônica** (*fútbol* × futebol).
-- **Heterogenéricos:** muda o **gênero** (*el puente* × a ponte).
-- **Heterossemânticos:** muda o **sentido** (*exquisito* ≠ esquisito).
-- **Sin** = sem; **sí** = sim. **Pero** = mas. **Mucho** × **muy**.
+| Espanhol | Português | Exemplo |
+| --- | --- | --- |
+| *h-* | *f-* | *hijo* / filho |
+| *ll-* | *ch-* | *llave* / chave |
+| *j* | *lh* | *mujer* / mulher |
+| *ch* | *it* | *noche* / noite |
+| *ñ* | *nh* | *señor* / senhor |
+| *-ción* | *-ção* | *nación* / nação |
+| *ie*, *ue* | *e*, *o* | *tierra* / terra, *puerta* / porta |
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+### Para fixar
+
+- Heterográficos mudam a grafia, não o sentido.
+- *H-* inicial do espanhol corresponde muitas vezes a *f-* do português.
+- *Sin* é "sem"; "sim" é *sí*.
+- *Pero* é "mas", e *muy* vem antes de adjetivo ou advérbio.
+- Heterotônicos mudam a tônica; heterogenéricos, o gênero; heterossemânticos, o sentido.

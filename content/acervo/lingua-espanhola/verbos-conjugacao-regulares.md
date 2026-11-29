@@ -1,195 +1,201 @@
 ---
 id: "lingua-espanhola/verbos-conjugacao-regulares"
 titulo: "Conjugações, verbos regulares e formas não pessoais"
-objetivo: ""
+objetivo: "Conjugar os verbos regulares das três conjugações do espanhol e reconhecer o infinitivo, o gerúndio e o particípio."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a09", "paginas": "6-17"}]
 edital: ["geral:5.2"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-72"
-fontes: ["Apostila teórica Aula 09 — MentorIA — consultado em 2026-11-01"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-08"
+fontes: ["RAE e ASALE, Diccionario panhispánico de dudas, apéndice 1 Modelos de conjugación verbal — https://www.rae.es/dpd/ayuda/modelos-de-conjugacion-verbal — consultado em 2026-11-24", "RAE e ASALE, Diccionario panhispánico de dudas, verbete gerundio — https://www.rae.es/dpd/gerundio — consultado em 2026-11-24", "RAE e ASALE, El buen uso del español, El verbo: estructura de las formas verbales — https://www.rae.es/buen-uso-español/el-verbo-estructura-de-las-formas-verbales — consultado em 2026-11-24"]
+notas: "As desinências dos demais tempos aparecem também em 'Desinências verbais e paradigmas de conjugação'; aqui ficam só os tempos simples básicos dos modelos regulares, para autossuficiência."
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a09/s01", "partes": ["O Conceito de Verbo e as Três Conjugações", "Verbos Regulares: Radical Estável e Desinências Previsíveis", "Formas Não Pessoais do Verbo", "Questões Comentadas"]}]
 blocos: [{"titulo": "O Conceito de Verbo e as Três Conjugações", "trecho": "lingua-espanhola/a09/s01"}, {"titulo": "Verbos Regulares: Radical Estável e Desinências Previsíveis", "trecho": "lingua-espanhola/a09/s01"}, {"titulo": "Formas Não Pessoais do Verbo", "trecho": "lingua-espanhola/a09/s01"}, {"titulo": "Questões Comentadas", "trecho": "lingua-espanhola/a09/s01"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+O verbo é a palavra que organiza a frase em espanhol: informa o que acontece, quem faz, quando e com que atitude. Quase todo item de interpretação depende de reconhecer a forma verbal. Para isso, é preciso saber agrupar os verbos pela terminação, montar as formas regulares e distinguir o infinitivo, o gerúndio e o particípio, que não indicam pessoa.
+
+> [!objetivos]
+> - Identificar a conjugação de um verbo pela terminação do infinitivo.
+> - Separar radical e desinência e conjugar os modelos regulares nos tempos básicos.
+> - Reconhecer quando uma mudança de grafia não torna o verbo irregular.
+> - Formar e empregar o infinitivo, o gerúndio e o particípio.
 
 ## O Conceito de Verbo e as Três Conjugações
 
-Na gramática normativa da língua espanhola, o verbo é definido como a classe gramatical variável que expressa ações, estados, processos ou fenômenos naturais situados no tempo. Segundo a Real Academia Española (RAE), o verbo se caracteriza por flexionar em pessoa, número, tempo, modo e aspecto, constituindo o núcleo predicativo da oração.
+O verbo expressa ação (*correr*), estado (*estar*), processo (*envejecer*) ou fenômeno (*llover*). É a classe de palavras que mais varia: flexiona em **pessoa**, **número**, **tempo**, **modo** e **aspecto**. Conjugar é percorrer essas formas em uma ordem fixa.
 
-A conjugação é o conjunto ordenado de todas as formas que um verbo assume ao flexionar-se. Em espanhol, assim como no português, os verbos agrupam-se em três conjugações com base na terminação do seu infinitivo:
+A classificação em **três conjugações** depende da terminação do infinitivo **em espanhol**:
 
-1. **Primeira conjugação (-ar)**: compreende verbos terminados em *-ar*, como *hablar*, *amar*, *cantar*, *cambiar* e *rebajar*. É a classe mais numerosa e produtiva do idioma.
-2. **Segunda conjugação (-er)**: reúne verbos terminados em *-er*, como *deber*, *aprender*, *caber*, *caer* e *vender*.
-3. **Terceira conjugação (-ir)**: engloba verbos terminados em *-ir*, como *vivir*, *escribir*, *partir*, *decir*, *dormir* e *construir*.
+| Conjugação | Terminação | Exemplos | Em português |
+| --- | --- | --- | --- |
+| primera | -ar | caminar, entregar, revisar | andar, entregar, revisar |
+| segunda | -er | beber, correr, meter | beber, correr, meter |
+| tercera | -ir | abrir, decidir, salir | abrir, decidir, sair |
 
-```mermaid As Tres Conjugacoes Verbais no Espanhol
+A primeira é a mais numerosa e é a que recebe, em geral, os verbos novos (*escanear*, *googlear*).
+
+```mermaid As três conjugações do espanhol
 flowchart TD
-    V["Sistema Verbal Espanhol"] --> C1["1ª Conjugacao: -ar<br>(hablar, amar, cambiar)"]
-    V --> C2["2ª Conjugacao: -er<br>(deber, aprender, vender)"]
-    V --> C3["3ª Conjugacao: -ir<br>(vivir, escribir, decir)"]
+  V["Verbos"] --> A["-ar: caminar"]
+  V --> E["-er: beber"]
+  V --> I["-ir: abrir"]
 ```
 
-> [!pegadinha]
-> A conjugação baseia-se na terminação do verbo **em espanhol**, e não na tradução para o português. O verbo *decir* traduz-se por "dizer" (-er no português), mas pertence à terceira conjugação porque termina em -ir.
+> [!pegadinha] A tradução engana
+> A conjugação se define pela forma espanhola. *Decir* se traduz por *dizer*, que em português é de segunda conjugação, mas em espanhol é da **terceira**, porque termina em *-ir*. O mesmo vale para *escribir* (escrever) e *recibir* (receber).
 
----
+Num relato como *El oficial revisa el equipo, bebe agua y decide la ruta*, cada verbo pertence a um grupo: *revisar* é da primeira conjugação, *beber*, da segunda, e *decidir*, da terceira.
 
 ## Verbos Regulares: Radical Estável e Desinências Previsíveis
 
-Diz-se que um verbo é **regular** quando preserva integralmente o seu radical ao longo de toda a conjugação e recebe as desinências padronizadas do seu modelo flexivo em todos os modos e tempos.
+O verbo é **regular** quando conserva o **radical** (a parte que carrega o significado) e recebe as **desinências** do modelo em todos os tempos. O radical se obtém retirando a terminação do infinitivo: *caminar* → *camin-*; *beber* → *beb-*; *decidir* → *decid-*.
 
-O radical (ou raiz lexical) é a parte do verbo que contém o núcleo de significado básico. Obtém-se o radical retirando-se a terminação do infinitivo (*-ar*, *-er* ou *-ir*):
-- No verbo *amar*, o radical é *am-*.
-- No verbo *deber*, o radical é *deb-*.
-- No verbo *vivir*, o radical é *viv-*.
+Em outras palavras, um verbo regular segue o mesmo padrão em todos os tempos, modos e pessoas, e as flexões se repetem de um verbo para outro. Os livros costumam usar *amar* (amar), *deber* (dever), *vivir* (viver) ou *rebajar* (rebaixar) como exemplos de modelos verbais. Aqui os modelos são *caminar*, *beber* e *decidir*, e as terminações são as mesmas para qualquer verbo regular do grupo: *amar* faz *amo, amas, ama*, como *caminar*. Primeiro o presente do indicativo.
 
-As desinências são os morfemas flexivos que se acoplam ao radical para indicar pessoa gramatical, número, tempo e modo.
+| Pessoa | caminar | beber | decidir |
+| --- | --- | --- | --- |
+| yo | camino | bebo | decido |
+| tú | caminas | bebes | decides |
+| él, ella, usted | camina | bebe | decide |
+| nosotros | caminamos | bebemos | decidimos |
+| vosotros | camináis | bebéis | decidís |
+| ellos, ellas, ustedes | caminan | beben | deciden |
 
-```mermaid Estrutura Morfologica do Verbo Regular
-flowchart LR
-    R["Radical Fixo: am-"] + D["Desinencia Pessoal: -amos"] --> F["Forma Verbal: amamos"]
-```
+Os demais tempos simples do indicativo seguem o mesmo princípio:
 
-A tabela abaixo ilustra o comportamento de um verbo regular da primeira conjugação (*amar*) em tempos verbais fundamentais:
+| Tempo | caminar (yo, nosotros) | beber (yo, nosotros) | decidir (yo, nosotros) |
+| --- | --- | --- | --- |
+| pretérito imperfecto | caminaba, caminábamos | bebía, bebíamos | decidía, decidíamos |
+| pretérito perfecto simple | caminé, caminamos | bebí, bebimos | decidí, decidimos |
+| futuro simple | caminaré, caminaremos | beberé, beberemos | decidiré, decidiremos |
+| condicional simple | caminaría, caminaríamos | bebería, beberíamos | decidiría, decidiríamos |
 
-| Tempo Verbal | Desinências do Modelo (-ar) | Formas Conjugadas (*amar*) |
-|---|---|---|
-| Presente do Indicativo | -o, -as, -a, -amos, -áis, -an | amo, amas, ama, amamos, amáis, aman |
-| Pretérito Perfeito Simples | -é, -aste, -ó, -amos, -asteis, -aron | amé, amaste, amó, amamos, amasteis, amaron |
-| Futuro Imperfeito Simples | -é, -ás, -á, -emos, -éis, -án | amaré, amarás, amará, amaremos, amaréis, amarán |
-| Pretérito Imperfeito | -aba, -abas, -aba, -ábamos, -abais, -aban | amaba, amabas, amaba, amábamos, amabais, amaban |
+Três observações facilitam a memorização:
 
-Observe que, no futuro imperfeito simples, as desinências somam-se diretamente ao infinitivo completo (*amar-é*, *amar-ás*). No pretérito imperfeito da primeira conjugação, nota-se a terminação com a letra *b* (*-aba*), traço morfológico que diferencia o espanhol do português (*amava*).
+- No **imperfeito**, os verbos em *-ar* levam **b** (*caminaba*), onde o português usa *v* (*caminhava*). Os grupos *-er* e *-ir* recebem a terminação *-ía*.
+- No **futuro** e no **condicional**, a desinência se liga ao **infinitivo inteiro**: *beber* + *é* = *beberé*; *beber* + *ía* = *bebería*.
+- Os grupos *-er* e *-ir* têm terminações iguais em boa parte das formas. A diferença aparece, por exemplo, em *bebemos* e *decidimos*.
 
-Entre os verbos regulares frequentes em concursos, destacam-se: *comprar*, *escribir*, *partir*, *practicar*, *recibir*, *subir* e *viajar*.
+### Mudança de grafia não é irregularidade
 
----
+Algumas letras mudam só para manter o mesmo **som** antes de outra vogal. O verbo continua regular:
+
+| Infinitivo | Forma | Mudança |
+| --- | --- | --- |
+| tocar | toqué | c → qu antes de e |
+| llegar | llegué | g → gu antes de e |
+| cruzar | crucé | z → c antes de e |
+| recoger | recojo | g → j antes de o e a |
+| leer | leyó | i → y entre vogais |
+
+Se, ao contrário, o **som** muda (*pedir* → *pido*; *contar* → *cuento*) ou surge uma consoante nova (*tener* → *tengo*), o verbo é **irregular**.
+
+> [!atencao] Regular ou irregular
+> A prova costuma mostrar uma forma num texto e perguntar o tipo do verbo. Compare o radical da forma com o do infinitivo: *subimos* conserva *sub-* (regular); *quepo*, de *caber*, muda o radical (irregular).
 
 ## Formas Não Pessoais do Verbo
 
-As **formas não pessoais** (*formas no personales*), denominadas formas nominais na tradição gramatical brasileira, caracterizam-se pela ausência de marcas flexivas de pessoa gramatical e de número. Elas expressam o processo verbal em seu estado puro e desempenham funções sintáticas híbridas, atuando como verbo e assumindo simultaneamente papeis típicos de substantivos, advérbios ou adjetivos.
+As **formas no personales** não marcam pessoa nem tempo. São três: **infinitivo**, **gerundio** e **participio**. O português as chama de formas nominais.
 
-São três as formas não pessoais: **infinitivo**, **gerúndio** e **particípio**.
+| Forma | Terminação | Papel típico | Exemplo |
+| --- | --- | --- | --- |
+| infinitivo | -r | substantivo | Fumar daña los pulmones. |
+| gerundio | -ando, -iendo | advérbio | Entró gritando. |
+| participio | -ado, -ido | adjetivo ou tempo composto | La puerta cerrada; ha cerrado. |
 
-```mermaid As Formas Nao Pessoais no Espanhol
-flowchart LR
-    FNP["Formas Nao Pessoais"] --> INF["Infinitivo (-r)<br>Funcao Substantiva<br>Ex: El saber es poder"]
-    FNP --> GER["Gerundio (-ndo / -iendo)<br>Funcao Adverbial<br>Ex: Entro cantando"]
-    FNP --> PAR["Participio (-ado / -ido)<br>Funcao Adjetiva / Tempos Compostos<br>Ex: Caso resuelto / Ha salido"]
-```
+### O infinitivo
 
-### O Infinitivo
+Nomeia a ação sem situá-la. Pode ser **sujeito** (*Correr cansa*), **complemento** (*Quiero descansar*) ou vir com artigo, como um substantivo (*el saber*, *el atardecer*). Tem forma simples (*firmar*) e composta, com *haber* (*haber firmado*), que indica anterioridade: *Gracias por **haber venido***. A construção **al + infinitivo** marca o momento: *Al entrar, encendió la luz* (quando entrou).
 
-O infinitivo nomeia a ação de modo genérico, terminando na desinência **-r** (*amar*, *deber*, *partir*). Além de integrar perífrases verbais, exerce funções substantivas puras na oração, podendo atuar como sujeito ou complemento:
-- *Estudiar es construir el futuro.* (Sujeito da oração).
-- *El saber es importante para la vida.* (Substantivado com artigo).
-- *Ayudar a los amigos es siempre un placer.* (Função subjetiva).
+### O gerúndio
 
-Apresenta-se na forma simples (*trabajar*) ou composta com o auxiliar *haber* (*haber estudiado*).
+Indica ação em curso ou simultânea. Forma-se com **-ando** (*caminando*) e **-iendo** (*bebiendo*, *decidiendo*). Quando o radical termina em vogal, o *i* vira *y*: *leyendo*, *oyendo*, *cayendo*, *construyendo*; o gerúndio de *ir* é *yendo*. Depois de *ñ* e *ll*, a terminação é só *-endo* (*ciñendo*, *tañendo*). Alguns verbos mudam a vogal do radical: *dormir* → *durmiendo*, *pedir* → *pidiendo*, *decir* → *diciendo*, *venir* → *viniendo*, *poder* → *pudiendo*. O gerúndio composto é *habiendo* + particípio (*habiendo terminado*).
 
-### O Gerúndio
+O gerúndio funciona como advérbio, por isso se evita usá-lo para qualificar um objeto como se fosse adjetivo: em vez de *\*una caja conteniendo guantes*, prefira *una caja que contiene guantes*. Ele também não serve para indicar um processo já concluído, papel do particípio (*una vez añadida la contraseña*).
 
-O gerúndio expressa um processo em andamento ou simultâneo. Forma-se com **-ando** na 1ª conjugação (*amando*) e **-iendo** na 2ª e 3ª conjugações (*debiendo*, *viviendo*). Sintaticamente, atua como advérbio circunstancial:
-- *Saliendo del estadio, nos encontramos con Miguel.* (Tempo).
-- *Conseguimos ganar luchando vigorosamente.* (Modo).
-- *Corremos vigorosamente, ganando así el partido.* (Modo e resultado).
+> [!pegadinha] Gerúndio de posterioridade
+> A ação do gerúndio costuma ser simultânea ou anterior. Quando vem depois, sem sucessão imediata nem relação lógica, deve ser evitado: *\*Recogió al niño, jugando luego en el parque* (melhor *y jugaron en el parque*). A norma admite o uso quando a ligação é imediata ou de causa e consequência.
 
-> [!atencao]
-> Em espanhol, verbos com encontro vocálico no radical ou com alternância fonética apresentam gerúndios particulares com a letra *y* ou mudança vocálica: *leer* -> *leyendo*; *caer* -> *cayendo*; *dormir* -> *durmiendo*; *pedir* -> *pidiendo*. As bancas adoram explorar essas grafias em questões ortográficas.
+### O particípio
 
-### O Particípio
+Indica resultado acabado. É regular com **-ado** (*caminado*) e **-ido** (*bebido*, *decidido*). Verbos como *leer*, *oír* e *traer* levam acento: *leído*, *oído*, *traído*.
 
-O particípio expressa o resultado concluído da ação. Forma-se regularmente com **-ado** na 1ª conjugação (*amado*) e **-ido** na 2ª e 3ª conjugações (*debido*, *vivido*).
+O comportamento depende do emprego:
 
-Seu comportamento varia conforme a função sintática:
-1. **Valor adjetivo**: flexiona em gênero e número (*-ado/a/os/as*, *-ido/a/os/as*), concordando com o substantivo (*las brigadas enviadas*, *el proyecto conocido*).
-2. **Tempos compostos com *haber***: permanece estritamente **invariável** no masculino singular (*ellos han hablado*, *nosotras hemos debido*).
+- como **adjetivo** (ou em oração absoluta), concorda em gênero e número: *las órdenes **firmadas***; ***Terminada** la guardia, nos fuimos*;
+- nos **tempos compostos** com *haber*, é **invariável**: *Ellas han **firmado***; *Habíamos **comido***.
 
-> [!exemplo]
-> Há particípios com formas irregulares clássicas na língua espanhola que não utilizam *-ado* ou *-ido*:
-> - *abrir* -> *abierto*
-> - *decir* -> *dicho*
-> - *escribir* -> *escrito*
-> - *hacer* -> *hecho*
-> - *morir* -> *muerto*
-> - *poner* -> *puesto*
-> - *ver* -> *visto*
-> - *volver* -> *vuelto*
+Os particípios irregulares mais cobrados são:
 
-A tabela a seguir sistematiza as formas não pessoais e suas particularidades:
+| Infinitivo | Particípio | Infinitivo | Particípio |
+| --- | --- | --- | --- |
+| abrir | abierto | poner | puesto |
+| cubrir | cubierto | romper | roto |
+| decir | dicho | resolver | resuelto |
+| escribir | escrito | satisfacer | satisfecho |
+| hacer | hecho | ver | visto |
+| morir | muerto | volver | vuelto |
 
-| Forma Não Pessoal | Desinência Regular | Função Primária | Exemplo no Discurso |
-|---|---|---|---|
-| Infinitivo Simples | -ar, -er, -ir | Nominal (Substantivo) | *El deber de proteger a la sociedad.* |
-| Infinitivo Composto | *haber* + particípio | Anterioridade Temporal | *Por haber actuado con rapidez, salvaron vidas.* |
-| Gerúndio Simples | -ando, -iendo | Circunstancial (Advérbio) | *Estudiando con método, alcanzarás el éxito.* |
-| Particípio (Adjetivo) | -ado/-ada, -ido/-ida | Qualificadora (Adjetivo) | *La misión cumplida con honor.* |
-| Particípio (Composto) | -ado, -ido (Invariável) | Tempo Verbal Composto | *Las oficiales han dirigido la operación.* |
+Alguns verbos admitem duas formas, como *imprimir* (*impreso*, *imprimido*) e *freír* (*frito*, *freído*); nos adjetivos, prefere-se a irregular (*papas fritas*).
 
----
+> [!bizu] Haver não concorda
+> Se o auxiliar é *haber*, o particípio termina sempre em *-o*: *han ido*, *habrán puesto*, *había visto*. Com *estar* e *ser*, ele concorda: *Las puertas están abiertas*.
 
 ## Questões Comentadas
 
-### Questão 1 (Adaptada)
-No trecho "La incapacidad de **lograr** decisiones de consenso terminó **afectando** a las instituciones, dejando un saldo de proyectos no **concluidos**", os vocábulos destacados classificam-se, respectivamente, nas seguintes formas não pessoais do verbo:
-A) Gerúndio, particípio e infinitivo.
-B) Infinitivo, particípio e particípio.
-C) Infinitivo, gerúndio e particípio.
-D) Particípio, gerúndio e infinitivo.
-E) Infinitivo, gerúndio e infinitivo.
+As situações abaixo treinam o reconhecimento das formas não pessoais e a concordância do particípio. Resolva primeiro identificando a terminação de cada palavra e depois observando qual verbo auxiliar a acompanha. A função na frase confirma a resposta.
 
-**Gabarito: C**
+> [!resolvido] Item inédito
+> *"Al **revisar** el depósito, la supervisora encontró tres cajas **abiertas** y siguió **anotando** lo que faltaba."*
+> As palavras em destaque são, na ordem:
+>
+> A) gerúndio, infinitivo, particípio.
+> B) infinitivo, particípio, gerúndio.
+> C) particípio, infinitivo, gerúndio.
+> D) infinitivo, gerúndio, particípio.
+>
+> **Resolução**
+> 1. *Revisar* termina em *-r*: infinitivo.
+> 2. *Abiertas* é o particípio irregular de *abrir* e concorda com *cajas*.
+> 3. *Anotando* termina em *-ando*: gerúndio.
+>
+> **Resposta: B.**
 
-**Comentário detalhado:**
-A questão exige o reconhecimento das três formas não pessoais do verbo no espanhol:
-1. *lograr*: apresenta a terminação *-ar* característica do infinitivo da 1ª conjugação, atuando como complemento de um nome abstrato.
-2. *afectando*: apresenta a desinência *-ando*, marcando o gerúndio de um verbo da 1ª conjugação que indica um processo em curso.
-3. *concluidos*: apresenta a terminação *-idos*, configurando o particípio regular plural com função adjetiva qualificando o substantivo "proyectos".
-Portanto, a sequência correta é infinitivo, gerúndio e particípio, correspondendo exatamente à alternativa C.
+> [!resolvido] Item inédito
+> Qual frase está de acordo com a norma?
+>
+> A) *Las inspectoras han salidas temprano.*
+> B) *He escribido el informe.*
+> C) *Las órdenes quedaron firmadas.*
+> D) *Habiendo comida, salimos.*
+>
+> **Resolução**
+> 1. Em A, o particípio com *haber* não concorda: *han salido*.
+> 2. Em B, o particípio de *escribir* é irregular: *escrito*.
+> 3. Em D, com *habiendo* o particípio é invariável: *habiendo comido*.
+> 4. Em C, o particípio acompanha *quedar* e concorda com *órdenes*.
+>
+> **Resposta: C.**
 
----
+## Mapa da seção
 
-### Questão 2 (Adaptada)
-Analise as afirmações abaixo a respeito da classificação morfológica dos verbos na língua espanhola:
-I. O verbo *decir* pertence à terceira conjugação, embora sua tradução em português seja "dizer".
-II. O verbo *ser* é classificado como regular, pois mantém o radical *s-* em todos os tempos do indicativo.
-III. O infinitivo pode desempenhar função sintática de sujeito em orações como "Estudiar es construir el futuro".
+| Assunto | Regra central | Cuidado |
+| --- | --- | --- |
+| Conjugações | -ar, -er, -ir pela forma espanhola | *decir* é da terceira |
+| Regularidade | radical fixo e desinências do modelo | grafia que preserva o som não é irregularidade |
+| Infinitivo | -r; pode ser sujeito | *al* + infinitivo indica momento |
+| Gerúndio | -ando, -iendo, -yendo | não indica posterioridade |
+| Particípio | -ado, -ido ou irregular | com *haber*, invariável |
 
-Está correto o que se afirma em:
-A) I, apenas.
-B) I e II, apenas.
-C) I e III, apenas.
-D) II e III, apenas.
-E) I, II e III.
+### Para fixar
 
-**Gabarito: C**
-
-**Comentário detalhado:**
-A análise de cada assertiva evidencia:
-I. Correta: a conjugação é definida pela terminação do infinitivo em castelhano (*-ir*), classificando *decir* na 3ª conjugação.
-II. Incorreta: o verbo *ser* é o exemplo clássico de irregularidade própria máxima, variando seu radical radicalmente (*soy*, *era*, *fui*).
-III. Correta: o infinitivo atua como forma nominal, exercendo função substantiva de núcleo do sujeito da oração principal.
-Logo, apenas as assertivas I e III estão corretas.
-
----
-
-### Questão 3 (Inédita)
-Em relação ao emprego do particípio na língua espanhola, assinale a opção gramaticalmente correta:
-A) Nos tempos verbais compostos com o auxiliar *haber*, o particípio concorda obrigatoriamente em gênero e número com o sujeito.
-B) O particípio do verbo *escribir* é regular e grafa-se como *escribido* em todas as variantes formais.
-C) Em funções adjetivas e em orações absolutas, o particípio flexiona-se em gênero e número concordando com o substantivo.
-D) Os verbos da primeira conjugação recebem a desinência *-ido* na formação do seu particípio regular.
-E) O verbo *hacer* forma particípio regular com a desinência *-ado*, resultando na forma *hacado*.
-
-**Gabarito: C**
-
-**Comentário detalhado:**
-A flexão do particípio em espanhol distingue dois domínios: quando atua com função adjetiva ou em orações subordinadas absolutas, ele concorda obrigatoriamente em gênero e número com o substantivo que modifica (*la misión cumplida*, *los casos resueltos*), o que valida a alternativa C. A alternativa A erra porque nos tempos compostos com *haber* o particípio é estritamente invariável no masculino singular (*han salido*). As alternativas B e E trazem particípios irregulares autênticos (*escrito* e *hecho*). A alternativa D inverte a regra: a 1ª conjugação recebe *-ado*.
-
----
-
-[COSTURA: ## Mapa da seção e ### Para fixar]
+- A conjugação depende do infinitivo em espanhol, e não da tradução.
+- No verbo regular, o radical fica igual e as desinências seguem o modelo.
+- *Toqué*, *llegué* e *crucé* são mudanças de grafia de verbos regulares.
+- No imperfeito, os verbos em *-ar* usam *-aba*; os demais, *-ía*.
+- Futuro e condicional juntam a desinência ao infinitivo.
+- O gerúndio regular termina em *-ando* ou *-iendo*, e vira *-yendo* entre vogais.
+- Nos tempos compostos com *haber*, o particípio não varia.
+- *Abierto*, *dicho*, *escrito*, *hecho*, *puesto*, *visto* e *vuelto* são irregulares.

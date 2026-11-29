@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/distribuicao-exponencial",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m10/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1430100",
+      "gabarito": "A",
+      "comentario": "A distribuição exponencial com parâmetro λ expressa o modelo contínuo fundamental de tempos até a ocorrência de falhas ou eventos com taxa constante. A média da variável exponencial é dada pelo inverso da taxa, de modo que E(X) = 1 / λ, enquanto a variância equivale ao quadrado do inverso, resultando em Var(X) = 1 / λ^2. O desvio padrão coincide rigorosamente com a média.",
+      "alternativas": {
+        "A": "Correta ao sintetizar com exatidão as fórmulas da média e da variância da distribuição exponencial.",
+        "B": "Incorreta ao igualar a variância à taxa λ sem aplicar a operação do inverso quadrático.",
+        "C": "Incorreta por afirmar que a distribuição exponencial apresenta coeficiente de variação nulo.",
+        "D": "Incorreta ao atribuir domínio negativo para o suporte temporal da densidade exponencial.",
+        "E": "Incorreta ao confundir os momentos da exponencial com os da distribuição uniforme contínua."
+      },
+      "trecho": "estatistica/a10/s02"
+    },
+    {
+      "id": "tec_624619",
+      "gabarito": "B",
+      "comentario": "O cálculo da probabilidade de uma variável exponencial superar determinado limite temporal apoia-se na função de sobrevivência P(X > x) = e^(-λ × x). Para uma conversa telefônica modelada por taxa exponencial, a probabilidade de a duração exceder o tempo estipulado decorre diretamente da substituição da taxa e do intervalo na base logarítmica natural decrescente.",
+      "alternativas": {
+        "A": "Incorreta ao aplicar a função acumulada complementar de falha em vez da função de sobrevivência.",
+        "B": "Correta ao determinar a probabilidade exponencial mediante a expressão decrescente adequada.",
+        "C": "Incorreta por utilizar modelo linear retangular inadequado para tempos de conversação contínua.",
+        "D": "Incorreta ao calcular a probabilidade por meio de integrais da curva normal padrão.",
+        "E": "Incorreta por desconsiderar o valor correto da taxa λ no expoente da função."
+      },
+      "trecho": "estatistica/a10/s02"
+    },
+    {
+      "id": "tec_1420213",
+      "gabarito": "D",
+      "comentario": "O tempo de espera em uma fila de atendimento modelado por distribuição exponencial requer a determinação da probabilidade de permanência superior ou inferior a um marco temporal. A probabilidade de esperar menos que um tempo limite t é dada pela função acumulada F(t) = 1 - e^(-λ × t), fornecendo o percentual de clientes atendidos com rapidez.",
+      "alternativas": {
+        "A": "Incorreta por aplicar a função de sobrevivência direta em vez do evento complementar de espera menor.",
+        "B": "Incorreta ao inverter as unidades de tempo entre a taxa de chegada e o intervalo analisado.",
+        "C": "Incorreta por utilizar fórmula de probabilidade discreta incompatível com a variável contínua.",
+        "D": "Correta ao aplicar com exatidão a função de distribuição acumulada da variável exponencial.",
+        "E": "Incorreta ao assinalar valor probabilístico superior a 1 em desacordo com os axiomas de Kolmogorov."
+      },
+      "trecho": "estatistica/a10/s02"
+    }
+  ]
+}

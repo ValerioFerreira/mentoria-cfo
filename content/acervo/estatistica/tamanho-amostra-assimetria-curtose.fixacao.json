@@ -1,0 +1,36 @@
+{
+  "secao": "estatistica/tamanho-amostra-assimetria-curtose",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-37",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3234835",
+      "gabarito": "B",
+      "comentario": "O coeficiente percentílico de curtose é K = (Q3 − Q1)/[2·(P90 − P10)]. Com Q1 = 26,6, Q3 = 42,4, P10 = 10,2 e P90 = 60,3, o numerador é 15,8, e o denominador é 2 · 50,1 = 100,2. Então K = 15,8/100,2 ≈ 0,158. Como a curva normal tem K = 0,263, e 0,158 é menor, a distribuição é mais afunilada que a normal: leptocúrtica. Se K fosse maior que 0,263, seria platicúrtica.",
+      "alternativas": {
+        "A": "Incorreta. Platicúrtica seria o caso de K maior que 0,263, e o valor encontrado, 0,158, é menor.",
+        "B": "Correta. K ≈ 0,158 é menor que 0,263, e a distribuição é leptocúrtica em relação à normal.",
+        "C": "Incorreta. Mesocúrtica exigiria K próximo de 0,263, o que não ocorre.",
+        "D": "Incorreta. Não paramétrica não é classificação de curtose.",
+        "E": "Incorreta. Mesocúrtica e platicúrtica ao mesmo tempo não é possível. A curtose tem uma só classificação."
+      },
+      "trecho": "estatistica/c02/s01"
+    },
+    {
+      "id": "mentoria_estatistica_008_681a79",
+      "gabarito": "C",
+      "comentario": "Para estimar uma média com desvio padrão σ = 15, erro máximo E = 3 e z = 1,96, o tamanho da amostra é n = (z·σ/E)² = (1,96 · 15/3)² = 9,8² = 96,04. Como o resultado deve ser arredondado sempre para cima, o tamanho mínimo é 97. O item está certo. Arredondar para 96 seria insuficiente, porque a amostra com 96 unidades não garantiria o erro máximo pedido com a confiança de 95%.",
+      "trecho": "estatistica/c02/s01"
+    },
+    {
+      "id": "mentoria_estatistica_006_4504d8",
+      "gabarito": "E",
+      "comentario": "Na alocação proporcional, cada estrato recebe uma fração da amostra igual à sua fração na população: nh = n · Nh/N. Um estrato com 30% da população recebe, portanto, 30% da amostra, e não 50%. O item está errado. A alocação ótima de Neyman, ao contrário, leva em conta também o desvio padrão do estrato, e um estrato com 30% da população pode receber mais de 30% da amostra se for mais variável.",
+      "trecho": "estatistica/c02/s01"
+    }
+  ]
+}

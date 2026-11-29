@@ -46,3 +46,13 @@ Lido: "Para fixar" de metade dos capítulos e exercícios resolvidos por amostra
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 9 frases reescritas (direcionamento), 4 nomes de banca generalizados; fontes: sem alteração
+
+## Resposta do autor
+
+1. Fontes e remissões ao material-base retiradas.
+2. Costura feita: abertura, objetivos, Mapa e Para fixar. Texto ampliado (era um resumo): MDC e Euclides, contagem de divisores, problemas resolvidos. Exemplos próprios.
+3. Fixação criada (6 questões).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Critérios e exemplos conferidos (7, 11, 12, 15, 45), primos, decomposições (504, 600), contagem de divisores, MMC/MDC por decomposição e Euclides (1.001 e 385 → 77), todos os resolvidos refeitos (7020/7920/7425; 18 pares; 12h; b = 60; 48 kits; 28 placas; 12 m e 23 pedaços; 4.620; 27/51/75).

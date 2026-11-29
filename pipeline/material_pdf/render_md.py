@@ -183,6 +183,9 @@ def _fill(ctx: _Ctx, html_: str) -> str:
 
 def render_chapter(body: str, chap_no: int, anchor: str, path) -> RenderedChapter:
     ctx = _Ctx(chap_no, anchor)
+    # "│" (traço de caixa) é usado como barra de módulo dentro de tabelas; nenhuma fonte do modelo o tem: vira a barra
+    # comum como entidade, que não divide a célula da tabela
+    body = body.replace("│", "&#124;")
     # objetivos: o primeiro quadro [!objetivos] vai para a abertura
     objectives: list[str] = []
     m = re.search(r"^>\s*\[!objetivos\][^\n]*\n((?:>[^\n]*\n?)*)", body, re.M)
@@ -209,7 +212,7 @@ def render_chapter(body: str, chap_no: int, anchor: str, path) -> RenderedChapte
         sections.append((num, title, sid))
         ctx.last_type_in_section = None
         inner = _fill(ctx, md(_blocks(ctx, text, path)))
-        is_map = title.lower().startswith("mapa do cap")
+        is_map = title.lower().startswith(("mapa do cap", "mapa da se"))
         if is_map:
             fm = re.search(r"^###\s+Para fixar\s*$\n(.*?)(?=^###?\s|\Z)", text, re.M | re.S)
             if fm:

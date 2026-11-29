@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "informatica/a03/s06", "partes": "todas"}]
 blocos: [{"titulo": "Panorama Geral dos Golpes de Engenharia Social", "trecho": "informatica/a03/s06"}, {"titulo": "Phishing Scam: A Pescaria Digital de Credenciais", "trecho": "informatica/a03/s06"}, {"titulo": "Smishing: O Phishing por Mensagens SMS", "trecho": "informatica/a03/s06"}, {"titulo": "Pharming: O Envenenamento de Resolução de Nomes (DNS)", "trecho": "informatica/a03/s06"}, {"titulo": "A Arquitetura DNS e a Proteção Criptográfica pelo DNSSEC", "trecho": "informatica/a03/s06"}, {"titulo": "Vishing: A Fraude por Voz e Falsas Centrais Telefônicas", "trecho": "informatica/a03/s06"}, {"titulo": "Baiting: A Curiosidade e a Isca Clandestina", "trecho": "informatica/a03/s06"}, {"titulo": "O Phishing em Aplicativos de Mensagens e Clonagem de Contas", "trecho": "informatica/a03/s06"}, {"titulo": "Whaling: A Caça à Baleia e a Fraude do CEO", "trecho": "informatica/a03/s06"}, {"titulo": "Recomendações Institucionais e Conscientização Contínua", "trecho": "informatica/a03/s06"}]
 ---
-As fraudes baseadas em engenharia social causam a maioria dos incidentes de segurança. Elas afetam corporações policiais e unidades militares. O atacante não gasta tempo quebrando firewalls complexos. Ele prefere manipular o discernimento da vítima com artifícios psicológicos. O servidor público é induzido a entregar dados voluntariamente. Ele repassa credenciais de acesso, números de documentos operacionais e senhas. O domínio dos mecanismos de phishing, smishing, pharming, vishing, baiting e whaling é matéria prioritária nas provas.
+As fraudes baseadas em engenharia social causam a maioria dos incidentes de segurança. Elas afetam instituições policiais e unidades públicas. O atacante não gasta tempo quebrando firewalls complexos. Ele prefere manipular o discernimento da vítima com artifícios psicológicos. O servidor público é induzido a entregar dados voluntariamente. Ele repassa credenciais de acesso, números de documentos operacionais e senhas. O domínio dos mecanismos de phishing, smishing, pharming, vishing, baiting e whaling é matéria prioritária nas provas.
 
 > [!objetivos]
 > - Definir phishing scam e reconhecer suas características técnicas de disfarce e indução ao erro.
@@ -36,7 +36,7 @@ A premissa metodológica comum a todos esses golpes reside na exploração siste
 | Pharming | Sistema de Nomes de Domínio (DNS) | Redirecionamento forçado para sites clonados | Internautas que digitam a URL legítima |
 | Vishing | Chamadas de voz (telefone/VoIP) | Falsa central bancária pedindo senhas | Clientes bancários e idosos vulneráveis |
 | Baiting | Pen drives físicos ou downloads | Iscas atraentes que exploram a curiosidade | Funcionários de repartições e empresas |
-| Whaling | E-mails executivos altamente personalizados | Fraude do presidente focada em transações | Diretores, comandantes e ordenadores de despesas |
+| Whaling | E-mails executivos altamente personalizados | Fraude do presidente focada em transações | Diretores, gerentes e ordenadores de despesas |
 
 ```mermaid Taxonomia dos golpes de engenharia social
 flowchart TD
@@ -84,7 +84,7 @@ O smishing representa a adaptação direta da mecânica do phishing para a telef
 
 O criminoso aproveita a alta abertura de mensagens SMS em smartphones. Ele dispara mensagens fraudulentas em massa:
 - Notificações de falsas compras: mensagens afirmam que uma compra de elevado valor foi aprovada em determinado cartão de crédito, instruindo o usuário a clicar em um link curto para cancelamento ou a ligar para um número 0800 fictício.
-- Avisos de bloqueio bancário: textos comunicam que o aplicativo bancário do militar ou civil expirou e exige atualização imediata por meio de um hiperlink fornecido.
+- Avisos de bloqueio bancário: textos comunicam que o aplicativo bancário do funcionário ou civil expirou e exige atualização imediata por meio de um hiperlink fornecido.
 - Encurtadores de links: os golpistas utilizam serviços de encurtamento de URL para ocultar o endereço real da página falsa, impedindo a visualização prévia do domínio malicioso na tela do aparelho celular.
 
 > [!pegadinha]
@@ -162,12 +162,12 @@ O golpista telefona diretamente para a vítima e simula pertencer ao departament
 O baiting explora a curiosidade, o descuido ou a ganância da vítima. O criminoso oferece uma isca concreta, tangível ou virtual.
 
 O golpe manifesta-se em duas vertentes operacionais:
-- Vertente física: o atacante grava códigos maliciosos (como trojans, keyloggers ou backdoors) em pen drives comuns e abandona propositadamente essas mídias em locais de circulação interna da organização alvo (estacionamentos de quartéis, refeitórios de delegacias, mesas de recepção ou banheiros). Para aguçar a curiosidade do funcionário, o pen drive recebe etiquetas sugestivas, como Confidencial - Promoções de Oficiais, Folha Salarial 2026 ou Fotos Pessoais. Ao encontrar o dispositivo, o servidor conecta o pen drive ao computador corporativo para verificar seu conteúdo, acionando a execução automática do código malicioso que contamina a rede interna.
+- Vertente física: o atacante grava códigos maliciosos (como trojans, keyloggers ou backdoors) em pen drives comuns e abandona propositadamente essas mídias em locais de circulação interna da organização alvo (estacionamentos de escritórios, refeitórios de delegacias, mesas de recepção ou banheiros). Para aguçar a curiosidade do funcionário, o pen drive recebe etiquetas sugestivas, como Confidencial - Promoções de Oficiais, Folha Salarial 2026 ou Fotos Pessoais. Ao encontrar o dispositivo, o servidor conecta o pen drive ao computador corporativo para verificar seu conteúdo, acionando a execução automática do código malicioso que contamina a rede interna.
 - Vertente digital: anúncios sedutores na Internet oferecem downloads gratuitos de livros técnicos caros, filmes recém-lançados ou softwares corporativos crackeados. O usuário baixa o arquivo atraente, que atua como cavalo de Troia para infectar a estação de trabalho.
 
 ```mermaid Mecânica do golpe de Baiting
 flowchart LR
-    ISCA["Pen Drive com Etiqueta Sugestiva Abandonado em Local Público"] --> ACHADO["Funcionário Curioso Encontra o Dispositivo no Quartel"]
+    ISCA["Pen Drive com Etiqueta Sugestiva Abandonado em Local Público"] --> ACHADO["Funcionário Curioso Encontra o Dispositivo no Escritório"]
     ACHADO --> CONEXAO["Conecta a Mídia Desconhecida no Computador da Seção"]
     CONEXAO --> INFEC["Execução Oculta de Malware e Comprometimento da Rede"]
 ```
@@ -193,12 +193,12 @@ A migração das comunicações corporativas para aplicativos de mensagens insta
 
 ## Whaling: A Caça à Baleia e a Fraude do CEO
 
-O whaling (pesca da baleia) é uma variação hiperdirecionada, requintada e sofisticada de phishing direcionada com exclusividade para executivos de alto escalão, autoridades públicas, secretários de governo, generais, comandantes de forças armadas e ordenadores de despesas corporativas.
+O whaling (pesca da baleia) é uma variação hiperdirecionada, requintada e sofisticada de phishing direcionada com exclusividade para executivos de alto escalão, autoridades públicas, secretários de governo, generais, gerentes de forças armadas e ordenadores de despesas corporativas.
 
 Diferentemente do phishing comum, que dispara mensagens genéricas em massa para milhões de internautas, o whaling elabora mensagens exclusivas sob medida:
 - Coleta prévia de inteligência (reconhecimento): os criminosos estudam minuciosamente as redes sociais, publicações oficiais e rotinas de viagens da cúpula da instituição para identificar nomes de assessores diretos e projetos em andamento.
-- Linguagem altamente formal e plausível: o e-mail fraudulento mimetiza a forma de redação da instituição, utiliza logotipos oficiais e adota termos técnicos idênticos aos dos expedientes militares.
-- Fraude do presidente (CEO Fraud): o criminoso simula a identidade de um secretário de segurança ou comandante-geral durante uma viagem oficial e envia um e-mail urgente e sigiloso para o diretor administrativo-financeiro, ordenando uma transferência bancária imediata para uma conta de fornecedor fictício sob pretexto de evitar sanções contratuais.
+- Linguagem altamente formal e plausível: o e-mail fraudulento mimetiza a forma de redação da instituição, utiliza logotipos oficiais e adota termos técnicos idênticos aos dos expedientes oficiais.
+- Fraude do presidente (CEO Fraud): o criminoso simula a identidade de um secretário de segurança ou gerente-geral durante uma viagem oficial e envia um e-mail urgente e sigiloso para o diretor administrativo-financeiro, ordenando uma transferência bancária imediata para uma conta de fornecedor fictício sob pretexto de evitar sanções contratuais.
 
 > [!bizu]
 > Memorize a hierarquia do phishing para concursos públicos:
@@ -210,11 +210,11 @@ Diferentemente do phishing comum, que dispara mensagens genéricas em massa para
 |---|---|---|---|
 | Phishing Comum | Milhões de usuários | Nenhuma (mensagem padrão genérica) | Qualquer internauta |
 | Spear Phishing | Dezenas ou centenas | Médio a elevado (dados da empresa) | Funcionários de setores específicos |
-| Whaling | Indivíduos selecionados | Máximo (pesquisa profunda de inteligência) | Diretores, comandantes e executivos |
+| Whaling | Indivíduos selecionados | Máximo (pesquisa profunda de inteligência) | Diretores, gerentes e executivos |
 
 ## Recomendações Institucionais e Conscientização Contínua
 
-A proteção efetiva contra a engenharia social nas corporações públicas demanda programas permanentes de capacitação. Testes controlados de simulação de phishing avaliam periodicamente a maturidade dos servidores. A instrução técnica orienta o policial a desconfiar de qualquer abordagem que exija sigilo absoluto ou urgência injustificada.
+A proteção efetiva contra a engenharia social nas instituições públicas demanda programas permanentes de capacitação. Testes controlados de simulação de phishing avaliam periodicamente a maturidade dos servidores. A instrução técnica orienta o policial a desconfiar de qualquer abordagem que exija sigilo absoluto ou urgência injustificada.
 
 O procedimento padrão determina que todas as tentativas de contato suspeito sejam notificadas ao setor de segurança da informação. Essa notificação rápida permite bloquear domínios maliciosos no firewall e alertar os demais integrantes da instituição antes da concretização do golpe.
 

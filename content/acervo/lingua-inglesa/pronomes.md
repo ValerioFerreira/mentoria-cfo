@@ -1,22 +1,20 @@
 ---
 id: "lingua-inglesa/pronomes"
 titulo: "Pronomes pessoais, reflexivos, possessivos, demonstrativos e interrogativos"
-objetivo: "Empregar com precisão os pronomes demonstrativos e interrogativos em perguntas abertas e restritas."
+objetivo: "Reconhecer a referência dos pronomes e empregar pessoais, reflexivos, possessivos, demonstrativos e interrogativos."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a01", "paginas": "33-45"}]
 edital: ["geral:3.6"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-66"
-fontes: ["Practical English Usage - Michael Swan", "English Grammar in Use - Raymond Murphy"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-09"
+fontes: ["Who, whom, Cambridge Grammar — https://dictionary.cambridge.org/grammar/british-grammar/who-whom — consultado em 2026-11-25"]
+notas: "AVISO de cobertura: os termos restantes vêm de exemplos e exercícios do material-base, não reaproveitados. Corrigido: who não é exclusivo de sujeito; incluídos whom, recíprocos e they singular. Exemplos próximos aos do material-base e frases soltas substituídos. Pronomes indefinidos e relativos têm seção própria."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a01/s03", "partes": "todas"}]
 blocos: [{"titulo": "Pronomes Pessoais: Sujeito e Objeto (*Personal Pronouns*)", "trecho": "lingua-inglesa/a01/s03"}, {"titulo": "O Pronome *It* e suas Particularidades Sintáticas", "trecho": "lingua-inglesa/a01/s03"}, {"titulo": "Pronomes Reflexivos (*Reflexive Pronouns*)", "trecho": "lingua-inglesa/a01/s03"}, {"titulo": "Pronomes Possessivos: Adjetivos e Substantivos", "trecho": "lingua-inglesa/a01/s03"}, {"titulo": "Pronomes Demonstrativos (*Demonstrative Pronouns*)", "trecho": "lingua-inglesa/a01/s03"}, {"titulo": "Pronomes Interrogativos (*Interrogative Pronouns*)", "trecho": "lingua-inglesa/a01/s03"}]
 ---
-O domínio do sistema pronominal em língua inglesa constitui habilidade central para a interpretação de textos jornalísticos e documentos institucionais. As bancas examinadoras avaliam a capacidade de identificar a referência anafórica dos pronomes e resolver questões de coesão textual.
-
-Compreender a distinção entre pronomes retos e oblíquos e dominar a flexão dos possessivos evita erros recorrentes de concordância. Esta seção analisa a classificação e o emprego dos pronomes pessoais, reflexivos, possessivos, demonstrativos e interrogativos na norma culta contemporânea.
+Pronomes substituem ou acompanham nomes e evitam repetições. Entender a que cada um se refere é a chave para acompanhar um texto em inglês, e as provas pedem exatamente isso, além da forma correta em frases com lacunas. Esta seção reúne os pronomes pessoais, reflexivos, recíprocos, possessivos, demonstrativos e interrogativos, com as diferenças que mais confundem, como *its* e *it's* ou *who* e *whom*.
 
 > [!objetivos]
 > - Diferenciar pronomes pessoais do caso reto (*subject pronouns*) e do caso oblíquo (*object pronouns*).
@@ -42,7 +40,7 @@ Os pronomes retos funcionam obrigatoriamente como sujeito gramatical do verbo co
 | **2ª pessoa do plural** | *you* | *you* | vocês, vós / vos, vocês |
 | **3ª pessoa do plural** | *they* | *them* | eles, elas / os, as, lhes, eles, elas |
 
-A posição sintática orienta o emprego imediato na frase. O pronome sujeito posiciona-se antes da forma verbal: *John is a diligent worker. He arrives early.* O pronome objeto posiciona-se após o verbo transitivo ou após preposição: *The commander called him; I received a message from them.*
+A posição sintática orienta o emprego imediato na frase. O pronome sujeito posiciona-se antes da forma verbal: *John is a diligent worker. He arrives early.* O pronome objeto posiciona-se após o verbo transitivo ou após preposição: *The director called him; I received a message from them.*
 
 ```mermaid Posição sintática dos pronomes pessoais
 flowchart LR
@@ -57,10 +55,10 @@ O pronome de terceira pessoa do singular *it* possui comportamentos gramaticais 
 
 ### Função Anafórica de Coisas e Conceitos
 
-O pronome *it* substitui termos singulares inanimados e conceitos abstratos. Ao analisar textos sobre a globalização (*globalization*), o pronome *it* retoma esse processo (*globalização*):
-- *The company expanded its operations. It invested heavily in technology.* (O pronome *it* retoma o sujeito *the company*).
-- *Some companies will import raw material. They will import it.* (O pronome *they* retoma *companies*, enquanto *it* retoma a matéria-prima singular *raw material*).
-- *Brazil celebrated its independence. The country defended its sovereignty and the welfare of its inhabitants.* (O possessivo *its* retoma *Brazil*, qualificando sua independência (*independence*) e seus habitantes (*inhabitants*)).
+O pronome *it* substitui termos singulares inanimados e conceitos abstratos. Em um texto sobre um novo sistema de alerta, o pronome *it* retoma o próprio sistema:
+- *The department bought a new boat. It can carry ten people.* (*It* retoma *a new boat*).
+- *The inspectors found two leaks and reported them.* (*Them* retoma *two leaks*).
+- *Recife updated its flood plan.* (O possessivo *its* retoma *Recife*).
 
 ### Função de Sujeito Vazio (*Dummy Subject* ou Impessoal)
 
@@ -68,16 +66,21 @@ Na língua inglesa não existe oração sem sujeito formal. Quando a oração ex
 - *It is raining heavily.* (Está chovendo intensamente).
 - *It is twelve o'clock.* (São doze horas; meio-dia).
 - *It's necessary to uphold the law.* (É necessário fazer cumprir a lei).
-- *It will be a hard task.* (Será uma tarefa difícil).
-- *It won't be explained today.* (Não será explicado hoje).
-- *It would be defined by the director.* (Seria definido pela direção).
+- *It is two kilometers to the station.* (São dois quilômetros até a estação).
+- *It was hard to find the trail.* (Foi difícil encontrar a trilha).
 
 > [!pegadinha]
 > Não confunda a contração *it's* com o possessivo *its*! 
 > - *It's* contém apóstrofo e representa a contração de *it is* ou *it has* (*It's cold today*; *It's been a long day*).
 > - *Its* não possui apóstrofo e é o adjetivo possessivo de coisas inanimadas (*The dog wagged its tail*; *The city changed its urban plan*).
 
-Em provas de interpretação, perguntas sobre referência pronominal exigem localizar o antecedente mais compatível em cada segmento (*segment*) da narrativa. Em frases como "Saving teaches goal-setting. It emphasizes being prepared", o ato de economizar (*saving*) ensina (*ensina*) disciplina, e o pronome *it* retoma exatamente a prática de economizar (*saving*).
+Para achar o antecedente de um pronome, procure o nome anterior que combina em número e que faz sentido na frase. Em *Daily practice builds confidence, and it reduces mistakes*, *it* retoma *daily practice*, porque é a prática que reduz erros.
+
+O antecedente também pode ser uma atividade em *-ing* ou uma oração inteira. Em *Saving water helps the city, and it lowers the bill*, *it* retoma *saving water* (economizar água). Em *Setting clear goals takes time, but it pays off*, retoma a ação de definir metas. Para conferir a referência a um segmento anterior, substitua o pronome pelo trecho candidato e veja se a frase continua lógica. Em *The cut on her hand was deep, so she covered it*, *it* é o corte ou a mão, e o contexto indica o corte.
+
+### Gênero indefinido e they
+
+Quando o sexo da pessoa é desconhecido ou irrelevante, o inglês atual usa com frequência *they* no singular: *Someone left their helmet here.* O verbo que acompanha esse *they* continua no plural, como em *they are*.
 
 ## Pronomes Reflexivos (*Reflexive Pronouns*)
 
@@ -97,10 +100,10 @@ Os pronomes reflexivos caracterizam-se pelo sufixo *-self* no singular e *-selve
 Os pronomes reflexivos desempenham três funções sintáticas fundamentais:
 
 1. **Função reflexiva direta:** Indica que a ação praticada pelo sujeito recai sobre ele mesmo:
-   - *When Mary cut her hand, she hurt herself.* (Quando Mary cortou a mão, machucou a si mesma).
-   - *The soldier defended himself during the attack.*
+   - *The intern slipped on the ramp and hurt herself.* (A estagiária escorregou na rampa e se machucou).
+   - *The guard defended himself during the attack.*
 2. **Função enfática:** Ressalta a identidade do agente da ação, posicionando-se logo após o sujeito ou no fim da oração:
-   - *The commander himself signed the order.* (O próprio comandante assinou a ordem).
+   - *The director himself signed the order.* (O próprio diretor assinou a ordem).
    - *I fixed the vehicle myself.* (Eu mesmo consertei o veículo).
 3. **Expressão idiomática com a preposição *by*:** A estrutura *by + pronome reflexivo* expressa ação realizada sozinho, sem auxílio externo:
    - *The train stopped by itself.* (O trem parou por si só).
@@ -108,6 +111,10 @@ Os pronomes reflexivos desempenham três funções sintáticas fundamentais:
 
 > [!bizu]
 > Observe expressões idiomáticas habituais em inglês: *Help yourself!* (Sirva-se, no singular) e *Enjoy yourselves!* (Divirtam-se, no plural). O sufixo *-selves* evidencia que o comando se dirige a mais de um interlocutor.
+
+### Reflexivo ou recíproco
+
+Os **recíprocos** *each other* e *one another* indicam ação mútua. Compare: *They blamed themselves* (cada um culpou a si) e *They blamed each other* (culparam-se mutuamente). Vários verbos dispensam o reflexivo em inglês, embora o português o use: *I feel tired* (eu me sinto cansado), *She got up early* (ela se levantou cedo).
 
 ```mermaid Emprego funcional dos pronomes reflexivos
 flowchart TD
@@ -125,7 +132,7 @@ A língua inglesa organiza os possessivos em duas séries com comportamentos sin
 Os adjetivos possessivos funcionam como determinantes do substantivo. Eles posicionam-se obrigatoriamente **antes de um substantivo**, concordando com a pessoa do possuidor:
 - *My wallet is black.* (Minha carteira é preta).
 - *Your car is fast.* (Seu carro é veloz).
-- *His brother is a firefighter.* (O irmão dele é bombeiro).
+- *His brother is a nurse.* (O irmão dele é enfermeiro).
 - *Her uniform is clean.* (O uniforme dela está limpo).
 - *Its battery is dead.* (A bateria do aparelho está descarregada).
 - *Our team achieved the target.* (Nossa equipe atingiu a meta).
@@ -137,8 +144,9 @@ Os pronomes possessivos substantivos **substituem o substantivo**, evitando repe
 - *The dark notebook is mine.* (O caderno escuro pertence a mim; substitui *my notebook*).
 - *My book is old and yours is new.* (*Yours* substitui *your book*).
 - *Your car is blue, but mine is white.* (*Mine* substitui *my car*).
-- *My neighbor is quiet, hers is noisy.* (*Hers* substitui *her neighbor*).
-- *It is the children's room. The room is theirs.* (*Theirs* substitui *their room*).
+- *My locker is empty, but hers is full.* (*Hers* substitui *her locker*).
+- *The volunteers own these radios. The radios are theirs.* (*Theirs* substitui *their radios*).
+- *A colleague of mine joined the brigade.* (Um colega meu: construção *of* + pronome possessivo).
 
 | Pessoa Gramatical | Adjetivo Possessivo (Antes do Nome) | Pronome Possessivo (Substitui o Nome) |
 | :--- | :--- | :--- |
@@ -161,9 +169,9 @@ Os pronomes demonstrativos situam seres, objetos e ideias no espaço físico, no
 - **This** (este, esta, isto): Refere-se a elemento singular próximo do falante no espaço ou tempo presente: *This is my equipment.*
 - **These** (estes, estas): Refere-se a elementos plurais próximos no espaço ou presente: *These are our instructions.*
 - **That** (aquele, aquela, aquilo, esse, essa, isso): Refere-se a elemento singular distante no espaço ou passado: *That is a great idea.*
-- **Those** (aqueles, aquelas, esses, essas): Refere-se a elementos plurais distantes no espaço ou tempo: *Those actors are very famous.*
+- **Those** (aqueles, aquelas, esses, essas): Refere-se a elementos plurais distantes no espaço ou tempo: *Those hoses are damaged.*
 
-Os demonstrativos podem atuar como pronomes autônomos (*This is my city*) ou como determinantes adjetivos colocados antes do nome (*This city is secure; Those soldiers showed bravery*).
+Os demonstrativos podem atuar como pronomes autônomos (*This is my city*) ou como determinantes adjetivos colocados antes do nome (*This city is secure; Those rescuers showed bravery*).
 
 ```mermaid Sistema dos pronomes demonstrativos em inglês
 flowchart TD
@@ -179,17 +187,18 @@ flowchart TD
 
 Os pronomes interrogativos introduzem perguntas diretas e indiretas, substituindo a informação desconhecida que se deseja obter:
 
-1. **Who (quem):** Refere-se exclusivamente a pessoas na função de sujeito: *Who can speak English well?*
-2. **Whose (de quem):** Pergunta sobre o proprietário de algo: *Whose radio is this?*
-3. **What (o que / qual):** Emprega-se em perguntas abertas, quando o leque de respostas possíveis é ilimitado:
+1. **Who (quem):** Refere-se a pessoas, como sujeito (*Who can drive the truck?*) e, na linguagem informal, também como objeto (*Who did you call?*).
+2. **Whom (quem):** Forma de objeto, própria do registro formal, sobretudo depois de preposição: *To whom should we send the report?*
+3. **Whose (de quem):** Pergunta sobre o proprietário de algo: *Whose radio is this?*
+4. **What (o que / qual):** Emprega-se em perguntas abertas, quando as respostas possíveis não estão delimitadas:
    - *What is your name?*
    - *What happened yesterday?*
    - *What kind of vehicle do you drive?*
-4. **Which (qual / quais):** Emprega-se obrigatoriamente quando há um conjunto limitado ou restrito de opções para escolha:
-   - *Which app is more secure: Telegram or WhatsApp?*
+5. **Which (qual / quais):** Emprega-se, em regra, quando há um conjunto limitado de opções:
+   - *Which radio is clearer, the old one or the new one?*
    - *Which of these two roads leads to the capital?*
-   - *Which is your name: Lucas or Michael?*
-5. **Advérbios interrogativos complementares:** *Where* (onde), *When* (quando), *Why* (por que), *How* (como), *How much* (quanto para incontáveis, como em *How much is a Mercedes?*), *How many* (quantos para contáveis) e *How long* (quanto tempo de duração).
+   - *Which of these names is yours, Lucas or Davi?*
+6. **Advérbios interrogativos complementares:** *Where* (onde), *When* (quando), *Why* (por que), *How* (como), *How much* (quanto para incontáveis, como em *How much is this helmet?*), *How many* (quantos para contáveis) e *How long* (quanto tempo de duração).
 
 > [!esquema]
 > **Diferença Crucial entre What e Which:**
@@ -205,7 +214,7 @@ flowchart LR
     P --> P3["Reflexivos: -self / -selves para ação reflexiva e ênfase"]
     P --> P4["Possessivos: Adjetivos antes do nome (My) e Pronomes sozinhos (Mine)"]
     P --> P5["Demonstrativos: This/These (Perto) e That/Those (Longe)"]
-    P --> P6["Interrogativos: What (Aberto) vs Which (Restrito), Who e Whose"]
+    P --> P6["Interrogativos: What (Aberto) vs Which (Restrito), Who, Whom e Whose"]
 ```
 
 ### Para fixar
@@ -216,5 +225,7 @@ flowchart LR
 - Pronomes reflexivos terminam em *-self* ou *-selves*, expressando ação reflexiva, ênfase subjetiva ou autonomia com *by*.
 - Adjetivos possessivos (*my, your, our*) acompanham o substantivo, enquanto pronomes possessivos (*mine, yours, ours*) o substituem.
 - O termo *her* funciona como adjetivo possessivo antes de substantivos e como pronome objeto após verbos e preposições.
-- Demonstrativos expressam proximidade (*this/these*) e distanciamento (*that/those*) no singular e no plural.
+- *This* e *these* indicam proximidade; *that* e *those*, distância.
+- *Whom* é a forma de objeto, usada depois de preposição em registro formal.
+- *Each other* indica ação mútua; *themselves*, ação sobre o próprio sujeito.
 - Pronomes interrogativos distinguem perguntas abertas (*what*) de escolhas limitadas entre alternativas conhecidas (*which*).

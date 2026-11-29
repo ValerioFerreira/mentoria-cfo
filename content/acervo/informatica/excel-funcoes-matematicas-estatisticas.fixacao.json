@@ -1,7 +1,7 @@
 {
   "secao": "informatica/excel-funcoes-matematicas-estatisticas",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-03",
   "notas": "",
   "origemFixacao": [
     "content/material/informatica/m06/fixacao.json"
@@ -12,11 +12,11 @@
       "gabarito": "D",
       "comentario": "A questão aborda a aplicação da função mais elementar do Microsoft Excel para a totalização contínua de valores numéricos em intervalos verticais. Para calcular automaticamente o montante das despesas dispostas entre as células A1 e A5 e registrar o total na célula A6, a sintaxe padrão exige o comando de soma contínua expresso como =SOMA(A1:A5). O caractere de dois-pontos estabelece um intervalo contínuo englobando todas as células desde a coordenada inicial até o limite final, somando os respectivos conteúdos de forma agregada e dinâmica.",
       "alternativas": {
-        "A": "Incorreta. A função MÉDIA divide o total pela quantidade de itens em vez de somar.",
-        "B": "Incorreta. CONT.NÚM apenas quantifica quantas células possuem dados numéricos gravados.",
-        "C": "Incorreta. A adição direta A1+A5 soma apenas as duas extremidades, ignorando o miolo.",
-        "D": "Correta. A função SOMA(A1:A5) totaliza todas as células contíguas de A1 até A5.",
-        "E": "Incorreta. A função MULT realiza a multiplicação sucessiva dos termos em vez da soma."
+        "A": "Errada: A função MÉDIA divide o total pela quantidade de itens em vez de somar.",
+        "B": "Errada: CONT.NÚM apenas quantifica quantas células possuem dados numéricos gravados.",
+        "C": "Errada: A adição direta A1+A5 soma apenas as duas extremidades, ignorando o miolo.",
+        "D": "Correta: A função SOMA(A1:A5) totaliza todas as células contíguas de A1 até A5.",
+        "E": "Errada: A função MULT realiza a multiplicação sucessiva dos termos em vez da soma."
       },
       "trecho": "informatica/a06/s07"
     },
@@ -25,10 +25,10 @@
       "gabarito": "A",
       "comentario": "O examinador avalia o conhecimento dos operadores de referência sintática fundamentais do Microsoft Excel. Na linguagem de fórmulas do aplicativo, a definição de intervalos contínuos de células requer compulsoriamente a utilização do caractere de dois-pontos (:). Ao digitar um underline entre as coordenadas (B2_B8), o interpretador sintático não reconhece a referência como um intervalo espacial válido e falha na execução do cálculo, sendo indispensável retificar a fórmula para =SOMA(B2:B8).",
       "alternativas": {
-        "A": "Correta. Intervalos contínuos exigem o caractere dois-pontos no lugar do sublinhado.",
-        "B": "Incorreta. A função clássica SOMA permanece como padrão universal no Excel 365.",
-        "C": "Incorreta. Símbolos gregos não fazem parte da sintaxe de digitação de fórmulas.",
-        "D": "Incorreta. O Excel é insensível ao uso de caracteres maiúsculos ou minúsculos em fórmulas."
+        "A": "Correta: Intervalos contínuos exigem o caractere dois-pontos no lugar do sublinhado.",
+        "B": "Errada: A função clássica SOMA permanece como padrão universal no Excel 365.",
+        "C": "Errada: Símbolos gregos não fazem parte da sintaxe de digitação de fórmulas.",
+        "D": "Errada: O Excel é insensível ao uso de caracteres maiúsculos ou minúsculos em fórmulas."
       },
       "trecho": "informatica/a06/s07"
     },
@@ -37,13 +37,49 @@
       "gabarito": "C",
       "comentario": "Em planilhas de gestão de despesas e custos operacionais, a consolidação de parcelas em uma coluna contínua de registros é realizada pela função nativa SOMA. Para acumular todas as despesas listadas na coluna B desde a linha 2 até a linha 10, a regra de sintaxe determina o emprego da fórmula =SOMA(B2:B10). Funções como SOMAR, TOTAL ou ADICIONAR não existem no vocabulário nativo de comandos em língua portuguesa do software, resultando no erro #NOME? se digitadas.",
       "alternativas": {
-        "A": "Incorreta. Indicar apenas as referências sem uma função matemática não totaliza valores.",
-        "B": "Incorreta. O nome do comando nativo no software é SOMA e não o verbo somar.",
-        "C": "Correta. A fórmula =SOMA(B2:B10) calcula a soma aritmética contínua do intervalo indicado.",
-        "D": "Incorreta. A palavra TOTAL não é reconhecida como comando de cálculo no aplicativo.",
-        "E": "Incorreta. O termo ADICIONAR não constitui função válida nas planilhas do Microsoft Excel."
+        "A": "Errada: Indicar apenas as referências sem uma função matemática não totaliza valores.",
+        "B": "Errada: O nome do comando nativo no software é SOMA e não o verbo somar.",
+        "C": "Correta: A fórmula =SOMA(B2:B10) calcula a soma aritmética contínua do intervalo indicado.",
+        "D": "Errada: A palavra TOTAL não é reconhecida como comando de cálculo no aplicativo.",
+        "E": "Errada: O termo ADICIONAR não constitui função válida nas planilhas do Microsoft Excel."
       },
       "trecho": "informatica/a06/s07"
+    },
+    {
+      "id": "tec_2562494",
+      "gabarito": "B",
+      "comentario": "A tarefa é saber quantas vezes um nome aparece, ou seja, contar células que atendem a um critério. Essa é a função de CONT.SE, que recebe o intervalo e o critério. Em uma lista de plantonistas em B2:B40, a fórmula =CONT.SE(B2:B40; \"Marta\") devolve o número de células com esse nome. Os demais nomes oferecidos não servem para essa contagem condicional.",
+      "alternativas": {
+        "A": "Errada: CONT não é o nome de uma função de contagem condicional do Excel.",
+        "B": "Correta: CONT.SE conta as células do intervalo que atendem ao critério informado.",
+        "C": "Errada: CONT.DE não existe entre as funções de planilha do Excel.",
+        "D": "Errada: CONT.ATE não existe entre as funções de planilha do Excel.",
+        "E": "Errada: CONTADOR não é função do Excel e geraria o erro de nome desconhecido."
+      }
+    },
+    {
+      "id": "tec_2562743",
+      "gabarito": "E",
+      "comentario": "A mediana é o valor central do conjunto ordenado; com quantidade par de números, é a média dos dois centrais. No Excel em português, a função que a calcula chama-se MED. Para as notas 5, 9 e 6, por exemplo, =MED(5; 9; 6) ordena a lista em 5, 6 e 9 e devolve 6. Atenção aos nomes parecidos entre as alternativas.",
+      "alternativas": {
+        "A": "Errada: MAP aplica uma regra a cada item de matrizes e não calcula a mediana.",
+        "B": "Errada: MÉDIA soma os valores e divide pela quantidade deles.",
+        "C": "Errada: MEDIANA é o nome do conceito, mas não o da função na versão em português.",
+        "D": "Errada: MDC devolve o máximo divisor comum de números inteiros.",
+        "E": "Correta: MED é a função que devolve a mediana dos números informados."
+      }
+    },
+    {
+      "id": "tec_2251821",
+      "gabarito": "C",
+      "comentario": "Uma fórmula com função começa pelo sinal de igualdade, seguido do nome da função e dos argumentos entre parênteses, separados por ponto e vírgula. Para somar três constantes, escreve-se =SOMA(7;36;48), que devolve 91. As outras opções trocam a ordem dos sinais, omitem o nome da função ou inventam uma função.",
+      "alternativas": {
+        "A": "Errada: o sinal de soma não é nome de função e não recebe argumentos entre parênteses.",
+        "B": "Errada: a fórmula não traz nome de função e inverte a escrita dos sinais.",
+        "C": "Correta: sinal de igualdade, função SOMA e os três números separados por ponto e vírgula.",
+        "D": "Errada: o sinal de igualdade deve vir antes do nome da função, e não depois.",
+        "E": "Errada: TOTAL não é a função de soma, e a escrita com dois-pontos e sinais não é válida."
+      }
     }
   ]
 }

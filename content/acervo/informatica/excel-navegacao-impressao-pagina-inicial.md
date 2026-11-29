@@ -8,7 +8,7 @@ edital: ["geral:7.2", "pcpe:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-68"
-fontes: ["content/summaries/informatica/a06.json"]
+fontes: ["Microsoft. Suporte do Excel (support.microsoft.com/excel)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a06/s03", "partes": "todas"}]
@@ -208,7 +208,7 @@ Em relatórios volumosos com centenas de linhas, a primeira página exibe os cab
 
 A ferramenta **Imprimir Títulos** soluciona essa demanda de modo definitivo. Ela permite fixar:
 - **Linhas a repetir na parte superior**: O usuário indica a linha de cabeçalho (por exemplo, com a referência fixa de linha `1:1`), fazendo com que o Excel imprima aquela linha automaticamente no topo de todas as páginas do relatório impresso.
-- **Colunas a repetir à esquerda**: O usuário indica a coluna de referência (por exemplo, com a referência fixa de coluna `A:A`), mantendo a identificação do militar ou servidor visível em todas as folhas de tabelas largas.
+- **Colunas a repetir à esquerda**: O usuário indica a coluna de referência (por exemplo, com a referência fixa de coluna `A:A`), mantendo a identificação do funcionário ou servidor visível em todas as folhas de tabelas largas.
 
 > [!bizu]
 > O recurso "Imprimir Títulos" não se confunde com "Congelar Painéis". Congelar Painéis atua apenas na visualização da tela do computador durante a rolagem. Imprimir Títulos atua na saída física das folhas de papel enviadas à impressora.

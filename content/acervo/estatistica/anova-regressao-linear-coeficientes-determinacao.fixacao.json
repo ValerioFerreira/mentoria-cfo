@@ -1,0 +1,70 @@
+{
+  "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m13/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3104091",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2024,
+      "orgao": "Polícia Científica-PR",
+      "cargo": "Perito Oficial",
+      "assunto": "ANOVA da Regressão Linear",
+      "enunciado": "A prefeitura de uma cidade, visando planejar o imposto predial e territorial, solicitou a uma imobiliária os preços (Y, em mil reais) de casas aleatoriamente selecionadas de um bairro cujos moradores têm alto poder aquisitivo, as correspondentes idades das casas (x<sub>1</sub>, em anos) e o tamanho (x<sub>2</sub>, em metros quadrados). Uma tabela de análise de variância (ANOVA) foi construída para os dados observados, conforme apresentado a seguir.\n\n![Fórmula](/q-img/917402aa300182f60a04a4e378f4337c1a457152721c88c28f7363e01bcea9ee)\n\nConsiderando as informações contidas na tabela ANOVA, é correto afirmar que",
+      "gabarito": "C",
+      "comentario": "A tabela é de uma regressão com duas variáveis explicativas, idade e tamanho. O teste F verifica H₀: β₁ = β₂ = 0 contra H₁: pelo menos um dos βⱼ é diferente de zero. A estatística é F = quadrado médio da regressão/quadrado médio dos resíduos = 413,5/160,9 ≈ 2,57, com valor-p 0,299. Rejeita-se H₀ quando o valor-p é menor ou igual ao nível de significância α. Como o valor-p é praticamente 30%, para níveis menores que esse (5%, 10%, 20%) H₀ não é rejeitada: os dados não mostram que a regressão seja significativa. A tabela também dá a estimativa da variância dos erros, o quadrado médio dos resíduos, 160,9, e o coeficiente de determinação, R² = 827,026/1309,726 ≈ 0,63.",
+      "alternativas": {
+        "A": "Incorreta. o valor-p é 0,299, muito maior que 0,05; a 5% não se rejeita H₀, e a regressão não é significativa.",
+        "B": "Incorreta. a variância dos erros é estimada pelo quadrado médio dos resíduos, 482,700/3 = 160,9.",
+        "C": "Correta. com valor-p 0,299, praticamente 30%, H₀: β₁ = β₂ = 0 não é rejeitada para níveis de significância menores que esse.",
+        "D": "Incorreta. R² = soma de quadrados da regressão/total = 827,026/1309,726 ≈ 0,63, e não 0,99."
+      },
+      "trecho": "estatistica/a14/s03"
+    },
+    {
+      "id": "tec_1014371",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "AOCP",
+      "ano": 2019,
+      "orgao": "PC-ES",
+      "cargo": "Perito Criminal",
+      "assunto": "ANOVA da Regressão Linear",
+      "enunciado": "Um investidor solicitou a uma imobiliária os preços (Y, em mil reis) de casas aleatoriamente selecionadas de certa vizinhança suspeita, as correspondentes idades das casas (x <sub>1</sub>, em anos) e o tamanho (x <sub>2</sub>, em metros quadrados). Uma tabela de análise de variância (ANOVA) foi construída para os dados observados, conforme segue:\n\n![Fórmula](/q-img/90073a26c6bee41cd8c4055e83b358436d2dd754b3fe29329b47ac02766af400)\n\nConsiderando as informações contidas na Tabela ANOVA, é correto afirmar que",
+      "gabarito": "E",
+      "comentario": "As lacunas se completam pelas relações da tabela. Graus de liberdade: A = 2 + 2 = 4, logo n = A + 1 = 5 casas. Soma de quadrados da regressão: B = 1339,2 − 382,7 = 956,5 (confere com 2 · 478,2 = 956,4). Quadrado médio dos resíduos: C = 382,7/2 = 191,35, que é a estimativa da variância dos erros. Estatística F: D = 478,2/191,35 ≈ 2,5. O coeficiente de determinação é R² = 956,5/1339,2 ≈ 0,71. O teste F verifica H₀: β₁ = β₂ = 0 contra H₁: pelo menos um βⱼ diferente de zero; com valor-p 0,286, H₀ não é rejeitada nos níveis usuais (5%, 10%, 20%), e a regressão não é significativa. A rigor, níveis entre 28,6% e 30% levariam à rejeição; ainda assim, a E é a única alternativa compatível com a tabela, pois as demais têm erros claros.",
+      "alternativas": {
+        "A": "Incorreta. A = 4, C = 191,35 e D ≈ 2,5 estão certos, mas B = 1339,2 − 382,7 = 956,5, e não 1721,9, que é a soma em vez da diferença.",
+        "B": "Incorreta. R² = 956,5/1339,2 ≈ 0,71, e não 0,99.",
+        "C": "Incorreta. a variância dos erros é estimada pelo quadrado médio dos resíduos, C = 382,7/2 = 191,35.",
+        "D": "Incorreta. n = 5 está certo (4 graus de liberdade no total), mas o valor-p 0,286 é maior que 0,05, e a regressão não é significativa a 5%.",
+        "E": "Correta. com valor-p 0,286, H₀: β₁ = β₂ = 0 não é rejeitada nos níveis usuais de significância; é a única alternativa compatível com a tabela."
+      },
+      "trecho": "estatistica/a14/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_338_c7c361",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "orgao": "MentorIA",
+      "cargo": "Oficial Bombeiro Militar",
+      "assunto": "Coeficiente de Determinação (R²)",
+      "enunciado": "Em uma regressão, a soma de quadrados total é 60 e a soma de quadrados da regressão (explicada) é 48. Assinale a opção que indica o coeficiente de determinação R².",
+      "gabarito": "D",
+      "comentario": "A questão avalia o cálculo do Coeficiente de Determinação (R²) a partir das componentes da variabilidade de um modelo linear. O enunciado fornece a Soma de Quadrados Total SQTotal = 60 e a Soma de Quadrados da Regressão (explicada pelo modelo) SQModelo = 48. Por definição clássica, o coeficiente R² é a proporção da variância total que é explicada pelo modelo: R² = SQModelo / SQTotal = 48 / 60 = 0,80 (ou 80%).",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,20 corresponde à proporção residual inexplicada pelo modelo (SQErro / SQTotal = 12 / 60).",
+        "B": "Incorreta. O quociente entre erro e modelo (12 / 48 = 0,25) não define a métrica clássica do coeficiente de determinação.",
+        "C": "Incorreta. O coeficiente R² varia rigorosamente no intervalo de 0 a 1, sendo impossível assumir o valor 1,25.",
+        "D": "Correta. O coeficiente de determinação é obtido pela razão direta: R² = SQModelo / SQTotal = 48 / 60 = 0,80.",
+        "E": "Incorreta. O valor 12 representa a soma de quadrados do erro residual (60 − 48 = 12), e não o coeficiente R²."
+      },
+      "trecho": "estatistica/a14/s03"
+    }
+  ]
+}

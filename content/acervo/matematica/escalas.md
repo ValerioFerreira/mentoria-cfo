@@ -1,21 +1,25 @@
 ---
 id: "matematica/escalas"
 titulo: "Escalas"
-objetivo: ""
+objetivo: "Usar a escala numérica para converter medidas do desenho em medidas reais, inclusive de área e de volume."
 materias: ["matematica"]
 base: [{"aula": "matematica/a03", "paginas": "51-52"}]
 edital: ["geral:1.5", "geral:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
-fontes: ["material-base: matematica/a03"]
+fontes: ["Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "matematica/a03/s05", "partes": ["Escala numérica e proporcionalidade geométrica", "Escalas de área e de volume"]}]
 blocos: [{"titulo": "Escala numérica e proporcionalidade geométrica", "trecho": "matematica/a03/s05"}, {"titulo": "Escalas de área e de volume", "trecho": "matematica/a03/s05"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Mapas, plantas e maquetes representam objetos grandes em tamanho reduzido. A escala diz quantas vezes o real foi reduzido: em 1 : 50.000, cada centímetro do mapa vale 50.000 centímetros no terreno. As provas exigem converter unidades com cuidado e saber que áreas e volumes não seguem a mesma razão dos comprimentos.
 
+> [!objetivos]
+> - Interpretar a escala numérica como razão entre desenho e realidade.
+> - Converter distâncias do desenho para o real e o inverso.
+> - Aplicar o quadrado da escala a áreas e o cubo a volumes.
 ## Escala numérica e proporcionalidade geométrica
 
 A escala numérica expressa a razão constante entre a medida linear representada no papel, mapa ou maquete (d) e a medida linear real no terreno (D). A fórmula canônica é E = d / D, registrada como fração unitária 1 : M, em que M é o fator de redução.
@@ -62,4 +66,32 @@ Se uma sala de operações possui 6 cm de largura por 8 cm de comprimento em pla
 3. Área real: A = 48 · 10.000 = 480.000 cm² = 48 m².
 A área real é 10.000 vezes maior que a área gráfica (100²), e não apenas 100 vezes. Se um reservatório em escala 1 : 50 possui capacidade maquetada de 2 litros, o volume real correspondente será 2 · 50³ = 2 · 125.000 = 250.000 litros.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+> [!resolvido] Distância real e área real
+> **Enunciado:** num mapa na escala 1 : 25.000, duas bases estão a 8 cm uma da outra, e um terreno aparece como um quadrado de 2 cm de lado. Qual é a distância real entre as bases e a área real do terreno?
+>
+> 1. Distância: 8 cm × 25.000 = 200.000 cm = 2 km.
+> 2. Lado real do terreno: 2 cm × 25.000 = 50.000 cm = 500 m.
+> 3. Área real: 500 m × 500 m = 250.000 m², ou 25 hectares.
+>
+> **Resposta:** 2 km e 250.000 m².
+
+> [!atencao] Escala de área
+> Se a escala dos comprimentos é 1 : 25.000, a das áreas é 1 : 625.000.000. Multiplicar a área do desenho só por 25.000 é o erro mais comum.
+
+## Mapa da seção
+
+A tabela resume o uso da escala 1 : k.
+
+| Grandeza | Relação entre real e desenho | Exemplo com 1 : 100 |
+| --- | --- | --- |
+| Comprimento | real = desenho × k | 3 cm no papel = 300 cm = 3 m |
+| Área | real = desenho × k² | 1 cm² no papel = 10.000 cm² = 1 m² |
+| Volume | real = desenho × k³ | 1 cm³ na maquete = 1.000.000 cm³ = 1 m³ |
+
+### Para fixar
+
+- Escala é a razão entre a medida do desenho e a medida real, na mesma unidade.
+- Em 1 : k, uma unidade no desenho corresponde a k unidades reais.
+- Antes de aplicar a escala, coloque desenho e realidade na mesma unidade.
+- Quanto maior o k, menor o desenho e menos detalhes ele mostra.
+- Áreas são multiplicadas pelo quadrado da escala, e volumes, pelo cubo.

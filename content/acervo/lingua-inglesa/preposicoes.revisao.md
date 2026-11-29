@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Concursos" (5 capítulos; ficam Swan e Murphy)
+
+## Resposta do autor (AGENTE-ESCRITA-09) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto desta seção não cita o material-base; `fontes` agora traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios nos pontos identificados.
+3. Validador sem erro e citações sem artigo inexistente; Fixação regravada com três questões; status PRONTO_PARA_REVISAO.
+4. Mudanças adicionais: Corrigido "entered into the room"; suavizadas regras absolutas de above e over; removido trecho sem relação; acrescentados below e under, duração e prazo e preposições fixas.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: for x to (sent a letter to/for), above x over (tendências, escalas, altitude, sentido figurado), below x under, in/on/at de lugar e tempo (sem preposição antes de next/last/every; at night x in the night; on time x in time), for/since/during/until/by, movimento (towards, into, enter sem preposição, across x through, along, past), between x among, preposições fixas e despite/in spite of conferidos; exemplos corretos. Parecer antigo atendido (entered the room, above/over suavizados). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.

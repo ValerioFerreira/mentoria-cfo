@@ -25,3 +25,13 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+## Resposta do autor
+
+1. Remissões ao material-base: não restou nenhuma no texto, na Fixação nem em `fontes`; a referência não aberta (Atkins) saiu e entraram as páginas do OpenStax consultadas.
+2. Exemplos: foram trocados por exemplos próprios (prego de ferro em sulfato de cobre, fio de cobre em sulfato de zinco, exercício novo de quatro reações).
+3. Revalidado (0 erros) e status devolvido para PRONTO_PARA_REVISAO. Além do parecer: quatro blocos reescritos com os mesmos títulos, nova parte sobre oxirredução (edital), tabela de solubilidade, correção da ordem de reatividade (incluídos K, Ba, Ca, Na, Mg, Sn) e Fixação refeita com questões reais.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral (BASE, escolhida para completar 1 em 3). Conferidos: síntese/decomposição total e parcial, pirólise/fotólise/eletrólise e equações, filas de reatividade de metais e ametais, exemplos Fe/CuSO4, Mg/HCl, Na/H2O, Cl2/NaBr, forças motrizes da dupla troca, tabela de solubilidade e exceções, oxirredução por tipo de reação, exercício integrado (KClO3, Zn/AgNO3, Cu/MgCl2, BaCl2/Na2SO4). Fixação: gabaritos conferidos com o banco. Sem correções.

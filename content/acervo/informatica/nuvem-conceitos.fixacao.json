@@ -1,0 +1,58 @@
+{
+  "secao": "informatica/nuvem-conceitos",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-01",
+  "notas": "Três questões do banco classificadas no trecho são inéditas MentorIA já existentes (222, 224 e 283); a questão real tec_2623045 é a única do banco com banca. As inéditas 221 e 223 ficaram de fora por terem distratores absurdos demais. Todos os gabaritos conferem com o banco.",
+  "questoes": [
+    {
+      "id": "tec_2623045",
+      "gabarito": "A",
+      "comentario": "A questão pede a alternativa que traz uma característica incorreta da computação em nuvem. As vantagens reconhecidas são a redução de custos (menos compra de equipamentos, de pessoal, de energia e de espaço), a flexibilidade do trabalho remoto, a escalabilidade e a atualização constante dos centros de dados do provedor. Já a «paralelização» de todos os serviços não é característica essencial do modelo nem uma vantagem associada a ele pelo NIST. Quem acessa a nuvem usa recursos compartilhados e elásticos, não um mecanismo que execute tudo ao mesmo tempo. Por isso, o item A é o incorreto.",
+      "alternativas": {
+        "A": "Correta: paralelização não é característica essencial nem vantagem típica da nuvem; as cinco características do NIST são outras, como autosserviço e elasticidade.",
+        "B": "Errada: a redução de custos é a vantagem mais lembrada, pois a organização gasta menos com equipamentos, pessoal, energia e espaço físico.",
+        "C": "Errada: o acesso de qualquer lugar permite o trabalho remoto, e a flexibilidade de organizar a equipe é uma vantagem reconhecida do modelo.",
+        "D": "Errada: descreve a escalabilidade e a elasticidade, pois a capacidade pode crescer de modo automático sem que o gestor precise prever a demanda.",
+        "E": "Errada: os centros de dados do provedor são atualizados de modo constante, o que traz ao usuário tecnologia e desempenho sempre atuais."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_222_32b04b",
+      "gabarito": "E",
+      "comentario": "O autosserviço sob demanda significa que o consumidor obtém recursos, como servidores e espaço, por conta própria, sem falar com uma pessoa do provedor a cada pedido. O agrupamento de recursos (resource pooling) significa que o provedor reúne seus recursos físicos e virtuais numa reserva comum e atende vários clientes ao mesmo tempo, no modelo multi-inquilino, com isolamento entre eles. Só a alternativa E reúne as duas ideias de forma correta. As demais criam exigências absurdas, como papel, cartório ou conhecimento da máquina física.",
+      "alternativas": {
+        "A": "Errada: no agrupamento, o cliente em geral não conhece nem controla o local exato nem a máquina física que o atende.",
+        "B": "Errada: o autosserviço dispensa pedidos em papel e qualquer interação humana com o provedor; tudo se faz por portal ou API.",
+        "C": "Errada: o agrupamento serve justamente a vários clientes na mesma infraestrutura, e os dados de cada um ficam isolados dos demais.",
+        "D": "Errada: no autosserviço, o cliente amplia o espaço sozinho, sem aditivos presenciais nem cartórios, e paga conforme o uso.",
+        "E": "Correta: autosserviço é o provisionamento sem interação humana, e o agrupamento atende múltiplos clientes de forma isolada, no modelo multi-inquilino."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_224_b1894d",
+      "gabarito": "C",
+      "comentario": "Escalabilidade e elasticidade tratam de ajustar a capacidade à demanda, mas de maneiras diferentes. A escalabilidade é o crescimento planejado, no médio ou no longo prazo, que pode ser vertical (reforçar uma máquina com mais memória ou processador) ou horizontal (acrescentar mais máquinas). A elasticidade é a resposta automática e rápida a variações súbitas, ampliando e reduzindo recursos. Assim, a alternativa C descreve corretamente a diferença. Os dois conceitos não se excluem: a mesma nuvem pode ser escalável e elástica ao mesmo tempo.",
+      "alternativas": {
+        "A": "Errada: a escalabilidade é planejada, e a elasticidade não exige comprar servidores em leilões; ela libera e aloca recursos de forma dinâmica.",
+        "B": "Errada: aumentar só a memória da mesma máquina é escalabilidade vertical; a horizontal acrescenta mais máquinas ao conjunto.",
+        "C": "Correta: a escalabilidade é o planejamento da capacidade a médio ou longo prazo, e a elasticidade responde de forma dinâmica às oscilações súbitas.",
+        "D": "Errada: a elasticidade libera os recursos quando a demanda cai, e por isso o cliente não precisa manter servidores contratados por anos.",
+        "E": "Errada: os dois conceitos se completam e convivem no mesmo ambiente, pois a nuvem pode crescer por planejamento e reagir a picos."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_283_c117ee",
+      "gabarito": "E",
+      "comentario": "Entre as cinco características do NIST, a elasticidade rápida é a capacidade de provisionar e liberar recursos depressa, muitas vezes de modo automático, na medida da demanda. Para o consumidor, os recursos parecem ilimitados. Para não errar, associe cada definição ao nome: monitorar e relatar o uso é o serviço mensurado; servir vários clientes com recursos compartilhados é o agrupamento; acessar por vários aparelhos é o amplo acesso à rede; contratar sem interação humana é o autosserviço. Só a alternativa E descreve a elasticidade.",
+      "alternativas": {
+        "A": "Errada: monitorar, controlar e informar o uso dos recursos é a definição do serviço mensurado.",
+        "B": "Errada: atender vários consumidores com recursos compartilhados e redistribuídos conforme a demanda é o agrupamento de recursos.",
+        "C": "Errada: acessar os serviços por mecanismos padronizados em vários aparelhos é o amplo acesso à rede.",
+        "D": "Errada: contratar recursos sem interação humana com o provedor, por portal, é o autosserviço sob demanda.",
+        "E": "Correta: provisionar e liberar recursos rapidamente, muitas vezes de forma automática, com aparência de capacidade ilimitada, é a elasticidade rápida."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

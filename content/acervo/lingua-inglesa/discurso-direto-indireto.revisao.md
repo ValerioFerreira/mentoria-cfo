@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Oficiais CBMPE e PMPE" (7 capítulos; fica Cambridge Grammar of English)
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Validador sem erro e citações sem artigo inexistente; status PRONTO_PARA_REVISAO.
+4. Mudanças: seção reescrita com exemplos próprios e frases curtas; acrescentados verbos de relato e esquema; removido exercício de outro assunto.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: say x tell, tabela de backshift (tempos e modais), casos sem recuo, pronomes e marcadores de tempo/lugar, perguntas (wh, if/whether), ordens (not to) e padrões dos verbos de relato conferidos; exemplos e traduções corretos. Parecer antigo atendido. Corrigido: exemplo inicial convertia 'the training' em 'the course' no relato (tradução dizia treinamento) → 'the training'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem.

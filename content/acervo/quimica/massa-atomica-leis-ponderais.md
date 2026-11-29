@@ -1,246 +1,256 @@
 ---
 id: "quimica/massa-atomica-leis-ponderais"
 titulo: "Massa atômica, massa molecular e leis ponderais"
-objetivo: "Aplicar a Lei de Lavoisier e a Lei de Proust em cálculos estequiométricos de reações químicas."
+objetivo: "Calcular massas atômicas e moleculares e aplicar as leis de Lavoisier, Proust e Dalton a dados de massa."
 materias: ["quimica"]
 base: [{"aula": "quimica/a00", "paginas": "51-62"}, {"aula": "quimica/a07", "paginas": "3-6"}]
 edital: ["geral:1.2b"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-77"
-fontes: ["ATKINS, P.; JONES, L. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. — Porto Alegre: Bookman, 2012 — referência conferida em 2026-11-02"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-16"
+fontes: ["OpenStax, Chemistry 2e, 2.1 Early Ideas in Atomic Theory — https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory — consultado em 2026-11-25", "OpenStax, Chemistry 2e, 2.3 Atomic Structure and Symbolism — https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism — consultado em 2026-11-25", "OpenStax, Chemistry 2e, 3.1 Formula Mass and the Mole Concept — https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept — consultado em 2026-11-25", "NIST, CODATA Fundamental Physical Constants — https://physics.nist.gov/cuu/Constants/Table/allascii.txt — consultado em 2026-11-25", "NIST, Atomic Weights and Isotopic Compositions (cobre) — https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Cu — consultado em 2026-11-25", "CIAAW, Abridged Standard Atomic Weights — https://www.ciaaw.org/abridged-atomic-weights.htm — consultado em 2026-11-25"]
+notas: "Correção: blocos reescritos com os mesmos títulos (removidas remissões ao material-base e exemplos dele); incluída a lei das proporções múltiplas. Massa molar e mol aparecem só como ponte, pois têm seção própria. Fixação com três questões do banco e uma inédita; as demais candidatas são de outros assuntos."
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a00/s03", "partes": "todas"}]
 blocos: [{"titulo": "Unidade de Massa Atômica e Massa Atômica dos Elementos", "trecho": "quimica/a00/s03"}, {"titulo": "Massa Molecular, Massa Fórmula e Contagem de Átomos", "trecho": "quimica/a00/s03"}, {"titulo": "O Modelo Atômico de Dalton", "trecho": "quimica/a00/s03"}, {"titulo": "Leis Ponderais: Lavoisier e Proust", "trecho": "quimica/a00/s03"}, {"titulo": "Exercício Resolvido Integrado", "trecho": "quimica/a00/s03"}]
 ---
-Os aspectos quantitativos conectam a escala atômica às medidas práticas. Nas operações de bombeiros, calcular o oxigênio consumido em incêndios exige estequiometria. Também demanda estimar a produção de fumaça tóxica e dosar agentes químicos neutralizantes.
-
-Nesta seção, estudaremos a unidade de massa atômica padronizada pelo carbono-12. Veremos o cálculo da massa atômica média dos elementos a partir dos isótopos naturais. Analisaremos as regras de contagem de átomos em fórmulas químicas complexas. Por fim, examinaremos o modelo atômico de Dalton e as leis ponderais clássicas de Lavoisier e Proust.
+Calcular quanto de um produto é preciso para neutralizar um derramamento ou tratar a água de um reservatório exige conhecer massas. Como átomos são pequenos demais para uma balança, a química criou uma escala própria. Esta seção apresenta essa escala, as massas de átomos e substâncias e as leis que governam as massas nas reações.
 
 > [!objetivos]
-> - Compreender a unidade de massa atômica (u) baseada no carbono-12 e calcular massas médias por média ponderada.
-> - Determinar a massa molecular de substâncias covalentes e a massa fórmula de compostos iônicos.
-> - Executar a contagem sistemática de átomos em fórmulas químicas contendo parênteses e águas de hidratação.
-> - Compreender os postulados fundamentais do modelo atômico de Dalton e suas aplicações históricas.
-> - Aplicar a Lei de Lavoisier e a Lei de Proust em cálculos estequiométricos de reações químicas.
+> - Usar a unidade de massa atômica e calcular a massa atômica média de um elemento.
+> - Determinar massas moleculares e massas-fórmula, inclusive de sais hidratados.
+> - Relacionar os postulados de Dalton às leis das massas.
+> - Resolver problemas com as leis de Lavoisier, Proust e Dalton, inclusive com reagente em excesso.
 
 ## Unidade de Massa Atômica e Massa Atômica dos Elementos
 
-A massa real de um átomo isolado é extremamente pequena. Ela fica na ordem de grandeza de `10⁻²⁴` gramas. Para contornar essa dificuldade prática, os químicos estabeleceram uma escala relativa de massas:
+Um átomo de carbono pesa cerca de 2 × 10⁻²³ g. Trabalhar com números assim seria penoso. A saída foi comparar as massas dos átomos com a de um padrão.
 
-### O Padrão Universal do Carbono-12
-A **unidade de massa atômica** (`u`) equivale a **1/12 da massa de um único átomo de carbono-12** (`¹²C`):
-- O isótopo `¹²C` foi escolhido por conter 6 prótons e 6 nêutrons no núcleo (12 núcleons).
-- No Sistema Internacional, temos `1 u ≈ 1,66 · 10⁻²⁴ g`. O valor corresponde à massa média de um núcleon isolado.
-- O próton é cerca de 1.836 vezes mais massivo que o elétron. Por essa razão, a massa dos elétrons é desprezível. Quase toda a massa do átomo concentra-se estritamente em seu núcleo.
+### O padrão carbono-12
 
-### Número de Massa versus Massa Atômica
-Não se deve confundir número de massa com massa atômica:
-- **Número de Massa (`A`)**: é a soma inteira de prótons (`Z`) e nêutrons (`N`): `A = Z + N`. É um número inteiro adimensional.
-- **Massa Atômica de um Isótopo**: é a massa real medida na escala `u`, ligeiramente diferente do número de massa.
-- **Isótopos**: átomos com o mesmo número atômico `Z`, mas diferentes quantidades de nêutrons `N` e números de massa `A`.
+A **unidade de massa atômica** (símbolo **u**) é definida como exatamente **1/12 da massa de um átomo de carbono-12** isolado e no estado fundamental. O nome **dalton** (Da) designa a mesma unidade. Em gramas:
 
-```mermaid Escala Relativa da Unidade de Massa Atomica
-flowchart LR
-    PADRAO["Isotopo Carbono-12 (¹²C)<br>Massa = 12 u exatamente"]
-    FRAC["1/12 da massa do ¹²C"]
-    U["1 unidade de massa atomica (1 u)<br>≈ 1,66 · 10⁻²⁴ g"]
-    PADRAO --> FRAC --> U
-```
+    1 u ≈ 1,6605 × 10⁻²⁴ g
 
-### Massa Atômica Tabelada: A Média Ponderada dos Isótopos
-Na Tabela Periódica, a maioria dos elementos apresenta valores decimais de massa. Isso ocorre porque o valor tabelado expressa a média ponderada das massas de seus isótopos naturais. A ponderação considera as abundâncias relativas na Terra:
-- Exemplo do Cloro (página 51 da fonte): o elemento ocorre como dois isótopos estáveis:
-  - Cloro-35 (massa ≈ 35 u), com abundância de 75,77% (cerca de 3/4).
-  - Cloro-37 (massa ≈ 37 u), com abundância de 24,23% (cerca de 1/4).
-  - Cálculo da média ponderada:
-    `MA(Cl) = (35 · 75,77 + 37 · 24,23) / 100 ≈ (2651,95 + 896,51) / 100 = 35,48 u` (tabelado como 35,45 u).
+O carbono-12 é o isótopo do carbono com 6 prótons e 6 nêutrons. Pela definição, sua massa é 12 u sem casas decimais incertas. Dizer que um átomo tem massa 24 u significa que ele tem 24/12 = 2 vezes a massa do ¹²C.
 
-```mermaid Calculo da Massa Atomica Media Ponderada
-flowchart TD
-    ELEM["Massa Atomica do Elemento na Tabela"]
-    ELEM --> ISOT1["Isotopo 1: Massa 1 · Abundancia %"]
-    ELEM --> ISOT2["Isotopo 2: Massa 2 · Abundancia %"]
-    ELEM --> SOMA["Soma dos Produtos / 100%"]
-    SOMA --> RESULT["Media Ponderada Final (valor decimal tabelado)"]
-```
+### Partículas e número de massa
 
-> [!bizu]
-> **Leitura Correta dos Símbolos Atômicos**: ao lado do símbolo químico de um elemento, a convenção gráfica posiciona o número de massa `A` na parte superior esquerda e o número atômico `Z` na parte inferior esquerda: `ᴬ_Z X`. Exemplo: no flúor `¹⁹₉F`, temos `Z = 9` prótons e `A = 19` núcleons. O número de nêutrons é obtido pela diferença: `N = A - Z = 19 - 9 = 10` nêutrons. Exceto no hidrogênio comum (`¹₁H`), que não possui nêutrons, o número de massa `A` é sempre superior ao número atômico `Z`.
+O átomo tem prótons e nêutrons no núcleo e elétrons na eletrosfera. A tabela compara suas massas.
 
----
+| Partícula | Massa aproximada | Onde fica |
+| --- | --- | --- |
+| Próton | 1,0073 u | núcleo |
+| Nêutron | 1,0087 u | núcleo |
+| Elétron | 0,00055 u | eletrosfera |
+
+O próton é cerca de 1.836 vezes mais pesado que o elétron. Por isso, quase toda a massa do átomo está no núcleo. O **número de massa** (A) é a soma de prótons (Z, o número atômico) e nêutrons (N):
+
+    A = Z + N
+
+A é sempre um número inteiro, uma contagem de partículas. A **massa do isótopo**, medida em u, é próxima de A, mas não igual. O flúor-19, por exemplo, tem Z = 9, logo N = 10. Na notação ¹⁹₉F, o número de massa vem em cima e o número atômico embaixo. Excetuado o hidrogênio comum, sem nêutrons, A é maior que Z.
+
+Somar as massas das partículas não devolve exatamente a massa do átomo. Seis prótons, seis nêutrons e seis elétrons totalizam cerca de 12,099 u, e o ¹²C tem 12 u. A diferença, chamada defeito de massa, corresponde à energia liberada quando o núcleo se forma. Nos cálculos químicos, usa-se A como aproximação.
+
+> [!pegadinha] A, massa do isótopo e massa atômica
+> São três coisas. O número de massa é inteiro e vale para um isótopo. A massa isotópica é a massa medida desse isótopo, em u. A massa atômica da tabela periódica é a média dos isótopos naturais do elemento. Nenhum átomo de cloro pesa 35,45 u.
+
+### Massa atômica como média ponderada
+
+**Isótopos** são átomos de mesmo Z e número de massa diferente. A maioria dos elementos naturais é uma mistura deles. A **massa atômica do elemento** é a média das massas isotópicas, com peso igual à **abundância** de cada isótopo:
+
+    MA = (m₁·p₁ + m₂·p₂ + …) / 100,  com p em porcentagem
+
+O cobre tem dois isótopos estáveis: o de massa 62,93 u, com 69,15% dos átomos, e o de massa 64,93 u, com 30,85%.
+
+> [!resolvido] Média do cobre
+> **Enunciado.** Calcule a massa atômica do cobre com os dados acima.
+> 1. Multiplique cada massa pela fração: 62,93 × 0,6915 = 43,52; 64,93 × 0,3085 = 20,03.
+> 2. Some: 43,52 + 20,03 = 63,55.
+> **Resposta:** 63,55 u, mais perto de 63 porque o isótopo leve é o mais abundante.
+
+> [!resolvido] Abundância a partir da média
+> **Enunciado.** O boro tem isótopos de massas 10,01 u e 11,01 u e massa atômica 10,81 u. Qual a porcentagem de cada um?
+> 1. Chame de x a fração do isótopo leve; a do pesado é 1 − x.
+> 2. Monte: 10,01x + 11,01(1 − x) = 10,81.
+> 3. Resolva: 11,01 − 1,00x = 10,81, logo x = 0,20.
+> **Resposta:** cerca de 20% de boro-10 e 80% de boro-11.
+
+Dois testes rápidos conferem o resultado: a média precisa ficar **entre** as massas dos isótopos e mais próxima do mais abundante. A abundância das fontes naturais varia um pouco; por isso as tabelas trazem a massa atômica com incerteza ou arredondada. Use sempre os valores dados no enunciado.
 
 ## Massa Molecular, Massa Fórmula e Contagem de Átomos
 
-A massa molecular e a massa fórmula quantificam o peso relativo das espécies químicas agregadas, somando as massas atômicas individuais de todos os elementos constituintes multiplicadas por seus respectivos índices estequiométricos:
+Chama-se **massa molecular** (MM) o total obtido ao somar, em u, as massas de cada átomo presente na molécula. Para compostos iônicos, que formam redes de íons e não moléculas isoladas, usa-se o nome **massa-fórmula** (MF): a soma referente à menor proporção entre os íons. A conta é idêntica.
 
-### Massa Molecular versus Massa Fórmula
-- **Massa Molecular (MM)**: aplica-se a substâncias que existem sob a forma de moléculas discretas e covalentes. É obtida somando as massas atômicas de cada átomo constituinte.
-  - Água (`H₂O`): `2 · 1 u (H) + 1 · 16 u (O) = 18 u`.
-  - Gás oxigênio (`O₂`): `2 · 16 u = 32 u`.
-  - Glicose (`C₆H₁₂O₆`): `6 · 12 u + 12 · 1 u + 6 · 16 u = 72 + 12 + 96 = 180 u`.
-  - Ureia (`CH₄N₂O`): `1 · 12 u (C) + 4 · 1 u (H) + 2 · 14 u (N) + 1 · 16 u (O) = 12 + 4 + 28 + 16 = 60 u`.
-  - Dióxido de carbono (`CO₂`): `1 · 12 u (C) + 2 · 16 u (O) = 12 + 32 = 44 u`.
-- **Massa Fórmula (MF)**: aplica-se a compostos iônicos (como o cloreto de sódio `NaCl` e o sulfato de cálcio `CaSO₄`). Compostos iônicos não formam moléculas isoladas, mas sim retículos cristalinos tridimensionais extensos de cátions e ânions. A massa fórmula expressa a soma das massas atômicas da menor proporção estequiométrica que representa o composto:
-  - Cloreto de sódio (`NaCl`): `1 · 23 u (Na) + 1 · 35,5 u (Cl) = 58,5 u`.
-  - Carbonato de cálcio (`CaCO₃`): `1 · 40 u (Ca) + 1 · 12 u (C) + 3 · 16 u (O) = 40 + 12 + 48 = 100 u`.
-  - Hidróxido de magnésio `Mg(OH)₂`: `1 · 24 u (Mg) + 2 · 16 u (O) + 2 · 1 u (H) = 24 + 32 + 2 = 58 u`.
+Note a diferença de grandeza entre átomo e molécula. O O é um átomo, de massa 16 u; o O₂ é a molécula do gás oxigênio, de massa 32 u; o O₃, o ozônio, tem 48 u. Confundir o elemento com a substância simples é um erro frequente quando o enunciado fala em “oxigênio” sem escrever a fórmula. Para gases como hidrogênio, nitrogênio, oxigênio, flúor e cloro, a substância é diatômica.
 
-### Regras Sistemáticas de Contagem de Átomos em Fórmulas
-Uma interpretação correta de fórmulas químicas exige observar três regras matemáticas fundamentais:
-1. **Índice Subscrito Simples**: o índice à direita do símbolo atômico indica a quantidade exclusiva daquele elemento na molécula. Quando não há número escrito, subentende-se o algarismo um. Em `H₂O`, temos 2 átomos de H e 1 átomo de O.
-2. **Índices Externos a Parênteses**: quando um grupo de átomos encontra-se encerrado entre parênteses, o índice subscrito do lado de fora multiplica individualmente todos os átomos situados em seu interior:
-   - Sulfato de alumínio `Al₂(SO₄)₃`: possui 2 átomos de alumínio (Al), `1 · 3 = 3` átomos de enxofre (S) e `4 · 3 = 12` átomos de oxigênio (O). Total de 17 átomos.
-   - Sulfato de amônio `(NH₄)₂SO₄`: possui `1 · 2 = 2` átomos de nitrogênio (N), `4 · 2 = 8` átomos de hidrogênio (H), 1 átomo de enxofre (S) e 4 átomos de oxigênio (O). Total de 15 átomos.
-3. **Água de Hidratação (Sais Hidratados)**: um ponto central na fórmula de um sal indica a presença de moléculas de água coordenadas no retículo cristalino sólido. O coeficiente estequiométrico que precede a fórmula da água multiplica integralmente seus átomos:
-   - Sulfato de cobre pentahidratado `CuSO₄ · 5H₂O`: contém 1 átomo de cobre (Cu), 1 átomo de enxofre (S), 4 átomos de oxigênio da unidade salina mais 5 átomos de oxigênio das águas (`4 + 5 = 9` átomos de O) e `5 · 2 = 10` átomos de hidrogênio (H). O agregado reúne um total de 21 átomos.
+### Como contar
 
-```mermaid Regras de Multiplicacao na Contagem de Atomos
-flowchart TD
-    FORM["Formula Quimica: Al2(SO4)3 e CuSO4 · 5H2O"]
-    FORM --> SUBS["Indice Subscrito: Al2 -> 2 atomos de Al"]
-    FORM --> PARENT["Indice Fora de Parenteses: (SO4)3 -> 3 atomos de S e 12 atomos de O"]
-    FORM --> HIDRAT["Agua de Hidratacao: 5H2O -> 10 atomos de H e 5 atomos de O adicionais"]
-```
+O índice vale para o símbolo anterior. Um índice depois de parênteses multiplica todo o grupo. Nos sais hidratados, o número antes de H₂O multiplica a água inteira, que se soma ao restante.
 
-> [!pegadinha]
-> **A Massa de uma Molécula Não É Expressa em Gramas**: uma das pegadinhas mais fatais em vestibulares e concursos é a afirmação de que "uma molécula de água pesa 18 gramas". Isso é completamente falso. A massa de uma única molécula microscópica de água é `18 u` (o que equivale a insignificantes `18 · 1,66 · 10⁻²⁴ g ≈ 3 · 10⁻²³ g`). A quantidade que possui massa de 18 gramas inteiros é exatamente **1 mol** de moléculas de água (um conjunto macroscópico colossal contendo cerca de `6,022 · 10²³` moléculas). Jamais confunda a escala atômica (`u`) com a escala molar laboratorial (`g/mol`).
+A tabela usa H = 1, C = 12, N = 14, O = 16, Na = 23, Al = 27, S = 32, Ca = 40 e Cu = 63,5.
 
-> [!exemplo]
-> **Comparação Prática de Massas Moleculares e Densidade Relativa de Gases**:
-> Considere as massas molares de substâncias gasosas comuns: gás hidrogênio `H₂` (2 u), gás metano `CH₄` (16 u), vapor de água `H₂O` (18 u), gás nitrogênio `N₂` (28 u) e gás oxigênio `O₂` (32 u). O ar atmosférico possui massa molar média de aproximadamente 29 u. Gases com massa molecular abaixo de 29 u sobem e acumulam-se no topo de ambientes confinados. Gases com massa molecular acima de 29 u (como o gás carbônico `CO₂`, 44 u) decantam e concentram-se junto ao piso.
+| Substância | Conta | Massa |
+| --- | --- | --- |
+| H₂O | 2×1 + 16 | 18 u |
+| C₆H₁₂O₆ (glicose) | 6×12 + 12×1 + 6×16 | 180 u |
+| H₂SO₄ | 2 + 32 + 4×16 | 98 u |
+| CaCO₃ | 40 + 12 + 3×16 | 100 u |
+| Al₂(SO₄)₃ | 2×27 + 3×32 + 12×16 | 342 u |
+| CuSO₄·5H₂O | 63,5 + 32 + 4×16 + 5×18 | 249,5 u |
 
----
+A glicose mostra bem a divisão da massa: 72 u vêm do carbono, 12 u do hidrogênio e 96 u do oxigênio. No sulfato de cobre pentaidratado, 90 das 249,5 u são água, o que explica a perda de massa quando o sal azul é aquecido.
+
+> [!atencao] Água de cristalização conta
+> Um enunciado que pede a massa do sal **hidratado** exige somar as moléculas de água. Se pedir a massa do sal **anidro**, ou seja, sem água, não some.
+
+Em valor numérico, a massa em u de uma unidade coincide com a massa, em gramas, de um mol dessas unidades (g/mol). Assim, a molécula de água tem 18 u e um mol de água tem 18 g. O mol reúne cerca de 6,022 × 10²³ entidades. A escala muda; o número não.
+
+### Densidade relativa de gases
+
+Para gases nas mesmas condições, a razão entre as densidades é a razão entre as massas molares. Em relação ao ar, de massa molar média próxima de 29 g/mol:
+
+    d (gás/ar) ≈ M / 29
+
+O gás liquefeito de petróleo, com propano (44 g/mol) e butano (58 g/mol), é mais denso que o ar e se acumula junto ao piso. O metano (16 g/mol) é mais leve e sobe. Em um vazamento num porão, essa conta indica onde procurar o gás.
+
+> [!bizu] Compare com 29
+> Massa molar maior que 29: o gás tende a descer. Menor que 29: tende a subir. Correntes de ar e temperatura podem modificar o comportamento num caso real.
+
+### Massa molar de átomos e moléculas
+
+A **massa molar** (M) é a massa de um mol de entidades, expressa em g/mol. É a grandeza que liga o mundo dos átomos ao das balanças e serve de base à estequiometria, o cálculo das quantidades nas reações. Para um elemento, M repete o número da massa atômica: ferro, 55,8 u por átomo e 55,8 g por mol. Para uma substância, repete a massa molecular ou a massa-fórmula.
+
+A passagem entre massa e quantidade usa uma divisão: n = m / M, em que n é o número de mols e m, a massa em gramas. Em 90 g de água há 90 / 18 = 5 mol de moléculas, o que equivale a 5 × 6,022 × 10²³ moléculas.
+
+> [!resolvido] Do mol à massa de um átomo
+> **Enunciado.** Qual é a massa, em gramas, de um único átomo de ferro (M = 55,8 g/mol)?
+> 1. Um mol de átomos pesa 55,8 g e contém 6,022 × 10²³ átomos.
+> 2. Divida: 55,8 / (6,022 × 10²³) ≈ 9,27 × 10⁻²³ g.
+> 3. Confira pela unidade u: 55,8 × 1,6605 × 10⁻²⁴ g ≈ 9,27 × 10⁻²³ g.
+> **Resposta:** cerca de 9,3 × 10⁻²³ g.
+
+### Massa molecular e velocidade dos gases
+
+Há outra consequência da massa. À mesma temperatura, moléculas leves se movem, em média, mais depressa. Por isso, o gás de **menor massa molar** se difunde mais rapidamente: é a ideia da lei de Graham. Entre amônia (17 g/mol), cloreto de hidrogênio (36,5 g/mol) e dióxido de enxofre (64 g/mol), a amônia alcança primeiro o outro lado de uma sala sem correntes de ar. A difusão rápida e a densidade são informações diferentes: a primeira diz quão depressa o gás se espalha, e a segunda, se tende a se acumular em cima ou embaixo.
 
 ## O Modelo Atômico de Dalton
 
-No início do século XIX, em 1808, John Dalton propôs a primeira teoria atômica de base científica quantitativa. O modelo buscava explicar racionalmente por que os elementos se combinam em proporções fixas:
+No começo do século XIX, John Dalton propôs uma teoria atômica para explicar as massas medidas nas reações. Suas ideias centrais são:
 
-### Os Postulados Originais de Dalton
-1. A matéria é constituída por partículas minúsculas, maciças e indivisíveis chamadas **átomos**. O modelo é comumente comparado a uma bola de bilhar rígida.
-2. Todos os átomos de um mesmo elemento químico são rigorosamente idênticos entre si. Eles possuem a mesma massa e as mesmas propriedades químicas.
-3. Átomos de elementos diferentes possuem massas e comportamentos químicos distintos.
-4. As reações químicas consistem na separação, união e rearranjo de átomos preexistentes. Nenhum átomo é criado ou destruído em transformações ordinárias.
-5. Os compostos formam-se pela união de átomos de elementos diferentes em proporções numéricas inteiras, simples e fixas (como 1:1, 1:2 ou 2:3).
+1. A matéria é feita de átomos, partículas muito pequenas, tratadas como esferas maciças e indivisíveis.
+2. Os átomos de um mesmo elemento são iguais entre si, em massa e propriedades.
+3. Átomos de elementos diferentes têm massas e propriedades diferentes.
+4. Compostos reúnem átomos de elementos diferentes em proporções de números inteiros e pequenos.
+5. Nas reações, átomos não são criados nem destruídos: apenas se reorganizam.
 
-### Alcances Históricos e Limitações Modernas
-O modelo de Dalton forneceu uma base corpuscular lógica para fundamentar as leis ponderais. Contudo, a física moderna revelou limitações em seus postulados:
-- Hoje sabe-se que o átomo é divisível em partículas subatômicas (prótons, nêutrons e elétrons).
-- Átomos do mesmo elemento podem ter massas diferentes devido à existência de isótopos naturais.
-- Mesmo com tais correções, a ideia central de Dalton sobre rearranjo atômico permanece plenamente válida na estequiometria química.
+O modelo é lembrado como “bola de bilhar”. Partes dele foram corrigidas depois, como mostra a tabela.
 
-```mermaid Postulados Centrais do Modelo de Dalton
-flowchart TD
-    DALTON["Teoria Atomica de John Dalton (1808)"]
-    DALTON --> P1["Atomos sao esferas macicas e indivisiveis (Bola de Bilhar)"]
-    DALTON --> P2["Atomos do mesmo elemento compartilham massas e propriedades iguais"]
-    DALTON --> P3["Reacoes quimicas sao rearranjos espaciais de atomos sem criacao ou perda"]
-    DALTON --> P4["Compostos formam-se em proporcoes numericas inteiras e simples"]
-```
+| Afirmação de Dalton | Situação atual |
+| --- | --- |
+| Átomo indivisível | superada: há prótons, nêutrons e elétrons |
+| Átomos de um elemento são idênticos | superada: existem isótopos |
+| Proporções inteiras nos compostos | válida para compostos moleculares e iônicos comuns |
+| Átomos conservados nas reações | válida nas reações químicas |
 
-> [!bizu]
-> **Dalton e a Conservação das Espécies Atômicas**: para Dalton, uma reação química não cria nem extingue átomos. Ela apenas desfaz agrupamentos antigos e forma novas uniões espaciais. Essa premissa corpuscular explica perfeitamente por que a massa total dos reagentes precisa ser igual à massa dos produtos em recipientes vedados.
-
----
+> [!pegadinha] “Dalton foi descartado”
+> O modelo foi superado quanto à estrutura do átomo, mas a conservação dos átomos nas reações químicas continua sendo a base do balanceamento. Reações nucleares, que transformam elementos, não fazem parte da teoria.
 
 ## Leis Ponderais: Lavoisier e Proust
 
-As leis ponderais quantificam as relações de massa entre reagentes e produtos nas transformações químicas:
+**Leis ponderais** são regras sobre as massas nas reações. Elas vieram de pesagens cuidadosas no fim do século XVIII e no começo do XIX.
 
-### Lei de Lavoisier e Conservação das Massas
-Formulada por Antoine Laurent Lavoisier em 1789 com balanças de alta precisão, a lei estabelece:
-> "Em qualquer reação química executada em um **sistema estritamente fechado**, a massa total dos reagentes que se combinam é exatamente igual à massa total dos produtos formados."
+### Conservação da massa
 
-- **Fundamento Químico**: nenhuma partícula atômica de matéria surge do nada nem deixa de existir no universo físico; ocorrem unicamente rearranjos ordenados entre as espécies químicas envolvidas.
-- **Exemplo Numérico**: na neutralização de ácido clorídrico com hidróxido de sódio em frasco vedado:
-  `HCl + NaOH → NaCl + H₂O`
-  Se 36,5 gramas de `HCl` reagem com 40,0 gramas de `NaOH`, a massa total de reagentes é `36,5 + 40,0 = 76,5 g`. A massa total dos produtos formados será rigorosamente `76,5 g` (58,5 g de `NaCl` mais 18,0 g de `H₂O`).
+A **lei de Lavoisier** diz que, em um **sistema fechado**, a massa total antes da reação é igual à massa total depois dela. Se 10 g de uma substância reagem com 6 g de outra, o conjunto final continua com 16 g, somando produtos e eventuais sobras. A explicação está nos átomos: eles só mudam de parceiro.
 
-### Condição de Validade: Sistema Aberto versus Sistema Fechado
-A Lei de Lavoisier possui validade universal absoluta na química clássica. Entretanto, em recipientes **abertos**, pode surgir a falsa impressão de que a massa variou:
-- Se a reação libera gases voláteis (como na queima de madeira ou no ataque do ácido sulfúrico `H₂SO₄` ao carbonato de sódio `Na₂CO₃`, desprendendo dióxido de carbono `CO₂`), o gás escapa para a atmosfera, fazendo a balança registrar uma massa final aparentemente menor.
-- Se a reação incorpora gases atmosféricos (como na oxidação de uma palha de aço ao ar, absorvendo oxigênio gasoso `O₂`), o sólido ganha massa do ar, fazendo a balança registrar valor maior.
-- Em ambos os casos, ao selar o recipiente e operar em **sistema fechado**, a massa inicial e a massa final permanecem rigorosamente idênticas.
+Num recipiente **aberto**, a balança pode enganar. A lei continua valendo, mas parte da matéria entra ou sai do que está sendo pesado.
 
-### Lei de Proust e Proporções Definidas
-Formulada por Joseph Louis Proust em 1799, a lei estabelece:
-> "Uma determinada substância pura composta apresenta sempre a mesmíssima proporção ponderal constante entre as massas dos elementos químicos que a constituem, independentemente de sua origem, método de obtenção ou massa total analisada."
+| Experimento aberto | O que a balança mostra | Motivo |
+| --- | --- | --- |
+| Comprimido efervescente num copo | massa diminui | o CO₂ escapa |
+| Palha de aço queimando | massa do sólido aumenta | o O₂ do ar entra no óxido |
+| Vela acesa sobre o prato | massa diminui | CO₂ e vapor se dispersam |
 
-- **Exemplo da Síntese da Água**: a água é formada pela combinação de gás hidrogênio (`H₂`) e gás oxigênio (`O₂`):
-  - Experimento 1: `2 g` de hidrogênio combinam-se perfeitamente com `16 g` de oxigênio, produzindo `18 g` de água. A razão em massa é `m(H) / m(O) = 2 / 16 = 1 / 8`.
-  - Experimento 2: duplicando a massa de hidrogênio para `4 g`, a massa exigida de oxigênio duplica obrigatoriamente para `32 g`, produzindo `36 g` de água. A razão em massa permanece constante: `4 / 32 = 1 / 8`.
+Em um frasco bem vedado, os três casos mantêm a massa total.
 
-```mermaid Integracao das Leis Ponderais nas Reacoes
-flowchart TD
-    LEIS["Leis Ponderais Fundamentais"]
-    LEIS --> LAVOISIER["Lei de Lavoisier (Conservacao das Massas)<br>Massa Reagentes = Massa Produtos (Sistema Fechado)"]
-    LEIS --> PROUST["Lei de Proust (Proporcoes Definidas)<br>Razao entre as massas dos elementos e estritamente constante"]
-    LAVOISIER --> EXEMP1["10 g de A + 20 g de B -> 30 g de AB"]
-    PROUST --> EXEMP2["Dobrar a massa de A exige dobrar a massa de B (Proporcao 1:2)"]
-```
+Veja um caso com equação. Na neutralização HCl + NaOH → NaCl + H₂O, 36,5 g de HCl reagem com 40 g de NaOH, somando 76,5 g. Formam-se 58,5 g de NaCl e 18 g de água, também 76,5 g. Como as fórmulas dos dois lados têm os mesmos átomos, as massas-fórmula garantem a igualdade antes mesmo da pesagem.
 
-| Lei Ponderal | Cientista e Ano | Princípio Central | Exigência Prática |
-|---|---|---|---|
-| **Conservação das Massas** | Antoine Lavoisier (1789) | A massa total do sistema permanece inalterada antes e depois da reação. | O sistema deve ser estritamente fechado para conter gases. |
-| **Proporções Definidas** | Joseph Proust (1799) | Elementos químicos combinam-se em proporções de massa constantes e fixas. | A pureza das substâncias e a estequiometria devem ser mantidas. |
+Se um enunciado informa todas as massas menos uma, a incógnita sai por subtração. Quando 100 g de carbonato de cálcio se decompõem e restam 56 g de cal, o gás carbônico liberado tem massa 100 − 56 = 44 g. A decomposição precisa ser completa e o gás, contabilizado.
 
-> [!atencao]
-> **Presença de Reagente em Excesso Não Viola as Leis Ponderais**: quando reagentes são misturados fora da proporção estequiométrica ideal de Proust, a parcela excedente de material não participa da transformação química e permanece intacta no recipiente ao final do processo. Por exemplo: se 10 g do reagente A reagem perfeitamente com 5 g do reagente B para formar 15 g do composto AB, ao colocarmos 15 g de A em contato com 5 g de B, apenas 10 g de A serão consumidos. Restarão 5 g de reagente A em excesso não reagido e formar-se-ão 15 g de AB. A massa total inicial era `15 + 5 = 20 g`, e a massa total final continua sendo `5 g (excesso) + 15 g (produto) = 20 g`. A conservação das massas de Lavoisier permanece 100% preservada.
+### Proporções definidas
 
----
+A **lei de Proust**, ou das proporções definidas, afirma que uma substância pura tem sempre os mesmos elementos na mesma proporção em massa, qualquer que seja sua origem. Na água, para cada 1 g de hidrogênio há 8 g de oxigênio. Vale para a água de um poço do Recife e para a obtida em laboratório.
+
+A consequência prática é que, numa reação entre os mesmos reagentes para formar o mesmo produto, as massas consumidas e formadas são **proporcionais**. Dobrar um reagente exige dobrar o outro, e o produto também dobra.
+
+A tabela mostra três ensaios de formação do dióxido de carbono.
+
+| Ensaio | Carbono | Oxigênio | CO₂ formado | Sobra |
+| --- | --- | --- | --- | --- |
+| 1 | 12 g | 32 g | 44 g | nenhuma |
+| 2 | 3 g | 8 g | 11 g | nenhuma |
+| 3 | 12 g | 40 g | 44 g | 8 g de O₂ |
+
+A razão entre carbono e oxigênio consumidos é sempre 12/32, ou 3/8. No ensaio 3, o oxigênio excedente não muda de composição nem entra no produto.
+
+### Proporções múltiplas
+
+Quando dois elementos formam **mais de um** composto, Dalton observou outra regularidade. Fixada a massa de um deles, as massas do outro guardam entre si uma razão de números inteiros pequenos. É a **lei das proporções múltiplas**. Com 12 g de carbono, o monóxido (CO) contém 16 g de oxigênio, e o dióxido (CO₂), 32 g. A razão é 16 : 32 = 1 : 2.
+
+A tabela separa as três leis.
+
+| Lei | Compara | Palavra-chave |
+| --- | --- | --- |
+| Lavoisier | massa antes e depois | conservação |
+| Proust | amostras do mesmo composto | proporção constante |
+| Dalton | compostos diferentes dos mesmos elementos | razão de inteiros |
+
+> [!atencao] Excesso não contraria lei alguma
+> A massa que sobra não reagiu. Ela fica fora da proporção de Proust, mas entra na conta de Lavoisier: massa inicial = produtos + sobras.
+
+### Proust em porcentagem
+
+A composição constante também se escreve em porcentagem. Na água, os 2 g de hidrogênio contidos em 18 g representam cerca de 11,1% da massa, e o oxigênio, 88,9%. Qualquer amostra pura de água, de 1 gota ou de 1 tonelada, mantém essas porcentagens. Em 900 g de água há, portanto, 100 g de hidrogênio e 800 g de oxigênio. Já uma **mistura**, como o ar ou uma solução de sal, não obedece à lei: a proporção dos componentes pode variar livremente. Essa diferença separa substância composta de mistura, e é a razão pela qual a lei de Proust serve de teste de pureza.
 
 ## Exercício Resolvido Integrado
 
-> [!resolvido]
-> **Exercício Resolvido: Aplicação Conjunta das Leis de Lavoisier e Proust com Reagente em Excesso Passo a Passo**:
-> Em um ensaio laboratorial realizado em sistema fechado, sabe-se que 12 gramas de carbono reagem exatamente com 32 gramas de gás oxigênio para formar 44 gramas de dióxido de carbono (`CO₂`). Em um segundo experimento, um operador misturou 36 gramas de carbono puro com 100 gramas de gás oxigênio em um reator completamente vedado.
-> a) Determine qual dos reagentes foi adicionado em excesso e calcule a massa desse excesso.
-> b) Determine a massa de dióxido de carbono (`CO₂`) efetivamente produzida no segundo experimento.
-> c) Comprove a validade da Lei da Conservação das Massas no reator após o término da queima.
-> 
-> **Resolução passo a passo:**
-> 1. Determinação da proporção ponderal estequiométrica de Proust:
->    Pelo primeiro experimento, a razão constante entre a massa de carbono e a massa de oxigênio é:
->    `m(C) / m(O) = 12 / 32 = 3 / 8 = 0,375`.
-> 2. Verificação do reagente limitante e do reagente em excesso:
->    No segundo experimento dispomos de 36 g de carbono.
->    Aplicamos a proporção de Proust para descobrir a massa de oxigênio estritamente necessária:
->    `36 / m(O) = 12 / 32`
->    `m(O) = (36 · 32) / 12 = 3 · 32 = 96 gramas de O₂`.
->    Como foram adicionados 100 gramas de oxigênio e apenas 96 gramas reagem, o **gás oxigênio está em excesso**, e o carbono é o reagente limitante.
->    Massa em excesso de oxigênio: `100 g - 96 g = 4 gramas de O₂ não reagido`.
-> 3. Cálculo da massa de dióxido de carbono (`CO₂`) produzida:
->    Pela Lei de Lavoisier aplicada aos reagentes efetivamente consumidos:
->    `Massa de CO₂ = Massa consumida de C + Massa consumida de O₂`
->    `Massa de CO₂ = 36 g + 96 g = 132 gramas de dióxido de carbono`.
->    (Note que pela Lei de Proust, `3 · 44 g = 132 g`, confirmando a triplicação exata da reação base).
-> 4. Comprovação da conservação total das massas de Lavoisier no sistema fechado:
->    - Massa total inicial no reator: `36 g (C) + 100 g (O₂) = 136 gramas`.
->    - Massa total final no reator: `132 g (CO₂ formado) + 4 g (O₂ em excesso) = 136 gramas`.
->    A massa inicial é idêntica à massa final, confirmando a validade irrestrita da Lei de Lavoisier.
+Os problemas costumam apresentar uma tabela de ensaios com lacunas. O roteiro é: usar o ensaio completo para achar a proporção; aplicar a conservação para fechar totais; comparar as quantidades para descobrir quem sobra.
 
----
+> [!resolvido] Magnésio e oxigênio
+> **Enunciado.** Em frasco fechado, 24 g de magnésio reagem com 16 g de oxigênio. Num segundo ensaio, colocam-se 60 g de magnésio e 32 g de oxigênio. Quais são as massas de óxido formado e de sobra?
+> 1. Ensaio 1, por Lavoisier: óxido = 24 + 16 = 40 g. A proporção Mg : O é 24 : 16 = 3 : 2.
+> 2. Para 60 g de Mg seriam precisos 60 × 2/3 = 40 g de O. Há só 32 g: o oxigênio acaba primeiro.
+> 3. Os 32 g de O consomem 32 × 3/2 = 48 g de Mg.
+> 4. Óxido: 48 + 32 = 80 g. Sobra: 60 − 48 = 12 g de Mg.
+> 5. Conferência: antes, 92 g; depois, 80 + 12 = 92 g.
+> **Resposta:** 80 g de óxido e 12 g de magnésio sem reagir.
+
+A fórmula do óxido de magnésio confirma a proporção: MgO tem 24 u de magnésio para 16 u de oxigênio. Quando a fórmula é conhecida, as massas atômicas fornecem a proporção de Proust sem nenhum experimento.
+
+> [!bizu] Qual lei usar
+> Falta uma massa em um único ensaio: Lavoisier. Aparece um segundo ensaio do mesmo produto: Proust. Há dois produtos diferentes com os mesmos elementos: proporções múltiplas. Muitos enunciados combinam as duas primeiras, e vale calcular a proporção antes de somar qualquer coisa, para não tratar a sobra como produto.
 
 ## Mapa da seção
 
-```mermaid Síntese de Massas e Leis Ponderais
-flowchart TD
-    MAPA["Aspectos Quantitativos e Leis Ponderais"]
-    MAPA --> UMA["Unidade de Massa Atômica: 1 u = 1/12 do ¹²C"]
-    MAPA --> MEDIA["Massa Atômica dos Elementos: Média ponderada dos isótopos"]
-    MAPA --> CONT["Contagem de Átomos: Índices, parênteses e água de hidratação"]
-    MAPA --> DALTON["Modelo de Dalton: Átomos indivisíveis e proporções inteiras simples"]
-    MAPA --> POND["Leis Ponderais: Lavoisier (Conservação de Massa) e Proust (Proporções Fixas)"]
-```
+O quadro reúne grandezas e leis.
+
+| Ideia | Em uma linha |
+| --- | --- |
+| u | 1/12 da massa do carbono-12 |
+| Massa atômica | média ponderada dos isótopos |
+| MM ou MF | soma das massas atômicas da fórmula |
+| Lavoisier | massa total constante em sistema fechado |
+| Proust | composição em massa constante |
+| Proporções múltiplas | razões inteiras entre compostos diferentes |
 
 ### Para fixar
-- A unidade de massa atômica (u) é definida como 1/12 da massa do isótopo estável carbono-12.
-- A massa atômica tabelada é a média ponderada das massas isotópicas conforme sua abundância natural.
-- A massa molecular soma as massas dos átomos da molécula; compostos iônicos utilizam a massa fórmula.
-- Uma molécula de água tem massa de 18 u; 1 mol de água possui massa macroscópica de 18 gramas.
-- Índices fora de parênteses multiplicam todos os elementos internos; águas de hidratação somam-se à fórmula salina.
-- John Dalton propôs que reações químicas consistem em rearranjos ordenados de átomos sem destruição.
-- Lavoisier demonstrou que a massa total permanece constante em sistema fechado; gases desprendidos exigem vedação.
-- Proust provou que os elementos combinam-se em proporções de massa estritamente constantes e invariáveis.
-- O excesso de reagente não viola a conservação da massa, permanecendo contabilizado intacto no sistema final.
+
+- Uma unidade de massa atômica é 1/12 da massa de um átomo de carbono-12.
+- Número de massa é a contagem de prótons e nêutrons; massa atômica é média ponderada.
+- A média isotópica fica sempre mais próxima do isótopo mais abundante.
+- Massa molecular e massa-fórmula somam as massas de todos os átomos, inclusive da água de hidratação.
+- Gás com massa molar acima de 29 g/mol é mais denso que o ar.
+- Lavoisier exige sistema fechado para que a balança registre a conservação.
+- Pela lei de Proust, reagentes e produtos variam na mesma proporção.
+- CO e CO₂ ilustram as proporções múltiplas, com oxigênio na razão 1 para 2.

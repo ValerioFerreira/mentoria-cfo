@@ -1,0 +1,82 @@
+{
+  "secao": "matematica/divisibilidade-mmc-mdc",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-11",
+  "notas": "",
+  "questoes": [
+    {
+      "id": "tec_3797253",
+      "gabarito": "E",
+      "comentario": "Os guardas voltam juntos ao ponto de partida depois de um tempo igual ao menor múltiplo comum dos dois intervalos. Decompondo, 15 = 3 · 5 e 18 = 2 · 3². O MMC usa todos os primos com o maior expoente: 2 · 3² · 5 = 90 minutos. Somando 1h30 às 8h, chega-se a 9h30. Quando o enunciado pergunta a próxima coincidência, a ferramenta é o MMC.",
+      "alternativas": {
+        "A": "Errada: 30 minutos é múltiplo de 15, mas não de 18.",
+        "B": "Errada: 40 minutos não é múltiplo de 15 nem de 18.",
+        "C": "Errada: 50 minutos não é múltiplo de 18.",
+        "D": "Errada: 70 minutos não é múltiplo de 18 nem de 15.",
+        "E": "Correta: 90 minutos, o MMC de 15 e 18, leva às 9h30."
+      }
+    },
+    {
+      "id": "tec_3801313",
+      "gabarito": "A",
+      "comentario": "Dois remédios coincidem a cada intervalo igual ao MMC dos períodos. Como 4 = 2² e 6 = 2 · 3, o MMC é 2² · 3 = 12 horas. A conferência é imediata: em 12 horas, o remédio A foi tomado três vezes depois do início e o B duas vezes, sempre em múltiplos exatos.",
+      "alternativas": {
+        "A": "Correta: 12 é o menor múltiplo comum de 4 e 6.",
+        "B": "Errada: 14 não é múltiplo de 4 nem de 6.",
+        "C": "Errada: 15 não é múltiplo de 4 nem de 6.",
+        "D": "Errada: 18 é múltiplo de 6, mas não de 4.",
+        "E": "Errada: 21 não é múltiplo de nenhum dos dois períodos."
+      }
+    },
+    {
+      "id": "tec_4089182",
+      "gabarito": "E",
+      "comentario": "Decomponha 7200 = 2⁵ · 3² · 5². Um divisor que não é múltiplo de 3 não pode usar o fator 3, ou seja, o expoente de 3 é zero. Sobram escolhas de expoente para 2 (de 0 a 5, seis opções) e para 5 (de 0 a 2, três opções). O total é 6 · 3 = 18. O total de divisores seria 6 · 3 · 3 = 54, incluindo os múltiplos de 3.",
+      "alternativas": {
+        "A": "Errada: 54 é o total de divisores, incluindo os múltiplos de 3.",
+        "B": "Errada: 48 não corresponde a nenhuma escolha correta de expoentes.",
+        "C": "Errada: 36 é a quantidade de divisores que são múltiplos de 3.",
+        "D": "Errada: 24 usaria expoentes errados para o fator 2 ou 5.",
+        "E": "Correta: 6 · 3 = 18 divisores sem o fator 3."
+      }
+    },
+    {
+      "id": "tec_3630364",
+      "gabarito": "C",
+      "comentario": "Para usar o menor número de sacos, cada saco precisa ter a maior quantidade possível de balas, igual para os dois sabores e sem sobras. Isso é o MDC de 180 e 252. Temos 180 = 2² · 3² · 5 e 252 = 2² · 3² · 7, logo MDC = 2² · 3² = 36. Serão 5 sacos de menta e 7 de frutas.",
+      "alternativas": {
+        "A": "Errada: 18 divide ambos, mas gera mais sacos que o necessário.",
+        "B": "Errada: 24 não divide 180 nem 252 exatamente.",
+        "C": "Correta: 36 é o maior divisor comum, dando 12 sacos.",
+        "D": "Errada: 42 não divide 180 de forma exata.",
+        "E": "Errada: 48 não divide 180 nem 252."
+      }
+    },
+    {
+      "id": "tec_4007517",
+      "gabarito": "B",
+      "comentario": "O resto 1 na divisão por 2 diz que o número é ímpar. O resto 3 na divisão por 5 faz o número terminar em 3 ou 8, e a imparidade deixa apenas o final 3. Entre 3, 13, 23, 33, 43, 53, 63, 73, 83 e 93, os que deixam resto 2 por 7 são 23 e 93. Portanto o conjunto tem dois elementos. Como MMC(10, 7) = 70, as soluções se repetem de 70 em 70.",
+      "alternativas": {
+        "A": "Errada: Há mais de um número abaixo de 100 com os três restos.",
+        "B": "Correta: Apenas 23 e 93 satisfazem as três condições.",
+        "C": "Errada: Um terceiro valor seria 163, que passa de 100.",
+        "D": "Errada: Quatro soluções exigiriam intervalo muito menor que 70.",
+        "E": "Errada: Cinco soluções não cabem abaixo de 100 com período 70."
+      }
+    },
+    {
+      "id": "tec_3571039",
+      "gabarito": "A",
+      "comentario": "As inspeções coincidem a cada MMC(12, 18, 21). Com 12 = 2² · 3, 18 = 2 · 3² e 21 = 3 · 7, o MMC é 2² · 3² · 7 = 252 minutos, isto é, 4h12. Partindo de 21h18, as próximas coincidências ocorrem à 1h30, às 5h42 e às 9h54 do dia seguinte. A primeira depois das 8h é 9h54.",
+      "alternativas": {
+        "A": "Correta: 21h18 mais três ciclos de 4h12 resulta em 9h54.",
+        "B": "Errada: 8h32 não é múltiplo inteiro de 252 minutos a partir de 21h18.",
+        "C": "Errada: 10h24 está fora da sequência de coincidências.",
+        "D": "Errada: 9h12 não corresponde a três ciclos completos.",
+        "E": "Errada: 10h58 não respeita o intervalo de 252 minutos."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

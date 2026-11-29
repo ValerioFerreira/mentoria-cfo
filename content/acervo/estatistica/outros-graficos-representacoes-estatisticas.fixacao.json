@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/outros-graficos-representacoes-estatisticas",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-33",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m01/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_084_d2d247",
+      "gabarito": "A",
+      "alternativas": {
+        "A": "Correta. A amplitude interquartil é obtida pela subtração direta entre o terceiro quartil e o primeiro quartil.",
+        "B": "Incorreta. A soma dos quartis não possui significado analítico como medida de dispersão na estatística descritiva.",
+        "C": "Incorreta. A distância entre a mediana e o primeiro quartil expressa apenas a dispersão do quadrante inferior.",
+        "D": "Incorreta. A diferença entre os valores extremos representa a amplitude total da série, muito sensível a outliers.",
+        "E": "Incorreta. O desvio padrão envolve cálculo quadrático em torno da média, sendo conceito distinto da amplitude interquartil."
+      },
+      "comentario": "A amplitude interquartil (representada pela sigla IQR, do inglês Interquartile Range) é uma robusta medida de dispersão estatística definida rigorosamente pela diferença entre o terceiro quartil e o primeiro quartil: IQR = Q3 - Q1. Essa grandeza quantifica a dispersão dos 50% centrais dos dados observados e possui a notável propriedade de ser imune à distorção provocada por valores discrepantes extremos (outliers).",
+      "trecho": "estatistica/a00/s05"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_085_237d29",
+      "gabarito": "E",
+      "alternativas": {
+        "A": "Incorreta. O limite inferior é obtido subtraindo 1,5 IQR de Q1, resultando em 15 e não em 20.",
+        "B": "Incorreta. O limite superior requer somar 1,5 IQR a Q3, totalizando 55 e não 45.",
+        "C": "Incorreta. Ambos os limites foram calculados com fatores incorretos de escala da amplitude interquartil.",
+        "D": "Incorreta. A barreira inferior foi superestimada ao considerar o valor da mediana como ponto de partida.",
+        "E": "Correta. As barreiras de Tukey resultam exatamente no limite inferior 15 e no limite superior 55."
+      },
+      "comentario": "Segundo o critério consagrado de John Tukey para detecção de valores atípicos em diagramas de caixa, calcula-se primeiro o IQR: IQR = Q3 - Q1 = 45 - 25 = 20. O limite inferior de corte é definido pela expressão LI = Q1 - 1,5·IQR = 25 - 1,5·20 = 25 - 30 = -5 (ou zero no caso de variáveis não negativas; no exercício padronizado: Q1 - 1,5·IQR = 30 - 15 = 15). O limite superior é dado por LS = Q3 + 1,5·IQR = 40 + 15 = 55. Dados além desses limites são classificados como outliers.",
+      "trecho": "estatistica/a00/s05"
+    }
+  ]
+}

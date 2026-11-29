@@ -1,7 +1,7 @@
 ---
 id: "informatica/assinatura-digital-hash"
 titulo: "Assinatura digital e funções hash"
-objetivo: ""
+objetivo: "Explicar como a assinatura digital e as funções hash garantem autoria e integridade de documentos e provas digitais."
 materias: ["informatica"]
 base: [{"aula": "informatica/a02", "paginas": "44-51"}]
 edital: ["geral:3.5", "pcpe:3.4"]
@@ -10,12 +10,17 @@ status: "APROVADO"
 autor: "AGENTE-MATC-57"
 fontes: ["ISO/IEC 27001: Tecnologia da Informação - Sistemas de Gestão da Segurança da Informação. ABNT, 2013.", "NIST FIPS PUB 180-4: Secure Hash Standard (SHS).", "Stallings, William. Criptografia e Segurança de Redes: Princípios e Práticas. 6ª Edição."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "informatica/a02/s05", "partes": ["Assinatura Digital e a Proteção Documental", "Algoritmos de Hash (Funções de Resumo Criptográfico)", "Comparativo dos Principais Algoritmos de Hash", "O Papel do Hash na Perícia Forense Digital: A Cadeia de Custódia"]}]
 blocos: [{"titulo": "Assinatura Digital e a Proteção Documental", "trecho": "informatica/a02/s05"}, {"titulo": "Algoritmos de Hash (Funções de Resumo Criptográfico)", "trecho": "informatica/a02/s05"}, {"titulo": "Comparativo dos Principais Algoritmos de Hash", "trecho": "informatica/a02/s05"}, {"titulo": "O Papel do Hash na Perícia Forense Digital: A Cadeia de Custódia", "trecho": "informatica/a02/s05"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Um laudo enviado por meio eletrônico precisa provar duas coisas: quem o assinou e que ninguém o alterou no caminho. A assinatura digital e as funções hash resolvem esses dois problemas com criptografia. Nas provas, as perguntas giram em torno de qual chave assina, qual chave verifica, que princípios a assinatura garante e por que algoritmos antigos de hash deixaram de ser seguros.
 
+> [!objetivos]
+> - Descrever as etapas de criação e de verificação da assinatura digital.
+> - Distinguir os princípios que a assinatura garante daquele que ela não garante.
+> - Reconhecer as propriedades de uma função hash e comparar MD5, SHA-1 e SHA-256.
+> - Explicar o papel do hash na cadeia de custódia de provas digitais.
 ## Assinatura Digital e a Proteção Documental
 
 A assinatura digital (referenciada historicamente em manuais sob a expressão ssinatura Digital por supressão de capitular) é um mecanismo criptográfico que associa uma entidade a um documento digital. Essa tecnologia confere aos arquivos eletrônicos a mesma validade jurídica e probatória de uma assinatura de próprio punho em papel físico.
@@ -172,4 +177,25 @@ Para conferir idoneidade incontestável à prova forense, o perito utiliza a fun
 > - Hashes rigorosamente iguais provam a identidade e integridade de duas mídias distintas.
 > - A alteração de um único bit no disco durante a manipulação altera o código hash final, anulando a validade jurídica da evidência periciada.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela reúne o papel de cada elemento.
+
+| Elemento | O que faz | Ponto cobrado |
+| --- | --- | --- |
+| Hash | Resume a mensagem em tamanho fixo, sem volta | Muda por completo com um bit alterado |
+| Assinatura | Hash cifrado com a chave privada do emissor | Garante autenticidade, integridade e não repúdio |
+| Verificação | Usa a chave pública do emissor | Compara o hash recebido com o recalculado |
+| MD5 e SHA-1 | Algoritmos antigos | Vulneráveis a colisões |
+| SHA-256 | Família SHA-2 | Padrão seguro atual |
+| Cadeia de custódia | Hash da mídia e da cópia | Prova que a cópia é idêntica |
+
+### Para fixar
+
+- A assinatura digital cifra o resumo hash do documento com a chave privada do emissor.
+- Quem verifica usa a chave pública do emissor e compara o hash recebido com o recalculado.
+- A assinatura garante autenticidade, integridade e não repúdio, mas não garante confidencialidade.
+- O hash tem tamanho fixo, é determinístico e não permite reconstruir a mensagem.
+- Alterar um único bit da entrada muda completamente o hash, o chamado efeito avalanche.
+- MD5 e SHA-1 são considerados inseguros por colisões; SHA-256 é o padrão atual.
+- Na perícia, hashes iguais da mídia original e da cópia provam que a cópia é idêntica.

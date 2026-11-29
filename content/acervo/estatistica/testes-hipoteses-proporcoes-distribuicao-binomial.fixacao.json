@@ -1,0 +1,61 @@
+{
+  "secao": "estatistica/testes-hipoteses-proporcoes-distribuicao-binomial",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-59",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m11/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1422020",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "Em amostra de tamanho n = 4 de variável de Bernoulli, rejeita-se H0 se X = 4. O Erro Tipo I alfa é a probabilidade de rejeitar H0 sob p = 1/4: alfa = P(X = 4 | p = 1/4) = (1/4)⁴ = 1/256 = 0,00390625. O Erro Tipo II beta é a probabilidade de não rejeitar H0 sob p = 3/4 (ou seja, X < 4): beta = 1 - P(X = 4 | p = 3/4) = 1 - (3/4)⁴ = 1 - 81/256 = 175/256 = 0,68359375.",
+      "alternativas": {
+        "A": "Incorreta porque inverteu os valores calculados de alfa e beta nas alternativas.",
+        "B": "Incorreta porque supôs erroneamente alfa padrão de 5% em teste com regra discreta fixada.",
+        "C": "Correta porque fornece alfa = 0,0039062 e beta = 0,6835 obtidos pelas probabilidades binomiais exatas.",
+        "D": "Incorreta porque atribui valores empíricos arbitrários sem fundamento no cálculo binomial.",
+        "E": "Incorreta porque errou o cômputo da probabilidade de retenção de H0 sob o parâmetro alternativo."
+      },
+      "trecho": "estatistica/a11/s05"
+    },
+    {
+      "id": "tec_1422118",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "B",
+      "comentario": "Em 180 lançamentos de dados honestos, a probabilidade da soma sete é p0 = 6/36 = 1/6, com esperança de 30 ocorrências e desvio padrão de √(180 × 1/6 × 5/6) = √25 = 5. Ocorreram 42 sucessos, gerando z = (42 - 30) / 5 = 12 / 5 = 2,4. O p-valor bicaudal fornecido é 2 × 0,0082 = 0,0164. Como p = 0,0164 é menor que 0,05, rejeita-se H0, concluindo-se que a hipótese de dados honestos é falsa.",
+      "alternativas": {
+        "A": "Incorreta porque p-valor de 0,0164 é inferior a 5%, determinando a rejeição categórica de H0.",
+        "B": "Correta porque conclui que H0 é falsa em razão do p-valor bicaudal reduzido de 0,0164.",
+        "C": "Incorreta porque o teste bilateral exige duplicar a cauda unilateral, resultando em 0,0164.",
+        "D": "Incorreta porque 1/6 representa a probabilidade teórica pontual e não o p-valor do teste.",
+        "E": "Incorreta porque utilizou o p-valor unilateral em um teste de conformidade que é bilateral."
+      },
+      "trecho": "estatistica/a11/s05"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_3104088",
+      "motivo": "Descarte por formatação atípica com apenas 4 alternativas (A a D) em certame com padrão de 5 alternativas.",
+      "trecho": "estatistica/a11/s05"
+    },
+    {
+      "id": "tec_1427346",
+      "motivo": "Descarte didático por repetição de cálculo exato de distribuição binomial com parâmetros idênticos.",
+      "trecho": "estatistica/a11/s05"
+    },
+    {
+      "id": "tec_2052596",
+      "motivo": "Descarte técnico por sobreposição com a questão tec_1422020 sobre erros em ensaios de Bernoulli.",
+      "trecho": "estatistica/a11/s05"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_310_0475a3",
+      "motivo": "Descarte pedagógico: priorizou-se a questão oficial da banca AOCP tec_1422118 para o teste de proporção Z.",
+      "trecho": "estatistica/a11/s05"
+    }
+  ]
+}

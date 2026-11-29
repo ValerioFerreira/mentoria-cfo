@@ -1,0 +1,62 @@
+{
+  "secao": "estatistica/distribuicao-bernoulli-introducao-distribuicao-binomial",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-49",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m08/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_624621",
+      "banca": "AOCP",
+      "ano": 2018,
+      "cargo": "TAF (SEAP PA)",
+      "enunciado": "Suponha que a probabilidade de um assalto com vítima seja p=0,4. Sendo X o número de assaltos com vítima em um total de 7 assaltos. Considerando as informações apresentadas, qual é a probabilidade de que não haja vítima nesses 7 assaltos e qual é a média e a variância da variável aleatória X?",
+      "alternativas": {
+        "A": "Incorreta. 0,028 e 2,8 estão certos, mas a variância é n · p · q = 7 · 0,4 · 0,6 = 1,68, e não 0,0343.",
+        "B": "Incorreta. 0,24 = 0,4 · 0,6 é a variância de um único assalto, e não a média de X, que é 7 · 0,4 = 2,8; a variância é 1,68.",
+        "C": "Incorreta. 0,0016 ≈ 0,4⁷ é a chance de haver vítima nos 7 assaltos, o oposto do pedido; a média é 2,8 e a variância, 1,68.",
+        "D": "Incorreta. média 2,8 e variância 1,68 estão certas, mas 0,0016 ≈ 0,4⁷ é a chance de todos terem vítima; nenhuma vítima é 0,6⁷ ≈ 0,028.",
+        "E": "Correta. P(X = 0) = 0,6⁷ ≈ 0,028, média 7 · 0,4 = 2,8 e variância 7 · 0,4 · 0,6 = 1,68."
+      },
+      "gabarito": "E",
+      "comentario": "X conta os assaltos com vítima em 7 assaltos independentes, cada um com probabilidade p = 0,4 de ter vítima: X segue a binomial com n = 7 e p = 0,4, e q = 1 − p = 0,6. Não haver vítima é X = 0: P(X = 0) = C(7, 0) · 0,4⁰ · 0,6⁷ = 0,6⁷ ≈ 0,028. Na binomial, a média é E(X) = n · p = 7 · 0,4 = 2,8 e a variância é Var(X) = n · p · q = 7 · 0,4 · 0,6 = 1,68. A única alternativa com 0,028; 2,8 e 1,68 é a E.",
+      "trecho": "estatistica/a08/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_224_a752e3",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável de Bernoulli X assume o valor 1 (sucesso) com probabilidade p = 0,3 e o valor 0 (fracasso) com probabilidade 0,7. Assinale a opção que indica a esperança e a variância de X, nessa ordem.",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,70 corresponde à probabilidade de fracasso q, e não à variância da variável.",
+        "B": "Incorreta. Inverte os conceitos, atribuindo a probabilidade de fracasso à média.",
+        "C": "Incorreta. O valor 0,09 representaria p², e não a variância correta p · (1 − p).",
+        "D": "Incorreta. Inverte a ordem dos parâmetros solicitados no enunciado.",
+        "E": "Correta. A média de uma variável de Bernoulli é E(X) = p = 0,30 e a variância é Var(X) = p · (1 − p) = 0,30 · 0,70 = 0,21."
+      },
+      "gabarito": "E",
+      "comentario": "O ensaio de Bernoulli é a distribuição mais elementar da probabilidade discreta, na qual a variável assume valor 1 no sucesso com probabilidade p e valor 0 no fracasso com probabilidade q = 1 − p. A esperança matemática coincide com a própria probabilidade de sucesso: E(X) = p = 0,30. A variância é dada pelo produto direto entre a probabilidade de sucesso e de fracasso: Var(X) = p · q = 0,30 · 0,70 = 0,21. Portanto, média e variância são 0,30 e 0,21.",
+      "trecho": "estatistica/a08/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_226_27d9d1",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Assinale a opção que apresenta uma situação adequadamente modelada por uma distribuição binomial.",
+      "alternativas": {
+        "A": "Incorreta. Contagem de ocorrências por unidade de tempo sem limite superior segue a distribuição de Poisson.",
+        "B": "Incorreta. Ensaios independentes até o primeiro defeito (primeiro sucesso) seguem a distribuição Geométrica.",
+        "C": "Incorreta. A altura é uma variável contínua medida em escala real, modelada tipicamente pela distribuição Normal.",
+        "D": "Correta. A amostragem com reposição em n = 20 ensaios garante independência e probabilidade constante, caracterizando a Binomial.",
+        "E": "Incorreta. Amostragem sem reposição em lote pequeno de população finita caracteriza a distribuição Hipergeométrica."
+      },
+      "gabarito": "D",
+      "comentario": "A distribuição Binomial requer quatro pressupostos simultâneos: número fixo de ensaios n, apenas dois resultados possíveis por ensaio (sucesso e fracasso), probabilidade de sucesso constante em todas as provas e independência mútua entre os ensaios. A seleção de uma amostra de 20 peças com reposição atende com perfeição a essas premissas, pois a reposição garante que a probabilidade de defeito permaneça invariável e as extrações sejam independentes.",
+      "trecho": "estatistica/a08/s01"
+    }
+  ]
+}

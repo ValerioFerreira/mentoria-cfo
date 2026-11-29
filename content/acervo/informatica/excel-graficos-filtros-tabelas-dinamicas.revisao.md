@@ -25,3 +25,18 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Abertura e objetivo reescritos. Incluídos gráficos de ações, superfície, funil, mapa e combinação, atalhos Alt+F1 e F11, opções de classificação, segmentação de dados e linha do tempo. Corrigidos: gráfico dinâmico não se expande sozinho; dispersão pode ter linhas (frase retirada); bolha representa o valor pelo tamanho. Retiradas menções à banca. Fixação: de 3 para 6.
+
+Para o revisor: O atalho de criar Tabela (Ctrl+T ou Ctrl+Alt+T conforme o idioma) foi retirado por não ter sido confirmado.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Conferidos: tipos de gráfico (pizza com uma série, rosca com várias), Alt + F1/F11, formatação condicional e fórmula com $, prioridade das regras, Autofiltro (Ctrl + Shift + L) oculta e não exclui, áreas e padrão SOMA/CONTAGEM da tabela dinâmica, Alt + F5. Revisor corrigiu o nome do gráfico para Caixa e Caixa Estreita.

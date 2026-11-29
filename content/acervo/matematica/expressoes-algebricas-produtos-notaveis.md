@@ -1,31 +1,42 @@
 ---
 id: "matematica/expressoes-algebricas-produtos-notaveis"
 titulo: "Expressões algébricas, produtos notáveis e fatoração"
-objetivo: ""
+objetivo: "Operar expressões algébricas, usar produtos notáveis e fatorar para simplificar frações."
 materias: ["matematica"]
 base: [{"aula": "matematica/a01", "paginas": "40-50"}]
 edital: ["geral:1.4", "geral:4.4"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-76"
-fontes: ["Apostila teórica Aula 01 — MentorIA — consultado em 2026-11-01"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-11"
+fontes: ["OpenStax, College Algebra 2e, 1.5 Factoring Polynomials — https://openstax.org/books/college-algebra-2e/pages/1-5-factoring-polynomials — consultado em 2026-11-25"]
+notas: "O item geral:4.4 (funções polinomiais de grau 3 ou mais) é coberto pela seção própria de funções polinomiais; aqui entram só grau, polinômio e fatoração. A fatoração em primos e MDC/MMC estão na seção de divisibilidade (que também tem a tabela de casos de fatoração no complemento autoral)."
+costura: "feita"
 origem: [{"trecho": "matematica/a01/s04", "partes": ["Expressões Algébricas e Redução de Termos Semelhantes", "Produtos Notáveis Fundamentais e Identidades Algébricas", "Técnicas Fundamentais de Fatoração Algébrica", "Exercício Resolvido Integrado"]}]
 blocos: [{"titulo": "Expressões Algébricas e Redução de Termos Semelhantes", "trecho": "matematica/a01/s04"}, {"titulo": "Produtos Notáveis Fundamentais e Identidades Algébricas", "trecho": "matematica/a01/s04"}, {"titulo": "Técnicas Fundamentais de Fatoração Algébrica", "trecho": "matematica/a01/s04"}, {"titulo": "Exercício Resolvido Integrado", "trecho": "matematica/a01/s04"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+As expressões algébricas usam letras no lugar de números desconhecidos ou variáveis. Com elas escrevemos fórmulas, montamos equações e simplificamos contas longas. Duas ferramentas aceleram o trabalho: os produtos notáveis, que são multiplicações com resultado conhecido, e a fatoração, que faz o caminho inverso.
+
+Nesta seção você aprende a reduzir termos semelhantes, calcular o valor numérico, usar os produtos notáveis, fatorar e simplificar frações algébricas.
+
+> [!objetivos]
+> - Classificar expressões e reduzir termos semelhantes.
+> - Calcular o valor numérico de uma expressão.
+> - Desenvolver e reconhecer os principais produtos notáveis.
+> - Fatorar por evidência, agrupamento, quadrados, cubos e trinômios.
+> - Simplificar frações algébricas registrando as restrições.
 
 ## Expressões Algébricas e Redução de Termos Semelhantes
 
 Uma expressão algébrica combina números (coeficientes), letras (partes literais que representam variáveis) e símbolos operatórios:
 
 ### Classificação Estrutural dos Termos
-De acordo com a quantidade de parcelas aditivas, a expressão classifica-se em:
+Pela quantidade de termos, a expressão recebe um nome. Todas as formas abaixo são **polinômios**, desde que os expoentes das variáveis sejam naturais.
 - **Monômio**: expressão formada por um único termo algébrico (produto de coeficiente e parte literal). Exemplo: `5x²y`.
 - **Binômio**: soma ou diferença de dois monômios não semelhantes. Exemplo: `3x + 2y`.
 - **Trinômio**: expressão contendo três termos não semelhantes. Exemplo: `x² + 5x + 6`.
-- **Polinômio**: expressão geral contendo quatro ou mais termos algébricos. Exemplo: `2x³ - 4x² + 3x - 7`.
+- **Polinômio com mais termos**: a partir de quatro termos usa-se apenas o nome geral. Exemplo: `2x³ − 4x² + 3x − 7`.
+
+O **grau** de um monômio é a soma dos expoentes das letras: `5x²y` tem grau 3. O grau de um polinômio é o maior grau entre seus termos. Assim, `2x³ − 4x² + 3x − 7` tem grau 3. A expressão `1/x` não é polinômio, porque o expoente de x é negativo.
 
 ### Redução e Soma de Termos Semelhantes
 Dois ou mais termos são denominados **semelhantes** se, e somente se, possuírem partes literais rigorosamente idênticas (mesmas variáveis elevadas aos mesmos expoentes):
@@ -35,16 +46,14 @@ Dois ou mais termos são denominados **semelhantes** se, e somente se, possuíre
 
 ### Valor Numérico de uma Expressão Algébrica
 O valor numérico corresponde ao resultado aritmético obtido quando substituímos cada letra por um número real específico:
-- Exemplo do ponto de atenção da página 40 da fonte: determine o valor numérico da expressão `E = 2a²b - 3ab² + 4` para `a = -1` e `b = 2`.
-  1. Substituição ordenada respeitando parênteses:
-     `E = 2 · (-1)² · (2) - 3 · (-1) · (2)² + 4`.
-  2. Resolução das potências prioritárias:
-     `(-1)² = 1` e `(2)² = 4`.
-  3. Resolução dos produtos:
-     `2 · 1 · 2 = 4`;
-     `-3 · (-1) · 4 = +12`.
-  4. Soma dos resultados parciais:
-     `E = 4 + 12 + 4 = 20`.
+Exemplo: calcule `E = 3m²n − 4mn² + 5` para `m = −2` e `n = 3`.
+
+1. Substitua com parênteses: `E = 3·(−2)²·3 − 4·(−2)·3² + 5`.
+2. Potências: `(−2)² = 4` e `3² = 9`.
+3. Produtos: `3·4·3 = 36` e `−4·(−2)·9 = +72`.
+4. Soma: `E = 36 + 72 + 5 = 113`.
+
+Os parênteses são essenciais com valores negativos, pois sem eles o sinal escapa da potência.
 
 ```mermaid Estrutura do Monomio Algebrico
 flowchart LR
@@ -57,7 +66,7 @@ flowchart LR
 
 ## Produtos Notáveis Fundamentais e Identidades Algébricas
 
-Os produtos notáveis são multiplicações padronizadas entre polinômios cujos desenvolvimentos finais seguem fórmulas fixas. Dominar essas identidades economiza tempo precioso ao evitar multiplicações distributivas termo a termo:
+Produtos notáveis são multiplicações de polinômios cujo resultado segue uma fórmula fixa. Reconhecê-las poupa a distributiva termo a termo.
 
 ### Quadrados Notáveis
 1. **Quadrado da Soma de Dois Termos**:
@@ -83,18 +92,17 @@ Os produtos notáveis são multiplicações padronizadas entre polinômios cujos
    Os sinais alternam-se rigorosamente: positivo no primeiro termo, negativo no segundo, positivo no terceiro e negativo no quarto.
    - Exemplo com número e incógnita: `(2x - 1)³ = (2x)³ - 3 · (2x)² · 1 + 3 · (2x) · 1² - 1³ = 8x³ - 12x² + 6x - 1`.
 
-### Quadrado da Soma de Três Termos (Ponto de Atenção da Página 49)
-O lembrete da página 49 da fonte destaca o produto notável trinominal:
+### Quadrado da Soma de Três Termos
+Quando há três parcelas, aparecem os três quadrados e os três produtos dois a dois.
 - **Fórmula Formal**: `(x + y + z)² = x² + y² + z² + 2(xy + xz + yz)`.
 - O desenvolvimento equivale à soma dos quadrados de cada termo isolado adicionada ao dobro de todos os produtos combinados dois a dois.
-- Exemplo de aplicação: se `x + y + z = 10` e `x² + y² + z² = 38`, calcule o valor da soma dos produtos dois a dois `xy + xz + yz`.
-  - Aplicando a fórmula: `10² = 38 + 2(xy + xz + yz)`.
-  - `100 = 38 + 2(xy + xz + yz)`.
-  - `2(xy + xz + yz) = 100 - 38 = 62`.
-  - `xy + xz + yz = 62 / 2 = 31`.
+- Exemplo de aplicação: se `x + y + z = 12` e `x² + y² + z² = 56`, calcule `xy + xz + yz`.
+  - Pela fórmula: `12² = 56 + 2(xy + xz + yz)`.
+  - `144 − 56 = 88`, logo `xy + xz + yz = 44`.
+- Com sinais negativos, a mesma fórmula vale, desde que cada termo leve o seu sinal: `(x − y + z)² = x² + y² + z² − 2xy + 2xz − 2yz`.
 
 ### Produtos e Identidades de Warring
-As identidades de Warring relacionam a soma e a diferença de cubos com produtos binomiais e trinomiais:
+As identidades de Warring ligam a soma e a diferença de cubos a produtos de um binômio por um trinômio. Servem para multiplicar e, lidas ao contrário, para fatorar.
 - **Produto de Warring I (Soma de Cubos)**:
   `(x + y)(x² - xy + y²) = x³ + y³`.
 - **Produto de Warring II (Diferença de Cubos)**:
@@ -111,13 +119,13 @@ flowchart TD
 ```
 
 > [!bizu]
-> **Reconhecimento Inverso e Frações Algébricas**: em questões de prova, as identidades de Warring surgem em frações. Ao deparar-se com `(x³ - y³) / (x - y)`, fatore o numerador por Warring II. Temos `(x - y)(x² + xy + y²) / (x - y) = x² + xy + y²`, para todo `x ≠ y`. Esse cancelamento simplifica a fração em um trinômio elementar.
+> Em frações, as identidades de Warring permitem cancelar. Em `(x³ − 27)/(x − 3)`, o numerador é `(x − 3)(x² + 3x + 9)`. A fração vale `x² + 3x + 9`, para `x ≠ 3`.
 
 ---
 
 ## Técnicas Fundamentais de Fatoração Algébrica
 
-Fatorar uma expressão algébrica consiste em transformá-la em um produto de fatores irredutíveis:
+Fatorar é escrever uma expressão como produto de fatores. É o inverso de desenvolver um produto. O roteiro começa sempre pelo fator comum.
 
 ### Fator Comum em Evidência
 Aplica-se quando todas as parcelas compartilham um fator numérico ou literal comum. Coloca-se esse fator à frente dos parênteses:
@@ -139,6 +147,23 @@ flowchart LR
     FAT --> NOTAV["Produtos Notaveis: Trinomio Quadrado Perfeito e Diferenca de Quadrados"]
 ```
 
+### Trinômio quadrado perfeito e diferença de quadrados
+
+Um trinômio é **quadrado perfeito** quando dois termos são quadrados e o terceiro é o dobro do produto das raízes. Em `9x² − 30x + 25`, as raízes são `3x` e `5`, e `2·3x·5 = 30x`. Logo, `9x² − 30x + 25 = (3x − 5)²`.
+
+Para a diferença de quadrados, extraia as raízes: `16a² − 49 = (4a + 7)(4a − 7)`. A **soma** de quadrados, como `x² + 4`, não se fatora nos reais.
+
+### Trinômio do segundo grau
+
+Em `x² + Sx + P`, procure dois números com soma S e produto P. Para `x² − 2x − 24`, os números são −6 e 4, pois somam −2 e multiplicam −24: o resultado é `(x − 6)(x + 4)`. Quando o coeficiente de x² não é 1, use as raízes r e s: `ax² + bx + c = a(x − r)(x − s)`.
+
+### Fatoração completa
+
+Continue fatorando enquanto houver fator redutível. Em `2x³ − 18x`, retire `2x` e depois aplique a diferença de quadrados: `2x(x² − 9) = 2x(x + 3)(x − 3)`.
+
+> [!pegadinha]
+> Ao simplificar fração algébrica, cancelam-se **fatores**, nunca parcelas. Em `(x² − 4)/(x − 2)`, o resultado é `x + 2`, com `x ≠ 2`. Cortar o x² com o x seria erro. Registre a restrição, porque a fração original não existe para `x = 2`.
+
 > [!atencao]
 > **Termo Central no Quadrado do Binômio**: não cometa o erro clássico de escrever `(x + y)² = x² + y²`. Essa omissão do termo do meio (`2xy`) anula a questão. Faça a conferência numérica com valores simples: para `x = 3` e `y = 2`, temos `(3 + 2)² = 5² = 25`. Por outro lado, `3² + 2² = 9 + 4 = 13`. A diferença de 12 unidades comprova a obrigatoriedade do dobro do produto (`2 · 3 · 2 = 12`).
 
@@ -147,27 +172,53 @@ flowchart LR
 ## Exercício Resolvido Integrado
 
 > [!resolvido]
-> **Exercício Resolvido: Fatoração e Simplificação Algébrica Passo a Passo**:
-> Simplifique a expressão fracionária `R = (a³ - b³) / (a² - b²) · (a + b) / (a² + ab + b²)`, com `a ≠ b` e `a ≠ -b`.
-> 
-> **Resolução passo a passo:**
-> 1. Fatoração do numerador da primeira fração:
->    Aplicamos a identidade de Warring II:
->    `a³ - b³ = (a - b)(a² + ab + b²)`.
-> 2. Fatoração do denominador da primeira fração:
->    Aplicamos a diferença de quadrados:
->    `a² - b² = (a - b)(a + b)`.
-> 3. Substituição na expressão original:
->    `R = [ (a - b)(a² + ab + b²) / ((a - b)(a + b)) ] · [ (a + b) / (a² + ab + b²) ]`.
-> 4. Simplificação por cancelamento de fatores comuns:
->    - Cancelamos o binômio `(a - b)` na primeira fração.
->    - A primeira fração torna-se `(a² + ab + b²) / (a + b)`.
->    - Multiplicamos pela segunda fração e cancelamos `(a + b)` e `(a² + ab + b²)`.
-> 5. Resultado final:
->    Após o cancelamento de todos os fatores comuns não nulos, resta o elemento neutro:
->    `R = 1`.
-> O valor final simplificado é **1**.
+> **Enunciado**: simplifique `R = (x² − 25)/(x² + 10x + 25) · (x + 5)/(x − 5)`, com `x ≠ 5` e `x ≠ −5`.
+>
+> 1. Numerador: `x² − 25 = (x − 5)(x + 5)`.
+> 2. Denominador: `x² + 10x + 25 = (x + 5)²`.
+> 3. A primeira fração vira `(x − 5)/(x + 5)`.
+> 4. Multiplicando por `(x + 5)/(x − 5)`, todos os fatores se cancelam.
+>
+> **Resposta**: `R = 1`.
+
+> [!resolvido]
+> **Enunciado**: calcule `517² − 483²` sem multiplicar números grandes.
+>
+> 1. Diferença de quadrados: `(517 + 483)(517 − 483)`.
+> 2. `1.000 · 34 = 34.000`.
+>
+> **Resposta**: 34.000.
+
+> [!resolvido]
+> **Enunciado**: sabendo que `x + y = 9` e `xy = 14`, calcule `x² + y²`.
+>
+> 1. `(x + y)² = x² + 2xy + y²`.
+> 2. `81 = x² + y² + 28`.
+> 3. `x² + y² = 53`.
+>
+> **Resposta**: 53. Confira com `x = 7` e `y = 2`: `49 + 4 = 53`.
 
 ---
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+A tabela reúne as identidades e a pista para reconhecê-las.
+
+| Identidade | Forma | Pista |
+| --- | --- | --- |
+| Quadrado da soma ou diferença | (a ± b)² = a² ± 2ab + b² | três termos, dois quadrados |
+| Diferença de quadrados | a² − b² = (a + b)(a − b) | dois quadrados e sinal menos |
+| Cubo da soma ou diferença | (a ± b)³ = a³ ± 3a²b + 3ab² ± b³ | quatro termos |
+| Soma ou diferença de cubos | a³ ± b³ = (a ± b)(a² ∓ ab + b²) | dois cubos |
+| Trinômio soma e produto | x² + Sx + P = (x + r)(x + s) | r + s = S e rs = P |
+
+### Para fixar
+
+- Somam-se apenas termos semelhantes, com a mesma parte literal.
+- O grau do polinômio é o maior grau entre seus termos.
+- O quadrado da soma tem o termo do meio 2ab: (a + b)² não é a² + b².
+- A diferença de quadrados é o produto da soma pela diferença.
+- A soma de quadrados não se fatora nos reais.
+- Na fatoração, comece pelo fator comum e continue até não haver fator redutível.
+- Em fração algébrica, cancele fatores e anote as restrições do denominador.
+

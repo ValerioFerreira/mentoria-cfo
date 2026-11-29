@@ -1,0 +1,66 @@
+{
+  "secao": "estatistica/comparacao-medias-teste-t-amostras-pareadas",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-59",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m11/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2920146",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "A",
+      "comentario": "A questão aborda a avaliação de eficiência de duas equipes independentes do Corpo de Bombeiros. Para comparar as médias de duas populações normais com variâncias desconhecidas e supostas homogêneas, calcula-se a variância combinada sp² ponderando os graus de liberdade de cada grupo. A estatística t resultante obedece rigorosamente à distribuição t de Student com n₁ + n₂ - 2 graus de liberdade.",
+      "alternativas": {
+        "A": "Correta porque estrutura a comparação independente com variância combinada e gl = n₁ + n₂ - 2.",
+        "B": "Incorreta porque aplica graus de liberdade errôneos para o delineamento de duas amostras.",
+        "C": "Incorreta porque confunde a variância agrupada com a simples soma aritmética dos desvios padrão.",
+        "D": "Incorreta porque trata grupos distintos e independentes como se fossem dados pareados.",
+        "E": "Incorreta porque conclui de modo incompatível com a estatística do teste calculada."
+      },
+      "trecho": "estatistica/a11/s04"
+    },
+    {
+      "id": "tec_1421140",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "O teste t de Student para dois grupos independentes possui duas formulações consagradas na doutrina. A versão clássica assume homocedasticidade (variâncias populacionais iguais) e utiliza a variância agrupada com gl = n₁ + n₂ - 2. A versão de Aspin-Welch não requer variâncias iguais e ajusta os graus de liberdade pela equação de Satterthwaite, admitindo variâncias heterogêneas.",
+      "alternativas": {
+        "A": "Incorreta porque afirma falsamente que a versão de Welch exige tamanhos amostrais rigorosamente iguais.",
+        "B": "Incorreta porque a versão clássica pressupõe igualdade de variâncias e não heterocedasticidade.",
+        "C": "Correta porque sintetiza as hipóteses de homocedasticidade da versão clássica e flexibilidade de Welch.",
+        "D": "Incorreta porque os graus de liberdade da versão de Welch são ajustados e raramente inteiros puros.",
+        "E": "Incorreta porque confunde a comparação de médias com testes não paramétricos de postos."
+      },
+      "trecho": "estatistica/a11/s04"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_624635",
+      "motivo": "Descarte didático: formulação excessivamente teórica sobre variância combinada sem dados numéricos.",
+      "trecho": "estatistica/a11/s04"
+    },
+    {
+      "id": "tec_1421139",
+      "motivo": "Descarte por redundância: repete a descrição das versões clássica e Welch do teste t já abordada na questão 1421140.",
+      "trecho": "estatistica/a11/s04"
+    },
+    {
+      "id": "tec_2775211",
+      "motivo": "Descarte por foco exclusivo em pressupostos teóricos já consolidados nas questões selecionadas do capítulo.",
+      "trecho": "estatistica/a11/s04"
+    },
+    {
+      "id": "tec_3037379",
+      "motivo": "Descarte técnico por semelhança temática de comparação de duas médias populacionais normais.",
+      "trecho": "estatistica/a11/s04"
+    },
+    {
+      "id": "tec_2027919",
+      "motivo": "Descarte pedagógico: questão repete a estrutura de comparação independente de custos departamentais.",
+      "trecho": "estatistica/a11/s04"
+    }
+  ]
+}

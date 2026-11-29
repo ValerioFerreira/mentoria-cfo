@@ -1,0 +1,79 @@
+{
+  "secao": "estatistica/esperanca-matematica-variancia-covariancia-correlacao",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-52",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m09/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_261_01855d",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem densidade f(x) = 2x para 0 ≤ x ≤ 1, e f(x) = 0 fora desse intervalo. Assinale a opção que indica a esperança de X.",
+      "alternativas": {
+        "A": "Incorreta. O valor 1/3 corresponderia a erro na integração ou a cálculo de integral de x² sem multiplicar por dois.",
+        "B": "Incorreta. O resultado 3/4 seria a média para uma densidade cúbica 3x² e não para a distribuição linear 2x.",
+        "C": "Correta. A integral de 2x² de 0 a 1 resulta na primitiva 2x³/3, que avaliada nos limites fornece exatamente 2/3.",
+        "D": "Incorreta. O valor 1 representa o extremo superior do suporte e não o centro de gravidade ponderado pela densidade.",
+        "E": "Incorreta. O valor 1/2 seria a média se a distribuição fosse uniforme constante, o que não ocorre na densidade linear."
+      },
+      "gabarito": "C",
+      "comentario": "A esperança matemática E(X) de uma variável contínua é obtida integrando o produto x · f(x) em todo o suporte. Para f(x) = 2x no intervalo [0, 1]: E(X) = ∫ x · (2x) dx de 0 até 1 = ∫ (2x²) dx de 0 até 1. A primitiva é P(x) = 2x³ / 3. Avaliando nos limites de integração: E(X) = P(1) − P(0) = 2(1)³ / 3 − 0 = 2/3. Portanto, a média da distribuição é igual a 2/3 (aproximadamente 0,6667). A alternativa C é a correta.",
+      "trecho": "estatistica/a09/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_263_02d36b",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem densidade f(x) = 3x² para 0 ≤ x ≤ 1, e f(x) = 0 fora desse intervalo. Assinale a opção que indica a esperança de X.",
+      "alternativas": {
+        "A": "Correta. A integral de 3x³ de 0 a 1 resulta na primitiva 3x⁴/4, fornecendo com exatidão o valor de 3/4.",
+        "B": "Incorreta. O valor 1/2 é o ponto médio do intervalo, mas a distribuição não é simétrica, apresentando assimetria negativa.",
+        "C": "Incorreta. O valor 3/5 representa o segundo momento ordinário E(X²) e não a esperança matemática de primeira ordem.",
+        "D": "Incorreta. O resultado 3/2 é superior a 1 e ultrapassa o próprio suporte máximo da variável aleatória contínua.",
+        "E": "Incorreta. O valor 1/3 decorre de erro na integração dividindo o coeficiente pelo expoente inadequado."
+      },
+      "gabarito": "A",
+      "comentario": "Para a função densidade f(x) = 3x² no intervalo [0, 1], calculamos o valor esperado E(X): E(X) = ∫ x · (3x²) dx de 0 a 1 = ∫ (3x³) dx de 0 até 1. A primitiva da função é P(x) = 3x⁴ / 4. Avaliando nos limites de integração: E(X) = P(1) − P(0) = 3(1)⁴ / 4 − 0 = 3/4 = 0,75. A densidade cresce quadraticamente com x, deslocando a média para perto do limite superior 1. A alternativa A expressa o resultado exato.",
+      "trecho": "estatistica/a09/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_264_95502c",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória X tem esperança 10 e variância 4. Define-se Y = -3X + 1. Assinale a opção que indica a esperança e a variância de Y, nessa ordem.",
+      "alternativas": {
+        "A": "Incorreta. O valor −30 na esperança esquece de somar a constante +1 decorrente da transformação linear efetuada.",
+        "B": "Incorreta. A variância não pode ser negativa; o multiplicador negativo (−3) ao quadrado torna-se estritamente positivo (+9).",
+        "C": "Incorreta. O valor 31 comete engano no sinal algébrico da multiplicação por −3 no cálculo da média.",
+        "D": "Incorreta. O valor 12 na variância multiplica por 3 sem elevar o coeficiente da transformação ao quadrado.",
+        "E": "Correta. A média calculada vale −29 e a variância vale 36, confirmando perfeitamente as propriedades teóricas."
+      },
+      "gabarito": "E",
+      "comentario": "Dada a transformação linear Y = −3X + 1 com E(X) = 10 e Var(X) = 4, aplicamos as propriedades operatórias fundamentais: 1. Para a esperança matemática: E(Y) = E(−3X + 1) = −3 · E(X) + 1 = −3 · 10 + 1 = −30 + 1 = −29. 2. Para a variância: Var(Y) = Var(−3X + 1) = (−3)² · Var(X) = 9 · 4 = 36. Lembre-se de que a constante somada (+1) não afeta a dispersão e o multiplicador sai elevado ao quadrado. Portanto, E(Y) = −29 e Var(Y) = 36. Gabarito: E.",
+      "trecho": "estatistica/a09/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_265_bf4ef5",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Duas variáveis aleatórias X e Y têm covariância -3, Var(X) = 4 e Var(Y) = 9. Assinale a opção que indica o coeficiente de correlação entre X e Y.",
+      "alternativas": {
+        "A": "Incorreta. O coeficiente de correlação preserva o sinal negativo da covariância, sendo incorreto o valor positivo +0,5.",
+        "B": "Correta. A covariância de −3 dividida pelo produto dos desvios padrão (2 · 3 = 6) resulta exatamente em −0,5.",
+        "C": "Incorreta. O valor −0,25 surge ao cometer engano multiplicando desvio padrão por variância no denominador.",
+        "D": "Incorreta. O resultado −0,75 divide a covariância apenas por uma das variâncias sem aplicar a fórmula correta de Pearson.",
+        "E": "Incorreta. O valor −0,083 divide a covariância pelo produto das variâncias (4 · 9 = 36) em vez dos desvios padrão."
+      },
+      "gabarito": "B",
+      "comentario": "O coeficiente de correlação linear de Pearson entre duas variáveis X e Y é dado por: ρ(X, Y) = Cov(X, Y) / (σX · σY). Foram dados Cov(X, Y) = −3, Var(X) = 4 e Var(Y) = 9. Os desvios padrão são as raízes positivas das variâncias: σX = √4 = 2 e σY = √9 = 3. O produto dos desvios padrão vale σX · σY = 2 · 3 = 6. Substituindo na expressão: ρ(X, Y) = −3 / 6 = −0,5. A alternativa B é a correta.",
+      "trecho": "estatistica/a09/s03"
+    }
+  ]
+}

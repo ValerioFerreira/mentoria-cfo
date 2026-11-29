@@ -1,7 +1,7 @@
 {
   "secao": "informatica/calc-interface-menus",
-  "status": "DEVOLVIDO",
-  "autor": "",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-04",
   "notas": "",
   "origemFixacao": [
     "content/material/informatica/m07/fixacao.json"
@@ -12,11 +12,11 @@
       "gabarito": "B",
       "comentario": "No LibreOffice Calc, o atalho Ctrl + M executa o comando Limpar formatação direta (menu Formatar). Formatação direta é tudo o que o usuário aplicou à mão nas células selecionadas, como negrito, cor, borda ou formato de número, por cima do estilo de célula. Ao pressionar Ctrl + M, essas alterações são removidas e as células voltam a exibir só o que o estilo define; os dados, textos e fórmulas continuam lá. Como o usuário da questão selecionou todas as células antes, a planilha inteira volta à formatação padrão. O mesmo atalho tem papel equivalente no Writer, onde limpa a formatação direta do texto selecionado.",
       "alternativas": {
-        "A": "Incorreta. imprimir é Ctrl + P, atalho comum a quase todos os programas.",
-        "B": "Correta. Ctrl + M limpa a formatação direta das células selecionadas, mantendo o conteúdo e o estilo de célula.",
-        "C": "Incorreta. o Autofiltro fica no menu Dados e tem o atalho Ctrl + Shift + L, não Ctrl + M.",
-        "D": "Incorreta. a caixa de diálogo de hiperlink é aberta com Ctrl + K.",
-        "E": "Incorreta. caracteres especiais são inseridos pelo menu Inserir > Caractere especial; Ctrl + M não tem essa função."
+        "A": "Errada: imprimir é Ctrl + P, atalho comum a quase todos os programas.",
+        "B": "Correta: Ctrl + M limpa a formatação direta das células selecionadas, mantendo o conteúdo e o estilo de célula.",
+        "C": "Errada: o Autofiltro é ligado pelo menu Dados e não corresponde a Ctrl+M.",
+        "D": "Errada: a caixa de diálogo de hiperlink é aberta com Ctrl + K.",
+        "E": "Errada: caracteres especiais são inseridos pelo menu Inserir > Caractere especial; Ctrl + M não tem essa função."
       },
       "trecho": "informatica/a07/s01"
     },
@@ -25,26 +25,59 @@
       "gabarito": "C",
       "comentario": "A questão pede o menu que NÃO existe na barra de menus do LibreOffice Calc 7.0. Essa barra traz, da esquerda para a direita: Arquivo, Editar, Exibir, Inserir, Formatar, Estilos, Planilha, Dados, Ferramentas, Janela e Ajuda. Formulários não é um menu do Calc. Os controles de formulário (botões, caixas de seleção, listas) existem, mas ficam em Exibir > Barras de ferramentas > Controles de formulário. No Writer, há o menu Formulário, no singular, o que costuma confundir. Uma dica para lembrar: o Calc tem os menus próprios Planilha e Dados, que não aparecem no Writer, e o Writer tem Tabela, que não aparece no Calc.",
       "alternativas": {
-        "A": "Incorreta. Dados é menu do Calc, com classificação, filtros, tabela dinâmica e validação.",
-        "B": "Incorreta. Planilha é menu do Calc, com inserir, excluir, renomear e mover planilhas, além de linhas e colunas.",
-        "C": "Correta. Formulários não é menu do Calc; os controles de formulário ficam numa barra de ferramentas.",
-        "D": "Incorreta. Exibir é menu do Calc, com zoom, barras de ferramentas, cabeçalhos e congelamento de linhas e colunas.",
-        "E": "Incorreta. Editar é menu do Calc, com desfazer, copiar, colar, localizar e substituir."
+        "A": "Errada: dados é menu do Calc, com classificação, filtros, tabela dinâmica e validação.",
+        "B": "Errada: planilha é menu do Calc, com inserir, excluir, renomear e mover planilhas, além de linhas e colunas.",
+        "C": "Correta: formulários não é menu do Calc; os controles de formulário ficam numa barra de ferramentas.",
+        "D": "Errada: exibir é menu do Calc, com zoom, barras de ferramentas, cabeçalhos e congelamento de linhas e colunas.",
+        "E": "Errada: editar é menu do Calc, com desfazer, copiar, colar, localizar e substituir."
       },
       "trecho": "informatica/a07/s01"
     },
     {
-      "id": "tec_2775547",
-      "gabarito": "E",
-      "comentario": "A questão pede a afirmação INCORRETA sobre o Calc 7, e a banca indicou a E. O LibreOffice aceita macros em Basic, Python, JavaScript e BeanShell, mas elas são criadas e executadas pelo menu Ferramentas > Macros, num ambiente à parte; não se digita código Python ou Java dentro de uma célula para ser executado como fórmula. As células aceitam apenas valores e fórmulas com as funções do próprio Calc. As outras afirmações descrevem recursos reais: o Calc abre e salva ODS (formato nativo), XLSX e CSV; tem dezenas de funções estatísticas; cria gráficos dinâmicos ligados a tabelas dinâmicas, que mudam quando os dados mudam; e oferece funções de previsão de séries temporais, como PREVISÃO.ETS.ADD.",
+      "id": "tec_4077010",
+      "gabarito": "C",
+      "comentario": "Cada programa do LibreOffice salva, por padrão, em um formato aberto ODF com extensão própria, e a letra final ajuda a reconhecer cada um. O Calc, planilha eletrônica, usa .ods, de spreadsheet. O Writer, editor de texto, usa .odt, de text. O Impress, de apresentações, usa .odp, de presentation. Os três programas também abrem e salvam arquivos do pacote da Microsoft, como .xlsx, .docx e .pptx, mas isso é compatibilidade e não o formato nativo pedido no enunciado.",
       "alternativas": {
-        "A": "Incorreta. a afirmação é verdadeira; o Calc importa e exporta CSV, XLSX e ODS, este último seu formato nativo.",
-        "B": "Incorreta. a afirmação é verdadeira; o Calc tem muitas funções estatísticas, como MÉDIA, MED, DESVPAD e CORREL.",
-        "C": "Incorreta. a afirmação é verdadeira; o Calc cria gráficos dinâmicos que acompanham a tabela dinâmica e se atualizam com os dados.",
-        "D": "Incorreta. a afirmação é verdadeira; o Calc tem funções de previsão de séries temporais baseadas em dados históricos.",
-        "E": "Correta. a afirmação é falsa; scripts em Python e Java rodam como macros, pelo menu Ferramentas, e não diretamente nas células."
+        "A": "Errada: .doc, .txt e .pdf não são os formatos nativos de planilha, texto e apresentação do LibreOffice.",
+        "B": "Errada: troca as extensões do Calc e do Writer; .odt é do texto e .ods é da planilha.",
+        "C": "Correta: Calc usa .ods, Writer usa .odt e Impress usa .odp, todos do padrão ODF.",
+        "D": "Errada: .xlsx, .docx e .pptx são os formatos nativos dos programas da Microsoft.",
+        "E": "Errada: .odp é do Impress, .odb é do Base e .odt é do Writer."
       },
       "trecho": "informatica/a07/s01"
+    },
+    {
+      "id": "tec_2561519",
+      "gabarito": "C",
+      "comentario": "A questão relaciona atalhos de edição do Calc. F2 entra no modo de edição da célula ativa, item 4. Ctrl+V cola o conteúdo da área de transferência, item 3. Ctrl+X recorta, retirando a seleção para a área de transferência, item 1. Ctrl+H abre a janela Localizar e substituir, item 2. Lendo de cima para baixo, a sequência é 4, 3, 1, 2. Os atalhos de recortar, copiar e colar são os mesmos na maioria dos programas; F2 e Ctrl+H valem ser memorizados à parte.",
+      "alternativas": {
+        "A": "Errada: inverte Ctrl+X e Ctrl+H, atribuindo localizar a recortar e vice-versa.",
+        "B": "Errada: associa F2 a localizar e substituir, quando essa tecla edita a célula.",
+        "C": "Correta: F2 edita (4), Ctrl+V cola (3), Ctrl+X recorta (1) e Ctrl+H localiza e substitui (2).",
+        "D": "Errada: começa por localizar e substituir em F2 e troca as ações de colar e recortar.",
+        "E": "Errada: coloca colar em F2 e modo de edição em Ctrl+V, o que não corresponde aos atalhos."
+      },
+      "trecho": "informatica/a07/s01"
+    },
+    {
+      "id": "tec_3143818",
+      "gabarito": "C",
+      "comentario": "A proteção de planilha, no menu Ferramentas, bloqueia alterações nas células protegidas e permite escolher quais ações continuam liberadas, com ou sem senha. Na janela aparecem caixas de seleção para selecionar células protegidas e desprotegidas e, nas versões 7, para ações estruturais como inserir ou excluir linhas e colunas. Entre as alternativas, a única que corresponde a uma dessas opções é inserir linhas. As demais não aparecem como itens marcáveis da janela.",
+      "alternativas": {
+        "A": "Errada: imprimir a planilha inteira não é uma opção da janela Proteger planilha.",
+        "B": "Errada: não existe a opção genérica modificar coluna; as opções tratam de inserir ou excluir.",
+        "C": "Correta: inserir linhas é uma das ações que o usuário pode liberar na proteção da planilha.",
+        "D": "Errada: a janela não distingue linhas que contêm fórmulas para permitir a exclusão.",
+        "E": "Errada: inserir planilha é ação sobre o documento, e não opção da proteção de uma planilha."
+      },
+      "trecho": "informatica/a07/s01"
+    }
+  ],
+  "ineditas": [],
+  "descartes": [
+    {
+      "id": "tec_2775547",
+      "motivo": "gabarito duvidoso: a alternativa sobre scripts é discutível, pois o Calc executa macros em Python ligadas à planilha"
     }
   ]
 }

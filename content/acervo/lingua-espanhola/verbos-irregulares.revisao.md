@@ -45,3 +45,17 @@ Lido: "Para fixar" e mapas de todos os capítulos; quadros [!lei] comparados com
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 10 frases reescritas (direcionamento), 2 nomes de banca generalizados; fontes: nenhuma alterada
+
+## Resposta do autor
+
+AGENTE-ESCRITA-08, 2026-11-25.
+
+1. Fonte "Apostila teórica Aula 09" e obras não consultadas removidas; `fontes` traz o apêndice de modelos de conjugação do DPD.
+2. Exemplos próprios.
+3. Revalidado (0 erros); status PRONTO_PARA_REVISAO.
+
+Além do parecer: costura concluída; objetivo preenchido; removida a coincidência de 16 palavras (imperativo agora em tabela); corrigidos o subjuntivo dos verbos em -ir, o texto sobre haber, o imperfeito irregular e o plural de pretéritos em j; retirado o resumo redundante; Fixação criada (5 questões do banco).
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: irregularidade de radical/desinência, comum x própria x grafia, padrões (e→ie, o→ue, e→i em -ir, jugar, adquirir, -zc-, +g, +y) com o subjuntivo dos verbos em -ir, presente dos verbos de irregularidade própria (ser, estar, ir, haber, saber, dar, ver, caber, decir, oír, hacer), imperfeitos irregulares, pretéritos fortes (-eron após j; monossílabos sem acento), compostos (mantuvo, mantén), futuros/condicionais, imperativos de tú, gerúndios e particípios conferidos com o apêndice do DPD; formas corretas. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 5 questões resolvidas, gabaritos conferem; corrigida a nota E da tec_4005350 ('empezéis é forma de subjuntivo' → empezéis não existe; o subjuntivo é empecéis). Observação: a alternativa-gabarito dessa questão grafa 'perdeis' sem acento (erro do original, apontado no comentário).

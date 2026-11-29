@@ -26,7 +26,6 @@ A correta partição silábica, conhecida na tradição gramatical hispânica co
 
 Na emissão das vogais, o ar expelido pelos pulmões passa livremente pela cavidade bucal sem encontrar nenhum obstáculo mecânico ao sair. Nas consoantes, o fluxo de ar sofre obstrução ou atrito. Quando duas vogais se unem na mesma sílaba, o encontro é percebido como ditongo, como no termo *feudo* (*feu-do*) ou no vocábulo *árduo* (*ár-duo*). Cada sílaba segue um ritmo próprio de fonação. No exemplo de *telefone* (*te-lé-fo-no*), cada consoante une-se à vogal seguinte.
 
-
 O silabeo é a divisão ordenada de uma palavra em suas unidades fônicas elementares, emitidas em um único impulso articulatório. Em língua espanhola, a vogal atua como o núcleo obrigatório e indispensável de qualquer emissão silábica. Não existe sílaba sem vogal, tampouco sílaba constituída exclusivamente por sons consonantais.
 
 O inventário vocálico castelhano compreende cinco vogais fundamentais: as vogais abertas (ou fortes) **A**, **E**, **O**,. As vogais fechadas (ou fracas) **I**, **U**. Por outro lado, as consoantes organizam-se ao redor do núcleo vocálico como margens silábicas anteriores (ataque) ou posteriores (coda).
@@ -139,7 +138,6 @@ flowchart LR
 - **Ditongo**: fusão de duas vogais em uma única sílaba. Ocorre pela união de uma vogal aberta (A, E, O) com uma vogal fechada átona (I, U), ou pela união de duas vogais fechadas distintas: *bai-le*, *pau-sa*, *ciu-dad*, *cui-da-do*. Os componentes do ditongo jamais se separam.
 - **Tritongo**: agrupamento articulatório de três vogais pronunciadas na mesma sílaba, formado obrigatoriamente pela sequência: vogal fechada átona + vogal aberta tônica + vogal fechada átona: *es-tu-diáis*, *a-mor-ti-guáis*, *pa-ra-guay*.
 - **Hiato**: encontro de duas vogais pronunciadas em impulsos fônicos sucessivos, pertencentes a sílabas distintas. Ocorre no encontro de duas vogais abertas (*te-a-tro*, *po-e-ma*) ou na combinação de vogal aberta com vogal fechada tônica graficamente acentuada: *pa-ís*, *ba-úl*, *to-da-ví-a*, *o-í-do*, *flú-or*, *cer-ca-ní-a*.
-
 
 > [!exemplo]
 > No vocábulo *instar*, as consoantes 'n' e 's' unem-se à vogal anterior, formando *ins-tar*. No vocábulo *baile*, as vogais unem-se em ditongo decrescente formando *bai-le*. O candidato deve observar atentamente se há obstáculo fonético antes de separar os encontros.

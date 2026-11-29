@@ -1,238 +1,355 @@
 ---
 id: "lingua-espanhola/preposicoes"
 titulo: "Preposições e locuções prepositivas"
-objetivo: "Reconhecer preposições arcaicas e suas correspondências na linguagem jurídica e militar contemporânea."
+objetivo: "Empregar as preposições e locuções prepositivas do espanhol, distinguindo seus valores e os pontos em que diferem do português."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a02", "paginas": "5-34"}]
 edital: ["geral:7"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-61"
-fontes: ["Gramática de la Lengua Española - Real Academia Española (RAE)"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-08"
+fontes: ["RAE e ASALE, El buen uso del español: Preposiciones con características especiales — https://www.rae.es/buen-uso-español/preposiciones-con-características-especiales — consultado em 2026-11-24", "RAE e ASALE, El buen uso del español: Las preposiciones — https://www.rae.es/buen-uso-español/las-preposiciones — consultado em 2026-11-24", "RAE e ASALE, Nueva gramática básica de la lengua española, 16.1.4 Las preposiciones del español — https://www.rae.es/gramática-básica — consultado em 2026-11-24"]
+notas: "Tamanho um pouco acima da faixa (23 preposições com exemplos e locuções, mais dois exercícios). Cobertura da fonte baixa porque o indicador conta palavras dos exemplos do material-base, que não foram reaproveitados. A coincidência de 14 palavras é a lista oficial de preposições (ordem alfabética da RAE). Correção integral: o texto migrado omitia DESDE, DURANTE, EN, ENTRE, VERSUS e VÍA, misturava exemplos do material-base e continha frases sem sentido. Acrescentados dois títulos em blocos; os dois 'Exercício Resolvido' repetidos ganharam nomes distintos."
+costura: "feita"
 origem: [{"trecho": "lingua-espanhola/a02/s01", "partes": "todas"}, {"trecho": "lingua-espanhola/a02/s02", "partes": "todas"}]
-blocos: [{"titulo": "Conceito Geral e o Sistema Prepositivo na Língua Espanhola", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposição A: Valores e a Regra do A Pessoal Acusativo", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições ANTE, BAJO e a Arcaica CABE", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições CON, CONTRA e DE", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Exercício Resolvido", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições Direcionais e de Meio: HACIA, HASTA e MEDIANTE", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "O Grande Duelo: A Distinção entre POR e PARA", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Preposições SO, SEGÚN, SIN, SOBRE e TRAS", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Locuções Prepositivas na Língua Espanhola", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Exercício Resolvido", "trecho": "lingua-espanhola/a02/s02"}]
+blocos: [{"titulo": "Conceito Geral e o Sistema Prepositivo na Língua Espanhola", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposição A: Valores e a Regra do A Pessoal Acusativo", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições ANTE, BAJO e a Arcaica CABE", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições CON, CONTRA e DE", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições DESDE, DURANTE, EN e ENTRE", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Exercício resolvido: o A diante do objeto direto", "trecho": "lingua-espanhola/a02/s01"}, {"titulo": "Preposições Direcionais e de Meio: HACIA, HASTA e MEDIANTE", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "O Grande Duelo: A Distinção entre POR e PARA", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Preposições SO, SEGÚN, SIN, SOBRE e TRAS", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Preposições VERSUS e VÍA", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Locuções Prepositivas na Língua Espanhola", "trecho": "lingua-espanhola/a02/s02"}, {"titulo": "Exercício resolvido: por, para e outras preposições", "trecho": "lingua-espanhola/a02/s02"}]
 ---
-As preposições constituem conectivos invariáveis que estabelecem relações essenciais de subordinação entre palavras e orações no discurso. Na língua espanhola, o domínio rigoroso das preposições é vital para a interpretação de textos institucionais e questões gramaticais de prova. Diversas preposições hispânicas assumem matizes semânticos próprios e exigências sintáticas específicas de regência. O candidato deve dominar esses conectivos para garantir um desempenho de excelência.
+Preposição é a palavra invariável que liga um termo a outro e mostra a relação entre eles: lugar, tempo, causa, posse, finalidade, meio. O espanhol e o português têm quase as mesmas formas, e por isso o leitor brasileiro costuma confiar demais na semelhança. As provas cobram justamente os pontos em que as duas línguas se separam: o *a* diante de pessoas, a oposição entre *por* e *para*, o uso de *en* com transportes, as formas antigas e as locuções.
 
 > [!objetivos]
-> - Compreender a natureza morfossintática e o papel relacional das preposições no idioma espanhol.
-> - Dominar o emprego da preposição *A* acusativa diante de pessoas determinadas e seres animados.
-> - Analisar os valores semânticos e contextuais das preposições *ANTE*, *BAJO*, *CABE*, *CON*, *CONTRA* e *DE*.
-> - Reconhecer preposições arcaicas e suas correspondências na linguagem jurídica e militar contemporânea.
+> - Reconhecer as 23 preposições registradas pela gramática acadêmica e o valor principal de cada uma.
+> - Decidir quando o objeto direto exige a preposição *a*.
+> - Escolher entre *por* e *para*, e entre *hacia* e *hasta*, de acordo com o sentido.
+> - Formar corretamente as locuções prepositivas e os pronomes que as acompanham.
 
 ## Conceito Geral e o Sistema Prepositivo na Língua Espanhola
 
-A preposição é uma classe gramatical invariável. Sua função primária consiste em subordinar um termo dependente a um termo regente. Ela introduz complementos nominais e verbais na oração. Além disso, agrega circunstâncias de tempo, lugar, causa, modo, posse ou instrumento. No ambiente das forças de segurança, as preposições garantem precisão descritiva nos relatórios.
+A preposição não tem gênero nem número. Ela não muda de forma. O termo que vem depois dela se chama **termo** da preposição e, junto com ela, forma o grupo preposicional. Em *el casco del socorrista*, a preposição *de* liga o substantivo *casco* a *socorrista* e indica posse.
 
-O inventário da Real Academia Espanhola elenca vinte e três preposições essenciais. Entre elas figuram formas de uso diário, ao lado de vocábulos arcaicos mantidos em textos jurídicos.
+A gramática da Real Academia Española e das Academias da Língua Espanhola considera hoje o seguinte inventário:
 
-Neste primeiro capítulo dedicado aos conectivos relacionais, estudaremos detalhadamente o grupo inicial de preposições: *A*, *ANTE*, *BAJO*, *CABE*, *CON*, *CONTRA* e *DE*. Traçamos um paralelo gramatical completo entre o português e o espanhol para facilitar a memorização.
+    a, ante, bajo, cabe, con, contra, de, desde, durante, en, entre,
+    hacia, hasta, mediante, para, por, según, sin, so, sobre, tras, versus, vía
 
-| Preposição Espanhola | Valores Semânticos Principais | Exemplo do Cotidiano e Operacional | Equivalente Usual em Português |
-|---|---|---|---|
-| **A** | Direção, tempo, distância, objeto de pessoa | Viaja a Madrid. Vio al oficial en la base. | a, para, em |
-| **ANTE** | Presença, confronto, diante de, perante | Estaba parado ante el juez militar. | perante, diante de |
-| **BAJO** | Posição inferior, subordinação, tutela | El perro estaba bajo la cama durante la lluvia. | sob, debaixo de |
-| **CABE** | Proximidade física (arcaico / poético) | El puesto estaba cabe el río cristalino. | junto a, perto de |
-| **CON** | Companhia, meio, instrumento, modo | Cenó patatas fritas con carne. Cantó una serenata con su guitarra. | com |
-| **CONTRA** | Oposição, colisão, contrariedade | Lucharon contra el fuego voraz del bosque. | contra |
-| **DE** | Posse, matéria, origem, causa | Vaso de cristal. Perdi mi sapato de cuero. | de, desde |
+São **23 formas**. Muitos livros em português chamam esse grupo básico de preposições essenciais. Quatro delas entraram na lista com a gramática acadêmica mais recente: *durante*, *mediante*, *versus* e *vía*. As duas primeiras eram, na origem, formas verbais que concordavam com o substantivo; hoje são invariáveis. *Cabe* e *so* continuam na lista, embora quase não apareçam na língua comum.
+
+Há três regras gerais que valem para todas elas:
+
+- O termo vem **logo depois** da preposição. Não se pode deslocá-la para o fim: diz-se *¿De qué unidad vienes?*, e nunca *\*¿Qué unidad vienes de?*
+- Com *a*, *para*, *de*, *en*, *por*, *sin* e a maioria das outras, o pronome assume a forma oblíqua: *para mí*, *de ti*, *sin él*.
+- Duas preposições podem aparecer juntas quando têm sentidos diferentes: *Sacó la manguera de entre los escombros*.
+
+A tabela abaixo adianta o sentido central das preposições mais usadas e o equivalente em português.
+
+| Preposição | Sentido central | Exemplo | Em português |
+| --- | --- | --- | --- |
+| a | direção, momento | Vamos a Olinda. | a, para |
+| de | posse, origem, matéria | La radio de la directora. | de |
+| en | interior, lugar, tempo | Está en la ambulancia. | em |
+| con | companhia, instrumento | Cortó la reja con una sierra. | com |
+| por | causa, trajeto, meio | Cerraron la vía por la lluvia. | por |
+| para | finalidade, destino | Entrena para el examen. | para |
+
+> [!atencao] Pronomes que fogem da regra
+> *Según* e *entre* pedem o pronome reto: *según tú*, *entre tú y yo*. Já *hasta*, quando é preposição, pede a forma oblíqua (*llegó hasta mí*); quando significa *inclusive*, é advérbio e admite o pronome reto (*hasta yo lo sabía*).
 
 ## Preposição A: Valores e a Regra do A Pessoal Acusativo
 
-A preposição *A* desempenha uma ampla gama de funções no espanhol. Ela indica direção ou movimento para um termo (*viaja a la ciudad*), ponto temporal exato (*a las ocho*) e modo (*atravesamos el puente a pie*). Quando dizemos que a paloma voou rumo ao norte, usamos *a*.
+A preposição *a* é uma das mais frequentes. Os valores principais são:
 
-No entanto, a peculiaridade mais relevante é o chamado **A acusativo** (ou *A pessoal*). Na língua espanhola, quando o objeto direto da oração designa uma pessoa determinada, um animal de estimação ou um ser personificado, é obrigatório antepor a preposição *A*:
+- **destino de um movimento**: *La brigada fue a Jaboatão*;
+- **posição ou distância**: *El hidrante está a veinte metros*;
+- **momento**: *La guardia empieza a las siete*;
+- **intervalo**, em par com *de*: *Atendemos de ocho a doce*;
+- **modo**: *Llegamos a pie*;
+- **complemento indireto**: *Entregué el informe a la gerente*.
 
-- *El comandante llamó **a la** capitana para coordinar el rescate.* (Pessoa determinada).
-- *Vi **al** sargento en el puesto de guardia.* (Objeto masculino com contração *al*).
-- *El profesor Lineu saludó **a los** nuevos alumnos.* (Pessoas específicas da turma).
-- *Acarició **a su** perro en el jardín.* (Animal de estimação individualizado).
+Depois de verbos de movimento, *a* seguida de infinitivo indica finalidade ou ação futura: *Voy a revisar los equipos*. Em português dizemos "vou revisar", sem preposição, e essa é uma troca muito cobrada.
 
-Por outro lado, quando o objeto direto designa coisas inanimadas, a preposição *A* não deve ser empregada:
-- *El perito no distinguía el rastro en el suelo.* (Objeto inanimado -> sem preposição *a*).
-- *Buscamos nuevas herramientas para la brigada.* (Coisas materiais -> sem preposição *a*).
+### O a diante do objeto direto
 
-> [!pegadinha]
-> Em português, o objeto direto raramente é preposicionado. Em espanhol, omitir a preposição *A* diante de pessoa determinada constitui erro gramatical grave. Dizer *\*vi el comandante* em vez de *vi al comandante* anula a questão nas provas.
+O objeto direto é o termo que sofre a ação do verbo, sem preposição obrigatória em português. Em espanhol, ele recebe *a* quando se refere a **uma pessoa determinada** ou a um ser tratado como pessoa. A tradição escolar chama essa construção de *a personal* ou *a* acusativo.
+
+| Situação | Exige a? | Exemplo |
+| --- | --- | --- |
+| Pessoa determinada | sim | El jefe felicitó a la supervisora Moura. |
+| Nome próprio de pessoa ou animal | sim | Llamé a Renata. Buscamos a Trueno, el perro de la guardia. |
+| Pronomes como alguien, nadie, quién | sim | No vimos a nadie en el edificio. |
+| Coisa inanimada | não | Revisaron el extintor. |
+| Pessoa indeterminada, qualquer uma | em geral não | Necesitamos un electricista. |
+| Verbo tener, sem ênfase em estado | não | Tengo dos compañeros de turno. |
+
+A distinção entre pessoa determinada e indeterminada muda o sentido. *Busco un médico* significa que qualquer médico serve. *Busco a un médico que trabajó aquí* aponta para um profissional específico. Com *tener*, o *a* reaparece quando a frase descreve a situação de alguém: *Tengo a mi madre en el hospital*.
+
+A preposição *a* se une ao artigo masculino singular e forma **al**: *Saludó al director*. A mesma fusão acontece em *de* + *el*, que dá *del*. Quando o artigo faz parte de um nome próprio, a contração não ocorre: *Viajó a El Salvador*.
+
+> [!pegadinha] O que o português deixa passar
+> Em português, "vi o diretor" está certo. Em espanhol, *\*vi el director* é erro; o correto é *vi al director*. A banca costuma oferecer a frase sem *a* como distrator, porque ela soa natural para o brasileiro. Com coisa, o caminho é o oposto: *\*vi al camión* está errado.
+
+> [!exemplo] No hospital
+> *La oficial convocó a los alumnos y revisó los uniformes.* O primeiro objeto são pessoas determinadas, e por isso leva *a*. O segundo são coisas, e por isso fica sem preposição.
 
 ## Preposições ANTE, BAJO e a Arcaica CABE
 
-A preposição **ANTE** indica a posição espacial "diante de" ou "em presença de". No discurso forense e militar, assume o valor jurídico de "perante". O veículo estava parado ante o sinal luminoso:
-- *El oficial compareció **ante** el juzgado para prestar testimonio.*
-- *El testigo estaba parado **ante** el tribunal militar sin vacilar.*
+**Ante** significa *diante de* ou *em presença de*. Pode ser espacial, mas é muito comum no sentido figurado, em situações formais ou em reações a um fato:
 
-A preposição **BAJO** denota situação inferior, dependência hierárquica ou condição tutelar. Equivale diretamente a *sob* ou *debaixo de* do português:
-- *El documento estaba **bajo** la cama del sospechoso.*
-- *La tropa operó **bajo** el mando del capitán del destacamento.*
-- *Mañana estarás **bajo** la protección de la brigada de socorro.*
+- *El testigo declaró **ante** el juez.*
+- *El supervisor estaba parado **ante** la puerta del banco.* (*parado* aqui é imóvel; em vários países hispânicos, significa de pé)
+- *Todos son iguales **ante** la ley.*
+- ***Ante** la crecida del río, evacuaron el barrio.*
 
-A preposição **CABE** é uma forma arcaica. Está em desuso na linguagem coloquial, mas é preservada na literatura e em provas de concurso. Significa "junto a" ou "perto de":
-- *La trinchera fue cavada **cabe** el muro del cuartel.* (Junto ao muro).
+Cuidado: *ante* não significa *antes de*. Para o tempo, o espanhol usa a locução *antes de* (*antes de salir*). Não confunda também com o advérbio *anteayer*, que significa *anteontem*.
 
-> [!atencao]
-> Não confunda a preposição arcaica *cabe* (junto a) com a forma verbal *cabe*, do verbo *caber* (*no cabe duda*). O contexto revela se a palavra expressa relação espacial de vizinhança ou flexão verbal.
+**Bajo** indica posição inferior e, por extensão, dependência, condição ou influência. Equivale a *sob* ou *debaixo de*:
+
+- *El plano quedó **bajo** una carpeta.*
+- *El gato se escondió **bajo** la cama.*
+- *El grupo trabaja **bajo** las órdenes del mayor Ferraz.*
+- *Actuaron **bajo** mucha presión.*
+
+Como preposição, *bajo* liga-se direto ao termo: *bajo la mesa*. A forma *\*bajo de la mesa* não é a recomendada; quem quiser usar *de* deve recorrer a *debajo de la mesa*.
+
+**Cabe** é antiga e significa *junto a* ou *perto de*. Praticamente desapareceu da língua atual e só se encontra em textos poéticos ou de intenção arcaizante: *La anciana descansaba cabe la chimenea*.
+
+> [!atencao] Cabe preposição e cabe verbo
+> O mesmo som corresponde a uma forma do verbo *caber*: *No cabe duda*, *La camilla no cabe en el ascensor*. Se há ideia de espaço suficiente ou de possibilidade, é verbo. Se há ideia de vizinhança e o termo vem logo depois, é a preposição antiga.
 
 ## Preposições CON, CONTRA e DE
 
-A preposição **CON** estabelece vínculos de companhia (*viaja con el coronel*), meio ou instrumento (*cortó el cable con una tenaza*) e modo (*ofreció una serenata con emoción*). Também expressa acompanhamento culinário (*pidió patatas fritas con salsa*). Em espanhol, a junção de *con* com certos pronomes gera formas sintéticas especiais: *conmigo* (comigo), *consigo* (consigo) e *contigo* (contigo).
+**Con** expressa companhia (*Patrullo **con** el cabo Nunes*), instrumento (*Abrió la puerta **con** una palanca*), modo (*Escuchó **con** atención*) e acompanhamento (*café **con** leche*). Com três pronomes, a preposição se funde e gera formas únicas:
 
-A preposição **CONTRA** expressa oposição, confronto direto, choque físico ou contrariedade. No universo do esporte e da cultura, o duelo clássico do futbol espanhol colocava o atacante Cristiano Ronaldo jogando pelo Real Madrid contra Messi no Barcelona. O público comprava entradas caras para ver o confronto versus rivais históricos. Os torcedores preferem andar a pie até o estádio. Alguns disseram que a beleza das jogadas superava os lances feios do jogo que haviam ficado para trás. A aula 02 realiza essa comparação de modo que você compreenda as relações de oposição:
-- *El partido de futbol de Cristiano Ronaldo contra Messi paralizó Barcelona.*
-- *Compraron entradas para el juego de futbol versus el equipo rival.*
-- *El vehículo blindado chocó **contra** la barrera de contención.*
-- *La corporación lucha incansablemente **contra** el crimen organizado.*
+| Combinação | Forma correta | Exemplo |
+| --- | --- | --- |
+| con + mí | conmigo | Ven conmigo al depósito. |
+| con + ti | contigo | Quiero hablar contigo. |
+| con + sí | consigo | Llevaba la linterna consigo. |
 
-A preposição **DE** expressa posse (*el arma de la sargento*), matéria (*copa de cristal*, *sapato de cuero*), procedência (*viaja de Madrid*), assunto (*hablaron de tácticas defensivas*) e causa (*temblaba de frío*).
+Com os outros pronomes não há fusão: *con él*, *con nosotros*, *con ustedes*. A forma *\*con mí* é sempre erro.
 
-| Preposição | Relação Semântica | Exemplo de Aplicação | Observação Gramatical |
-|---|---|---|---|
-| **CON** | Companhia / Modo / Instrumento | Dio una serenata con su guitarra. | Gera *conmigo*, *contigo* e *consigo*. |
-| **CONTRA** | Choque físico / Oposição | Chocó contra el muro de piedra. | Expressa confronto frontal. |
-| **DE** | Matéria / Posse / Origem | Vaso de cristal fino. Perdi mi sapato. | Funde-se com *el* gerando *del*. |
-| **ANTE** | Confronto perante autoridade | Estaba parado ante el juez. | Equivale a *perante* ou *diante de*. |
-| **BAJO** | Subordinação e dependência | El perro estaba bajo la cama. | Equivale a *sob* ou *debaixo de*. |
+**Contra** marca oposição, enfrentamento ou choque:
 
-## Exercício Resolvido
+- *La denuncia es **contra** la empresa.*
+- *El camión chocó **contra** un poste.*
+- *Lucharon **contra** las llamas durante horas.*
+- *Apoyó la escalera **contra** la pared.*
 
-A correta aplicação das preposições consolida o domínio sintático indispensável na prova.
+O último exemplo mostra um uso espacial: apoio ou contato com uma superfície. O sentido não é de hostilidade.
 
-> [!resolvido]
-> **(Adaptada)**
-> Assinale a alternativa em que o emprego da preposição *A* é obrigatório segundo a norma culta espanhola:
-> 
-> A) *El brigadista inspeccionó cuidadosamente _____ el equipo de rescate.*
-> B) *El comandante convocó _____ los oficiales superiores para una reunión de emergencia.*
-> C) *La patrulla encontró _____ varios indicios del siniestro en el bosque.*
-> D) *El perito analizó _____ las muestras de combustible recogidas en el cuartel.*
-> E) *El destacamento adquirió _____ nuevas autobombas para el combate de incendios.*
-> 
-> **Resolução passo a passo:**
-> 1. Nos itens A, C, D e E, os objetos diretos são inanimados (*el equipo*, *varios indicios*, *las muestras*, *nuevas autobombas*). Objetos diretos inanimados dispensam a preposição *A*.
-> 2. No item B (*convocó _____ los oficiales superiores*), o objeto direto é formado por pessoas determinadas. A regra da RAE impõe o uso obrigatório do *A pessoal acusativo*: *convocó a los oficiales superiores*.
-> 3. Conclusão: Apenas o item B exige preposição obrigatória.
-> 
-> **Gabarito definitivo: Alternativa B.**
+**De** é muito versátil. Os valores mais cobrados são:
+
+- posse: *el uniforme **de** la aspirante*;
+- origem ou procedência: *Soy **de** Caruaru*;
+- matéria: *una cuerda **de** nailon*;
+- assunto: *un manual **de** primeros auxilios*;
+- causa: *Lloraba **de** alegría*;
+- modo: *Trabajaba **de** pie*;
+- ocupação temporária: *Está **de** guardia*;
+- conteúdo ou quantidade: *un vaso **de** agua*.
+
+Depois de substantivos como *hora* e *momento*, a preposição liga o infinitivo que completa a ideia: *Es hora **de** partir*. Há ainda o erro chamado *dequeísmo*, que é acrescentar *de* sem necessidade (*\*Pienso de que está bien*). O erro oposto, o *queísmo*, é suprimir o *de* exigido (*\*Estoy seguro que vendrá*). As formas corretas são *Pienso que está bien* e *Estoy seguro de que vendrá*.
+
+> [!bizu] Teste da pergunta
+> Para decidir entre *que* e *de que*, troque a oração por *eso*. Diz-se *Pienso eso*, logo *Pienso que*. Diz-se *Estoy seguro de eso*, logo *Estoy seguro de que*.
+
+## Preposições DESDE, DURANTE, EN e ENTRE
+
+**Desde** indica o ponto de partida no tempo ou no espaço:
+
+- *Vigila el barrio **desde** 2019.*
+- *Lo veo **desde** la torre.*
+
+Em frases com duração até o presente, aparece a expressão *desde hace*: *Trabajo aquí desde hace tres años*, ou seja, há três anos. Para fechar um intervalo, *desde* faz par com *hasta*: *desde las seis hasta las diez*.
+
+**Durante** indica o período em que algo acontece: *No usó el teléfono **durante** la guardia*. É invariável; a antiga concordância em número desapareceu, e *\*durantes dos días* é erro.
+
+**En** tem uma gama grande de usos, em geral próximos de *em*:
+
+| Valor | Exemplo | Observação |
+| --- | --- | --- |
+| Lugar interior ou sobre uma superfície | El botiquín está en el armario. | Também sobre: en la pared. |
+| Ano, mês ou estação | Ingresó en marzo de 2024. | Horas pedem a. |
+| Prazo para concluir | Terminó en diez minutos. | Tempo gasto. |
+| Meio de transporte | Viajaron en autobús. | Mas: a pie, a caballo. |
+| Matéria ou área | Es experta en rescate acuático. | Domínio de um assunto. |
+| Forma ou modo | Hablaron en voz baja. | Expressão fixa. |
+
+Dois pontos pegam o brasileiro. Primeiro, o transporte: dizemos "ir de ônibus", mas o espanhol diz *ir **en** autobús*; *la inspectora viaja **en** avión*. Segundo, a direção: *Voy en el hospital* não significa "vou ao hospital"; o destino pede *a* (*Voy al hospital*). Com *en*, a frase indica que alguém já está ou se move dentro de um lugar.
+
+**Entre** situa algo no meio de dois ou mais elementos, no espaço, no tempo ou numa escala:
+
+- *El puesto está **entre** la escuela y la plaza.*
+- *Llegarán **entre** las nueve y las diez.*
+- ***Entre** todos cargaron la camilla.*
+
+O terceiro exemplo mostra um valor de colaboração: *entre todos* quer dizer *juntos, em conjunto*. Lembre que *entre* pede pronome reto quando coordena duas pessoas: *entre tú y yo*.
+
+## Exercício resolvido: o A diante do objeto direto
+
+A regra do *a* é a que mais aparece em frases de preenchimento. Resolva o item abaixo identificando primeiro a função do termo que vem depois da lacuna e, em seguida, se ele é pessoa determinada. Se o termo for coisa, a lacuna fica vazia. Se for pessoa conhecida do falante, a preposição entra. O mesmo raciocínio serve para nomes próprios de animais e para pronomes como *alguien* e *nadie*.
+
+> [!resolvido] Item inédito
+> Em qual frase a lacuna deve ser preenchida com *a*?
+>
+> A) *El equipo revisó ___ las mangueras antes del turno.*
+> B) *La enfermera llamó ___ doña Cecilia, la vecina del segundo piso.*
+> C) *Compramos ___ un generador para el puesto.*
+> D) *El municipio necesita ___ voluntarios sin experiencia previa.*
+> E) *El perito fotografió ___ los restos del vehículo.*
+>
+> **Resolução**
+> 1. Em A, C e E, os termos são coisas (mangueiras, gerador, restos). Não há preposição.
+> 2. Em D, o termo é pessoa, mas indeterminada: qualquer voluntário serve. A norma prefere o objeto sem preposição.
+> 3. Em B, há uma pessoa determinada e nomeada. A frase é *llamó a doña Cecilia*.
+>
+> **Resposta: B.**
 
 ## Preposições Direcionais e de Meio: HACIA, HASTA e MEDIANTE
 
-A preposição **HACIA** indica direção aproximada ou atitude em relação a alguém (*rumo a*):
-- *La columna de rescate marchó **hacia** los suburbios.*
-- *El oficial demostró respeto **hacia** los ciudadanos.*
+**Hacia** indica direção, sem garantir a chegada: *El helicóptero voló **hacia** la costa*. Também expressa aproximação no tempo (*Saldremos **hacia** las ocho*, por volta das oito) e atitude em relação a alguém (*Mostró respeto **hacia** los vecinos*).
 
-A preposição **HASTA** denota limite final no espaço, no tempo ou na quantidade (*até*):
-- *Los bomberos trabajaron **hasta** el amanecer.*
-- *Caminaron **hasta** el banco central y el mercado.*
+**Hasta** marca o limite, no espaço, no tempo ou na quantidade: *Avanzaron **hasta** el puente*, *La reunión duró **hasta** el mediodía*, *El gancho soporta **hasta** quinientos quilos*. Quando significa *incluso*, funciona como advérbio: *Hasta el director ayudó a cargar sacos*.
 
-A preposição **MEDIANTE** expressa meio, canal ou método adotado (*por meio de*):
-- *Localizaron el terreno baldío **mediante** mapas satelitales.*
-- *La orden fue transmitida **mediante** radiofrecuencia.*
+**Mediante** significa *por meio de* e é mais frequente em texto formal: *Localizaron la fuga **mediante** un detector*. É invariável, embora sobreviva a expressão fixa antiga *Dios mediante*, equivalente a *se Deus quiser*.
 
-| Preposição | Sentido Central | Exemplo de Aplicação | Equivalente em Português |
-|---|---|---|---|
-| **HACIA** | Direção aproximada, rumo | Marchó hacia los suburbios de Curitiba. | rumo a, em direção a |
-| **HASTA** | Limite espacial ou temporal | Avanzó hasta el mercado y el banco. | até |
-| **MEDIANTE** | Meio, processo ou instrumento | Inspeccionó el terreno mediante radar. | por meio de, mediante |
-| **SEGÚN** | Critério de conformidade | Según las ciencias médicas, el tumor cedió. | conforme, segundo |
-| **SIN** | Privação ou ausência de algo | Compró una capa de lluvia sin capuz. | sem |
-| **SOBRE** | Posição superior ou assunto | El libro sobre ciencias quedó en la mesa. | sobre, em cima de |
-| **TRAS** | Posterioridade temporal ou busca | Marcharon tras la pista de los sospechosos. | atrás de, após |
+A comparação entre as três ajuda a evitar trocas.
+
+| Frase | O que informa |
+| --- | --- |
+| Corrió hacia la salida. | Tomou a direção da saída; pode não ter chegado. |
+| Corrió hasta la salida. | Correu e alcançou a saída. |
+| Avisó mediante la radio. | A rádio foi o meio usado. |
+
+> [!pegadinha] Direção não é chegada
+> *Hacia* só informa o rumo. Se a questão exige dizer que o limite foi alcançado, a resposta é *hasta*. Em frases de horário, *hacia las tres* é aproximado, enquanto *hasta las tres* indica o fim do período.
 
 ## O Grande Duelo: A Distinção entre POR e PARA
 
-A diferenciação entre as preposições **POR** e **PARA** é o tópico mais frequente da banca organizadora.
+As duas formas se traduzem por *por* e *para*, mas a fronteira não coincide sempre com a do português. A ideia que organiza a escolha é simples: **por** olha para a origem ou o meio da ação; **para** olha para a meta.
 
-A preposição **POR** indica **origem**, **motivo** ou **canal**:
-1. **Causa ou motivo**: *Cancelaron el vuelo por la lluvia.*
-2. **Meio de comunicação**: *Te llamaré por teléfono (ligarei por telefone).*
-3. **Agente da passiva**: *El herido fue operado por el médico.*
-4. **Tempo aproximado**: *Patrullan las calles por la mañana.*
-5. **Preço ou medida**: *Compró dos quilos de carne por veinte euros.*
-6. **Lugar de trânsito**: *Pasan por el terreno vecino al mercado.*
+| Valor de POR | Exemplo |
+| --- | --- |
+| Causa ou motivo | Suspendieron el simulacro por el viento. |
+| Agente da passiva | El herido fue atendido por una médica. |
+| Meio | Mandé el informe por correo. |
+| Lugar de passagem | Pasamos por Camaragibe. |
+| Tempo aproximado ou parte do dia | Entrena por la tarde. |
+| Preço ou troca | Cambió su turno por el mío. |
+| Frequência | Hay dos revisiones por semana. |
+| Em favor de | Habló por todos sus colegas. |
 
-A preposição **PARA** indica **destino**, **propósito** ou **alvo**:
-1. **Finalidade**: *Estudia ciencias para ingresar como oficial.*
-2. **Destino geográfico**: *La brigada militar viaja para Curitiba.*
-3. **Destinatário**: *Compró chocolates en la tienda de Barcelona para la empresa y para su casa.*
-4. **Prazo fixo**: *El informe del banco es para el viernes.*
-5. **Opinião**: *Para mí, la cirugía para extirpar el tumor fue un éxito.*
+| Valor de PARA | Exemplo |
+| --- | --- |
+| Finalidade | Estudia para ascender. |
+| Destino | Salen para Petrolina. |
+| Destinatário | La carta es para la directora. |
+| Prazo | Necesito el plano para el viernes. |
+| Opinião | Para mí, la decisión fue acertada. |
+| Comparação com o esperado | Para su edad, corre muy rápido. |
 
-> [!pegadinha]
-> Diante de verbos no infinitivo que expressam objetivo, o espanhol exige **PARA** (*estudia para vencer*). O uso de **POR** com infinitivo indica causa passada ou ação pendente (*está por hacer*). Confundir essas formas altera o sentido da oração.
+Duas construções com infinitivo exigem atenção. ***Estar para* + infinitivo** significa estar prestes a: *Está para llover*. ***Estar por* + infinitivo** significa que algo ainda não foi feito: *El informe está por escribir*. A segunda também pode expressar inclinação, especialmente com *estar por* seguido de verbo de decisão.
+
+> [!exemplo] Causa e finalidade na mesma frase
+> *Salió temprano **para** evitar el tráfico, pero llegó tarde **por** una avería.* O primeiro grupo diz o objetivo; o segundo, o motivo do atraso.
+
+> [!pegadinha] Finalidade com infinitivo
+> Para indicar objetivo, a escolha segura é **para** + infinitivo: *Entrenamos para mejorar*. Quando a frase explica a causa, usa-se **por**: *Lo sancionaron por llegar tarde*. A banca troca as duas e conta com a tradução automática do leitor.
 
 ## Preposições SO, SEGÚN, SIN, SOBRE e TRAS
 
-A preposição arcaica **SO** restringe-se a expressões jurídicas consagradas, significando *sob*. Aplica-se em fórmulas como *so pena de* e *so pretexto de*. Quem comete crime militar responde *so pena de prisión*.
+**So** equivale a *bajo* e sobrevive apenas em fórmulas: *so pena de* (sob pena de), *so pretexto de* (a pretexto de), além das menos comuns *so capa de* e *so color de*. Exemplo: *No se acerque, so pena de sanción*.
 
-A preposição **SEGÚN** expressa conformidade de critérios. Admite pronomes retos (*según yo*, *según tú*). O autor Lazpiur analisa em seu livro as preposições e locuciones do idioma. Segundo suas lições, o comandante manda avisar a tropa sobre os novos horários da visita oficial.
+**Según** significa *conforme* ou *segundo* (*Actuó según el protocolo*) e também *dependendo de* (*Saldremos según el estado del mar*). É a única preposição **tônica** (por isso leva acento) e pede o pronome reto: *según tú*, *según yo*. A forma *\*según ti* é incorreta. Como advérbio, introduz oração com verbo conjugado: *Hazlo según te explicaron*.
 
-A preposição **SIN** indica ausência ou privação:
-- *Compró una capa impermeable sin bolsillos.*
-- *Nadie deja que el tiempo pase sin tomar medidas operativas.*
+**Sin** indica falta ou ausência: *Entró **sin** casco*. Pode anteceder infinitivo (*Se fue **sin** despedirse*) e oração com *que* (*Salió sin que nadie lo viera*). Não confunda *sin* (sem) com *sí* (sim) nem com *sino* (mas sim).
 
-A preposição **SOBRE** denota repouso em plano superior, tema ou aproximação horária (*hablaron durante varias horas sobre la fotografia pericial*). A preposição **TRAS** marca sucessão temporal (*tras el rescate, descansaron*) ou perseguição (*el sospechoso ha caído en las aguas del parque tras haber venido huyendo*).
+**Sobre** pode indicar:
+
+- posição superior: *El informe está **sobre** la mesa*;
+- assunto: *Un libro **sobre** ciencias forestales* (o livro trata desse tema);
+- aproximação: *Llegaremos **sobre** las diez*.
+
+**Tras** indica posterioridade: significa *atrás de* ou *depois de*. Pode ser espacial (*Se escondió **tras** el muro*), temporal (*Volvieron **tras** dos semanas*) ou de perseguição (*La patrulla fue **tras** los sospechosos*). A sequência *detrás de* é a locução equivalente no sentido espacial.
+
+> [!atencao] Três palavras parecidas
+> *Sin* é preposição de ausência. *Sí* com acento é advérbio de afirmação. *Sino* é conjunção que corrige uma negação: *No es agua, sino espuma*.
+
+## Preposições VERSUS e VÍA
+
+**Versus** é uma preposição de origem latina que chegou ao espanhol pelo inglês. Indica confronto ou comparação: *el debate costo **versus** seguridad*. Seu uso se concentra em contextos especializados, como o jornalístico e o científico. Na língua comum, a recomendação é preferir *contra* ou *frente a*.
+
+**Vía** vem do substantivo *vía* e indica o lugar pelo qual se passa: *Volaremos a Fernando de Noronha **vía** Recife*. Também aparece com meios de transmissão, como em *señal **vía** satélite*. Na linguagem política, jurídica e jornalística, usa-se *vía* para o meio em geral (*compra **vía** crédito*). Esses usos não são errados, mas se prefere *mediante* ou *a través de*.
+
+Nos textos de prova, é comum a pergunta sobre o sinônimo dessas duas formas. Quem identifica o sentido pelo contexto resolve o item: *versus* opõe dois elementos, e *vía* aponta um caminho ou um canal. Ambas são invariáveis e aparecem diretamente antes do substantivo, sem artigo obrigatório.
 
 ## Locuções Prepositivas na Língua Espanhola
 
-As locuções prepositivas funcionam como conectivos relacionais equivalentes a preposições simples:
+Locução prepositiva é um grupo de palavras que funciona como uma preposição única; em espanhol, *locución preposicional* (no plural, *locuciones preposicionales*). Quase sempre termina em preposição. As escolares costumam ser agrupadas em lugar (*delante de*), distância (*cerca de*, *lejos de*) e tempo (*antes de*, *después de*), mas há também as de causa e oposição.
 
-| Locução Prepositiva | Sentido Equivalente | Exemplo de Aplicação Prática |
-|---|---|---|
-| **a favor de** | Em defesa de | Votaron **a favor de** la nueva ley. |
-| **en contra de** | Em oposição a | Actuaron **en contra de** la violencia. |
-| **a través de** | Por meio de | Vieron el fuego **a través de** la niebla. |
-| **delante de** | Na frente física de | Formaron **delante de** la tribuna militar. |
-| **debajo de** | Embaixo de | El gato quedó **debajo de** la cama. |
-| **cerca de** | Próximo a | El destacamento está **cerca del** mercado. |
-| **alrededor de** | Em torno de / Cerca de | Había **alrededor de** cien personas en el banco. |
+| Locução | Sentido | Exemplo |
+| --- | --- | --- |
+| delante de, enfrente de | na frente de | La ambulancia está enfrente del mercado. |
+| detrás de | atrás de | El tanque queda detrás del taller. |
+| encima de, debajo de | em cima, embaixo | La llave estaba debajo del mapa. |
+| dentro de, fuera de | dentro, fora | Nadie puede quedarse dentro de la zona acordonada. |
+| al lado de, junto a | ao lado de | Se sentó junto a la puerta. |
+| cerca de, lejos de | perto, longe | Vivo cerca de la estación. |
+| antes de, después de | antes, depois | Firma antes de salir. |
+| a causa de, gracias a | por causa de, graças a | Se salvaron gracias a la alarma. |
+| a pesar de, en vez de | apesar de, em vez de | Siguió a pesar del cansancio. |
+| a favor de, en contra de | a favor, contra | Votaron en contra de la propuesta. |
+| a través de | através de, por meio de | Informan a través de la radio. |
+| alrededor de | ao redor de, cerca de | Había alrededor de cien personas. |
 
-> [!atencao]
-> A locução *alrededor de* expressa contorno espacial ou cálculo aproximado. Em provas de concurso, seu valor semântico de aproximação equivale a *cerca de*.
+As locuções que terminam em *de* se contraem com o artigo *el*: *cerca del hospital*. Com pronomes, usa-se a forma oblíqua depois de *de*: *delante de mí*, *detrás de ti*, *cerca de él*. Construções como *\*delante mío* ou *\*detrás tuyo* aparecem na fala, mas a norma culta as rejeita.
 
-## Exercício Resolvido
+Em *alrededor de*, o contexto decide entre o sentido espacial (*Caminaron alrededor del patio*) e o de quantidade aproximada (*alrededor de cincuenta metros*).
 
-A prática continuada de exercícios fixa o contraste entre *POR* e *PARA*.
+> [!pegadinha] Possessivo no lugar do pronome
+> *Delante de mí* é a forma correta. A alternativa com possessivo (*delante mío*) é distrator frequente. O teste: o núcleo *delante* é advérbio, e advérbio não recebe possessivo.
 
-> [!resolvido]
-> **(Adaptada)**
-> Assinale a alternativa que preenche correta e respectivamente as lacunas:
-> *"El destacamento partió _____ la zona forestal _____ combatir el fuego que fue provocado _____ negligencia humana."*
-> 
-> A) para — por — para
-> B) por — para — por
-> C) para — para — por
-> D) por — por — para
-> E) para — para — para
-> 
-> **Resolução passo a passo:**
-> 1. Na primeira lacuna (*partió _____ la zona*), temos destino geográfico. O destino exige **para** (*partir para*).
-> 2. Na segunda lacuna (*_____ combatir el fuego*), temos finalidade expressa por infinitivo. O objetivo exige **para** (*para combatir*).
-> 3. Na terceira lacuna (*provocado _____ negligencia*), temos causa motivadora. A causa exige **por** (*por negligencia*).
-> 4. Conclusão: A sequência correta é *para — para — por*.
-> 
-> **Gabarito definitivo: Alternativa C.**
+## Exercício resolvido: por, para e outras preposições
+
+Quando o item tem várias lacunas, classifique cada uma antes de olhar as alternativas. Pergunte: o termo indica causa, meio ou passagem (*por*), ou meta, destino e prazo (*para*)? Só depois compare as opções e elimine as que erram na primeira lacuna, o que costuma reduzir o conjunto à metade.
+
+> [!resolvido] Item inédito
+> *"La comisión viajó ___ Garanhuns ___ evaluar los daños causados ___ la tormenta."*
+>
+> A) por, por, para
+> B) para, por, para
+> C) para, para, por
+> D) por, para, para
+> E) para, para, para
+>
+> **Resolução**
+> 1. A primeira lacuna é o destino da viagem: *para* (também seria possível *a*, que não está nas opções).
+> 2. A segunda é a finalidade, diante de infinitivo: *para evaluar*.
+> 3. A terceira é o agente que causou o dano, depois de particípio: *por la tormenta*.
+>
+> **Resposta: C.**
 
 ## Mapa da seção
 
-| Preposição Estudada | Sentido Central | Exemplo Prático | Ponto de Atenção em Prova |
-|---|---|---|---|
-| **A** | Movimento / Acusativo de pessoa | Viaja a Madrid. Convocó a la capitana. | Obrigatória antes de pessoa determinada. |
-| **ANTE** | Perante / Diante de | Estaba parado ante el tribunal. | Uso formal em contexto forense e militar. |
-| **BAJO** | Sob / Posição inferior | El gato estaba bajo la cama. | Denota subordinação e tutela legal. |
-| **CABE** | Junto a / Perto de (arcaico) | Estaba cabe la torre norte. | Invariável; não confundir com verbo caber. |
-| **CON** | Companhia / Modo / Instrumento | Cenó con patatas fritas. Serenata con guitarra. | Gera *conmigo*, *contigo* e *consigo*. |
-| **CONTRA** | Oposição / Colisão | Chocó contra la valla de protección. | Indica hostilidade ou impacto mecânico. |
-| **DE** | Posse / Origem / Matéria | Copa de cristal. Perdi mi sapato. | Gera a contração *del* antes de *el*. |
+| Preposição | Ideia-chave | Cuidado na prova |
+| --- | --- | --- |
+| a | direção, momento, pessoa como objeto | *vi al jefe*, nunca *vi el jefe* |
+| ante, bajo, cabe | diante de, sob, junto a | *cabe* é antiga; *ante* não é *antes* |
+| con, contra | companhia e instrumento; oposição | *conmigo*, *contigo*, *consigo* |
+| de, desde | posse e origem; ponto de partida | *del*; evite *dequeísmo* |
+| en, entre | interior e transporte; meio de | *en autobús*; *entre tú y yo* |
+| hacia, hasta | rumo; limite | *hacia* não garante a chegada |
+| por, para | causa e meio; meta e destino | olhe o sentido, não a tradução |
+| según, so, sin | conforme; sob; falta | *según tú*; *so pena de* |
+| versus, vía, mediante | confronto; passagem; meio | prefira *contra* e *a través de* |
 
 ### Para fixar
 
-- As preposições são conectivos invariáveis que subordinam termos na oração.
-- A preposição *A* é obrigatória diante de objeto direto que representa pessoa determinada (*A pessoal*).
-- Objetos diretos formados por coisas inanimadas dispensam a preposição *A* no espanhol.
-- *ANTE* equivale a *diante de* ou *perante*, sendo comum no vocabulário jurídico e militar.
-- *BAJO* indica subordinação, dependência ou posição inferior física e hierárquica (*sob*).
-- A forma arcaica *CABE* significa *junto a*, conservando-se em textos poéticos e doutrinários antigos.
-- *CON* funde-se com pronomes em formas sintéticas consagradas como *conmigo*, *contigo* e *consigo*.
-- A preposição *DE* une-se com o artigo masculino singular *el*, formando a contração legítima *del*.
+- A gramática acadêmica reconhece 23 preposições, entre elas *durante*, *mediante*, *versus* e *vía*.
+- O objeto direto de pessoa determinada leva *a*; o de coisa não leva.
+- *A* + *el* forma *al*, e *de* + *el* forma *del*, salvo artigo de nome próprio.
+- *Según* e *entre* admitem o pronome reto (*según tú*, *entre tú y yo*).
+- *Con* gera *conmigo*, *contigo* e *consigo*.
+- *En* indica transporte (*en tren*), mas se diz *a pie* e *a caballo*.
+- *Hacia* indica direção aproximada, e *hasta* indica limite alcançado.
+- *Por* liga-se à causa, ao meio e ao agente; *para*, à finalidade, ao destino e ao prazo.
+- *Cabe* significa *junto a* e *so*, *sob*; ambas são de uso restrito.
+- Nas locuções, usa-se pronome oblíquo (*detrás de mí*), e não possessivo.

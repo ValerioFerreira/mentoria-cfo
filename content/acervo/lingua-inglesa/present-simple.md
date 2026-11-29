@@ -1,187 +1,178 @@
 ---
 id: "lingua-inglesa/present-simple"
 titulo: "Present simple"
-objetivo: "Construir sentenças negativas com *don't* e *doesn't*, neutralizando a terminação verbal."
+objetivo: "Formar e interpretar o present simple em afirmativas, negativas e perguntas, incluindo a terceira pessoa, be e there be."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a04", "paginas": "3-11"}]
 edital: ["geral:3.8a"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-73"
-fontes: ["Apostila teórica Aula 04 — MentorIA — consultado em 2026-11-01"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-10"
+fontes: ["Present simple, LearnEnglish (British Council) — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple — consultado em 2026-11-25", "Questions and negatives, LearnEnglish (British Council) — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives — consultado em 2026-11-25"]
+notas: "Texto reescrito. A regra ortográfica da terceira pessoa (-es, -ies) não consta das páginas abertas; segue a gramática de uso corrente."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a04/s01", "partes": "todas"}]
 blocos: [{"titulo": "Usos e Funções Semânticas do Simple Present", "trecho": "lingua-inglesa/a04/s01"}, {"titulo": "Regras de Flexão da Terceira Pessoa do Singular", "trecho": "lingua-inglesa/a04/s01"}, {"titulo": "Estrutura Interrogativa: O Emprego de Do e Does", "trecho": "lingua-inglesa/a04/s01"}, {"titulo": "Estrutura Negativa: O Emprego de Don't e Doesn't", "trecho": "lingua-inglesa/a04/s01"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-inglesa/a04/s01"}]
 ---
-O **Simple Present** expressa ações rotineiras e regulares, verdades gerais e horários fixos. Em concursos públicos, dominar a conjugação afirmativa, negativa e interrogativa é basilar para compreender textos e instruções técnicas.
-
-Nesta seção, vamos examinar a flexão da terceira pessoa do singular, as regras ortográficas, os auxiliares *do* e *does* e as particularidades com sentido de haver e existir (*there is / there are*).
+O **present simple** é o tempo das rotinas, dos fatos permanentes e dos horários marcados. Manuais, regulamentos, descrições de cargo e reportagens usam esse tempo o tempo todo. Na prova, o foco costuma ser a terminação da terceira pessoa do singular e o uso de *do* e *does* em perguntas e negativas, pontos em que um detalhe de forma separa a alternativa certa da errada.
 
 > [!objetivos]
-> - Identificar os usos do *Present Simple* para ações rotineiras, verdades gerais e eventos fixos.
-> - Aplicar as regras de terminação da terceira pessoa singular (*-s*, *-es*, *-ies*, *has*).
-> - Empregar os auxiliares *do* e *does* na formulação de perguntas com o verbo na forma base.
-> - Construir sentenças negativas com *don't* e *doesn't*, neutralizando a terminação verbal.
+> - Reconhecer os usos do *present simple* pelo contexto e pelos marcadores de tempo.
+> - Escrever a terceira pessoa do singular com *-s*, *-es*, *-ies* e *has*.
+> - Montar perguntas e negativas com *do* e *does*, e com *be* e *there be*.
+> - Posicionar os advérbios de frequência na frase.
 
 ## Usos e Funções Semânticas do Simple Present
 
-O presente simples abrange ações rotineiras, fatos atemporais e escalas pré-agendadas:
+O nome pode enganar. O *present simple* não indica, em regra, o que acontece neste instante. Para isso existe o *present continuous* (*am*, *is*, *are* + *-ing*). Os usos principais são estes.
 
-1. **Ações rotineiras e hábitos**: fatos cotidianos repetidos com frequência (*Pedro trabalha no centro e seus colegas trabalham no banco*; *He washes the car on Saturdays*; *He watches TV before dinner* — ele assiste à TV antes do jantar; *They study on Tuesdays* — às terças-feiras).
-2. **Verdades universais e leis científicas**: leis da natureza (*Water boils at 100 degrees Celsius*; *The sun rises in the east*).
-3. **Eventos futuros programados e horários fixos**: escalas e itinerários (*The train leaves at three o'clock* — o trem parte às três horas).
-4. **Instruções e estados na sala de aula**: referindo-se a orientações e manuais (*The teacher explains the rules in the classroom referring to the notes*). À noitinha, ele faz anotações de estudo (*In the evening, he takes notes*).
+| Uso | Exemplo próprio | Pista comum |
+| --- | --- | --- |
+| Hábito e rotina | *Ana checks the radios every morning.* | *every day*, *on Fridays* |
+| Estado ou situação atual | *My brother lives in Olinda.* | verbos como *live*, *like*, *know* |
+| Verdade geral | *Heat expands metals.* | frases sem data |
+| Horário fixo no futuro | *The course starts on 3 March.* | calendário, tabela de horários |
+| Futuro depois de *if*, *when*, *before* | *Call me when you arrive.* | conjunção de tempo ou condição |
+| Instruções e resumos | *You press the red button.* *The film ends in a rescue.* | manuais, narrativas |
 
-```mermaid Usos Semanticos do Simple Present
-flowchart TD
-    SP["Usos do Simple Present"] --> R["Acoes Rotineiras:<br>Pedro trabalha; on Tuesdays"]
-    SP --> V["Verdades e Leis:<br>water boils at 100°C"]
-    SP --> H["Horarios Fixos:<br>the train leaves at three o'clock"]
-    SP --> E["Instrucao e Sala:<br>teacher in the classroom"]
-```
+Os **advérbios de frequência** reforçam a ideia de rotina: *always* (sempre), *usually* (geralmente), *often* (com frequência), *sometimes* (às vezes), *rarely* (raramente) e *never* (nunca). Eles vêm **antes do verbo principal** e **depois do verbo *be***:
 
-Marcadores temporais: *always*, *usually*, *on Tuesdays* (às terças), *every day*, *at three o'clock*, *in the evening* (à noitinha). Dê uma olhada atenta nessas pistas contextuais.
+- *The guard usually locks the gate at ten.* (O vigia geralmente tranca o portão às dez.)
+- *The guard is usually calm.* (O vigia costuma ser calmo.)
+- *Does she often work on Sundays?* (Ela trabalha com frequência aos domingos?)
 
----
+Essas pistas ajudam a reconhecer atividades rotineiras num texto. Dê atenção também a expressões como *in the morning* (de manhã), *in the evening* (à noitinha) e *before dinner* (antes do jantar).
+
+Expressões mais longas, como *twice a week* (duas vezes por semana), costumam ir para o fim da frase: *We train twice a week.*
+
+> [!atencao] Never já é negativo
+> *Never* dispensa *not*. Escreve-se *He never drinks coffee*, e o verbo mantém o *-s*, porque a frase é afirmativa na forma.
 
 ## Regras de Flexão da Terceira Pessoa do Singular
 
-Na forma afirmativa do *Simple Present*, os pronomes *I*, *you* (você ou vocês), *we* e *they* utilizam o verbo em sua **forma base** (*I work*, *they work* — eles trabalham). Apenas a **terceira pessoa do singular** (*he*, *she*, *it*, como Pedro) recebe terminação flexiva:
+Na afirmativa, *I*, *you*, *we* e *they* usam a **forma base**, isto é, o infinitivo sem *to*: *I work*, *they work*. Com *he*, *she*, *it* ou um nome singular, o verbo recebe uma terminação.
 
-- **Regra geral**: adiciona-se o sufixo **-s** ao verbo base (*work -> works*; *speak -> speaks*; *refer -> refers*; Pedro trabalha -> *Pedro works*).
-- **Verbos terminados em -s, -ss, -sh, -ch, -x, -z e -o**: recebem **-es** (*wash -> washes*; *watch -> watches*; *go -> goes*; *do -> does*). Exemplos: *He washes the car* (ele lava o carro); *He watches TV before dinner* (ele assiste à TV antes do jantar).
-- **Verbos terminados em consoante + y**: elimina-se o *y* e adiciona-se **-ies** (*study -> studies*; *carry -> carries*).
-- **Verbos terminados em vogal + y**: recebem apenas **-s**, sem exceção (*play -> plays*; *stay -> stays*).
-- **Verbo have e o sentido de existir**: *have* torna-se **has** (*Pedro has notes*); o verbo existencial emprega **there is** (singular) e **there are** (plural) no sentido de haver e existir na sala (*in the classroom*).
+| Final do verbo | Regra | Exemplos |
+| --- | --- | --- |
+| Maioria | acrescenta *-s* | *work* → *works*; *read* → *reads* |
+| *-s*, *-ss*, *-sh*, *-ch*, *-x*, *-z* | acrescenta *-es* | *miss* → *misses*; *push* → *pushes*; *fix* → *fixes* |
+| *go* e *do* | acrescenta *-es* | *goes*; *does* |
+| Consoante + *y* | troca *y* por *-ies* | *carry* → *carries*; *fly* → *flies* |
+| Vogal + *y* | só *-s* | *play* → *plays*; *stay* → *stays* |
+| *have* | forma própria | *has* |
 
-| Pronome Sujeito | Verbo Regular (*work*) | Verbo em Chave (*watch*) | Consoante + y (*study*) | Verbo Irregular (*have*) |
-|---|---|---|---|---|
-| *I / You* (vocês) | *work* (trabalham) | *watch* (assistem) | *study* | *have* |
-| *He / She / It* (Pedro) | *works* (trabalha) | *watches* (assiste) | *studies* | *has* |
-| *We / They* | *work* (trabalham) | *watch* | *study* | *have* |
+Veja o verbo *work* (trabalhar) em todas as pessoas:
+
+| Sujeito | Forma | Tradução |
+| --- | --- | --- |
+| I | *I work* | eu trabalho |
+| you | *you work* | você trabalha; vocês trabalham |
+| he, she, it | *he works* | ele trabalha; ela trabalha |
+| we | *we work* | nós trabalhamos |
+| they | *they work* | eles trabalham; elas trabalham |
+
+Exemplos em contexto:
+
+- *The crew leader watches the map.* (O chefe da equipe observa o mapa.)
+- *My neighbor washes his motorbike on Saturdays.* (Meu vizinho lava a moto aos sábados.)
+- *The pilot flies to Petrolina on Tuesdays.* (O piloto voa para Petrolina às terças.)
+- *Pedro takes notes in the classroom.* (Pedro faz anotações na sala de aula.)
+- *The unit has two boats.* (A unidade tem dois barcos.)
+
+Repare que o dia da semana no plural (*on Mondays*, *on Tuesdays*) indica repetição: toda segunda, toda terça. A expressão de horário *o'clock* acompanha horas cheias, como em *The shift starts at seven o'clock.*
+
+O sujeito pode vir disfarçado. *Everyone*, *each officer* e *the fire department* são singulares: *Everyone knows the code.* Já *people* e *police* são plurais: *People complain*, *the police investigate*.
 
 > [!bizu]
-> Dê uma olhada: *play* vira *plays* por causa da vogal antes do *y*. Já *study* vira *studies* porque o *y* segue consoante. Não confunda essa terminação com a regra de plural dos substantivos.
+> O *-s* é "de um só": nome singular não ganha *-s*, mas o verbo dele ganha. *The siren rings*, *the sirens ring*.
 
----
+## Present Simple de To Be e There Be
+
+*Be* é a exceção. Tem três formas no presente e dispensa auxiliar.
+
+| Sujeito | Afirmativa | Negativa | Pergunta |
+| --- | --- | --- | --- |
+| I | *I am ready* | *I am not ready* | *Am I ready?* |
+| he, she, it | *It is open* | *It isn't open* | *Is it open?* |
+| you, we, they | *They are here* | *They aren't here* | *Are they here?* |
+
+***There be*** indica que algo existe ou está presente. Usa-se *there is* antes de nome singular ou incontável e *there are* antes de plural:
+
+- *There is a first-aid kit in the car.* (Há um estojo de primeiros socorros no carro.)
+- *There are twelve students in this classroom.* (Há doze alunos nesta sala de aula.)
+- *There isn't any water in the tank.* (Não existe água no tanque; o tanque está vazio.)
+- *Is there a pharmacy near here? Yes, there is.* (Existe uma farmácia aqui perto?)
+
+O verbo *haver*, no sentido de existir, não se traduz por *have*. *Há um problema* é *There is a problem*.
+
+Na pergunta, o *be* passa para a frente de *there*. Na negativa, *not* vem depois do verbo.
 
 ## Estrutura Interrogativa: O Emprego de Do e Does
 
-Para formular perguntas no *Simple Present*, utilizam-se os auxiliares **do** e **does** antes do sujeito da oração:
+Com os demais verbos, a pergunta precisa de um auxiliar antes do sujeito:
 
-1. **Emprego de *Do***: utilizado para *I*, *you* (você ou vocês), *we* e *they*. Exemplo: *Do they work here?* (eles trabalham aqui?); *Do you take notes in the classroom?* (vocês fazem anotações na sala?).
-2. **Emprego de *Does***: utilizado para a terceira pessoa singular (*he*, *she*, *it*). Exemplo: *Does Pedro work at three o'clock?* (Pedro trabalha às três horas?); *Does he wash the car before dinner?* (ele lava o carro antes do jantar?).
+    Do  + I / you / we / they  + forma base?
+    Does + he / she / it       + forma base?
 
-```mermaid Estrutura da Pergunta no Present Simple
-flowchart LR
-    A["Auxiliar:<br>Do / Does"] + B["Sujeito:<br>Pedro / they / you"] + C["Verbo Base sem -s:<br>work / wash"] + D["Complemento?<br>at three o'clock?"] --> E["Does Pedro work at three o'clock?"]
-```
+- *Do you work night shifts? Yes, I do.*
+- *Does the clerk speak Spanish? No, she doesn't.*
+- *What time does the museum open?*
+- *How often do they test the alarm?*
 
-> [!pegadinha]
-> Ao usar o auxiliar *does* na interrogação, o verbo principal volta compulsoriamente para a forma base, perdendo as terminações *-s*, *-es* ou *-ies*. Escrever *Does Pedro works?* é erro grave. O correto é *Does Pedro work?*.
+Palavras como *what*, *where* e *how often* vêm antes do auxiliar. Quando a palavra interrogativa é o próprio **sujeito**, não há auxiliar e o verbo mantém a terminação: *Who keeps the keys?* (Quem guarda as chaves?).
 
-Com *there is* e *there are*, não se usa auxiliar: realiza-se a inversão direta (*Is there a train at three o'clock?*; *Are there notes in the classroom?* — há anotações na sala?).
-
-> [!atencao]
-> As estruturas *there is* e *there are* expressam o sentido de haver e existir. Em perguntas, inverta para *Is there?* ou *Are there?*.
-
----
+> [!pegadinha] O -s que some
+> Em *Does the clerk speaks Spanish?* o erro está em *speaks*. O *does* já marca a terceira pessoa, e o verbo volta à forma base: *Does the clerk speak Spanish?*
 
 ## Estrutura Negativa: O Emprego de Don't e Doesn't
 
-A construção de sentenças negativas requer os operadores auxiliares **don't** (*do not*) ou **doesn't** (*does not*):
+A negativa usa *do not* (*don't*) ou *does not* (*doesn't*) antes da forma base:
 
-- **Para *I*, *you* (você ou vocês), *we*, *they***: utiliza-se **don't** (*They don't work on Tuesdays* — eles não trabalham às terças; *You don't take notes*).
-- **Para *he*, *she*, *it* (como Pedro)**: utiliza-se **doesn't** (*Pedro doesn't wash the car at three o'clock*; *He doesn't watch TV before dinner*).
+- *We don't accept cash.*
+- *Carlos doesn't smoke.*
+- *My daughter doesn't do her homework at night.*
 
-```mermaid Estrutura da Negacao no Present Simple
-flowchart LR
-    A["Sujeito:<br>Pedro / They"] + B["Auxiliar Negativo:<br>doesn't / don't"] + C["Verbo Base:<br>work / wash"] + D["Complemento:<br>before dinner"] --> E["Pedro doesn't work before dinner."]
-```
+No último exemplo, o primeiro *do* é auxiliar e o segundo é o verbo principal. O mesmo ocorre com *have* no sentido de posse: *He doesn't have a spare key.*
 
-Após o operador *doesn't*, o verbo principal permanece em sua forma base (*Pedro doesn't work*, e jamais *Pedro doesn't works*). Dê uma olhada no quadro comparativo:
+Compare os três tipos de frase com o mesmo sujeito:
 
-| Tipo de Frase | Sujeito 1ª/2ª Pessoa e Plural (*They / You*) | Sujeito 3ª Pessoa Singular (*Pedro / He*) |
-|---|---|---|
-| Afirmativa | *They work on Tuesdays.* (trabalham) | *Pedro works at three o'clock.* (trabalha) |
-| Negativa | *They don't work before dinner.* | *Pedro doesn't wash the car.* (não lava) |
-| Interrogativa | *Do you take notes in the classroom?* | *Does Pedro watch TV at night?* (assiste) |
+- Afirmativa: *The doctor lives here.* (A médica mora aqui.)
+- Negativa: *The doctor doesn't live here.* (A médica não mora aqui.)
+- Pergunta: *Does the doctor live here?* (A médica mora aqui?)
 
----
+A resposta curta acompanha o auxiliar da pergunta: *Yes, she does* ou *No, she doesn't*. Repetir o verbo principal na resposta curta (*Yes, she lives*) é incomum e costuma aparecer como alternativa errada.
+
+Com *go* e *do* na negativa, a terminação *-es* também some: *He goes by bus* passa a *He doesn't go by bus*; *She does the laundry* passa a *She doesn't do the laundry*.
 
 ## Exercícios Práticos e Questões Comentadas
 
-### Questão 1 (Adaptada)
-Consider the sentence: "The security officer **carries** specialized equipment and **inspects** the perimeter every morning". The correct negative form of this sentence is:
-A) The security officer doesn't carries specialized equipment and doesn't inspects the perimeter.
-B) The security officer don't carry specialized equipment and don't inspect the perimeter.
-C) The security officer doesn't carry specialized equipment and doesn't inspect the perimeter.
-D) The security officer not carry specialized equipment and not inspect the perimeter.
-E) The security officer isn't carry specialized equipment and isn't inspect the perimeter.
+> [!resolvido] Passar para a negativa e para a pergunta
+> Frase: *The inspector carries a tablet and checks every exit.*
+> O sujeito é singular, e os verbos estão na terceira pessoa (*carries*, *checks*). Na negativa, entra *doesn't* e os verbos voltam à base: *The inspector doesn't carry a tablet and doesn't check every exit.* Na pergunta: *Does the inspector carry a tablet and check every exit?*
 
-**Gabarito: C**
-
-**Comentário detalhado:**
-O sujeito "The security officer" corresponde à terceira pessoa do singular (*he* ou *she*). Na negativa do *Simple Present*, o auxiliar obrigatório é *does not* ou *doesn't*. Ao introduzir o auxiliar negativo, os verbos voltam à forma base (*carries* torna-se *carry*, e *inspects* torna-se *inspect*). A alternativa C está correta.
-
----
-
-### Questão 2 (Adaptada)
-Assinale a opção em que a pergunta e a resposta curta no presente simples estão gramaticalmente corretas:
-A) Does they work at three o'clock? Yes, they does.
-B) Do Pedro washes the car before dinner? No, he don't.
-C) Does Pedro work at three o'clock? Yes, he does.
-D) Do he wash the car at three o'clock? Yes, he do.
-E) Does Pedro works in the evening? No, he doesn't.
-
-**Gabarito: C**
-
-**Comentário detalhado:**
-Pedro é terceira pessoa singular (*he*), exigindo o auxiliar *does* e o verbo na forma base *work*. A resposta curta afirmativa correspondente é *Yes, he does*. A opção C é a única correta.
-
----
-
-### Questão 3 (Inédita)
-In the sentence "The teacher **explains** the guidelines, referring to the official notes in the classroom", the verb form "explains" represents:
-A) Past Simple, expressing a concluded historical event.
-B) Present Simple, 3rd person singular agreeing with "the teacher".
-C) Present Continuous, describing an action occurring right now.
-D) Present Perfect, connecting past experiences to the present.
-E) Future Simple with will, indicating an impending duty.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-A terminação *-s* em *explains* indica a flexão de terceira pessoa singular no *Present Simple*, concordando com o sujeito *the teacher*. A alternativa B está correta.
-
----
+> [!resolvido] Identificar o uso
+> Frase: *The ferry leaves at 6 a.m. tomorrow.*
+> *Tomorrow* aponta para o futuro, mas o verbo está no *present simple*. Trata-se de um horário fixado em tabela. A frase não é erro de tempo.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual do Simple Present
-flowchart TD
-    SP["Simple Present"] --> USOS["Usos: Acoes Rotineiras, Leis Naturais, Horarios Fixos"]
-    SP --> AFIR["Afirmativa: Base (I/You/We/They) e Flexao -s/-es/-ies (He/She/It)"]
-    SP --> NEG["Negativa: don't + base / doesn't + base"]
-    SP --> INT["Interrogativa: Do / Does + sujeito + base?"]
-    
-    AFIR --> A1["Verbos em s, ss, sh, ch, x, z, o recebem -es (watches, goes)"]
-    AFIR --> A2["Consoante + y vira -ies (studies); Have vira has"]
-    NEG --> N1["Doesn't anula a desinencia -s do verbo"]
-    INT --> I1["Does neutraliza o verbo para a forma base"]
-```
+O quadro reúne forma e uso.
 
----
+| Ponto | Regra |
+| --- | --- |
+| Usos | rotina, estado, verdade geral, horário fixo |
+| Afirmativa | base com *I, you, we, they*; *-s/-es/-ies* com *he, she, it* |
+| Negativa | *don't* ou *doesn't* + base |
+| Pergunta | *do* ou *does* + sujeito + base |
+| *be* e *there be* | invertem na pergunta e recebem *not* |
 
 ### Para fixar
 
-- **Usos fundamentais**: expressa ações rotineiras, fatos gerais permanentes, leis científicas e horários agendados.
-- **Forma base**: empregada para *I*, *you*, *we* e *they* sem desinência adicional (*work*, *study*).
-- **Flexão de terceira pessoa**: *he*, *she* e *it* recebem **-s** na forma afirmativa regular (*works*, *refers*).
-- **Terminações em -es**: aplicada a verbos terminados em *s, ss, sh, ch, x, z* e *o* (*washes*, *watches*, *goes*).
-- **Troca de consoante + y**: o *y* precedido de consoante é substituído por **-ies** (*studies*, *carries*).
-- **Vogal + y e verbo have**: vogal + *y* recebe apenas **-s** (*plays*); *have* vira **has**; e há sentido de existir com *there is/are*.
-- **Perguntas com do e does**: posiciona-se *do* ou *does* antes do sujeito com o verbo principal na forma base.
-- **Negações com don't e doesn't**: antecede o verbo principal na forma base (*Pedro doesn't work*).
-- **Neutralização do verbo**: o verbo principal perde compulsoriamente a terminação flexiva após *does* e *doesn't*.
+- O *present simple* expressa hábitos, estados, verdades gerais e horários fixos.
+- Só a terceira pessoa do singular recebe terminação na afirmativa.
+- Consoante + *y* vira *-ies*; vogal + *y* recebe apenas *-s*.
+- *Have* torna-se *has* com *he*, *she* e *it*.
+- Depois de *does* e *doesn't*, o verbo fica na forma base.
+- Quando *who* ou *what* é sujeito, não se usa *do* na pergunta.
+- *Be* e *there be* formam perguntas e negativas sem auxiliar.
+- Advérbios de frequência ficam antes do verbo principal e depois de *be*.

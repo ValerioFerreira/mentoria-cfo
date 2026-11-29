@@ -1,0 +1,50 @@
+{
+  "secao": "fisica/conceitos-fundamentais-cinematica-escalar",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-34",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m01/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2562377",
+      "gabarito": "C",
+      "alternativas": {
+        "A": "Incorreta. 20,32 m/s também evitaria a multa, mas não é o valor-limite que o cálculo dá; o máximo permitido na segunda metade é ≈ 21,43 m/s.",
+        "B": "Incorreta. 20,75 m/s também evitaria a multa, mas não é o limite pedido; o máximo permitido é 200/(28/3) ≈ 21,43 m/s.",
+        "C": "Correta. o tempo mínimo total é 16 s; a segunda metade dispõe de 16 − 20/3 = 28/3 s, e 200/(28/3) ≈ 21,43 m/s.",
+        "D": "Incorreta. a 22,64 m/s a segunda metade levaria menos de 9,33 s, o tempo total ficaria abaixo de 16 s e a média passaria de 25 m/s.",
+        "E": "Incorreta. a 23,56 m/s o tempo total ficaria abaixo de 16 s, e a velocidade média superaria o limite de 25 m/s."
+      },
+      "comentario": "Para a velocidade média nos 400 m não passar de 25 m/s, o tempo total tem de ser de pelo menos 400/25 = 16 s. A primeira metade, 200 m a 30 m/s, levou 200/30 = 20/3 ≈ 6,67 s. Sobram, no mínimo, 16 − 20/3 = 28/3 ≈ 9,33 s para a segunda metade. Assim, a velocidade média nos últimos 200 m pode ser no máximo 200/(28/3) = 600/28 ≈ 21,43 m/s. Note que não se tira a média simples de 30 e v: como as metades têm a mesma distância e tempos diferentes, a média é harmônica.",
+      "trecho": "fisica/a01/s01"
+    },
+    {
+      "id": "tec_2627336",
+      "gabarito": "E",
+      "alternativas": {
+        "A": "Incorreta. O valor 200 km decorre de multiplicar 80 por 2,5 h sem somar a constante inicial da equação.",
+        "B": "Incorreta. 225 km não sai da função; s(2,5) = 80 · 2,5 + 10 = 210 km.",
+        "C": "Incorreta. 190 km corresponderia a t = 2,25 h (2h15min); para 2h30min = 2,5 h, s = 210 km.",
+        "D": "Incorreta. 170 km = 80 · 2 + 10 esquece os 30 minutos; 2h30min = 2,5 h, e s = 210 km.",
+        "E": "Correta. com t = 2,5 h, s = 80 · 2,5 + 10 = 210 km."
+      },
+      "comentario": "O enunciado traz s(x) = 80s + 10, com erro de digitação; pelo texto, a função é s(t) = 80t + 10, com s em quilômetros e t em horas. É a função horária de um movimento uniforme: o termo 10 é a posição inicial (10 km) e o coeficiente 80 é a velocidade constante (80 km/h). O tempo 2h30min equivale a 2,5 h, pois 30 min = 0,5 h. Substituindo: s(2,5) = 80 · 2,5 + 10 = 200 + 10 = 210 km.",
+      "trecho": "fisica/a01/s01"
+    },
+    {
+      "id": "tec_1407963",
+      "gabarito": "D",
+      "alternativas": {
+        "A": "Incorreta. o item 1 é falso (v − X = 73 e a − v = 70), e os itens 2 e 4 são verdadeiros.",
+        "B": "Incorreta. o item 3 é verdadeiro, pois v(8)/v(4) = 9510/1110 ≈ 8,57.",
+        "C": "Incorreta. o item 1 é falso: em t = 2 s, v − X = 126 − 53 = 73 e a − v = 196 − 126 = 70.",
+        "D": "Correta. item 1 falso (73 e 70), item 2 verdadeiro (16.155 − 59 = 16.096 m), item 3 verdadeiro (≈ 8,57) e item 4 verdadeiro (3652 − 868 = 2784).",
+        "E": "Incorreta. os itens 2, 3 e 4 são verdadeiros; só o item 1 é falso."
+      },
+      "comentario": "Derivando a posição X = 5t⁴ − 4t³ + 2t² + 6t − 15, obtêm-se v = 20t³ − 12t² + 4t + 6 e a = 60t² − 24t + 4. Item 1: em t = 2 s, X = 80 − 32 + 8 + 12 − 15 = 53, v = 160 − 48 + 8 + 6 = 126 e a = 240 − 48 + 4 = 196; v − X = 73 (e não 18) e a − v = 70 (e não 26): falso. Item 2: v é sempre positiva, então o espaço percorrido é a variação da posição. No 2º segundo (de t = 1 a t = 2), 53 − (−6) = 59 m; no 10º (de t = 9 a t = 10), 46.245 − 30.090 = 16.155 m; a diferença, em módulo, é 16.096 m: verdadeiro. Item 3: v(8) = 9510 e v(4) = 1110; 9510/1110 ≈ 8,57, que o item aproxima para 8,56: verdadeiro. Item 4: a(8) = 3652 e a(4) = 868; 3652 − 868 = 2784: verdadeiro. Sequência: F – V – V – V.",
+      "trecho": "fisica/a01/s01"
+    }
+  ]
+}

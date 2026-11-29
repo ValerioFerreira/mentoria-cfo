@@ -110,7 +110,7 @@ A oposição pode ocorrer por raízes lexicais distintas ou pela adição de pre
 - Formação por prefixação: *activo* / *inactivo*, *fácil* / *difícil*, *legal* / *ilegal*, *posible* / *imposible*.
 
 > [!bizu]
-> Na leitura de textos militares e jurídicos, antônimos contextuais enfatizam dilemas operacionais. A oposição estabelece balizas entre o agir lícito e o desvio de conduta. Sempre confira se o par oposto mantém o mesmo registro formal da mensagem.
+> Na leitura de textos oficiais e jurídicos, antônimos contextuais enfatizam dilemas operacionais. A oposição estabelece balizas entre o agir lícito e o desvio de conduta. Sempre confira se o par oposto mantém o mesmo registro formal da mensagem.
 
 | Vocábulo Positivo | Antônimo Direto | Frase Ilustrativa de Contraste |
 |---|---|---|

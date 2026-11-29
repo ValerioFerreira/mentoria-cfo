@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+
+## Resposta do autor
+
+1. Remissões ao material-base: nenhuma permanece no texto ou nas fontes, que listam apenas o que foi aberto.
+2. Exemplos próprios no lugar dos anteriores; o quadro sobre ouro e quilates, que reproduzia exemplo alheio, foi removido.
+3. Revalidado sem erros; status PRONTO_PARA_REVISAO. Costura feita (abertura, objetivos, Mapa e Para fixar). Correções de conteúdo: definição do mol atualizada para a de 2019, volume molar com as três condições, parte nova de grandezas e densidade, Fixação refeita com questões reais.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral (MÉDIA, maior risco). Conferidos: definição do mol de 2019 (6,02214076e23 exatos), contagens internas (H2SO4, Al2(SO4)3, O3), CO2 do extintor 150 mol, 180 g de água (6,0e24 moléculas; 1,2e25 H), NH3 x O2, M do ar ≈ 29, M = 44 por 0,25 mol, 0,9 g de água, volumes molares (22,4/22,7/24,5 L), densidades do CO2 e do CH4, 112 L de NH3, conversões de unidades e de volume, densidade por deslocamento (2,7 g/mL), tonel 160 kg, exercício integrado (4 mol; 89,6 L; 1,96 g/L). Fixação: gabaritos conferidos com o banco. Sem correções.

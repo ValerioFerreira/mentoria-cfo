@@ -1,7 +1,7 @@
 ---
 id: "lingua-espanhola/heterossemanticos-falsos-cognatos"
 titulo: "Heterossemânticos e falsos cognatos"
-objetivo: ""
+objetivo: "Identificar os falsos amigos entre espanhol e português e dar o sentido correto pelo contexto."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a13", "paginas": "31-40"}, {"aula": "lingua-espanhola/a13", "paginas": "44-55"}]
 edital: ["geral:11.4"]
@@ -10,12 +10,17 @@ status: "APROVADO"
 autor: "AGENTE-MATC-58, AGENTE-MATC-54"
 fontes: ["Real Academia Española (RAE). Diccionario de la lengua española. 23ª ed. Madrid: Espasa, 2014.", "Seco, Manuel. Diccionario de dudas y dificuldades de la lengua española. Madrid: Espasa-Calpe, 2011.", "Seco, Manuel. Diccionario de dudas y dificultades de la lengua española. Madrid: Espasa-Calpe, 2011.", "REAL ACADEMIA ESPAÑOLA; ASOCIACIÓN DE ACADEMIAS DE LA LENGUA ESPAÑOLA. Nueva gramática de la lengua española. Madrid: Espasa, 2009. · Espasa · consultado em 2026-10-31", "GÓMEZ TORREGO, Leonardo. Gramática didáctica del español. Madrid: SM, 2007. · SM · consultado em 2026-10-31"]
 notas: "lingua-espanhola/a11/s03: Cobertura da fonte em 0.51 justificada pelo foco direcionado em coesao, coerencia e niveis de linguagem da norma culta, descartando exemplos dispersos de apostilas antigas."
-costura: "pendente"
-origem: [{"trecho": "lingua-espanhola/a13/s03", "partes": ["Heterossemânticos: Os Falsos Amigos de Significado"]}, {"trecho": "lingua-espanhola/a13/s04", "partes": "todas"}, {"trecho": "lingua-espanhola/a11/s03", "partes": ["Falsos Cognatos Essenciais (Heterosemánticos)"]}]
-blocos: [{"titulo": "Heterossemânticos: Os Falsos Amigos de Significado", "trecho": "lingua-espanhola/a13/s03"}, {"titulo": "Falsos Cognatos e o Fenômeno da Paronímia Interlinguística", "trecho": "lingua-espanhola/a13/s04"}, {"titulo": "Falsos Cognatos em Verbos, Ações e Procedimentos", "trecho": "lingua-espanhola/a13/s04"}, {"titulo": "Falsos Cognatos em Objetos, Alimentação e Conectores Textuais", "trecho": "lingua-espanhola/a13/s04"}, {"titulo": "Falsos Cognatos Essenciais (Heterosemánticos)", "trecho": "lingua-espanhola/a11/s03"}]
+costura: "feita"
+origem: [{"trecho": "lingua-espanhola/a13/s03", "partes": ["Heterossemânticos: Os Falsos Amigos de Significado"]}, {"trecho": "lingua-espanhola/a13/s04", "partes": "todas"}, {"trecho": "lingua-espanhola/a11/s03", "partes": ["Glossário essencial e como a banca cobra"]}]
+blocos: [{"titulo": "Heterossemânticos: Os Falsos Amigos de Significado", "trecho": "lingua-espanhola/a13/s03"}, {"titulo": "Falsos Cognatos e o Fenômeno da Paronímia Interlinguística", "trecho": "lingua-espanhola/a13/s04"}, {"titulo": "Falsos Cognatos em Verbos, Ações e Procedimentos", "trecho": "lingua-espanhola/a13/s04"}, {"titulo": "Falsos Cognatos em Objetos, Alimentação e Conectores Textuais", "trecho": "lingua-espanhola/a13/s04"}, {"titulo": "Glossário essencial e como a banca cobra", "trecho": "lingua-espanhola/a11/s03"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Os heterossemânticos, ou falsos amigos, são palavras escritas de forma igual ou parecida nos dois idiomas, mas com sentidos diferentes. São o grupo que mais derruba o candidato na interpretação, porque a tradução automática parece fazer sentido. As questões trocam o sentido da palavra numa frase de contexto e esperam que o leitor perceba a armadilha.
 
+> [!objetivos]
+> - Reconhecer os falsos amigos mais frequentes, agrupados por tema.
+> - Usar o contexto da frase para confirmar ou descartar a tradução literal.
+> - Distinguir cognato verdadeiro de falso cognato.
+> - Resolver itens de prova que exploram falsos amigos.
 ## Heterossemânticos: Os Falsos Amigos de Significado
 
 Os vocábulos heterossemânticos constituem o grupo mais perigoso para a interpretação textual. Trata-se de palavras que possuem grafia e pronúncia semelhantes ou idênticas nas duas línguas, mas ostentam **significados completamente divergentes**.
@@ -72,7 +77,7 @@ Para fixação consolidada, os principais falsos cognatos dividem-se em núcleos
 - *cola*: fila de pessoas esperando atendimento ou cauda de animais.
 - *polvo*: substância pulverizada em pó ou poeira acumulada. O molusco marinho de oito tentáculos é o *pulpo*.
 - *sótano*: pavimento subterrâneo de um edifício, o **porão**. O sótão no topo do telhado é o *desván*.
-- *ronda*: rodada de bebidas ou patrulha motorizada militar.
+- *ronda*: rodada de bebidas ou patrulha motorizada.
 
 > [!bizu]
 > Memorize os pares de oposição semântica cruzada:
@@ -80,7 +85,6 @@ Para fixação consolidada, os principais falsos cognatos dividem-se em núcleos
 > - *Presunto* em espanhol é suposto; *Presunto* em português vira *jamón*.
 > - *Rojo* em espanhol é vermelho; *Roxo* em português vira *morado*.
 > - *Largo* em espanhol é comprido; *Largo* em português vira *ancho*.
-
 
 ### Tabela Complementar de Falsos Cognatos Frequentes
 
@@ -112,8 +116,7 @@ A leitura acrítica de um texto em língua espanhola induz o candidato a traduzi
 
 Para neutralizar essa armadilha, o método analítico recomenda isolar o termo na oração e conferir sua compatibilidade lógica com o predicado. Caso a tradução espontânea gere incoerência com o tema central do parágrafo, deve-se acionar o repertório dos falsos amigos.
 
-A paronímia produz efeitos enganosos. O leitor supõe identidade em termos como extraordinário, mas sutilezas mudam o juízo. Um evento qualificado como *espantoso* em espanhol não expressa algo grandioso ou extraordinário no sentido positivo, mas algo medonho, horrível ou assustador. Da mesma forma, insultar ou desrespeitar autoridades estrangeiras pode decorrer do emprego inadvertido de termos de tom vulgar. Na leitura de laudos e vídeos periciais, o oficial militar deve discernir com precisão a intenção do emissor.
-
+A paronímia produz efeitos enganosos. O leitor supõe identidade em termos como extraordinário, mas sutilezas mudam o juízo. Um evento qualificado como *espantoso* em espanhol não expressa algo grandioso ou extraordinário no sentido positivo, mas algo medonho, horrível ou assustador. Da mesma forma, insultar ou desrespeitar autoridades estrangeiras pode decorrer do emprego inadvertido de termos de tom vulgar. Na leitura de laudos e vídeos periciais, o servidor deve discernir com precisão a intenção do emissor.
 
 ```mermaid Raciocínio de decodificação de falsos cognatos
 flowchart LR
@@ -157,7 +160,6 @@ Os verbos concentram divergências que afetam a descrição de ordens e ocorrên
 - *edificio*: construção vertical urbana, o prédio residencial ou comercial. O termo *predio* remete a terreno rústico ou imóvel de campo.
 - *polvo*: poeira em suspensão ou substância em pó, enquanto o molusco marinho com tentáculos é o *pulpo*.
 
-
 No cotidiano, termos de vestuário e alimentação divergem expressivamente:
 
 - *carpeta*: pasta para papéis, documentos e processos administrativos.
@@ -180,14 +182,10 @@ Nos conectores e expressões temporais, a atenção deve ser redobrada para mant
 > - *un billón* em espanhol equivale a **um trilhão** (escala longa internacional).
 > Esse detalhe quantitativo aparece com frequência em textos sobre finanças e economia pública.
 
-
-
-
 - *estufa*: aquecedor doméstico de ambiente. A estufa de plantas traduz-se como *invernadero*.
 - *olla*: panela de cozinha. O forno de assar é o *horno*.
 - *batata*: batata-doce, enquanto a batata comum inglesa é a *patata*.
 - *cometa*: corpo celeste com cauda (o cometa é masculino; a pipa de empinar é *la cometa* feminina).
-
 
 - *tarjeta*: cartão de crédito comercial.
 - *pendiente*: brinco de orelha ou pendência.
@@ -201,7 +199,7 @@ Nos conectores e expressões temporais, a atenção deve ser redobrada para mant
 - *garrafa*: garrafão ou jarro de água.
 - *salsa*: molho culinário.
 
-## Falsos Cognatos Essenciais (Heterosemánticos)
+## Glossário essencial e como a banca cobra
 
 A proximidade ortográfica entre o português e o espanhol é uma faca de dois gumes. Se por um lado facilita a compreensão imediata da maior parte do vocabulário, por outro abriga os temidos **falsos cognatos** (ou vocábulos heterossemânticos).
 
@@ -210,9 +208,9 @@ Os falsos cognatos trazem grafia muito próxima entre os dois idiomas. Contudo, 
 Examinemos os falsos cognatos mais recorrentes em provas e textos operacionais:
 
 - **Acordar**: Em espanhol, significa **lembrar-se** ou **combinar/entrar em acordo** (*Me acuerdo de la instrucción recibida*). Não significa despertar do sono, que em espanhol é *despertarse*.
-- **Despacho**: Significa **gabinete**, **escritório de trabalho** do oficial ou autoridade pública (*El coronel está en su despacho*). Não significa encomenda postal nem cerimônia religiosa.
+- **Despacho**: Significa **gabinete**, **escritório de trabalho** do oficial ou autoridade pública (*El director está en su despacho*). Não significa encomenda postal nem cerimônia religiosa.
 - **Pronto**: Significa **rápido**, **cedo** ou **em breve** (*Llegaremos pronto al lugar del siniestro*). Quando se deseja dizer "estou pronto/preparado", utiliza-se o vocábulo *listo* (*Estoy listo*).
-- **Largo**: Significa **comprido** ou **longo** no espaço ou no tempo (*Un largo camino hasta el cuartel*). O nosso "largo" (amplo) traduz-se em espanhol por *ancho*.
+- **Largo**: Significa **comprido** ou **longo** no espaço ou no tempo (*Un largo camino hasta el hospital*). O nosso "largo" (amplo) traduz-se em espanhol por *ancho*.
 - **Exquisito**: Significa **refinado**, **saboroso** ou **delicioso** (*Una comida exquisita*). O nosso "esquisito" (estranho) traduz-se em espanhol por *raro* ou *extraño*.
 - **Embarazada**: Significa exclusivamente **grávida** ou **gestante** (*La mujer embarazada fue rescatada*). O nosso "embaraçada" (envergonhada) é *avergonzada*.
 - **Polvo**: Significa **poeira**, **cinzas** ou **pó** (*El polvo de los escombros cubrió la calle*). O molusco marinho polvo chama-se *pulpo*.
@@ -252,9 +250,30 @@ flowchart TD
 | *Borrador* | Rascunho / Apagador | Borracha de apagar (*goma*) |
 | *Cena* | Jantar / Refeição noturna | Cena teatral (*escena*) |
 | *Vaso* | Copo de vidro para água | Vaso de planta (*maceta*) |
+
 *Tabela 1: Glossário indispensável de falsos cognatos em concursos.*
 
 > [!pegadinha]
-> A banca examinadora costuma formular assertivas como esta: *«O comandante estava no despacho pronto para a missão, o que indica que ele estava preparado após acordar cedo»*. O candidato que traduz intuitivamente cai na pegadinha. Em espanhol, *despacho* é o gabinete, *pronto* significa rapidamente e *acordar* significa lembrar-se. A assertiva é totalmente incorreta perante o léxico hispânico.
+> A banca examinadora costuma formular assertivas como esta: *«O diretor estava no despacho pronto para a missão, o que indica que ele estava preparado após acordar cedo»*. O candidato que traduz intuitivamente cai na pegadinha. Em espanhol, *despacho* é o gabinete, *pronto* significa rapidamente e *acordar* significa lembrar-se. A assertiva é totalmente incorreta perante o léxico hispânico.
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+| Espanhol | Significa | Não significa |
+| --- | --- | --- |
+| *oficina* | escritório | oficina (*taller*) |
+| *exquisito* | delicioso | esquisito (*raro*) |
+| *embarazada* | grávida | embaraçada (*avergonzada*) |
+| *largo* | comprido | largo (*ancho*) |
+| *rato* | instante | rato (*ratón*) |
+| *polvo* | pó | polvo (*pulpo*) |
+| *pronto* | logo, cedo | pronto (*listo*) |
+| *cena* | jantar | cena (*escena*) |
+
+### Para fixar
+
+- Se a tradução literal não combina com a frase, suspeite de falso amigo.
+- *Oficina* é escritório; a oficina mecânica é *taller*.
+- *Exquisito* é elogio: delicioso, refinado.
+- *Embarazada* é grávida.
+- *Largo* é comprido; largo, em espanhol, é *ancho*.
+- *Pronto* quer dizer logo; preparado é *listo*.

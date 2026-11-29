@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 00 — MentorIA' trocada por Atkins e Jones, Princípios de Química (Bookman, 5. ed., 2012); a00-s04 também cita o SI Brochure do BIPM
+
+## Resposta do autor
+
+1. Remissão "Exemplo da página 20" removida; o item sobre gás foi reescrito (o texto antigo dizia, errado, que bicarbonato puro em água borbulha).
+2. Abertura, objetivos, Mapa da seção e Para fixar escritos (costura feita); objetivo preenchido; exercício resolvido autoral incluído.
+3. Fontes antigas (livro não aberto) trocadas pelas consultadas em 25/11/2026.
+4. Correções de passagem: ferrugem como óxido de ferro(III) hidratado; reversibilidade não é critério; diagrama com acentos.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura parcial (BASE): tabelas, quadros e Para fixar. Conferidos: combustão do etanol balanceada, tabela físico x químico, cal virgem + água, tabela de evidências e falsos alarmes, classificação das cinco transformações (químicas só 2 e 4), pegadinha das evidências. Fixação: gabaritos conferidos com o banco. Sem correções.

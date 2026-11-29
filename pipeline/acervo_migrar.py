@@ -58,6 +58,11 @@ def split_chapter(text: str) -> tuple[dict, str, list[tuple[str, str]], str]:
     for p in parts[1:]:
         head = p.splitlines()[0][3:].strip()
         if MAPA.match(head):
+            if mapa:
+                # capítulo com mais de uma versão (vários mapas): o mapa anterior fica no corpo, marcado, para a
+                # unificação pelo escritor; só o último vira "Mapa da seção"
+                old = re.sub(r"^## .*", "## Mapa da versão anterior", mapa, count=1)
+                blocks.append(("Mapa da versão anterior", old))
             mapa = p
         else:
             blocks.append((head, p))
@@ -109,7 +114,10 @@ def migrate(disc: str, force: bool, simular: bool) -> dict:
     chap: dict[str, dict] = {}
     for t, p in paths.items():
         meta, lead, blocks, mapa = split_chapter(p.read_text(encoding="utf-8"))
-        chap[t] = {"path": p, "meta": meta, "lead": lead, "blocks": dict(blocks), "order": [h for h, _ in blocks], "mapa": mapa}
+        bd: dict[str, str] = {}
+        for h, b in blocks:  # subtítulo repetido (capítulo com duas versões): os blocos ficam juntos, nada se perde
+            bd[h] = bd[h].rstrip() + "\n\n" + b if h in bd else b
+        chap[t] = {"path": p, "meta": meta, "lead": lead, "blocks": bd, "order": list(bd), "mapa": mapa}
     out_dir = ACERVO_DIR / disc
     written: dict[Path, str] = {}
     leftover: dict[str, dict[str, bool]] = defaultdict(lambda: {"lead": True, "mapa": True})  # trecho -> o que ainda não foi usado
@@ -208,6 +216,9 @@ def migrate(disc: str, force: bool, simular: bool) -> dict:
             if not (isinstance(val, list) and val and isinstance(val[0], dict) and "capitulo" in val[0]):
                 continue
             for q in val:
+                if "capitulo" not in q:  # ex.: descarte acrescentado depois (retirada por dúvida), sem capítulo
+                    stats["questoes_sem_capitulo"] += 1
+                    continue
                 cnt = owner_count.get(q["capitulo"])
                 if not cnt:
                     stats["questoes_sem_secao"] += 1

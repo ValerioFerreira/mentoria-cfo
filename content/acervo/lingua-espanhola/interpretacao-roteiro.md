@@ -1,7 +1,7 @@
 ---
 id: "lingua-espanhola/interpretacao-roteiro"
 titulo: "Leitura instrumental e roteiro de interpretação"
-objetivo: ""
+objetivo: "Aplicar um roteiro de leitura em duas fases e validar as alternativas de interpretação pelo texto."
 materias: ["lingua-espanhola"]
 base: [{"aula": "lingua-espanhola/a11", "paginas": "113-118"}]
 edital: ["geral:1"]
@@ -10,13 +10,18 @@ status: "APROVADO"
 autor: "AGENTE-MATC-54"
 fontes: ["REAL ACADEMIA ESPAÑOLA; ASOCIACIÓN DE ACADEMIAS DE LA LENGUA ESPAÑOLA. Nueva gramática de la lengua española. Madrid: Espasa, 2009. · Espasa · consultado em 2026-10-31", "GÓMEZ TORREGO, Leonardo. Gramática didáctica del español. Madrid: SM, 2007. · SM · consultado em 2026-10-31"]
 notas: "lingua-espanhola/a11/s03: Cobertura da fonte em 0.51 justificada pelo foco direcionado em coesao, coerencia e niveis de linguagem da norma culta, descartando exemplos dispersos de apostilas antigas."
-costura: "pendente"
-origem: [{"trecho": "lingua-espanhola/a11/s03", "partes": ["Interpretação de Textos – Leitura Complementar", "O Contexto Multidimensional na Leitura Complementar", "Técnicas de Validação e Roteiro de Resolução"]}]
-blocos: [{"titulo": "Interpretação de Textos – Leitura Complementar", "trecho": "lingua-espanhola/a11/s03"}, {"titulo": "O Contexto Multidimensional na Leitura Complementar", "trecho": "lingua-espanhola/a11/s03"}, {"titulo": "Técnicas de Validação e Roteiro de Resolução", "trecho": "lingua-espanhola/a11/s03"}]
+costura: "feita"
+origem: [{"trecho": "lingua-espanhola/a11/s03", "partes": ["Leitura panorâmica e leitura seletiva", "O contexto do texto", "Técnicas de Validação e Roteiro de Resolução"]}]
+blocos: [{"titulo": "Leitura panorâmica e leitura seletiva", "trecho": "lingua-espanhola/a11/s03"}, {"titulo": "O contexto do texto", "trecho": "lingua-espanhola/a11/s03"}, {"titulo": "Técnicas de Validação e Roteiro de Resolução", "trecho": "lingua-espanhola/a11/s03"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Interpretar um texto em espanhol na prova é mais questão de método do que de vocabulário. Uma leitura panorâmica dá o tema e o tom; depois, as questões mandam o leitor de volta ao texto atrás de dados precisos. Saber o contexto do texto e desconfiar de alternativas absolutas resolve a maior parte dos itens.
 
-## Interpretação de Textos – Leitura Complementar
+> [!objetivos]
+> - Aplicar a leitura panorâmica e a leitura seletiva, nessa ordem.
+> - Situar o texto no tempo, no espaço e no gênero.
+> - Usar as perguntas quem, o quê, onde, quando, como e por quê.
+> - Descartar alternativas que generalizam ou fogem do texto.
+## Leitura panorâmica e leitura seletiva
 
 A leitura instrumental concebe o texto como um sistema de pistas estruturadas. A abordagem eficiente divide-se em duas fases sucessivas.
 
@@ -33,7 +38,7 @@ flowchart LR
 > [!bizu]
 > Ao ler o enunciado da questão, sublinhe a palavra de comando: a banca pede o item *correto* ou o *incorreto*? Muitas notas são perdidas por pura desatenção visual ao comando da questão, e não por desconhecimento da língua espanhola.
 
-## O Contexto Multidimensional na Leitura Complementar
+## O contexto do texto
 
 A interpretação avançada em certames de alto nível exige a compreensão do contexto multidimensional do texto. Ao avaliar textos literários, crônicas históricas ou resenhas críticas (*reseñas*), o leitor deve mobilizar conhecimentos de mundo para não deixar que informações centrais fiquem obscurecidas.
 
@@ -66,4 +71,20 @@ Ao analisar as opções de uma questão de interpretação, adote o seguinte rot
 > - Assertiva A da banca: *«Todos los municipios de la región solucionaron el problema del agua».* (Incorreta por generalização abusiva com a palavra *todos*).
 > - Assertiva B da banca: *«Hubo avances importantes en la mayor parte de las ciudades, pero persisten desafíos en comunidades aisladas».* (Correta, pois respeita a relativização da expressão *la mayoría* e a ressalva concessiva *aunque*).
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+## Mapa da seção
+
+| Etapa | O que fazer |
+| --- | --- |
+| Leitura panorâmica | Tema global e posição do autor, sem travar em palavras |
+| Enunciado | Grifar o comando: correto ou incorreto |
+| Leitura seletiva | Voltar ao texto para datas, números, nomes |
+| Contexto | Época, lugar, gênero e tom |
+| Validação | Desconfiar de *siempre*, *nunca*, *todos*; ficar fiel ao texto |
+
+### Para fixar
+
+- Primeiro o tema global, depois os detalhes que as questões pedem.
+- Leia o comando: a questão pede o item correto ou o incorreto?
+- Alternativas com *todos*, *nunca* ou *siempre* costumam generalizar.
+- A resposta vem do texto, não da opinião do leitor.
+- Resumir cada parágrafo numa frase ajuda a localizar as respostas.

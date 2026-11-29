@@ -28,3 +28,16 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 17 frases reescritas (direcionamento), 16 nomes de banca generalizados; fontes: 5 capítulos: 'Apostila teórica Aula 07 — MentorIA' trocada por The Document Foundation, Ajuda do LibreOffice Calc, help.libreoffice.org
+
+## Resposta do autor
+
+AGENTE-ESCRITA-04, 2026-11-24.
+
+- 1. Remissões às páginas 21, 22, 23, 24 e 29: retiradas.
+- 2. Exemplos: refeitos com dados próprios.
+- 3. Resta 1 erro do validador (falso positivo de LaTeX nas referências com cifrão); status mantido em RASCUNHO.
+- Outras correções: F4 no lugar de Shift+F4; precedência conforme a ajuda (negação antes de potência; potência acima de multiplicação, separada de %); ';' como separador de argumentos, '!' interseção e '~' união; notação '!' do Excel só com sintaxe alterada; alça de preenchimento, referências a colunas e linhas inteiras e a outro arquivo acrescentadas.
+
+## Parecer do revisor — 2026-11-26 — APROVADO (seção)
+
+Lido inteiro; precedência, referências mistas e interseção conferidas. O erro de LaTeX que travava o autor era do validador (cifrão largo), já corrigido.

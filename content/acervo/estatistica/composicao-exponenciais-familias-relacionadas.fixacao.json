@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/composicao-exponenciais-familias-relacionadas",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m10/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2990177",
+      "gabarito": "A",
+      "comentario": "A função de risco ou taxa de falhas h(t) de uma variável aleatória contínua é definida pela razão entre a função densidade de probabilidade f(t) e a função de sobrevivência R(t) = 1 - F(t). No caso particular da distribuição exponencial, a taxa de falha é estritamente constante ao longo do tempo e coincide com o próprio parâmetro λ, refletindo a propriedade de ausência de memória e envelhecimento.",
+      "alternativas": {
+        "A": "Correta ao definir a função de risco como o quociente entre a densidade e a função de sobrevivência.",
+        "B": "Incorreta ao dividir a função de distribuição acumulada pela densidade de probabilidade pontual.",
+        "C": "Incorreta ao definir o risco como a derivada primeira da função de sobrevivência teórica.",
+        "D": "Incorreta por igualar a taxa de falhas à probabilidade acumulada total no instante de tempo t.",
+        "E": "Incorreta ao desconsiderar a relação matemática fundamental com o complemento da acumulada."
+      },
+      "trecho": "estatistica/a10/s03"
+    },
+    {
+      "id": "tec_2018776",
+      "gabarito": "C",
+      "comentario": "Quando o logaritmo natural de uma variável aleatória Y = ln(X) segue distribuição normal, a variável positiva original X segue por definição a distribuição log-normal. Essa família contínua relaciona-se com os processos estocásticos multiplicativos e com as famílias gama e exponencial em estudos de confiabilidade e tempos até a ruptura estrutural de materiais.",
+      "alternativas": {
+        "A": "Incorreta ao afirmar que a variável X original mantém a distribuição normal tradicional.",
+        "B": "Incorreta por indicar a distribuição exponencial que não possui transformação logarítmica direta.",
+        "C": "Correta ao classificar a variável X como portadora de distribuição de probabilidade log-normal.",
+        "D": "Incorreta por apontar a distribuição uniforme contínua cujo suporte é delimitado e finito.",
+        "E": "Incorreta ao sugerir o modelo de Cauchy que carece de momentos analíticos finitos."
+      },
+      "trecho": "estatistica/a10/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_279_80dc85",
+      "gabarito": "C",
+      "comentario": "Para dois equipamentos operando de forma independente com taxas de falha exponenciais lambda1 e lambda2, o tempo até a primeira falha é dado pela variável mínima Z = min(X1, X2). A teoria probabilística comprova que Z também segue distribuição exponencial, cuja taxa resultante equivale à soma direta das taxas individuais: lambda_Z = lambda1 + lambda2, com média igual a 1 / (lambda1 + lambda2).",
+      "alternativas": {
+        "A": "Incorreta ao multiplicar as taxas no expoente em desacordo com as regras de probabilidade.",
+        "B": "Incorreta por sugerir que o mínimo de variáveis exponenciais segue distribuição de Erlang.",
+        "C": "Correta ao afirmar que o tempo até a primeira falha é exponencial com taxa igual à soma das taxas.",
+        "D": "Incorreta ao calcular a média da variável mínima como a média aritmética dos tempos originais.",
+        "E": "Incorreta por afirmar que a distribuição mínima perde a propriedade de modelagem exponencial."
+      },
+      "trecho": "estatistica/a10/s03"
+    }
+  ]
+}

@@ -1,122 +1,157 @@
 ---
 id: "lingua-inglesa/textos-nao-verbais-pragmatica"
 titulo: "Textos não verbais e fatores pragmáticos"
-objetivo: "Aplicar técnicas de leitura para resolver questões que envolvem linguagem mista em certames públicos."
+objetivo: "Interpretar textos que unem imagem e palavra e reconhecer intenção, ironia, paráfrase, citação, paródia e estilização."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a00", "paginas": "24-33"}]
 edital: ["geral:1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-62"
-fontes: ["Cambridge Grammar of English - Carter & McCarthy"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-09"
+fontes: ["Parody (verbete), Cambridge Dictionary — https://dictionary.cambridge.org/dictionary/english/parody — consultado em 2026-11-25"]
+notas: "AVISO de cobertura (0,55): os termos restantes vêm dos exemplos do material-base, não reaproveitados. Exemplos antigos que repetiam os casos do material-base (teste em animais, infográfico de alimentos, paródia teatral) foram trocados por situações próprias; acrescentadas paráfrase, citação, paródia e estilização."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a00/s02", "partes": "todas"}]
 blocos: [{"titulo": "A Dinâmica da Linguagem Não-Verbal e Multimodal", "trecho": "lingua-inglesa/a00/s02"}, {"titulo": "Fatores Pragmáticos na Interpretação: Contexto, Ironia e Duplo Sentido", "trecho": "lingua-inglesa/a00/s02"}, {"titulo": "Exercícios e Análise de Casos Multimodais", "trecho": "lingua-inglesa/a00/s02"}, {"titulo": "Exercício Resolvido", "trecho": "lingua-inglesa/a00/s02"}]
 ---
-A interpretação de textos híbridos que combinam linguagem verbal e elementos visuais é um dos temas mais frequentes nas provas de concurso. As bancas utilizam charges, tirinhas e infográficos para avaliar a competência leitora em níveis sofisticados de inferência e pragmática. O candidato deve articular a leitura de imagens com o texto escrito para captar nuances de ironia e crítica social.
+Nem toda mensagem usa palavras, e muitos textos de prova misturam as duas linguagens. Uma tirinha, um cartaz de campanha ou um gráfico pedem que o leitor olhe a figura, leia a legenda e junte os dois. Também é preciso perceber o que o autor quis dizer, que nem sempre é o que a frase afirma ao pé da letra. Esta seção trata de textos não verbais, textos mistos e dos recursos que mudam o sentido conforme a situação.
 
 > [!objetivos]
-> - Decodificar a interação entre elementos verbais e não-verbais em tirinhas, charges e infográficos.
-> - Compreender o papel dos fatores pragmáticos, da intencionalidade do autor e do contexto sócio-histórico.
-> - Identificar recursos de humor, trocadilhos (*puns*), ironia e polissemia em textos sincréticos.
-> - Aplicar técnicas de leitura para resolver questões que envolvem linguagem mista em certames públicos.
+> - Diferenciar linguagem verbal, não verbal e mista.
+> - Cruzar imagem e texto em tirinhas, charges, anúncios e gráficos.
+> - Interpretar a intenção do falante, a ironia e o duplo sentido.
+> - Reconhecer paráfrase, citação, paródia e estilização.
 
 ## A Dinâmica da Linguagem Não-Verbal e Multimodal
 
-Os textos multimodais articulam dois ou mais sistemas de signos para construir sentido. Em provas de língua inglesa, a linguagem não-verbal não atua como mera ilustração decorativa. Ela desempenha papel semântico ativo, confirmando, contradizendo ou ampliando aquilo que o texto escrito expressa.
+A **linguagem verbal** usa palavras, escritas ou faladas. A **não verbal** comunica por outros sinais: figuras, cores, formas, gestos, expressões do rosto, logotipos, rótulos e placas. Um **texto multimodal** (ou misto) combina as duas, como um pôster com foto e slogan. Em inglês, é comum chamar o resultado de *multimodal text*.
 
-Nas charges editoriais (*political cartoons*) e tirinhas cômicas (*comic strips*), a postura corporal dos personagens, a expressão facial, os símbolos visuais e o tamanho das fontes são pistas indispensáveis. Se o candidato ler apenas os balões de fala sem observar o cenário ou os gestos dos interlocutores, cometerá erros graves de interpretação.
+A imagem não é enfeite. Ela pode confirmar o texto, completá-lo ou contradizê-lo. Um pictograma de chama riscada ao lado de *No open flames* repete a proibição. Já uma foto de um escritório inundado sob a frase *Everything is under control* contradiz a frase, e dessa contradição nasce a ironia.
 
-O leitor militar deve observar a relação de complementaridade entre a imagem e a palavra. Em situações de perigo ou crítica política, a ironia nasce justamente do contraste evidente entre o discurso formal de um personagem e a realidade caótica desenhada ao seu redor.
+A tabela compara os gêneros mistos mais comuns pelo que se deve observar.
 
-| Gênero Multimodal | Elementos Visuais Chave | Propósito Comunicativo Central | Desafio Interpretativo Típico |
-|---|---|---|---|
-| **Tirinha (Comic Strip)** | Expressões faciais, balões de fala, requadros | Narrativa sequencial, reflexão ou humor cotidiano | Captar o duplo sentido (*pun*) no último requadro |
-| **Charge (Cartoon)** | Caricatura, símbolos universais, metáforas visuais | Crítica pontual a evento político ou social recente | Identificar a ironia e a posição ideológica do autor |
-| **Infográfico** | Gráficos, mapas, setas, ícones quantitativos | Síntese de dados estatísticos e técnicos complexos | Cruzar dados numéricos com as legendas explicativas |
-| **Placa de Sinalização** | Cores normativas, pictogramas internacionais | Orientação rápida e imperativa de conduta e segurança | Compreender advertências imediatas em emergências |
+| Gênero | O que observar | Finalidade comum |
+| --- | --- | --- |
+| Tirinha (*comic strip*) | Sequência dos quadros, balões, rostos | Narrar e fazer rir |
+| Charge ou cartum (*cartoon*) | Exagero, símbolos, legenda | Criticar um fato ou comportamento |
+| Anúncio ou campanha (*advertisement*) | Imagem central, slogan, chamada | Persuadir |
+| Infográfico (*infographic*) | Títulos, números, ícones, fonte | Informar com dados |
+| Placa (*sign*) | Cor, pictograma, verbo | Orientar ou proibir |
+
+### Como ler um texto misto
+
+1. Leia o título e as legendas.
+2. Descreva a imagem para si: quem aparece, o que faz e onde está.
+3. Compare imagem e texto: dizem o mesmo, um completa o outro ou se chocam?
+4. Só então procure a resposta, usando as duas fontes.
+
+Nas tirinhas, o humor costuma vir no último quadro, o desfecho (*punchline*), que quebra a expectativa criada nos anteriores. A informação decisiva pode estar só no desenho. Se um personagem diz *I love my new office!* e o quadro mostra uma mesa dentro de um armário de limpeza, a graça está no contraste visual.
+
+Nos gráficos e infográficos, confira a unidade, o período e a legenda de cores antes de comparar valores. Um aumento de *20 percent* não diz quantas pessoas são, e uma barra maior só significa mais quando a escala é a mesma.
+
+> [!atencao] Afirmação além da figura
+> Uma assertiva pode usar palavras do texto e ainda ser falsa. Se o gráfico mostra que dois fenômenos cresceram, ele não autoriza dizer que cresceram na mesma velocidade.
 
 ## Fatores Pragmáticos na Interpretação: Contexto, Ironia e Duplo Sentido
 
-A pragmática é o ramo da linguística que estuda o uso efetivo da linguagem em contextos reais de comunicação. Enquanto a semântica analisa o significado literal das palavras, a pragmática investiga o que o emissor realmente pretendeu dizer (*speaker meaning*) em determinada circunstância.
+**Pragmática** é o estudo do sentido que a linguagem ganha em uma situação concreta de uso. Importa quem fala, a quem, onde e com que objetivo (*speaker meaning*, o sentido pretendido). A frase *It is cold in here* pode ser uma observação sobre o clima ou um pedido para fechar a janela.
 
-Três fatores pragmáticos norteiam a interpretação em provas de concurso:
+O mesmo vale para pedidos indiretos. *Could you pass me the report?* tem forma de pergunta sobre capacidade, mas funciona como pedido educado. Responder apenas *Yes, I could* e não entregar o relatório ignora a intenção.
 
-1. **Contexto Sócio-Histórico**: O conhecimento de acontecimentos mundiais recentes, conflitos armados, catástrofes climáticas e inovações tecnológicas permite compreender a quem ou a que o autor faz alusão.
-2. **Ironia e Sarcasmo**: A ironia ocorre quando a linguagem verbal afirma exatamente o oposto daquilo que a situação visual revela. O candidato deve desconfiar de afirmações literais quando a imagem sugerir fracasso, hipocrisia ou absurdo.
-3. **Trocadilhos (*Puns*) e Polissemia**: O idioma inglês é rico em palavras polissêmicas e homófonas. Autores utilizam o duplo sentido para gerar impacto cômico ou retórico. Compreender os dois sentidos simultâneos do vocábulo desvenda a mensagem central da questão.
+### Contexto, ironia e duplo sentido
 
-```mermaid Fluxo de Leitura e Interpretação Multimodal
-flowchart TD
-    A["Texto Multimodal"] --> B["Linguagem Verbal: balões, legendas, trocadilhos"]
-    A --> C["Linguagem Não-Verbal: expressões faciais, cores, cenários"]
-    A --> D["Contexto Pragmático: alusões históricas e intenção crítica"]
-    B & C & D --> E["Interpretação Global e Resolução Precisa"]
-```
+- **Contexto**: o fato ou o ambiente a que o texto alude. Uma charge sobre falta de água só se entende para quem percebe que há escassez no cenário.
+- **Ironia**: dizer o contrário do que se quer dar a entender. *Great, another power cut*, dito por quem acabou de perder um relatório, não é elogio.
+- **Sarcasmo**: ironia com intenção de ferir ou zombar.
+- **Trocadilho** (*pun*): jogo com palavras de duplo sentido ou som parecido. Em *The firefighter retired because he was burnt out*, *burnt out* significa "esgotado" e lembra fogo.
 
-> [!atencao]
-> Ao analisar tirinhas com personagens clássicos como Calvin & Hobbes ou Garfield, atente para a quebra de expectativa no último quadro. O humor reside na ruptura lógica do diálogo. Jamais escolha alternativas que interpretem a piada de forma puramente literal.
+### Paráfrase, citação, paródia e estilização
 
-> [!pegadinha]
-> Em infográficos e charges sobre segurança e meio ambiente, o termo *critical* pode significar "fundamental / decisivo" ou "em estado de risco grave". Analise as cores do gráfico e a legenda visual antes de assinalar a resposta.
+Esses recursos relacionam um texto a outro. A tabela os compara pelo que cada um mantém e muda em relação ao original.
+
+| Recurso | O que faz | Exemplo próprio |
+| --- | --- | --- |
+| Paráfrase (*paraphrase*) | Reescreve com outras palavras, mantendo o sentido | *The drill was cancelled* → *The exercise was called off* |
+| Citação (*quotation*) | Repete as palavras exatas, com autoria | *"Stay low," said the instructor* |
+| Paródia (*parody*) | Imita uma obra para fazer graça ou crítica | Um hino de torcida com a letra trocada para reclamar do trânsito |
+| Estilização (*stylization*) | Adapta uma obra ou um estilo, sem necessariamente zombar | Um conto antigo ambientado em uma cidade do futuro |
+
+Um exemplo célebre de citação é o verso de William Shakespeare *To be, or not to be, that is the question*. Um anúncio que escreve *To park or not to park* brinca com ele e depende de o público reconhecer o original.
+
+A citação aparece entre aspas e com a fonte. A paráfrase não usa aspas, porque as palavras são outras. A paródia depende de o leitor reconhecer o original; sem isso, a graça se perde. A estilização preserva o espírito da obra e muda a roupagem.
+
+> [!pegadinha] Paródia não é paráfrase
+> As duas retomam outro texto, mas a paráfrase conserva o sentido, enquanto a paródia o distorce de propósito para efeito cômico ou crítico. Alternativa que trata uma paródia como reescrita fiel está errada.
 
 ## Exercícios e Análise de Casos Multimodais
 
-Examinemos três casos representativos de charges e infográficos explorados em provas de concurso:
+Os casos abaixo são situações próprias, descritas em palavras. Treine a leitura combinada.
 
-Primeiramente, considere um infográfico sobre mudanças climáticas e impacto na produção de alimentos (*food security*). O infográfico mostra que secas severas e inundações devastadoras (*floods*) afetam mais de 70% dos pequenos agricultores (*farmers*). A imagem combina gráficos de barras com ícones de plantações secas e campos inundados. O candidato deve cruzar o número 70 com a legenda para responder qual setor econômico sofreu maior impacto.
+1. **Placa**: um quadrado verde com uma pessoa correndo e a frase *Assembly point*. O sentido é indicar o ponto de encontro após a evacuação. *Assembly*, aqui, é reunião de pessoas, e não montagem de peças.
+2. **Cartaz de campanha**: uma torneira pingando sobre um relógio e o texto *Every drop counts*. A imagem une água e tempo, e a mensagem pede economia agora.
+3. **Tirinha**: um chefe anuncia *From today we are a paperless office*. No quadro seguinte, um funcionário procura um lenço de papel e encontra um tablet. A graça vem de levar o *paperless* ao extremo.
+4. **Gráfico**: duas barras mostram 40 ocorrências em março e 70 em abril. É correto dizer que houve aumento; não é correto afirmar a causa, que o gráfico não mostra.
 
-Em segundo lugar, analise uma tirinha humorística que constrói uma paródia de peças clássicas do dramaturgo William Shakespeare. O personagem usa óculos escuros (sunglasses) e anéis (rings), enquanto um palestrante profere paráfrases solenes sobre a existência humana. A estilização visual das figuras e a expressão triste do animal tornam evidente o tom cômico, tornando impossível considerar errado o sentido satírico pretendido pelo cartunista.
+> [!bizu] Figura, texto, intenção
+> Responda a três perguntas na ordem: o que vejo, o que está escrito e o que o autor quer com a combinação.
 
-Em terceiro lugar, examine uma charge sobre a indústria cosmética testando produtos (*testing on animals*). O desenho retrata animais de laboratório em gaiolas diante de frascos químicos, satirizando o discurso corporativo de sustentabilidade. O leitor decodifica a crítica social direcionada aos testes cruéis em animais.
+### Vocabulário de campanhas e infográficos
 
-| Caso Pragmático Analisado | Imagem e Elemento Visual | Texto Verbal Associado | Sentido Crítico Revelado |
-|---|---|---|---|
-| **Infográfico Climático** | Gráfico de 70%, campos com inundações (*floods*) | Farmers facing extreme droughts and floods | Impacto das secas na produção de alimentos |
-| **Paródia Literária** | Personagem de óculos e gato com ar triste | Citações solenes de peças de Shakespeare | Paródia irônica de tragédias clássicas |
-| **Testes em Animais** | Laboratório de cosméticos e animais enjaulados | Product safety testing for beauty standards | Denúncia contra a exploração de cobaias |
+Cartazes e infográficos sobre meio ambiente, saúde e consumo repetem alguns termos. A tabela reúne os mais úteis, com o que costumam ilustrar.
+
+| Inglês | Português | Imagem associada |
+| --- | --- | --- |
+| *food*, *hunger* | alimento, fome | Prato, frutas, mesa vazia |
+| *farmers*, *crops* | agricultores, lavouras | Campos e máquinas |
+| *droughts*, *floods* | secas, enchentes | Solo rachado, ruas alagadas |
+| *climate change* | mudanças climáticas | Termômetro, geleiras |
+| *animal testing* | testes em animais | Frascos e gaiolas |
+| *waste*, *recycling* | desperdício, reciclagem | Lixeiras e setas |
+| *sad*, *proud* | triste, orgulhoso | Lágrimas ou sorrisos |
+
+Rostos e gestos também falam. Uma figura triste diante de um prato cheio no lixo pede que se evite o desperdício, ainda que a legenda seja curta. Óculos escuros (*sunglasses*), por outro lado, costumam sugerir férias, estilo ou disfarce, conforme a cena.
 
 ## Exercício Resolvido
 
-A resolução de questões multimodais consolida a capacidade analítica do estudante.
-
-> [!resolvido]
-> **(Adaptada)**
-> In an infographic regarding global climate challenges, the headline reads: *"Over 70% of family farmers face severe crop losses due to alternating droughts and floods."*. Beneath the title, a visual chart depicts submerged tractors alongside parched, cracked soil.
-> The primary purpose of combining these visual elements with the numerical data is to:
-> 
-> A) demonstrate that industrial agriculture has completely eliminated environmental risks.
-> B) highlight the vulnerability of small food producers to extreme weather phenomena.
-> C) criticize farmers for failing to modernize their irrigation equipment.
-> D) suggest that droughts are far more destructive to the economy than massive floods.
-> E) prove that international food production will double in the upcoming decade.
-> 
-> **Resolução passo a passo:**
-> 1. Analisemos os dados verbais: o título informa que mais de 70% dos agricultores familiares (*farmers*) sofrem perdas severas de safras devido a secas e inundações (*droughts and floods*).
-> 2. Analisemos os dados não-verbais: a imagem contrapõe tratores submersos pela água de inundações a solos áridos e rachados pela seca.
-> 3. Síntese pragmática: O infográfico evidencia a vulnerabilidade extrema dos produtores rurais de alimentos frente aos eventos climáticos extremos.
-> 4. Conclusão: A alternativa B traduz com exatidão esse propósito (*highlight the vulnerability of small food producers to extreme weather phenomena*).
-> 
-> **Gabarito definitivo: Alternativa B.**
+> [!resolvido] Cartaz de segurança
+> Um cartaz mostra um celular sobre o painel de um veículo, riscado por um traço vermelho, e a frase *That message can wait*.
+>
+> O propósito principal do cartaz é:
+>
+> A) anunciar um novo aplicativo de mensagens.
+>
+> B) desencorajar o uso do celular ao dirigir.
+>
+> C) informar que as mensagens demoram a chegar.
+>
+> D) sugerir que o motorista envie áudios em vez de textos.
+>
+> **Resolução**:
+> 1. A imagem indica proibição: o traço vermelho sobre o celular no painel.
+> 2. A frase *That message can wait* diz que a mensagem pode esperar.
+> 3. Juntas, elas pedem que o motorista adie o uso do aparelho.
+> 4. As opções A, C e D não se apoiam em nenhum dos dois elementos.
+>
+> **Gabarito: B.**
 
 ## Mapa da seção
 
-| Elemento de Análise | Papel na Compreensão Textual | Técnica de Leitura Recomendada |
-|---|---|---|
-| **Linguagem Mista** | Integração entre palavras e imagens | Cruzar o conteúdo dos balões com as expressões faciais |
-| **Pragmática** | Interpretação do sentido pretendido no contexto | Considerar o interlocutor, a intenção e o cenário social |
-| **Ironia e Paródia** | Afirmação verbal contrária à evidência visual | Desconfiar de interpretações puramente literais |
-| **Trocadilhos (*Puns*)** | Duplo sentido explorado para efeito cômico | Identificar os dois significados possíveis da palavra |
-| **Infográficos** | Exibição visual de estatísticas e dados técnicos | Analisar títulos, eixos de gráficos e notas de rodapé |
+A tabela resume o que observar em cada situação.
+
+| Situação | Pista principal | Armadilha |
+| --- | --- | --- |
+| Texto com imagem | Relação entre figura e palavras | Ler só os balões |
+| Ironia | Contraste entre fala e cena | Interpretar ao pé da letra |
+| Pedido indireto | Intenção do falante | Tomar a pergunta como mera dúvida |
+| Trocadilho | Dois sentidos de uma palavra | Ver apenas um deles |
+| Retomada de obra | Reconhecer o original | Confundir paródia com paráfrase |
 
 ### Para fixar
 
-- Em textos multimodais, a imagem não é mero enfeite: ela complementa ou contradiz o texto escrito.
-- A pragmática investiga o sentido intencional do autor a partir das circunstâncias sociais do enunciado.
-- Em tirinhas e charges, a ironia decorre do contraste entre o que é dito e o que é ilustrado.
-- O último quadro de uma tirinha frequentemente concentra a quebra de expectativa lógica (*punchline*).
-- Expressões faciais e gestos corporais são índices semânticos obrigatórios para decodificar o humor.
-- Trocadilhos (*puns*) utilizam a polissemia de palavras para criar duplo sentido proposital.
-- Em infográficos, a leitura precisa articular dados numéricos com as legendas explicativas da ilustração.
-- Paródias de textos clássicos exigem reconhecer a referência original para captar a sátira pretendida.
+- Linguagem não verbal comunica por imagens, cores, gestos, objetos e sinais.
+- Em texto misto, a imagem pode confirmar, completar ou contradizer as palavras.
+- A pragmática estuda o sentido que a fala ganha na situação de uso.
+- Ironia é dizer o contrário do que se quer dar a entender.
+- Paráfrase reescreve mantendo o sentido; citação repete as palavras exatas com autoria.
+- Paródia imita para fazer graça ou criticar; estilização adapta obra ou estilo.
+- Gráfico mostra dados e não autoriza concluir causas que não apresenta.

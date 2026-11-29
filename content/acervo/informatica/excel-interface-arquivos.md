@@ -8,13 +8,13 @@ edital: ["geral:7.2", "pcpe:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-68"
-fontes: ["content/summaries/informatica/a06.json"]
+fontes: ["Microsoft. Suporte do Excel (support.microsoft.com/excel)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a06/s02", "partes": "todas"}]
 blocos: [{"titulo": "Interface Superior: Título e Ferramentas de Acesso Rápido", "trecho": "informatica/a06/s02"}, {"titulo": "A Faixa de Opções (Ribbon)", "trecho": "informatica/a06/s02"}, {"titulo": "Caixa de Nome e Sistema de Endereçamento", "trecho": "informatica/a06/s02"}, {"titulo": "A Barra de Fórmulas e Seus Botões de Controle", "trecho": "informatica/a06/s02"}, {"titulo": "Estrutura da Planilha: Pastas, Abas e Matrizes", "trecho": "informatica/a06/s02"}, {"titulo": "Limites Físicos Estruturais do Excel", "trecho": "informatica/a06/s02"}, {"titulo": "Formatos Nativos de Arquivo Suportados", "trecho": "informatica/a06/s02"}, {"titulo": "O Formato CSV e a Interoperabilidade Universal", "trecho": "informatica/a06/s02"}, {"titulo": "O Assistente de Importação de Texto", "trecho": "informatica/a06/s02"}]
 ---
-A **Arquitetura Estrutural do Microsoft Excel** engloba os componentes visuais de comando, a matriz de células e os formatos de interoperabilidade de dados. No serviço de segurança pública e defesa civil, o domínio desses recursos é indispensável. O militar e o policial precisam tabular relatórios de ocorrências, exportar cadastros de viaturas e parametrizar dados tabulares sem risco de perda de registros.
+A **Arquitetura Estrutural do Microsoft Excel** engloba os componentes visuais de comando, a matriz de células e os formatos de interoperabilidade de dados. No serviço de segurança pública e defesa civil, o domínio desses recursos é indispensável. O funcionário e o policial precisam tabular relatórios de ocorrências, exportar cadastros de viaturas e parametrizar dados tabulares sem risco de perda de registros.
 
 > [!objetivos]
 > - Reconhecer os componentes da porção superior da interface do Excel.
@@ -81,7 +81,7 @@ O usuário pode recolher a Faixa de Opções para maximizar a área visível das
 > A Faixa de Opções admite a criação de guias e grupos personalizados pelo usuário. Contudo, as guias padrão de fábrica do Excel não podem ter seus nomes originais alterados nem seus comandos nativos excluídos individualmente.
 
 > [!exemplo]
-> Em uma central de despacho do Corpo de Bombeiros, o operador pode criar uma guia personalizada denominada "Operações". Nessa guia, ele reúne atalhos para filtros rápidos de viaturas, formatação condicional de chamados prioritários e botões de exportação para PDF em uma única tela.
+> Em uma central de despacho da Defesa Civil, o operador pode criar uma guia personalizada denominada "Operações". Nessa guia, ele reúne atalhos para filtros rápidos de viaturas, formatação condicional de chamados prioritários e botões de exportação para PDF em uma única tela.
 
 ## Caixa de Nome e Sistema de Endereçamento
 
@@ -106,7 +106,7 @@ flowchart TD
 ```
 
 > [!bizu]
-> Ao nomear intervalos na Caixa de Nome, os nomes não podem conter espaços em branco nem iniciar com numerais. O caractere sublinhado pode ser empregado para separar palavras (por exemplo, `Quartel_Central` ou `Escala2026`).
+> Ao nomear intervalos na Caixa de Nome, os nomes não podem conter espaços em branco nem iniciar com numerais. O caractere sublinhado pode ser empregado para separar palavras (por exemplo, `Sede_Central` ou `Escala2026`).
 
 ## A Barra de Fórmulas e Seus Botões de Controle
 
@@ -234,7 +234,7 @@ flowchart TD
 
 ## O Formato CSV e a Interoperabilidade Universal
 
-O padrão **CSV (Comma-Separated Values, ou Valores Separados por Vírgula)** representa uma das linguagens mais universais para intercâmbio de matrizes de dados entre sistemas heterogêneos. Bancos de dados, sistemas de despacho de bombeiros e softwares de folha de pagamento exportam e importam relatórios rotineiramente nesse formato.
+O padrão **CSV (Comma-Separated Values, ou Valores Separados por Vírgula)** representa uma das linguagens mais universais para intercâmbio de matrizes de dados entre sistemas heterogêneos. Bancos de dados, sistemas de despacho de funcionários e softwares de folha de pagamento exportam e importam relatórios rotineiramente nesse formato.
 
 O formato CSV estrutura-se essencialmente como um documento de texto puro desprovido de formatações. Cada linha do arquivo de texto corresponde a um registro da tabela. Dentro de cada linha, os campos individuais de dados são separados por um caractere delimitador padrão.
 

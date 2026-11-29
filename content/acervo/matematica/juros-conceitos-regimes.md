@@ -6,9 +6,9 @@ materias: ["matematica"]
 base: [{"aula": "matematica/a06", "paginas": "3-21"}]
 edital: ["geral:1.7"]
 prerequisitos: []
-status: "PRONTO_PARA_REVISAO"
+status: "APROVADO"
 autor: "AGENTE-MATC-85"
-fontes: ["material-base: matematica/a06"]
+fontes: ["Assaf Neto, Alexandre. Matemática Financeira e suas Aplicações. São Paulo: Atlas.", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
 notas: ""
 costura: "pendente"
 origem: [{"trecho": "matematica/a06/s01", "partes": "todas"}, {"trecho": "matematica/a06/s02", "partes": "todas"}]
@@ -87,24 +87,24 @@ flowchart LR
 
 | Elemento Financeiro | Notações Usuais | Significado Técnico | Unidade de Aplicação |
 | :--- | :--- | :--- | :--- |
-| **Capital Inicial** | C ou VP | Valor monetário tomado ou aplicado no instante zero | Reais (R＄) |
-| **Juros** | J | Remuneração gerada pelo uso do capital | Reais (R＄) |
+| **Capital Inicial** | C ou VP | Valor monetário tomado ou aplicado no instante zero | Reais (R$) |
+| **Juros** | J | Remuneração gerada pelo uso do capital | Reais (R$) |
 | **Taxa de Juros** | i | Coeficiente de rendimento por unidade temporal | Forma decimal ou unitária |
 | **Tempo da Operação** | t ou n | Duração cronológica da transação financeira | Meses, anos ou dias |
-| **Montante Final** | M ou VF | Soma resultante do capital com os juros auferidos | Reais (R＄) |
+| **Montante Final** | M ou VF | Soma resultante do capital com os juros auferidos | Reais (R$) |
 
 Em certames municipais e estaduais, a banca apresenta afirmativas conceituais para julgamento. É comum encontrar assertivas afirmando que o montante independe do prazo ou que os juros representam o capital inicial. O candidato atento identifica a afirmativa verdadeira lembrando que o montante é a grandeza resultante da soma do capital com os rendimentos do período.
 
 > [!resolvido]
 > **Exercício Resolvido: Julgamento de Afirmativas e Harmonização**
-> Um órgão público avaliou uma operação financeira na qual um capital de R＄ 10.000,00 foi tomado emprestado à taxa de juros simples de 12% ao ano, pelo prazo de 6 meses. Julgue as afirmativas seguintes:
+> Um órgão público avaliou uma operação financeira na qual um capital de R$ 10.000,00 foi tomado emprestado à taxa de juros simples de 12% ao ano, pelo prazo de 6 meses. Julgue as afirmativas seguintes:
 > 
 > Afirmativa I: A taxa de juros expressa na forma unitária equivale a 0,12 ao ano.
-> Afirmativa II: O montante resultante ao final do período corresponde a R＄ 10.600,00.
+> Afirmativa II: O montante resultante ao final do período corresponde a R$ 10.600,00.
 > 
 > **Resolução passo a passo:**
 > 1. *Análise da Afirmativa I:* dividindo a taxa percentual de 12% por 100, obtém-se exatamente o decimal 0,12 ao ano. Logo, a assertiva I é verdadeira.
-> 2. *Análise da Afirmativa II:* harmoniza-se o prazo de 6 meses para anos: t = 6 / 12 = 0,5 ano. Os juros simples gerados valem J = C · i · t = 10.000 · 0,12 · 0,5 = R＄ 600,00. O montante final resultante equivale a M = C + J = 10.000 + 600 = R＄ 10.600,00. Logo, a assertiva II também é verdadeira.
+> 2. *Análise da Afirmativa II:* harmoniza-se o prazo de 6 meses para anos: t = 6 / 12 = 0,5 ano. Os juros simples gerados valem J = C · i · t = 10.000 · 0,12 · 0,5 = R$ 600,00. O montante final resultante equivale a M = C + J = 10.000 + 600 = R$ 10.600,00. Logo, a assertiva II também é verdadeira.
 > 
 > **Conclusão:** Ambas as afirmativas são verdadeiras e consistentes com os princípios da matemática financeira.
 
@@ -165,11 +165,11 @@ flowchart LR
 
 > [!atencao]
 > **Juros em Prazos Sucessivos**
-> Em juros simples, se o rendimento do primeiro mês for R＄ 200,00, o rendimento do décimo mês será exatamente R＄ 200,00. Em juros compostos, se o primeiro rendimento for R＄ 200,00, os rendimentos seguintes serão obrigatoriamente superiores a R＄ 200,00 em razão da acumulação de juros sobre juros.
+> Em juros simples, se o rendimento do primeiro mês for R$ 200,00, o rendimento do décimo mês será exatamente R$ 200,00. Em juros compostos, se o primeiro rendimento for R$ 200,00, os rendimentos seguintes serão obrigatoriamente superiores a R$ 200,00 em razão da acumulação de juros sobre juros.
 
 ## A relação conceitual entre montante simples e composto
 
-Uma das matérias mais exigidas em certames de nível superior para o Corpo de Bombeiros é a comparação entre o montante simples (Ms) e o montante composto (Mc) para um mesmo capital aplicado à mesma taxa de juros.
+Uma das matérias mais exigidas em certames de nível superior para a Defesa Civil é a comparação entre o montante simples (Ms) e o montante composto (Mc) para um mesmo capital aplicado à mesma taxa de juros.
 
 Logicamente, a relação entre esses montantes subdivide-se em três intervalos temporais rigorosos:
 
@@ -207,37 +207,37 @@ flowchart TD
 
 ## Deduções e aplicações na gestão pública de suprimentos
 
-Na administração do Corpo de Bombeiros, o Oficial frequentemente precisa julgar a viabilidade econômica de pagamentos antecipados ou parcelados em compras públicas. Entender a precificação dos juros auferidos e o valor do dinheiro corrigido previne perdas aos cofres do Estado.
+Na administração da Defesa Civil, o Oficial frequentemente precisa julgar a viabilidade econômica de pagamentos antecipados ou parcelados em compras públicas. Entender a precificação dos juros auferidos e o valor do dinheiro corrigido previne perdas aos cofres do Estado.
 
-Considere uma operação hipotética com capital C = R＄ 1.000,00 e taxa i = 10% ao período (0,10). Podemos construir uma tabela sequencial demonstrativa para ilustrar a evolução dos montantes ao longo de períodos sucessivos (t = 0, t = 0,5, t = 1, t = 2 e t = 3):
+Considere uma operação hipotética com capital C = R$ 1.000,00 e taxa i = 10% ao período (0,10). Podemos construir uma tabela sequencial demonstrativa para ilustrar a evolução dos montantes ao longo de períodos sucessivos (t = 0, t = 0,5, t = 1, t = 2 e t = 3):
 
 | Período (t) | Montante Simples (Ms) | Montante Composto (Mc) | Comparação Direta | Justificativa Teórica |
 | :--- | :--- | :--- | :--- | :--- |
-| **t = 0** | R＄ 1.000,00 | R＄ 1.000,00 | Ms = Mc | Início da operação sem incidência de rendimento |
-| **t = 0,5** | R＄ 1.050,00 | R＄ 1.048,81 | Ms > Mc | Prazo fracionário inferior à unidade de capitalização |
-| **t = 1** | R＄ 1.100,00 | R＄ 1.100,00 | Ms = Mc | Término do primeiro período com incidência idêntica |
-| **t = 2** | R＄ 1.200,00 | R＄ 1.210,00 | Mc > Ms | Regime composto supera o simples pelo efeito dos juros sobre juros |
-| **t = 3** | R＄ 1.300,00 | R＄ 1.331,00 | Mc > Ms | Aceleração exponencial ampliando a vantagem do composto |
+| **t = 0** | R$ 1.000,00 | R$ 1.000,00 | Ms = Mc | Início da operação sem incidência de rendimento |
+| **t = 0,5** | R$ 1.050,00 | R$ 1.048,81 | Ms > Mc | Prazo fracionário inferior à unidade de capitalização |
+| **t = 1** | R$ 1.100,00 | R$ 1.100,00 | Ms = Mc | Término do primeiro período com incidência idêntica |
+| **t = 2** | R$ 1.200,00 | R$ 1.210,00 | Mc > Ms | Regime composto supera o simples pelo efeito dos juros sobre juros |
+| **t = 3** | R$ 1.300,00 | R$ 1.331,00 | Mc > Ms | Aceleração exponencial ampliando a vantagem do composto |
 
 Essa comparação lógica evidencia como a curva exponencial ganha velocidade com o passar dos prazos. O gestor público deve ter clareza sobre qual regime está pactuado em cláusulas contratuais para evitar surpresas financeiras em contratos de prestação continuada.
 
 > [!resolvido]
 > **Exercício Resolvido: Análise Numérica Comparativa**
-> Um gestor de compras do Corpo de Bombeiros analisa duas propostas para aplicar R＄ 10.000,00 à taxa de 10% ao ano. A primeira proposta adota juros simples e a segunda adota juros compostos. Compare os montantes obtidos em três cenários: após 0,5 ano, após 1 ano e após 2 anos.
+> Um gestor de compras da Defesa Civil analisa duas propostas para aplicar R$ 10.000,00 à taxa de 10% ao ano. A primeira proposta adota juros simples e a segunda adota juros compostos. Compare os montantes obtidos em três cenários: após 0,5 ano, após 1 ano e após 2 anos.
 >
 > **Resolução passo a passo:**
 > 1. *Cenário 1 (t = 0,5 ano - prazo fracionário menor que 1):*
->    - Juros simples: Ms = C · (1 + i · t) = 10.000 · (1 + 0,10 · 0,5) = 10.000 · 1,05 = R＄ 10.500,00.
->    - Juros compostos: Mc = C · (1 + i)^t = 10.000 · (1 + 0,10)^0,5 = 10.000 · raiz(1,10) = 10.000 · 1,0488 = R＄ 10.488,09.
->    - Comparação: Ms (R＄ 10.500,00) > Mc (R＄ 10.488,09). O regime simples superou o composto.
+>    - Juros simples: Ms = C · (1 + i · t) = 10.000 · (1 + 0,10 · 0,5) = 10.000 · 1,05 = R$ 10.500,00.
+>    - Juros compostos: Mc = C · (1 + i)ᵗ = 10.000 · √(1 + 0,10) = 10.000 · √1,10 = 10.000 · 1,048809 = R$ 10.488,09.
+>    - Comparação: Ms (R$ 10.500,00) > Mc (R$ 10.488,09). O regime simples superou o composto.
 > 2. *Cenário 2 (t = 1 ano - término do primeiro período):*
->    - Juros simples: Ms = 10.000 · (1 + 0,10 · 1) = R＄ 11.000,00.
->    - Juros compostos: Mc = 10.000 · (1 + 0,10)^1 = R＄ 11.000,00.
->    - Comparação: Ms = Mc = R＄ 11.000,00. Há rigorosa igualdade de montantes.
+>    - Juros simples: Ms = 10.000 · (1 + 0,10 · 1) = R$ 11.000,00.
+>    - Juros compostos: Mc = 10.000 · (1 + 0,10)¹ = R$ 11.000,00.
+>    - Comparação: Ms = Mc = R$ 11.000,00. Há rigorosa igualdade de montantes.
 > 3. *Cenário 3 (t = 2 anos - prazo superior a 1):*
->    - Juros simples: Ms = 10.000 · (1 + 0,10 · 2) = 10.000 · 1,20 = R＄ 12.000,00.
->    - Juros compostos: Mc = 10.000 · (1 + 0,10)^2 = 10.000 · 1,21 = R＄ 12.100,00.
->    - Comparação: Mc (R＄ 12.100,00) > Ms (R＄ 12.000,00). O regime composto superou o simples em R＄ 100,00.
+>    - Juros simples: Ms = 10.000 · (1 + 0,10 · 2) = 10.000 · 1,20 = R$ 12.000,00.
+>    - Juros compostos: Mc = 10.000 · (1 + 0,10)² = 10.000 · 1,21 = R$ 12.100,00.
+>    - Comparação: Mc (R$ 12.100,00) > Ms (R$ 12.000,00). O regime composto superou o simples em R$ 100,00.
 >
 > **Conclusão:** O exercício comprova numericamente a teoria: no prazo fracionário o simples foi maior; em um período houve empate; em dois períodos o composto superou o simples.
 

@@ -1,0 +1,62 @@
+{
+  "secao": "fisica/circuitos-eletricos-geradores-receptores-reais",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-50",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_fisica_121_978147",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Um gerador de fem 12 V e resistência interna 1 Ω alimenta um resistor externo de 5 Ω. Assinale a opção que apresenta a diferença de potencial entre os terminais do gerador.",
+      "alternativas": {
+        "A": "Incorreta. O valor 2 V representa a queda de potencial interna provocada pela resistência r.",
+        "B": "Correta. A equação do gerador U = E − r·i estabelece que a tensão útil nos terminais vale 10 V.",
+        "C": "Incorreta. O valor 6 V corresponderia a uma divisão equivocada da força eletromotriz por dois.",
+        "D": "Incorreta. O valor 12 V é a fem observada exclusivamente com o gerador em circuito aberto.",
+        "E": "Incorreta. O valor 11 V subtrai erroneamente o valor da resistência interna diretamente da fem."
+      },
+      "gabarito": "B",
+      "comentario": "Em um circuito simples alimentado por gerador real, a corrente elétrica total é determinada pela Lei de Pouillet: i = E / (R + r), em que E = 12 V, R = 5 Ω e r = 1 Ω. Logo, i = 12 / (5 + 1) = 12 / 6 = 2 A. A tensão útil fornecida aos terminais do gerador sob carga é dada por sua equação característica: U = E − r · i = 12 − (1 · 2) = 10 V (que equivale à tensão no resistor externo U = R · i = 5 · 2 = 10 V). Portanto, a alternativa B é a correta.",
+      "trecho": "fisica/a16/s01"
+    },
+    {
+      "id": "mentoria_mcn_fisica_122_a504f3",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Um gerador de fem 9 V e resistência interna 0,5 Ω tem seus terminais ligados por um fio de resistência desprezível. Assinale a opção que apresenta a corrente de curto-circuito.",
+      "alternativas": {
+        "A": "Incorreta. O valor 4,5 A decorre da multiplicação errônea da fem pela resistência interna.",
+        "B": "Incorreta. O resultado 1,5 A surge de divisão equivocada dos valores numéricos informados.",
+        "C": "Incorreta. O valor 9 A ignora a resistência interna como se ela tivesse valor unitário.",
+        "D": "Correta. Dividindo a força eletromotriz de 9 V pela resistência interna de 0,5 Ω obtém-se 18 A.",
+        "E": "Incorreta. O valor 0,5 A confunde a corrente de curto-circuito com o valor da resistência interna."
+      },
+      "gabarito": "D",
+      "comentario": "A corrente de curto-circuito (icc) estabelece-se quando os terminais positivo e negativo do gerador são unidos por um condutor de resistência elétrica nula (R = 0). Nessa condição extrema, a tensão terminal U cai a zero e a corrente é limitada exclusivamente pela resistência interna do próprio gerador: icc = E / r. Substituindo a fem E = 9 V e r = 0,5 Ω: icc = 9 / 0,5 = 18 A. A alternativa D é a correta.",
+      "trecho": "fisica/a16/s01"
+    },
+    {
+      "id": "mentoria_mcn_fisica_126_6bc190",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Em um circuito simples, um gerador de fem 18 V e resistência interna 1 Ω alimenta, em série, um resistor de 2 Ω e um receptor de fcem 6 V e resistência interna 1 Ω. Assinale a opção que apresenta a corrente no circuito.",
+      "alternativas": {
+        "A": "Correta. A Lei de Pouillet generalizada calcula a corrente dividindo a fem útil líquida de 12 V por 4 Ω, dando 3 A.",
+        "B": "Incorreta. O valor 5 A decorre de desconsiderar a força contraeletromotriz imposta pelo receptor.",
+        "C": "Incorreta. O valor 6 A resulta de subtrair as tensões sem somar adequadamente as resistências internas.",
+        "D": "Incorreta. O valor 2 A surge ao dividir a diferença de potenciais por um valor de resistência inflacionado.",
+        "E": "Incorreta. O valor 4,5 A divide 18 V pela resistência total sem descontar os 6 V da fcem."
+      },
+      "gabarito": "A",
+      "comentario": "No circuito em série composto por um gerador (fem E = 18 V, r = 1 Ω), um resistor de carga (R = 2 Ω) e um receptor (fcem E' = 6 V, r' = 1 Ω), a corrente é obtida pela Lei de Pouillet generalizada: i = (E − E') / (R + r + r'). Substituindo os valores nominais: i = (18 − 6) / (2 + 1 + 1) = 12 / 4 = 3 A. A alternativa A está perfeitamente correta.",
+      "trecho": "fisica/a16/s01"
+    }
+  ]
+}

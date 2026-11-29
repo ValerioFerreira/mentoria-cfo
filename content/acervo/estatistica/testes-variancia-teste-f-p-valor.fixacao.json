@@ -1,0 +1,52 @@
+{
+  "secao": "estatistica/testes-variancia-teste-f-p-valor",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-59",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m11/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_1421141",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "Antes de escolher a versão do Teste t de Student a ser aplicada na comparação de médias de dois grupos (versão clássica com variância combinada ou versão de Aspin-Welch), o pesquisador deve testar a igualdade das variâncias populacionais (H0: σ₁² = σ₂²). O teste paramétrico correto para essa finalidade é o Teste F de Snedecor da razão de variâncias amostrais (F = s₁² / s₂²).",
+      "alternativas": {
+        "A": "Incorreta porque Kolmogorov-Smirnov é um teste de aderência distributiva e não de variâncias.",
+        "B": "Incorreta porque o teste Qui-quadrado testa a variância de uma única população e não duas.",
+        "C": "Correta porque aponta com perfeição o Teste F da razão de variâncias como critério preliminar.",
+        "D": "Incorreta porque a estatística F opera sobre a razão de variâncias e jamais sobre razão de médias.",
+        "E": "Incorreta porque o teste de Shapiro-Wilk avalia a normalidade dos dados e não a homocedasticidade."
+      },
+      "trecho": "estatistica/a11/s06"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_2990186",
+      "motivo": "Descarte teórico por demonstrar a derivação da distribuição qui-quadrado a partir de normais, foco excessivamente acadêmico.",
+      "trecho": "estatistica/a11/s06"
+    },
+    {
+      "id": "tec_3037518",
+      "motivo": "Descarte didático por abordar teste qui-quadrado de independência em tabelas de contingência, assunto de volume posterior.",
+      "trecho": "estatistica/a11/s06"
+    },
+    {
+      "id": "tec_624628",
+      "motivo": "Descarte por repetição de julgamento de p-valor computacional já contemplado na questão tec_624629.",
+      "trecho": "estatistica/a11/s06"
+    },
+    {
+      "id": "tec_674673",
+      "motivo": "Descarte pedagógico por foco em ANOVA multivariada e não no teste F direto de variâncias.",
+      "trecho": "estatistica/a11/s06"
+    },
+    {
+      "id": "tec_1418267",
+      "motivo": "Descarte por saturação temática de cálculo de razão F amostral com dados extensos em tabela.",
+      "trecho": "estatistica/a11/s06"
+    }
+  ]
+}

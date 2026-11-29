@@ -8,7 +8,7 @@ edital: ["geral:7.2", "pcpe:2.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-68"
-fontes: ["content/summaries/informatica/a06.json"]
+fontes: ["Microsoft. Suporte do Excel (support.microsoft.com/excel)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a06/s01", "partes": "todas"}]
@@ -31,7 +31,7 @@ A Microsoft desenvolveu ao longo de décadas um ecossistema integrado denominado
 |---|---|---|
 | Microsoft Word | Processador de textos | Elaboração de portarias, pareceres e boletins internos |
 | **Microsoft Excel** | **Editor de planilhas eletrônicas** | **Cálculo de efetivo, controle financeiro e estatísticas** |
-| Microsoft PowerPoint | Editor de apresentações gráficas | Instrução técnica para tropas e relatórios de comando |
+| Microsoft PowerPoint | Editor de apresentações gráficas | Instrução técnica para equipes e relatórios de comando |
 | Microsoft Outlook | Cliente de correio e agenda | Comunicação institucional e agendamento de inspeções |
 
 Em provas de concurso, as bancas costumam comparar o Excel com outros aplicativos do mercado. O Google Sheets funciona como planilha em nuvem concorrente. O LibreOffice Calc atua como alternativa livre de código aberto. O Photoshop destina-se ao tratamento gráfico de imagens. Quando a banca exigir o editor padrão corporativo de planilhas eletrônicas, a resposta aponta para o Microsoft Excel.

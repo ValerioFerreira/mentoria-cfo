@@ -1,187 +1,185 @@
 ---
 id: "lingua-inglesa/voz-passiva"
 titulo: "Voz passiva e estruturas causativas"
-objetivo: "Compreender o funcionamento das estruturas causais (*have/get something done*) e da voz reflexiva."
+objetivo: "Formar e interpretar a voz passiva nos principais tempos e modais, além das estruturas causativas e da voz reflexiva."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a05", "paginas": "25-36"}]
 edital: ["geral:3.10", "geral:3.14"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-73"
-fontes: ["Apostila teórica Aula 05 — MentorIA — consultado em 2026-11-01"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-10"
+fontes: ["Active and passive voice, LearnEnglish (British Council) — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice — consultado em 2026-11-25"]
+notas: "Texto reescrito. Item de edital 3.14 (padrões verbais) é desenvolvido em lingua-inglesa/padroes-verbais; aqui há só remissão curta. Causativas e wish não constam da página aberta."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a05/s03", "partes": "todas"}]
 blocos: [{"titulo": "Princípios Gerais da Voz Passiva e Transposição Sintática", "trecho": "lingua-inglesa/a05/s03"}, {"titulo": "A Voz Passiva nos Diferentes Tempos Verbais", "trecho": "lingua-inglesa/a05/s03"}, {"titulo": "Padrões Verbais, Voz Reflexiva e Estruturas Causativas", "trecho": "lingua-inglesa/a05/s03"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-inglesa/a05/s03"}]
 ---
-A compreensão da **voz ativa e da voz passiva** (*active and passive voice*) é um dos pilares da interpretação textual em concursos públicos. Na voz ativa, o sujeito realiza a ação expressa pelo verbo. Por outro lado, na voz passiva, o objetivo é focalizar o paciente que recebe a ação ou destacar o resultado produzido.
-
-Nesta seção, estudaremos as regras de transposição entre as vozes. Analisaremos a concordância de *to be* nos tempos verbais, as condicionais com *would* e *would have*, as formas causativas e a voz reflexiva tratada na página 32 da fonte teórica.
+Na **voz passiva**, o foco sai de quem pratica a ação e vai para quem ou o que a recebe. Notícias, relatórios, manuais e textos científicos usam essa construção o tempo todo. As provas pedem para reconhecê-la, passar uma frase da ativa para a passiva em vários tempos e entender estruturas parecidas, como as **causativas**, em que alguém manda fazer algo.
 
 > [!objetivos]
-> - Converter orações da voz ativa para a passiva preservando o tempo verbal original.
-> - Identificar o agente da passiva e as hipóteses em que ele é omitido.
-> - Aplicar a voz passiva com tempos simples, perfeitos e modais condicionais.
-> - Compreender o funcionamento das estruturas causais (*have/get something done*) e da voz reflexiva.
+> - Transformar frases da voz ativa para a passiva, mantendo o tempo verbal.
+> - Reconhecer a passiva em todos os tempos, com modais e com infinitivo.
+> - Decidir quando o agente com *by* aparece ou pode ser omitido.
+> - Usar *have*, *get*, *make* e *let* nas estruturas causativas e identificar a voz reflexiva.
 
 ## Princípios Gerais da Voz Passiva e Transposição Sintática
 
-Para transformar uma oração ativa em passiva analítica, o objeto direto da ativa torna-se o sujeito paciente da passiva. O verbo principal passa para o **particípio passado**. Ele é antecedido por uma forma do verbo auxiliar **to be** no tempo exato da oração ativa original. O antigo sujeito ativo pode figurar como agente da passiva, introduzido por **by**.
+A passiva serve para focalizar quem é afetado. Na **voz ativa**, o sujeito pratica a ação: *sujeito + verbo + objeto*. Na **passiva**, o objeto vira sujeito, o verbo passa a *be* + **particípio passado**, e o antigo sujeito pode aparecer depois de *by*, como **agente da passiva**.
 
-A fórmula estrutural organiza-se como:
-**Novo Sujeito (Paciente) + Verbo To Be + Particípio Passado + (by + Agente)**
+    Ativa:    The chef prepares the soup.
+    Passiva:  The soup is prepared by the chef.
 
-Um exemplo clássico citado na fonte teórica ilustra essa transposição histórica:
-- **Voz Ativa**: *Alexander Graham Bell invented the telephone in 1876.* (Alexander Graham Bell inventou o telefone em 1876).
-- **Voz Passiva**: *The telephone was invented by Alexander Graham Bell in 1876.* (O telefone foi inventado por Alexander Graham Bell em 1876).
+Três passos resolvem a transposição:
 
-O agente da passiva (*by Alexander Graham Bell*) pode ser omitido quando o autor da ação é desconhecido, irrelevante ou óbvio:
-- *The plants in the garden were watered yesterday.* (As plantas no jardim foram regadas ontem).
-- *The bills were paid by the controller.* (As contas foram pagas pelo controlador).
-- *Chess is played by experienced officers.* (Jogos de xadrez são jogados por policiais experientes).
-- *All medical exams were conducted yesterday.* (Todos os exames médicos foram feitos ontem).
+1. O **objeto** da ativa vira **sujeito** da passiva. Pronomes mudam de caso: *me* → *I*, *them* → *they*.
+2. O verbo *be* recebe o **tempo** do verbo ativo; o verbo principal vai para o particípio.
+3. O sujeito antigo vira *by* + pessoa, se for importante.
 
-```mermaid Mecanismo de Transposicao da Voz Passiva
-flowchart TD
-    subgraph Ativa["Voz Ativa: Alexander invented the telephone"]
-        S_A["Sujeito Ativo:<br>Alexander"] --> V_A["Verbo Passado:<br>invented"] --> O_A["Objeto Direto:<br>the telephone"]
-    end
-    subgraph Passiva["Voz Passiva: The telephone was invented by Alexander"]
-        S_P["Novo Sujeito:<br>The telephone"] --> V_P["Auxiliar + Participio:<br>was invented"] --> AG_P["Agente da Passiva:<br>by Alexander"]
-    end
-    O_A ==> S_P
-    S_A ==> AG_P
-```
+*They invited her* passa a *She was invited*.
 
----
+### Quando usar a passiva
+
+- O autor da ação é **desconhecido**: *My bike has been stolen.* (Roubaram minha bicicleta.)
+- O autor é **óbvio**: *The suspect was arrested.* (Naturalmente, pela polícia.)
+- O autor **não interessa**: *The road is being repaired.* (A estrada está sendo consertada.)
+- O texto é científico ou jornalístico e destaca o processo, sem pessoas em evidência.
+
+O agente **deve ficar** quando é informação essencial: *The novel was written by a young nurse.* *The boy was bitten by a dog.* Para instrumento, usa-se *with*: *The lock was opened with a knife.*
+
+Só verbos **transitivos** (com objeto) têm passiva. *Arrive*, *die*, *cry*, *happen* e *disappear* não têm objeto, logo não se diz *He was arrived*.
+
+> [!pegadinha] Passiva que não é
+> *Her cousin is married* descreve um estado: *married* funciona como adjetivo. A passiva exige uma ação sofrida: *They were married by a judge.*
 
 ## A Voz Passiva nos Diferentes Tempos Verbais
 
-A regra essencial da voz passiva exige que o auxiliar *to be* reproduza o tempo verbal da oração ativa. Acompanhe a aplicação nos tempos fundamentais:
+O exemplo-base é *The team cleans the room.* A tabela mostra a passiva com *clean*.
 
-1. **Present Simple**: emprega *am / is / are* + particípio passado. Exemplo ativo: *Officers inspect the vehicles*; Passivo: *The vehicles are inspected*. Em textos investigativos: *Sherlock Holmes reads the letter*; Passivo: *The letter is read by Sherlock Holmes* (o documento foi lido com atenção dada aos detalhes).
-2. **Future Simple**: emprega *will be* + particípio passado. Exemplo ativo: *The mayor will invite the delegates*; Passivo: *The delegates will be invited*. Atenção aos convidados: *Special attention will be given sooner*.
-3. **Present Perfect**: emprega *have been / has been* + particípio passado. Exemplo: *The report has been read*; *The bills have been paid*; *The book has been read by the new generation of students* (o livro tem sido lido pela nova geração de estudantes). O candidato foi aprovado nos exames (*The candidate has been approved in all exams*).
-4. **Condicional com Would**: emprega *would be* + particípio passado. Exemplo ativo: *They would accept the terms*; Passivo: *The terms would be accepted*.
-5. **Condicional Perfeito com Would Have**: emprega *would have been* + particípio passado. Exemplo ativo: *They would have paid the debt*; Passivo: *The debt would have been paid*.
+| Tempo ou forma | Estrutura de *be* | Exemplo passivo |
+| --- | --- | --- |
+| Presente simples | *am/is/are* + pp | *The room is cleaned.* |
+| Passado simples | *was/were* + pp | *The room was cleaned.* |
+| Futuro simples | *will be* + pp | *The room will be cleaned.* |
+| Presente contínuo | *am/is/are being* + pp | *The room is being cleaned.* |
+| Passado contínuo | *was/were being* + pp | *The room was being cleaned.* |
+| *Present perfect* | *has/have been* + pp | *The room has been cleaned.* |
+| *Past perfect* | *had been* + pp | *The room had been cleaned.* |
+| *Future perfect* | *will have been* + pp | *The room will have been cleaned.* |
+| *Going to* | *be going to be* + pp | *The room is going to be cleaned.* |
+| Infinitivo | *to be* + pp | *The room needs to be cleaned.* |
+| Condicional | *would be* + pp | *The room would be cleaned.* |
+| Condicional perfeito | *would have been* + pp | *The room would have been cleaned.* |
+| Modal | *can/must/should be* + pp | *The room must be cleaned.* |
+| Modal no passado | modal + *have been* + pp | *The room should have been cleaned.* |
 
-| Tempo da Oração Ativa | Estrutura Passiva | Exemplo na Voz Passiva |
-|---|---|---|
-| *Present Simple* (*reads*) | *am/is/are + particípio* | *The letter is read by Sherlock Holmes.* |
-| *Past Simple* (*invented*) | *was/were + particípio* | *The telephone was invented in 1876.* |
-| *Future Simple* (*will invite*) | *will be + particípio* | *The delegates will be invited sooner.* |
-| *Present Perfect* (*has paid*) | *has/have been + particípio* | *All salaries have been paid on time.* |
-| *Condicional Would* (*would pay*) | *would be + particípio* | *The bill would be paid gladly.* |
-| *Condicional Perfeito* (*would have paid*) | *would have been + particípio* | *The debt would have been paid sooner.* |
+Note que o particípio **nunca muda**: quem marca o tempo é o *be*. A negativa e a pergunta seguem as regras do auxiliar: *The room hasn't been cleaned.* *When will the report be read?*
+
+Exemplos em contexto:
+
+- *Coffee is grown in many countries.* (O café é cultivado em muitos países.)
+- *Sixty people were rescued yesterday.* (Sessenta pessoas foram resgatadas ontem.)
+- *The patient was being examined when the lights failed.* (O paciente estava sendo examinado.)
+- *All the tickets will have been sold by Friday.* (Os ingressos terão sido vendidos até sexta.)
+- *This form can be signed online.* (Este formulário pode ser assinado pela internet.)
+- *The final exams will be taken in June.* (Os exames finais serão feitos em junho.)
+
+Em português, a passiva pode ser traduzida com "ser" ou com "se". A tabela abaixo traz outras frases, com o agente quando ele aparece.
+
+| Frase passiva | Tradução | Tempo |
+| --- | --- | --- |
+| *The workers are paid on Fridays.* | Os operários são pagos às sextas. | presente |
+| *Chess was played in the library.* | Jogava-se xadrez na biblioteca. | passado |
+| *The matches have been played.* | Os jogos foram disputados (já foram jogados). | perfeito |
+| *The letter will be read aloud.* | A carta será lida em voz alta. | futuro |
+| *The work is done by volunteers.* | O trabalho é realizado por voluntários. | presente |
+| *The prize was given to a student.* | A premiação foi dada a um aluno. | passado |
+| *She was accompanied by a guide.* | Ela foi acompanhada por um guia. | passado |
+
+```mermaid Passagem da ativa para a passiva
+flowchart LR
+  A[Sujeito ativo] --> D[by + agente]
+  B[Verbo ativo] --> E[be no mesmo tempo + particípio]
+  C[Objeto] --> F[Novo sujeito]
+```
 
 > [!bizu]
-> Note que o particípio passado do verbo principal é fixo (*read, paid, invented, invited*). Apenas o auxiliar *to be* muda para marcar o tempo gramatical e concordar com o novo sujeito.
+> Procure o par *be* + particípio. Se o *be* está no *-ing* (*being*), a ação está em andamento.
 
----
+### Dois objetos e passivas impessoais
+
+Verbos como *give*, *send*, *offer*, *show* e *tell* têm dois objetos e permitem duas passivas. De *They gave Ana a medal* saem *Ana was given a medal* (mais comum) e *A medal was given to Ana*.
+
+Com verbos de opinião e relato (*say*, *think*, *believe*, *report*), há duas formas impessoais:
+
+- *It is said that the bridge is unsafe.* (Diz-se que a ponte é insegura.)
+- *The bridge is said to be unsafe.* (Dizem que a ponte é insegura.)
+
+Verbos frasais mantêm a partícula: *The game was called off.* (O jogo foi cancelado.) Na fala informal, *get* substitui *be*: *He got hurt.* (Ele se machucou.)
 
 ## Padrões Verbais, Voz Reflexiva e Estruturas Causativas
 
-O edital exige o domínio de estruturas que alteram a relação entre o sujeito e a ação:
+### Voz reflexiva
 
-### Voz Reflexiva e Passiva (Ponto de atenção da pág. 32)
-Na página 32 da fonte teórica, analisa-se a **voz reflexiva** em paralelo com a estrutura passiva. Na reflexiva, o sujeito pratica e sofre a ação ao mesmo tempo com pronomes reflexivos (*himself, herself, themselves*). Ao focalizar o fato com neutralidade e distanciamento, a língua inglesa prefere a voz passiva em vez do pronome reflexivo. Em cenas experienciadas (*experienced scenes*) em operações, diz-se *The mission was accomplished*, mantendo o foco no resultado alcançado. Pouca coisa precisa ser dita sobre o agente (*little attention is required*).
+Com pronomes reflexivos (*myself*, *herself*, *themselves*), o sujeito age sobre si mesmo: *She hurt herself.* (Ela se machucou.) As expressões *by itself* e *by herself* significam sozinho, sem ajuda: *The door opened by itself* (a porta abriu sozinha); *She painted the room by herself* (ela pintou o quarto sozinha).
 
-### Estruturas Causais (Causative Form)
-Nas estruturas causais (*causative structures*), o sujeito não executa a tarefa diretamente sem ajuda, mas solicita, contrata ou faz com que outro a realize:
-- **Have / Get something done**: Sujeito + *have / get* + Objeto + Particípio Passado.
-  Exemplo: *The flight controller had the radar inspected* (O controlador de voo mandou inspecionar o radar).
-- *The chief got the vehicles repaired in the garden workshop.* (O comandante conseguiu que os veículos fossem consertados na oficina do pátio).
+### Causativas na voz ativa
 
-### Padrões Verbais (Verb Patterns)
-Certos verbos em inglês exigem infinitivo com *to* (*verb + to-infinitive*), infinitivo sem *to* (*bare infinitive*) ou gerúndio (*gerund* com *-ing*):
-- **Verbo + to-infinitive**: verbos como *decide, want, hope, wish, plan* (*They wish to play chess*; *They decided to act sooner*).
-- **Verbo + gerund (-ing)**: verbos como *enjoy, avoid, consider, finish* (*They enjoyed playing games*; *They finished reading*).
-- **Bare infinitive**: verbos modais e causativos como *make* e *let* (*The officer let the visitor enter*).
+Também chamadas estruturas **causais**, indicam que alguém leva outra pessoa a fazer algo.
 
-```mermaid Visao Geral dos Padroes Causais e Verbais
-flowchart LR
-    A["Padroes Especiais"] --> B["Causativa: have something done<br>had the radar inspected"]
-    A --> C["Voz Reflexiva: sujeito pratica e sofre<br>reflexive x passive (pag. 32)"]
-    A --> D["Padroes Verbais:<br>wish to do / avoid doing"]
-```
+| Verbo | Ideia | Estrutura | Exemplo próprio |
+| --- | --- | --- | --- |
+| *have* | encarregar | *have* + pessoa + base | *I had the technician check the wiring.* |
+| *make* | obrigar | *make* + pessoa + base | *The rain made us cancel the trip.* |
+| *get* | convencer | *get* + pessoa + *to* + base | *She got her brother to wash the car.* |
+| *let* | permitir | *let* + pessoa + base | *My parents let me stay out.* |
 
-> [!pegadinha]
-> Verbos com dois objetos (*give, send, pay, tell*): o inglês prefere promover o objeto indireto de pessoa a sujeito passivo. Exemplo ativo: *They gave the flight controller an award*; Passivo: *The flight controller was given an award*.
+Só *get* pede *to*. Com *make* na passiva, porém, o *to* reaparece: *We were made to wait.*
 
-> [!atencao]
-> Na estrutura causativa com *make* na passiva, o verbo exige *to*: na ativa diz-se *They made him leave*; na passiva diz-se *He was made to leave*.
+### Causativas com particípio
 
----
+A forma *have/get* + **objeto** + **particípio** diz que o sujeito mandou fazer o serviço. Quem faz costuma ser omitido.
+
+- *I had my car repaired.* (Mandei consertar o carro.)
+- *We get our groceries delivered.* (Recebemos as compras em casa.)
+- *She is going to have her hair cut.* (Ela vai cortar o cabelo, com um profissional.)
+
+Compare *I repaired my car* (eu mesmo consertei) com *I had my car repaired* (alguém consertou para mim). A mesma estrutura pode indicar algo sofrido: *He had his wallet stolen.*
+
+### Wish e outras construções
+
+*Wish* expressa desejo ou arrependimento, com o verbo "recuado" no tempo: *I wish you were here* (queria que você estivesse aqui); *I wish I had studied more* (queria ter estudado mais).
+
+Para os padrões de infinitivo e *-ing*, vale saber que a escolha depende do verbo anterior: *decide to leave*, *enjoy swimming*, *make him stay*.
 
 ## Exercícios Práticos e Questões Comentadas
 
-### Questão 1 (Adaptada)
-Choose the option that correctly converts the sentence into the passive voice:
-"Alexander Graham Bell invented the telephone in 1876."
-A) The telephone is invented by Alexander Graham Bell in 1876.
-B) The telephone was invented by Alexander Graham Bell in 1876.
-C) The telephone has been invented by Alexander Graham Bell in 1876.
-D) The telephone had invented by Alexander Graham Bell in 1876.
-E) Alexander Graham Bell was invented by the telephone in 1876.
+> [!resolvido] Passar para a passiva
+> *The firefighters have evacuated the school.* O objeto é *the school*, singular. O verbo está no *present perfect*, então *be* vira *has been*; o principal vai ao particípio. Resultado: *The school has been evacuated by the firefighters.*
 
-**Gabarito: B**
+> [!resolvido] Passiva com modal no passado
+> *Someone should have locked the gate.* O modal permanece, seguido de *have been* + particípio: *The gate should have been locked.* O sujeito indefinido *someone* desaparece.
 
-**Comentário detalhado:**
-O verbo "invented" está no passado simples. A passiva exige o verbo auxiliar *to be* no pretérito (*was*) com o particípio passado (*invented*). O objeto direto vira sujeito paciente, validando a alternativa B.
-
----
-
-### Questão 2 (Adaptada)
-Analyze the passive transformation: "The flight controller has paid all expenses."
-The correct passive sentence is:
-A) All expenses were paid by the flight controller.
-B) All expenses have been paid by the flight controller.
-C) All expenses will be paid by the flight controller.
-D) All expenses had been paid by the flight controller.
-E) All expenses are paid by the flight controller.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-A frase ativa está no *Present Perfect* (*has paid*). Ao passar para a passiva com sujeito no plural (*all expenses*), utiliza-se *have been paid*. A opção B está correta.
-
----
-
-### Questão 3 (Inédita)
-In the sentence: "The experienced commander **had the communication system inspected** sooner than expected", the bold structure expresses:
-A) Passive voice with a reflexive pronoun indicating self-service.
-B) Causative structure showing that a professional service was arranged.
-C) Active voice in the past continuous describing an interrupted event.
-D) Future conditional with would have indicating an unrealized wish.
-E) Imperative command directed to the security team.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-A construção *had + objeto + particípio* expressa a forma causativa (*causative form*), demonstrando que o comandante encomendou a realização do serviço. A alternativa B é a correta.
-
----
+Para reconhecer a passiva dentro de um texto, não basta ver um particípio. Verifique se há uma forma de *be* ou *get* junto dele e se o sujeito recebe a ação. Em *They have finished the job*, o particípio aparece com *have*: é voz ativa no *present perfect*. Em *The job has been finished*, surge *been*, e a frase é passiva. Em *The job is boring*, não há particípio, apenas um adjetivo. Esse teste elimina a maior parte das alternativas erradas.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual de Voz Ativa e Passiva
-flowchart TD
-    VP["Voz Ativa e Voz Passiva"] --> REGRA["Regra Geral: Objeto vira Sujeito; to be + participio"]
-    VP --> TEMPOS["Tempos Verbais: Pres. (is/are), Past (was/were), Fut. (will be), Perf. (been)"]
-    VP --> COND["Condicionais: would be + part. | would have been + part."]
-    VP --> CAUS["Causativas e Padroes: have something done; wish to / enjoy -ing"]
-```
+O quadro resume o essencial.
 
----
+| Tema | Fórmula |
+| --- | --- |
+| Passiva | *be* (no tempo da ativa) + particípio |
+| Agente | *by* + quem; *with* + instrumento |
+| Dois objetos | a pessoa costuma virar sujeito |
+| Causativa ativa | *have/make/let* + pessoa + base; *get* + pessoa + *to* |
+| Causativa de serviço | *have/get* + objeto + particípio |
 
 ### Para fixar
 
-- **Transposição passiva**: o objeto direto ativo vira sujeito paciente; o verbo *to be* assume o tempo original.
-- **Particípio invariável**: o verbo principal de conteúdo figura sempre no particípio passado em qualquer tempo.
-- **Agente da passiva**: introduzido pela preposição *by*; pode ser omitido quando desconhecido ou irrelevante.
-- **Presente e Passado Simples**: estruturam-se respectivamente com *am/is/are + particípio* e *was/were + particípio*.
-- **Tempos Perfeitos passivos**: acrescentam a forma *been* entre o auxiliar *have/has/had* e o particípio principal.
-- **Condicionais com would**: formam-se com *would be + particípio* e *would have been + particípio*.
-- **Estruturas causais**: utilizam *have/get something done* para indicar serviço executado por terceiros.
-- **Padrões verbais**: verbos como *wish* regem infinitivo com *to*; verbos como *enjoy* regem gerúndio (*-ing*).
-- **Voz reflexiva**: analisada na página 32 da fonte; expressa que o sujeito pratica e recebe o efeito da ação.
+- A passiva usa *be* no tempo da ativa mais o particípio.
+- O objeto da ativa passa a sujeito da passiva.
+- Verbos sem objeto não admitem voz passiva.
+- *By* introduz o agente e *with*, o instrumento.
+- Na passiva contínua aparece *being*; na perfeita, *been*.
+- *Give* e verbos de dois objetos permitem duas passivas.
+- *Have something done* indica serviço feito por outra pessoa.
+- *Get* pede *to* na causativa; *make* e *let* não pedem.

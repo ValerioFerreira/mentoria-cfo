@@ -4,6 +4,7 @@
 //   npx tsx scripts/material-r2.ts --verificar            # só leitura: compara o disco com o bucket
 //   npx tsx scripts/material-r2.ts                        # envia o que faltar ou diferir
 //   npx tsx scripts/material-r2.ts --only direito-administrativo/m04
+//   npx tsx scripts/material-r2.ts --acervo [--verificar] [--only fisica/optica]   # PDFs do acervo (content/acervo/_pdfs-index.json)
 import "dotenv/config";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -13,6 +14,20 @@ import { headMaterialPdf, materialKey, putMaterialPdf, r2Config } from "../src/l
 const DIR = process.env.MATERIAL_DIR ?? path.resolve(__dirname, "..", "..", "material-pdf");
 const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1] : null;
 const verifyOnly = process.argv.includes("--verificar");
+const acervo = process.argv.includes("--acervo");
+
+/** PDFs do acervo de seções que estão no índice (material-pdf/acervo/<disc>/<tema>.pdf → chave material/acervo/<disc>/<tema>.pdf). */
+function acervoPdfs(): { disc: string; vol: string; file: string }[] {
+  const idx = JSON.parse(readFileSync(path.resolve(__dirname, "..", "..", "content", "acervo", "_pdfs-index.json"), "utf8")) as { pdfs: Record<string, unknown> };
+  return Object.keys(idx.pdfs)
+    .filter((id) => !only || id === only)
+    .map((id) => {
+      const [disc, tema] = id.split("/");
+      return { disc: `acervo/${disc}`, vol: tema, file: path.join(DIR, "acervo", disc, `${tema}.pdf`) };
+    })
+    .filter((p) => existsSync(p.file))
+    .sort((a, b) => `${a.disc}/${a.vol}`.localeCompare(`${b.disc}/${b.vol}`));
+}
 
 function localPdfs(): { disc: string; vol: string; file: string }[] {
   if (!existsSync(DIR)) throw new Error(`pasta de PDFs não encontrada: ${DIR}`);
@@ -33,7 +48,7 @@ function localPdfs(): { disc: string; vol: string; file: string }[] {
 async function main() {
   const cfg = r2Config();
   if (!cfg) throw new Error("R2 não configurado: preencha R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY e R2_BUCKET em web/.env");
-  const pdfs = localPdfs();
+  const pdfs = acervo ? acervoPdfs() : localPdfs();
   if (!pdfs.length) throw new Error("nenhum PDF encontrado");
   let ok = 0;
   let enviados = 0;

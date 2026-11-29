@@ -1,38 +1,37 @@
 ---
 id: "matematica/conjuntos-numericos"
 titulo: "Conjuntos numéricos"
-objetivo: "Aplicar a cadeia hierárquica de inclusões ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ na resolução de problemas."
+objetivo: "Classificar números nos conjuntos ℕ, ℤ, ℚ, I, ℝ e ℂ e testar o fechamento das operações em cada um."
 materias: ["matematica"]
 base: [{"aula": "matematica/a00", "paginas": "5-13"}]
 edital: ["geral:1.1", "pcpe:1"]
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-76"
-fontes: ["Apostila teórica Aula 00 — MentorIA — consultado em 2026-11-01"]
-notas: ""
-costura: "pendente"
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-11"
+fontes: ["OpenStax, College Algebra 2e, 1.1 Real Numbers: Algebra Essentials — https://openstax.org/books/college-algebra-2e/pages/1-1-real-numbers-algebra-essentials — consultado em 2026-11-25"]
+notas: "Um pouco acima da faixa usual (cerca de 115% da referência): a seção cobre seis conjuntos, fechamento das operações e exercícios resolvidos. As operações entre conjuntos (união, interseção, diferença) são detalhadas na seção de operações fundamentais."
+costura: "feita"
 origem: [{"trecho": "matematica/a00/s01", "partes": "todas"}, {"trecho": "matematica/a00/s02", "partes": ["Conjunto dos Números Complexos (ℂ)", "Fechamento das Operações Algébricas", "Exercícios Práticos e Questões Comentadas"]}]
 blocos: [{"titulo": "Conjunto dos Números Naturais e Inteiros", "trecho": "matematica/a00/s01"}, {"titulo": "Conjunto dos Números Racionais (ℚ) e Dízimas Periódicas", "trecho": "matematica/a00/s01"}, {"titulo": "Conjunto dos Números Irracionais (I = ℝ - ℚ)", "trecho": "matematica/a00/s01"}, {"titulo": "Conjunto dos Números Reais (ℝ) e Reta Numérica", "trecho": "matematica/a00/s01"}, {"titulo": "Cadeia de Inclusões e Classificação de Valores", "trecho": "matematica/a00/s01"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "matematica/a00/s01"}, {"titulo": "Conjunto dos Números Complexos (ℂ)", "trecho": "matematica/a00/s02"}, {"titulo": "Fechamento das Operações Algébricas", "trecho": "matematica/a00/s02"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "matematica/a00/s02"}]
 ---
-A matemática agrupa os números em famílias conceituais estruturadas. Esses agrupamentos são conhecidos como conjuntos numéricos. Cada conjunto surgiu historicamente para suprir demandas práticas da humanidade. As necessidades variaram desde a simples contagem de rebanhos até medições contínuas de grandezas periciais e balísticas.
+Os números são organizados em famílias chamadas **conjuntos numéricos**. Cada família resolve uma necessidade que a anterior não resolvia: contar objetos, registrar dívidas, repartir quantidades, medir a diagonal de um pátio quadrado ou extrair a raiz de um número negativo.
 
-Nesta seção inicial de nivelamento, exploraremos a evolução dos conjuntos numéricos: Naturais (ℕ), Inteiros (ℤ), Racionais (ℚ), Irracionais (I) e Reais (ℝ). Estudaremos as propriedades de cada grupo e suas formas de representação. Analisaremos também as dízimas periódicas e a cadeia de inclusões na reta real. Esses temas aparecem com grande regularidade nas provas.
+Nesta seção você estuda os naturais, inteiros, racionais, irracionais, reais e complexos. Vê quais conjuntos contêm quais e quando o resultado de uma operação continua dentro do mesmo conjunto. As provas cobram a classificação de valores e afirmações do tipo "sempre" ou "nunca".
 
 > [!objetivos]
-> - Identificar as propriedades dos conjuntos dos números Naturais e Inteiros.
-> - Compreender a definição de número Racional e a conversão de dízimas periódicas.
-> - Distinguir números Racionais de números Irracionais pela representação decimal.
-> - Dominar a correspondência contínua entre os números Reais e a reta geométrica.
-> - Aplicar a cadeia hierárquica de inclusões ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ na resolução de problemas.
+> - Reconhecer os elementos dos naturais, inteiros, racionais, irracionais, reais e complexos.
+> - Distinguir racionais de irracionais pela representação decimal.
+> - Usar a cadeia de inclusões ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ para classificar valores.
+> - Testar com contraexemplos se um conjunto é fechado para uma operação.
 
 ## Conjunto dos Números Naturais e Inteiros
 
-A contagem de objetos discretos originou os números mais simples da matemática:
+A contagem de objetos originou os números mais simples da matemática.
 
 ### Números Naturais (ℕ)
 O conjunto ℕ reúne os números inteiros não negativos utilizados na contagem:
-- Conjunto padrão: ℕ = {0, 1, 2, 3, 4, 5, ...}.
-- Subconjunto sem o zero: indicado pelo símbolo de asterisco sobrescrito, ℕ* = {1, 2, 3, 4, ...}.
+- Conjunto padrão: ℕ = {0, 1, 2, 3, 4, 5, ...}. Alguns autores começam em 1; nas provas escolares brasileiras, o zero costuma ser incluído.
+- Sem o zero, indica-se com asterisco: ℕ* = {1, 2, 3, 4, ...}.
 - Todo número natural possui um sucessor imediato bem definido (`n + 1`).
 - Com exceção do zero em ℕ, todo elemento possui um antecessor natural imediato (`n - 1`).
 - A adição e o produto de naturais geram sempre outro número natural. Contudo, a subtração de um número maior de um menor não tem resposta em ℕ (exemplo: 3 - 5). Da mesma forma, a divisão nem sempre resulta em um valor inteiro fechado (exemplo: 5 / 2 = 2,5).
@@ -58,7 +57,7 @@ flowchart TD
 
 ## Conjunto dos Números Racionais (ℚ) e Dízimas Periódicas
 
-A necessidade de registrar partes fracionárias e medidas intermediárias deu origem aos números racionais:
+Registrar partes de um todo e medidas intermediárias exige os números racionais.
 
 ### Definição Formal de Racional
 Um número é racional se puder ser escrito como fração ordinária `p / q`, na qual `p` e `q` são inteiros e `q ≠ 0`:
@@ -67,7 +66,7 @@ Um número é racional se puder ser escrito como fração ordinária `p / q`, na
 
 ### Dízimas Periódicas e Fração Geratriz
 As dízimas periódicas possuem casas decimais infinitas organizadas em um ciclo repetitivo constante. Toda dízima periódica é estritamente um número racional:
-- **Dízima Periódica Simples**: o período repetitivo surge imediatamente após a vírgula. Exemplos: 0,333... equivale a 1/3; a dízima 0,6666... equivale a 2/3. Outro caso clássico é 1,351351..., cujo período é 351, gerando fração ordinária.
+- **Dízima Periódica Simples**: o período começa logo após a vírgula. Exemplos: 0,333... = 1/3 e 0,666... = 2/3. Em 1,351351..., o período é 351 e o número vale 50/37.
 - **Dízima Periódica Composta**: possui algarismos que não se repetem antes do período. Exemplo: 0,2777... tem anteperíodo 2 e período 7.
 
 ```mermaid Tipologia dos Numeros Racionais
@@ -97,7 +96,7 @@ flowchart LR
 
 ## Conjunto dos Números Irracionais (I = ℝ - ℚ)
 
-Nem todo valor mensurável no universo pode ser expresso por uma razão de inteiros:
+Há medidas que nenhuma fração de inteiros representa, como a diagonal de um quadrado de lado 1.
 
 ### Definição de Número Irracional
 O conjunto dos números irracionais reúne todos os valores que não podem ser escritos na forma `p / q`:
@@ -122,7 +121,7 @@ flowchart TD
 
 ## Conjunto dos Números Reais (ℝ) e Reta Numérica
 
-O conjunto dos números reais reúne basicamente todos os números racionais e irracionais estudados pela matemática elementar:
+O conjunto dos reais reúne todos os racionais e todos os irracionais.
 
 ### Estrutura e Completeza dos Números Reais
 Algebricamente, os reais formam a união disjunta **`ℝ = ℚ ∪ I`**. Essa união possui propriedades fundamentais que diferenciam os reais de todos os conjuntos numéricos anteriores:
@@ -148,19 +147,21 @@ flowchart LR
 
 ## Cadeia de Inclusões e Classificação de Valores
 
-A hierarquia formal de inclusões dos conjuntos numéricos obedece à cadeia canônica:
+As inclusões entre os conjuntos seguem esta cadeia.
 
 **`ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ`**, com **`I ⊂ ℝ`** e **`ℚ ∩ I = ∅`**.
 
-| Valor | ℕ | ℤ | ℚ | I | ℝ | Justificativa Sintética |
-|---|---|---|---|---|---|---|
-| **15** | Sim | Sim | Sim | Não | Sim | Natural e inteiro; 15 = 15/1 |
-| **-8** | Não | Sim | Sim | Não | Sim | Inteiro negativo; -8 = -8/1 |
-| **3/4** | Não | Não | Sim | Não | Sim | Fração ordinária com decimal finito 0,75 |
-| **0,6666...** | Não | Não | Sim | Não | Sim | Dízima periódica com geratriz 2/3 |
-| **√2** | Não | Não | Não | Sim | Sim | Raiz quadrada não exata; decimal aperiódico |
-| **√25** | Sim | Sim | Sim | Não | Sim | Raiz exata; √25 = 5 (número natural) |
-| **π** | Não | Não | Não | Sim | Sim | Constante geométrica transcendental irracional |
+A tabela a seguir classifica alguns valores e indica o motivo.
+
+| Valor | Conjuntos a que pertence | Motivo |
+| --- | --- | --- |
+| 15 | ℕ, ℤ, ℚ, ℝ | 15 = 15/1 |
+| −8 | ℤ, ℚ, ℝ | inteiro negativo |
+| 3/4 | ℚ, ℝ | decimal finito 0,75 |
+| 0,666... | ℚ, ℝ | dízima de geratriz 2/3 |
+| √2 | I, ℝ | raiz não exata |
+| √25 | ℕ, ℤ, ℚ, ℝ | √25 = 5 |
+| π | I, ℝ | decimal infinito sem período |
 
 ```mermaid Diagrama de Venn dos Conjuntos
 flowchart TD
@@ -202,7 +203,6 @@ E) I, II e IV
 
 **Gabarito: B**
 
-**Comentário detalhado:**
 Analisando as proposições:
 - I. Correta: zero pertence a ℤ e a ℚ (0 = 0/1).
 - II. Incorreta: 5 / 2 = 2,5, que não é natural.
@@ -244,7 +244,7 @@ Os conjuntos ℚ e I são disjuntos, de modo que `ℚ ∩ I = ∅`. Nenhum núme
 
 ## Conjunto dos Números Complexos (ℂ)
 
-O conjunto dos números reais não possui elementos capazes de solucionar equações como `x² + 1 = 0`. Para resolver essa impossibilidade algébrica, os matemáticos definiram formalmente a **unidade imaginária**, representada pela letra **`i`**:
+Nenhum número real resolve `x² + 1 = 0`, porque o quadrado de um real nunca é negativo. Para isso define-se a **unidade imaginária** `i`.
 
 - Definição da unidade imaginária: **`i² = -1`** (ou informalmente `i = √(-1)`).
 - **Forma Algébrica de um Número Complexo**: todo número pertencente ao conjunto ℂ expressa-se na forma `z = a + bi`, na qual:
@@ -268,22 +268,22 @@ flowchart LR
 ```
 
 > [!pegadinha]
-> **Raiz de Negativo Não é Real**: a expressão `√(-4)` não possui resposta dentro dos números reais. Dentro dos números complexos, ela equivale a `√(4 · (-1)) = 2i`. Portanto, raízes de índice par de números negativos são números complexos estritamente imaginários.
+> **Raiz de Negativo Não é Real**: `√(−4)` não tem resultado nos reais. Nos complexos, `√(−4) = 2i`. Toda raiz de índice par de um número negativo fica fora de ℝ. Já a raiz de índice ímpar é real: a raiz cúbica de −8 é −2.
 
 ---
 
 ## Fechamento das Operações Algébricas
 
-Na teoria dos conjuntos numéricos, diz-se que um conjunto é **fechado** sob determinada operação quando a aplicação dessa operação entre quaisquer dois elementos do conjunto resulta obrigatoriamente em um elemento que também pertence a esse mesmo conjunto.
+Um conjunto é **fechado** para uma operação quando o resultado entre quaisquer dois de seus elementos continua no conjunto. Um único contraexemplo basta para mostrar que não é fechado.
 
 ### Operação de Adição
 - **Conjuntos Fechados**: Naturais (ℕ), Inteiros (ℤ), Racionais (ℚ) e Reais (ℝ). A soma de dois números desses grupos sempre permanece no respectivo grupo.
-- **Irracionais NÃO são Fechados**: a soma de dois irracionais pode perfeitamente resultar em um número racional. Por isso, a afirmação universal de que a soma de irracionais gera sempre irracional é falsa. Exemplo clássico: considere os irracionais `(5 + √2)` e `(5 - √2)`. Sua soma é `(5 + √2) + (5 - √2) = 10`, que é um número natural e racional. Além disso, uma soma decimal finita como `0,845 = 845/1000` é racional, assim como qualquer dízima periódica.
+- **Irracionais NÃO são Fechados**: a soma de dois irracionais pode perfeitamente resultar em um número racional. Por isso, a afirmação universal de que a soma de irracionais gera sempre irracional é falsa. Exemplo clássico: considere os irracionais `(5 + √2)` e `(5 - √2)`. Sua soma é `(5 + √2) + (5 - √2) = 10`, que é um número natural e racional.
 - **Propriedades da Paridade na Soma**:
   - Par + Par = Par (exemplo: 4 + 6 = 10).
   - Ímpar + Ímpar = Par (exemplo: 3 + 5 = 8).
   - Par + Ímpar = Ímpar (exemplo: 4 + 7 = 11).
-  - A soma de uma quantidade ímpar de números ímpares resulta sempre em um número ímpar quando itens são adicionados.
+  - A soma de uma quantidade ímpar de números ímpares é ímpar. Exemplo: 3 + 5 + 7 = 15.
 
 ### Operação de Subtração
 - **Conjuntos Fechados**: Inteiros (ℤ), Racionais (ℚ) e Reais (ℝ).
@@ -298,10 +298,12 @@ Na teoria dos conjuntos numéricos, diz-se que um conjunto é **fechado** sob de
 - **Conjuntos Fechados**: Racionais não nulos (ℚ*) e Reais não nulos (ℝ*). A divisão entre dois racionais com divisor diferente de zero é sempre um racional.
 - **Naturais NÃO são Fechados**: `1 / 2 = 0,5` (não é natural).
 - **Inteiros NÃO são Fechados**: `-5 / 2 = -2,5` (não é inteiro).
-- **Irracionais NÃO são Fechados**: se dividirmos dois termos irracionais como `√1000 / √10`, obtemos `√100 = 10`, que é racional. Contudo, se dividirmos `√2 / √3`, o quociente permanece irracional. Elementos que ficam de fora do padrão comprovam que a regra geral é falsa.
+- **Irracionais NÃO são Fechados**: se dividirmos dois termos irracionais como `√1000 / √10`, obtemos `√100 = 10`, que é racional. Já `√2 / √3` continua irracional. Como há casos que saem do conjunto, os irracionais não são fechados na divisão.
 
-| Conjunto Numérico | Adição (+) | Subtração (-) | Multiplicação (·) | Divisão (/) com divisor ≠ 0 |
-|---|---|---|---|---|
+A tabela compara o fechamento das quatro operações em cada conjunto.
+
+| Conjunto | Adição | Subtração | Multiplicação | Divisão (divisor ≠ 0) |
+| --- | --- | --- | --- | --- |
 | **Naturais (ℕ)** | Fechado | Não Fechado | Fechado | Não Fechado |
 | **Inteiros (ℤ)** | Fechado | Fechado | Fechado | Não Fechado |
 | **Racionais (ℚ)** | Fechado | Fechado | Fechado | Fechado (para ℚ*) |
@@ -318,7 +320,7 @@ flowchart TD
 ```
 
 > [!bizu]
-> **A Técnica do Contraexemplo**: quando uma questão afirmar categoricamente que o resultado de uma operação entre irracionais é "necessariamente" ou "sempre" irracional, busque imediatamente pares simétricos como `√2` e `-√2`, ou produtos como `√3 · √3`. Um único contraexemplo anula a tese da banca examinadora.
+> **A Técnica do Contraexemplo**: se a afirmação disser que uma operação entre irracionais dá "sempre" um irracional, teste pares como `√2` e `−√2` (soma 0) ou `√3 · √3 = 3`. Um único contraexemplo derruba a afirmação.
 
 ---
 
@@ -383,7 +385,9 @@ flowchart TD
     M_NUM --> M_INT["Inteiros (ℤ): Inclui negativos (..., -2, -1, 0, 1, 2...)"]
     M_NUM --> M_RAC["Racionais (ℚ): Fracao p/q (q≠0), decimais e dizimas"]
     M_NUM --> M_IRR["Irracionais (I): Decimais infinitos e aperiodicos (√2, π)"]
-    M_NUM --> M_REAIS["Reais (ℝ): Uniao disjunta de ℚ com I (ℝ = ℚ ∪ I)"]
+    M_NUM --> M_REAIS["Reais (ℝ): ℚ ∪ I, sem elemento comum"]
+    M_NUM --> M_COMP["Complexos (ℂ): a + bi, com i² = −1"]
+    M_NUM --> M_FECH["Fechamento: um contraexemplo basta para negar"]
 ```
 
 ---
@@ -397,5 +401,6 @@ flowchart TD
 - **Números Irracionais (I)**: possuem casas decimais infinitas e aperiódicas, como raízes não exatas e o número π.
 - **Raízes exatas**: raízes como √4 = 2 e √9 = 3 são inteiras e racionais.
 - **Números Reais (ℝ)**: união completa e contínua dos racionais com os irracionais (`ℝ = ℚ ∪ I`).
-- **Disjunção obrigatória**: nenhum número pode ser racional e irracional simultaneamente (`ℚ ∩ I = ∅`).
-- **Cadeia de inclusões**: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.
+- **Sem parte comum**: nenhum número pode ser racional e irracional simultaneamente (`ℚ ∩ I = ∅`).
+- **Cadeia de inclusões**: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ, com `i² = −1` nos complexos.
+- **Fechamento**: os irracionais não são fechados em nenhuma das quatro operações; os reais são fechados nas três primeiras e na divisão por divisor não nulo.

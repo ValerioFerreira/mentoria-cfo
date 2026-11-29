@@ -26,7 +26,7 @@ A modernização pública transformou a circulação interna de processos. Nas f
 
 ## Teoria Geral das Redes: Internet, Intranet e Extranet
 
-Na ciência das redes de computadores, a classificação funcional divide os ecossistemas corporativos em três ambientes operacionais integrados: Internet, Intranet e Extranet. Historicamente, antes da consagração mundial da pilha TCP/IP, as grandes corporações utilizavam redes locais com protocolos proprietários fechados, como o SNA da IBM, o IPX/SPX da Novell e o AppleTalk. Essas arquiteturas geravam alto custo de licenciamento, exigiam equipamentos dedicados de um único fabricante e dificultavam imensamente a integração de novos sistemas.
+Na ciência das redes de computadores, a classificação funcional divide os ecossistemas corporativos em três ambientes operacionais integrados: Internet, Intranet e Extranet. Historicamente, antes da consagração mundial da pilha TCP/IP, as grandes instituições utilizavam redes locais com protocolos proprietários fechados, como o SNA da IBM, o IPX/SPX da Novell e o AppleTalk. Essas arquiteturas geravam alto custo de licenciamento, exigiam equipamentos dedicados de um único fabricante e dificultavam imensamente a integração de novos sistemas.
 
 Com o estrondoso sucesso da Internet pública na década de 1990, os administradores de redes perceberam as vantagens econômicas e técnicas de adotar os padrões abertos da Internet dentro dos limites da própria empresa. Surgiu assim o conceito formal de Intranet, que nada mais é do que a aplicação das tecnologias, ferramentas e protocolos da rede mundial no ambiente privativo de uma instituição. Pouco tempo depois, com a necessidade de conectar filiais distantes e fornecedores credenciados sem custos abusivos de linhas dedicadas, desenvolveu-se o modelo da Extranet.
 
@@ -71,7 +71,7 @@ graph LR
         R1 <--> R3
     end
     Host1["Delegacia (Recife)"] --> R1
-    Host2["Quartel (Caruaru)"] --> R2
+    Host2["Escritório (Caruaru)"] --> R2
     Host3["Servidor (Brasília)"] --> R3
 ```
 
@@ -96,7 +96,7 @@ Na segurança pública de Pernambuco, a Intranet reúne estações policiais, vi
 
 Propriedades fundamentais da Intranet:
 
-- **Acesso Estritamente Restrito**: Apenas usuários expressamente cadastrados e autorizados (policiais, bombeiros e analistas) podem consultar suas páginas e sistemas.
+- **Acesso Estritamente Restrito**: Apenas usuários expressamente cadastrados e autorizados (policiais, funcionários e analistas) podem consultar suas páginas e sistemas.
 - **Reaproveitamento Tecnológico Integral**: A Intranet adota as mesmas tecnologias, ferramentas e protocolos empregados na Internet. Os servidores internos rodam Apache ou IIS. Os computadores usam navegadores normais (Chrome, Edge) para abrir páginas desenvolvidas em HTML, CSS e JavaScript. Os e-mails institucionais trafegam por SMTP e IMAP.
 - **Domínio Administrativo Único**: A infraestrutura, os parâmetros de segurança e os bancos de dados pertencem a uma entidade governamental ou empresarial soberana.
 
@@ -118,14 +118,14 @@ flowchart TD
 ```
 
 > [!pegadinha]
-> Uma das questões mais recorrentes em concursos públicos traz a seguinte afirmativa falsa: *"Por razões de segurança institucional, a Intranet de uma corporação militar não pode utilizar a pilha de protocolos TCP/IP, exigindo protocolos proprietários de rede"*. Essa afirmativa está incorreta. A Intranet opera obrigatoriamente sob a pilha TCP/IP. Não há necessidade técnica de criar protocolos proprietários para manter a privacidade da rede interna.
+> Uma das questões mais recorrentes em concursos públicos traz a seguinte afirmativa falsa: *"Por razões de segurança institucional, a Intranet de uma instituição pública não pode utilizar a pilha de protocolos TCP/IP, exigindo protocolos proprietários de rede"*. Essa afirmativa está incorreta. A Intranet opera obrigatoriamente sob a pilha TCP/IP. Não há necessidade técnica de criar protocolos proprietários para manter a privacidade da rede interna.
 
 ### Relação de Conectividade entre Intranet e Internet
 
 Uma dúvida frequente dos estudantes diz respeito à dependência física da Intranet em relação à rede mundial:
 
-1. **A Intranet depende da Internet para existir?** Não. Uma Intranet pode funcionar de forma 100% autônoma e fisicamente isolada de qualquer conexão externa. Um quartel isolado em área remota pode montar uma rede local com servidor web interno e permitir que os militares consultem escalas e normas sem que haja nenhum cabo ligado à Internet. Esse formato isolado é chamado na segurança da informação de rede *air-gapped*.
-2. **A Intranet pode estar conectada à Internet?** Sim, e essa é a configuração predominante na administração pública moderna. As delegacias e batalhões precisam acessar sistemas externos e, ao mesmo tempo, navegar na Intranet interna. Para isso, a rede interna conecta-se à rede externa por meio de equipamentos de segurança de borda (firewalls e roteadores de borda).
+1. **A Intranet depende da Internet para existir?** Não. Uma Intranet pode funcionar de forma 100% autônoma e fisicamente isolada de qualquer conexão externa. Um escritório isolado em área remota pode montar uma rede local com servidor web interno e permitir que os funcionários consultem escalas e normas sem que haja nenhum cabo ligado à Internet. Esse formato isolado é chamado na segurança da informação de rede *air-gapped*.
+2. **A Intranet pode estar conectada à Internet?** Sim, e essa é a configuração predominante na administração pública moderna. As delegacias e setores precisam acessar sistemas externos e, ao mesmo tempo, navegar na Intranet interna. Para isso, a rede interna conecta-se à rede externa por meio de equipamentos de segurança de borda (firewalls e roteadores de borda).
 
 ```mermaid Cenarios de isolamento e conexao da Intranet
 flowchart LR
@@ -156,7 +156,7 @@ O controle de acesso em uma rede corporativa baseia-se na tríade conceitual de 
 ```mermaid Ciclo de identificacao autenticacao e autorizacao na rede
 sequenceDiagram
     autonumber
-    actor Operador as Policial / Bombeiro
+    actor Operador as Policial / Funcionário
     actor Servidor as Servidor de Autenticação (AD / LDAP)
     Operador->>Servidor: 1. Identificação (Informa Matrícula Funcional)
     Operador->>Servidor: 2. Autenticação (Fornece Senha + Token Biométrico)
@@ -173,33 +173,33 @@ Nas redes corporativas que utilizam o sistema Microsoft Windows Server, a gestã
 
 Vantagens da gestão centralizada por diretórios:
 
-- **Single Sign-On (SSO)**: O militar realiza um único login ao ligar seu computador pela manhã e passa a ter acesso liberado a todos os sistemas autorizados da Intranet sem precisar digitar senhas novamente a cada serviço.
-- **Políticas de Grupo (GPO - Group Policy Objects)**: O administrador de segurança da corporação pode impor regras globais de uma só vez para milhares de computadores, como bloqueio de portas USB em viaturas, exigência de troca periódica de senhas e aplicação automática de atualizações do sistema.
+- **Single Sign-On (SSO)**: O funcionário realiza um único login ao ligar seu computador pela manhã e passa a ter acesso liberado a todos os sistemas autorizados da Intranet sem precisar digitar senhas novamente a cada serviço.
+- **Políticas de Grupo (GPO - Group Policy Objects)**: O administrador de segurança da instituição pode impor regras globais de uma só vez para milhares de computadores, como bloqueio de portas USB em viaturas, exigência de troca periódica de senhas e aplicação automática de atualizações do sistema.
 
 > [!exemplo]
-> Em uma unidade de resgate, o operador loga no terminal da viatura com sua credencial de bombeiro militar. O Active Directory reconhece seu perfil e libera imediatamente o acesso ao sistema de despacho de chamadas de emergência. Todavia, caso ele tente acessar a folha de pagamento do Comando Geral, o servidor rejeita a solicitação, pois seu grupo funcional não possui permissão de leitura sobre aquela pasta restrita.
+> Em uma unidade de resgate, o operador loga no terminal da viatura com sua credencial de funcionário. O Active Directory reconhece seu perfil e libera imediatamente o acesso ao sistema de despacho de chamadas de emergência. Todavia, caso ele tente acessar a folha de pagamento da Diretoria-Geral, o servidor rejeita a solicitação, pois seu grupo funcional não possui permissão de leitura sobre aquela pasta restrita.
 
 ### Modelos Formais de Controle de Acesso Corporativo
 
 No gerenciamento da segurança da informação institucional, a atribuição de permissões a arquivos e diretórios da Intranet obedece a modelos teóricos formais consagrados na literatura técnica e frequentemente cobrados em concursos:
 
-1. **Controle de Acesso Discricionário (DAC - Discretionary Access Control)**: O proprietário do arquivo tem autonomia discricionária para decidir quem pode ler, gravar ou executar o recurso. Se um oficial cria um relatório, ele pode conceder permissão individual a outros colegas de seção. Embora flexível, esse modelo apresenta vulnerabilidades em ambientes de alta segurança governamental.
-2. **Controle de Acesso Mandatório (MAC - Mandatory Access Control)**: É o padrão supremo exigido em instituições militares e agências de inteligência estatal. O usuário comum não tem permissão para alterar regras de acesso. O sistema atribui rótulos de segurança fixos aos dados segundo a classificação formal de sigilo (Reservado, Secreto e Ultrassecreto). O operador só visualiza o documento se o seu nível de credencial de segurança for igual ou superior ao rótulo do dado.
+1. **Controle de Acesso Discricionário (DAC - Discretionary Access Control)**: O proprietário do arquivo tem autonomia discricionária para decidir quem pode ler, gravar ou executar o recurso. Se um servidor cria um relatório, ele pode conceder permissão individual a outros colegas de seção. Embora flexível, esse modelo apresenta vulnerabilidades em ambientes de alta segurança governamental.
+2. **Controle de Acesso Mandatório (MAC - Mandatory Access Control)**: É o padrão supremo exigido em instituições públicas e agências de inteligência estatal. O usuário comum não tem permissão para alterar regras de acesso. O sistema atribui rótulos de segurança fixos aos dados segundo a classificação formal de sigilo (Reservado, Secreto e Ultrassecreto). O operador só visualiza o documento se o seu nível de credencial de segurança for igual ou superior ao rótulo do dado.
 3. **Controle de Acesso Baseado em Funções ou Papéis (RBAC - Role-Based Access Control)**: As permissões de acesso são associadas aos cargos, postos ou papéis exercidos na instituição, e não à pessoa física do operador. Ao ser transferido de setor, o servidor assume o papel do novo cargo e suas permissões são recalculadas de maneira automatizada pelo diretório central.
 
 ```mermaid Comparativo dos modelos de controle de acesso corporativo
 flowchart TD
     Modelos["Modelos de Controle de Acesso"]
     Modelos --> DAC["DAC: Discricionário (Criador define as permissões)"]
-    Modelos --> MAC["MAC: Mandatório (Rótulos fixos de sigilo e patentes)"]
+    Modelos --> MAC["MAC: Mandatório (Rótulos fixos de sigilo e níveis hierárquicos)"]
     Modelos --> RBAC["RBAC: Baseado em Papéis (Permissões ligadas à função funcional)"]
 ```
 
 > [!bizu]
-> As bancas costumam comparar o modelo MAC ao RBAC. No modelo militar rígido de inteligência com graus de sigilo, adota-se prioritariamente o **Controle de Acesso Mandatório (MAC)**. Nele, a política de segurança da corporação sobrepõe-se a qualquer desejo do criador do arquivo.
+> As bancas costumam comparar o modelo MAC ao RBAC. Em ambientes rígidos de inteligência com graus de sigilo, adota-se prioritariamente o **Controle de Acesso Mandatório (MAC)**. Nele, a política de segurança da instituição sobrepõe-se a qualquer desejo do criador do arquivo.
 
 > [!exemplo]
-> Em um quartel de bombeiros, o cargo de Oficial de Operações tem permissão de leitura sobre todos os planos de emergência contra incêndio da comarca. Quando o capitão titular entra em gozo de férias e passa a função a um primeiro-tenente, o sistema altera o perfil funcional do tenente no Active Directory. Automaticamente, o tenente passa a ter acesso aos mesmos planos operacionais. Isso é a aplicação clássica do modelo **RBAC**.
+> Em um escritório de funcionários, o cargo de Oficial de Operações tem permissão de leitura sobre todos os planos de emergência contra incêndio da comarca. Quando o chefe titular entra em gozo de férias e passa a função a um primeiro-coordenador, o sistema altera o perfil funcional do coordenador no Active Directory. Automaticamente, o coordenador passa a ter acesso aos mesmos planos operacionais. Isso é a aplicação clássica do modelo **RBAC**.
 
 ## Arquitetura de Segurança de Borda: Firewalls, DMZ e Proxies
 
@@ -232,7 +232,7 @@ A DMZ é uma sub-rede lógica intermediária isolada que fica posicionada entre 
 
 A finalidade da DMZ é hospedar servidores que precisam prestar serviços diretos ao público externo, tais como:
 
-- O servidor do portal público de notícias da Polícia Militar.
+- O servidor do portal público de notícias da polícia.
 - O servidor de recebimento de boletins de ocorrência pela internet do cidadão.
 - O servidor de nomes (DNS) público e o servidor de correio (MTA).
 
@@ -247,7 +247,7 @@ Quando um usuário da delegacia deseja acessar uma página externa:
 1. O navegador do usuário envia o pedido para o servidor proxy local.
 2. O proxy avalia as políticas corporativas (bloqueando sites de jogos, apostas ou redes sociais incompatíveis com o serviço público).
 3. O proxy efetua a requisição na Internet em seu próprio nome, ocultando o endereço IP interno da estação policial.
-4. O proxy guarda uma cópia dos arquivos solicitados em sua memória cache. Se outro colega de trabalho solicitar a mesma página minutos depois, o proxy entrega o documento do cache instantaneamente, poupando a largura de banda do quartel.
+4. O proxy guarda uma cópia dos arquivos solicitados em sua memória cache. Se outro colega de trabalho solicitar a mesma página minutos depois, o proxy entrega o documento do cache instantaneamente, poupando a largura de banda do escritório.
 
 ```mermaid Intermediacao de trafego realizada por um servidor proxy corporativo
 flowchart LR
@@ -270,7 +270,7 @@ flowchart LR
 A implementação da Intranet nas forças de segurança estadual modernizou a doutrina de comando e controle:
 
 - **Desmaterialização de Documentos e Economia Orçamentária**: Eliminação da impressão em papel de boletins internos, memorandos e folhas de pagamento, gerando expressiva economia de insumos materiais para o Estado.
-- **Padronização Procedimental**: Disponibilização imediata dos Procedimentos Operacionais Padrão (POPs) atualizados, manuais de socorro de urgência e diretrizes táticas aprovadas pelo Comando Geral.
+- **Padronização Procedimental**: Disponibilização imediata dos Procedimentos Operacionais Padrão (POPs) atualizados, manuais de socorro de urgência e diretrizes táticas aprovadas pela Diretoria-Geral.
 - **Agilidade no Fluxo de Decisões**: Notificação automática de escalas de plantão, despachos de promoções na carreira e transferências de efetivo em frações de segundo.
 - **Segurança da Informação**: Garantia de que laudos de necropsia e relatórios de inteligência permaneçam restritos aos policiais designados para as respectivas investigações.
 
@@ -280,7 +280,8 @@ A implementação da Intranet nas forças de segurança estadual modernizou a do
 | **Acesso** | Público e aberto (mediante provedor) | Privado e restrito (autenticação obrigatória) | Privado e controlado (acesso externo via VPN ou portal) |
 | **Tecnologias e Protocolos** | Pilha TCP/IP, HTTP, DNS, SMTP, FTP | Exatamente as mesmas da Internet (TCP/IP, HTTP) | Exatamente as mesmas da Internet (TCP/IP, HTTPS) |
 | **Governança** | Descentralizada e sem proprietário único | Centralizada sob a diretoria da instituição | Compartilhada e regulada por acordos bilaterais |
-| **Exemplo Típico** | Portal de notícias consultado no celular | Portal de escalas operacionais da PMPE | Sistema de entrega de fardamento por fornecedor externo |
+| **Exemplo Típico** | Portal de notícias consultado no celular | Portal de escalas operacionais do órgão | Sistema de entrega de uniformes por fornecedor externo |
+
 *Tabela 1: Confronto sintético e comparativo dos três ambientes de rede.*
 
 > [!bizu]
@@ -308,7 +309,7 @@ flowchart TD
 ### Para fixar
 
 - A Internet é a rede mundial pública baseada na pilha TCP/IP, classificada como uma grande rede de alcance geográfico WAN.
-- A Intranet é uma rede de dados privativa e fechada, restrita exclusivamente aos membros autorizados de uma determinada corporação.
+- A Intranet é uma rede de dados privativa e fechada, restrita exclusivamente aos membros autorizados de uma determinada instituição.
 - A Intranet adota obrigatoriamente os mesmos protocolos, padrões de páginas e serviços empregados na Internet pública.
 - A distinção entre Internet e Intranet não reside na tecnologia utilizada, mas sim no escopo de acesso, na governança e na privacidade.
 - Uma Intranet pode operar em isolamento físico total da Internet (rede air-gapped) ou interconectar-se a ela por meio de firewalls de borda.

@@ -8,13 +8,13 @@ edital: ["geral:1.5"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-69"
-fontes: ["content/summaries/lingua-espanhola/a10.json"]
+fontes: ["Real Academia Española; Asociación de Academias de la Lengua Española. Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española; Asociación de Academias de la Lengua Española. Ortografía de la lengua española. Madrid: Espasa, 2010.", "Real Academia Española. Diccionario panhispánico de dudas (rae.es/dpd)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-espanhola/a10/s03", "partes": "todas"}]
 blocos: [{"titulo": "Números Ordinais: Hierarquia, Concordância e Apócope", "trecho": "lingua-espanhola/a10/s03"}, {"titulo": "Números Fracionários, Multiplicativos e Coletivos", "trecho": "lingua-espanhola/a10/s03"}, {"titulo": "Dúvida Comum entre Nossos Alunos: A Leitura Estruturada de Números Extensos", "trecho": "lingua-espanhola/a10/s03"}]
 ---
-O domínio das categorias numéricas especializadas complementa o aprendizado dos cardinais e consolida a capacidade de interpretação de normas, hierarquias e percentuais em concursos públicos. Na redação oficial e na rotina operacional, os numerais ordinais estabelecem a precedência de postos e graduações, enquanto os termos fracionários, multiplicativos e coletivos quantificam recursos, proporções e agrupamentos de tropa. Compreender a apócope dos ordinais e o método analítico de leitura de números extensos garante segurança total na prova.
+O domínio das categorias numéricas especializadas complementa o aprendizado dos cardinais e consolida a capacidade de interpretação de normas, hierarquias e percentuais em concursos públicos. Na redação oficial e na rotina operacional, os numerais ordinais estabelecem a precedência de postos e graduações, enquanto os termos fracionários, multiplicativos e coletivos quantificam recursos, proporções e agrupamentos de brigada. Compreender a apócope dos ordinais e o método analítico de leitura de números extensos garante segurança total na prova.
 
 > [!objetivos]
 > - Reconhecer as formas dos numerais ordinais e aplicar a apócope de *primero* e *tercero*.
@@ -42,13 +42,13 @@ A série básica do 1º ao 10º consagra as seguintes formas:
 flowchart LR
     Ord["primero / tercero"] --> Cond{"Anteposto a substantivo<br>masculino singular?"}
     Cond -->|Sim| Apocope["Apócope Obrigatória:<br>primer puesto / tercer piso"]
-    Cond -->|Não (Feminino ou Plural)| Plena["Forma Plena Mantida:<br>primera vez / terceros lugares"]
+    Cond -->|"Não (Feminino ou Plural)"| Plena["Forma Plena Mantida:<br>primera vez / terceros lugares"]
 ```
 
 > [!bizu]
 > Apócope de *primero* e *tercero*:
 > Quando posicionados imediatamente antes de um substantivo masculino singular, os ordinais *primero* e *tercero* perdem a vogal final -o, convertendo-se em ***primer*** e ***tercer***:
-> - *el primer bombero en llegar*; *el tercer piso del edificio*.
+> - *el primer socorrista en llegar*; *el tercer piso del edificio*.
 > Diante de substantivos femininos, mantêm-se as formas regulares completas: *la primera brigada*; *la tercera compañía*.
 
 ### Ordinais Compostos e Dezenas Superiores
@@ -65,7 +65,7 @@ As dezenas ordinais reúnem vocábulos específicos: *vigésimo* (20º), *trigé
 | `3º` | *tercer* (apocopado) / *tercero* | *tercera* | *El tercer pelotón inició el rescate.* |
 | `11º` | *undécimo* / *decimoprimero* | *undécima* / *decimoprimera* | *La undécima edición de la orden.* |
 | `20º` | *vigésimo* | *vigésima* | *Conmemoraron el vigésimo aniversario.* |
-| `30º` | *trigésimo* | *trigésima* | *El trigésimo aniversario del cuartel.* |
+| `30º` | *trigésimo* | *trigésima* | *El trigésimo aniversario del hospital.* |
 | `100º` | *centésimo* | *centésima* | *El centésimo desfile conmemorativo.* |
 
 ## Números Fracionários, Multiplicativos e Coletivos

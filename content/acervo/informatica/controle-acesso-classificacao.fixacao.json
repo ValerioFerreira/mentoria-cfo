@@ -1,0 +1,87 @@
+{
+  "secao": "informatica/controle-acesso-classificacao",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-14",
+  "notas": "Correção de 26/11/2026 (AGENTE-ESCRITA-14): a inédita nova saiu e entraram duas questões AOCP do banco que este assunto resolve, classificadas em outros trechos (tec_3754372, em informatica/a02/s02, e tec_3840977, em informatica/a12/s15); por isso o validador avisa que elas não estão entre as candidatas exportadas. Das 9 candidatas exportadas, só tec_389246 e mentoria_mcn_informatica_133_021ed4 tratam de controle de acesso; as outras 7 são de VPN, hash e assinatura digital e estão em descartes como outro assunto (não há dúvida de gabarito em nenhuma). tec_389246 traz uma imagem dispensável: o comentário funciona sem ela. tec_3840977 também está na Fixação de informatica/windows-administracao-seguranca, e tec_389246, na de informatica/assinatura-digital-hash.",
+  "questoes": [
+    {
+      "id": "tec_389246",
+      "gabarito": "B",
+      "comentario": "O controle de acesso começa pela identificação: o usuário informa ao sistema quem afirma ser. O dado usado para isso é o login (nome de usuário), que depois é confirmado na autenticação, em geral por senha, token ou biometria. O enunciado trata os dois momentos juntos, mas, em sentido técnico, o login identifica e a credencial secreta comprova. Das opções oferecidas, só o login se refere à identificação do usuário.",
+      "alternativas": {
+        "A": "Errada: URL é o endereço que localiza um recurso na rede, e não o usuário.",
+        "B": "Correta: o login é o nome com que o usuário se apresenta ao sistema para ter o acesso verificado.",
+        "C": "Errada: FAQ é a lista de perguntas frequentes de um site ou serviço.",
+        "D": "Errada: pixel é o menor ponto que compõe uma imagem digital.",
+        "E": "Errada: spam é a mensagem não solicitada, enviada em massa."
+      }
+    },
+    {
+      "id": "tec_3754372",
+      "gabarito": "E",
+      "comentario": "Garantir que só pessoas autorizadas leiam um dado é a definição de confidencialidade, um dos três pilares da segurança da informação, ao lado da integridade e da disponibilidade. Os mecanismos citados no enunciado servem a ela: a autenticação comprova quem é o usuário, a autorização limita o que ele pode abrir e a criptografia torna o conteúdo ilegível para quem não tem a chave. A classificação da informação entra no mesmo raciocínio, porque quanto mais alto o nível de sigilo, mais rigorosos devem ser esses controles. A palavra-chave do enunciado é \"acessados somente por pessoas autorizadas\".",
+      "alternativas": {
+        "A": "Errada: integridade é a garantia de que o dado não foi alterado sem permissão, e não de quem pode lê-lo.",
+        "B": "Errada: disponibilidade é a garantia de que o dado esteja acessível a quem tem direito sempre que precisar.",
+        "C": "Errada: não repúdio impede que o autor de uma ação ou mensagem negue depois tê-la praticado.",
+        "D": "Errada: autenticidade confirma a identidade de quem enviou ou criou a informação, sem restringir a leitura.",
+        "E": "Correta: confidencialidade é o princípio que reserva o acesso à informação a quem está autorizado."
+      }
+    },
+    {
+      "id": "tec_3840977",
+      "gabarito": "B",
+      "comentario": "Contas individuais aplicam na prática a autorização: depois de identificado e autenticado com a própria credencial, cada servidor entra num perfil separado, com seus arquivos, preferências e permissões. Assim, um usuário não abre nem altera o que pertence a outro, salvo se receber essa permissão. É o princípio do menor privilégio: cada um recebe só o acesso de que precisa para trabalhar. Concentrar tudo numa conta de administrador faria o oposto, porque daria a qualquer pessoa o poder de mexer em tudo e apagaria a responsabilidade individual pelos acessos.",
+      "alternativas": {
+        "A": "Errada: pôr todos no perfil de administrador amplia os privilégios de cada um e contraria o menor privilégio.",
+        "B": "Correta: perfis separados isolam dados e permissões de cada usuário e reduzem acessos e alterações indevidas.",
+        "C": "Errada: as restrições do sistema dependem justamente das permissões associadas a cada conta, e não as ignoram.",
+        "D": "Errada: contas separadas não impedem que impressoras e pastas sejam compartilhadas entre usuários da mesma máquina.",
+        "E": "Errada: cada perfil local guarda configurações próprias; o modelo não iguala o ambiente de todos os usuários."
+      }
+    },
+    {
+      "id": "mentoria_mcn_informatica_133_021ed4",
+      "gabarito": "E",
+      "comentario": "Os três modelos clássicos se distinguem por quem decide a permissão. No DAC (discricionário), o dono do recurso concede e retira acessos. No MAC (obrigatório), o sistema aplica rótulos de sigilo e níveis de credenciamento que o usuário comum não pode alterar. No RBAC (baseado em papéis), a permissão está ligada ao cargo ou à função, e a pessoa a recebe ao ocupar aquele papel. Só a alternativa E descreve corretamente um deles.",
+      "alternativas": {
+        "A": "Errada: o DAC é justamente o modelo em que o dono do arquivo decide quem tem acesso.",
+        "B": "Errada: no MAC, o usuário comum não define permissões; a política do sistema manda.",
+        "C": "Errada: idade ou tempo de residência não são critério do RBAC, que usa papéis e funções.",
+        "D": "Errada: no DAC, o proprietário pode compartilhar o arquivo com quem quiser.",
+        "E": "Correta: no RBAC, o acesso depende do papel ou da função exercida na organização."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": [
+    {
+      "id": "tec_1674227",
+      "motivo": "outro assunto: VPN (seção informatica/extranet-vpn)"
+    },
+    {
+      "id": "tec_2191515",
+      "motivo": "outro assunto: métodos de hash (seção informatica/assinatura-digital-hash)"
+    },
+    {
+      "id": "mentoria_mcn_informatica_130_b3a2c5",
+      "motivo": "outro assunto: geração da assinatura digital (seção informatica/assinatura-digital-hash)"
+    },
+    {
+      "id": "mentoria_mcn_informatica_131_eb8e81",
+      "motivo": "outro assunto: propriedades do hash (seção informatica/assinatura-digital-hash)"
+    },
+    {
+      "id": "mentoria_mcn_informatica_132_e315aa",
+      "motivo": "outro assunto: algoritmos MD5, SHA-1 e SHA-256 (seção informatica/assinatura-digital-hash)"
+    },
+    {
+      "id": "mentoria_mcn_informatica_134_e3f43a",
+      "motivo": "outro assunto: conferência da assinatura digital (seção informatica/assinatura-digital-hash)"
+    },
+    {
+      "id": "mentoria_mcn_informatica_264_aa19bd",
+      "motivo": "outro assunto: assinatura digital (seção informatica/assinatura-digital-hash)"
+    }
+  ]
+}

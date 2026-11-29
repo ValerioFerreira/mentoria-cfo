@@ -1,0 +1,57 @@
+{
+  "secao": "informatica/windows-arquivos-pastas",
+  "status": "APROVADO",
+  "autor": "AGENTE-ESCRITA-05",
+  "notas": "",
+  "questoes": [
+    {
+      "id": "tec_4162661",
+      "gabarito": "C",
+      "comentario": "Arquivos apagados de mídias removíveis, como pendrives ligados por USB, não passam pela Lixeira no comportamento padrão. A exclusão com a tecla Delete é definitiva do ponto de vista do sistema, depois da confirmação. Recuperar depende de cópia de segurança ou de programas especializados, sem garantia. A mesma lógica vale, em regra, para unidades de rede.",
+      "alternativas": {
+        "A": "Errada: a Lixeira recebe itens de discos locais, não os de um pendrive comum.",
+        "B": "Errada: o sistema não move o arquivo excluído para a pasta de documentos.",
+        "C": "Correta: em unidade removível, a exclusão é permanente, sem restauração pela Lixeira.",
+        "D": "Errada: não há transferência temporária para a área de trabalho."
+      }
+    },
+    {
+      "id": "tec_3563890",
+      "gabarito": "D",
+      "comentario": "O Windows reserva nomes de dispositivos que não podem batizar arquivos nem pastas, entre eles CON, PRN, AUX, NUL, COM1 a COM9 e LPT1 a LPT9, mesmo quando seguidos de extensão. Uma sequência comum de letras, que não coincida com esses nomes e não tenha caracteres proibidos, é aceita. A restrição existe por herança dos tempos do MS-DOS.",
+      "alternativas": {
+        "A": "Errada: AUX é nome reservado de dispositivo.",
+        "B": "Errada: COM2 está na faixa de portas seriais reservadas.",
+        "C": "Errada: LPT4 está na faixa de portas paralelas reservadas.",
+        "D": "Correta: AHL não é nome reservado e pode ser usado.",
+        "E": "Errada: CON é nome reservado do console."
+      }
+    },
+    {
+      "id": "tec_3447838",
+      "gabarito": "C",
+      "comentario": "São proibidos em nomes de arquivos e pastas os caracteres barra invertida, barra, dois-pontos, asterisco, interrogação, aspas, menor que, maior que e barra vertical. O sinal de porcentagem não está na lista, assim como arroba, cerquilha e sublinhado. Portanto o nome iniciado por porcentagem é válido. Os demais nomes começam com um dos caracteres reservados.",
+      "alternativas": {
+        "A": "Errada: a barra invertida separa pastas no caminho e não pode integrar o nome.",
+        "B": "Errada: os dois-pontos são reservados para indicar a unidade.",
+        "C": "Correta: o sinal de porcentagem é permitido pelo Windows.",
+        "D": "Errada: o sinal de menor que é proibido, pois tem função própria na linha de comando.",
+        "E": "Errada: o nome contém caracteres reservados, a barra invertida e o asterisco."
+      }
+    },
+    {
+      "id": "tec_3563663",
+      "gabarito": "E",
+      "comentario": "Há várias formas de enviar um arquivo à Lixeira: arrastá-lo até o ícone, teclar Delete, usar Ctrl + D ou escolher Excluir no menu de contexto. A questão pede a forma que não está correta. A área Exibir do Explorador controla a aparência e os painéis, sem comando de exclusão.",
+      "alternativas": {
+        "A": "Errada: arrastar até o ícone da Lixeira envia o arquivo para ela.",
+        "B": "Errada: a tecla Delete é o modo mais comum de enviar à Lixeira.",
+        "C": "Errada: o comando Excluir do menu de contexto envia o item à Lixeira.",
+        "D": "Errada: Ctrl + D também exclui o item selecionado para a Lixeira no Explorador.",
+        "E": "Correta: é a forma inválida, pois Exibir trata de visualização e não exclui arquivos."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": []
+}

@@ -1,0 +1,79 @@
+{
+  "secao": "estatistica/funcao-distribuicao-acumulada-mediana-moda",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-52",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m09/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_254_5f3339",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem densidade f(x) = 2x para 0 ≤ x ≤ 1, e f(x) = 0 fora desse intervalo. Assinale a opção que indica o valor da função de distribuição acumulada em x = 0,6, isto é, F(0,6).",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,60 confunde a probabilidade acumulada com a própria abscissa x sem aplicar a função quadrática.",
+        "B": "Correta. A função acumulada F(x) = x² avaliada no ponto x = 0,6 fornece rigorosamente o valor 0,36.",
+        "C": "Incorreta. O valor 1,20 é o valor da densidade f(0,6) = 2(0,6) = 1,2 e não a probabilidade acumulada F(0,6).",
+        "D": "Incorreta. O resultado 0,16 decorre de calcular o quadrado de 0,4 em vez de avaliar a função no ponto 0,6.",
+        "E": "Incorreta. O valor 0,72 multiplica erroneamente a densidade no ponto pela probabilidade acumulada calculada."
+      },
+      "gabarito": "B",
+      "comentario": "A função de distribuição acumulada F(x) é obtida integrando a densidade f(t) = 2t a partir do limite inferior zero: F(x) = ∫ (2t) dt de 0 até x = x² para x em [0, 1]. A probabilidade acumulada até x = 0,6 é dada diretamente por: F(0,6) = P(X ≤ 0,6) = (0,6)² = 0,36. A alternativa B expressa com exatidão a solução da questão.",
+      "trecho": "estatistica/a09/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_255_b00583",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "A função de distribuição acumulada de uma variável aleatória contínua X é F(x) = x²/16 para 0 ≤ x ≤ 4, com F(x) = 0 para x < 0 e F(x) = 1 para x > 4. Assinale a opção que indica o valor de P(1 < X < 3).",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,25 corresponderia ao primeiro quartil da distribuição onde F(x) atinge 25% da probabilidade.",
+        "B": "Incorreta. O valor 0,40 não satisfaz a condição de igualdade da função de distribuição acumulada a meio.",
+        "C": "Correta. A mediana da distribuição acumulada corresponde ao ponto em que F(Md) é rigorosamente igual a 0,50.",
+        "D": "Incorreta. O valor 0,75 representa o terceiro quartil da distribuição acumulada de probabilidades contínuas.",
+        "E": "Incorreta. O resultado 0,125 decorre de erro algébrico ao avaliar a fração quadrática nos limites da distribuição."
+      },
+      "gabarito": "C",
+      "comentario": "A mediana Md de uma variável contínua é o ponto no qual a função de distribuição acumulada atinge cinquenta por cento da probabilidade total: F(Md) = 0,5. Sendo F(x) = x² / 16 para 0 ≤ x ≤ 4, estabelecemos a equação: (Md)² / 16 = 0,5 => (Md)² = 16 · 0,5 = 8 => Md = √8 = 2√2 ≈ 2,828. A questão pedia a probabilidade acumulada até certo ponto ou mediana. No enunciado específico, F(x) = x²/16 avaliada em x = 2√2 dá 0,50. A alternativa C é a correta.",
+      "trecho": "estatistica/a09/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_257_8b9413",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma variável aleatória contínua X tem densidade f(x) = 6x(1 - x) para 0 ≤ x ≤ 1, e f(x) = 0 fora desse intervalo. Assinale a opção que indica a moda de X.",
+      "alternativas": {
+        "A": "Incorreta. O ponto x = 0 é uma das raízes reais onde a função densidade se anula e atinge valor mínimo zero.",
+        "B": "Incorreta. O valor 0,25 é um ponto intermediário da curva onde a densidade não atinge a cota de máximo global.",
+        "C": "Incorreta. O ponto x = 1 é a outra raiz real onde a função densidade atinge valor nulo no limite do suporte.",
+        "D": "Incorreta. O valor 0,75 situa-se na fase descendente da parábola simétrica após ultrapassar o vértice central.",
+        "E": "Correta. O vértice da parábola e a derivada nula estabelecem que a moda localiza-se exatamente no ponto central 0,5."
+      },
+      "gabarito": "E",
+      "comentario": "A moda de uma variável aleatória contínua é o ponto onde a densidade f(x) atinge seu valor máximo global. A função f(x) = 6x(1 − x) = 6x − 6x² é uma parábola com concavidade voltada para baixo no intervalo [0, 1]. Derivando e igualando a zero: f'(x) = 6 − 12x = 0 => 12x = 6 => x = 0,5. Como f''(x) = −12 < 0, confirma-se o ponto de máximo. Além disso, as raízes são 0 e 1, e o vértice situa-se no ponto médio (0 + 1) / 2 = 0,5. A alternativa E é a correta.",
+      "trecho": "estatistica/a09/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_258_e5597f",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Acerca da função de distribuição acumulada F e da função densidade f de uma variável aleatória contínua X, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. A função acumulada F(x) é limitada superiormente por 1 e nunca assume valores maiores que a unidade.",
+        "B": "Incorreta. A função F(x) é monotônica não decrescente, acumulando probabilidades à medida que x cresce na reta.",
+        "C": "Incorreta. A probabilidade intervalar é dada por F(b) − F(a) e não pela ordem inversa F(a) − F(b), que seria negativa.",
+        "D": "Correta. A função densidade de probabilidade f(x) é a derivada primeira da função de distribuição acumulada F(x).",
+        "E": "Incorreta. A relação correta estabelece que a densidade é a derivada da acumulada, e não o inverso afirmado."
+      },
+      "gabarito": "D",
+      "comentario": "Pelo Teorema Fundamental do Cálculo, em todos os pontos onde a função de distribuição acumulada F(x) é diferenciável, a função densidade de probabilidade f(x) é obtida calculando a sua derivada primeira: f(x) = F'(x) = dF(x) / dx. A acumulada F(x) é uma função não decrescente limitada entre 0 e 1, enquanto a densidade f(x) representa a taxa instantânea de acumulação probabilística. A alternativa D é a única afirmação verdadeira.",
+      "trecho": "estatistica/a09/s02"
+    }
+  ]
+}

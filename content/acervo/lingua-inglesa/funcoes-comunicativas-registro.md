@@ -1,21 +1,26 @@
 ---
 id: "lingua-inglesa/funcoes-comunicativas-registro"
 titulo: "Funções comunicativas, registro e variação linguística"
-objetivo: ""
+objetivo: "Identificar a função comunicativa, a função da linguagem, o registro e a variação de textos em inglês."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a02", "paginas": "45-48"}]
 edital: ["geral:1"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-70"
-fontes: ["content/summaries/lingua-inglesa/a02.json"]
+fontes: ["Jakobson, Roman. Linguística e comunicação. São Paulo: Cultrix.", "Swan, Michael. Practical English Usage. 4. ed. Oxford: Oxford University Press, 2016.", "Cambridge Dictionary (dictionary.cambridge.org)."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/a02/s04", "partes": ["Funções Comunicativas do Discurso e Funções da Linguagem", "Registro Discursivo e Níveis de Formalidade", "Variação Linguística e Pluralidade Cultural"]}]
 blocos: [{"titulo": "Funções Comunicativas do Discurso e Funções da Linguagem", "trecho": "lingua-inglesa/a02/s04"}, {"titulo": "Registro Discursivo e Níveis de Formalidade", "trecho": "lingua-inglesa/a02/s04"}, {"titulo": "Variação Linguística e Pluralidade Cultural", "trecho": "lingua-inglesa/a02/s04"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Entender um texto não é só saber o que ele diz, mas para que ele foi escrito e para quem. As questões perguntam o propósito do texto, a função da linguagem que predomina, o grau de formalidade e o tipo de variação que uma palavra ou forma revela, como a diferença entre o inglês americano e o britânico.
 
+> [!objetivos]
+> - Reconhecer o propósito de um texto: informar, persuadir, instruir ou expressar.
+> - Identificar as seis funções da linguagem.
+> - Distinguir registro formal e informal por vocabulário e estrutura.
+> - Classificar a variação geográfica, histórica, social e situacional.
 ## Funções Comunicativas do Discurso e Funções da Linguagem
 
 A compreensão de textos em provas de concurso demanda do candidato a percepção da função comunicativa global, que representa a finalidade pragmática do texto, ou seja, o "porquê" da mensagem. O propósito comunicativo orienta a escolha vocabular e a estruturação dos períodos.
@@ -46,8 +51,6 @@ flowchart TD
     Msg --> FMeta["Código: Função Metalinguística (Explica a Língua)"]
 ```
 
----
-
 ## Registro Discursivo e Níveis de Formalidade
 
 Enquanto a função comunicativa responde pelo propósito substantivo da comunicação, o registro discursivo (*discursive register*) responde pelo modo como a mensagem é veiculada. O registro refere-se à gradação de formalidade ou informalidade adotada pelo falante ou autor, calibrada conforme o auditório, o meio de veiculação e o ambiente institucional.
@@ -63,7 +66,8 @@ O registro informal, por outro lado, prioriza a agilidade, a proximidade empáti
 > [!bizu]
 > As bancas costumam exigir a identificação de equivalências lexicais entre registros: verbos eruditos de origem latina pertencem ao polo formal (*commence, establish, investigate, terminate*), enquanto verbos frasais polissêmicos alinham-se ao polo informal ou coloquial (*start up, set up, look into, call off*).
 
----
+> [!pegadinha]
+> Um texto com verbos no imperativo nem sempre tem função conativa predominante: num manual de procedimentos, os comandos servem para instruir, e o propósito global é instrucional. Descubra primeiro para que o texto existe; a função de cada frase vem depois.
 
 ## Variação Linguística e Pluralidade Cultural
 
@@ -81,6 +85,22 @@ A língua inglesa não é um bloco estático ou homogêneo; ela constitui um pat
 
 A **pluralidade cultural** reflete a convivência de múltiplas tradições entre falantes de inglês ao redor do mundo. Em metrópoles como Londres e Nova York, festivais e culinárias diversas ampliam o repertório léxico da língua franca. No Canadá, o bilinguismo oficial reconhece o inglês e o francês, promovendo inclusão e empatia cívica.
 
----
+## Mapa da seção
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+| Conceito | Pergunta | Exemplo |
+| --- | --- | --- |
+| Função referencial | Informa? | Dados de um relatório |
+| Função conativa | Quer convencer ou ordenar? | *Please verify all valves.* |
+| Função emotiva | Expressa sentimento? | *I am truly amazed.* |
+| Função fática | Testa o contato? | *Can everyone hear me?* |
+| Função metalinguística | Explica a língua? | Definição de uma palavra |
+| Registro formal | Sem contrações, verbos latinos | *commence*, *request* |
+| Variação geográfica | EUA × Reino Unido | *elevator* / *lift* |
+
+### Para fixar
+
+- A função comunicativa é o propósito global do texto.
+- A função conativa mira o leitor; a emotiva, o emissor.
+- Registro formal evita contrações e gírias e prefere verbos de origem latina.
+- *Color*, *center* são americanos; *colour*, *centre*, britânicos.
+- Variação diatópica é regional; diacrônica, histórica; diastrática, social; diafásica, situacional.

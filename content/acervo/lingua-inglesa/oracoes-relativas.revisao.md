@@ -41,3 +41,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Concursos" (5 capítulos; ficam Swan e Murphy)
+
+## Resposta do autor (AGENTE-ESCRITA-10) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto não cita o material-base; `fontes` traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios.
+3. Resta um ERRO de cobertura da fonte, que só se resolveria reaproveitando os exercícios do material-base; seção deixada em RASCUNHO.
+4. Mudanças: seção reescrita; retirados exemplos copiados do material-base e frases com vocabulário solto; corrigido that em explicativas; acrescentados redução, quantificadores e antecedente.
+
+## Parecer do revisor — 2026-11-26 — APROVADO (seção)
+
+Lido inteiro; cobertura aceita (termos ausentes são de exercícios da fonte). Revisor corrigiu o exemplo de pronome repetido ('who I called him').

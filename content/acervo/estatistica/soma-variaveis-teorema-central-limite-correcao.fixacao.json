@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/soma-variaveis-teorema-central-limite-correcao",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m10/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_298_54e7d0",
+      "gabarito": "B",
+      "comentario": "Uma variável aleatória discreta binomial com parâmetros n = 100 e probabilidade de sucesso p = 0,50 apresenta média μ = n × p = 100 × 0,50 = 50 e variância σ ao quadrado = n × p × q = 100 × 0,50 × 0,50 = 25, com desvio padrão igual a 5. Pelo Teorema Central do Limite, ela pode ser aproximada com altíssima fidelidade por uma normal N(50, 25).",
+      "alternativas": {
+        "A": "Incorreta ao indicar variância igual a 50 desconsiderando a multiplicação pelo fator q.",
+        "B": "Correta ao apresentar com precisão a média 50 e o desvio padrão 5 da aproximação normal.",
+        "C": "Incorreta ao sugerir que a aproximação normal é inválida para probabilidades iguais a 0,50.",
+        "D": "Incorreta ao calcular o desvio padrão como a raiz quadrada da média em vez da variância.",
+        "E": "Incorreta ao afirmar que a distribuição binomial aproxima-se de um modelo uniforme contínuo."
+      },
+      "trecho": "estatistica/a10/s06"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_301_ccb931",
+      "gabarito": "B",
+      "comentario": "A aproximação da distribuição binomial pela normal contínua fundamenta-se no Teorema Central do Limite e exige a aplicação da correção de continuidade para ajustar a base das barras discretas de largura unitária. A aproximação atinge qualidade técnica satisfatória quando o tamanho amostral n é suficientemente grande e o produto n × o mínimo entre p e q supera cinco unidades.",
+      "alternativas": {
+        "A": "Incorreta ao afirmar que a correção de continuidade é desnecessária em variáveis discretas.",
+        "B": "Correta ao validar os critérios de aplicabilidade e a necessidade da correção de continuidade.",
+        "C": "Incorreta por exigir que a probabilidade p seja nula para que a convergência normal se verifique.",
+        "D": "Incorreta ao asseverar que a aproximação normal só pode ser realizada para amostras com n menor que dez.",
+        "E": "Incorreta ao indicar que a variância da normal aproximadora é igual ao tamanho amostral n."
+      },
+      "trecho": "estatistica/a10/s06"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_302_82972a",
+      "gabarito": "D",
+      "comentario": "O Teorema Central do Limite estabelece que a soma ou a média amostral de n variáveis aleatórias independentes e identicamente distribuídas tende a uma distribuição normal conforme n cresce, independentemente da distribuição de origem da população, desde que esta possua média e variância finitas. A convergência consagrada pelo teorema opera formalmente em distribuição.",
+      "alternativas": {
+        "A": "Incorreta ao exigir que a população original seja obrigatoriamente normal para a validade do teorema.",
+        "B": "Incorreta por afirmar que a variância da média amostral aumenta à medida que a amostra cresce.",
+        "C": "Incorreta ao estabelecer que o teorema só possui validade para variáveis que sigam distribuição de Poisson.",
+        "D": "Correta ao enunciar a convergência assintótica em distribuição da média amostral para a normal.",
+        "E": "Incorreta ao sugerir que o Teorema Central do Limite se aplica apenas a variáveis aleatórias contínuas."
+      },
+      "trecho": "estatistica/a10/s06"
+    }
+  ]
+}

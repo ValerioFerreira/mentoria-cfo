@@ -1,0 +1,80 @@
+{
+  "secao": "estatistica/tipos-erros-funcao-potencia-distribuicoes-uniformes",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-59",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m11/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_3844077",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "C",
+      "comentario": "A questão cobra a notação clássica das probabilidades associadas à matriz de decisão nos testes de hipóteses. A probabilidade de cometer o Erro Tipo I (rejeitar H0 verdadeira) é expressa pela letra grega alfa. A probabilidade de cometer o Erro Tipo II (não rejeitar H0 falsa) é denotada pela letra beta. A função poder do teste, que mapeia a chance de rejeição para cada parâmetro, é expressa por pi(theta).",
+      "alternativas": {
+        "A": "Incorreta porque 1 menos alfa representa o nível de confiança e não o Erro Tipo I.",
+        "B": "Incorreta porque 1 menos beta expressa o poder estatístico pontual e não a probabilidade beta.",
+        "C": "Correta porque relaciona ordenadamente alfa para o Tipo I, beta para o Tipo II e pi(theta) para o poder.",
+        "D": "Incorreta porque 1 menos pi(theta) representaria a função de não rejeição e não o poder.",
+        "E": "Incorreta porque confundiu o nível de confiança com o risco do Erro Tipo I."
+      },
+      "trecho": "estatistica/a11/s02"
+    },
+    {
+      "id": "tec_3638414",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "E",
+      "comentario": "O teste de hipóteses estrutura-se sob o controle rigoroso dos erros inferenciais. A alternativa correta reproduz a definição doutrinária do Erro Tipo I, que ocorre pontualmente quando o pesquisador rejeita a hipótese nula sendo ela faticamente verdadeira. O nível de significância alfa quantifica essa probabilidade. As demais alternativas trazem equívocos sobre p-valor, testes bilaterais e o papel da hipótese nula.",
+      "alternativas": {
+        "A": "Incorreta porque o p-valor calcula a compatibilidade dos dados sob a premissa de H0 verdadeira.",
+        "B": "Incorreta porque o nível de significância quantifica a probabilidade do Erro Tipo I e não do Tipo II.",
+        "C": "Incorreta porque testes unilaterais avaliam desvios em uma única direção preferencial da distribuição.",
+        "D": "Incorreta porque a hipótese alternativa H1 é que reflete a suspeita ou objetivo da pesquisa.",
+        "E": "Correta porque estabelece com precisão irrepreensível a conceituação teórica do Erro Tipo I."
+      },
+      "trecho": "estatistica/a11/s02"
+    },
+    {
+      "id": "tec_480608",
+      "tipo": "MULTIPLA_ESCOLHA",
+      "gabarito": "D",
+      "comentario": "Existe perfeita equivalência matemática entre intervalos de confiança bilaterais e testes de hipóteses bilaterais sob o mesmo nível de significância alfa. Se o valor do parâmetro fixado sob H0 pertencer ao intervalo de confiança estimado de nível 100(1 - alfa)%, não se rejeita a hipótese nula. Se o parâmetro nulo situar-se fora desse intervalo, rejeita-se H0 ao nível alfa.",
+      "alternativas": {
+        "A": "Incorreta porque inverteu as definições operacionais clássicas do Erro Tipo I e do Erro Tipo II.",
+        "B": "Incorreta porque a gravidade relativa dos erros depende estritamente das consequências práticas de cada aplicação.",
+        "C": "Incorreta porque H1 com operador maior que caracteriza teste estritamente unilateral à direita.",
+        "D": "Correta porque sintetiza a dualidade exata entre intervalo de confiança e teste de hipóteses bilateral.",
+        "E": "Incorreta porque a ampliação amostral reduz as probabilidades alfa e beta mas não elimina o erro estocástico."
+      },
+      "trecho": "estatistica/a11/s02"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_1415144",
+      "motivo": "Descarte por redundância: questão repete definições de Erro Tipo I e Tipo II já cobertas com excelência nas questões ativas.",
+      "trecho": "estatistica/a11/s02"
+    },
+    {
+      "id": "tec_1416153",
+      "motivo": "Descarte pedagógico: questão genérica sobre hipótese nula com enunciados repetitivos frente aos itens selecionados.",
+      "trecho": "estatistica/a11/s02"
+    },
+    {
+      "id": "tec_1421137",
+      "motivo": "Descarte técnico por duplicação com a questão tec_3844077 sobre a probabilidade de erros e função poder.",
+      "trecho": "estatistica/a11/s02"
+    },
+    {
+      "id": "tec_1423042",
+      "motivo": "Descarte didático: item idêntico à questão 1416153 sobre fundamentação de testes de hipóteses.",
+      "trecho": "estatistica/a11/s02"
+    },
+    {
+      "id": "tec_1418251",
+      "motivo": "Descarte teórico por repetição de conceitos básicos de nível de significância e regiões críticas.",
+      "trecho": "estatistica/a11/s02"
+    }
+  ]
+}

@@ -8,13 +8,13 @@ edital: ["geral:1.2a"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-80"
-fontes: ["material-base: quimica/a01"]
+fontes: ["Atkins, Peter; Jones, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman.", "Brown, Theodore L. et al. Química: a ciência central. São Paulo: Pearson."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "quimica/a01/s01", "partes": "todas"}]
 blocos: [{"titulo": "Das concepções filosóficas gregas ao modelo corpuscular de Dalton", "trecho": "quimica/a01/s01"}, {"titulo": "Os raios catódicos e o modelo atômico de Thomson", "trecho": "quimica/a01/s01"}, {"titulo": "Os raios canais e a identificação do próton", "trecho": "quimica/a01/s01"}, {"titulo": "A radioatividade natural e a natureza das emissões", "trecho": "quimica/a01/s01"}, {"titulo": "O experimento de espalhamento de Rutherford e o modelo planetário", "trecho": "quimica/a01/s01"}, {"titulo": "A descoberta do nêutron por Chadwick e a estabilidade nuclear", "trecho": "quimica/a01/s01"}, {"titulo": "Resolução guiada de problema contextualizado", "trecho": "quimica/a01/s01"}]
 ---
-A compreensão da matéria em sua escala mais íntima é uma das conquistas centrais da ciência. O estudo da atomística tem também aplicação prática. No serviço operacional, o bombeiro atua em ocorrências com produtos químicos perigosos, vazamentos radiológicos e incêndios industriais. Avaliar esses riscos exige conhecimento seguro sobre a estrutura atômica e as partículas fundamentais da matéria.
+A compreensão da matéria em sua escala mais íntima é uma das conquistas centrais da ciência. O estudo da atomística tem também aplicação prática. No serviço operacional, o servidor atua em ocorrências com produtos químicos perigosos, vazamentos radiológicos e incêndios industriais. Avaliar esses riscos exige conhecimento seguro sobre a estrutura atômica e as partículas fundamentais da matéria.
 
 O conceito de átomo foi sendo reconstruído à medida que novas evidências experimentais surgiam nos laboratórios. Cada modelo atômico surgiu para responder a perguntas que o modelo anterior não conseguia explicar. Nesta seção, estudaremos a evolução dos modelos atômicos desde a Antiguidade grega até o modelo planetário de Rutherford. Examinaremos os experimentos com tubos de raios catódicos, a descoberta do elétron, do próton, do nêutron e os fenômenos da radioatividade.
 
@@ -179,7 +179,7 @@ A descoberta do nêutron explicou a coesão do núcleo atômico. No núcleo, a r
 Examinemos a aplicação desses conceitos em uma questão típica de concurso.
 
 > [!resolvido]
-> **Questão contextualizada:** Durante a elaboração de um relatório sobre materiais perigosos, um oficial bombeiro analisou afirmativas sobre a evolução dos modelos atômicos:
+> **Questão contextualizada:** Durante a elaboração de um relatório sobre materiais perigosos, um técnico analisou afirmativas sobre a evolução dos modelos atômicos:
 >
 > I. O modelo de Dalton explicou as leis ponderais de Lavoisier e Proust considerando o átomo esférico, maciço e indivisível.
 > II. Thomson concluiu que os raios catódicos tinham carga negativa porque o feixe sofria desvio para a placa negativa de um campo elétrico.

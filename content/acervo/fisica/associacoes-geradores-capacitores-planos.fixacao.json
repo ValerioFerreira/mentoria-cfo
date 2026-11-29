@@ -1,0 +1,45 @@
+{
+  "secao": "fisica/associacoes-geradores-capacitores-planos",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-50",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/fisica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_fisica_128_181846",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Três pilhas idênticas, cada uma com fem 1,5 V e resistência interna 0,2 Ω, são associadas em série. Assinale a opção que apresenta corretamente a fem e a resistência interna equivalentes.",
+      "alternativas": {
+        "A": "Incorreta. O valor 0,07 Ω decorre de calcular erroneamente as resistências internas em paralelo.",
+        "B": "Incorreta. A alternativa desconsidera a soma das resistências internas de cada elemento em série.",
+        "C": "Incorreta. Mantém indevidamente os parâmetros de uma única pilha isolada sem computar a associação.",
+        "D": "Incorreta. Soma a resistência interna mas desconsidera o aumento da força eletromotriz equivalente.",
+        "E": "Correta. Na ligação em série, somam-se as fems totalizando 4,5 V e as resistências internas somando 0,6 Ω."
+      },
+      "gabarito": "E",
+      "comentario": "Na associação de geradores em série com a mesma polaridade, as forças eletromotrizes individuais e as respectivas resistências internas somam-se de forma direta e linear. Para n = 3 pilhas idênticas de fem E = 1,5 V e r = 0,2 Ω: E_eq = 3 · 1,5 V = 4,5 V e req = 3 · 0,2 Ω = 0,6 Ω. O conjunto comporta-se, portanto, como um gerador equivalente único dotado de fem de 4,5 V e resistência interna de 0,6 Ω. A alternativa E expressa a resposta exata.",
+      "trecho": "fisica/a16/s02"
+    },
+    {
+      "id": "mentoria_mcn_fisica_130_b752fc",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Dois capacitores, de 6 µF e 3 µF, são associados em série. Assinale a opção que apresenta a capacitância equivalente.",
+      "alternativas": {
+        "A": "Incorreta. O valor 4,5 µF representa a média aritmética simples, fórmula sem validade na física de circuitos.",
+        "B": "Correta. A relação de capacitores em série resulta rigorosamente no valor equivalente de 2 µF.",
+        "C": "Incorreta. O valor 18 µF calcula o produto das grandezas esquecendo de dividir pela soma de capacitâncias.",
+        "D": "Incorreta. O valor 1 µF não corresponde ao cálculo correto da associação em série informada.",
+        "E": "Incorreta. O valor 9 µF corresponderia ao arranjo de capacitores em paralelo no qual as capacitâncias se somam."
+      },
+      "gabarito": "B",
+      "comentario": "A associação de capacitores em série segue a regra do inverso da soma dos inversos, de maneira dual à associação em paralelo de resistores: 1 / Ceq = 1 / C1 + 1 / C2. Para dois capacitores em série, podemos aplicar a fórmula simplificada: Ceq = (C1 · C2) / (C1 + C2). Substituindo os valores nominais de 6 µF e 3 µF: Ceq = (6 · 3) / (6 + 3) = 18 / 9 = 2 µF. O valor equivalente é inferior ao menor dos capacitores, validando a alternativa B.",
+      "trecho": "fisica/a16/s02"
+    }
+  ]
+}

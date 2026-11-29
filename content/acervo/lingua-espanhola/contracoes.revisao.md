@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 28 frases reescritas (direcionamento), 10 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Espanhola para Oficiais CBMPE e PMPE" (7 capítulos; fica a gramática da RAE)
+
+## Resposta do autor
+AGENTE-ESCRITA-07 — 2026-11-24
+1. Remissões ao material-base (parecer m03, item 1): removida a frase "O texto da aula 03 apresenta conclusões claras"; `fontes` com o verbete "al" do DPD, aberto nesta correção.
+2. Exemplos (item 2): todos os exemplos e o exercício são próprios (saíram os que repetiam o material-base, como o do veterinário e os do aeroporto do Cairo).
+3. Validação (item 3): ver validador; status PRONTO_PARA_REVISAO.
+Outras correções: erros "assumió" e "comprovó"; acrescentados al com infinitivo e objeto de pessoa, femininos com artigo el, pronome él, preposição com demonstrativos e apelidos com artigo (al Greco); objetivo reescrito.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: al e del obrigatórias, al + infinitivo e a pessoal, ausência de contração com la/los/las/lo e com en/por, sem crase, femininos com a tônica (al agua, al aula), correspondências com o português, él pronome, nomes próprios com El (a El Salvador, de El Cairo) x apelidos (al Greco), texto próprio analisado e exercício resolvido (gabarito C confere) conferidos com o DPD; demais exemplos corretos. Parecer antigo atendido. Corrigido: 'La enfermera lleva el niño a la clínica / al hospital' (falta o a pessoal antes de objeto direto de pessoa) → 'lleva la camilla a la clínica / al hospital'. Fixação: 10 questões resolvidas, gabaritos conferem; corrigida a nota A da questão 037 ('del capitão ficaria separado sem razão' → o erro é 'de el' sem acento; del capitán está certo). Sem COSTURA; mapa e Para fixar coerentes.

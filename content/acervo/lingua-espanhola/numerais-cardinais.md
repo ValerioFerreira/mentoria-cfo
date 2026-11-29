@@ -8,13 +8,13 @@ edital: ["geral:1.5"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-69"
-fontes: ["content/summaries/lingua-espanhola/a10.json"]
+fontes: ["Real Academia Española; Asociación de Academias de la Lengua Española. Nueva gramática de la lengua española. Madrid: Espasa, 2009.", "Real Academia Española; Asociación de Academias de la Lengua Española. Ortografía de la lengua española. Madrid: Espasa, 2010.", "Real Academia Española. Diccionario panhispánico de dudas (rae.es/dpd)."]
 notas: ""
 costura: "pendente"
 origem: [{"trecho": "lingua-espanhola/a10/s01", "partes": "todas"}, {"trecho": "lingua-espanhola/a10/s02", "partes": "todas"}]
 blocos: [{"titulo": "Palavras Iniciais e Conceito de Numerais", "trecho": "lingua-espanhola/a10/s01"}, {"titulo": "Números: As Classes Funcionais e os Cardinais", "trecho": "lingua-espanhola/a10/s01"}, {"titulo": "Números Cardinais: Grafia de 0 a 30 e o Princípio da Aglutinação", "trecho": "lingua-espanhola/a10/s01"}, {"titulo": "Dezenas de 30 a 90 e a Composição com a Conjunção Y", "trecho": "lingua-espanhola/a10/s01"}, {"titulo": "Fenômeno da Apócope em Uno e o Uso de Cien versus Ciento", "trecho": "lingua-espanhola/a10/s01"}, {"titulo": "Números Cardinais: As Centenas de 100 a 900 e a Concordância de Gênero", "trecho": "lingua-espanhola/a10/s02"}, {"titulo": "Estrutura dos Milhares e Regras de Decomposição Numérica", "trecho": "lingua-espanhola/a10/s02"}, {"titulo": "A Escala Longa Internacional: Millón, Millardo e Billón", "trecho": "lingua-espanhola/a10/s02"}, {"titulo": "Famílias de Radicais Numéricos e Paralelos Ortográficos", "trecho": "lingua-espanhola/a10/s02"}]
 ---
-O conhecimento sistemático dos numerais na língua espanhola constitui requisito fundamental para a interpretação de dados estatísticos, orçamentários e normativos em concursos públicos. Nas corporações militares e órgãos de defesa civil, documentos oficiais registram efetivos, datas, prazos legais e quantitativos patrimoniais frequentemente grafados por extenso. Dominar as regras ortográficas de aglutinação, o emprego estrito da conjunção coordenativa e os casos de apócope assegura precisão absoluta na resolução da prova.
+O conhecimento sistemático dos numerais na língua espanhola constitui requisito fundamental para a interpretação de dados estatísticos, orçamentários e normativos em concursos públicos. Nos órgãos públicos, documentos oficiais registram efetivos, datas, prazos legais e quantitativos patrimoniais frequentemente grafados por extenso. Dominar as regras ortográficas de aglutinação, o emprego estrito da conjunção coordenativa e os casos de apócope assegura precisão absoluta na resolução da prova.
 
 > [!objetivos]
 > - Compreender a classificação dos numerais e a função quantificadora dos cardinais.
@@ -50,7 +50,7 @@ flowchart TD
 
 ## Números: As Classes Funcionais e os Cardinais
 
-O estudo dos numerais cardinais concentra-se nas matrizes primitivas que compõem a base do sistema decimal. Os cardinais atuam habitualmente como determinantes adjetivos antepostos ao substantivo (*veinte bomberos*, *ocho vehículos*), mas também exercem papel de substantivo pleno quando nomeiam o próprio algarismo (*el número ocho*, *el diez de la suerte*).
+O estudo dos numerais cardinais concentra-se nas matrizes primitivas que compõem a base do sistema decimal. Os cardinais atuam habitualmente como determinantes adjetivos antepostos ao substantivo (*veinte socorristas*, *ocho vehículos*), mas também exercem papel de substantivo pleno quando nomeiam o próprio algarismo (*el número ocho*, *el diez de la suerte*).
 
 A imensa maioria dos cardinais em língua espanhola é invariável quanto ao gênero gramatical, mantendo a mesma terminação para substantivos masculinos e femininos (*dos hombres*, *dos mujeres*; *diez días*, *diez noches*). A única exceção elementar no bloco das unidades básicas recai sobre o numeral *uno*, que flexiona em gênero (*uno / una*) e sofre apócope diante de nomes masculinos.
 
@@ -121,7 +121,7 @@ flowchart TD
 | `11` | *once* | Vocábulo simples primitivo | *Once agentes acudieron al siniestro.* |
 | `14` | *catorce* | Vocábulo simples primitivo | *La brigada tardó catorce minutos.* |
 | `16` | *dieciséis* | Aglutinado com tilde | *Rescataron a dieciséis personas.* |
-| `20` | *veinte* | Dezena simples | *El cuartel cuenta con veinte plazas.* |
+| `20` | *veinte* | Dezena simples | *El hospital cuenta con veinte plazas.* |
 | `22` | *veintidós* | Aglutinado com tilde | *Veintidós vehículos forman la fila.* |
 | `26` | *veintiséis* | Aglutinado com tilde | *Inspeccionaron veintiséis locales.* |
 | `30` | *treinta* | Dezena simples | *El plazo legal vence en treinta días.* |
@@ -173,9 +173,9 @@ A terminação do numeral cardinal *uno* e a representação da centena cem ence
 ### Apócope de *Uno* (*Un*)
 
 O numeral cardinal *uno* sofre **apócope obrigatória** (perda da vogal final -o), convertendo-se em ***un***, quando posicionado imediatamente antes de um **substantivo masculino**:
-- *un bombero* (1 bombeiro).
+- *un socorrista* (1 socorrista).
 - *veintiún días* (21 dias: ganha acento tilde por tornar-se oxítona terminada em -n).
-- *cuarenta y un soldados* (41 soldados).
+- *cuarenta y un estudiantes* (41 estudiantes).
 - *treinta y un casos* (31 casos).
 
 Diante de substantivos femininos, utiliza-se a forma feminina regular ***una*** (*una patrulla*, *veintiuna víctimas*, *treinta y una personas*). Quando o substantivo feminino seguinte inicia-se pela vogal *a-* ou *ha-* tônica no singular, a norma culta contemporânea da RAE aceita tanto a forma apocopada *un* quanto a forma plena *una* (*un águila* ou *una águila*).
@@ -195,8 +195,8 @@ O numeral correspondente ao algarismo 100 apresenta duas formas morfológicas co
 ```mermaid Critério de escolha entre cien e ciento
 flowchart TD
     Cem["Número 100"] --> Exato{"É a centena exata (100)?"}
-    Exato -->|Sim| Cien["Use CIEN:<br>cien soldados, cien casas, cien mil"]
-    Exato -->|Não (101 a 199)| Ciento["Use CIENTO:<br>ciento dos, ciento catorce, ciento cincuenta"]
+    Exato -->|Sim| Cien["Use CIEN:<br>cien estudiantes, cien casas, cien mil"]
+    Exato -->|"Não (101 a 199)"| Ciento["Use CIENTO:<br>ciento dos, ciento catorce, ciento cincuenta"]
 ```
 
 | Valor Numérico | Grafia Extensa Correta | Regra Gramatical Subjacente |
@@ -204,7 +204,7 @@ flowchart TD
 | `21` carros | *veintiún carros* | Apócope de *veintiuno* com tilde anteposto a substantivo masculino |
 | `21` casas | *veintiuna casas* | Concordância regular no gênero feminino |
 | `48` | *cuarenta y ocho* | Separação por *y* entre dezena e unidade |
-| `100` soldados | *cien soldados* | Apócope da centena exata antes de substantivo |
+| `100` estudiantes | *cien estudiantes* | Apócope da centena exata antes de substantivo |
 | `100.000` | *cien mil* | Centena exata multiplicando milhar |
 | `114` | *ciento catorce* | Forma plena *ciento* seguida de unidade/dezena |
 | `126` | *ciento veintiséis* | *Ciento* seguido de número aglutinado com tilde |
@@ -214,12 +214,12 @@ flowchart TD
 A classe das centenas no idioma castelhano inicia-se na distinção fundamental entre a forma apocopada *cien* e a forma plena *ciento*. Enquanto *cien* expressa a centena redonda cem, os números de 101 a 199 utilizam obrigatoriamente a base *ciento*, unindo-se aos termos seguintes sem nenhuma conjunção (*ciento uno, ciento catorce, ciento veintidós, ciento cuarenta*).
 
 A partir de 200 até 900, as centenas assumem terminações plurais em *-cientos* ou formas históricas próprias. O aspecto morfossintático mais relevante para o estudante reside na **concordância obrigatória de gênero gramatical**:
-- Quando acompanham substantivos masculinos, as centenas terminam em ***-cientos*** (*doscientos libros, quinientos soldados*).
+- Quando acompanham substantivos masculinos, as centenas terminam em ***-cientos*** (*doscientos libros, quinientos estudiantes*).
 - Quando acompanham substantivos femininos, as centenas flexionam-se obrigatoriamente para ***-cientas*** (*doscientas páginas, quinientas mujeres*).
 
 ```mermaid Concordância mórfica de gênero nas centenas de 200 a 900
 flowchart LR
-    Cent["Centena (200 a 900)"] --> Masc["Substantivo Masculino:<br>doscientos bomberos<br>quinientos vehículos"]
+    Cent["Centena (200 a 900)"] --> Masc["Substantivo Masculino:<br>doscientos socorristas<br>quinientos vehículos"]
     Cent --> Fem["Substantivo Feminino:<br>doscientas ambulancias<br>quinientas patrullas"]
 ```
 
@@ -300,7 +300,7 @@ flowchart TD
 > Apócope antes de *mil*:
 > Quando o numeral *uno* ou termos compostos em *veintiuno, treinta y uno* antecedem o milhar, ocorre a **apócope obrigatória**:
 > - *veintiún mil personas* (e não "*veintiuno mil*").
-> - *treinta y un mil soldados*.
+> - *treinta y un mil estudiantes*.
 > - *cuarenta y un mil reales*.
 
 ## A Escala Longa Internacional: Millón, Millardo e Billón

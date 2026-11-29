@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>{{ v.subject_name }} · {{ v.label }} · {{ v.title }}</title>
+<title>{{ v.subject_name }}{% if w.au %} · {{ w.au }}{% endif %} · {{ v.title }}</title>
 <style>
 @font-face{font-family:"Barlow Condensed";font-weight:500;src:url("{{ fonts }}/BarlowCondensed-Medium.ttf")}
 @font-face{font-family:"Barlow Condensed";font-weight:600;src:url("{{ fonts }}/BarlowCondensed-SemiBold.ttf")}
@@ -41,11 +41,11 @@ window.__errors = []; window.__warns = [];
 <section class="cover" id="capa"><div class="cvA">
   {{ brand_dark }}
   <div class="k">{{ v.subject_name }}</div>
-  <div class="au">{{ v.label | upper }}</div>
+  {% if w.au %}<div class="au">{{ w.au | upper }}</div>{% endif %}
   <h1>{{ v.title }}</h1>
   {% if v.subtitle %}<p class="sub">{{ v.subtitle }}</p>{% endif %}
   <div class="tape">{{ tape_cover }}</div>
-  <div class="meta"><div><b>{{ v.chapters | length }}</b><span>capítulos de Teoria</span></div><div><b class="js-pages-total">000</b><span>páginas</span></div><div><b>{{ questions | length }}</b><span>questões comentadas</span></div></div>
+  <div class="meta"><div><b>{{ v.chapters | length }}</b><span>{{ w.cap if v.chapters | length == 1 else w.caps }} de Teoria</span></div><div><b class="js-pages-total">000</b><span>páginas</span></div><div><b>{{ questions | length }}</b><span>questões comentadas</span></div></div>
   <div class="cv-foot"><span class="seal">Material exclusivo MentorIA</span><span class="site">{{ site }}</span></div>
 </div></section>
 
@@ -53,7 +53,7 @@ window.__errors = []; window.__warns = [];
 <section class="front" data-runner="Sumário" id="sumario">
   <h2 class="pt">Sumário</h2>
   <div class="toc">
-    <a class="row extra" href="#apresentacao"><span></span><span class="t">Apresentação do volume</span><span class="pn" data-pref="apresentacao"></span></a>
+    <a class="row extra" href="#apresentacao"><span></span><span class="t">Apresentação {{ w.do_vol }}</span><span class="pn" data-pref="apresentacao"></span></a>
     {% for c in chapters %}
     <a class="row" href="#{{ c.anchor }}"><span class="n">{{ c.number }}</span><span class="t">{{ c.title }}<small>{% if c.support %}{{ c.support }} · {% endif %}<span class="chip teoria">Teoria</span></small></span><span class="pn" data-pref="{{ c.anchor }}"></span></a>
     {% endfor %}
@@ -71,18 +71,18 @@ window.__errors = []; window.__warns = [];
 
 <!-- APRESENTAÇÃO -->
 <section class="front" data-runner="Apresentação" id="apresentacao">
-  <h2 class="pt"><span class="n">00</span>Apresentação do volume</h2>
+  <h2 class="pt"><span class="n">00</span>Apresentação {{ w.do_vol }}</h2>
   {{ intro.apresentacao }}
   <div class="stats">
-    <div class="stat"><b>{{ v.chapters | length }}</b><span>capítulos de Teoria</span></div>
+    <div class="stat"><b>{{ v.chapters | length }}</b><span>{{ w.cap if v.chapters | length == 1 else w.caps }} de Teoria</span></div>
     <div class="stat"><b class="js-pages-theory">000</b><span>páginas de teoria</span></div>
     <div class="stat"><b>{{ questions | length }}</b><span>questões comentadas</span></div>
   </div>
-  <h3>Como estudar este volume</h3>
+  <h3>Como estudar {{ w.este_vol }}</h3>
   <div class="steps">
-    <div class="step"><span class="chip teoria">Teoria</span><span>Cada capítulo é uma atividade de Teoria do seu plano. Leia com o caderno aberto e escreva o seu resumo.</span></div>
-    <div class="step"><span class="chip revisao">Revisão</span><span>A cada até 4 capítulos, revise pelo mapa do capítulo, pelo mapa de revisão do volume e pelos seus resumos.</span></div>
-    <div class="step"><span class="chip fixacao">Fixação</span><span>Resolva as questões do fim do volume. O comentário de cada uma vem logo abaixo dela: leia todos, inclusive os dos acertos.</span></div>
+    <div class="step"><span class="chip teoria">Teoria</span><span>{{ w.cada_cap }} é uma atividade de Teoria do seu plano. Leia com o caderno aberto e escreva o seu resumo.</span></div>
+    <div class="step"><span class="chip revisao">Revisão</span><span>A cada até 4 {{ w.caps }}, revise pelo mapa {{ w.do_cap }}, pelo mapa de revisão {{ w.do_vol }} e pelos seus resumos.</span></div>
+    <div class="step"><span class="chip fixacao">Fixação</span><span>Resolva as questões do fim {{ w.do_vol }}. O comentário de cada uma vem logo abaixo dela: leia todos, inclusive os dos acertos.</span></div>
     <div class="step"><span class="chip questoes">Questões</span><span>Feche o ciclo com o caderno de questões no app.</span></div>
   </div>
   {% if intro.aprender %}<h3>O que você vai aprender</h3>{{ intro.aprender }}{% endif %}
@@ -95,26 +95,26 @@ window.__errors = []; window.__warns = [];
   <div class="op-band">
     <div class="op-txt">
       <div class="op-num">{{ "%02d" % c.number }}</div>
-      <div class="op-kick">Capítulo {{ c.number }}</div>
+      <div class="op-kick">{{ w.Cap }} {{ c.number }}</div>
       <h2 class="op-title">{{ c.title }}</h2>
       <div class="op-type">Atividade de Teoria</div>
     </div>
     <div class="op-side">
       <div class="masc">{{ c.m_missao }}</div>
-      <div class="sec-k">Missão do capítulo</div>
+      <div class="sec-k">Missão {{ w.do_cap }}</div>
       {% if c.cai %}<div class="seal-cai"><div class="masc">{{ c.m_cai }}</div><span>Cai muito<br>na prova</span></div>{% endif %}
     </div>
     <div class="op-tape">{{ tape_band }}</div>
   </div>
   <div class="op-rest">
     <div class="op-lead">{{ c.r.lead_html }}</div>
-    {% if c.r.objectives %}<div class="op-box co obj"><div class="co-k">Ao final do capítulo, você vai saber</div><ul>{% for o in c.r.objectives %}<li>{{ o }}</li>{% endfor %}</ul></div>{% endif %}
-    <div class="op-box"><h3>Neste capítulo</h3>
+    {% if c.r.objectives %}<div class="op-box co obj"><div class="co-k">{{ w.ao_cap }}, você vai saber</div><ul>{% for o in c.r.objectives %}<li>{{ o }}</li>{% endfor %}</ul></div>{% endif %}
+    <div class="op-box"><h3>{{ w.no_cap }}</h3>
       <div class="op-topics">{% for s in c.r.sections %}<a href="#{{ s[2] }}"><span>{{ s[0] }}</span><span>{{ s[1] }}</span><span data-pref="{{ s[2] }}"></span></a>{% endfor %}</div>
     </div>
   </div>
 </section>
-<section class="chapbody" id="{{ c.anchor }}-corpo" data-runner="Cap. {{ c.number }} · {{ c.title }}">
+<section class="chapbody" id="{{ c.anchor }}-corpo" data-runner="{{ w.cap_abbr }} {{ c.number }} · {{ c.title }}">
   {{ c.r.body_html }}
 </section>
 {% endfor %}
@@ -124,7 +124,7 @@ window.__errors = []; window.__warns = [];
 <section class="part" id="questoes" data-runner="Fixação · Questões comentadas">
   <div class="part-h"><div class="masc">{{ m_praticar }}</div><div><div class="sec-k k-fix">Hora de praticar!</div><h2 class="pt"><span class="n">Q</span>Questões comentadas</h2><p>Resolva cada questão antes de ler o comentário, que vem logo abaixo dela.</p></div></div>
   {% for grp in qgroups %}
-  <div class="qgrp" id="qgrp-{{ grp.anchor }}">Capítulo {{ grp.number }} · {{ grp.title }}</div>
+  <div class="qgrp" id="qgrp-{{ grp.anchor }}">{{ w.Cap }} {{ grp.number }} · {{ grp.title }}</div>
   {% for q in grp.qs %}
   <div class="q" id="q{{ q.number }}">
     <div class="q-h">Questão {{ q.number }} · {{ q.origin }} · {{ "Certo ou errado" if q.kind == "CERTO_ERRADO" else "Múltipla escolha" }}</div>
@@ -148,8 +148,8 @@ window.__errors = []; window.__warns = [];
 {% endif %}
 
 <!-- MAPA DE REVISÃO -->
-<section class="part" id="mapa" data-runner="Revisão · Mapa de revisão do volume">
-  <div class="part-h"><div class="masc">{{ m_revisao }}</div><div><div class="sec-k">Hora da revisão</div><h2 class="pt pt-rev"><span class="n">R</span>Mapa de revisão do volume</h2><p>O "Para fixar" de cada capítulo, reunido para a sua Revisão.</p></div></div>
+<section class="part" id="mapa" data-runner="Revisão · Mapa de revisão {{ w.do_vol }}">
+  <div class="part-h"><div class="masc">{{ m_revisao }}</div><div><div class="sec-k">Hora da revisão</div><h2 class="pt pt-rev"><span class="n">R</span>Mapa de revisão {{ w.do_vol }}</h2><p>O "Para fixar" de cada {{ w.cap }}, reunido para a sua Revisão.</p></div></div>
   {% for c in chapters %}
   <div class="rev-chap" id="rev-{{ c.anchor }}"><h3><span class="n">{{ c.number }}</span>{{ c.title }}</h3>{% if c.r.fixar %}<ul class="fix">{% for it in c.r.fixar %}<li>{{ it }}</li>{% endfor %}</ul>{% endif %}</div>
   {% endfor %}
@@ -159,10 +159,10 @@ window.__errors = []; window.__warns = [];
 <section class="end" id="fim" data-runner="Missão cumprida">
   <div class="masc">{{ m_fim }}</div>
   <h2 class="pt">Missão cumprida!</h2>
-  <p>Você concluiu o {{ v.label }} de {{ v.subject_name }}: <b>{{ v.title }}</b>.</p>
+  <p>Você concluiu {{ w.concluiu }}: <b>{{ v.title }}</b>.</p>
   <h3>Próximo passo no seu plano</h3>
   <div class="steps">
-    <div class="step"><span class="chip revisao">Revisão</span><span>Revise os capítulos com o mapa de revisão e os seus resumos.</span></div>
+    <div class="step"><span class="chip revisao">Revisão</span><span>Revise {{ "as" if w.cap == "seção" else "os" }} {{ w.caps }} com o mapa de revisão e os seus resumos.</span></div>
     <div class="step"><span class="chip fixacao">Fixação</span><span>Refaça as questões comentadas que você errou.</span></div>
     <div class="step"><span class="chip questoes">Questões</span><span>Feche o ciclo com o caderno de questões no app.</span></div>
   </div>

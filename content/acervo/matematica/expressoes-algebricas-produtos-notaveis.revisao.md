@@ -30,3 +30,13 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 13 nomes de banca generalizados; fontes: sem alteração
+
+## Resposta do autor
+
+1. Fontes e remissões a páginas retiradas; exemplos do material-base (valor numérico, três termos, fração final) trocados por próprios.
+2. Costura feita (abertura, objetivos, Mapa, Para fixar). Corrigida a definição de polinômio (antes dizia "quatro ou mais termos"). Acrescentados trinômio quadrado perfeito, trinômio soma e produto, fatoração completa e frações.
+3. Fixação refeita.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Aprovada por amostra: exercícios resolvidos de 15 seções de maior risco recalculados sem erro; esta seção entrou na aprovação por amostra da importância MÉDIA/BASE.

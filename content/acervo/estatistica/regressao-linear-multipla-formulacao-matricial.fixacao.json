@@ -1,0 +1,41 @@
+{
+  "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+  "status": "APROVADO",
+  "autor": "",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m12/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_321_f5786a",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Considere o modelo de regressão múltipla Y = β0 + β1·X1 + β2·X2 + erro. Assinale a opção que interpreta corretamente o coeficiente β1.",
+      "alternativas": {
+        "A": "Incorreta. A variância do erro populacional é denotada por sigma² e não pelo coeficiente de regressão parcial.",
+        "B": "Incorreta. O valor esperado da resposta com todos os regressores iguais a zero define o intercepto linear global beta0.",
+        "C": "Incorreta. O coeficiente mede a taxa marginal de variação em unidades de escala e não a correlação pura padronizada.",
+        "D": "Incorreta. O efeito isolado de X1 exige compulsoriamente a manutenção de X2 constante, sob a condição ceteris paribus.",
+        "E": "Correta. O coeficiente parcial beta1 expressa a variação média esperada em Y para cada unidade adicional de X1, fixando X2."
+      },
+      "gabarito": "E",
+      "comentario": "Na regressão linear múltipla, cada coeficiente angular beta_j representa uma inclinação parcial. Ele expressa a alteração média esperada na variável dependente Y decorrente do incremento de uma unidade no regressor X_j, mantendo-se rigorosamente constantes todas as demais variáveis explanatórias incluídas na equação (condição metodológica do ceteris paribus). Portanto, a assertiva correta é a letra E.",
+      "trecho": "estatistica/a13/s01"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_349_1ae898",
+      "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
+      "enunciado": "Em um modelo de regressão linear múltipla com variáveis explicativas X1, X2 e X3, assinale a opção que apresenta uma situação de multicolinearidade perfeita.",
+      "alternativas": {
+        "A": "Correta. A existência de uma relação linear exata entre variáveis explicativas (X3 = 2*X1 + X2) configura multicolinearidade perfeita.",
+        "B": "Incorreta. A relação envolve a variável dependente Y e regressores, caracterizando a própria equação do modelo e não multicolinearidade.",
+        "C": "Incorreta. A correlação nula entre variáveis preditoras indica ortogonalidade perfeita, que é o cenário oposto da multicolinearidade.",
+        "D": "Incorreta. Correlação alta entre regressor e resposta Y é desejável e constitui a meta central de um bom modelo explicativo.",
+        "E": "Incorreta. A independência linear de X3 em relação às demais explicativas afasta qualquer hipótese de dependência colinear."
+      },
+      "gabarito": "A",
+      "comentario": "A multicolinearidade perfeita ocorre quando uma das variáveis explicativas do modelo é uma combinação linear exata de outras variáveis explicativas. No caso da relação X3 = 2*X1 + X2, uma coluna da matriz de dados X torna-se dependente linear das demais, anulando o determinante det(X'X) = 0. Isso impossibilita a inversão matricial pelo método dos mínimos quadrados. A resposta correta é a letra A.",
+      "trecho": "estatistica/a13/s01"
+    }
+  ]
+}

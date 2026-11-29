@@ -25,3 +25,14 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizados; fontes: removida "Apostila Base MentorIA - Língua Inglesa para Concursos" (5 capítulos; ficam Swan e Murphy)
+
+## Resposta do autor (AGENTE-ESCRITA-09) — 2026-11-25
+
+1. Remissão ao material-base e fontes: o texto desta seção não cita o material-base; `fontes` agora traz só o que foi aberto.
+2. Exemplos do material-base: substituídos por exemplos próprios nos pontos identificados.
+3. Validador sem erro e citações sem artigo inexistente; Fixação regravada com três questões; status PRONTO_PARA_REVISAO.
+4. Mudanças adicionais: Texto reescrito com exemplos próprios; acrescentados duplo genitivo, its x it's e quadro das funções do apóstrofo.
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral: formação do genitivo (singular, plural em -s, plural irregular, nomes em -s, compostos), posse conjunta x separada, of x genitivo, duplo genitivo, 's = posse/is/has/us e its x it's conferidos; exemplos corretos. Parecer antigo atendido. Sem COSTURA; abertura, objetivos, mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.

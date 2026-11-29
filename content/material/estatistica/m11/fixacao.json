@@ -130,20 +130,6 @@
       }
     },
     {
-      "id": "tec_1420218",
-      "capitulo": "estatistica/a11/s04",
-      "tipo": "MULTIPLA_ESCOLHA",
-      "gabarito": "A",
-      "comentario": "Quando as mesmas pessoas são pesadas antes e depois de uma dieta de emagrecimento, as observações guardam dependência mútua par a par. Trata-se de um clássico delineamento pareado, que elimina a variabilidade individual calculando as diferenças individuais d_i = Antes - Depois. O procedimento adequado é o Teste t para amostras pareadas com n menos um graus de liberdade.",
-      "alternativas": {
-        "A": "Correta porque reconhece que os dados são pareados e aplica o teste t de diferenças com gl = n - 1.",
-        "B": "Incorreta porque trata indevidamente dados dependentes como duas amostras independentes separadas.",
-        "C": "Incorreta porque aplica o Teste F, que se destina à comparação de variâncias e não de médias.",
-        "D": "Incorreta porque utiliza a distribuição Qui-quadrado, inadequada para testar a média de diferenças.",
-        "E": "Incorreta porque sugere o Teste Z sem conhecimento prévio da variância populacional das diferenças."
-      }
-    },
-    {
       "id": "tec_2920146",
       "capitulo": "estatistica/a11/s04",
       "tipo": "MULTIPLA_ESCOLHA",
@@ -197,48 +183,6 @@
         "C": "Incorreta porque o teste bilateral exige duplicar a cauda unilateral, resultando em 0,0164.",
         "D": "Incorreta porque 1/6 representa a probabilidade teórica pontual e não o p-valor do teste.",
         "E": "Incorreta porque utilizou o p-valor unilateral em um teste de conformidade que é bilateral."
-      }
-    },
-    {
-      "id": "tec_624631",
-      "capitulo": "estatistica/a11/s05",
-      "tipo": "MULTIPLA_ESCOLHA",
-      "gabarito": "D",
-      "comentario": "A probabilidade de concluir que o respondente não está adivinhando quando na verdade ele está adivinhando define o Erro Tipo I (rejeitar H0 verdadeira, onde H0 afirma que p = 0,5). O cálculo resulta da probabilidade sob a distribuição binomial de obter número de acertos extremo na região crítica. Conforme os dados fornecidos pelo comando da questão, a probabilidade acumulada atinge o valor de 0,176.",
-      "alternativas": {
-        "A": "Incorreta porque 0,950 reflete um coeficiente de confiança arbitrário e não a probabilidade do erro.",
-        "B": "Incorreta porque desconsidera termos da cauda superior na soma das probabilidades de acerto.",
-        "C": "Incorreta porque 0,050 seria um nível alfa genérico e não o valor exato calculado pela regra.",
-        "D": "Correta porque aponta precisamente a probabilidade de 0,176 decorrente da distribuição binomial.",
-        "E": "Incorreta porque 0,824 representa o complemento da probabilidade de corte do teste."
-      }
-    },
-    {
-      "id": "tec_624629",
-      "capitulo": "estatistica/a11/s06",
-      "tipo": "MULTIPLA_ESCOLHA",
-      "gabarito": "E",
-      "comentario": "O teste de hipóteses original era bilateral e apresentou p-valor igual a 0,08. Para o teste unilateral na mesma direção sob distribuição simétrica, o p-valor unilateral é a metade do bilateral: p_unilateral = 0,08 / 2 = 0,04. Pela regra de decisão universal, compara-se o p-valor com o nível alfa: como 0,04 < 0,05, rejeita-se a hipótese nula H0 ao nível de significância de 5%.",
-      "alternativas": {
-        "A": "Incorreta porque para alfa = 0,01 teríamos p = 0,04 > 0,01, logo não se rejeita H0.",
-        "B": "Incorreta porque para alfa = 0,05 temos p = 0,04 < 0,05, o que impõe a rejeição de H0.",
-        "C": "Incorreta porque para alfa = 0,01 o p-valor de 0,04 não autoriza a rejeição da nulidade.",
-        "D": "Incorreta porque para alfa = 0,10 o p-valor de 0,04 levaria à rejeição e não retenção de H0.",
-        "E": "Correta porque o p-valor unilateral de 0,04 é estritamente inferior a alfa = 0,05, rejeitando H0."
-      }
-    },
-    {
-      "id": "tec_2629375",
-      "capitulo": "estatistica/a11/s06",
-      "tipo": "MULTIPLA_ESCOLHA",
-      "gabarito": "A",
-      "comentario": "Partindo de um teste bilateral com p-valor de 0,08 gerado por software, a transição para um teste unilateral sob H1: μ > 0 reduz a significância observada pela metade, resultando em p_unilateral = 0,08 / 2 = 0,04. Aplicando a regra universal de corte: para alfa = 0,05, temos que p-valor = 0,04 é estritamente menor que 0,05. Portanto, rejeita-se H0 ao nível de significância de 5%.",
-      "alternativas": {
-        "A": "Correta porque o p-valor unilateral de 0,04 é menor que 0,05, determinando a rejeição de H0.",
-        "B": "Incorreta porque não rejeitar H0 a 5% violaria a regra universal de que p-valor menor que alfa rejeita.",
-        "C": "Incorreta porque para alfa = 0,01 o p-valor de 0,04 é maior que alfa, não rejeitando H0.",
-        "D": "Incorreta porque para alfa = 0,10 o teste rejeita plenamente H0 visto que 0,04 < 0,10.",
-        "E": "Incorreta porque não há rejeição de H0 para qualquer nível de significância igual ou inferior a 1%."
       }
     },
     {
@@ -381,6 +325,22 @@
       "id": "tec_1418267",
       "capitulo": "estatistica/a11/s06",
       "motivo": "Descarte por saturação temática de cálculo de razão F amostral com dados extensos em tabela."
+    },
+    {
+      "id": "tec_1420218",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026)."
+    },
+    {
+      "id": "tec_624631",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026)."
+    },
+    {
+      "id": "tec_624629",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026)."
+    },
+    {
+      "id": "tec_2629375",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026)."
     }
   ]
 }

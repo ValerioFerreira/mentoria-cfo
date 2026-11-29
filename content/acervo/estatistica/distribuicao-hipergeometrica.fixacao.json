@@ -1,0 +1,79 @@
+{
+  "secao": "estatistica/distribuicao-hipergeometrica",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-49",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m08/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "tec_2097619",
+      "banca": "AOCP",
+      "ano": 2022,
+      "cargo": "PEBTT (IF RO)",
+      "enunciado": "**Uma universidade prepara questões para o vestibular e as armazena em um Banco de Questões. Suponhamos que, nesse banco de questões,** **haja 50 questões, sendo 5 consideradas difíceis. Ao pegar, ao acaso, 3 questões desse banco de questões, a probabilidade P de que pelo menos 2** **sejam difíceis é tal que**",
+      "alternativas": {
+        "A": "Incorreta. 1,0% de 19.600 seriam só 196 casos favoráveis; são 460, cerca de 2,35%.",
+        "B": "Incorreta. 1,5% de 19.600 seriam 294 casos favoráveis; são 460, cerca de 2,35%.",
+        "C": "Incorreta. para ficar abaixo de 2,0% seriam necessários menos de 392 casos favoráveis em 19.600; são 460.",
+        "D": "Correta. [C(5, 2) · 45 + C(5, 3)]/C(50, 3) = 460/19.600 ≈ 2,35%, entre 2,0% e 2,5%.",
+        "E": "Incorreta. 2,5% de 19.600 seriam 490 casos; os favoráveis são 460, abaixo disso."
+      },
+      "gabarito": "D",
+      "comentario": "Pegar 3 questões ao acaso é escolher 3 entre 50 sem importar a ordem: C(50, 3) = 50 · 49 · 48/6 = 19.600 escolhas igualmente prováveis. Das 50 questões, 5 são difíceis e 45 não. Pelo menos 2 difíceis significa exatamente 2 ou exatamente 3. Exatamente 2 difíceis e 1 não difícil: C(5, 2) · C(45, 1) = 10 · 45 = 450 escolhas. Exatamente 3 difíceis: C(5, 3) = 10 escolhas. Casos favoráveis: 450 + 10 = 460. Logo, P = 460/19.600 ≈ 0,0235, ou cerca de 2,35%, valor entre 2,0% e 2,5%.",
+      "trecho": "estatistica/a08/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_239_390869",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Uma urna contém 10 bolas, das quais 4 são vermelhas. Retiram-se 2 bolas, sem reposição. Assinale a opção que indica a probabilidade de ambas serem vermelhas.",
+      "alternativas": {
+        "A": "Incorreta. 1/3 = 5/15, valor superestimado para a ocorrência simultânea.",
+        "B": "Incorreta. 8/15 corresponderia à probabilidade de retirar ao menos uma bola vermelha.",
+        "C": "Incorreta. 4/25 = (4/10)² seria o cálculo com reposição (modelo binomial independente).",
+        "D": "Correta. Sem reposição: (4/10) · (3/9) = 12/90 = 2/15.",
+        "E": "Incorreta. 1/45 representa C(4, 2) / C(10, 2) sem considerar as combinações de escolha."
+      },
+      "gabarito": "D",
+      "comentario": "Em uma urna com N = 10 bolas, das quais S = 4 são vermelhas e 6 são pretas, retiram-se n = 2 bolas sem reposição. A probabilidade de ambas serem vermelhas (k = 2) pode ser calculada pelo produto de probabilidades condicionais: P(V1 e V2) = (4/10) · (3/9) = 12 / 90 = 2 / 15. Pela fórmula da Hipergeométrica, temos [C(4, 2) · C(6, 0)] / C(10, 2) = (6 · 1) / 45 = 6 / 45 = 2 / 15.",
+      "trecho": "estatistica/a08/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_240_ff17be",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Em um lote de 20 equipamentos, 5 estão com defeito. Selecionam-se 8 equipamentos ao acaso, sem reposição. Assinale a opção que indica o número esperado de equipamentos defeituosos na seleção.",
+      "alternativas": {
+        "A": "Correta. E(X) = n · (S / N) = 8 · (5 / 20) = 8 · 0,25 = 2,0 equipamentos.",
+        "B": "Incorreta. 2,5 corresponderia a uma fração amostral incorreta.",
+        "C": "Incorreta. 4,0 superestima a média, correspondendo a 50% da amostra.",
+        "D": "Incorreta. 1,6 decorreria de uma proporção populacional incorreta de 0,20.",
+        "E": "Incorreta. 5,0 é o total de defeituosos na população inteira, não a média na amostra de 8."
+      },
+      "gabarito": "A",
+      "comentario": "Em uma população de N = 20 equipamentos, existem S = 5 defeituosos (proporção populacional p = 5/20 = 0,25). Selecionam-se n = 8 equipamentos sem reposição. A variável X representa o número de defeituosos na amostra: X ~ Hgeo(N=20, S=5, n=8). A esperança matemática da distribuição Hipergeométrica é formalmente idêntica à da Binomial: E(X) = n · p = 8 · 0,25 = 2,0 equipamentos.",
+      "trecho": "estatistica/a08/s04"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_241_79eacd",
+      "banca": "Inédita MentorIA",
+      "ano": null,
+      "cargo": null,
+      "enunciado": "Acerca da diferença entre as distribuições hipergeométrica e binomial, assinale a opção correta.",
+      "alternativas": {
+        "A": "Incorreta. Na hipergeométrica as retiradas são dependentes e a probabilidade varia a cada extração.",
+        "B": "Incorreta. Na binomial a probabilidade é constante e os ensaios são independentes.",
+        "C": "Incorreta. Para o mesmo n e p, a hipergeométrica tem menor variância devido ao fator de correção finita.",
+        "D": "Incorreta. Contar ensaios até o primeiro sucesso é a definição da distribuição Geométrica.",
+        "E": "Correta. Na hipergeométrica a amostragem é sem reposição, alterando as probabilidades e gerando dependência."
+      },
+      "gabarito": "E",
+      "comentario": "A diferença conceitual basilar entre a distribuição Binomial e a Hipergeométrica reside na modalidade de amostragem. A Binomial pressupõe população infinita ou amostragem com reposição, preservando a independência e a probabilidade constante p em cada ensaio. A Hipergeométrica opera com amostragem sem reposição em população finita, gerando dependência entre os sorteios e alterando a probabilidade a cada extração.",
+      "trecho": "estatistica/a08/s04"
+    }
+  ]
+}

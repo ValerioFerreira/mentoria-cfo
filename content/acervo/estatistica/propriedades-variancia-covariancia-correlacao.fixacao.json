@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/propriedades-variancia-covariancia-correlacao",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-45",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m07/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_211_b116a2",
+      "gabarito": "A",
+      "comentario": "A covariância entre duas variáveis aleatórias X e Y é obtida diretamente pela fórmula abreviada consagrada na teoria estatística: Cov(X, Y) = E(X · Y) - E(X) · E(Y). Substituindo os valores numéricos informados expressamente no enunciado da questão, temos o cálculo direto: Cov(X, Y) = 14 - (3 · 4) = 14 - 12 = 2.",
+      "alternativas": {
+        "A": "Correta. Aplicando a fórmula do atalho, temos Cov(X, Y) = 14 - 12 = 2.",
+        "B": "Incorreta. O valor 12 corresponde unicamente ao produto das médias E(X) · E(Y).",
+        "C": "Incorreta. O valor -2 inverte indevidamente a ordem da subtração na fórmula da covariância.",
+        "D": "Incorreta. O valor 26 soma os termos em vez de subtrair o produto das esperanças.",
+        "E": "Incorreta. O valor 14 representa isoladamente a esperança do produto E(XY)."
+      },
+      "trecho": "estatistica/a07/s05"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_212_92291a",
+      "gabarito": "B",
+      "comentario": "Se duas variáveis aleatórias X e Y são independentes, a esperança do produto fatora como E(XY) = E(X)·E(Y), o que anula a covariância: Cov(X, Y) = 0. Todavia, a recíproca não é verdadeira: covariância nula assegura apenas ausência de associação linear, podendo existir relações determinísticas não lineares (como relações quadráticas) com covariância igual a zero.",
+      "alternativas": {
+        "A": "Incorreta. Covariância nula não garante independência estatística, pois relações não lineares podem gerar covariância zero.",
+        "B": "Correta. Independência acarreta covariância nula, mas a recíproca em geral não se sustenta.",
+        "C": "Incorreta. Variáveis independentes possuem covariância estritamente nula e nunca positiva.",
+        "D": "Incorreta. A covariância pode perfeitamente assumir valores negativos quando as variáveis oscilam em sentidos contrários.",
+        "E": "Incorreta. Covariância nula implica que a variância da soma é igual à soma das variâncias, e não zero."
+      },
+      "trecho": "estatistica/a07/s05"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "secao": "estatistica/desvios-relacao-media-mediana",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATB-37",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m04/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_061_982d65",
+      "gabarito": "A",
+      "comentario": "A soma algébrica dos desvios em relação à média aritmética é sempre zero, para qualquer conjunto de dados. Isso ocorre porque a média é o ponto de equilíbrio: os desvios positivos compensam exatamente os negativos. A propriedade independe do formato da distribuição, do sinal dos valores e do tamanho da amostra. Por isso a soma dos desvios, sozinha, não serve para medir a dispersão, e as medidas usam o módulo ou o quadrado.",
+      "alternativas": {
+        "A": "Correta: Σ (x_i − x̄) = 0 para qualquer conjunto, porque os desvios positivos e negativos se compensam.",
+        "B": "Errada: a soma dos desvios é zero, mesmo em distribuições assimétricas à direita. O que muda é a posição da média, e não a soma.",
+        "C": "Errada: a variância é a soma dos quadrados dos desvios dividida por n ou n − 1, e não a soma dos desvios.",
+        "D": "Errada: a soma é nula quaisquer que sejam os sinais dos valores. Não se exige que todos sejam positivos.",
+        "E": "Errada: o produto da média pelo número de observações é a soma dos valores, e não a soma dos desvios."
+      },
+      "trecho": "estatistica/a04/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_062_216a2b",
+      "gabarito": "E",
+      "comentario": "A função S(c), soma dos quadrados dos desvios em relação a uma constante c, é minimizada quando c é a média aritmética. É essa propriedade que justifica a variância ser calculada em torno da média. A mediana, por outro lado, minimiza a soma dos módulos dos desvios. A moda, o primeiro quartil e o ponto médio da amplitude não têm propriedade de mínimo para a soma dos quadrados.",
+      "alternativas": {
+        "A": "Errada: a mediana minimiza a soma dos módulos dos desvios, e não a soma dos quadrados.",
+        "B": "Errada: o ponto médio da amplitude total não tem propriedade de mínimo para essa soma.",
+        "C": "Errada: a moda é o valor mais frequente e não minimiza a soma dos quadrados dos desvios.",
+        "D": "Errada: o primeiro quartil separa os 25% menores e não minimiza a soma dos quadrados.",
+        "E": "Correta: a soma dos quadrados dos desvios é mínima quando c é a média aritmética."
+      },
+      "trecho": "estatistica/a04/s02"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_064_924a90",
+      "gabarito": "B",
+      "comentario": "Para um número par de valores, a soma dos desvios absolutos é mínima não em um único ponto, mas em todo o intervalo entre os dois valores centrais. No conjunto {2, 6, 10, 14}, os valores centrais são 6 e 10. Para qualquer c entre 6 e 10, a soma dos módulos vale 16, o mínimo. Por exemplo, com c = 8 (que é a média), a soma é 6 + 2 + 2 + 6 = 16, e com c = 6 é 4 + 0 + 4 + 8 = 16, também. Fora do intervalo, como em c = 4, a soma sobe para 2 + 2 + 6 + 10 = 20. A resposta é, portanto, o intervalo [6, 10].",
+      "alternativas": {
+        "A": "Errada: o mínimo não ocorre exclusivamente em c = 8. Ele ocorre em todo o intervalo entre os dois valores centrais.",
+        "B": "Correta: o mínimo da soma dos módulos é atingido para qualquer c em [6, 10], entre os dois valores centrais.",
+        "C": "Errada: c = 10 é um dos pontos do mínimo, mas não o único.",
+        "D": "Errada: c = 6 é um dos pontos do mínimo, mas não o único.",
+        "E": "Errada: a soma dos módulos sempre tem mínimo, mesmo em conjuntos com número par de valores."
+      },
+      "trecho": "estatistica/a04/s02"
+    }
+  ]
+}

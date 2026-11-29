@@ -66,7 +66,7 @@ As palavras agudas recebem tilde exclusivamente quando terminam em:
 
 Quando a palavra aguda termina em qualquer outra consoante que não seja N ou S, ela **não recebe tilde**:
 
-- *cuartel*, *oficial*, *pared*, *reloj*, *militar*, *convoy*.
+- *hotel*, *oficial*, *pared*, *reloj*, *actriz*, *convoy*.
 
 Exceção das agudas terminadas em S precedido de outra consoante:
 
@@ -84,7 +84,7 @@ A regra das llanas é o inverso da regra das agudas. As palavras llanas recebem 
 
 Portanto, palavras llanas terminadas em vogal, em N ou em S **não recebem tilde**:
 
-- *mesa*, *policia*, *volumen*, *joven*, *crisis*, *tropa*.
+- *mesa*, *policia*, *volumen*, *joven*, *crisis*, *tarea*.
 
 Exceção crucial das llanas (ponto de atenção da fonte):
 
@@ -118,10 +118,11 @@ Regra de acentuação gráfica:
 
 | Classe Acentual | Sílaba Tônica | Quando Recebe Tilde | Exemplos Típicos em Concursos |
 |---|---|---|---|
-| **Aguda** | Última sílaba | Terminadas em Vogal, N ou S | *sofá, capitán, compás* (sem tilde: *cuartel*) |
+| **Aguda** | Última sílaba | Terminadas em Vogal, N ou S | *sofá, capitán, compás* (sem tilde: *hotel*) |
 | **Llana / Grave** | Penúltima sílaba | Terminadas em Consoante (exceto N/S) ou Consoante + S | *árbol, lápiz, líder, bíceps* (sem tilde: *joven*) |
 | **Esdrújula** | Antepenúltima sílaba | **Todas** são acentuadas | *helicóptero, víctima, ejército, rápido* |
 | **Sobresdrújula** | Anterior à antepenúltima | **Todas** são acentuadas | *cómpratelo, explícaselo, tráigamelo* |
+
 *Tabela 1: Síntese definitiva das regras gerais de acentuação da RAE.*
 
 > [!bizu]
@@ -136,11 +137,11 @@ A **tilde diacrítica** é a única exceção formal a essa regra. Ela é empreg
 Examinemos os oito pares clássicos de monossílabos com tilde diacrítica:
 
 1. **Tú / Tu**:
-   - *Tú* (com tilde): Pronome pessoal reto de segunda pessoa (*Tú eres el comandante*).
+   - *Tú* (com tilde): Pronome pessoal reto de segunda pessoa (*Tú eres el director*).
    - *Tu* (sem tilde): Adjetivo possessivo átono (*Tu patrulla llegó temprano*).
 2. **Él / El**:
    - *Él* (com tilde): Pronome pessoal masculino de terceira pessoa (*Él asumió el mando*).
-   - *El* (sem tilde): Artigo definido masculino singular (*El cuartel fue evacuado*).
+   - *El* (sem tilde): Artigo definido masculino singular (*El hospital fue evacuado*).
 3. **Mí / Mi**:
    - *Mí* (com tilde): Pronome pessoal oblíquo tônico com preposição (*La orden fue entregada a mí*).
    - *Mi* (sem tilde): Adjetivo possessivo átono (*Mi deber es servir*) ou nota musical.
@@ -202,6 +203,7 @@ flowchart TD
 | **dé** | Verbo dar (*Dé apoyo*) | **de** | Preposição (*De guardia*) |
 | **sé** | Verbo saber/ser (*Yo sé*) | **se** | Pronome reflexivo (*Se calló*) |
 | **más** | Quantidade (*Más agua*) | **mas** | Adversativa (*Quiso, mas no pudo*) |
+
 *Tabela 2: Quadro comparativo de tilde diacrítica em monossílabos.*
 
 ### Tilde Diacrítica em Interrogativos e Exclamativos
@@ -209,7 +211,7 @@ flowchart TD
 Os pronomes e advérbios interrogativos e exclamativos recebem tilde diacrítica obrigatória. Essa regra vale tanto para perguntas diretas quanto para indiretas.
 
 - *¿Qué sucedió?* / *No sé qué sucedió.* (Interrogativa indireta com tilde).
-- *¿Quién comanda la tropa?* / *Preguntó quién comandaba la tropa.*
+- *¿Quién dirige la brigada?* / *Preguntó quién dirigía la brigada.*
 - *¿Cuál es el plan?* / *Ignoraba cuál era el plan.*
 - *¿Cómo llegaron tan rápido?* / *Explicó cómo apagaron el fuego.*
 - *¿Cuándo partirán los socorristas?* / *Averiguan cuándo partirán.*
@@ -221,7 +223,7 @@ Quando esses mesmos vocábulos atuam como meros pronomes relativos, conjunções
 - *El informe **que** leí era claro.* (Relativo sem tilde).
 - *El oficial **quien** dio la orden fue condecorado.* (Relativo sem tilde).
 - *Llegaron **cuando** el fuego ya estaba controlado.* (Temporal sem tilde).
-- *El cuartel **donde** prestamos servicio es seguro.* (Locativo sem tilde).
+- *El hospital **donde** prestamos servicio es seguro.* (Locativo sem tilde).
 
 > [!pegadinha]
 > A RAE estabeleceu na reforma de 2010 que a palavra **solo** (seja como adjetivo "solitário", seja como advérbio "somente") e os demonstrativos **este, ese, aquel** (e seus femininos e plurais) **não devem levar tilde**, mesmo em casos de ambiguidade potencial. A imposição de tilde em *sólo* ou *éste* é considerada grafia desatualizada em certames modernos.

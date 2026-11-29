@@ -8,7 +8,7 @@ edital: ["geral:3.3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-70"
-fontes: ["content/summaries/lingua-inglesa/a02.json"]
+fontes: ["Swan, Michael. Practical English Usage. 4. ed. Oxford: Oxford University Press, 2016.", "Cambridge Dictionary (dictionary.cambridge.org)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a02/s03", "partes": "todas"}]

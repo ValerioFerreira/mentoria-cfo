@@ -1,146 +1,153 @@
 ---
 id: "lingua-inglesa/imperativo-subjuntivo"
 titulo: "Imperativo e subjuntivo"
-objetivo: "Compreender o emprego do modo subjuntivo formal com verbos de exigência e recomendação."
+objetivo: "Formar e interpretar o imperativo e o subjuntivo em ordens, conselhos, recomendações e situações irreais."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a05", "paginas": "37-43"}]
 edital: []
 prerequisitos: []
-status: "DEVOLVIDO"
-autor: "AGENTE-MATC-73"
-fontes: ["Apostila teórica Aula 05 — MentorIA — consultado em 2026-11-01"]
-notas: ""
+status: "APROVADO"
+autor: "AGENTE-ESCRITA-10"
+fontes: ["Khan Academy, Conditional and subjunctive verb moods — https://www.khanacademy.org/ela/7th-and-8th-grade-grammar/x9e6f4267f632f2c6:verbs-7/x9e6f4267f632f2c6:mood-and-modals-7/a/conditional-and-subjunctive-verb-moods-grammar-7-8 — consultado em 2026-11-25"]
+notas: "Texto reescrito, pouco acima da faixa (1171 palavras) por trazer o quadro de funções do imperativo e as fórmulas do subjuntivo. O imperativo não foi conferido em página específica (a consultada retornou erro); subjuntivo conferido só em trecho de busca da Khan Academy."
 costura: "nenhuma"
 origem: [{"trecho": "lingua-inglesa/a05/s04", "partes": "todas"}]
 blocos: [{"titulo": "O Modo Imperativo Afirmativo: Formação e Usos Semânticos", "trecho": "lingua-inglesa/a05/s04"}, {"titulo": "O Imperativo Negativo com Don't", "trecho": "lingua-inglesa/a05/s04"}, {"titulo": "O Modo Subjuntivo Formal (Subjunctive Mood)", "trecho": "lingua-inglesa/a05/s04"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-inglesa/a05/s04"}]
 ---
-O **modo imperativo** (*imperative mood*) e as estruturas do **subjuntivo** (*subjunctive*) desempenham papel central na comunicação operacional, em manuais de segurança e em ordens diretas de serviço. Enquanto o imperativo expressa ordens, pedidos, advertências e conselhos, o subjuntivo veicula exigências formais, recomendações institucionais e condições hipotéticas.
-
-Nesta seção, estudaremos a formação do imperativo afirmativo e negativo, o uso do imperativo enfático com *do*, as fórmulas de cortesia com *please*, e as estruturas subjuntivas de recomendação formal em língua inglesa.
+O **imperativo** dá ordens, instruções, conselhos, convites e avisos. Aparece em placas, manuais, receitas e campanhas. O **subjuntivo** inglês é mais raro e formal: marca exigência, recomendação, desejo ou situação irreal. Nas provas, importa reconhecer a função do imperativo num texto e lembrar que, no subjuntivo, o verbo não recebe *-s* na terceira pessoa.
 
 > [!objetivos]
-> - Construir orações no imperativo afirmativo utilizando o verbo diretamente em sua forma base.
-> - Formular comandos e advertências no imperativo negativo empregando o operador *don't*.
-> - Reconhecer o uso do imperativo enfático com o auxiliar *do* para convites e insistências cordiais.
-> - Compreender o emprego do modo subjuntivo formal com verbos de exigência e recomendação.
+> - Formar o imperativo afirmativo, negativo, enfático e com *let's*.
+> - Identificar a intenção de uma frase imperativa pelo contexto.
+> - Usar o subjuntivo depois de verbos e adjetivos de exigência e recomendação.
+> - Reconhecer o *were* irreal e as expressões fixas do subjuntivo.
 
 ## O Modo Imperativo Afirmativo: Formação e Usos Semânticos
 
-O imperativo caracteriza-se pela ausência de sujeito gramatical explícito. A oração inicia-se diretamente com o verbo em sua **forma base** (o infinitivo sem a partícula *to*). O interlocutor (*you*, singular ou plural) é o sujeito elíptico da comunicação:
+O imperativo usa a **forma base** do verbo, sem *to* e, em geral, **sem sujeito**. O sujeito está subentendido (*you*, você ou vocês).
 
-1. **Ordens e comandos diretos (*commands*)**: frequentes no treinamento militar (*Stand up!*; *Follow the protocol!*; *Inspect the perimeter!*).
-2. **Instruções e regras em salas de instrução (*classrooms*)**: orientações para atividades (*Open your manual*; *Do your homework*; *Send the message* — envie a mensagem imediatamente).
-3. **Pedidos cordiais e convites**: acompanhados por fórmulas de polidez como *please* (*Please, sit down*; *Come in, please*).
-4. **Conselhos, recomendações e advertências cotidianas**: instruções sobre rotinas e alimentação (*Eat healthy food*; *Eat the pizza while it is hot* — coma a pizza enquanto está quente; *Be careful with the signal* — cuidado com o sinal de perigo).
+- *Open your books.* (Abram os livros.)
+- *Be careful.* (Tome cuidado.)
+- *Take care of yourself.* (Cuide-se.)
 
-```mermaid Funcoes do Modo Imperativo
-flowchart TD
-    IMP["Modo Imperativo"] --> ORD["Comandos e Ordens:<br>Stand up! Follow protocol!"]
-    IMP --> INS["Instrucoes e Salas:<br>Send the message! Do homework!"]
-    IMP --> PED["Pedidos e Polidez:<br>Please, sit down"]
-    IMP --> ADV["Conselhos e Alertas:<br>Be careful with the signal"]
-```
+A mesma forma serve a intenções diferentes. O contexto decide.
 
-> [!bizu]
-> **Imperativo Enfático**: para conferir maior insistência, calor humano ou ênfase a um convite educado, antepõe-se o auxiliar **do** ao verbo principal: *Do sit down!* (sente-se, por favor!); *Do come to the briefing!*. Na prova de concurso, esse *do* não indica pergunta, mas sim um reforço enfático cordial.
+| Intenção | Exemplo próprio | Tradução |
+| --- | --- | --- |
+| Ordem | *Stop right there!* | Pare aí! |
+| Instrução | *Press the green button.* | Pressione o botão verde. |
+| Conselho | *Drink plenty of water.* | Beba bastante água. |
+| Aviso | *Watch your step.* | Cuidado com o degrau. |
+| Pedido | *Please send me the file.* | Por favor, me envie o arquivo. |
+| Convite | *Come and see us.* | Venha nos visitar. |
+| Desejo | *Have a nice trip.* | Boa viagem. |
+| Encorajamento | *Keep going!* | Continue! |
 
----
+*Please* suaviza o pedido e pode ficar no começo ou no fim. Uma *tag* como *will you?* também suaviza ou reforça: *Close the door, will you?*
+
+Em provas, as funções costumam aparecer com nomes em inglês. O quadro mostra como reconhecê-las.
+
+| Função no enunciado | Sentido | Sinal comum |
+| --- | --- | --- |
+| *warning someone* | avisar | perigo ou consequência: *Watch out!* |
+| *giving advice* | dar conselho | melhoria para quem ouve: *Eat more fruit.* (Coma mais frutas.) |
+| *making suggestions* | sugerir | *Let's order a pizza.* |
+| *making requests* | fazer pedido | *please*, favor a quem fala: *Text me your homework.* (Mande a lição de casa por mensagem.) |
+| *giving commands* | dar comandos | autoridade ou urgência: *Stop!* |
+
+Pedido e comando usam a mesma estrutura. A diferença está na relação entre as pessoas, no tom e na urgência. A forma do verbo é sempre o infinitivo sem *to*, e ela também é usada para falar com várias pessoas de uma vez, como em salas de aula (*classrooms*).
+
+### Imperativo enfático
+
+Colocar *do* antes do verbo torna a frase mais forte. O efeito pode ser cortesia calorosa ou impaciência, conforme o tom: *Do come in.* (Entre, por favor.) *Do be quiet!* (Quer fazer silêncio!)
+
+### Sujeito expresso e let's
+
+Um nome ou pronome pode indicar a quem se fala: *Marina, wait here.* Com *you* antes do verbo, a ordem soa autoritária: *You sit down!*
+
+**Let's** (*let us*) + base é uma sugestão que **inclui quem fala**: *Let's start.* (Vamos começar.) A negativa é *Let's not*: *Let's not argue.* Já *let* + pessoa + base pede permissão ou que outro faça: *Let me help you.*
+
+> [!atencao]
+> O verbo *be* também tem imperativo com a forma base: *Be quiet*, *Be on time*. Não se diz *Are quiet*.
 
 ## O Imperativo Negativo com Don't
 
-Para expressar proibições, advertências de risco ou instruções impeditivas, a língua inglesa utiliza o operador auxiliar negativo **don't** (*do not*) posicionado antes do verbo principal na forma base:
+A negativa é *don't* (ou *do not*, mais formal) + forma base. Serve até para *be*.
 
-Fórmula sintática: **Don't (Do not) + Verbo na Forma Base + Complemento**
+- *Don't touch the wires.* (Não toque nos fios.)
+- *Don't be late.* (Não se atrase.)
+- *Do not feed the animals.* (Não alimente os animais.)
 
-Essa estrutura aplica-se identicamente a qualquer interlocutor, inexistindo variação para terceira pessoa:
-- *Don't touch the electrical equipment!* (Não toque no equipamento elétrico!).
-- *Don't eat in the control room!* (Não coma na sala de controle!).
-- *Do not enter without safety gear!* (Não entre sem equipamento de proteção!).
-- *Don't travel to Russia during winter without proper gear.* (Não viaje à Rússia durante o inverno sem vestuário apropriado).
+*Never* também nega, sem *don't*: *Never leave the fire unattended.* (Nunca deixe o fogo sem vigilância.) Em ordens irritadas, *you* pode aparecer: *Don't you talk to me like that!* (Não fale assim comigo!).
 
-```mermaid Estrutura do Imperativo Negativo
-flowchart LR
-    A["Operador Negativo:<br>Don't / Do not"] + B["Verbo na Forma Base:<br>touch / enter / eat"] + C["Complemento:<br>the signal / equipment"] --> D["Don't touch the equipment!"]
-```
-
-> [!pegadinha]
-> No imperativo negativo, o único operador auxiliar admitido é **don't** (*do not*). Jamais utilize *doesn't*, *didn't* ou a partícula *not* isolada. Escrever *\*Doesn't touch* ou *\*Not touch* constitui erro gramatical primário.
-
----
+> [!pegadinha] Dupla negação
+> *Don't never open it* é erro na norma padrão. Escreve-se *Never open it* ou *Don't ever open it*.
 
 ## O Modo Subjuntivo Formal (Subjunctive Mood)
 
-O **modo subjuntivo** em língua inglesa expressa desejos, condições hipotéticas e, sobretudo, exigências formais em comunicações oficiais e normativas. Diferencia-se do português por utilizar o verbo principal em sua **forma base pura** (invariável) em orações subordinadas introduzidas por *that*:
+O **subjuntivo presente** (*mandative subjunctive*) aparece em orações com *that* depois de expressões de exigência, pedido, sugestão ou importância. O verbo fica na **forma base** para todas as pessoas.
 
-O subjuntivo mandatório ocorre após verbos de comando, recomendação e exigência (*demand, insist, recommend, suggest, require, order*):
-- *The chief insists that every officer **be** ready at 06:00.* (O comandante insiste que cada policial esteja pronto às 06:00; e não *is*).
-- *The protocol requires that he **submit** the report immediately.* (O protocolo exige que ele envie o relatório imediatamente; e não *submits*).
+| Gatilho | Exemplos | Frase própria |
+| --- | --- | --- |
+| Verbos | *suggest, recommend, demand, insist, request, propose* | *The judge ordered that he remain seated.* |
+| Adjetivos | *essential, important, vital, necessary, best* | *It is vital that every pilot check the fuel.* |
+| Nomes | *recommendation, demand, requirement* | *The requirement is that she be present.* |
 
-Também ocorre após adjetivos de urgência e necessidade (*crucial, vital, essential, important*):
-- *It is essential that she **follow** the safety rules.* (É essencial que ela siga as regras de segurança).
+Repare: *he remain* e *every pilot check*, sem *-s*; *she be*, e não *she is*. O sentido é "que ele permaneça", "que ela esteja".
 
-| Estrutura | Verbo de Comando / Adjetivo | Oração no Subjuntivo (Forma Base) |
-|---|---|---|
-| Exigência verbal | *The director demands that...* | *...the recruit **be** punctual.* |
-| Recomendação | *The physician suggests that...* | *...he **eat** healthier meals.* |
-| Necessidade formal | *It is vital that...* | *...the unit **send** the alert signal.* |
+A negativa coloca *not* **antes** do verbo, sem *do*: *We recommend that the patient not drive today.* (Recomendamos que o paciente não dirija hoje.) *It is best that you not be there.*
 
----
+Na passiva, usa-se *be* + particípio: *They demanded that the report be rewritten.*
+
+No inglês britânico e no uso informal, é comum a construção com *should*: *I suggest that he should leave.* Também se vê o indicativo (*that he leaves*), menos aceito em registro formal.
+
+### Were em situações irreais
+
+Depois de *if*, *wish*, *as if* e *as though*, o *were* serve para todas as pessoas em situações imaginárias:
+
+- *If I were you, I would apologize.* (Se eu fosse você, pediria desculpas.)
+- *I wish my father were here.* (Queria que meu pai estivesse aqui.)
+- *He talks as if he were the boss.* (Ele fala como se fosse o chefe.)
+
+Na fala informal, ouve-se *was* (*if I was*), mas a forma formal é *were*.
+
+### Expressões fixas
+
+Algumas fórmulas antigas sobrevivem: *God bless you* (Deus o abençoe), *Long live the king* (Viva o rei), *So be it* (Que assim seja), *Come what may* (Aconteça o que acontecer), *Be that as it may* (Seja como for), *If need be* (Se for preciso).
+
+> [!bizu]
+> Depois de verbo de "mandar ou aconselhar" + *that*, pense no verbo nu: sem *-s*, sem *to*, sem *do*.
 
 ## Exercícios Práticos e Questões Comentadas
 
-### Questão 1 (Adaptada)
-Mark the option that correctly illustrates the negative imperative mood:
-A) Doesn't touch the dangerous signal.
-B) Not enter the restricted area.
-C) Don't cross the yellow line.
-D) You don't crossing the corridor.
-E) Didn't talk during the examination.
+> [!resolvido] Completar com o subjuntivo
+> *The manager insisted that each employee ___ (sign) the form.* O verbo *insist* seguido de *that* pede o subjuntivo. Como o sujeito é singular, o erro tentador é *signs*. A forma é *sign*.
 
-**Gabarito: C**
+> [!resolvido] Função do imperativo
+> Placa: *Don't leave your bags unattended.* A frase usa o imperativo negativo para proibir ou alertar. Não é pergunta, narração nem descrição de rotina.
 
-**Comentário detalhado:**
-A formação do imperativo negativo exige o operador *don't* seguido de verbo na forma base infinitiva sem *to*, como demonstrado na alternativa C (*Don't cross*). As opções A, B, D e E usam formas inexistentes no modo imperativo.
-
----
-
-### Questão 2 (Adaptada)
-In the sentence: "It is essential that the candidate **be** present at the inspection tomorrow", the bold verb is in the:
-A) Indicative mood, present continuous tense.
-B) Subjunctive mood, expressing formal necessity.
-C) Imperative mood, giving an emphatic command.
-D) Past simple tense, indicating completed action.
-E) Passive voice, showing an agent action.
-
-**Gabarito: B**
-
-**Comentário detalhado:**
-A oração subordinada com *that* regida por adjetivo de necessidade formal (*essential*) emprega a forma base *be* do modo subjuntivo (*subjunctive mood*), validando a opção B.
-
----
+Na leitura de textos, identifique primeiro se o verbo aparece sem sujeito no começo da oração. Depois, observe o suporte: manual indica instrução; placa, proibição ou aviso; anúncio, convite ou sugestão. A pontuação e palavras como *please* completam a leitura.
 
 ## Mapa da seção
 
-```mermaid Mapa Conceitual de Imperativo e Subjuntivo
-flowchart TD
-    MOD["Imperativo e Subjuntivo"] --> IMP_A["Imperativo Afirmativo: Verbo Base sem sujeito"]
-    MOD --> IMP_N["Imperativo Negativo: Don't + Verbo Base"]
-    MOD --> SUBJ["Modo Subjuntivo: Forma Base com verbos de ordem e adjetivos de urgencia"]
-    
-    IMP_A --> IA1["Ordens, instrucoes em classrooms, conselhos e convites enfaticos com do"]
-    IMP_N --> IN1["Proibicoes e alertas universais sem variacao"]
-    SUBJ --> SB1["Exigencias institucionais (insists that he be / submit)"]
-```
+O quadro resume as formas.
 
----
+| Estrutura | Forma | Exemplo |
+| --- | --- | --- |
+| Afirmativo | base | *Wait.* |
+| Negativo | *don't* + base | *Don't wait.* |
+| Enfático | *do* + base | *Do wait.* |
+| Com quem fala | *let's* / *let's not* + base | *Let's wait.* |
+| Subjuntivo | *that* + sujeito + base | *I ask that she wait.* |
+| Irreal | *were* | *If I were you* |
 
 ### Para fixar
 
-- **Ausência de sujeito**: o imperativo afirmativo inicia-se diretamente com o verbo na forma base.
-- **Funções comunicativas**: abrange comandos diretos, instruções de serviço, avisos e conselhos.
-- **Imperativo enfático**: utiliza o operador *do* antes do verbo para reforçar convites cordiais.
-- **Forma negativa don't**: aplica *don't* universalmente para proibições sem flexão morfológica.
-- **Rejeição de doesn't**: formas com *doesn't* ou *didn't* são gramaticalmente erradas no imperativo.
-- **Subjuntivo mandatório**: emprega a forma base verbal após verbos de exigência e sugestão.
-- **Invariabilidade de terceira pessoa**: no subjuntivo, a terceira pessoa não recebe *-s* (*that he submit*).
-- **Forma be no subjuntivo**: o verbo *to be* assume a forma pura *be* para todas as pessoas gramaticais.
+- O imperativo usa a forma base, em geral sem sujeito.
+- A mesma forma pode ordenar, instruir, aconselhar, convidar ou avisar.
+- *Do* antes do verbo dá ênfase.
+- *Don't* nega o imperativo, inclusive com *be*.
+- *Let's* inclui quem fala; a negativa é *let's not*.
+- No subjuntivo presente, o verbo fica na base também na terceira pessoa.
+- A negativa do subjuntivo é *not* + base, sem *do*.
+- *Were* indica situação irreal depois de *if* e *wish*.

@@ -25,3 +25,18 @@ Lido: checagem automática de remissões, de notação e da Fixação; amostra d
 # Neutralidade de concurso — 2026-11-02
 Decisão: APROVADO (com correções do revisor)
 Correções: 6 frases reescritas (direcionamento), 9 nomes de banca generalizados; fontes: 6 capítulos: 'Apostila teórica Aula 06 — MentorIA' trocada por Microsoft, Funções do Excel (por categoria), support.microsoft.com
+
+## Resposta do autor (AGENTE-ESCRITA-03, 2026-11-24)
+
+1. Remissões ao material-base e fontes: o validador da seção não acusa nenhuma; em `fontes` ficaram só páginas oficiais da Microsoft.
+2. Exemplos do material-base: nenhuma remissão a exemplo restou; o validador mede 0 sequência copiada.
+3. Validador sem erro e conferidor de citações com 0 inexistentes; status PRONTO_PARA_REVISAO.
+
+O que mudou nesta seção: Costura feita e objetivo preenchido. Retirada a parte Questões Comentadas (uma delas trazia o resultado errado de TAXA); blocos atualizado. Corrigidos: =SOMA(A1 A10) gera #NULO!, não #NOME?; TAXA tenta 20 iterações; .xlsm não é o único formato que guarda macros. Acrescentados opções do Gravar Macro, Central de Confiabilidade, modo de segurança, formas de achar vazios e duplicatas, padronização e relacionamento de dados. Fixação refeita: 3 do banco e 1 inédita.
+
+Para o revisor: O material-base manda habilitar a guia Desenvolvedor pela Central de Confiabilidade, o que está errado (é em Personalizar Faixa de Opções); mantive o caminho certo.
+
+
+## Parecer do revisor — 2026-11-25 — APROVADO (seção)
+
+Leitura integral. Conferidos: causas dos oito códigos (#NULO! pelo espaço de interseção; #REF! só com exclusão estrutural; TAXA com 20 iterações), Alt + F11 e Alt + F8, .xlsx descarta macros (.xlsm/.xlsb), modo de segurança (Ctrl ou /safe), ODBC, Ctrl + Alt + F5, Ir Para Especial, Remover Duplicatas. Revisor corrigiu uma pontuação.

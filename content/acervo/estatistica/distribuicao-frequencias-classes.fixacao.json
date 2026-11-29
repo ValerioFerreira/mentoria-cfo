@@ -1,0 +1,37 @@
+{
+  "secao": "estatistica/distribuicao-frequencias-classes",
+  "status": "APROVADO",
+  "autor": "AGENTE-MATC-33",
+  "notas": "",
+  "origemFixacao": [
+    "content/material/estatistica/m01/fixacao.json"
+  ],
+  "questoes": [
+    {
+      "id": "mentoria_mcn_estatistica_001_09cecd",
+      "gabarito": "B",
+      "alternativas": {
+        "A": "Incorreta. A amplitude total considera a diferença entre extremos, resultando em 40 unidades e não em 25.",
+        "B": "Correta. A amplitude do intervalo é calculada pela razão da amplitude total pelo número de classes, resultando em 8.",
+        "C": "Incorreta. O valor 10 decorreria de cálculo errôneo com número diferente de divisões de classes na amostra.",
+        "D": "Incorreta. O valor 5 representaria a quantidade de intervalos estabelecida no enunciado, e não a largura da classe.",
+        "E": "Incorreta. Uma largura de 12 unidades ultrapassaria amplamente a cobertura da amplitude observada de 40."
+      },
+      "comentario": "Para determinar a largura uniforme de cada intervalo de classe em uma distribuição agrupada, calcula-se inicialmente a amplitude total dos dados brutos: AT = X_max - X_min = 50 - 10 = 40. Em seguida, divide-se a amplitude total obtida pelo número k de classes pretendido na tabela: h = AT / k = 40 / 5 = 8. Logo, cada um dos cinco intervalos sucessivos terá amplitude constante exatamente igual a 8 unidades.",
+      "trecho": "estatistica/a00/s03"
+    },
+    {
+      "id": "mentoria_mcn_estatistica_002_db7ec4",
+      "gabarito": "B",
+      "alternativas": {
+        "A": "Incorreta. O valor 20 corresponde apenas ao limite inferior do intervalo de classe considerado.",
+        "B": "Correta. O ponto médio do intervalo de 20 a 30 é dado pela média aritmética simples dos limites, resultando em 25.",
+        "C": "Incorreta. O número 30 representa o limite superior exato do intervalo de classe avaliado.",
+        "D": "Incorreta. O valor 10 corresponde à amplitude do intervalo (30 menos 20), não ao seu centro métrico.",
+        "E": "Incorreta. O valor 50 equivale à soma aritmética direta dos dois limites, faltando dividir por dois."
+      },
+      "comentario": "O ponto médio de uma classe (denotado por PM ou x_i) atua como o representante numérico fundamental de todos os dados contidos naquele intervalo para efeito de cálculos estatísticos de médias e variâncias. Sua determinação dá-se pela média aritmética entre o limite inferior e o limite superior do intervalo: PM = (l_inf + l_sup) / 2 = (20 + 30) / 2 = 50 / 2 = 25.",
+      "trecho": "estatistica/a00/s03"
+    }
+  ]
+}

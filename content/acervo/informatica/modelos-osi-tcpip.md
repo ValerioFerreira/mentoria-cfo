@@ -147,6 +147,7 @@ flowchart LR
 | **Transporte** | **Transporte** | Comunicação processo a processo e portas | TCP, UDP | Segmento / Datagrama |
 | **Rede** | **Internet** | Roteamento de pacotes e endereçamento lógico | IP (IPv4, IPv6), ICMP, ARP | Pacote / Datagrama |
 | **Enlace e Física** | **Acesso à Rede** | Transmissão de quadros físicos e sinais | Ethernet, Wi-Fi, PPP | Quadro e Bits |
+
 *Tabela 1: Correspondência direta entre os modelos OSI e TCP/IP.*
 
 ## O Protocolo IP (Internet Protocol)
@@ -280,7 +281,7 @@ Características marcantes do UDP:
 - **Cabeçalho Extremamente Leve**: O cabeçalho do UDP tem apenas oito bytes de tamanho, enquanto o cabeçalho base do TCP tem vinte bytes. Essa economia poupa banda da rede.
 - **Ordenação Inexistente**: Datagramas podem chegar fora de ordem e o UDP não os reorganiza. Cabe à aplicação cuidar de eventuais falhas.
 
-O UDP é empregado em serviços de streaming de áudio e vídeo, transmissões ao vivo, chamadas de telefonia pela internet (VoIP), além de consultas rápidas de rede como requisições de DNS e DHCP. Em uma transmissão de rádio da polícia militar, é preferível que um pequeno ruído cause uma perda milimétrica de milissegundos de som do que a transmissão inteira travar aguardando retransmissão de dados antigos.
+O UDP é empregado em serviços de streaming de áudio e vídeo, transmissões ao vivo, chamadas de telefonia pela internet (VoIP), além de consultas rápidas de rede como requisições de DNS e DHCP. Em uma transmissão de rádio da polícia, é preferível que um pequeno ruído cause uma perda milimétrica de milissegundos de som do que a transmissão inteira travar aguardando retransmissão de dados antigos.
 
 | Característica | Protocolo TCP | Protocolo UDP |
 |---|---|---|
@@ -291,6 +292,7 @@ O UDP é empregado em serviços de streaming de áudio e vídeo, transmissões a
 | **Velocidade** | Mais lento (devido a confirmações e checagens) | Muito rápido e de baixíssima latência |
 | **Controle de Fluxo e Congestionamento** | Sim (janela deslizante e algoritmos de alívio) | Não possui mecanismos nativos |
 | **Exemplos de Protocolos Dependentes** | HTTP, HTTPS, SSH, FTP, SMTP, IMAP | DNS, DHCP, VoIP, streaming, SNMP, TFTP |
+
 *Tabela 2: Confronto direto e exaustivo entre TCP e UDP.*
 
 > [!bizu]

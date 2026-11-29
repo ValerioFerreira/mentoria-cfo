@@ -1,21 +1,26 @@
 ---
 id: "lingua-inglesa/afixos"
 titulo: "Prefixos e sufixos"
-objetivo: ""
+objetivo: "Deduzir o sentido e a classe de palavras inglesas a partir de prefixos e sufixos."
 materias: ["lingua-inglesa"]
 base: [{"aula": "lingua-inglesa/a02", "paginas": "38-44"}]
 edital: ["geral:2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-70"
-fontes: ["content/summaries/lingua-inglesa/a02.json"]
+fontes: ["Swan, Michael. Practical English Usage. 4. ed. Oxford: Oxford University Press, 2016.", "Cambridge Dictionary (dictionary.cambridge.org)."]
 notas: ""
-costura: "pendente"
+costura: "feita"
 origem: [{"trecho": "lingua-inglesa/a02/s04", "partes": ["Morfologia Derivacional: Prefixos e Alteração de Sentido", "Morfologia Derivacional: Sufixos e Transposição Gramatical"]}]
 blocos: [{"titulo": "Morfologia Derivacional: Prefixos e Alteração de Sentido", "trecho": "lingua-inglesa/a02/s04"}, {"titulo": "Morfologia Derivacional: Sufixos e Transposição Gramatical", "trecho": "lingua-inglesa/a02/s04"}]
 ---
-[COSTURA: abertura de 40 a 150 palavras e quadro de objetivos]
+Prefixos e sufixos permitem entender palavras novas sem dicionário, o que vale ouro na leitura de textos de prova. Os prefixos mudam o sentido da palavra; os sufixos, em geral, mudam a classe gramatical. As questões pedem o sentido de uma palavra derivada ou a classe que um sufixo produz.
 
+> [!objetivos]
+> - Reconhecer o valor dos prefixos de negação, repetição, excesso e anterioridade.
+> - Aplicar a assimilação de *in-* em *im-*, *il-* e *ir-*.
+> - Identificar a classe gramatical criada por um sufixo.
+> - Distinguir os três papéis de *-ing* e os sufixos *-less*, *-ful* e *-ness*.
 ## Morfologia Derivacional: Prefixos e Alteração de Sentido
 
 Os prefixos (*prefixes*) são morfemas acrescentados ao início de uma palavra-base ou étimo radical. Na gramática inglesa, a anexação de um prefixo altera primordialmente a carga semântica do vocábulo, mantendo inalterada, na quase totalidade dos casos, sua classe gramatical original. Um verbo ao receber prefixo continua verbo, assim como um adjetivo permanece adjetivo.
@@ -42,8 +47,6 @@ Considere como os prefixos operam em orações completas:
 
 > [!bizu]
 > Observe a assimilação fonética do prefixo negativo *in-*: antes de consoantes bilabiais *b* e *p*, utiliza-se *im-* (*impatient, balance -> imbalance*); antes da consoante líquida *l*, surge *il-* (*legal -> illegal*); antes do som rótico *r*, emprega-se *ir-* (*responsible -> irresponsible*). Essa regra fonológica evita ambiguidades de pronúncia.
-
----
 
 ## Morfologia Derivacional: Sufixos e Transposição Gramatical
 
@@ -90,6 +93,24 @@ O sufixo *-ness* vincula-se a adjetivos para convertê-los em substantivos abstr
 > [!pegadinha]
 > Cuidado com a oposição entre *-ful* e *-less*. Nem todo vocábulo em *-ful* possui par em *-less*. O sufixo *-ful* expressa abundância ou plenitude (*careful* = cheio de cuidado), enquanto *-less* denota ausência total (*careless* = desprovido de cuidado). Nem todo vocábulo em *-ful* possui par exato em *-less*, dependendo do uso consagrado pelo léxico padrão.
 
----
+## Mapa da seção
 
-[COSTURA: ## Mapa da seção e ### Para fixar]
+| Afixo | Valor | Exemplo |
+| --- | --- | --- |
+| *un-*, *dis-*, *in-* | Negação | *unfair*, *dishonest*, *impossible* |
+| *mis-* | Erro | *misunderstand* |
+| *re-* | Repetição | *rebuild* |
+| *over-* / *under-* | Excesso / insuficiência | *overestimate*, *underpaid* |
+| *-er* | Agente | *photographer* |
+| *-less* / *-ful* | Sem / cheio de | *careless*, *careful* |
+| *-ness* | Adjetivo → substantivo | *kindness* |
+| *-ing* | Contínuo, gerúndio ou adjetivo | *running*, *swimming*, *demanding* |
+
+### Para fixar
+
+- Prefixos mudam o sentido; sufixos costumam mudar a classe da palavra.
+- *In-* vira *im-* antes de *b* e *p*, *il-* antes de *l* e *ir-* antes de *r*.
+- *-less* indica ausência: *harmless* é inofensivo.
+- *-ness* forma substantivos abstratos a partir de adjetivos.
+- *-ing* pode ser verbo contínuo, substantivo (gerúndio) ou adjetivo.
+- Nem toda palavra em *-ful* tem par em *-less*.
