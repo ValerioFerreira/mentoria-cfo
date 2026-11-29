@@ -776,3 +776,14 @@ Os sete arquivos `content/edital/pcpe/*.json` entregues antes tinham `where` inv
 - **Realidade dos planos cheios:** o planejador usa ~100% da capacidade, então "espalhar" e "encaixar nas folgas" deixam muita coisa sem lugar; a prévia sugere "Recalcular o restante" (em que o que não cabe sai do plano, pelas aulas de menor importância) ou refazer o plano.
 - **Aviso de novidade (19/11/2026):** pop-up único na Missão de hoje explicando o Reprogramar (`components/reschedule-news-modal.tsx`, id `reprogramar-2026-11` em `lib/notices.ts`, gravado em `User.seenNotices` ao aparecer). Só para aluno com plano ativo; se o aviso dos PDFs (CFOA) ainda estiver pendente, ele vem primeiro e o do Reprogramar fica para o acesso seguinte. Botão "Reprogramar agora" só quando há atrasadas. O título foi definido pelo dono. Os dois avisos usam a mesma casca, `components/notice-modal.tsx`.
 
+## 18. Auditoria didática do acervo (27–29/11/2026)
+
+- **Rodada 1** (agente externo, `content/acervo/_revisao/didatica/`): rasa, com texto pronto repetido e quase sem
+  pesquisa. Cinco erros e duas Fixações de Inglês foram tratados em 27/11 (um dos erros era falso).
+- **Rodada 2** (`.../didatica/r2/`): briefings `pipeline/briefs/acervo-auditoria-didatica*.md`; conferidor
+  `pipeline/acervo_auditoria_check.py` (cobertura, trechos lidos, links abertos, texto repetido) e controle
+  `pipeline/acervo_auditoria_lotes.py`. Um agente externo fez 196 seções e inventou links; os 63 erros dele foram
+  verificados (nenhum falso).
+- **Estado em 29/11/2026:** 377/821 seções; Direito Administrativo, Direito Constitucional, Informática e Química
+  completas. Ponto de retomada, pendências e questões a retirar: `r2/_RETOMADA.md`. **Nenhuma correção foi aplicada ao
+  material**; os erros da fase B precisam de segunda conferência.
