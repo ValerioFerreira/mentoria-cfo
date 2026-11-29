@@ -1,8 +1,8 @@
 # Guia de Retomada Exata — Auditoria Didática Rodada 2 (`r2`)
 
-- **Último checkpoint gravado e validado**: `2026-11-28 22:31:41`
-- **Progresso global**: **194 / 821 seções (23.6%)** · **541 links verificados** · **361 achados em `r2/achados.csv`**
-- **Distribuição atual de achados em `r2/achados.csv`**: `DIDATICA`: 13, `ERRO`: 61, `FIXACAO`: 82, `FORMA`: 70, `LACUNA`: 135
+- **Último checkpoint gravado e validado**: `2026-11-28 22:37:29`
+- **Progresso global**: **196 / 821 seções (23.9%)** · **545 links verificados** · **372 achados em `r2/achados.csv`**
+- **Distribuição atual de achados em `r2/achados.csv`**: `COMO_EU_EXPLICARIA`: 2, `DIDATICA`: 13, `DUVIDA`: 2, `ERRO`: 63, `FIXACAO`: 84, `FORMA`: 71, `LACUNA`: 137
 
 ---
 
@@ -10,7 +10,7 @@
 
 | # | Disciplina | Status | Seções | Links | Erros nos blocos gravados | Ponto Exato de Retomada |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- |
-| 1 | `direito-administrativo` | **EM ANDAMENTO** | 71/120 | 226 | 0 | Tema 8 (`licitacoes-contratos`) → `direito-administrativo/licitacao-conceito-legislacao-ambito-aplicacao-lei` |
+| 1 | `direito-administrativo` | **EM ANDAMENTO** | 73/120 | 230 | 0 | Tema 8 (`licitacoes-contratos`) → `direito-administrativo/principios-correlatos-sigilo-planejamento-objetivos-licitacao` |
 | 2 | `direito-constitucional` | **EM ANDAMENTO** | 58/94 | 140 | 0 | Tema 6 (`judiciario-funcoes-essenciais`) → `direito-constitucional/estrutura-organica-garantias-institucionais-poder-judiciario` |
 | 3 | `informatica` | **EM ANDAMENTO** | 65/86 | 175 | 0 | Tema 8 (`windows`) → `informatica/windows-introducao` |
 | 4 | `quimica` | **PENDENTE** | 0/77 | 0 | 0 | Tema 1 (`materia-e-misturas`) → `quimica/materia-substancias-misturas` |
@@ -28,8 +28,8 @@
 
 ## 2. Detalhamento Tema a Tema das Disciplinas Iniciadas / Em Andamento
 
-### `direito-administrativo` (71/120 seções · última gravada: `direito-administrativo/penalidades-prescricao-processo-administrativo-disciplinar-lei`)
-- Saída do conferidor: `direito-administrativo RECUSADO · 71/120 seções · 226 links · 1 erro(s) · 0 aviso(s)`
+### `direito-administrativo` (73/120 seções · última gravada: `direito-administrativo/principios-licitacoes-art-5o-lei-14`)
+- Saída do conferidor: `direito-administrativo RECUSADO · 73/120 seções · 230 links · 1 erro(s) · 0 aviso(s)`
 - Tema 1 — **Noções iniciais e princípios da Administração Pública** (`fundamentos-principios`): `12/12` [CONCLUÍDO]
 - Tema 2 — **Organização administrativa** (`organizacao-administrativa`): `9/9` [CONCLUÍDO]
 - Tema 3 — **Deveres e poderes administrativos** (`poderes-administrativos`): `5/5` [CONCLUÍDO]
@@ -37,7 +37,7 @@
 - Tema 5 — **Serviços públicos** (`servicos-publicos`): `5/5` [CONCLUÍDO]
 - Tema 6 — **Controle da Administração e responsabilidade civil do Estado** (`controle-responsabilidade`): `9/9` [CONCLUÍDO]
 - Tema 7 — **Agentes públicos e Lei 8.112/1990** (`agentes-publicos`): `18/18` [CONCLUÍDO]
-- Tema 8 — **Licitações e contratos (Lei 14.133/2021)** (`licitacoes-contratos`): `0/35` [PENDENTE] — inicia em: `direito-administrativo/licitacao-conceito-legislacao-ambito-aplicacao-lei`
+- Tema 8 — **Licitações e contratos (Lei 14.133/2021)** (`licitacoes-contratos`): `2/35` [EM ANDAMENTO] — próxima seção: `direito-administrativo/principios-correlatos-sigilo-planejamento-objetivos-licitacao`
 - Tema 9 — **Processo administrativo e Lei 9.784/1999** (`processo-administrativo`): `0/4` [PENDENTE] — inicia em: `direito-administrativo/processo-administrativo-estadual-lei-11-781`
 - Tema 10 — **Improbidade administrativa** (`improbidade`): `0/9` [PENDENTE] — inicia em: `direito-administrativo/improbidade-administrativa-base-constitucional-conceito-sujeito`
 - Tema 11 — **Intervenção do Estado na propriedade e temas complementares** (`intervencao-bens`): `0/1` [PENDENTE] — inicia em: `direito-administrativo/sistemas-administrativos-intervencao-estatal-desapropriacao-compras`
