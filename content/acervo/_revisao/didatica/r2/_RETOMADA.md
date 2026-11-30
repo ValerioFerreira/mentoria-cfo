@@ -3,15 +3,14 @@
 Fonte única de estado. Quem retomar lê este arquivo inteiro e o briefing
 `pipeline/briefs/acervo-auditoria-didatica-r2-continuacao.md`. Nada depende da conversa anterior.
 
-## Ponto exato de parada (30/11/2026, 18:12)
-- **513 de 821 seções juntadas (62,5%)**; 2.096 linhas em `achados.csv` (511 ERRO, 181 DUVIDA, 451 LACUNA,
-  301 FIXACAO, 266 FORMA, 219 DIDATICA, 167 COMO_EU_EXPLICARIA).
+## Ponto exato de parada (30/11/2026, 18:17)
+- **525 de 821 seções auditadas (63,9%)**; 2.177 linhas em `achados.csv` (525 ERRO, 188 DUVIDA, 463 LACUNA,
+  313 FIXACAO, 278 FORMA, 231 DIDATICA, 179 COMO_EU_EXPLICARIA).
 - Completas e **ACEITAS** pelo conferidor com `--links`: direito-administrativo 120/120, direito-constitucional 94/94,
-  informatica 86/86, quimica 77/77, biologia 71/71 (2 avisos de site que bloqueia robô).
-- estatistica 65/77: faltam as 12 de `estatistica__06`, em execução (6 blocos gravados às 18:10 em `_partes/`).
-- Nenhum agendamento ativo. Parada pela cota semanal (96% às 18:10; renova 01/12 07:00).
-- **Próximo passo:** `--juntar estatistica__06` (blocos incompletos voltam à fila; `--pendentes estatistica -n 12`),
-  fechar estatística e seguir para `lingua-portuguesa`, lote 01.
+  informatica 86/86, quimica 77/77, biologia 71/71 (2 avisos de site que bloqueia robô), estatistica 77/77.
+- Nenhum agente aberto; `_partes/` só tem `juntadas/`; nenhum agendamento ativo.
+- Parada pela cota semanal (97% às 18:16; renova 01/12 07:00).
+- **Próximo passo: `lingua-portuguesa`, lote 01** (`--pendentes lingua-portuguesa -n 24`).
 
 ## Pedido do dono (29/11/2026)
 Verificar o que o agente externo fez e concluir o restante; poucos agentes em paralelo; documentação em dia e progresso
@@ -42,11 +41,11 @@ commitar tudo para outra sessão continuar daqui.
 ## O que falta
 Fase B — auditoria (ordem):
 - [x] direito-administrativo · [x] direito-constitucional · [x] informatica · [x] quimica
-- [x] biologia · [ ] estatistica (77) · [ ] lingua-portuguesa (62) · [ ] matematica (65)
+- [x] biologia · [x] estatistica · [ ] lingua-portuguesa (62) · [ ] matematica (65)
 - [ ] fisica (41) · [ ] direito-penal-militar (40) · [ ] legislacoes-pe (15) · [ ] lingua-inglesa (33)
 - [ ] lingua-espanhola (40)
-Restam 308 seções, contando as 12 de `estatistica__06` (cerca de 26 lotes, perto de 50% de uma cota semanal: em 30/11
-cada lote gastou cerca de 1,8 ponto, com o coordenador, e perto de 14% da janela de 5 horas).
+Restam 296 seções (cerca de 26 lotes, perto de 50% de uma cota semanal: em 30/11 cada lote gastou cerca de 1,8 ponto,
+com o coordenador, e perto de 14% da janela de 5 horas).
 
 Fase C — fechamento:
 1. Conferidor com `--links` sem erros nas 13 matérias.
@@ -95,7 +94,7 @@ Fase C — fechamento:
 | A-EST03 | auditar estatistica, lote 03 (12) | 30/11 15:24 | concluído e juntado: 11 erros, 2 dúvidas (375 mil tokens) |
 | A-EST04 | auditar estatistica, lote 04 (12) | 30/11 15:35 | concluído e juntado: 15 erros, 7 dúvidas (413 mil tokens) |
 | A-EST05 | auditar estatistica, lote 05 (12) | 30/11 15:35 | concluído e juntado: 22 erros (383 mil tokens) |
-| A-EST06 | auditar estatistica, lote 06 (12) | 30/11 15:47 | em execução |
+| A-EST06 | auditar estatistica, lote 06 (12) | 30/11 15:47 | concluído e juntado: 14 erros, 7 dúvidas (409 mil tokens) |
 | A-EST07 | auditar estatistica, lote 07 (5) | 30/11 18:02 | concluído e juntado: 9 erros, 2 dúvidas (294 mil tokens) |
 
 ## Cota (plano Pro, sem uso extra)
@@ -156,6 +155,8 @@ Fase C — fechamento:
 - Estatística (lote 05), AXIOMA: `tec_2018776`, `tec_2173655`, `tec_1420213`, `tec_1014348` (menor).
 
 - Estatística (lote 07), AXIOMA: `tec_788433` (item verdadeiro dado como falso), `tec_3104091` (graus 2+3 com total 6; p 0,299 em vez de cerca de 0,22), `tec_1014371` (alternativa E falsa). O auditor viu o órgão no arquivo diferente do banco em questões `tec_*`. Neutralidade: as 5 seções têm viés de profissão ou menção a prova/banca (também no lote 05, com citação à PMPE).
+
+- Estatística (lote 06): comentário ou notas trocados em `tec_1420217` e `tec_1423239` (inteiros), `tec_2990169` (A, C), `tec_2920146` (Welch comentado como variâncias iguais), `tec_1421140` (A, B, E). AXIOMA: `tec_480608`, `tec_1422118`, `tec_1420240`, `tec_2919682`. Ao verificar: o erro do posto completo se apoia num artigo do arXiv e o da reta pela origem em álgebra mais notas da CMU que não tratam explicitamente do caso sem intercepto.
 
 ## Notas do coordenador
 - Achados em `_achados/<disciplina>.csv`; `achados.csv` é gerado pelo script (`--csv` só regera).
