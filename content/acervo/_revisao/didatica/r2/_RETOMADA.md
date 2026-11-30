@@ -3,14 +3,15 @@
 Fonte única de estado. Quem retomar lê este arquivo inteiro e o briefing
 `pipeline/briefs/acervo-auditoria-didatica-r2-continuacao.md`. Nada depende da conversa anterior.
 
-## Ponto exato de parada (29/11/2026, 10:40)
-- **377 de 821 seções auditadas (45,9%)**; 1.303 achados em `achados.csv` (317 ERRO, 95 DUVIDA, 304 LACUNA,
-  201 FIXACAO, 162 FORMA, 123 DIDATICA, 102 COMO_EU_EXPLICARIA).
+## Ponto exato de parada (30/11/2026, 18:12)
+- **513 de 821 seções juntadas (62,5%)**; 2.096 linhas em `achados.csv` (511 ERRO, 181 DUVIDA, 451 LACUNA,
+  301 FIXACAO, 266 FORMA, 219 DIDATICA, 167 COMO_EU_EXPLICARIA).
 - Completas e **ACEITAS** pelo conferidor com `--links`: direito-administrativo 120/120, direito-constitucional 94/94,
-  informatica 86/86, quimica 77/77.
-- Nenhum agente aberto; `_partes/` só tem `juntadas/`; nenhum agendamento ativo.
-- **Próximo passo: `biologia`, lote 01** (`biologia__01`).
-- Parada pela cota semanal do plano (97%; renova 29/11 às 16:00).
+  informatica 86/86, quimica 77/77, biologia 71/71 (2 avisos de site que bloqueia robô).
+- estatistica 65/77: faltam as 12 de `estatistica__06`, em execução (6 blocos gravados às 18:10 em `_partes/`).
+- Nenhum agendamento ativo. Parada pela cota semanal (96% às 18:10; renova 01/12 07:00).
+- **Próximo passo:** `--juntar estatistica__06` (blocos incompletos voltam à fila; `--pendentes estatistica -n 12`),
+  fechar estatística e seguir para `lingua-portuguesa`, lote 01.
 
 ## Pedido do dono (29/11/2026)
 Verificar o que o agente externo fez e concluir o restante; poucos agentes em paralelo; documentação em dia e progresso
@@ -41,10 +42,11 @@ commitar tudo para outra sessão continuar daqui.
 ## O que falta
 Fase B — auditoria (ordem):
 - [x] direito-administrativo · [x] direito-constitucional · [x] informatica · [x] quimica
-- [ ] biologia (71) · [ ] estatistica (77) · [ ] lingua-portuguesa (62) · [ ] matematica (65)
+- [x] biologia · [ ] estatistica (77) · [ ] lingua-portuguesa (62) · [ ] matematica (65)
 - [ ] fisica (41) · [ ] direito-penal-militar (40) · [ ] legislacoes-pe (15) · [ ] lingua-inglesa (33)
 - [ ] lingua-espanhola (40)
-Restam 444 seções (cerca de 37 lotes, perto de 40% de uma cota semanal).
+Restam 308 seções, contando as 12 de `estatistica__06` (cerca de 26 lotes, perto de 50% de uma cota semanal: em 30/11
+cada lote gastou cerca de 1,8 ponto, com o coordenador, e perto de 14% da janela de 5 horas).
 
 Fase C — fechamento:
 1. Conferidor com `--links` sem erros nas 13 matérias.
@@ -82,9 +84,25 @@ Fase C — fechamento:
 | A-QUI05 | auditar quimica, 11 seções | 29/11 10:21 | concluído e juntado: 5 erros, 1 dúvida |
 | A-QUI06 | auditar quimica, 11 seções | 29/11 10:29 | concluído e juntado: 7 erros, 1 dúvida |
 | A-QUI07 | auditar quimica, 10 seções | 29/11 10:31 | concluído e juntado: 3 erros, 4 dúvidas |
+| A-BIO01 | auditar biologia, lote 01 (12) | 30/11 10:27 | concluído e juntado: 24 erros, 8 dúvidas (407 mil tokens) |
+| A-BIO02 | auditar biologia, lote 02 (12) | 30/11 10:27 | concluído e juntado: 19 erros, 10 dúvidas (414 mil tokens) |
+| A-BIO03 | auditar biologia, lote 03 (12) | 30/11 10:40 | concluído e juntado: 20 erros, 10 dúvidas (343 mil tokens) |
+| A-BIO04 | auditar biologia, lote 04 (12) | 30/11 10:42 | concluído e juntado: 12 erros, 8 dúvidas (341 mil tokens) |
+| A-BIO05 | auditar biologia, lote 05 (12) | 30/11 10:53 | concluído e juntado: 22 erros, 15 dúvidas (456 mil tokens) |
+| A-BIO06 | auditar biologia, lote 06 (11) | 30/11 10:53 | concluído e juntado: 20 erros, 10 dúvidas (423 mil tokens) |
+| A-EST01 | auditar estatistica, lote 01 (12) | 30/11 11:08 | concluído e juntado: 9 erros, 6 dúvidas (371 mil tokens) |
+| A-EST02 | auditar estatistica, lote 02 (12) | 30/11 15:24 | concluído e juntado: 11 erros, 7 dúvidas (336 mil tokens) |
+| A-EST03 | auditar estatistica, lote 03 (12) | 30/11 15:24 | concluído e juntado: 11 erros, 2 dúvidas (375 mil tokens) |
+| A-EST04 | auditar estatistica, lote 04 (12) | 30/11 15:35 | concluído e juntado: 15 erros, 7 dúvidas (413 mil tokens) |
+| A-EST05 | auditar estatistica, lote 05 (12) | 30/11 15:35 | concluído e juntado: 22 erros (383 mil tokens) |
+| A-EST06 | auditar estatistica, lote 06 (12) | 30/11 15:47 | em execução |
+| A-EST07 | auditar estatistica, lote 07 (5) | 30/11 18:02 | concluído e juntado: 9 erros, 2 dúvidas (294 mil tokens) |
 
 ## Cota (plano Pro, sem uso extra)
 - 29/11 00:10: semana 69%. 05:50: 92% (pausa). 10:21: retomada em 93%. 10:40: 97% (parada). Renovação: 29/11 16:00.
+- 30/11 10:25: retomada (no máximo 2 agentes) com semana em 73% e janela de 5 h em 2%. Renovação semanal: 01/12 07:00.
+- 30/11 11:19: pausa (janela 95%, semana 85%). 15:23: retomada com a janela renovada. 18:10: semana 96%, sem novos
+  agentes; commit de checkpoint.
 
 ## Pendências para o dono
 - Química (lotes 5 a 7): `tec_610224` (enunciado impreciso sobre C-14), `tec_2906787` (setas corrompidas no enunciado) — pelo AXIOMA, avaliar retirada; `tec_870139` (comentário da D errado); `tec_1408618` (questão na seção errada); `mentoria_mcn_quimica_300_75c019` (repete exemplo resolvido); `mentoria_mcn_quimica_531_3be41a` (cobra calorimetria não ensinada); `tec_3140400` (comentário usa 35,5 g/mol, enunciado dá 35).
@@ -110,6 +128,34 @@ Fase C — fechamento:
 - `tec_2775243` (Informática): comentário de outra alternativa e gabarito suspeito; pelo AXIOMA, avaliar retirada.
 - EC 141/2026: o material ensina 44 h; decidir se explica a regra nova e a transição.
 - Links de support.microsoft.com respondem 403 a robôs e escondem páginas inexistentes: o conferidor só avisa.
+
+- `tec_3140921` (Biologia): gabarito C, mas a B também é verdadeira; pelo AXIOMA, avaliar retirada. `tec_2178038`: notas fora da convenção "Correta/Errada".
+
+- Biologia (lote 02), para avaliar pelo AXIOMA: `tec_3100287` (insulina com 50 ligações), `tec_2031746` (enunciado parece truncado), `tec_1225160` (Lucy datada de 1978; foi 1974), `tec_1407221` (gabarito põe a hipoderme como camada da pele), `tec_2119446` (mesma premissa; resposta ainda única).
+- Biologia: Lei 15.295/2025 mudou a coleta de DNA (seção de genética forense ensina a regra anterior); conferir no texto oficial.
+
+- Biologia (lote 04), notas de Fixação marcando "Correta" letra diferente do gabarito (reconferir com prioridade): `tec_2119442`, `tec_701558`, `tec_2189343`, `tec_1902633`, `tec_739957`. Pelo AXIOMA, avaliar retirada: `tec_701558` (válvulas nas veias pulmonares), `tec_1902633` (B e E defensáveis), `tec_1429640` (todas as alternativas omitem o estômago).
+
+- `mentoria_mcn_biologia_023_5a08b8`: gabarito certo, mas as notas de D e E não correspondem às alternativas.
+
+- Biologia (lote 06): Fixação com dúvida de protocolo (dono decide): `tec_1092368` (desmaio, cabeça entre os joelhos), `mentoria_mcn_biologia_110_2c22f6` (curativo de três pontas). Comentários errados: `mentoria_mcn_biologia_108_7af13c`, `_110_2c22f6`, `_126_0741a3`, `_091_580d3e`, `_094_a5cbba`, `_129_595ce7`.
+- Primeiros socorros (risco prático, priorizar a correção): engasgo ensinado só com compressão abdominal (AHA 2025 alterna golpes nas costas), regra dos nove infantil somando 101%, choque neurogênico com taquicardia.
+
+- Biologia (lote 05), Fixação duvidosa: `tec_3449724`, `tec_3449736`, `tec_3262093`, `tec_1902627`, `tec_3449745`, `tec_3536083`. Antes de corrigir, verificar: "só o Pampa é subtropical", Araucárias como ecótono e manguezal "integralmente protegido".
+
+- **Estatística, prioridade:** `mentoria_mcn_estatistica_001_09cecd`, `_002_db7ec4`, `_007_8ff071`, `_084_d2d247` e `_085_237d29` têm gabarito certo, mas comentário e notas de outra questão; varrer as demais `mentoria_mcn_estatistica_*` (pedir aos próximos auditores e conferir no fechamento; ver também se o banco está igual).
+- Estatística (lote 01), AXIOMA: `tec_3599021` (média 0,7 em 8 jogos daria 5,6 gols); menores: `tec_520589`, `tec_3548902`.
+
+- Estatística (lote 02): `tec_2903422` (gabarito A certo; comentário e notas de outra questão marcam C). Notas erradas: `mentoria_mcn_estatistica_107_9445fe` (A, C), `_103_8644ad` (C), `_072_1bee6c` (A). AXIOMA: `tec_2629340`, `tec_3101199`, `tec_1674170`.
+
+- Estatística (lote 03): duvidosa `tec_3037092` (premissa de médias diferentes). Texto de comentário ou nota com defeito: `mentoria_mcn_estatistica_117_89a944` (nota C), `tec_3625973`, `tec_3167523`. Neutralidade: seções de combinatória/amostra citam o edital da Polícia Civil e o CFO-BM.
+
+- Estatística (lote 04), AXIOMA: `tec_2987554` (mediana 56,5; gabarito 56), `tec_2919672` (enunciado corrompido). Notas erradas: `tec_2173644`, `tec_1674233` (E), `mentoria_mcn_estatistica_198_076347` (C), `_218_706c4a` (A, D), `_239_390869` (A, B, E), `_230_fcfb49` (E), `_234_42d418` (C).
+
+- **Estatística (lote 05), prioridade:** comentário e/ou notas de OUTRA questão em `tec_1014372`, `tec_1430100`, `tec_624619`, `tec_1420213`, `tec_2018776`, `tec_2632018`, `tec_1423190`, `tec_3037364`, `tec_1014348` e `mentoria_mcn_estatistica_255_b00583`, `_284_fa89c0`, `_286_23d18e`, `_290_43605e`. Só notas erradas: `tec_2173655`, `tec_2990177`, `mentoria_mcn_estatistica_` `244_5f24db`, `253_971b38`, `254_5f3339`, `261_01855d`, `269_122dfd`, `270_86d05a`, `274_7635b9`, `279_80dc85`, `291_d0d692`, `298_54e7d0`, `301_ccb931`, `302_82972a`. Conferir se o banco (local e produção) tem os mesmos textos do `.fixacao.json`.
+- Estatística (lote 05), AXIOMA: `tec_2018776`, `tec_2173655`, `tec_1420213`, `tec_1014348` (menor).
+
+- Estatística (lote 07), AXIOMA: `tec_788433` (item verdadeiro dado como falso), `tec_3104091` (graus 2+3 com total 6; p 0,299 em vez de cerca de 0,22), `tec_1014371` (alternativa E falsa). O auditor viu o órgão no arquivo diferente do banco em questões `tec_*`. Neutralidade: as 5 seções têm viés de profissão ou menção a prova/banca (também no lote 05, com citação à PMPE).
 
 ## Notas do coordenador
 - Achados em `_achados/<disciplina>.csv`; `achados.csv` é gerado pelo script (`--csv` só regera).
