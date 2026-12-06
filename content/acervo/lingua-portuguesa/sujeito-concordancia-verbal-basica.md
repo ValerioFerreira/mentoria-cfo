@@ -85,7 +85,7 @@ As frações em geral levam o verbo ao número do numerador: “Um quinto dos eq
 Em números decimais, observe a parte inteira: “1,4 milhão de reais **foi** destinado” (parte inteira um) e “2,4 milhões de reais **foram** destinados” (parte inteira dois). Quando há determinante e a construção admite leitura dos componentes, aparecem duas concordâncias: “Um milhão de moradores **chegou** à praça” (milhão) e “Um milhão de moradores **chegaram** à praça” (moradores). Em provas, a flexão nominal deve respeitar o referente: “milhão” continua masculino mesmo que o conjunto seja composto por mulheres.
 
 > [!exemplo]
-> Um relatório do escritório registra “1,6 milhão de litros foi armazenado”. O verbo no singular acompanha “1,6 milhão”. Em “2,6 milhões de litros foram armazenados”, o numeral a partir de dois está no plural, assim como o verbo e o particípio. Se a frase disser “Os 1,6 milhão de litros foram armazenados”, o plural é puxado pelo artigo “os” que determina o grupo.
+> Um relatório do escritório registra “1,6 milhão de litros foi armazenado”. O verbo no singular acompanha “1,6 milhão”. Em “2,6 milhões de litros foram armazenados”, o numeral a partir de dois está no plural, assim como o verbo e o particípio. Se houver artigo, ele também concorda com “milhão”: “O 1,6 milhão de litros foi armazenado” (e não “Os 1,6 milhão”).
 
 ## Ter, vir e haver
 
@@ -141,7 +141,7 @@ Em frases de seleção, os termos “matilha”, “bando” e “torcedores” 
 
 Se a frase diz que algumas candidatas se queixaram de um atraso, o verbo concorda com o sujeito plural: “As alunas se queixaram”. Não se deixe enganar pelo complemento: em “a queixa das alunas foi registrada”, o núcleo é “queixa” e o verbo fica no singular. Do mesmo modo, “o futebol parou”, com “futebol” como sujeito, não concorda com “fábrica” em “o futebol que se praticava perto da fábrica parou”. A referência espacial não vira sujeito só por estar perto do verbo.
 
-Certos verbos de percepção e movimento ajudam a perceber sujeitos pospostos. “Chegaram torcedores de vários municípios”; “Passaram candidatos pelo corredor”; “As pessoas passassem pela portaria” teria sujeito plural se a construção estivesse em modo e tempo adequados. O plural não depende de “as pessoas” anteceder a forma: depende de ser sujeito. “A copa recebeu torcedores” põe “copa” como sujeito; “os torcedores chegaram à copa” traz o grupo como sujeito. A análise deve considerar a função, não a associação temática entre as palavras.
+Certos verbos de percepção e movimento ajudam a perceber sujeitos pospostos. “Chegaram torcedores de vários municípios”; “Passaram candidatos pelo corredor”; “Passaram pela portaria dezenas de pessoas” tem o sujeito plural depois do verbo. O plural não depende de “as pessoas” anteceder a forma: depende de ser sujeito. “A copa recebeu torcedores” põe “copa” como sujeito; “os torcedores chegaram à copa” traz o grupo como sujeito. A análise deve considerar a função, não a associação temática entre as palavras.
 
 “Dois bilhões de moradores” é plural, enquanto “um bilhão” é singular; a forma do verbo deve acompanhar a expressão numérica ou, quando a estrutura permitir, o substantivo especificador. “As ONGs mantêm equipes de apoio” pede “mantêm”, plural de “manter”. Em “A equipe do orfanato trabalha perto da base”, “equipe” é singular. “Uma lareira aquece a sala” e “as salas ficam frias” ajudam a observar que adjetivos, ao contrário do verbo de outra oração, acompanham o substantivo que descrevem.
 

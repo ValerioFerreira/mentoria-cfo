@@ -167,7 +167,7 @@ flowchart TD
 
 O *como* é o mais escorregadio dos três, porque quase sempre introduz comparação e, ainda assim, raramente é classificado como comparativo. Vamos por partes.
 
-Como **advérbio de modo**, responde a *de que modo*: "ele agiu como um profissional". Como **advérbio de intensidade**, reforça: "como é bonito este lugar". Como **preposição acidental**, indica função ou papel: "ele trabalha como guarda", "a cidade ficou como sede do comando". Nesse último uso, o *como* não introduz oração: introduz um termo nominal.
+Como **advérbio de modo**, responde a *de que modo*: "como ele agiu naquela situação?", "não sei como ele conseguiu mergulhar ali sem se afogar". Como **advérbio de intensidade**, reforça: "como é bonito este lugar". Como **preposição acidental**, indica função ou papel: "ele trabalha como guarda", "a cidade ficou como sede do comando". Nesse último uso, o *como* não introduz oração: introduz um termo nominal.
 
 Como **conjunção conformativa**, diz que um fato ocorreu de acordo com outro: "tudo saiu conforme o combinado"; "a prova foi como tínhamos treinado". A equivalência com *conforme* confirma.
 
@@ -253,7 +253,7 @@ A última linha mostra um detalhe importante: nem toda construção com *se* é 
 
 Não ache que essas distinções são decoráveis. Em "o remédio que o curou custava pouco", o relativo é sujeito de *curou*; em "o remédio que ele encontrava no armário", o relativo é objeto direto de *encontrava*. Os cadernos são ricos em frases desse tipo, e o hábito de aplicar o teste resolve o caso até quando a frase engana.
 
-Um último detalhe de nomenclatura. Quando a oração substantiva aparece sem conectivo, ela é chamada de **justaposta**: "só peço uma coisa: que me escutem" pode virar "só peço uma coisa: escutem-me". O mesmo ocorre nas interrogativas indiretas: "perguntei se ele vinha" e "perguntei como ele vinha". Os enganos que cercam esse ponto vêm de uma armadilha escondida: a palavra parece conjunção, mas a função é de pronome. Os processos de análise que a banca representará em prova seguem sempre a mesma ordem, verbo, regência e teste, e é por isso que treinar o roteiro vale mais do que decorar listas. As piores respostas são justamente as que tentam encaixar a frase em uma lista decorada de conjunções.
+Um último detalhe de nomenclatura. Quando a oração substantiva aparece sem conjunção integrante, ela é chamada de **justaposta**: "só peço uma coisa: escutem-me" (compare com "só peço uma coisa: que me escutem", que tem conectivo). Também se chamam justapostas as interrogativas indiretas abertas por pronome ou advérbio interrogativo, como "perguntei como ele vinha" e "não sei quem chegou"; já "perguntei se ele vinha" traz a conjunção integrante *se*. Muitos enganos que cercam o *que* vêm de uma armadilha escondida: a palavra parece conjunção, mas a função é de pronome relativo. Os processos de análise seguem sempre a mesma ordem (verbo, regência e teste), e as piores respostas são as que tentam encaixar a frase em uma lista decorada de conjunções.
 
 Por fim, cuidado com o *que* de realce em orações curtas. "Achei que ele viria" não tem realce nenhum: o *que* é integrante e a oração é objeto direto. Já "acho eu que ele virá" tem o *que* em outra posição, e o deslocamento do sujeito cria ênfase sem mudar a análise. A posição da palavra ajuda, mas não substitui o teste.
 

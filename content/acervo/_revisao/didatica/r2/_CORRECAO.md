@@ -66,7 +66,8 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | estatistica__c03 | 14 | 06/12 07:45 | concluído: 14 corrigidos, 1 parcial, 5 dúvidas (frase do Iphan retirada pelo coordenador) |
 | estatistica__c04 | 18 (final) | 06/12 08:05 | concluído: 30 corrigidos; tec_1014348 retirada. Estatística sem ALTA |
 | direito-penal-militar__c01 | 17 (toda a matéria) | 06/12 08:20 | concluído: 23 corrigidos, 1 parcial, 2 dúvidas (súmulas do STM fora do ar) |
-| lingua-portuguesa__c03 | 12 | 06/12 retomada | em andamento |
+| lingua-portuguesa__c03 | 12 | 06/12 retomada | concluído: 25 corrigidos, 3 parciais, 1 falso; tec_2177375 retirada (duas respostas); ~18 por análise sem fonte aberta; "a banca a tratou" tirado de comentário (neutralidade) |
+| lingua-portuguesa__c04 | 12 | 06/12 retomada | em andamento |
 | direito-administrativo__c05 | 14 (final) | 06/12 retomada | concluído: 16 corrigidos (lei lida da cópia oficial local; Planalto recusou). **Direito Administrativo sem pendência** |
 | quimica__c03 | 10 (final) | 06/12 retomada | em andamento |
 | lingua-portuguesa__c02 | 12 | 06/12 08:40 | interrompido pelo limite: 9 seções feitas (8 registradas + 1 registrada na retomada), 3 voltaram à fila |

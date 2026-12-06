@@ -130,7 +130,7 @@ A tabela reúne pares frequentes em prova.
 | Não aceite, assine. | Recusa a oferta e manda assinar. | Não, aceite assine. | Frase sem sentido: mudança errada. |
 
 > [!bizu] Teste de supressão
-> Para saber se um termo entre vírgulas é acessório, apague-o. Se a frase continua completa e com o mesmo sentido essencial, ele estava corretamente isolado. Se o sentido muda, as vírgulas não cabem.
+> Para saber se um termo entre vírgulas é acessório, apague-o. Se a frase continua completa e com o mesmo sentido essencial, ele estava corretamente isolado. Se o sentido muda (como ao apagar uma oração adjetiva restritiva), o termo é essencial e não se isola. O teste não se aplica ao vocativo: ele vai sempre entre vírgulas.
 
 ## Adjuntos e orações adverbiais deslocados
 
@@ -144,11 +144,11 @@ Na posição final (ordem direta), os termos adverbiais não exigem pontuação:
 Quando saem da posição final e aparecem deslocados (antepostos ou intercalados), a regra para a prova distingue três situações:
 
 - **Adjunto adverbial de curta extensão** (formado por uma ou duas palavras, como um advérbio isolado): o emprego da vírgula é **facultativo**. Exemplos: "Agora(,) a segurança da vila está garantida"; "Hoje(,) vou estudar até mais tarde"; "De manhã(,) a equipe revisou o planejamento".
-- **Adjunto adverbial de longa extensão** (normalmente com três ou mais palavras): a vírgula é **obrigatória** segundo a orientação tradicional dos manuais de gramática. Exemplos: "Nos dias atuais, a preparação exige disciplina diária"; "Depois de quatro horas de buscas na mata, a patrulha localizou a trilha". (Embora alguns gramáticos admitam dispensar a vírgula por ritmo de leitura — como em "A essa hora da madrugada você ainda trabalha?" —, nas questões objetivas prevalece de forma segura a obrigatoriedade para três ou mais palavras.)
+- **Adjunto adverbial de longa extensão**: a vírgula é **obrigatória**. Exemplos: "No começo da madrugada, a viatura partiu"; "Depois de quatro horas de buscas na mata, a patrulha localizou a trilha". O ponto em que o adjunto passa a ser "longo" não é fixado pela gramática: o Manual de Comunicação do Senado, por exemplo, considera a vírgula opcional até três palavras ("Nos dias atuais(,) a preparação exige disciplina diária") e obrigatória acima disso. Alguns gramáticos admitem dispensá-la por ritmo de leitura ("A essa hora da madrugada você ainda trabalha?"). Num adjunto longo deslocado, a vírgula nunca é erro.
 - **Oração subordinada adverbial** anteposta ou intercalada: a vírgula é **obrigatória**, independentemente da extensão da oração. Essa exigência vale tanto para as orações desenvolvidas (com conjunção e verbo finito) quanto para as orações reduzidas de infinitivo, gerúndio ou particípio.
 
 > [!bizu] Contagem de palavras e orações adverbiais
-> Adjunto adverbial com até duas palavras deslocado: vírgula facultativa ("Ontem a turma saiu cedo"). Três palavras ou mais: vírgula obrigatória ("No começo da madrugada, a viatura partiu"). Já se houver verbo — formando uma oração subordinada adverbial anteposta ou intercalada —, a vírgula é sempre obrigatória, mesmo que a oração tenha apenas duas palavras ("Saindo cedo, você evita o trânsito").
+> Adjunto adverbial curto deslocado (uma ou duas palavras; para o Manual do Senado, até três): vírgula facultativa ("Ontem a turma saiu cedo"). Adjunto longo: vírgula obrigatória ("No começo da madrugada, a viatura partiu"). Já se houver verbo — formando uma oração subordinada adverbial anteposta ou intercalada —, a vírgula é sempre obrigatória, mesmo que a oração tenha apenas duas palavras ("Saindo cedo, você evita o trânsito").
 
 A tabela resume a regra por posição.
 
@@ -184,7 +184,8 @@ Uma das funções da vírgula mais recorrentes em provas é separar **elementos 
 - Objetos diretos: Para o alojamento, comprei *frutas*, *legumes*, *cereais* e *carnes magras*.
 - Complementos nominais: O gestor tinha receio *da omissão*, *do improviso* e *da perda de prazos*.
 - Predicativos do sujeito: Aqueles antigos líderes eram *rígidos*, *autoritários* e *intransigentes*.
-- Adjuntos adverbiais: Para enfrentar essas transformações na sociedade, o planejamento urbano exige *flexibilidade*, *análise de cenários alternativos* e *integração do patrimônio histórico*, sob pena de ficar à deriva de interesses puramente econômicos.
+- Adjuntos adverbiais: A equipe conferiu o material *no depósito*, *na viatura* e *no posto de comando*.
+- Objetos diretos extensos: Para enfrentar essas transformações na sociedade, o planejamento urbano exige *flexibilidade*, *análise de cenários alternativos* e *integração do patrimônio histórico*, sob pena de ficar à deriva de interesses puramente econômicos.
 
 Duas regras comandam a série enumerativa padrão:
 
@@ -250,7 +251,7 @@ A tabela revisa as regras e as armadilhas de prova.
 - Vírgula muda o sentido: adjetiva com vírgula explica, sem vírgula restringe.
 - Vocativo e aposto se distinguem: o vocativo chama; o aposto explica um termo da frase.
 - Adjunto adverbial curto deslocado: vírgula facultativa.
-- Adjunto adverbial longo deslocado, três palavras ou mais: vírgula obrigatória.
+- Adjunto adverbial longo deslocado: vírgula obrigatória (o limite entre curto e longo varia: até três palavras, a vírgula ainda é opcional para o Manual do Senado).
 - Oração adverbial anteposta ou intercalada: vírgula obrigatória, também nas reduzidas.
 - Na série comum, não há vírgula antes do "e" final.
 - Polissíndeto exige vírgula antes de cada "e"; com "nem" repetido também.

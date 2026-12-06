@@ -59,7 +59,7 @@ Os símbolos (medidas, unidades, elementos químicos) **não são abreviaturas**
 | Letra minúscula, em geral | m, kg, km |
 | Maiúscula quando o nome da unidade vem de nome próprio | Pa (pascal), Hz (hertz), W (watt) |
 | Nome da unidade sempre em minúscula | pascal, hertz |
-| Temperatura | 25,1 ºC, com espaço antes do símbolo |
+| Temperatura | 25,1 °C, com espaço antes do símbolo (° é o sinal de grau, não o º ordinal) |
 
 ### Horas
 
@@ -109,7 +109,7 @@ Outras regras:
 
 1. **Sem pontos** entre as letras: ONU, e não O.N.U. A abreviatura, ao contrário, leva ponto.
 2. **Plural** com "s" minúsculo e sem apóstrofo: PMs, CPIs.
-3. Na **primeira ocorrência**, a sigla é explicada: "A UFRJ (Universidade Federal do Rio de Janeiro) está entre as melhores...". Siglas de conhecimento geral, mais usadas que o próprio nome, como HIV e Petrobras, dispensam explicação.
+3. Na **primeira ocorrência**, a sigla é explicada: "A UFRJ (Universidade Federal do Rio de Janeiro) está entre as melhores...". Siglas de conhecimento geral, mais usadas que o próprio nome, como HIV e ONU, costumam dispensar explicação; em atos normativos, porém, o Decreto 12.002/2024 manda grafar o nome por extenso na primeira menção, seguido de travessão e da sigla.
 4. **Uso restrito.** Só se justifica sigla quando o nome é longo e repetido várias vezes; não há razão para "UE" no lugar de "União Europeia" em texto curto. Evita-se sigla para expressões de menos de três palavras.
 5. **Órgãos estrangeiros**: versão em português, ou a forma original quando seu uso é internacional (Opep).
 6. Siglas dos Estados vão entre parênteses após o município, exceto capitais: Foz do Iguaçu (PR), Porto Alegre.
@@ -266,7 +266,7 @@ Para revisar, percorra mentalmente esta sequência diante de qualquer texto curt
 2. Evite abreviaturas no texto corrido, salvo termos muito repetidos cuja primeira ocorrência venha por extenso.
 3. Símbolos de unidade não têm ponto nem plural, e levam espaço entre número e símbolo (25 km).
 4. A hora usa h, min e s, sem espaço e sem plural: 10h30, 16h; tempo decorrido e hora incerta vão por extenso.
-5. A temperatura se escreve com espaço: 25,1 ºC.
+5. A temperatura se escreve com espaço: 25,1 °C (sinal de grau °, não o º ordinal).
 6. Siglas de até três letras vão em maiúsculas; as de mais de três letras lidas como palavra levam só a inicial maiúscula.
 7. Sigla não leva ponto e forma plural com "s" minúsculo, sem apóstrofo.
 8. A sigla é explicada na primeira menção; evite siglas para expressões curtas.

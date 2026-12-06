@@ -49,7 +49,7 @@ Depois de preposição, a flexão do infinitivo é frequentemente facultativa qu
 Com títulos de obras no plural introduzidos por artigo plural, o verbo normalmente vai para o plural (*Os Sertões imortalizaram Euclides*); todavia, admite-se o verbo no singular quando há predicativo no singular ou subentende-se a ideia de "a obra": “**Os Sertões** é uma obra de referência”. Se a frase mencionar diretamente os elementos que compõem o título, o plural pode ser motivado pelo sentido: “Os Sertões e outras obras **foram estudados**”. O título deve estar marcado como título ou destacado pelo contexto; sem isso, o leitor pode interpretar os nomes como sujeito comum plural.
 
 > [!pegadinha]
-> Certo: “**Os Lusíadas** é um poema épico.” O artigo identifica um título singular, embora a expressão contenha forma plural. Errado, neste sentido: “Os Lusíadas são um poema épico.” Se “lusíadas” designasse várias pessoas ou objetos, seria outra construção e a concordância seria plural.
+> Não marque como errada nenhuma das duas: “**Os Lusíadas** é um poema épico” (o verbo concorda com a ideia de "a obra" e com o predicativo singular) e “Os Lusíadas são um poema épico” (o verbo concorda com o artigo plural). Com título de obra no plural, a concordância é facultativa. Se “lusíadas” designasse várias pessoas, e não o título, o plural seria obrigatório.
 
 ## Núcleos ligados por e, nem e séries correlativas
 
@@ -150,16 +150,16 @@ Em textos administrativos, “O respeito e a equidade orientam as instituições
 | Núcleos ligados por e antes do verbo | Plural; observar pessoa gramatical. |
 | Núcleos depois do verbo | Plural é seguro; pode haver atração pelo mais próximo. |
 | Infinitivos | Sentido geral pode ser singular; ações determinadas admitem plural. |
-| Título de obra plural | Verbo no singular com artigo de título singular. |
+| Título de obra plural | Verbo no plural (concorda com o artigo) ou no singular (ideia de "a obra"): concordância facultativa. |
 | Expressão resumitiva | Verbo concorda com “tudo”, “nada”, “ninguém”. |
 | Ou | Singular em alternativa exclusiva; plural possível conforme sentido e estrutura. |
 
 ### Para fixar
 - Sujeito composto anteposto pede plural como regra geral.
-- Entre pessoas diferentes, nós prevalece sobre eu/vós/eles; vocês leva o verbo à terceira pessoa plural.
+- Entre pessoas diferentes, a 1ª pessoa prevalece sobre a 2ª e a 3ª, e a 2ª sobre a 3ª (eu e tu = nós; tu e ele = vós); vocês leva o verbo à terceira pessoa plural.
 - Com sujeito composto posposto, o plural é a forma mais clara; o singular pode concordar por atração com o núcleo próximo.
 - Infinitivo depois de preposição pode ficar flexionado ou não, conforme o sujeito e a ênfase.
-- Título de obra com artigo singular pode levar o verbo ao singular: “Os Sertões é”.
+- Título de obra no plural, mesmo com artigo plural, admite o verbo no singular ou no plural: “Os Sertões é” ou “Os Sertões são”.
 - E soma núcleos; conectivos correlativos aditivos normalmente também pedem plural.
 - Um e outro aceita singular ou plural; ações recíprocas favorecem o plural.
 - Termo resumitivo singular controla o verbo, mesmo após uma enumeração plural.

@@ -53,7 +53,7 @@ Nunca se inicia período ou oração com pronome oblíquo átono. A linguagem or
 
 ### Proibição de ênclise ao verbo no particípio
 
-Nunca se anexa pronome átono a verbo no particípio (*tinha emprestado-lhe* ou *haviam resguardado-se* configuram erro grave). Em tempos compostos, o pronome liga-se ao verbo auxiliar: *Tinha-lhe emprestado* ou *Tinha lhe emprestado*.
+Nunca se anexa pronome átono a verbo no particípio (*tinha emprestado-lhe* ou *haviam resguardado-se* configuram erro grave). Em tempos compostos, o pronome liga-se ao verbo auxiliar (*Tinha-lhe emprestado*) ou, no uso brasileiro, fica solto antes do particípio (*Tinha lhe emprestado*, *Tinha se esquecido*).
 
 > [!pegadinha] Pronome oblíquo no início de período e após pontuação
 > Bancas adoram iniciar períodos com orações reduzidas de gerúndio. Após a vírgula que fecha a oração subordinada, o pronome não pode abrir a oração principal: *Chegando ao escritório, apresentou-se ao oficial* (e não *se apresentou*). Sem proibição no início e sem atrativo, a posição é livre: *Os sacerdotes se recusavam* ou *recusavam-se a escrever*.
@@ -116,7 +116,7 @@ flowchart TD
 
 Sem palavra atrativa, o pronome pode ficar antes do auxiliar, enclítico ao auxiliar ou enclítico ao principal: *Eu lhe estou emprestando a viatura*, *Eu estou-lhe emprestando*, *Eu estou emprestando-lhe* ou *Vou-me arrastando*.
 
-Com palavra atrativa, o pronome vai para antes do auxiliar ou antes do verbo principal sem hífen. É proibido usar hífen no meio da locução com atrativo: *Não lhe devo calar a verdade* (correto), *Não devo lhe calar* (correto), *Não devo calar-lhe* (correto), mas *Não devo-lhe calar* (errado).
+Com palavra atrativa, o pronome vai para antes do auxiliar, para antes do verbo principal (sem hífen) ou, com o principal no infinitivo, para depois dele (ênclise ao infinitivo, que é livre). O proibido é a ênclise ao auxiliar, com hífen no meio da locução: *Não lhe devo calar a verdade* (correto), *Não devo lhe calar* (correto), *Não devo calar-lhe* (correto), mas *Não devo-lhe calar* (errado).
 
 ### Locução com particípio
 

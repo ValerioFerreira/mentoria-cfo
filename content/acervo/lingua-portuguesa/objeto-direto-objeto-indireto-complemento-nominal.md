@@ -78,7 +78,7 @@ Há casos em que a preposição aparece, mas ela não é exigida pelo verbo. O o
 - **Verbos de sentimento**: "O servidor amava a sua instituição" aceita "amava à instituição" em registro literário.
 - **Para evitar ambiguidade**: "O técnico cumprimentou ao diretor, e não ao gerente."
 
-O uso da preposição pode mudar o sentido, e é aí que a banca cobra interpretação. "O caçador feriu o cão" indica que o cão foi atingido. Já "o caçador feriu ao cão" é construção rejeitada pela norma, mas "o caçador atirou ao cão" indica direção do disparo. A preposição muda a relação, e o aluno precisa testar o sentido antes de nomear a função. Em alguns casos, a escolha da preposição busca apenas eufonia, isto é, um som mais agradável: por isso se diz "assisti ao filme", e não "assisti o filme", no sentido de ver.
+O uso da preposição pode mudar o sentido, e é aí que a banca cobra interpretação. "O caçador feriu o cão" indica que o cão foi atingido. Já "o caçador feriu ao cão" é construção rejeitada pela norma, mas "o caçador atirou ao cão" indica direção do disparo. A preposição muda a relação, e o aluno precisa testar o sentido antes de nomear a função. Não confunda isso com a preposição exigida pela regência: em "assisti ao filme" (sentido de ver), o *a* não é enfeite nem eufonia, porque *assistir* nesse sentido é transitivo indireto, e *ao filme* é objeto indireto.
 
 > [!pegadinha] Preposição "a" com verbo transitivo direto
 > A banca marca o termo preposicionado como objeto indireto e espera que o aluno aceite. Verifique o verbo antes: se ele é transitivo direto, o termo preposicionado é objeto direto preposicionado. "O testemunho surpreendeu a todos" não tem objeto indireto: *a todos* é objeto direto preposicionado.
@@ -138,7 +138,7 @@ Três marcas ajudam a reconhecer:
 **Adjunto adnominal** é o termo que acompanha um substantivo para caracterizá-lo ou determiná-lo. Não é exigido pelo nome; acrescenta informação. Podem exercer essa função artigos, adjetivos, locuções adjetivas, pronomes adjetivos e numerais.
 
 - **O** gerente **novo** chegou com **três** pastas **do setor**.
-- Os artigos *o* e *os*, o adjetivo *novo*, o numeral *três* e a locução adjetiva *do setor* são adjuntos adnominais.
+- O artigo *o*, o adjetivo *novo*, o numeral *três* e a locução adjetiva *do setor* são adjuntos adnominais.
 
 A diferença central em relação ao complemento nominal é o tipo de relação. O adjunto adnominal caracteriza, qualifica, determina, indica posse ou origem. O complemento nominal completa um nome abstrato com valor de alvo.
 

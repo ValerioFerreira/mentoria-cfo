@@ -31,8 +31,8 @@ As **aspas** (“ ”) são sinais gráficos duplos empregados para destacar pal
 As principais funções normativas das aspas compreendem:
 
 1. **Citação textual e discurso direto**: indicam a reprodução literal das palavras pronunciadas ou escritas por outrem. É a transcrição exata do pensamento alheio:
-   - Em relatório oficial, o chefe destacou: "As buscas foram mantidas em ritmo contínuo durante toda a noite".
-   - Uma senhora nervosa a bordo da aeronave exclamou: "Nós precisamos descer imediatamente!".
+   - Em relatório oficial, o chefe destacou: "As buscas foram mantidas em ritmo contínuo durante toda a noite."
+   - Uma senhora nervosa a bordo da aeronave exclamou: "Nós precisamos descer imediatamente!"
 2. **Estrangeirismos, neologismos, arcaísmos e gírias**: demarcam termos que não pertencem ao léxico vernáculo padrão ou que refletem uso coloquial:
    - Pressione a tecla "delete" para reiniciar o procedimento técnico.
    - O jovem tentou "causar" nas redes sociais com publicações polêmicas.
@@ -110,7 +110,7 @@ Os principais casos de uso dos parênteses incluem:
    - A Academia de polícia (situada no bairro do Paissandu) realizou solenidade festiva.
    - Os novos servidores foram designados para o setor central (antiga sede administrativa).
 2. **Indicações bibliográficas, citações de leis e siglas**:
-   - Conforme prescreve o regulamento interno do órgão, o superior deve zelar pela disciplina.
+   - Conforme prescreve o regulamento interno do órgão (art. 12, inciso III), o superior deve zelar pela disciplina.
    - A comissão foi instituída pela Secretaria de Defesa Social (SDS).
 3. **Indicação de estados emotivos ou rubricas de teatro**:
    - O réu permaneceu em silêncio (aparentando profunda serenidade) durante a oitiva.
@@ -186,7 +186,7 @@ A atitude do emissor perante o conteúdo transmitido define os cinco tipos funda
 > As bancas examinadoras exploram frequentemente a confusão conceitual entre frase declarativa e afirmativa. A frase declarativa é uma categoria ampla quanto ao sentido. A frase afirmativa é apenas uma subespécie da declarativa (em oposição à declarativa negativa). Portanto, classificar uma oração afirmativa como "frase declarativa" está plenamente correto na análise morfossintática.
 
 > [!bizu] A interrogativa indireta termina com ponto final
-> Em questões de prova, fique atento à pontuação das perguntas indiretas. Frases como "Gostaria de saber quando sairá o edital." terminam obrigatoriamente em **ponto final**, e não em ponto de interrogação. Além disso, o conectivo "quando" ou "por que" permanece sem acento por não estar em posição final absoluta.
+> Em questões de prova, fique atento à pontuação das perguntas indiretas. Frases como "Gostaria de saber quando sairá o edital." terminam obrigatoriamente em **ponto final**, e não em ponto de interrogação. Além disso, "por que" fica sem acento por não estar no fim da frase (no fim, escreve-se "por quê"); "quando" nunca leva acento.
 
 A tabela a seguir consolida as classificações de frase sob a perspectiva discursiva.
 

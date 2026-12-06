@@ -117,3 +117,57 @@
 - CORRIGIDO [BAIXA] frase solta sobre hiperconsumo e explicação circular de "muito prazer" — prova: leitura do parágrafo — frase solta retirada; "muito" explicado como pronome indefinido que varia (*muitas alegrias*), advérbio invariável.
 - CORRIGIDO [MEDIA] "só" como advérbio de exclusão no caso 2 e denotativa nos casos 1 e 3, contra a tabela da seção — prova: a tabela de denotativas da própria seção (NGB não enquadra as denotativas; a seção as trata como classe à parte) — caso 2 passa a palavra denotativa de exclusão, com nota de que parte das gramáticas a chama de advérbio.
 - DUVIDA [MEDIA] "já" em "já que", "altamente" como "em voz alta" — não tratado (só ERRO nesta rodada).
+
+## `lingua-portuguesa/vocativo-elipse-ponto-virgula-dois-pontos`
+- CORRIGIDO [MEDIA] 3º exemplo de zeugma sem omissão verbal — prova: análise (sem fonte aberta): todas as orações tinham verbo expresso — trocado por "No feriado, viajei para o interior; no sábado, à capital, ..." (omissão de "viajei").
+- CORRIGIDO [MEDIA] exemplos de oração apositiva após dois-pontos eram termos nominais — prova: análise (sem fonte aberta): "a culinária tradicional regional" e "a de que..." são sintagmas nominais — trocados por orações ("que cada aluno levasse o próprio avental"; "que a vida conjugal dos casais sobreviveria..."; "recorrer da decisão", reduzida).
+- CORRIGIDO [BAIXA] frase estranha sobre o art. 6º da Constituição no parágrafo da vírgula vicária — prova: leitura do parágrafo — frase retirada.
+
+## `lingua-portuguesa/aspas-travessao-parenteses-ponto-final-tipos`
+- CORRIGIDO [MEDIA] citações completas com o ponto fora das aspas — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/aspas (item 8: citação inteira entre aspas, ponto dentro) — "...durante toda a noite." e "...imediatamente!" sem ponto depois das aspas.
+- CORRIGIDO [BAIXA] exemplo de parênteses em indicação bibliográfica/lei sem parênteses — prova: leitura do exemplo — acrescentado "(art. 12, inciso III)".
+- CORRIGIDO [BAIXA] bizu: "quando" ou "por que" sem acento por não estarem em posição final — prova: análise (sem fonte aberta): "quando" nunca é acentuado; só "por quê" em fim de frase — frase reescrita.
+
+## `lingua-portuguesa/conjuncoes-coordenativas-subordinativas-morfologia-verbos`
+- CORRIGIDO [MEDIA] "cair" apresentado como modelo regular da 3ª conjugação — prova: https://brasilescola.uol.com.br/gramatica/conjugacao-do-verbo-cair.htm (tipo de verbo: irregular; caio/cais) — título e objetivo sem "regulares"; nota no paradigma: cair é irregular, o modelo regular é partir.
+- CORRIGIDO [MEDIA] diagrama dava "bebera, levantara" (mais-que-perfeito) como futuro do presente; bizu do "pois" anteposto "entre vírgulas" — prova: análise (sem fonte aberta): desinência -ra átona = mais-que-perfeito; "pois" entre vírgulas após o verbo é o conclusivo — nó corrigido para "beberá, levantará"; bizu: anteposto = no início da oração, precedido de vírgula.
+
+## `lingua-portuguesa/funcoes-que-se-como`
+- CORRIGIDO [MEDIA] "ele agiu como um profissional" dado como advérbio de modo, enquanto "luta como um leão" é comparativa na mesma seção — prova: análise (sem fonte aberta): o "como" com termo de comparação é conjunção comparativa — exemplos trocados por "como ele agiu naquela situação?" e "não sei como ele conseguiu mergulhar ali sem se afogar" (de que modo).
+- CORRIGIDO [MEDIA] justaposta exemplificada com orações que têm conectivo ("que me escutem", "perguntei se") e frases sem sentido preciso (menção a "a banca") — prova: análise (sem fonte aberta): justaposta = sem conjunção integrante (inclui interrogativas indiretas abertas por pronome/advérbio interrogativo) — parágrafo reescrito; "se" identificado como conjunção integrante; frase da banca retirada.
+- CORRIGIDO [ALTA, era DUVIDA] tec_2177375 ("de que se tem notícia", gabarito B: índice de indeterminação) — prova: análise + https://pt.scribd.com/document/443148353/AP-1-SEMESTRAL-SIMETRICO (trecho: "o fóssil mais antigo de que se tem notícia" com "de que" = complemento nominal, o que faz de "notícia" objeto/sujeito paciente) — "ter" é transitivo direto; a leitura de "se" apassivador (alternativa E) é defensável: duas respostas. Questão retirada.
+- Questão retirada: tec_2177375 — duas respostas defensáveis (B e E). A Fixação ficou com 2 questões (já estava abaixo do mínimo).
+
+## `lingua-portuguesa/fundamentos-virgula-ordem-direta-deslocamentos-enumeracao`
+- CORRIGIDO [MEDIA] enumeração rotulada "adjuntos adverbiais" trazia objetos diretos (flexibilidade, análise de cenários...) — prova: análise (sem fonte aberta): complementos de "exige" (VTD) — o exemplo passou a "Objetos diretos extensos" e entrou um exemplo real de adjuntos adverbiais enumerados ("no depósito, na viatura e no posto de comando").
+- PARCIAL [MEDIA] bizu do teste de supressão ("se o sentido muda, as vírgulas não cabem") — prova: análise (sem fonte aberta) — a regra vale para a adjetiva restritiva, mas não para o vocativo; bizu precisado (restritiva como exemplo; vocativo sempre entre vírgulas).
+- CORRIGIDO [ALTA, era DUVIDA] limite "até duas palavras facultativa, três ou mais obrigatória" apresentado como regra — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/adjunto-adverbial-deslocado (vírgula opcional até três palavras; obrigatória no adjunto longo, mais de três) — texto, bizu e Para fixar dizem que o limite varia, citam o Manual do Senado e mantêm: curto facultativa, longo obrigatória; "Nos dias atuais" virou exemplo de vírgula opcional.
+
+## `lingua-portuguesa/colocacao-pronominal-proclise-mesoclise-enclise-locucoes`
+- FALSO [BAIXA] "far-se-á" explicado como monossílabo tônico em -a — prova: análise (sem fonte aberta) — na mesóclise cada elemento se acentua pela própria regra, e a terminação isolada "-á" é tratada como monossílabo tônico (explicação usual nas gramáticas); a leitura "fará oxítona" chega ao mesmo acento. Não mexi.
+- CORRIGIDO [MEDIA] regra da locução com atrativo ("antes do auxiliar ou antes do principal") contrariada por "Não devo calar-lhe" (correto) — prova: https://www.todamateria.com.br/colocacao-pronominal/ (locuções: pronome com o auxiliar ou com o principal, "Devo explicar-lhe") — regra reescrita: antes do auxiliar, antes do principal ou depois do infinitivo; proibida só a ênclise ao auxiliar.
+- PARCIAL [ALTA, era DUVIDA] categorias demais: pronome após vírgula/ponto e vírgula, "Tinha lhe emprestado", infinitivo facultativo com atrativo — prova: https://www.todamateria.com.br/colocacao-pronominal/ (Cegalla: no Brasil o pronome vai antes do particípio, "Tinha se esquecido") — tempos compostos precisados (ênclise ao auxiliar ou, no uso brasileiro, pronome solto antes do particípio). Mantidos: não iniciar oração com átono após ponto e vírgula (norma padrão) e infinitivo facultativo com atrativo (a mesma fonte traz "Queria lhe dizer"/"Queria dizer-lhe").
+
+## `lingua-portuguesa/desenvolvimento-texto-operadores-argumentativos-paragrafo`
+- CORRIGIDO [MEDIA] substituição (sinônimo/hiperônimo) exemplificada com repetição "a instituição... a instituição" — prova: análise (sem fonte aberta): o exemplo contradiz a definição — trocado por "a universidade... a instituição" (hiperônimo).
+- CORRIGIDO [BAIXA] reescrita rotulada "concessão com mesmo que" usa "Mesmo com treinamento intenso" — prova: análise (sem fonte aberta): "mesmo com" + substantivo não é a conjunção "mesmo que" — rótulo corrigido para "concessão com a locução mesmo com + substantivo".
+
+## `lingua-portuguesa/formas-abreviadas-abreviatura-abreviacao-simbolos-siglas`
+- PARCIAL [MEDIA] "siglas de conhecimento geral, como Petrobras, dispensam explicação" — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/siglas (há lista de siglas usáveis sem explicação: a ideia procede na redação jornalística) e https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12002.htm (art. 11, II, f, 7: em ato normativo, nome por extenso na primeira menção) — o PDF do Manual da Presidência (item 10.6) não abriu (redireciona); exemplo "Petrobras" (estatal) trocado por "ONU" e acrescentada a regra do Decreto 12.002/2024 para atos normativos.
+- CORRIGIDO [BAIXA] "25,1 ºC" com o indicador ordinal — prova: análise (sem fonte aberta): o símbolo do grau Celsius no SI é °C (sinal de grau), não º — corrigido na tabela e no Para fixar, com a observação.
+
+## `lingua-portuguesa/funcoes-linguagem-nocoes-interpretacao`
+- CORRIGIDO [MEDIA] texto do legislador "referencial e injuntivo": injuntivo é tipo textual, não função de Jakobson — prova: análise (sem fonte aberta): as seis funções são referencial, emotiva, conativa, fática, metalinguística e poética — frase: combina referencial e conativa; "injuntivo" mantido só como tipo de texto.
+- CORRIGIDO [BAIXA] slogan "Pense. Pense Bem. Pense Bombril." justificado por rima — prova: análise (sem fonte aberta): "bem" e "Bombril" não rimam — justificativa: repetição e aliteração de /p/ e /b/.
+
+## `lingua-portuguesa/objeto-direto-objeto-indireto-complemento-nominal`
+- CORRIGIDO [MEDIA] preposição de "assisti ao filme" atribuída à eufonia, contra a própria seção (assistir = ver é VTI) — prova: análise (sem fonte aberta), regência de "assistir" ensinada na própria seção — frase reescrita: a preposição é exigida pela regência e "ao filme" é objeto indireto.
+- CORRIGIDO [BAIXA] lista cita o artigo "os", que não existe em "O gerente novo chegou com três pastas do setor" — prova: leitura do exemplo — "O artigo o".
+
+## `lingua-portuguesa/sujeito-composto-casos-especiais`
+- CORRIGIDO [MEDIA] pegadinha dava "Os Lusíadas são um poema épico" como errado e falava em "artigo singular" — prova: https://www.migalhas.com.br/coluna/gramatigalhas/106149/nomes-proprios-plurais (item 7: título de obra no plural, concordância optativa: "Os Sertões faz/fazem") — pegadinha reescrita (as duas formas certas), linha da tabela e item do Para fixar corrigidos.
+- CORRIGIDO [BAIXA] Para fixar: "nós prevalece sobre eu/vós/eles" — prova: análise (sem fonte aberta): a regra é de pessoa gramatical (1ª > 2ª > 3ª), como no quadro da própria seção — item reescrito com eu e tu = nós; tu e ele = vós.
+
+## `lingua-portuguesa/sujeito-concordancia-verbal-basica`
+- CORRIGIDO [MEDIA] "Os 1,6 milhão de litros foram armazenados" com artigo plural junto de "milhão" singular — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros ("1,5 milhão", não "1,5 milhões": a parte inteira 1 mantém "milhão" no singular) + análise: o artigo concorda com "milhão" — frase trocada por "O 1,6 milhão de litros foi armazenado" (e não "Os 1,6 milhão").
+- CORRIGIDO [BAIXA] exemplo "As pessoas passassem pela portaria" (fragmento sem oração principal) — prova: análise (sem fonte aberta) — trocado por "Passaram pela portaria dezenas de pessoas" (sujeito plural posposto).

@@ -12,7 +12,7 @@ fontes: ["Bechara, Moderna Gramática Portuguesa, 39ª ed. — Nova Fronteira �
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a00/s03", "partes": "todas"}]
-blocos: [{"titulo": "Conjunções Coordenativas: Valores Semânticos e Aplicação", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Conjunções Subordinativas: Integrantes e Adverbiais", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Morfologia e Estrutura dos Verbos", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Modos e Tempos Verbais: O Sistema do Indicativo e Subjuntivo", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Conjugação dos Modelos Regulares: Levantar, Beber e Cair", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Vozes Verbais: Ativa, Passiva e Reflexiva", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Formas Nominais e a Fronteira com a Interjeição", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-portuguesa/a00/s03"}]
+blocos: [{"titulo": "Conjunções Coordenativas: Valores Semânticos e Aplicação", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Conjunções Subordinativas: Integrantes e Adverbiais", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Morfologia e Estrutura dos Verbos", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Modos e Tempos Verbais: O Sistema do Indicativo e Subjuntivo", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Conjugação dos Modelos: Levantar, Beber e Cair", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Vozes Verbais: Ativa, Passiva e Reflexiva", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Formas Nominais e a Fronteira com a Interjeição", "trecho": "lingua-portuguesa/a00/s03"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-portuguesa/a00/s03"}]
 ---
 As conjunções e os verbos constituem as duas classes de palavras mais cobradas e decisivas nas provas de concurso. As conjunções respondem pela coesão interoracional, estabelecendo os nexos lógicos fundamentais entre orações. Por sua vez, os verbos funcionam como o núcleo dinâmico da oração, estruturando o tempo, o modo, o aspecto e a concordância gramatical.
 
@@ -22,7 +22,7 @@ Nesta seção de nivelamento, estudaremos as cinco espécies de conjunções coo
 > - Identificar as conjunções coordenativas (aditivas, adversativas, alternativas, conclusivas e explicativas).
 > - Aplicar com precisão as conjunções subordinativas adverbiais (causais, consecutivas, comparativas, conformativas, concessivas, condicionais, proporcionais, temporais e finais) e integrantes.
 > - Compreender a estrutura morfológica do verbo: radical, vogal temática, tema e desinências modo-temporais e número-pessoais.
-> - Dominar os paradigmas das três conjugações regulares com os modelos *levantar*, *beber* e *cair*.
+> - Dominar os paradigmas das três conjugações com os modelos *levantar*, *beber* e *cair* (este, irregular).
 > - Diferenciar interjeições de formas verbais no imperativo em frases exclamativas.
 
 ## Conjunções Coordenativas: Valores Semânticos e Aplicação
@@ -52,7 +52,7 @@ flowchart TD
 ```
 
 > [!bizu]
-> **O emprego polissêmico de "pois"**: se o conectivo *pois* vier posicionado **antes do verbo** da sua oração (entre vírgulas ou após vírgula inicial), ele é **explicativo** (*Apresse-se, pois a viatura já vai sair*). Se vier deslocado **após o verbo**, entre duas vírgulas, passa a ser obrigatoriamente **conclusivo** (*Estudou muito; conquistou, pois, a primeira colocação*).
+> **O emprego polissêmico de "pois"**: se o conectivo *pois* vier posicionado **antes do verbo**, no início da sua oração (precedido de vírgula), ele é **explicativo** (*Apresse-se, pois a viatura já vai sair*). Se vier deslocado **após o verbo**, entre duas vírgulas, passa a ser obrigatoriamente **conclusivo** (*Estudou muito; conquistou, pois, a primeira colocação*).
 
 > [!exemplo]
 > Compare os valores do conectivo "e": em *Correu muito e não se cansou*, o conectivo assume valor adversativo equivalente a *mas*. Por outro lado, em *Chegou, sentou e começou a redigir*, expressa adição sequencial pura de ações cotidianas.
@@ -164,7 +164,7 @@ flowchart TD
     PRET --> PI["Imperfeito: habitual e duradouro (bebia, caia)"]
     PRET --> PMP["Mais-que-perfeito: anterior a outro passado (bebera, caira)"]
     
-    FUT --> FP["Futuro do Presente: certo adiante (bebera, levantara)"]
+    FUT --> FP["Futuro do Presente: certo adiante (beberá, levantará)"]
     FUT --> FPR["Futuro do Preterito: sob condicao (beberia, levantaria)"]
 ```
 
@@ -176,7 +176,7 @@ flowchart TD
 
 ---
 
-## Conjugação dos Modelos Regulares: Levantar, Beber e Cair
+## Conjugação dos Modelos: Levantar, Beber e Cair
 
 Para que o candidato visualize a flexão prática das desinências verbais, analisamos os modelos regulares das três conjugações nos tempos fundamentais do modo indicativo.
 
@@ -187,7 +187,7 @@ A primeira conjugação caracteriza-se pela vogal temática *-a-*. No presente d
 A segunda conjugação adota a vogal temática *-e-*. No presente do indicativo, manifestam-se *bebo*, *bebes*, *bebe*, *bebemos*, *bebeis* e *bebem*. No pretérito imperfeito, a continuidade passada expressa-se pelo sufixo *-ia-*, gerando *bebia*, *bebias*, *bebia*, *bebíamos*, *bebíeis* e *bebiam*. No futuro do pretérito condicional, temos *beberia*, *beberias*, *beberia*, *beberíamos*, *beberíeis* e *beberiam*.
 
 ### Paradigma da 3ª Conjugação: Verbo CAIR (-ir)
-A terceira conjugação adota a vogal temática *-i-*. No presente, surgem *caio*, *cais*, *cai*, *caímos*, *caís* e *caem*. No pretérito perfeito, temos *caí*, *caíste*, *caiu*, *caímos*, *caístes* e *caíram*. No pretérito mais-que-perfeito, a anterioridade passada expressa-se em *caíra*, *caíras*, *caíra*, *caíramos*, *caíreis* e *caíram*. No futuro do pretérito, projeta-se *cairia*, *cairias*, *cairia*, *cairíamos*, *cairíeis* e *cairiam*.
+A terceira conjugação adota a vogal temática *-i-*. Atenção: *cair* é verbo **irregular** (o radical alterna entre *ca-* e *cai-*, como em *caio* e *caia*, e o acento marca o hiato); o modelo regular da 3ª conjugação é *partir*. Ainda assim, vale conhecê-lo de cor. No presente, surgem *caio*, *cais*, *cai*, *caímos*, *caís* e *caem*. No pretérito perfeito, temos *caí*, *caíste*, *caiu*, *caímos*, *caístes* e *caíram*. No pretérito mais-que-perfeito, a anterioridade passada expressa-se em *caíra*, *caíras*, *caíra*, *caíramos*, *caíreis* e *caíram*. No futuro do pretérito, projeta-se *cairia*, *cairias*, *cairia*, *cairíamos*, *cairíeis* e *cairiam*.
 
 ```mermaid Comparativo dos Paradigmas Verbais
 flowchart LR

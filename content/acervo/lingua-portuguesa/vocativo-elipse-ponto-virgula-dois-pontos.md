@@ -75,7 +75,7 @@ A **elipse** consiste na omissão de um termo que não foi formalmente enunciado
 O **zeugma**, por sua vez, é uma espécie particular de elipse. Ele se caracteriza pela omissão de uma palavra ou expressão que **já foi expressamente citada** em uma oração anterior dentro do mesmo período:
 - O primeiro grupo produziu compostos voláteis; o segundo, substâncias sólidas. (Omissão do verbo "produziu", já expresso na primeira oração).
 - O pai foi lavrador *pobre* no interior; o filho, oficial respeitado na capital. (Omissão do verbo "foi").
-- Durante a semana, *viajei* a serviço e *ficava* no alojamento; no domingo de descanso, preferia ir ao *teatro*, *jogar* *xadrez* ou comparecer a *festas* familiares antes da balada noturna. (Omissão de verbo de ação).
+- No feriado, *viajei* para o interior; no sábado, à capital, para as *festas* e a balada noturna. (Omissão do verbo "viajei", já expresso na primeira oração).
 
 Quando a elipse ou o zeugma envolve a supressão de uma forma verbal, a pontuação culta recorre à chamada **vírgula vicária** (ou vírgula de zeugma). Esse sinal substitui o verbo omitido, demarcando a elipse verbal para garantir clareza e ritmo ao período.
 
@@ -94,7 +94,7 @@ A tabela a seguir sistematiza as diferenças entre as figuras de omissão e o pa
 | Zeugma | Omissão de termo já enunciado anteriormente. | Mencionada de forma expressa no próprio texto. | Padrão formal para marcar o verbo reiterado. | Os veteranos buscavam reconhecimento; os novatos, aprendizado. |
 | Coexistência de regras | Combinação de coordenação e omissão verbal. | Verbo expresso na oração inicial da série. | Vírgula comum coordena orações; vicária marca o verbo. | O pai era advogado, o filho, médico, o neto, engenheiro. |
 
-Em enunciados com várias orações coordenadas contíguas, podem coexistir vírgulas com funções distintas. Na frase "O pai era advogado, o filho, médico, o neto, engenheiro", as vírgulas após "advogado" e "médico" separam as orações coordenadas entre si, ao passo que as vírgulas após "filho" e "neto" exercem função vicária, marcando o verbo de ligação omitido ("era"). Esse mecanismo também se harmoniza com as garantias do art. 6º da Constituição ao estruturar direitos sociais sucessivos.
+Em enunciados com várias orações coordenadas contíguas, podem coexistir vírgulas com funções distintas. Na frase "O pai era advogado, o filho, médico, o neto, engenheiro", as vírgulas após "advogado" e "médico" separam as orações coordenadas entre si, ao passo que as vírgulas após "filho" e "neto" exercem função vicária, marcando o verbo de ligação omitido ("era").
 
 ## O emprego do ponto e vírgula
 
@@ -142,8 +142,9 @@ As principais hipóteses normativas de emprego dos dois-pontos compreendem:
    - O atleta realizou exercícios *físicos* intensos: desejava liberar endorfina e superar suas marcas na pista.
    - A forma como enxergamos a preservação ambiental define o futuro das cidades: a poluição por plástico e o *vazamento* de resíduos ameaçam ecossistemas e poluem os rios urbanos.
 2. **Introduzir oração subordinada substantiva apositiva**: funciona como um aposto em formato de oração completa, esclarecendo um substantivo abstrato antecedente:
-   - A rotina exigia renúncias diárias em prol de uma arte paciente: a culinária tradicional regional, que não se entrega como simples *mercadoria*.
-   - A tese sociológica analisava duas *proposições* e *afirmações* sobre os *casais* contemporâneos e partia de uma *proposição* *falsa*: a de que a vida conjugal sobreviveria por *milagre*, sem *privacidade* e sem diálogo constante.
+   - O curso de culinária tinha uma exigência: que cada aluno levasse o próprio avental.
+   - A tese partia de uma *proposição* falsa: que a vida conjugal dos *casais* sobreviveria sem diálogo constante.
+   - Só restava uma saída à defesa: recorrer da decisão. (Oração apositiva reduzida de infinitivo).
 3. **Introduzir discurso direto ou citação literal**: com verbos de elocução (dizer, perguntar, responder, ordenar), os dois-pontos preparam a reprodução textual da fala alheia, habitualmente entre aspas ou travessão:
    - O gerente advertiu a equipe: "A disciplina é o alicerce de nossas vitórias".
 4. **Introduzir enumerações e apostos distributivos**: discrimina os componentes de um conjunto citado no período:

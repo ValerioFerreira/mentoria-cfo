@@ -61,7 +61,7 @@ Foca no **código**: a linguagem fala dela mesma. Um dicionário explicando uma 
 
 ### Poética
 
-Foca na **mensagem**: valoriza a forma, o som, o ritmo, as imagens e as figuras. Aparece em poemas, letras de música e em slogans bem construídos. Pode estar em textos não literários, como "Pense. Pense Bem. Pense Bombril." (rima e repetição).
+Foca na **mensagem**: valoriza a forma, o som, o ritmo, as imagens e as figuras. Aparece em poemas, letras de música e em slogans bem construídos. Pode estar em textos não literários, como "Pense. Pense Bem. Pense Bombril." (repetição e aliteração do som /p/ e /b/).
 
 > [!bizu] Pergunta-chave para cada função
 > Quem fala de si? **Emotiva**. A quem se dirige para pedir algo? **Conativa**. Do mundo? **Referencial**. Do próprio texto ou da língua? **Metalinguística**. Do contato? **Fática**. Do jeito de dizer? **Poética**.
@@ -115,7 +115,7 @@ Há ainda um uso curioso do português antigo: palavras como "cousas" (hoje, "co
 
 ## Quando o texto se resume a uma só função
 
-Textos curtos costumam ter uma função clara: o aviso rural "Cuidado: cão bravo" é conativo; o gráfico de preços do último ano é referencial; o diário de um estagiário é emotivo. Já o texto de um **legislador** é referencial e injuntivo ao mesmo tempo: informa o que a lei diz e ordena o comportamento. Num artigo que informe "o prazo é de cinquenta dias", predomina a referencial.
+Textos curtos costumam ter uma função clara: o aviso rural "Cuidado: cão bravo" é conativo; o gráfico de preços do último ano é referencial; o diário de um estagiário é emotivo. Já o texto de um **legislador** combina a função referencial e a conativa: informa o que a lei diz e ordena o comportamento (por isso, como tipo de texto, é chamado de injuntivo). Num artigo que informe "o prazo é de cinquenta dias", predomina a referencial.
 
 > [!exemplo] Três textos, três funções
 > - "O vento sopra do mar e o sol se esconde." — poética, se o foco for a imagem; referencial, se o foco for informar o clima. O contexto decide.

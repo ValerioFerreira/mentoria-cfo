@@ -93,7 +93,7 @@ Em ambos os casos o fato é o mesmo; o que muda é o ponto de partida do racioc�
 >
 > **Reescrita equivalente (oposição):** "O treinamento era intenso, mas os candidatos não desistiram."
 >
-> **Reescrita equivalente (concessão com "mesmo que" no passado):** "Mesmo com treinamento intenso, os candidatos não desistiram."
+> **Reescrita equivalente (concessão com a locução "mesmo com" + substantivo):** "Mesmo com treinamento intenso, os candidatos não desistiram."
 >
 > Perceba que o sentido se mantém: o treinamento era duro e, ainda assim, ninguém desistiu.
 
@@ -218,7 +218,7 @@ Alguns autores recorrem à beleza de uma imagem, à música de uma cena ou ao me
 Os operadores são parte de um conjunto maior chamado **coesão textual**. Além deles, três mecanismos ligam as frases:
 
 - **Referenciação**: pronomes e expressões que retomam algo já dito ("o gerente... ele... o oficial").
-- **Substituição**: troca de uma palavra por sinônimo, hiperônimo ou expressão equivalente, para evitar repetição ("a instituição... a instituição").
+- **Substituição**: troca de uma palavra por sinônimo, hiperônimo ou expressão equivalente, para evitar repetição ("a universidade... a instituição", em vez de repetir "a universidade").
 - **Repetição**: retomada deliberada de uma palavra para dar ênfase ou clareza.
 
 Os operadores cuidam da **sequenciação**: dizem em que direção o texto vai. Se a questão pergunta "que elemento retoma o termo X?" é referenciação; se pergunta "que relação o conectivo estabelece?" é operador. Em provas de reescrita, é comum que a mudança do conectivo exija ajuste do pronome ou do tempo verbal, e vice-versa.
