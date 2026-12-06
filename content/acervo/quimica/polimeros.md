@@ -35,7 +35,7 @@ Na **adição**, a ligação π se abre e os carbonos se ligam em cadeia, sem pe
 
     n CH₂=CHX → –(CH₂–CHX)ₙ–
 
-Na **condensação**, cada união libera uma molécula pequena. O PET é um poliéster, formado de um diácido e um diol; o náilon é uma poliamida, usada em cordas e tecidos. A **baquelite** vem da condensação do fenol com o formaldeído e é usada em cabos e peças elétricas. As **poliuretanas** formam espumas de colchões e isolantes.
+Na **condensação**, cada união libera uma molécula pequena. O PET é um poliéster, formado de um diácido e um diol; o náilon é uma poliamida, usada em cordas e tecidos. A **baquelite** vem da condensação do fenol com o formaldeído e é usada em cabos e peças elétricas. As **poliuretanas** também crescem por etapas, mas pela reação de um diisocianato com um diol, sem liberar molécula pequena; formam espumas de colchões e isolantes.
 
 > [!resolvido] Achar o monômero
 > Enunciado: qual monômero forma –(CH₂–CHCl)ₙ–?

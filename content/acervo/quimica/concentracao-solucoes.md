@@ -223,7 +223,7 @@ Muitos problemas dão a concentração de um íon e pedem a quantidade do compos
 
 Calculada a concentração, o preparo segue sempre a mesma ordem. Pesa-se o soluto em balança, transfere-se tudo, sem perdas, para um balão volumétrico e dissolve-se com parte da água. Completa-se até a linha do menisco, tampa-se o balão e homogeneíza-se, invertendo-o várias vezes. Quando o reagente é líquido, mede-se volume em vez de massa. Para obter 49 g de ácido sulfúrico puro (d = 1,84 g/mL), medem-se 49 / 1,84 ≈ 26,6 mL; em reagente com pureza menor que 100%, divide-se ainda pela fração em massa.
 
-Quanto à solubilidade, lembre-se de que o cálculo só faz sentido se o soluto se dissolver por inteiro: nitratos e sais de sódio, potássio e amônio são solúveis em água, enquanto os haletos de prata são praticamente insolúveis.
+Quanto à solubilidade, lembre-se de que o cálculo só faz sentido se o soluto se dissolver por inteiro: nitratos e sais de sódio, potássio e amônio são solúveis em água, enquanto o cloreto, o brometo e o iodeto de prata são praticamente insolúveis (o fluoreto de prata, ao contrário, é solúvel).
 
 ## Mapa da seção
 

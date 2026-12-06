@@ -107,7 +107,7 @@ A partícula **beta** (β⁻) é um **elétron** criado no núcleo, representado
 
     ¹₀n → ¹₁p + ⁰₋₁e + antineutrino
 
-O antineutrino não tem carga, tem massa quase nula e praticamente não interage com a matéria. Ele foi previsto para explicar a energia do decaimento beta, na teoria formulada por Enrico Fermi na década de 1930. A beta é muito mais veloz que a alfa, ioniza menos e **penetra mais**: atravessa papel e é detida por uma lâmina fina de alumínio ou por plástico.
+O antineutrino não tem carga, tem massa quase nula e praticamente não interage com a matéria. Ele foi proposto por Wolfgang Pauli, em 1930, para explicar a energia do decaimento beta, e incorporado à teoria de Enrico Fermi em 1934. A beta é muito mais veloz que a alfa, ioniza menos e **penetra mais**: atravessa papel e é detida por uma lâmina fina de alumínio ou por plástico.
 
 Existe ainda a **beta positiva**, o **pósitron** (⁰₊₁e), emitido quando um próton se converte em nêutron. Ele tem a massa do elétron e carga oposta. Ao encontrar um elétron, os dois se aniquilam e produzem radiação gama, princípio usado em exames de tomografia.
 

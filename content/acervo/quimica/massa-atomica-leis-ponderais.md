@@ -76,7 +76,7 @@ O cobre tem dois isótopos estáveis: o de massa 62,93 u, com 69,15% dos átomos
 > 3. Resolva: 11,01 − 1,00x = 10,81, logo x = 0,20.
 > **Resposta:** cerca de 20% de boro-10 e 80% de boro-11.
 
-Dois testes rápidos conferem o resultado: a média precisa ficar **entre** as massas dos isótopos e mais próxima do mais abundante. A abundância das fontes naturais varia um pouco; por isso as tabelas trazem a massa atômica com incerteza ou arredondada. Use sempre os valores dados no enunciado.
+Dois testes rápidos conferem o resultado: a média precisa ficar **entre** as massas dos isótopos e, quando há só dois isótopos, mais próxima do mais abundante. A abundância das fontes naturais varia um pouco; por isso as tabelas trazem a massa atômica com incerteza ou arredondada. Use sempre os valores dados no enunciado.
 
 ## Massa Molecular, Massa Fórmula e Contagem de Átomos
 
@@ -248,7 +248,7 @@ O quadro reúne grandezas e leis.
 
 - Uma unidade de massa atômica é 1/12 da massa de um átomo de carbono-12.
 - Número de massa é a contagem de prótons e nêutrons; massa atômica é média ponderada.
-- A média isotópica fica sempre mais próxima do isótopo mais abundante.
+- Com dois isótopos, a média fica mais próxima do mais abundante; com vários, nem sempre (estanho: 118,71, embora o mais abundante seja o ¹²⁰Sn).
 - Massa molecular e massa-fórmula somam as massas de todos os átomos, inclusive da água de hidratação.
 - Gás com massa molar acima de 29 g/mol é mais denso que o ar.
 - Lavoisier exige sistema fechado para que a balança registre a conservação.

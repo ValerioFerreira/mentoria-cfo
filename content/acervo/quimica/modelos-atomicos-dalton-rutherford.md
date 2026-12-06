@@ -126,9 +126,9 @@ As partículas alfa sofrem pequeno desvio rumo à placa negativa por causa de su
 
 ## O experimento de espalhamento de Rutherford e o modelo planetário
 
-Em 1911, Ernest Rutherford, Hans Geiger e Ernest Marsden realizaram o experimento crucial da folha de ouro. O objetivo era verificar se a carga positiva do átomo era difusa, como afirmava Thomson.
+Entre 1909 e 1913, Hans Geiger e Ernest Marsden, sob a orientação de Ernest Rutherford, realizaram os experimentos da folha de ouro; Rutherford publicou a interpretação, o modelo nuclear, em 1911. O objetivo era verificar se a carga positiva do átomo era difusa, como afirmava Thomson.
 
-Eles bombardearam uma lâmina finíssima de ouro (espessura de 0,0001 mm) com partículas alfa emitidas por uma fonte de polônio. Ao redor da folha, colocaram uma tela fluorescente de sulfeto de zinco (ZnS). Toda vez que uma partícula alfa atingia a tela, produzia-se uma cintilação visível.
+Eles bombardearam uma lâmina finíssima de ouro (espessura de 0,0001 mm) com partículas alfa emitidas por uma fonte radioativa (derivados do rádio). Ao redor da folha, colocaram uma tela fluorescente de sulfeto de zinco (ZnS). Toda vez que uma partícula alfa atingia a tela, produzia-se uma cintilação visível.
 
 Pelo modelo de Thomson, as partículas alfa deveriam atravessar a lâmina quase em linha reta com desvios insignificantes. No entanto, os resultados observados foram surpreendentes:
 1. Mais de 99,9% das partículas alfa atravessaram a folha de ouro em linha reta sem sofrer desvios.

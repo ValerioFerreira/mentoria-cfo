@@ -119,7 +119,7 @@ Os nomes usuais vêm, em muitos casos, da origem natural do composto. A tabela r
 
 Os ácidos de cadeia longa, de origem em gorduras, são chamados **graxos**, como o ácido palmítico (hexadecanoico) e o esteárico (octadecanoico). Os sais deles com sódio são sabões.
 
-Nos nomes usuais de ácidos e derivados, as posições podem ser indicadas por letras gregas: o carbono vizinho à carboxila é o **alfa**, o seguinte, **beta**. O ácido 2-aminoetanoico é a glicina, o aminoácido mais simples, e todos os aminoácidos que formam proteínas são α-aminoácidos, com o NH₂ no carbono vizinho à carboxila.
+Nos nomes usuais de ácidos e derivados, as posições podem ser indicadas por letras gregas: o carbono vizinho à carboxila é o **alfa**, o seguinte, **beta**. O ácido 2-aminoetanoico é a glicina, o aminoácido mais simples, e todos os aminoácidos que formam proteínas são α-aminoácidos, com o grupo amino no carbono vizinho à carboxila (na prolina, esse nitrogênio é uma amina secundária, NH, presa num anel).
 
 ## Aromáticos com funções
 

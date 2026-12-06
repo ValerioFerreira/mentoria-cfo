@@ -123,7 +123,7 @@ A tabela organiza os valores.
 > [!atencao] Use o valor do enunciado
 > Se a questão informar 22,4 L/mol, 25 L/mol ou 20 L/mol, use o dado. O 22,4 vale somente para gás, a 0 °C e 1 atm. Líquidos e sólidos não obedecem a essa regra.
 
-Para líquidos e sólidos, o volume molar existe, mas cada substância tem o seu, calculado pela densidade: Vₘ = M / d. A água líquida ocupa cerca de 18 mL por mol, mais de mil vezes menos que o vapor nas CNTP.
+Para líquidos e sólidos, o volume molar existe, mas cada substância tem o seu, calculado pela densidade: Vₘ = M / d. A água líquida ocupa cerca de 18 mL por mol, mais de mil vezes menos que 1 mol de gás ideal nas CNTP (22,4 L). Nessas condições a água nem é gás: é sólida ou líquida.
 
 ### Densidade de um gás
 

@@ -35,3 +35,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral (MÉDIA, escolhida por ser de cálculo). Refeitos: 1 u, massas das partículas e defeito de massa (12,099 u), média do cobre 63,55 u, abundâncias do boro (20/80%), tabela de massas (Al2(SO4)3 342; CuSO4·5H2O 249,5), massa de um átomo de Fe (9,27e-23 g), 90 g de água = 5 mol, Lavoisier (HCl + NaOH 76,5 g; CaCO3 -> 44 g de CO2), Proust (tabela C/O; 900 g de água = 100 g de H), proporções múltiplas, exercício Mg/O (80 g de óxido; sobra 12 g). Fixação: gabaritos conferidos; a tec_2033588 (fora do cache desta seção) foi conferida no cache da seção do mol, gabarito B correto. Sem correções.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas. Ver r2/_correcoes/quimica.md.

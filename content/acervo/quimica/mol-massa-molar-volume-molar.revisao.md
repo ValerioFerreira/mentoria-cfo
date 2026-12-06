@@ -36,3 +36,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral (MÉDIA, maior risco). Conferidos: definição do mol de 2019 (6,02214076e23 exatos), contagens internas (H2SO4, Al2(SO4)3, O3), CO2 do extintor 150 mol, 180 g de água (6,0e24 moléculas; 1,2e25 H), NH3 x O2, M do ar ≈ 29, M = 44 por 0,25 mol, 0,9 g de água, volumes molares (22,4/22,7/24,5 L), densidades do CO2 e do CH4, 112 L de NH3, conversões de unidades e de volume, densidade por deslocamento (2,7 g/mL), tonel 160 kg, exercício integrado (4 mol; 89,6 L; 1,96 g/L). Fixação: gabaritos conferidos com o banco. Sem correções.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas. Ver r2/_correcoes/quimica.md.

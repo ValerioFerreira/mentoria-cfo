@@ -121,3 +121,35 @@
 ## `quimica/separacao-misturas`
 - CORRIGIDO [MEDIA] exemplo de líquidos miscíveis com ebulições distantes usava água e óleo, que são imiscíveis — prova: https://openstax.org/books/chemistry-2e/pages/11-3-solubility (água e óleo: imiscíveis) — exemplo trocado por água e etilenoglicol (100 °C e cerca de 197 °C), miscíveis.
 - CORRIGIDO [BAIXA] resolvido "Quatro componentes" com cinco no enunciado (ferro, areia, sal, água, óleo) — prova: contagem do enunciado — título passa a "Cinco componentes em um frasco".
+
+## `quimica/classificacao-reacoes`
+- CORRIGIDO [MEDIA] combustão dada como fora dos quatro tipos, mas a queima de substância simples também é síntese — prova: https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions (combustão tratada como oxirredução; síntese = duas substâncias formam uma) — a frase passa a valer só para a queima do metano e acrescenta C + O₂ → CO₂ como combustão e síntese ao mesmo tempo.
+
+## `quimica/concentracao-solucoes`
+- CORRIGIDO [MEDIA] "haletos de prata" insolúveis, mas o AgF é solúvel — prova: https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions (Tabela 4.1: Cl⁻, Br⁻, I⁻ insolúveis com Ag⁺; F⁻ só insolúvel com grupo 2, Pb²⁺, Fe³⁺) — "cloreto, brometo e iodeto de prata", com o fluoreto como solúvel.
+
+## `quimica/corrosao`
+- CORRIGIDO [MEDIA] +0,40 V do O₂/OH⁻ apresentado como valor de meio neutro — prova: https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials (+0,401 V com OH⁻ padrão; +1,229 V em meio ácido); conta de Nernst: 1,229 − 0,0592 × 7 ≈ +0,82 V em pH 7 (coerente com o −0,41 em pH 7 da linha da água) — célula da tabela: "+0,40 com OH⁻ 1 mol/L; cerca de +0,82 em pH 7". A conclusão do texto (O₂ + água corroem) se mantém e fica mais forte.
+
+## `quimica/massa-atomica-leis-ponderais`
+- CORRIGIDO [MEDIA] "a média fica sempre mais próxima do isótopo mais abundante" — prova: https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=Sn (Sn: 118,710; mais abundante ¹²⁰Sn, 32,58%; a média fica mais perto de 118/119) — teste rápido e "Para fixar" restritos a dois isótopos, com o estanho como contraexemplo. Resolvidos (Cu, B) têm dois isótopos e seguem certos.
+
+## `quimica/modelos-atomicos-dalton-rutherford`
+- CORRIGIDO [MEDIA] folha de ouro datada de 1911 com fonte de polônio — prova: https://www.chemteam.info/Chem-History/GM-1909.html (Geiger e Marsden, Proc. Roy. Soc. A 82, 1909; fontes: emanação de rádio e rádio C) — "Entre 1909 e 1913, Geiger e Marsden, sob orientação de Rutherford…; Rutherford publicou a interpretação em 1911"; fonte passa a "derivados do rádio". Nós "Rutherford (1911)" dos diagramas referem-se ao modelo e ficaram.
+- DUVIDA [MEDIA] roda de palhetas, quatro elementos, raios canais — fora do escopo desta rodada (só DUVIDA ALTA); não conferido.
+
+## `quimica/mol-massa-molar-volume-molar`
+- CORRIGIDO [MEDIA] água líquida comparada com "o vapor nas CNTP", que não existe a 0 °C e 1 atm — prova: https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams (diagrama de fases da água) e conta 22,4 L ÷ 0,018 L ≈ 1 240 — comparação passa a ser com 1 mol de gás ideal nas CNTP (22,4 L, convenção da seção mantida), com a observação de que nelas a água é sólida ou líquida.
+
+## `quimica/nomenclatura-funcoes`
+- CORRIGIDO [MEDIA] todos os aminoácidos das proteínas com NH₂ no carbono α, mas a prolina é amina secundária em anel — prova: https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids (19 dos 20 são aminas primárias; prolina tem N e Cα num anel pirrolidínico) — "grupo amino" no carbono α, com a prolina (NH em anel) como exceção.
+
+## `quimica/oxidos`
+- CORRIGIDO [MEDIA] óxidos ácidos "reagem com água formando ácidos" sem exceção, mas o SiO₂ não reage — prova: https://www.chemguide.co.uk/inorganic/period3/oxidesh2o.html (SiO₂ fracamente ácido: não reage com água, reage com bases fortes) — "em geral" + exceção da sílica no texto e no item do "Para fixar".
+
+## `quimica/polimeros`
+- CORRIGIDO [MEDIA] poliuretanas no parágrafo da condensação, mas se formam sem eliminar molécula pequena — prova: https://openstax.org/books/organic-chemistry/pages/31-4-step-growth-polymers (poliuretanas: crescimento por etapas, diol + diisocianato) — frase diz que crescem por etapas, de diisocianato + diol, sem liberar molécula pequena. Questão da Fixação não afirma condensação: sem mudança.
+
+## `quimica/emissoes-radioativas`
+- CORRIGIDO [BAIXA] antineutrino "previsto na teoria de Fermi" — prova: https://www.pp.rhul.ac.uk/~ptd/TEACHING/PH2510/pauli-letter.html (carta de Pauli de 04/12/1930; teoria de Fermi de 1934 incorporou a partícula) — "proposto por Wolfgang Pauli, em 1930, … incorporado à teoria de Enrico Fermi em 1934".
+- DUVIDA [BAIXA] alimento irradiado não fica radioativo (energia × dose) — fora do escopo desta rodada; não conferido.

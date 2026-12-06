@@ -41,7 +41,7 @@ São formados por **metais com Nox baixo** (+1, +2 e, às vezes, +3), em geral i
 
 ### Óxidos ácidos ou anidridos
 
-São formados por **ametais** e por metais com Nox **alto**, como o cromo no `CrO₃`. Têm ligações covalentes. Reagem com água formando ácidos e com bases formando sal e água:
+São formados por **ametais** e por metais com Nox **alto**, como o cromo no `CrO₃`. Têm ligações covalentes. Em geral reagem com água formando ácidos e com bases formando sal e água; a sílica (`SiO₂`) é a exceção conhecida: não reage com água, mas reage com bases fortes. Exemplos:
 
     SO₃ + H₂O → H₂SO₄
     SO₂ + H₂O → H₂SO₃
@@ -151,7 +151,7 @@ flowchart TD
 ### Para fixar
 - Óxido é binário com oxigênio como mais eletronegativo; OF₂ não é óxido.
 - Óxido básico reage com ácido e, em alguns casos, com água formando base.
-- Óxido ácido reage com base e com água formando ácido.
+- Óxido ácido reage com base e, em geral, com água formando ácido (a sílica, `SiO₂`, não reage com água).
 - Al₂O₃ e ZnO são anfóteros.
 - CO, NO e N₂O são neutros.
 - Peróxidos têm oxigênio com Nox −1.

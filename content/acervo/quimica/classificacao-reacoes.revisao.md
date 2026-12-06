@@ -35,3 +35,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral (BASE, escolhida para completar 1 em 3). Conferidos: síntese/decomposição total e parcial, pirólise/fotólise/eletrólise e equações, filas de reatividade de metais e ametais, exemplos Fe/CuSO4, Mg/HCl, Na/H2O, Cl2/NaBr, forças motrizes da dupla troca, tabela de solubilidade e exceções, oxirredução por tipo de reação, exercício integrado (KClO3, Zn/AgNO3, Cu/MgCl2, BaCl2/Na2SO4). Fixação: gabaritos conferidos com o banco. Sem correções.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas. Ver r2/_correcoes/quimica.md.

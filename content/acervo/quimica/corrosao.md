@@ -30,7 +30,7 @@ Os principais oxidantes são o oxigênio do ar e a água. A tabela mostra os pot
 | --- | --- | --- |
 | Fe²⁺ + 2 e⁻ → Fe | −0,45 | referência do ferro |
 | 2 H₂O + 2 e⁻ → H₂ + 2 OH⁻ | −0,41 em pH 7 | água como oxidante |
-| O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻ | +0,40 | oxigênio em meio neutro ou básico |
+| O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻ | +0,40 com OH⁻ 1 mol/L; cerca de +0,82 em pH 7 | oxigênio em meio neutro ou básico |
 | O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O | +1,23 | oxigênio em meio ácido |
 
 O ferro quase não se oxida só com água sem oxigênio, porque os dois potenciais são muito próximos. Com **oxigênio e água** juntos, a diferença é grande e a corrosão avança.

@@ -103,7 +103,7 @@ A classificação por tipo convive com outra: há ou não **transferência de el
 - **Dupla troca** não é oxirredução: os íons só mudam de par.
 - **Síntese e decomposição** podem ser ou não. Em CaO + H₂O → Ca(OH)₂ nenhum Nox muda; em 2 Mg + O₂ → 2 MgO, muda.
 
-A **combustão** é uma oxirredução com liberação de calor, em geral com O₂. A queima completa do metano é CH₄ + 2 O₂ → CO₂ + 2 H₂O. Ela não se encaixa nos quatro desenhos anteriores.
+A **combustão** é uma oxirredução com liberação de calor, em geral com O₂. A queima completa do metano é CH₄ + 2 O₂ → CO₂ + 2 H₂O, que não se encaixa nos quatro desenhos anteriores. Já a queima de uma substância simples, como C + O₂ → CO₂, é ao mesmo tempo combustão e síntese.
 
 > [!pegadinha] Armadilhas comuns
 > Número de átomos e massa se conservam em toda reação balanceada. Número de moléculas, não: em 2 H₂ + O₂ → 2 H₂O, três moléculas viram duas. Outra troca frequente é chamar de síntese qualquer reação que use O₂, mesmo quando saem dois produtos.
