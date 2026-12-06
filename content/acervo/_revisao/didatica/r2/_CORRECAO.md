@@ -95,3 +95,30 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 |---|---|---|---|
 | direito-administrativo__f2-01 | 18 | 06/12 | concluído: 11 corrigidos, 3 retiradas, 11 adiados (cobertura), 2 falsos. Para o dono: multa civil na indisponibilidade (ADIs 7156/7236) pode estar desatualizada em prescricao-geral-intercorrente e improbidade-administrativa-base |
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
+
+## Estado em 06/12/2026, 12h30 (retomada)
+- Primeira fila: **403/403 seções tratadas** (todos os ERRO de todas as prioridades). Dúvidas pendentes jurídicas e de
+  ciências tratadas em lote próprio (registros "## Retomada das dúvidas (06/12/2026)" no fim de cada `_correcoes/<disc>.md`).
+- Segunda fila: direito-administrativo__f2-01 concluído; estatistica__f2-01 com 17/18 (cortado pelo limite de uso).
+  Faltam ~290 seções (`acervo_correcoes.py --fila2 --status`).
+- PDFs do CFO BM remontados (102 OK na conferência; `build_material.py --concurso CBMPE_OFICIAL`), índice e espelho
+  `web/content/acervo/_pdfs-index.json` atualizados; conferência independente: 765 seções com o título na página indicada,
+  sha256 e páginas iguais ao índice; `materialForSegments` (MATERIAL_ACERVO=on, só local) liga 813 trechos às seções certas.
+  **Remontar de novo os PDFs afetados ao fim da segunda fila.** Questões das Fixações exportadas da produção (só leitura):
+  `npx tsx scripts/material-questoes.ts --acervo-pdf --remoto`.
+- Banco local de desenvolvimento (`prisma dev`, porta 51218) subiu **vazio** (sem tabelas): não migrado nem semeado.
+- Testes do site: typecheck OK; `npm run test` 687/688 (falha o integration `commerce/access` — plano de parceiro, sem
+  relação com o acervo); `npm run lint` 9 erros antigos fora do acervo.
+- Questões a retirar: `content/questoes/retiradas-duvida.json` (509). Aplicar na produção só com OK do dono e backup < 24 h.
+
+### Decisões do dono pendentes
+1. Estabilidade em PE: Estatuto (10 anos, sem revogação) × Lei 14.751/2023 (3 anos) — qual ensinar como vigente.
+2. Portaria SDS 395/2015: talvez revogada (boletim SDS de 27/02/2016); sem fonte oficial.
+3. Filiação do militar agregado: Res. TSE 23.609/2019, art. 9º-A, § 6º (Res. 23.729/2024) parece dispensar filiação; TSE recusa conexão.
+4. Pampa "0,4%": provavelmente errado (≈3% em UCs; ≈0,6% proteção integral); falta o painel CNUC/MMA.
+5. Primeiros socorros (três pontas, prancha longa): AHA 2024 inacessível; texto mantido.
+6. PowerPoint: caneta Ctrl+P (seção) × Ctrl+C (página pt-BR da Microsoft).
+7. Fórmula da garantia adicional (manual do TCU × letra do art. 59, § 5º): o comentário mostra as duas leituras.
+8. Multa civil na indisponibilidade (ADIs 7156/7236): conferir prescricao-geral-intercorrente e improbidade-administrativa-base.
+9. Confiabilidade: ~45 correções de Português por análise gramatical (sem fonte aberta); 3 de Inglês só com Wiktionary/Wikipedia;
+   Súmulas 17 e 18 do STM só em fonte secundária; ADI 1021 não aberta.
