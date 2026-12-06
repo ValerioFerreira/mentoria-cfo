@@ -44,9 +44,9 @@ A dízima é mista quando há algarismos não periódicos (antiperíodo) entre a
 | Dízima mista | Antiperíodo e período | Montagem prática | Fração obtida | Forma simplificada |
 | :--- | :--- | :--- | :--- | :--- |
 | 0,55333... | antiperíodo 55, período 3 | (553 - 55) / 900 | 498/900 | 83/150 |
-| 0,60666... | antiperíodo 60, período 6 | (606 - 60) / 900 | 546/900 | 91/150 (ou 182/300) |
+| 0,60666... | antiperíodo 60, período 6 | (606 - 60) / 900 | 546/900 | 91/150 |
 | 0,1666... | antiperíodo 1, período 6 | (16 - 1) / 90 | 15/90 | 1/6 |
-| 6,4531212... | antiperíodo 453, período 12 | 6 + (45312 - 453) / 99000 | 6 + 44859/99000 | 638859/99000 |
+| 6,4531212... | antiperíodo 453, período 12 | 6 + (45312 - 453) / 99000 | 6 + 44859/99000 = 638859/99000 | 212953/33000 |
 
 > [!bizu]
 > Regra do geratriz: Numerador = (até o fim do primeiro período) - (parte que não repete). Denominador = 9 para cada casa periódica e 0 para cada casa do antiperíodo. Em 0,60666..., calcula-se (606 - 60) / 900 = 546/900.

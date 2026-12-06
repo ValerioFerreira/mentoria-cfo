@@ -115,7 +115,7 @@ As penas precisam ser consultadas no artigo correspondente, pois este mapa sinte
 | Início e efeito temporal | 15 e 20 | Ato oficial; aumento de 1/3 em crime de paz |
 | Traição e auxílio ao inimigo | 355 a 359 | Agente, natureza do apoio e finalidade |
 | Motim e incitamento | 368 a 371 | Concurso, liderança, armas e presença do inimigo |
-| Cobardia e fuga | 362, 364 e 365 | Temor, dever descumprido ou fuga |
+| Cobardia e fuga | 363, 364 e 365 | Temor, dever descumprido ou fuga |
 | Deveres de comando | 372 a 381 | Recursos militares, vigilância e perda por culpa |
 
 ### Para fixar

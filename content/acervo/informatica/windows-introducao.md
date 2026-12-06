@@ -99,7 +99,7 @@ As novidades podem ser agrupadas em visual, organização do trabalho e recursos
 
 ### Recursos técnicos
 
-- **Sensor de Armazenamento**: remove automaticamente arquivos temporários e itens antigos da Lixeira, conforme a configuração.
+- **Sensor de Armazenamento**: remove automaticamente arquivos temporários e itens antigos da Lixeira, conforme a configuração. Não é novidade do Windows 11: já existia no Windows 10 e foi mantido.
 - **Auto HDR e DirectStorage**: recursos herdados dos consoles Xbox. O primeiro amplia cores e contraste em jogos compatíveis; o segundo reduz o tempo de carregamento em unidades SSD (armazenamento de estado sólido) rápidas.
 - **Energia**: opções renovadas para prolongar a bateria de notebooks.
 - **Processadores ARM**: melhor suporte a essa arquitetura, comum em aparelhos leves de alta autonomia.

@@ -26,7 +26,10 @@ Todos podem ser abertos pela pesquisa do menu Iniciar ou fixados na barra de tar
 
 O **Bloco de Notas** é um editor de **texto simples**, que grava por padrão arquivos **.txt**. Texto simples tem só caracteres, sem informação de aparência. Por isso é usado para anotações rápidas, para abrir arquivos de configuração e de registro (.ini, .cfg, .log), para editar *scripts* e para **retirar a formatação** de um texto copiado de outro lugar.
 
-No Windows 11, ele ganhou visual novo, modo escuro, **várias guias** na mesma janela, desfazer em vários níveis e verificação ortográfica. Versões recentes acrescentaram formatação leve baseada em *Markdown*. Em questões que o contrastam com processadores de texto, ele continua sendo o editor sem negrito, fontes variadas por trecho ou imagens. Atalhos úteis: **Ctrl + S** (salvar), **Ctrl + F** (localizar) e **Ctrl + H** (substituir).
+No Windows 11, ele ganhou visual novo, modo escuro, **várias guias** na mesma janela, desfazer em vários níveis e verificação ortográfica. Versões recentes (a partir de 2025) acrescentaram formatação leve baseada em *Markdown*: **negrito**, itálico, *links*, listas e títulos, que podem ser desligados nas configurações do aplicativo. Mesmo assim, ele não tem fontes variadas por trecho nem imagens e segue bem mais simples que um processador de texto. Atalhos úteis: **Ctrl + S** (salvar), **Ctrl + F** (localizar) e **Ctrl + H** (substituir).
+
+> [!atencao] Regra anterior
+> Até 2025, o Bloco de Notas não aplicava negrito nem itálico: era só texto simples. Questões mais antigas o descrevem como editor sem nenhuma formatação.
 
 Mudar a fonte no Bloco de Notas altera apenas a **exibição** de todo o texto: o arquivo .txt não guarda essa escolha.
 

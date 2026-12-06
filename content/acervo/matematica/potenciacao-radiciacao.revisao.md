@@ -39,3 +39,6 @@ Correções: 6 frases reescritas (direcionamento), 13 nomes de banca generalizad
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Aprovada por amostra: exercícios resolvidos de 15 seções de maior risco recalculados sem erro; esta seção entrou na aprovação por amostra da importância MÉDIA/BASE.
+
+# Correção pós-auditoria — 2026-12-06
+2 achados conferidos: 1 corrigidos, 0 falsos, 1 dúvidas (baixa, não tratada). Ver r2/_correcoes/matematica.md.

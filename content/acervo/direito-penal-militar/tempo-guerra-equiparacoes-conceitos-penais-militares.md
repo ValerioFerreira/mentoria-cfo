@@ -76,7 +76,7 @@ Os artigos 11 a 19 regulam a submissão de forças aliadas e preceitos correlato
 - **Militares estrangeiros (art. 11)**: a Lei nº 14.688/2023 assentou que militares estrangeiros em comissão ou estágio em instituições militares brasileiras submetem-se à lei penal militar nacional, respeitados tratados e convenções internacionais. A regra incide no âmbito das Forças Armadas federais, inexistindo persecução penal militar estadual.
 - **Defeito no ato de incorporação ou matrícula (art. 14)**: irregularidades no ingresso formal nas fileiras (como impedimento pessoal não declarado) não afastam a incidência da lei penal militar, salvo se o defeito era conhecido ou formalmente arguido antes da prática da conduta criminosa.
 - **Crimes contra país aliado (art. 18)**: atos cometidos contra nação engajada em guerra contra inimigo comum do Brasil submetem-se ao CPM se cometidos por brasileiro ou em território nacional ou ocupado.
-- **Infrações disciplinares e contravenções (art. 19)**: transgressões regulamentares possuem natureza estritamente administrativa. No Direito Penal Militar inexistem contravenções penais e não se comina pena de multa.
+- **Infrações disciplinares e contravenções (art. 19)**: o art. 19 deixa fora do Código as infrações dos regulamentos disciplinares, que têm natureza administrativa. À parte esse artigo, o CPM não prevê contravenções penais, e a multa não está entre as penas principais do art. 55.
 
 ## Equiparação ao serviço ativo e prerrogativas da inatividade
 
@@ -136,7 +136,7 @@ A tabela sintetiza as principais definições normativas consolidadas no Código
 - **Presença do inimigo (art. 25)**: fato praticado em zona de efetivas operações bélicas ou em situação de hostilidade iminente.
 - **Nacional e estrangeiro (art. 26)**: apátridas e brasileiros que perderam a nacionalidade equiparam-se a estrangeiros.
 - **Servidores da Justiça Militar (art. 27)**: contempla magistrados, servidores públicos e auxiliares. A exclusão dos membros do Ministério Público afasta a configuração de crime militar em ofensas direcionadas a promotores militares fora de contexto específico.
-- **Concorrência de normas (art. 28)**: crimes contra a segurança externa e instituições militares definidos no CPM excluem os de mesma natureza de outras leis. Por força da Lei nº 7.710/1983 e do artigo 109, IV, da CF, crimes contra a segurança externa do País competem à Justiça Federal.
+- **Concorrência de normas (art. 28)**: crimes contra a segurança externa e instituições militares definidos no CPM excluem os de mesma natureza de outras leis. Assim, o crime contra a segurança externa previsto no CPM prevalece sobre figura semelhante de lei comum e, por ser crime militar, é julgado pela Justiça Militar.
 
 Por fim, a Lei nº 14.688/2023 inseriu o inciso VI no parágrafo único do artigo 1º da Lei nº 8.072/1990, instituindo os **crimes hediondos militares** por identidade típica com a lei comum: homicídio qualificado (art. 205, § 2º), estupro (art. 232), latrocínio (art. 242, § 3º), extorsão qualificada pela morte (art. 243, § 2º), extorsão mediante sequestro (art. 244), epidemia com morte (art. 292, § 1º) e envenenamento com morte (art. 293, § 2º).
 

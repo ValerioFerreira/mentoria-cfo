@@ -137,7 +137,7 @@ flowchart LR
 
 ## Radiciação e Propriedades dos Radicais
 
-A radiciação é a operação inversa da potenciação. Indagar o valor da raiz enésima de um número `b` consiste em encontrar um número real `x` que, elevado ao expoente `n`, produza exatamente `b`: `ⁿ√b = x` se, e somente se, `xⁿ = b`.
+A radiciação é a operação inversa da potenciação. Indagar o valor da raiz enésima de um número `b` consiste em encontrar um número real `x` que, elevado ao expoente `n`, produza exatamente `b`: `ⁿ√b = x` se, e somente se, `xⁿ = b`. Quando o índice `n` é par, exige-se ainda `b ≥ 0` e `x ≥ 0`.
 - **Terminologia Formal**: no símbolo `ⁿ√b`, o número `n` denomina-se **índice**, o valor `b` chama-se **radicando** e o símbolo `√` é o **radical**.
 - **Condições de Existência no Conjunto Real (ℝ)**:
   - Se o índice `n` for **ímpar**, o radicando pode ser positivo, nulo ou negativo. Exemplo: `³√8 = 2` e `³√(-8) = -2`.

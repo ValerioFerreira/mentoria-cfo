@@ -46,7 +46,7 @@ Considere como os prefixos operam em orações completas:
 - *The diver remained submerged underwater for forty minutes.* (O mergulhador permaneceu submerso debaixo d'água por quarenta minutos.)
 
 > [!bizu]
-> Observe a assimilação fonética do prefixo negativo *in-*: antes de consoantes bilabiais *b* e *p*, utiliza-se *im-* (*impatient, balance -> imbalance*); antes da consoante líquida *l*, surge *il-* (*legal -> illegal*); antes do som rótico *r*, emprega-se *ir-* (*responsible -> irresponsible*). Essa regra fonológica evita ambiguidades de pronúncia.
+> Observe a assimilação fonética do prefixo negativo *in-*: antes das consoantes bilabiais *b*, *p* e *m*, utiliza-se *im-* (*impatient, balance -> imbalance, mortal -> immortal*); antes da consoante líquida *l*, surge *il-* (*legal -> illegal*); antes do som rótico *r*, emprega-se *ir-* (*responsible -> irresponsible*). Essa regra fonológica evita ambiguidades de pronúncia.
 
 ## Morfologia Derivacional: Sufixos e Transposição Gramatical
 
@@ -109,7 +109,7 @@ O sufixo *-ness* vincula-se a adjetivos para convertê-los em substantivos abstr
 ### Para fixar
 
 - Prefixos mudam o sentido; sufixos costumam mudar a classe da palavra.
-- *In-* vira *im-* antes de *b* e *p*, *il-* antes de *l* e *ir-* antes de *r*.
+- *In-* vira *im-* antes de *b*, *p* e *m*, *il-* antes de *l* e *ir-* antes de *r*.
 - *-less* indica ausência: *harmless* é inofensivo.
 - *-ness* forma substantivos abstratos a partir de adjetivos.
 - *-ing* pode ser verbo contínuo, substantivo (gerúndio) ou adjetivo.

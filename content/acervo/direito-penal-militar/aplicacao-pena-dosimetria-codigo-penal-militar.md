@@ -204,7 +204,7 @@ O crime continuado (ou continuidade delitiva) constitui ficção jurídica conce
 > - Aplica-se a reprimenda de apenas um dos delitos (se idênticos) ou a mais severa, acrescida da fração legal exasperadora de um sexto a dois terços.
 > - O parágrafo único admite a exasperação até o triplo diante de crimes dolosos violentos cometidos contra vítimas diversas.
 
-A redação atual aboliu a restrição histórica que vedava a continuidade delitiva em crimes contra bens personalíssimos com vítimas diversas. Atualmente, os crimes dolosos perpetrados com violência ou grave ameaça contra vítimas distintas admitem a aplicação da continuidade qualificada (parágrafo único), autorizando o aumento da reprimenda até o triplo, desde que favoráveis os vetores judiciais de culpabilidade e antecedentes.
+A redação atual aboliu a restrição histórica que vedava a continuidade delitiva em crimes contra bens personalíssimos com vítimas diversas. Atualmente, os crimes dolosos perpetrados com violência ou grave ameaça contra vítimas distintas admitem a aplicação da continuidade qualificada (parágrafo único), autorizando o aumento da reprimenda até o triplo. Para fixar esse aumento, o juízo considera a culpabilidade, os antecedentes, a conduta social, a personalidade, os motivos e as circunstâncias, e observa os §§ 1º e 2º do art. 79-A e o art. 81.
 
 ## A revogação da pena indeterminada do art. 78
 

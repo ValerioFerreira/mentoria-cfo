@@ -36,3 +36,6 @@ Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generaliza
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: leitura instrumental, top-down/bottom-up, ordem SVO, skimming/scanning/inferência, conectivos, ressalvas (may/allegedly), paráfrase, gêneros e movimentos retóricos, texto próprio analisado e exercício resolvido (gabarito C confere). Parecer antigo atendido (exemplos próprios). Corrigido: 'More than 120 volunteers' interpretado como '120 e poucos' → 'mais de 120'; 'sinônimos do tipo spy e surveillance' (não são sinônimos) → 'palavras do mesmo campo, como spy (espião, espionar) e surveillance (vigilância)'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões AOCP resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria — 2026-12-06
+1 achados conferidos: 1 corrigidos, 0 falsos, 0 dúvidas. Ver r2/_correcoes/lingua-inglesa.md.

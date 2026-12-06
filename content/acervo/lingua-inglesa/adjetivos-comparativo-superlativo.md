@@ -75,13 +75,13 @@ Quando vários adjetivos qualificam o mesmo substantivo em posição atributiva 
 
 Dois aspectos de alta relevância sintática nas provas envolvem a relação funcional entre substantivos e adjetivos: o uso de substantivos na qualidade de modificadores nominais e a substantivação de adjetivos precedidos pelo artigo definido *the*.
 
-No primeiro caso, um substantivo atua como atributo pré-nominal de outro substantivo. Ao exercer essa função caracterizadora, o substantivo atributivo comporta-se como adjetivo. Por conseguinte, ele deve permanecer rigorosamente no singular, mesmo quando expressa ideia pluralizada.
+No primeiro caso, um substantivo atua como atributo pré-nominal de outro substantivo. Ao exercer essa função caracterizadora, o substantivo atributivo comporta-se como adjetivo. Por isso, em regra, ele fica no singular, mesmo quando expressa ideia pluralizada. Há exceções consagradas no plural, como *sales department* (departamento de vendas), *arms race* (corrida armamentista) e *systems analyst* (analista de sistemas).
 
 Exemplos de substantivos qualificadores no singular:
 - *Emergency service* (serviço de emergência)
 - *Flight attendant* (comissário de bordo)
 - *Police department* (departamento de polícia)
-- *Shoe store* (loja de sapatos — grafado no singular *shoe*, nunca *shoes store*)
+- *Shoe store* (loja de sapatos — a forma usual é *shoe*, no singular)
 - *Defense weapon* (arma de defesa)
 
 O segundo caso ocorre quando o artigo definido *the* precede um adjetivo desacompanhado de substantivo. Essa estrutura substantiva o adjetivo, que passa a representar a coletividade de indivíduos portadores daquela condição ou característica social.
@@ -239,7 +239,7 @@ flowchart TD
 
 1. **Invariabilidade essencial**: os adjetivos em inglês permanecem idênticos em gênero e número, nunca recebendo desinência plural em *-s*.
 2. **Posição atributiva versus predicativa**: os adjetivos antecedem substantivos (*structural flaw*) ou seguem verbos copulativos e sensoriais (*feels confident*).
-3. **Substantivo atuando como adjetivo**: quando um substantivo qualifica outro substantivo, deve figurar no singular (*emergency crew*).
+3. **Substantivo atuando como adjetivo**: quando um substantivo qualifica outro substantivo, em regra fica no singular (*emergency crew*), com poucas exceções consagradas (*sales department*).
 4. **Substantivação coletiva com *the***: o artigo *the* seguido de adjetivo refere-se à classe de pessoas e rege verbo na terceira pessoa do plural (*The vulnerable are assisted*).
 5. **Particípios *-ing* versus *-ed***: a terminação *-ing* qualifica a causa ativa do estímulo (*exhausting exercise*), ao passo que *-ed* denota a emoção sentida (*exhausted worker*).
 6. **Comparativo de superioridade**: monossílabos e dissílabos em *-y* recebem *-er than* (ou *-ier than*), enquanto adjetivos longos recebem *more than*.

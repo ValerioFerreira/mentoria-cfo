@@ -12,7 +12,7 @@ fontes: ["Código Penal Militar (Decreto-Lei nº 1.001/1969, arts. 205 a 208) �
 notas: "direito-penal-militar/a09/s01: Estudo dos crimes contra a vida no Código Penal Militar: homicídio simples, privilegiado, qualificado e culposo (arts. 205 e 206); qualificadoras objetivas e subjetivas; qualificadora funcional e da situação de serviço; competência do Tribunal do Júri nos crimes dolosos contra a vida de civil (art. 125, § 4º da CF/88 c/c art. 9º, § 1º do CPM); reflexos da Lei nº 14.688/2023 na hediondez militar (Lei nº 8.072/1990); perdão judicial no homicídio culposo; instigação ao suicídio (art. 207) e o crime de genocídio (art. 208)."
 costura: "nenhuma"
 origem: [{"trecho": "direito-penal-militar/a09/s01", "partes": "todas"}]
-blocos: [{"titulo": "Homicídio doloso militar: artigo 205 do CPM", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Competência nos crimes dolosos contra a vida de civil", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "A hediondez militar sob a Lei nº 14.688/2023", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Homicídio culposo militar: artigo 206 do CPM", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Instigação ou auxílio ao suicídio ou automutilação: artigo 207", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Genocídio militar: artigo 208 do CPM", "trecho": "direito-penal-militar/a09/s01"}]
+blocos: [{"titulo": "Homicídio doloso militar: artigo 205 do CPM", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Competência nos crimes dolosos contra a vida de civil", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "A hediondez militar sob a Lei nº 14.688/2023", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Homicídio culposo militar: artigo 206 do CPM", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Provocação direta ou auxílio a suicídio: artigo 207", "trecho": "direito-penal-militar/a09/s01"}, {"titulo": "Genocídio militar: artigo 208 do CPM", "trecho": "direito-penal-militar/a09/s01"}]
 ---
 A tutela da pessoa humana constitui o núcleo valorativo central de qualquer ordenamento jurídico. No Direito Penal Militar, o Título IV da Parte Especial do Código Penal Militar (Decreto-Lei nº 1.001/1969) abre-se com o Capítulo I, dedicado aos crimes contra a vida: homicídio, instigação ao suicídio e genocídio.
 
@@ -168,7 +168,7 @@ A Lei nº 14.688/2023 incluiu o § 3º no art. 206 do Código Penal Militar:
 
 O **perdão judicial** aplica-se quando o militar sofre abalo físico incapacitante ou trauma moral profundo (como no disparo acidental que vitima o próprio filho ou colega próximo). A sentença extingue a punibilidade sem gerar reincidência.
 
-## Instigação ou auxílio ao suicídio ou automutilação: artigo 207
+## Provocação direta ou auxílio a suicídio: artigo 207
 
 O art. 207 do CPM incrimina a participação na autodestruição alheia:
 - **Induzimento:** fazer nascer na vítima a ideia suicida antes inexistente;
@@ -177,7 +177,7 @@ O art. 207 do CPM incrimina a participação na autodestruição alheia:
 
 A pena é de reclusão de 2 a 6 anos se o suicídio se consumar. A sanção é duplicada (§ 1º) se o delito for cometido por motivo egoístico, ou se a vítima for menor de idade ou possuir capacidade de resistência diminuída.
 
-A Lei nº 14.688/2023 introduziu o § 2º, punindo a provocação indireta ao suicídio: aplicar maus-tratos de forma desumana a militar subordinado, levando-o ao suicídio, punido com detenção de 1 a 4 anos. Se o suicídio apenas for tentado e resultar lesão grave, a pena diminui de um a dois terços (§ 3º).
+O § 2º, que já existia na redação original, pune a provocação indireta ao suicídio: infligir maus-tratos desumanos e reiterados a alguém sob sua autoridade ou dependência, levando-o ao suicídio. A Lei nº 14.688/2023 elevou essa pena de detenção de 1 a 3 anos para detenção de 1 a 4 anos. Se o suicídio apenas for tentado e resultar lesão grave, a pena diminui de um a dois terços (§ 3º).
 
 ## Genocídio militar: artigo 208 do CPM
 

@@ -244,8 +244,8 @@ Dessa linearidade direta decorrem as conversões usuais do mercado financeiro e 
 | **Ao mês (a.m.)** | Ao ano (a.a.) | Multiplicar por 12 | 2,5% a.m. = 30% a.a. |
 
 > [!bizu]
-> **Taxas Proporcionais são Exclusivas do Regime Simples**
-> A proporcionalidade direta e linear de taxas só é válida no regime de juros simples. No regime de juros compostos, a conversão entre períodos diferentes exige o conceito de taxas equivalentes com exponenciação.
+> **No regime simples, proporcional é o mesmo que equivalente**
+> Só no regime de juros simples a taxa proporcional produz o mesmo montante que a taxa original, ou seja, é também equivalente. No regime de juros compostos, a taxa proporcional ainda aparece (por exemplo, ao converter uma taxa nominal), mas a conversão que mantém o montante exige taxas equivalentes, calculadas com potência.
 
 ## Juros comerciais versus juros exatos
 

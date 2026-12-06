@@ -32,7 +32,7 @@ A redação do § 1º do artigo 9º do Código Penal Militar consagra a regra ge
 A Lei nº 9.299/1996 havia inserido originariamente um parágrafo único no artigo 9º do CPM, remetendo esses delitos à Justiça Comum. Mais tarde, a Lei nº 13.491/2017 conferiu a redação do § 1º, prevendo expressamente a competência do Tribunal do Júri. A Lei nº 14.688/2023, por sua vez, deu nova redação ao § 2º. O § 1º permaneceu com o texto vigente desde a Lei de 2017. O dispositivo que sofreu veto presidencial na reforma de 2023 foi o § 3º.
 
 No plano constitucional, cabe destacar uma distinção basilar entre a jurisdição militar estadual e a federal:
-- **Militares Estaduais (PM e CBM)**: o artigo 125, § 4º, da Carta da República disciplina a Justiça Militar Estadual e contém ressalva categórica: "competindo ao tribunal do júri quando a vítima for civil". Dessa forma, para policiais e bombeiros militares estaduais, a competência do Júri possui assento constitucional expresso e inafastável.
+- **Militares Estaduais (PM e CBM)**: o artigo 125, § 4º, da Carta da República disciplina a Justiça Militar Estadual e contém ressalva categórica: "ressalvada a competência do júri quando a vítima for civil". Dessa forma, para policiais e bombeiros militares estaduais, a competência do Júri possui assento constitucional expresso e inafastável.
 - **Militares das Forças Armadas (Marinha, Exército e Aeronáutica)**: o artigo 124 da Constituição Federal, ao regular a Justiça Militar da União, não inseriu qualquer ressalva retirando da esfera militar federal o julgamento dos crimes dolosos contra a vida de civis.
 
 Diante desse silêncio constitucional, juristas renomados como Cícero Robson Coimbra Neves e ministros do Superior Tribunal Militar debatem a constitucionalidade do § 1º quando aplicado indistintamente aos militares federais. Sustentam que a Constituição outorgou à Justiça Militar da União o julgamento de todos os crimes militares definidos em lei, sem ressalva para o Júri. O STM acolheu essa tese incidentalmente em decisões isoladas durante operações de Garantia da Lei e da Ordem (GLO).
@@ -94,8 +94,8 @@ A tabela abaixo confronta o regramento de competência aplicável a cada carreir
 | Militar das Forças Armadas | Vítima civil (nos contextos do § 2º, incisos I a III) | Justiça Militar da União (JMU) | CPM, art. 9º, § 2º |
 | Militar Estadual ou Federal | Vítima militar da ativa | Justiça Militar (Estadual ou da União) | CPM, art. 9º, II, "a" |
 
-> [!atencao] Vítima militar da ativa não vai ao Júri
-> A competência do Tribunal do Júri delineada no artigo 9º, § 1º, do CPM e no artigo 125, § 4º, da CF incide **apenas quando a vítima for civil**. Caso um policial militar ou bombeiro militar cometa homicídio doloso contra outro militar da ativa (ainda que de folga), o julgamento competirá privativamente à Justiça Militar (Estadual ou da União), perante o Conselho de Justiça, inexistindo deslocamento para o Tribunal do Júri!
+> [!atencao] Vítima militar da ativa: em regra, Justiça Militar
+> A ressalva do Júri no artigo 9º, § 1º, do CPM e no artigo 125, § 4º, da CF vale **apenas quando a vítima for civil**. Se um policial militar ou bombeiro militar mata dolosamente outro militar da ativa, o crime é militar pelo art. 9º, II, "a", e o julgamento cabe à Justiça Militar, perante o Conselho de Justiça. Atenção à divergência explicada abaixo: para o STF e o STJ, fato entre militares de folga, fora de lugar sujeito à administração militar e sem relação com a função, não é crime militar e vai à Justiça Comum.
 
 ## O veto ao § 3º: crimes sexuais e violência doméstica militar
 
@@ -138,6 +138,6 @@ flowchart TD
 - A autodefesa de instalações e missões militares contra civis submete o homicídio doloso à Justiça Militar da União (inciso II).
 - As operações de Garantia da Lei e da Ordem (GLO) e atuações sob o Código Brasileiro de Aeronáutica e Código Eleitoral atraem a competência da JMU (inciso III).
 - Os três incisos do § 2º são hipóteses alternativas, bastando o amoldamento a uma delas para firmar a competência da Justiça Militar da União.
-- Se a vítima do homicídio for militar da ativa, o crime é sempre da competência da Justiça Militar, inexistindo julgamento pelo Tribunal do Júri.
+- Se a vítima do homicídio for militar da ativa, a regra é a competência da Justiça Militar (CPM, art. 9º, II, "a"); para o STF e o STJ, fato entre militares de folga e sem nexo com a função vai à Justiça Comum.
 - A proposta de inclusão do § 3º no artigo 9º (crimes sexuais e violência doméstica fora do quartel) foi vetada pelo Presidente da República na Lei 14.688/2023.
 - Violência física praticada por militar contra sua companheira militar nas dependências de unidade militar configura crime militar de competência da Justiça Militar.

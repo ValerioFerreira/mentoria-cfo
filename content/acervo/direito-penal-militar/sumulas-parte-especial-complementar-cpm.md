@@ -169,7 +169,7 @@ Os crimes de dano dos arts. 259 a 266 separam dano simples, dano qualificado e d
 > II - em razão de ofício, emprêgo ou profissão.
 
 > [!atencao]
-> No crime de dano no Código Penal Militar (arts. 259 a 266), preste muita atenção à natureza do bem atingido e ao elemento subjetivo: o dano simples (art. 259) tem pena de detenção até seis meses, mas o dano em material ou aparelhamento de guerra ou de utilidade militar (art. 262) eleva a pena para reclusão de um a seis anos, e o dano em navio de guerra, aeronave ou instalação militar (art. 263) chega a reclusão de três a dez anos. A modalidade culposa (art. 266) aplica-se exclusivamente aos crimes dos arts. 262 a 265, não havendo previsão de dano culposo para o dano simples ou qualificado (arts. 259 e 261).
+> No crime de dano no Código Penal Militar (arts. 259 a 266), preste muita atenção à natureza do bem atingido e ao elemento subjetivo: o dano simples (art. 259) tem pena de detenção até seis meses, mas o dano em material ou aparelhamento de guerra ou de utilidade militar (art. 262) eleva a pena para reclusão de um a seis anos, o dano em navio de guerra ou navio mercante em serviço militar (art. 263) chega a reclusão de três a dez anos, e o dano em aeronave, quartel ou outra instalação militar (art. 264) tem reclusão de dois a dez anos. A modalidade culposa (art. 266) aplica-se exclusivamente aos crimes dos arts. 262 a 265, não havendo previsão de dano culposo para o dano simples ou qualificado (arts. 259 e 261).
 
 O art. 267 trata de usura pecuniária ou real em situação de abuso de necessidade ou inexperiência, com detenção de seis meses a dois anos. A lei prevê aumento de um terço quando o agente é superior hierárquico, militar de serviço ou funcionário público nas condições legais. Não basta a existência de juros ou negócio oneroso: a exploração da circunstância e os demais elementos do tipo devem aparecer.
 
@@ -196,7 +196,7 @@ O art. 276 trata de perigo decorrente de violação de regra de segurança relat
 | 275–276 | Material de socorro e aparelho militar | Destinação do equipamento e violação de segurança |
 | 277 | Resultado agravador | Lesão grave ou morte e elemento subjetivo legal |
 
-Os arts. 278 a 281 cuidam de praga, embriaguez e perigo na condução de veículo, além de omissão relacionada a acidente. O art. 279 pune dirigir veículo em estado de embriaguez ou sob efeito de substância que altere a capacidade psicomotora nas condições do dispositivo. O art. 280 trata de perigo resultante de violação de regra de trânsito ou navegação. O art. 281 pune deixar o local do acidente para fugir à responsabilidade penal ou civil; a infração pode ocorrer sem que o agente tenha causado o acidente culposamente, pois o núcleo é o afastamento com finalidade de evasão. A lei ressalva a situação de quem se afasta para prestar socorro à vítima.
+Os arts. 278 a 281 cuidam de praga, embriaguez e perigo na condução de veículo, além de omissão relacionada a acidente. O art. 279 pune dirigir veículo em estado de embriaguez ou sob efeito de substância que altere a capacidade psicomotora nas condições do dispositivo. O art. 280 trata de perigo resultante de violação de regra de trânsito ou navegação. O art. 281 pune quem, dirigindo veículo motorizado sob administração militar, causa acidente que fere alguém, ainda que sem culpa, e em seguida se afasta do local sem socorrer a vítima que precisa de ajuda (detenção de seis meses a um ano, sem prejuízo das penas do homicídio ou da lesão). O parágrafo único isenta de prisão em flagrante quem não foge e presta ou providencia socorro à vítima.
 
 Os arts. 282 a 289 tratam de transportes e comunicações. Abarcam perigo de desastre ferroviário e ataques ou interferências que coloquem em risco aeronave, navio, viatura ou outro transporte militar; dano ou lançamento de projétil contra veículo; interrupção ou perturbação de serviço de utilidade militar; e comprometimento de sistemas de comunicação. As penas dependem do meio, da intenção, da ocorrência de desastre e dos resultados. O art. 289 prevê tratamento relacionado a calamidade pública. Em uma questão, não basta reconhecer “perigo no transporte”: identifique se houve atentado, desastre, projétil, interferência em serviço ou interrupção de comunicação.
 
@@ -205,7 +205,7 @@ Os arts. 292 a 297 tutelam a saúde pública e o abastecimento seguro. Incluem e
 O art. 290, embora situado em capítulo correlato, é referência importante para a Súmula 14 do STM: traz o crime de tráfico, posse ou uso de entorpecente em lugar sujeito à administração militar. A Lei nº 14.688/2023 incluiu hipóteses específicas, como apresentar-se para o serviço sob efeito de droga e agravamento em contexto de serviço, além de figura de tráfico. Não se deve citar a redação antiga isoladamente. Como a súmula do STM trata da inaplicabilidade da Lei de Drogas na Justiça Militar da União, é necessário distinguir o âmbito do enunciado da interpretação constitucional e jurisprudencial aplicável ao caso concreto.
 
 > [!pegadinha]
-> A fuga do local prevista no art. 281 não exige que o condutor tenha causado culposamente o acidente: o foco é afastar-se para escapar à responsabilidade. A prestação de socorro deve ser lida conforme a ressalva do próprio dispositivo.
+> A fuga do local prevista no art. 281 não exige que o condutor tenha causado culposamente o acidente: o núcleo é afastar-se sem socorrer a vítima. Quem permanece e presta socorro não comete o crime e fica isento de prisão em flagrante.
 
 ## Administração da Justiça Militar
 
@@ -262,5 +262,5 @@ Os arts. 352 a 354 tratam, respectivamente, de sonegação ou inutilização de 
 - A coisa achada deve ser restituída ou entregue à autoridade no prazo de quinze dias para afastar a figura do art. 249, parágrafo único.
 - O art. 251, § 2º, restringe a natureza militar das modalidades equiparadas de estelionato, e não a do caput.
 - Dano culposo só existe quando previsto expressamente nos dispositivos aplicáveis (art. 266 do CPM).
-- O art. 281 mira a evasão de responsabilidade após acidente de trânsito, mesmo sem culpa pela sua ocorrência.
+- O art. 281 pune afastar-se sem socorrer a vítima de acidente de trânsito, mesmo sem culpa pela sua ocorrência.
 - Na denunciação caluniosa exige-se ciência da inocência do imputado, enquanto no falso testemunho a retratação antes da sentença extingue a punibilidade (art. 346, § 2º).

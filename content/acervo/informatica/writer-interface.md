@@ -55,7 +55,7 @@ Em 2010, a instituição Oracle comprou a Sun Microsystems. Diante de incertezas
 
 ## O padrão aberto Open Document Format e visão geral da suíte
 
-O LibreOffice Writer é distribuído sob a licença livre GNU Lesser General Public License (LGPLv3+), garantindo quatro liberdades: executar para qualquer fim, estudar o código, redistribuir cópias e modificar o software. Trata-se de um aplicativo multiplataforma disponível para Windows, Linux e macOS.
+O LibreOffice Writer é distribuído sob a licença livre Mozilla Public License v2.0 (MPL 2.0), garantindo quatro liberdades: executar para qualquer fim, estudar o código, redistribuir cópias e modificar o software. Trata-se de um aplicativo multiplataforma disponível para Windows, Linux e macOS.
 
 A base técnica da suíte é o padrão Open Document Format for Office Applications (ODF), mantido pela OASIS e padronizado internacionalmente pela norma ISO/IEC 26300. Um arquivo ODF é um pacote comprimido em formato ZIP contendo arquivos de marcação XML, imagens e folhas de estilo organizadas.
 
@@ -111,7 +111,7 @@ A Barra de Menus do LibreOffice 7 Writer é formada por exatamente 11 menus hori
 | **Exibir** | Visualização na tela e painéis | Marcas de Formatação, Barra Lateral, Navegador, Réguas, Zoom |
 | **Inserir** | Inclusão de objetos e quebras | Quebra de Página, Imagem, Tabela, Seção, Hiperlink, Nota de Rodapé |
 | **Formatar** | Atributos visuais diretos no conteúdo | Texto (Negrito/Itálico), Parágrafo, Limpar Formatação Direta |
-| **Estilo** | Gestão de estilos padronizados | Aplicar Estilo, Gerenciar Estilos, Novo Estilo da Seleção |
+| **Estilos** | Gestão de estilos padronizados | Aplicar Estilo, Gerenciar Estilos, Novo Estilo da Seleção |
 | **Tabela** | Matrizes tabulares e cálculos | Inserir Tabela, Linhas, Colunas, Mesclar Células, Fórmula (F2) |
 | **Formulário** | Controles interativos de preenchimento | Caixa de Texto, Botão de Opção, Caixa de Seleção, Modo de Projeto |
 | **Ferramentas** | Utilidades de suporte e linguística | Ortografia, Idioma, Contagem de Palavras, Mala Direta, Opções |
@@ -119,7 +119,7 @@ A Barra de Menus do LibreOffice 7 Writer é formada por exatamente 11 menus hori
 | **Ajuda** | Documentação e suporte institucional | Guia do Usuário, O que é isto?, Sobre o LibreOffice |
 
 > [!bizu]
-> Menus autônomos no Writer: O Writer dispõe dos menus fixos **Estilo**, **Tabela** e **Formulário** na barra principal. No Word, essas funcionalidades estão dispersas em guias contextuais móveis ou dentro da guia Inserir.
+> Menus autônomos no Writer: O Writer dispõe dos menus fixos **Estilos**, **Tabela** e **Formulário** na barra principal. No Word, essas funcionalidades estão dispersas em guias contextuais móveis ou dentro da guia Inserir.
 
 ## A Barra de Ferramentas Padrão e suas operações
 
@@ -270,18 +270,18 @@ Examinamos os conceitos estruturais do LibreOffice Writer, sua trajetória desde
 ```mermaid Síntese dos fundamentos do LibreOffice Writer
 flowchart TD
     A["LibreOffice Writer"] --> B["Padrão Aberto: ODF (.odt), suporte nativo a .docx e exportação em PDF"]
-    A --> C["Barra de Menus: 11 menus tradicionais (destaque para Estilo, Tabela e Formulário)"]
+    A --> C["Barra de Menus: 11 menus tradicionais (destaque para Estilos, Tabela e Formulário)"]
     A --> D["Atalhos em Inglês: Negrito (Ctrl+B), Sublinhado (Ctrl+U), Novo (Ctrl+N), Salvar (Ctrl+S)"]
     A --> E["Barra de Status Inferior: Contagem dinâmica, páginas, modos de seleção e controle de zoom"]
     A --> F["Seleção Vertical: Tecla Alt pressionada com o botão esquerdo do mouse"]
 ```
 
 ### Para fixar
-- O LibreOffice Writer é mantido pela The Document Foundation (TDF) sob a licença livre LGPLv3+.
+- O LibreOffice Writer é mantido pela The Document Foundation (TDF) sob a licença livre MPL 2.0.
 - A extensão nativa de gravação de texto é `.odt` (Open Document Text), pertencente à família ODF (norma ISO 26300).
 - O software possui total interoperabilidade com arquivos do Word, abrindo e salvando em `.docx` e `.doc`.
 - O botão Exportar Diretamente como PDF na Barra Padrão gera PDFs imediatos sem abrir caixas de configuração.
-- A Barra de Menus possui 11 menus: Arquivo, Editar, Exibir, Inserir, Formatar, Estilo, Tabela, Formulário, Ferramentas, Janela e Ajuda.
+- A Barra de Menus possui 11 menus: Arquivo, Editar, Exibir, Inserir, Formatar, Estilos, Tabela, Formulário, Ferramentas, Janela e Ajuda.
 - No Writer em português, Negrito é `Ctrl + B`, Itálico é `Ctrl + I` e Sublinhado é `Ctrl + U`.
 - O atalho `Ctrl + N` cria um Novo documento e `Ctrl + S` Salva o documento atual.
 - A ferramenta Clonar Formatação copia atributos visuais e suporta aplicação contínua com clique duplo.

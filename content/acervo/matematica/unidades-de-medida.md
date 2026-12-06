@@ -89,12 +89,12 @@ A sequência completa compreende: km², hm², dam², m², dm², cm² e mm². Na 
 
 ```mermaid Escala de conversão para unidades de área
 flowchart LR
-    km2["km² (×100)"] --> hm2["hm² (×100)"]
-    hm2 --> dam2["dam² (×100)"]
-    dam2 --> m2["m² (unidade)"]
-    m2 --> dm2["dm² (÷100)"]
-    dm2 --> cm2["cm² (÷100)"]
-    cm2 --> mm2["mm² (÷100)"]
+    km2["km²"] -->|"×100"| hm2["hm²"]
+    hm2 -->|"×100"| dam2["dam²"]
+    dam2 -->|"×100"| m2["m² (unidade)"]
+    m2 -->|"×100"| dm2["dm²"]
+    dm2 -->|"×100"| cm2["cm²"]
+    cm2 -->|"×100"| mm2["mm²"]
 ```
 
 | Unidade de área | Símbolo | Equivalência em m² | Aplicação agrária |
@@ -117,12 +117,12 @@ A sucessão volumétrica compreende km³, hm³, dam³, m³, dm³, cm³ e mm³. P
 
 ```mermaid Escala de conversão para volume
 flowchart LR
-    km3["km³ (×1000)"] --> hm3["hm³ (×1000)"]
-    hm3 --> dam3["dam³ (×1000)"]
-    dam3 --> m3["m³ (unidade)"]
-    m3 --> dm3["dm³ (÷1000)"]
-    dm3 --> cm3["cm³ (÷1000)"]
-    cm3 --> mm3["mm³ (÷1000)"]
+    km3["km³"] -->|"×1000"| hm3["hm³"]
+    hm3 -->|"×1000"| dam3["dam³"]
+    dam3 -->|"×1000"| m3["m³ (unidade)"]
+    m3 -->|"×1000"| dm3["dm³"]
+    dm3 -->|"×1000"| cm3["cm³"]
+    cm3 -->|"×1000"| mm3["mm³"]
 ```
 
 A correspondência entre volume e capacidade decorre de duas relações clássicas: 1 dm³ = 1 L e 1 cm³ = 1 mL. Disso decorre que 1 m³ = 1.000 dm³ = 1.000 L.

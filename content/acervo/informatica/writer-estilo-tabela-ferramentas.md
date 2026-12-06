@@ -1,6 +1,6 @@
 ---
 id: "informatica/writer-estilo-tabela-ferramentas"
-titulo: "Writer: menus Estilo, Tabela, Formulário e Ferramentas"
+titulo: "Writer: menus Estilos, Tabela, Formulário e Ferramentas"
 objetivo: "Utilizar os utilitários linguísticos do Menu Ferramentas: ortografia, sinônimos, múltiplos idiomas e contagem estatística."
 materias: ["informatica"]
 base: [{"aula": "informatica/a09", "paginas": "44-56"}]
@@ -12,15 +12,15 @@ fontes: ["The Document Foundation. Ajuda do LibreOffice Writer (help.libreoffice
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a09/s04", "partes": "todas"}]
-blocos: [{"titulo": "A Página de Rosto e a estruturação pré-textual", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Estilo: hierarquia e automação documental", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Tabela: matrizes, formatação e fórmulas matemáticas com F2", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Formulário: controles interativos e modos de trabalho", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Ferramentas: utilitários linguísticos, auditoria e contadores", "trecho": "informatica/a09/s04"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s04"}]
+blocos: [{"titulo": "A Página de Rosto e a estruturação pré-textual", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Estilos: hierarquia e automação documental", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Tabela: matrizes, formatação e fórmulas matemáticas com F2", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Formulário: controles interativos e modos de trabalho", "trecho": "informatica/a09/s04"}, {"titulo": "O Menu Ferramentas: utilitários linguísticos, auditoria e contadores", "trecho": "informatica/a09/s04"}, {"titulo": "Resolução guiada de problema", "trecho": "informatica/a09/s04"}]
 ---
-A estruturação avançada de documentos no LibreOffice Writer apoia-se em quatro menus essenciais: Estilo, Tabela, Formulário e Ferramentas. Nos órgãos públicos, os estilos padronizam portarias e manuais. As tabelas organizam inventários de materiais e efetivo. Os formulários padronizam a coleta de dados em vistorias. Por fim, os recursos linguísticos asseguram o rigor formal dos laudos periciais.
+A estruturação avançada de documentos no LibreOffice Writer apoia-se em quatro menus essenciais: Estilos, Tabela, Formulário e Ferramentas. Nos órgãos públicos, os estilos padronizam portarias e manuais. As tabelas organizam inventários de materiais e efetivo. Os formulários padronizam a coleta de dados em vistorias. Por fim, os recursos linguísticos asseguram o rigor formal dos laudos periciais.
 
-Nas provas, esses quatro menus destacam-se pela precisão conceitual. A banca cobra a hierarquia de estilos, a sintaxe de fórmulas em tabelas com sinais angulares, os controles interativos de formulários e a localização de ferramentas ortográficas. Nesta seção, estudaremos a Página de Rosto, o Menu Estilo, o Menu Tabela, o Menu Formulário e os utilitários do Menu Ferramentas.
+Nas provas, esses quatro menus destacam-se pela precisão conceitual. A banca cobra a hierarquia de estilos, a sintaxe de fórmulas em tabelas com sinais angulares, os controles interativos de formulários e a localização de ferramentas ortográficas. Nesta seção, estudaremos a Página de Rosto, o Menu Estilos, o Menu Tabela, o Menu Formulário e os utilitários do Menu Ferramentas.
 
 > [!objetivos]
 > - Configurar a Página de Rosto, controlando a numeração e a estética pré-textual do documento.
-> - Compreender a aplicação, atualização e criação de estilos estruturados pelo Menu Estilo.
+> - Compreender a aplicação, atualização e criação de estilos estruturados pelo Menu Estilos.
 > - Operar o Menu Tabela, dominando a inserção, edição e a sintaxe obrigatória de fórmulas matemáticas com a tecla F2.
 > - Caracterizar os controles de entrada de dados e modos de edição do Menu Formulário.
 > - Utilizar os utilitários linguísticos do Menu Ferramentas: ortografia, sinônimos, múltiplos idiomas e contagem estatística.
@@ -54,13 +54,13 @@ O diálogo da Página de Rosto oferece um conjunto robusto de parâmetros para d
 > [!bizu]
 > Várias páginas de rosto no mesmo arquivo: No LibreOffice Writer, é perfeitamente possível inserir múltiplas páginas de rosto em diferentes posições do documento (por exemplo, para separar partes, módulos temáticos ou capítulos volumosos), sem desconfigurar a paginação global.
 
-## O Menu Estilo: hierarquia e automação documental
+## O Menu Estilos: hierarquia e automação documental
 
-O Menu Estilo congrega as ferramentas para criação, aplicação, modificação e gerenciamento de estilos padronizados no documento. Ao invés de aplicar formatações diretas manuais isoladas parágrafo por parágrafo, o uso profissional de estilos assegura uniformidade tipográfica em todo o arquivo e viabiliza a geração automatizada de sumários e índices analíticos.
+O Menu Estilos congrega as ferramentas para criação, aplicação, modificação e gerenciamento de estilos padronizados no documento. Ao invés de aplicar formatações diretas manuais isoladas parágrafo por parágrafo, o uso profissional de estilos assegura uniformidade tipográfica em todo o arquivo e viabiliza a geração automatizada de sumários e índices analíticos.
 
 ```mermaid Hierarquia e categorias de Estilos no Writer
 flowchart TD
-    A["Menu Estilo (Atalho da Barra: F11)"] --> B["Estilos de Parágrafo: Títulos 1 a 3, Corpo de Texto, Citações"]
+    A["Menu Estilos (Atalho da Barra: F11)"] --> B["Estilos de Parágrafo: Títulos 1 a 3, Corpo de Texto, Citações"]
     A --> C["Estilos de Caractere: Ênfase, Ênfase Forte, Texto Fonte"]
     A --> D["Estilos de Página: Padrão, Primeira Página, Paisagem, Índice"]
     A --> E["Estilos de Quadro e Lista: Formatação de molduras e numerações"]
@@ -73,12 +73,12 @@ Categorias fundamentais de estilos:
 - *Estilos de Página:* Definem margens, orientação da folha, cabeçalhos e rodapés para folhas inteiras.
 - *Estilos de Quadro e Lista:* Padronizam caixas de texto flutuantes e listas numeradas.
 
-Comandos de destaque do Menu Estilo:
+Comandos de destaque do Menu Estilos:
 1. *Gerenciar Estilos (F11):* Abre a aba Estilos na Barra Lateral ou uma janela flutuante completa para catalogação e criação de novos modelos.
 2. *Novo Estilo a partir da Seleção (Shift + F11):* Permite que o operador formate manualmente um trecho de texto e, em seguida, capture todos os seus atributos estéticos para gravar um novo estilo reutilizável no documento com um nome personalizado.
 3. *Atualizar Estilo Selecionado (Ctrl + Shift + F11):* Se o operador alterar o tamanho da fonte ou a cor de um parágrafo formatado com o Estilo "Corpo de Texto", acionar esse comando faz com que todos os demais parágrafos do documento que usam o mesmo estilo sejam atualizados instantaneamente.
 
-| Comando no Menu Estilo | Tecla de atalho padrão | Ação operacional |
+| Comando no Menu Estilos | Tecla de atalho padrão | Ação operacional |
 | :--- | :--- | :--- |
 | **Título 1** | Ctrl + 1 | Aplica estilo de título primário de primeiro nível |
 | **Título 2** | Ctrl + 2 | Aplica estilo de subtítulo secundário |
@@ -218,10 +218,10 @@ Recursos do Menu Ferramentas:
 Acompanhe a aplicação dos tópicos desta seção em uma questão representativa das provas.
 
 > [!resolvido]
-> **Questão contextualizada:** Um servidor responsável pelo setor de logística e patrimônio da Defesa Civil edita uma tabela de controle de equipamentos operacionais e elabora um formulário de vistoria predial no LibreOffice Writer 7. A respeito dos recursos disponíveis nos menus Estilo, Tabela, Formulário e Ferramentas, analise as afirmativas a seguir:
+> **Questão contextualizada:** Um servidor responsável pelo setor de logística e patrimônio da Defesa Civil edita uma tabela de controle de equipamentos operacionais e elabora um formulário de vistoria predial no LibreOffice Writer 7. A respeito dos recursos disponíveis nos menus Estilos, Tabela, Formulário e Ferramentas, analise as afirmativas a seguir:
 >
 > I. Para realizar a soma simples entre as células A1 e B1 em uma tabela do LibreOffice Writer utilizando a Barra de Fórmulas acionada pela tecla `F2`, a expressão sintaticamente correta a ser digitada é `=<A1> + <B1>`.
-> II. No Menu Estilo, o comando Novo Estilo a partir da Seleção, que permite capturar as formatações do texto selecionado para gerar um novo modelo tipográfico, pode ser executado pelo atalho `Shift + F11`.
+> II. No Menu Estilos, o comando Novo Estilo a partir da Seleção, que permite capturar as formatações do texto selecionado para gerar um novo modelo tipográfico, pode ser executado pelo atalho `Shift + F11`.
 > III. O comando Ortografia e Gramática, acionado pela tecla funcional `F7`, localiza-se oficialmente no Menu Editar da barra principal do aplicativo.
 > IV. O controle Botão de Opção (Radio Button) do Menu Formulário caracteriza-se por permitir que o usuário selecione simultaneamente múltiplas alternativas dentro do mesmo grupo funcional.
 >
@@ -243,12 +243,12 @@ Acompanhe a aplicação dos tópicos desta seção em uma questão representativ
 
 ## Mapa da seção
 
-Examinamos a gestão pré-textual com a Página de Rosto, a arquitetura de estilos no Menu Estilo, as matrizes e cálculos do Menu Tabela, os controles de formulário e os utilitários linguísticos do Menu Ferramentas.
+Examinamos a gestão pré-textual com a Página de Rosto, a arquitetura de estilos no Menu Estilos, as matrizes e cálculos do Menu Tabela, os controles de formulário e os utilitários linguísticos do Menu Ferramentas.
 
 ```mermaid Síntese da seção: Estilo, Tabela, Formulário e Ferramentas
 flowchart TD
     A["Estilo, Tabela, Formulário e Ferramentas"] --> B["Página de Rosto: Conversão/inserção de capas e reinício de numeração de páginas"]
-    A --> C["Menu Estilo: Títulos 1 a 3 para sumários, F11 para gerenciar e Shift+F11 para novo estilo"]
+    A --> C["Menu Estilos: Títulos 1 a 3 para sumários, F11 para gerenciar e Shift+F11 para novo estilo"]
     A --> D["Menu Tabela: Inserir Tabela (Ctrl+F12) e Fórmulas F2 com sintaxe obrigatória =<A1>+<B1>"]
     A --> E["Menu Formulário: Modo de Projeto, Caixa de Seleção múltipla e Botão de Opção exclusivo"]
     A --> F["Menu Ferramentas: Ortografia (F7), Sinônimos (Ctrl+F7), Idioma para seleção e Contagem"]
@@ -256,7 +256,7 @@ flowchart TD
 
 ### Para fixar
 - A Página de Rosto permite inserir capas padronizadas e reiniciar a numeração de páginas no valor 1.
-- No Menu Estilo, `Ctrl + 1`, `Ctrl + 2` e `Ctrl + 3` aplicam títulos hierárquicos indispensáveis para sumários.
+- No Menu Estilos, `Ctrl + 1`, `Ctrl + 2` e `Ctrl + 3` aplicam títulos hierárquicos indispensáveis para sumários.
 - O atalho `F11` abre o gerenciador de estilos na Barra Lateral; `Shift + F11` cria um novo estilo da seleção.
 - A inserção de tabelas no Writer é realizada pelo atalho `Ctrl + F12` no Menu Tabela.
 - Cálculos em tabelas usam a tecla `F2` e exigem células entre sinais angulares: `=<A1> + <B2>`.

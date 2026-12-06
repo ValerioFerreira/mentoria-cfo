@@ -149,7 +149,7 @@ flowchart TD
 ### Para fixar
 - A razão A/B expressa a comparação por divisão entre o antecedente A e o consequente B (B ≠ 0).
 - A ordem dos termos determina a grandeza da razão; inverter termos altera o quociente para o seu recíproco.
-- Se a razão entre duas partes complementares é 1/3, a razão de uma delas para o total é 1/4.
+- Se a razão entre duas partes complementares é 1/3, a primeira é 1/4 do total e a segunda, 3/4.
 - Em toda proporção válida A/B = C/D, o produto dos meios iguala o produto dos extremos (A · D = B · C).
 - A propriedade da soma assegura que a soma dos numeradores sobre a soma dos denominadores conserva a constante k.
 - Na divisão diretamente proporcional, a constante k resulta de Total / soma dos pesos; cada cota vale peso · k.

@@ -53,14 +53,14 @@ A figura identifica os elementos.
 
 ```svg Triângulo retângulo com altura relativa à hipotenusa e projeções
 <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg">
-  <polygon points="80,200 530,200 242,45" fill="#f3f5f8" stroke="#0e1b2e" stroke-width="2"/>
-  <line x1="242" y1="45" x2="242" y2="200" stroke="#d4301f" stroke-width="2" fill="none"/>
-  <rect x="242" y="186" width="14" height="14" fill="none" stroke="#d4301f"/>
-  <text x="140" y="110" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#0e1b2e">c</text>
-  <text x="400" y="110" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#0e1b2e">b</text>
-  <text x="250" y="130" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#d4301f">h</text>
-  <text x="155" y="220" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#2563eb">n</text>
-  <text x="380" y="220" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#2563eb">m</text>
+  <polygon points="80,200 530,200 170,20" fill="#f3f5f8" stroke="#0e1b2e" stroke-width="2"/>
+  <line x1="170" y1="20" x2="170" y2="200" stroke="#d4301f" stroke-width="2" fill="none"/>
+  <rect x="170" y="186" width="14" height="14" fill="none" stroke="#d4301f"/>
+  <text x="105" y="110" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#0e1b2e">c</text>
+  <text x="360" y="100" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#0e1b2e">b</text>
+  <text x="178" y="120" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#d4301f">h</text>
+  <text x="120" y="220" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#2563eb">n</text>
+  <text x="345" y="220" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#2563eb">m</text>
   <text x="290" y="242" font-family="Public Sans, Arial, sans-serif" font-size="15" fill="#0e1b2e">a = m + n</text>
 </svg>
 ```

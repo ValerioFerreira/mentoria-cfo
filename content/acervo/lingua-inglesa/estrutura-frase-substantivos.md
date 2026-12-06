@@ -191,17 +191,16 @@ Por outro lado, substantivos com raízes históricas distintas recebem apenas a 
 
 ### Plurais Irregulares por Mutação Vocálica e Formas Especiais
 
-Determinados substantivos herdam processos do inglês antigo. Eles formam o plural por mutação da vogal interna:
+Determinados substantivos herdam processos do inglês antigo. Vários formam o plural por mutação da vogal interna:
 - *Man* → *Men*
 - *Woman* → *Women*
-- *Child* → *Children*
 - *Tooth* → *Teeth*
 - *Foot* → *Feet*
 - *Goose* → *Geese*
 - *Mouse* → *Mice*
 - *Louse* → *Lice*
-- *Ox* → *Oxen*
-- *Person* → *People*
+
+Outros têm formas especiais: *ox* → *oxen* e *child* → *children* recebem a terminação *-en*/*-ren*; *person* → *people* usa outra palavra como plural.
 
 ### Plurais Invariáveis e Palavras Estrangeiras
 
@@ -226,7 +225,7 @@ flowchart TD
     Plural --> Sib["Sibilantes (-s, -sh, -ch, -x, -z): +es (Boxes, Classes)"]
     Plural --> Y["Terminados em -y"]
     Plural --> F["Terminados em -f / -fe: -ves (Leaves, Knives)"]
-    Plural --> Irreg["Irregulares: Mutação Vocálica (Men, Children, Mice)"]
+    Plural --> Irreg["Irregulares: Mutação Vocálica (Men, Mice) e formas especiais (Children, People)"]
     Plural --> Invar["Invariáveis: Singular = Plural (Sheep, Deer, Series)"]
     Y --> Y1["Consoante + y: -ies (City → Cities)"]
     Y --> Y2["Vogal + y: +s (Boy → Boys)"]

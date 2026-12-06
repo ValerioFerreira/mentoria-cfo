@@ -56,6 +56,7 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | quimica__c01 | 12 | 06/12 07:40 | concluído: 32 corrigidos, 5 parciais, 1 falso, 1 dúvida |
 | quimica__c02 | 13 | 06/12 07:55 | concluído: 15 corrigidos, 1 dúvida (E32, CNPE 9/2026) |
 | informatica__c01 | 14 (fase A) | 06/12 08:10 | concluído: 16 corrigidos, 1 parcial, 1 falso, 4 dúvidas; tec_2775243 retirada |
+| misto__c01 | 21 (resto de Informática, Matemática, Inglês) | 06/12 08:25 | concluído: 20 corrigidos, 2 parciais |
 | biologia__c05 | 12 | 06/12 02:32 | concluído: 18 corrigidos (pólio só VIP, NT 64/2026) |
 | biologia__c06 | 19 (final) | 06/12 02:45 | concluído: 27 corrigidos; tec_1902633 e tec_1429640 retiradas. **Biologia 64/64 tratada** |
 | direito-administrativo__c04 | 14 | 06/12 02:55 | concluído: 33 corrigidos, 3 dúvidas; questão 124 retirada |

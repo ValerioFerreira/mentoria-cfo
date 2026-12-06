@@ -36,12 +36,12 @@ Essa classificação serve para eliminar alternativas. Quando uma questão afirm
 
 ## Visão geral das penas e do procedimento
 
-Todos os crimes da lei são punidos com **detenção** e multa, exceto os que têm pena diferente indicada em outras leis. As faixas são duas:
+Todos os crimes da lei são punidos com **detenção** e multa, e quase todos se distribuem em duas faixas (a exceção é a violência institucional do art. 15-A, com detenção de 3 meses a 1 ano):
 
 - **1 a 4 anos de detenção**, e multa: privações de liberdade ilegais, condução coercitiva, constrangimento do preso, invasão de domicílio, fraude processual, prova ilícita, persecução sem justa causa e outros.
 - **6 meses a 2 anos de detenção**, e multa: a maioria dos crimes ligados a comunicação, identificação, acesso aos autos e atos investigatórios.
 
-O art. 39 manda aplicar a esses crimes, no que couber, o **Código de Processo Penal** e a **Lei 9.099/1995**. Os crimes com pena máxima de até dois anos são infrações de menor potencial ofensivo (Lei 9.099/1995, art. 61), e por isso admitem transação penal nos Juizados. Para os demais, segue o rito comum, mas há possibilidade de suspensão condicional do processo e, preenchidos os requisitos, de acordo de não persecução penal (CPP, art. 28-A), porque a lei não prevê violência nem pena mínima superior a quatro anos.
+O art. 39 manda aplicar a esses crimes, no que couber, o **Código de Processo Penal** e a **Lei 9.099/1995**. Os crimes com pena máxima de até dois anos são infrações de menor potencial ofensivo (Lei 9.099/1995, art. 61), e por isso admitem transação penal nos Juizados. Para os demais, segue o rito comum, mas há possibilidade de suspensão condicional do processo e, preenchidos os requisitos, de acordo de não persecução penal (CPP, art. 28-A), porque nenhuma pena mínima chega a quatro anos. O acordo, porém, não cabe quando o crime é cometido com violência ou grave ameaça, como nos arts. 13, 22, § 1º, I, e 24.
 
 > [!pegadinha] Pena de reclusão
 > A banca troca "detenção" por "reclusão". Na Lei 13.869/2019, a pena é de detenção. A reclusão aparece em dispositivos que a lei altera de outras normas, como o crime de interceptação da Lei 9.296/1996 (art. 10 daquela lei), que tem reclusão de dois a quatro anos.
@@ -167,7 +167,7 @@ Para resolver as questões, siga quatro passos:
 1. Identifique o verbo central e o objeto (prisão, domicílio, prova, investigação).
 2. Procure o advérbio da ilegalidade (manifestamente, sem justa causa, injustificadamente).
 3. Confira quem pode praticar (autoridade judiciária, responsável pelo interrogatório, qualquer agente).
-4. Lembre da pena: 1 a 4 anos ou 6 meses a 2 anos, sempre detenção.
+4. Lembre da pena: 1 a 4 anos ou 6 meses a 2 anos (3 meses a 1 ano no art. 15-A), sempre detenção.
 
 ## Casos para treinar
 
@@ -191,7 +191,7 @@ O quadro abaixo sintetiza os blocos e as penas.
 | Violência institucional | art. 15-A | 3 meses a 1 ano |
 
 ### Para fixar
-- A pena dos crimes de abuso de autoridade é sempre de detenção, de 1 a 4 anos ou de 6 meses a 2 anos, além da multa.
+- A pena dos crimes de abuso de autoridade é sempre de detenção, além da multa: 1 a 4 anos ou 6 meses a 2 anos, salvo o art. 15-A (3 meses a 1 ano).
 - Decretar prisão em manifesta desconformidade com a lei é crime da autoridade judiciária e se consuma com a decretação.
 - O prazo para comunicar o flagrante ao juiz e entregar a nota de culpa é de 24 horas.
 - O interrogatório policial durante o repouso noturno é crime, salvo flagrante ou consentimento do preso assistido.

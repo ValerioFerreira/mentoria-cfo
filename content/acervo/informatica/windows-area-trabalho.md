@@ -177,7 +177,10 @@ O botão direito em área livre da barra leva às **Configurações da barra de 
 - definir quando **combinar botões** de um mesmo programa;
 - ativar o clique no canto extremo para mostrar a área de trabalho.
 
-Sobre a posição: o Windows 11 mantém a barra **na parte inferior da tela**, sem a opção de levá-la às outras bordas pelas configurações, diferente do Windows 10, que permitia as quatro posições. Em prova, a barra do Windows 11 fica embaixo.
+Sobre a posição: por padrão, a barra do Windows 11 fica **na parte inferior da tela**. A atualização de agosto de 2026 das versões 24H2 e 25H2 (liberação gradual) devolveu a escolha da posição: embaixo, em cima, à esquerda ou à direita, nos **comportamentos** da barra de tarefas, como já permitia o Windows 10. A caixa de pesquisa e a barra menor só funcionam nas posições de cima e de baixo.
+
+> [!atencao] Regra anterior
+> Do lançamento do Windows 11 (2021) até essa atualização de 2026, a barra ficava sempre embaixo, sem opção de mudar de borda nas configurações. Questões mais antigas cobram essa regra.
 
 Para **fixar** um programa, clica-se com o botão direito no seu ícone e escolhe-se **Fixar na barra de tarefas**. O mesmo clique em um ícone mostra a **lista de atalhos**, com arquivos recentes e tarefas daquele aplicativo.
 

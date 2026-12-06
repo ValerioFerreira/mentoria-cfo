@@ -36,3 +36,6 @@ Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: SVO/SVC, frases compostas, inversões em relação ao português, tipos de substantivo, contáveis x incontáveis e partitivos, nomes só no plural e coletivos, todas as regras e listas de plural (sibilantes, -o, -y, -f/-fe, irregulares, invariáveis, greco-latinos, compostos) e gênero conferidos; exemplos corretos. Parecer antigo atendido. Corrigido: regra dos compostos dizia 'duas palavras soltas' mas listava toothbrush → 'duas palavras, separadas ou escritas juntas'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria — 2026-12-06
+2 achados conferidos: 1 corrigidos, 0 falsos, 1 dúvidas (baixa, não tratada). Ver r2/_correcoes/lingua-inglesa.md.

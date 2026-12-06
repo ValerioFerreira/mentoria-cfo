@@ -53,7 +53,7 @@ Conhecer a imagem por trás da expressão ajuda a memorizar. As explicações ab
 | --- | --- | --- |
 | *bite the dust* | Cair no chão em combate | Sofrer derrota (*defeat*), fracassar, morrer |
 | *push the envelope* | Limites de desempenho de uma aeronave | Ir além do usual, inovar |
-| *off the hook* | Peixe solto do anzol ou telefone fora do gancho | Livrar-se de problema ou obrigação |
+| *off the hook* | Peixe solto do anzol | Livrar-se de problema ou obrigação |
 | *fit to be tied* | Alguém que precisaria ser contido | Muito furioso |
 | *across the board* | Algo que abrange o quadro inteiro | Para todos, sem distinção |
 | *hold your horses* | Frear cavalos | Ter paciência, esperar |

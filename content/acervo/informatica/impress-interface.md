@@ -126,7 +126,7 @@ flowchart LR
 
 ## Modos de exibição da Área de Trabalho
 
-Na parte superior da Área de Trabalho, o operador encontra abas que alternam entre cinco modos de exibição fundamentais:
+O Impress trabalha com cinco modos de exibição fundamentais. Normal, Estrutura de tópicos, Notas e Organizador de slides têm abas no topo da Área de Trabalho; o Folheto não tem aba e é acessado pelo menu Exibir:
 
 ```mermaid Cinco Modos da Área de Trabalho do Impress
 flowchart TD

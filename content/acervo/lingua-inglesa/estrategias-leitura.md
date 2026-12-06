@@ -25,7 +25,7 @@ Nas provas de inglês, quase tudo começa por um texto: uma notícia, um manual,
 
 ## Fundamentos da Leitura Instrumental em Língua Inglesa
 
-**Leitura instrumental** é a leitura voltada a um objetivo prático: extrair do texto a informação de que o leitor precisa. Ela não exige pronúncia, conversação nem tradução palavra por palavra. Um agente que consulta o manual de um equipamento importado, por exemplo, quer saber como ligá-lo e o que não fazer. Ele não precisa versar o manual inteiro para o português.
+**Leitura instrumental** é a leitura voltada a um objetivo prático: extrair do texto a informação de que o leitor precisa. Ela não exige pronúncia, conversação nem tradução palavra por palavra. Um agente que consulta o manual de um equipamento importado, por exemplo, quer saber como ligá-lo e o que não fazer. Ele não precisa traduzir o manual inteiro para o português.
 
 ### O que já se sabe antes de ler
 

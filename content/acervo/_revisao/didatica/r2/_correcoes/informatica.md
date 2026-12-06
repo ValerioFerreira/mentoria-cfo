@@ -50,3 +50,32 @@
 
 ## `informatica/word-interface`
 - CORRIGIDO [ALTA] Frases espúrias apresentando cabeçalhos cortados ("ovidades Word 201", "nterface gráfica") como nomes usados em ementas — prova: o próprio arquivo (fase A) — os dois parênteses removidos; validador com 0 erros.
+
+## `informatica/word-recursos-avancados-atalhos`
+- CORRIGIDO [ALTA] Abertura apresentava o cabeçalho cortado "ONCEITOS VANÇADOS" como grafia usada em apostilas — prova: o próprio arquivo (fase A) — parêntese removido.
+
+## `informatica/impress-interface`
+- PARCIAL [MEDIA] "Abas" para cinco modos, incluindo Folheto; comentário de tec_2775243 — prova: https://books.libreoffice.org/pt-br/IG70/IG7001-Introdu%C3%A7%C3%A3oaoImpress.html (fase A) — frase refeita: quatro modos têm aba, o Folheto vem do menu Exibir. tec_2775243 já estava em `descartes` (retirada por gabarito duvidoso); a parte "tabelas dinâmicas" não procede (fase A).
+
+## `informatica/writer-interface`
+- CORRIGIDO [MEDIA] Menu "Estilo" no singular e licença só LGPLv3+ — prova: https://help.libreoffice.org/7.6/pt-BR/text/swriter/main0100.html e https://www.libreoffice.org/about-us/licenses/ (fase A) — "Estilos" na tabela, no quadro, no diagrama e no Para fixar; licença MPL 2.0 no texto e no Para fixar.
+
+## `informatica/writer-estilo-tabela-ferramentas`
+- CORRIGIDO [BAIXA] Menu "Estilo" no singular — prova: https://help.libreoffice.org/7.6/pt-BR/text/swriter/main0100.html (fase A) — "Menu Estilos" em todas as ocorrências (título da seção, bloco, texto, diagrama, tabela, questão contextualizada).
+
+## `informatica/writer-arquivo-editar`
+- PARCIAL [MEDIA] Quadro dizia que o Word aceita só vírgula nas páginas avulsas (contradiz word-guia-arquivo) — prova: https://support.microsoft.com/pt-br/word/print-a-document-in-word (fase A; só cita vírgulas, não nega o ponto e vírgula) — retirada a comparação sem prova com o Word; mantida a regra do Writer.
+
+## `informatica/perifericos-instalacao`
+- CORRIGIDO [ALTA] USB4 limitado a 40 Gbps — prova: https://www.usb.org/usb4 (até 80 Gbps com cabos certificados) — tabela e Mapa da seção: 40 Gbps, ou 80 Gbps na versão 2.0.
+- CORRIGIDO [MEDIA] "Desinstalar dispositivo remove o driver" — prova: https://learn.microsoft.com/en-us/windows-hardware/drivers/install/using-device-manager-to-uninstall-devices-and-driver-packages (o pacote só sai se marcada "Delete the driver software for this device") — item reescrito.
+- CORRIGIDO [pedido do coordenador] Legendas "Tabela N: Descrição operacional" visíveis ao aluno — removidas as 5.
+
+## `informatica/windows-area-trabalho`
+- CORRIGIDO [ALTA] Barra de tarefas do Windows 11 "só embaixo" — prova: https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-24h2-25h2/build-26100-9267-26200-9267 (14/08/2026, liberação gradual: embaixo, em cima, esquerda, direita) — texto ensina a escolha atual e quadro [!atencao] com a regra anterior (2021–2026).
+
+## `informatica/windows-introducao`
+- CORRIGIDO [MEDIA] Sensor de Armazenamento como novidade do Windows 11 — prova: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-storage (políticas do Storage Sense desde o Windows 10 1903) — acrescentado que já existia no Windows 10.
+
+## `informatica/windows-utilitarios`
+- CORRIGIDO [MEDIA] Bloco de Notas "continua sem negrito" — prova: https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/ (negrito, itálico, links, listas e títulos; pode ser desligado) — texto atualizado e quadro [!atencao] com a regra anterior.

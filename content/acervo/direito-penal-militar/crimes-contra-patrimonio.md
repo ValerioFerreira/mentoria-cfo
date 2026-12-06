@@ -220,7 +220,7 @@ O dispositivo contém duas determinações normativas de extrema relevância:
 
 ## Extorsão militar (art. 243)
 
-O art. 243 do Código Penal Militar tipifica o delito de extorsão nos seguintes termos: constranger alguém, mediante o emprego de violência real física ou grave ameaça moral, com o intuito deliberado de obter para si ou para terceiro indevida vantagem econômica, a fazer, tolerar que se faça ou abster-se de fazer algo juridicamente não imposto. A pena cominada no preceito fundamental é de reclusão de quatro a dez anos.
+O art. 243 do Código Penal Militar tipifica o delito de extorsão nos seguintes termos: constranger alguém, mediante o emprego de violência real física ou grave ameaça moral, com o intuito deliberado de obter para si ou para terceiro indevida vantagem econômica, a fazer, tolerar que se faça ou abster-se de fazer algo juridicamente não imposto. A pena cominada no preceito fundamental é de reclusão de quatro a quinze anos.
 
 A extorsão militar ostenta natureza de crime formal e de consumação antecipada. Em consonância com a Súmula 96 do Superior Tribunal de Justiça, o delito perfaz-se de forma completa no momento exato em que a vítima suporta a coação psicológica ou física idônea, sendo desnecessária para a consumação a efetiva obtenção do proveito patrimonial ilícito visado pelo agente (que representa mero exaurimento da conduta).
 

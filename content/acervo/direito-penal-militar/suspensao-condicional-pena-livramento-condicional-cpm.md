@@ -93,10 +93,10 @@ O art. 88 do CPM veicula um extenso catálogo de crimes militares que, por razõ
 > [!esquema] Vedações ao Sursis Militar (CPM, art. 88)
 > **Art. 88.** A suspensão condicional não se aplica em tempo de guerra, nem por crimes contra segurança nacional, aliciação, desrespeito ou violência contra superior ou de serviço, insubordinação, deserção e outros tipos legais expressos.
 
-A proibição legal atinge infrações militares gravosas, como o desacato a superior (art. 160), a desobediência qualificada (art. 161), o pederastia ou ato libidinoso em local militar (art. 235) e o tráfico de entorpecentes em área militar (art. 291).
+A proibição legal atinge infrações militares gravosas, como o desrespeito a superior diante de outro militar (art. 160), o desrespeito a símbolo nacional (art. 161), o despojamento desprezível (art. 162), o ato de libidinagem em lugar sujeito à administração militar (art. 235) e a receita ilegal ou o fornecimento indevido de entorpecente por médico, dentista ou farmacêutico (art. 291 e seu parágrafo único, I a IV).
 
-> [!atencao] Modulação Jurisprudencial pelo Superior Tribunal Militar
-> Não obstante a vedação literal do art. 88, II, *a*, em relação ao crime de deserção (art. 187 do CPM), a jurisprudência dominante do STM consolidou entendimento no sentido de que, se o sentenciado foi licenciado, desincorporado ou perdeu a condição de militar da ativa, passando à condição de civil antes do julgamento final, é admissível a concessão do sursis militar por política criminal desencarcerizadora. Além disso, o STM assentou que a vedação do sursis da pena não impede o agraciamento do apenado por decretos de indulto natalino.
+> [!atencao] Vedação do sursis na deserção e o STF
+> Em 22/05/2014, no HC 119.567, o Plenário do STF decidiu, por maioria, que a vedação do art. 88, II, *a*, ao sursis no crime de deserção (art. 187 do CPM) foi recepcionada pela Constituição de 1988, assim como a regra equivalente do art. 617, II, *a*, do CPPM.
 
 ## O livramento condicional no Direito Penal Militar
 
@@ -157,7 +157,7 @@ flowchart TD
 1. **Cabimento do sursis**: destina-se a penas privativas de liberdade não superiores a dois anos, vedada a concessão para réus com condenação anterior irrecorrível a pena de prisão (respeitado o período depurador de cinco anos).
 2. **Prazos do sursis pós-2023**: período de prova de três a cinco anos na reclusão e de dois a quatro anos na detenção. O sursis etário e humanitário admite pena até quatro anos com prova de quatro a seis anos.
 3. **Revogação do sursis**: obrigatória em nova condenação irrecorrível por crime doloso ou falta injustificada de reparação do dano; facultativa no descumprimento de obrigações ou punição disciplinar grave do militar.
-4. **Vedações do art. 88**: incabível em tempo de guerra e nos delitos de segurança, deserção, insubordinação, violência contra superior ou sentinela. O STM admite sursis na deserção de réu licenciado que voltou a ser civil.
+4. **Vedações do art. 88**: incabível em tempo de guerra e nos delitos de segurança, deserção, insubordinação, violência contra superior ou sentinela. O STF considerou a vedação na deserção compatível com a Constituição (HC 119.567).
 5. **Cabimento do livramento**: incidente sobre penas de reclusão ou detenção iguais ou superiores a dois anos, vedada a concessão em crimes de guerra.
 6. **Frações do livramento**: exige cumprimento de metade da pena para primários, dois terços para reincidentes e um terço para réus primários menores de 21 anos ou maiores de 70 anos.
 7. **Efeitos da revogação do livramento**: o período de prova não é descontado como pena cumprida, salvo quando a revogação decorrer de infração penal anterior à concessão do benefício.

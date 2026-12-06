@@ -16,7 +16,7 @@ blocos: [{"titulo": "Visão Geral das Guias de Contexto e Recursos Avançados", 
 ---
 O domínio avançado do Microsoft Word exige a compreensão precisa das ferramentas contextuais que surgem sob demanda. Também demanda o domínio de cálculos em matrizes, técnicas mecânicas de seleção por mouse e memorização segura de atalhos operacionais. Nos concursos, esses detalhes práticos separam os candidatos medianos daqueles que gabaritam informática.
 
-Nesta seção, você consolidará o estudo dos conceitos avançados do programa (designados em ementas tradicionais pela seção de conceitos avançados e grafados em certas apostilas como ONCEITOS VANÇADOS). Exploraremos as guias contextuais de Tabelas e Imagens, o comportamento dos cliques na margem de seleção e o inventário completo dos atalhos mais cobrados nos concursos.
+Nesta seção, você consolidará o estudo dos conceitos avançados do programa. Exploraremos as guias contextuais de Tabelas e Imagens, o comportamento dos cliques na margem de seleção e o inventário completo dos atalhos mais cobrados nos concursos.
 
 > [!objetivos]
 > - Compreender a atuação das guias contextuais de Tabela (Design da Tabela e Layout da Tabela).

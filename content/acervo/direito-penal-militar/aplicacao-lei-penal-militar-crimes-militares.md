@@ -70,7 +70,7 @@ A incidência temporal das leis penais militares rege-se pelos postulados fundam
 > § 1º A lei posterior que, de qualquer outro modo, favorece o agente, aplica-se retroativamente, ainda quando já tenha sobrevindo sentença condenatória irrecorrível.
 > § 2º Para se reconhecer qual a mais favorável, a lei posterior e a anterior devem ser consideradas separadamente, cada qual no conjunto de suas normas aplicáveis ao fato.
 
-A Lei nº 14.688/2023 atualizou a redação do caput do artigo 2º, estabelecendo que a *abolitio criminis* faz cessar a execução e os efeitos penais da condenação, permanecendo incólumes os efeitos secundários de índole civil. O § 1º reafirma a retroatividade irrestrita da *lex mitior* (*novatio legis in melius*), inclusive após trânsito em julgado.
+A Lei nº 14.688/2023 atualizou a redação do caput do artigo 2º, estabelecendo que a *abolitio criminis* faz cessar a execução e os efeitos penais da condenação. A redação nova não repete a ressalva expressa dos efeitos civis que havia no texto original; como a lei fala só em efeitos penais, os de natureza civil (como o dever de indenizar) não são atingidos. O § 1º reafirma a retroatividade irrestrita da *lex mitior* (*novatio legis in melius*), inclusive após trânsito em julgado.
 
 ### Vedação à combinação de leis
 

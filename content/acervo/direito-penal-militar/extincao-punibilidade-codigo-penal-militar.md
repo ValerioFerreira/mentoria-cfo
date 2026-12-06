@@ -170,7 +170,7 @@ O Código Penal Militar consagra peculiaridades exclusivas que não encontram pa
 > [!lei] CPM, art. 129
 > **Art. 129.** São reduzidos de metade os prazos da prescrição, quando o criminoso era, ao tempo do crime, menor de vinte e um anos ou maior de setenta.
 
-A redução pela metade dos prazos da tabela do art. 125 subordina-se à idade biológica do militar na data do fato criminoso (menor de 21 anos) ou na data da sentença condenatória (maior de 70 anos). A jurisprudência do Superior Tribunal Militar aplica com rigor essa regra de clemência legal aos jovens recrutas e soldados que praticam infrações no início da carreira militar.
+A redução pela metade dos prazos da tabela do art. 125 subordina-se à idade do agente ao tempo do crime: menor de 21 anos ou maior de 70 anos na data do fato. Diferentemente do Código Penal comum (art. 115), o CPM não mede a idade de 70 anos na data da sentença. A jurisprudência do Superior Tribunal Militar aplica com rigor essa regra de clemência legal aos jovens recrutas e soldados que praticam infrações no início da carreira militar.
 
 ### Imprescritibilidade das penas acessórias (art. 130)
 
@@ -239,7 +239,7 @@ flowchart TD
 2. **Peculato culposo**: a reparação do prejuízo antes da sentença irrecorrível extingue a punibilidade militar; se posterior, reduz a pena pela metade.
 3. **Prazos da pretensão punitiva (art. 125)**: oscilam de três anos (para penas inferiores a um ano, conforme a Lei nº 14.688/2023) até trinta anos (pena capital em guerra).
 4. **Interrupção da prescrição**: são causas interruptivas a instauração do processo, a sentença ou acórdão condenatório recorrível, o início da execução e a reincidência.
-5. **Redução pela metade (art. 129)**: aplica-se aos autores menores de 21 anos na data do crime ou maiores de 70 anos na sentença penal militar.
+5. **Redução pela metade (art. 129)**: aplica-se aos autores que, ao tempo do crime, eram menores de 21 anos ou maiores de 70 anos.
 6. **Deserção e insubmissão**: na insubmissão, a prescrição inicia-se somente aos trinta anos de idade; na deserção, a punibilidade extingue-se apenas aos 45 anos para praças e aos 60 anos para oficiais.
 7. **Imprescritibilidade acessória**: as penas acessórias militares do art. 98 são imprescritíveis na fase de execução judicial.
 8. **Reabilitação (art. 134)**: requer interstício de cinco anos com domicílio no país, bom comportamento e reparação do dano, com prazo de renovação bienal em caso de indeferimento.

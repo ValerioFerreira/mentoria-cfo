@@ -110,7 +110,7 @@ A altura sai do triângulo retângulo formado pela aresta, pela altura e pelo ra
 >
 > **Volume:** 216√2/12 = 18√2. Conferindo: base 9√3, vezes 2√6, dividido por 3, dá 6√18 = 18√2.
 
-Esse sólido é também um poliedro de Platão: tem 4 faces, 4 vértices e 6 arestas, e obedece à relação de Euler, pois 4 − 6 + 4 = 2. Qualquer pirâmide a respeita. Com base de n lados, a conta é (n + 1) − 2n + (n + 1) = 2. Todos os seus segmentos que partem do vértice até a base são arestas, e as faces laterais são triângulos.
+Esse sólido é também um poliedro de Platão: tem 4 faces, 4 vértices e 6 arestas, e obedece à relação de Euler, pois 4 − 6 + 4 = 2. Qualquer pirâmide a respeita. Com base de n lados, a conta é (n + 1) − 2n + (n + 1) = 2. Os segmentos que ligam o vértice a cada vértice da base são as arestas laterais (altura e apótema também partem do vértice, mas não são arestas), e as faces laterais são triângulos.
 
 Em um tetraedro regular, as quatro alturas se encontram no mesmo ponto, que divide cada uma na razão 3 para 1 a partir do vértice. Esse ponto é o centro das superfícies esféricas que tocam as faces e os vértices.
 

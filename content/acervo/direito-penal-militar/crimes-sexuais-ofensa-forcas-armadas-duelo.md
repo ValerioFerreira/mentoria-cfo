@@ -89,7 +89,7 @@ O art. 236 do CPM mantém menção à presunção de violência, mas a doutrina 
 | **Vulnerável (§ 3º)** | Vítima menor de 14 anos, sem discernimento ou impossibilitada | Reclusão, 8 a 15 anos |
 
 > [!bizu]
-> Regra do STJ sobre continuidade delitiva (Tema 1202): nos crimes contra a dignidade sexual praticados reiteradamente contra a mesma vítima vulnerável nas mesmas condições, a fração de aumento da continuidade varia de um sexto (duas infrações) até o patamar máximo de dois terços, atingido a partir da sétima conduta comprovada, conforme jurisprudência pacífica da Corte.
+> Regra do STJ sobre continuidade delitiva (Tema 1202, firmado sobre o art. 71 do Código Penal comum): no estupro de vulnerável, cabe o patamar máximo de aumento da continuidade (dois terços) mesmo sem a contagem exata dos atos sexuais, desde que o longo período e a recorrência das condutas permitam concluir que houve sete ou mais repetições. A escala usual vai de um sexto (duas infrações) a dois terços (sete ou mais).
 
 ## Corrupção de menores e ato de libidinagem (arts. 234 e 235)
 
@@ -136,7 +136,7 @@ Examinam-se neste ponto duas condutas incriminadoras de inserção singular no C
 
 ### Ofensa às Forças Armadas (art. 219)
 
-O art. 219 comina detenção de seis meses a um ano para quem propala fatos conscientemente inverídicos capazes de lesar o crédito e o apreço da Marinha, Exército e Aeronáutica perante a população civil. A pena sofre acréscimo de um terço se o delito for cometido por meio de imprensa, televisão ou redes digitais de ampla repercussão. O bem jurídico tutelado é o prestígio público da corporação militar nacional.
+O art. 219 comina detenção de seis meses a um ano para quem propala fatos conscientemente inverídicos capazes de lesar o crédito e o apreço da Marinha, Exército e Aeronáutica perante a população civil. A pena sofre acréscimo de um terço se o delito for cometido pela imprensa, rádio ou televisão. O bem jurídico tutelado é o prestígio público da corporação militar nacional.
 
 ### Desafio para duelo (art. 224)
 

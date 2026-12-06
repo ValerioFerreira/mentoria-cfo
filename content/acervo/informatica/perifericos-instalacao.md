@@ -25,7 +25,6 @@ Periféricos são os aparelhos que se ligam ao computador para enviar ou receber
 
 **Periférico** é todo dispositivo **externo à placa-mãe/CPU** que se comunica com o computador. Classificação clássica:
 
-*Tabela 10: Descrição operacional.*
 | Tipo | Função | Exemplos |
 |---|---|---|
 | **Entrada** | Enviam dados **para** o computador | Teclado, mouse, **scanner**, webcam, microfone, leitor de código de barras, leitor biométrico |
@@ -37,7 +36,6 @@ Periféricos são os aparelhos que se ligam ao computador para enviar ou receber
 
 ## Conexões mais comuns
 
-*Tabela 11: Descrição operacional.*
 | Conexão | Característica |
 |---|---|
 | **USB** | Padrão universal para teclado, mouse, impressora, pendrive, HD externo. Suporta ***hot plug*** (conectar com o computador ligado). Fornece **energia** e dados |
@@ -52,14 +50,13 @@ Periféricos são os aparelhos que se ligam ao computador para enviar ou receber
 
 **Velocidades de USB (taxa máxima teórica):**
 
-*Tabela 12: Descrição operacional.*
 | Padrão | Taxa |
 |---|---|
 | USB 2.0 | **480 Mbps** |
 | USB 3.2 Gen 1 (antigo USB 3.0) | **5 Gbps** |
 | USB 3.2 Gen 2 (antigo USB 3.1) | **10 Gbps** |
 | USB 3.2 Gen 2×2 | **20 Gbps** |
-| USB4 | até **40 Gbps** |
+| USB4 | até **40 Gbps**; na versão 2.0, até **80 Gbps** |
 
 Os padrões são **compatíveis entre si** (um pendrive USB 3.0 funciona em porta USB 2.0), mas a velocidade fica limitada pelo **elo mais lento** (porta, cabo ou dispositivo).
 
@@ -86,7 +83,6 @@ flowchart LR
 
 Ferramenta que **lista todo o hardware** e permite gerenciar drivers. Para abrir: clique com o botão direito no botão **Iniciar** (ou **Win + X**) > **Gerenciador de Dispositivos**; ou **Win + R** > `devmgmt.msc`.
 
-*Tabela 13: Descrição operacional.*
 | Sinal na lista | Significado |
 |---|---|
 | **Triângulo amarelo com "!"** | Dispositivo com **problema** (driver ausente ou com erro) |
@@ -98,12 +94,11 @@ Ferramenta que **lista todo o hardware** e permite gerenciar drivers. Para abrir
 - **Atualizar driver:** busca automaticamente ou instala a partir de um arquivo;
 - **Reverter driver:** volta para a **versão anterior** (útil quando uma atualização causou problema);
 - **Desabilitar dispositivo:** desliga sem remover o driver;
-- **Desinstalar dispositivo:** remove o driver. ao reiniciar, o PnP pode reinstalá-lo;
+- **Desinstalar dispositivo:** remove o dispositivo do sistema; o pacote do driver só é apagado se for marcada a opção de excluir o software do driver na confirmação. Ao reiniciar, o PnP pode reinstalá-lo;
 - **Verificar alterações de hardware:** força o sistema a procurar novos dispositivos.
 
 ## Configurações do Windows 11 para periféricos
 
-*Tabela 14: Descrição operacional.*
 | Periférico | Onde configurar (Configurações) |
 |---|---|
 | **Bluetooth e outros dispositivos** | **Bluetooth e dispositivos** > **Adicionar dispositivo** (pareamento) |
@@ -147,7 +142,7 @@ A tabela resume os pontos centrais.
 | Driver | Programa que permite ao sistema usar o aparelho |
 | Plug and Play | Reconhecimento e instalação automáticos |
 | Gerenciador de Dispositivos | Atualizar, reverter, desabilitar ou desinstalar drivers |
-| USB | 2.0 a 480 Mbps; 3.x a 5, 10 ou 20 Gbps; USB4 até 40 Gbps |
+| USB | 2.0 a 480 Mbps; 3.x a 5, 10 ou 20 Gbps; USB4 até 40 ou 80 Gbps (versão 2.0) |
 | Vídeo | HDMI e DisplayPort levam imagem e som; VGA é analógico |
 
 ### Para fixar

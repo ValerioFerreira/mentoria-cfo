@@ -130,7 +130,7 @@ Na caixa de diálogo de Impressão, o campo **Páginas** obedece a regras de sin
 | `8-` | Imprime a partir da página 8 até a última folha do documento |
 
 > [!pegadinha]
-> Ponto e vírgula na impressão do Writer: Diferentemente do Word, que aceita estritamente a vírgula para páginas avulsas, o LibreOffice Writer aceita tanto a **vírgula** quanto o **ponto e vírgula** como separadores válidos de páginas individuais. Afirmar que o ponto e vírgula gera erro de sintaxe no Writer é uma pegadinha clássica da banca.
+> Ponto e vírgula na impressão do Writer: o LibreOffice Writer aceita tanto a **vírgula** quanto o **ponto e vírgula** como separadores válidos de páginas individuais. Afirmar que o ponto e vírgula gera erro de sintaxe no Writer é uma pegadinha clássica da banca.
 
 > [!bizu]
 > Visualizar Impressão com Ctrl + Shift + O: No Word, a pré-visualização é acionada por `Ctrl + F2`. No LibreOffice Writer, a combinação oficial para abrir a Visualização de Impressão é **Ctrl + Shift + O**.

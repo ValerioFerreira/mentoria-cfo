@@ -36,3 +36,6 @@ Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generaliza
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: idiom x slang x proverb, roteiro de dedução, todas as expressões das tabelas (origem, dificuldade/facilidade, dinheiro/tempo/comunicação, pegadinhas) e provérbios com equivalentes conferidos; a slap on the wrist corretamente como punição branda (parecer atendido). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.
+
+# Correção pós-auditoria — 2026-12-06
+2 achados conferidos: 1 corrigidos, 0 falsos, 1 dúvidas (baixa, não tratada). Ver r2/_correcoes/lingua-inglesa.md.
