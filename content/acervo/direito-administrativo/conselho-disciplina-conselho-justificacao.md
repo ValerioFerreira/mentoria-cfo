@@ -54,9 +54,9 @@ Diferentemente do Conselho de Justificação (que admite instauração a pedido 
 4. **Inciso IV — Pertencente a partido político ou associação, suspensos ou dissolvidos** por força de disposição legal ou decisão judicial, ou que exerçam atividades prejudiciais ou perigosas à Segurança Nacional.
    - *Parágrafo único do art. 2º:* considera-se pertencente a partido ou associação a praça que, ostensiva ou clandestinamente: (a) estiver inscrita como seu membro; (b) prestar serviços ou angariar valores em seu benefício; (c) realizar propaganda de suas doutrinas; ou (d) colaborar, por qualquer forma, mas sempre de modo inequívoco ou doloso, em suas atividades.
 
-### Afastamento Automático das Funções e Autoridade Nomeante (Arts. 3º e 4º)
+### Afastamento das Funções e Autoridade Nomeante (Arts. 3º e 4º)
 
-- **Afastamento funcional (Art. 3º):** a praça da ativa, ao ser submetida a Conselho de Disciplina, é **afastada do exercício de suas funções**.
+- **Afastamento funcional (Art. 3º, na redação do Decreto 28.841/2006):** a praça da ativa, ao ser submetida a Conselho de Disciplina, é afastada do exercício de suas funções **automaticamente** nos casos dos incisos III e IV do art. 2º e **a critério do Comandante-Geral** no caso do inciso I. A regra imita a do Conselho de Justificação dos oficiais.
 - **Competência para nomeação (Art. 4º):** a nomeação do Conselho de Disciplina, por deliberação própria ou por ordem superior, é da competência do **Comandante-Geral da Corporação**.
 
 ### Composição, Funções dos Membros e Impedimentos (Art. 5º e §§ 1º e 2º)
@@ -142,7 +142,7 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
    - **a)** procedido incorretamente no desempenho do cargo;
    - **b)** tido conduta irregular; ou
    - **c)** praticado ato que afete a **honra pessoal e o pundonor militar ou o decoro da classe**.
-   - **Atenção:** o inciso I é a **única hipótese** em que o oficial pode requerer a instauração do Conselho de Justificação **a pedido** (para se justificar e limpar sua honra diante da acusação)! Nos incisos II a V, a submissão ocorre exclusivamente *ex officio*.
+   - **Atenção:** o caput do art. 2º diz "a pedido ou *ex officio*" para todo o rol, sem separar incisos. Na prática, o pedido do próprio oficial faz sentido sobretudo no inciso I (para se justificar e limpar sua honra diante da acusação), e é a essa hipótese que a doutrina costuma ligá-lo; trata-se de interpretação, não de regra escrita.
 2. **Inciso II — Considerado não habilitado para o acesso, em caráter provisório**, no momento em que venha a ser objeto de apreciação para ingresso em **Quadro de Acesso (QA)**.
 3. **Inciso III — Afastado do cargo**, na forma do Estatuto dos Militares, por se tornar incompatível com o mesmo ou demonstrar incapacidade no exercício de funções militares a ele inerentes, salvo se o afastamento é decorrência de fatos que motivem sua submissão a processo.
 4. **Inciso IV — Condenado por crime de natureza dolosa**, não previsto na legislação especial concernente à segurança do Estado, em Tribunal civil ou militar, a **pena restritiva de liberdade individual até 2 (dois) anos**, tão logo transite em julgado a sentença.
@@ -159,7 +159,7 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
 ### Afastamento Funcional, Nomeação, Composição e Impedimentos (Arts. 3º a 5º da Lei nº 5.836/1972)
 
 - **Afastamento do exercício das funções (Art. 3º):** o oficial da ativa, ao ser submetido a Conselho de Justificação, é afastado do exercício de suas funções: (I) **automaticamente**, nos casos dos incisos IV e V do art. 2º; e (II) **a critério da autoridade competente**, no caso do inciso I do art. 2º. Nos incisos II e III, o art. 3º não prevê afastamento.
-  - *Pegadinha de Prova:* no Conselho de Disciplina (Decreto 3.639/1975, art. 3º), o afastamento da praça da ativa é **sempre automático** em qualquer hipótese. Já no Conselho de Justificação (Lei 5.836/1972, art. 3º), no caso do **inciso I do art. 2º** (acusação de conduta irregular / ofensa à honra, pundonor ou decoro), o afastamento do oficial fica **a critério da autoridade nomeante**; nos incisos IV e V, é automático.
+  - *Pegadinha de Prova:* no Conselho de Disciplina (Decreto 3.639/1975, art. 3º, com a redação de 2006), o afastamento da praça é automático só nos incisos III e IV do art. 2º (condenação e partido ou associação) e fica a critério do Comandante-Geral no inciso I. No Conselho de Justificação (Lei 5.836/1972, art. 3º), no caso do **inciso I do art. 2º** (acusação de conduta irregular / ofensa à honra, pundonor ou decoro), o afastamento do oficial fica **a critério da autoridade nomeante**; nos incisos IV e V, é automático.
 - **Autoridade nomeante e indeferimento do pedido (Art. 4º):** a nomeação do Conselho de Justificação é da competência do Ministro da Força Singular / Comandante da Força (no âmbito estadual de Pernambuco, do **Governador do Estado** ou autoridade delegada, nos termos do art. 47 da Lei nº 6.783/1974). A autoridade pode, com base nos antecedentes do oficial e na natureza ou falta de consistência dos fatos argüidos, considerar desde logo improcedente a acusação e **indeferir o pedido** de nomeação do Conselho de Justificação (§ 1º), publicando o indeferimento oficialmente e transcrevendo-o nos assentamentos do oficial da ativa (§ 2º).
 - **Composição do Conselho de Justificação (Art. 5º e §§ 1º a 3º):**
   - Composto de **3 (três) oficiais da ativa**, de **posto superior ao do justificante**!
@@ -173,7 +173,7 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
 | Elemento | Conselho de Disciplina (Decreto 3.639/1975) | Conselho de Justificação (Lei 5.836/1972) |
 |---|---|---|
 | **Julgado** | Aspirante-a-Oficial e Praças com estabilidade assegurada (**acusado**) | Oficial de carreira da ativa, reserva remunerada ou reformado (**justificante**) |
-| **Instauração** | Somente ***"ex officio"*** | ***"Ex officio"*** ou **a pedido** (no caso do art. 2º, I) |
+| **Instauração** | Somente ***"ex officio"*** | ***"Ex officio"*** ou **a pedido** (caput do art. 2º; na prática, no inciso I) |
 | **Membros** | **3 oficiais** da Corporação | **3 oficiais da ativa**, de **posto superior** ao do justificante |
 | **Presidente** | Mais antigo, no mínimo **Oficial Intermediário (Capitão)** | Mais antigo, no mínimo **Oficial Superior (Major, Ten-Cel ou Cel)** |
 | **Oficiais Subalternos** | Podem integrar (como interrogante/relator ou escrivão) | **Vedados expressamente** (art. 5º, § 2º, "c": oficiais subalternos não podem integrar!) |
@@ -195,7 +195,7 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
   - **IV —** a remessa do processo ao **Auditor competente (Justiça Militar)**, se considera crime a razão pela qual o oficial foi julgado culpado; ou
   - **V —** a remessa do processo ao **Tribunal competente** (Superior Tribunal Militar — STM — nas Forças Armadas, ou **Tribunal de Justiça do Estado — TJPE** — nos militares estaduais, art. 47, § 2º, da Lei Estadual nº 6.783/1974), (a) se a razão pela qual o oficial foi julgado culpado está prevista nos incisos I, III ou V do art. 2º; ou (b) se, pelo crime do inciso IV, o oficial foi julgado incapaz de permanecer na ativa ou na inatividade.
 - **Julgamento no Tribunal competente (Arts. 14 a 16 da Lei nº 5.836/1972):**
-  - Recebidos os autos no Tribunal, são distribuídos a um Relator; abre-se vista por **5 (cinco) dias** para a defesa se manifestar por escrito sobre a decisão do Conselho e ouvir-se o Ministério Público;
+  - Recebidos os autos no Tribunal, são distribuídos a um Relator; abre-se vista por **5 (cinco) dias** para a defesa se manifestar por escrito sobre a decisão do Conselho; concluída essa fase, o processo vai a julgamento (art. 15 e parágrafo único);
   - Caso julgue que o oficial é culpado ou incapaz de permanecer na ativa ou na inatividade, o Tribunal:
     - **a)** declara-o **indigno do oficialato ou com ele incompatível**, determinando a **perda de seu posto e patente**; ou
     - **b)** determina sua **reforma**, no posto que possui na ativa, com proventos proporcionais ao tempo de serviço.
@@ -226,7 +226,7 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
 > Conselho de **Disciplina**: aspirante-a-oficial e praças com estabilidade (ativa, reserva remunerada ou reformados). Conselho de **Justificação**: oficiais de carreira.
 
 > [!bizu] Instauração
-> Disciplina: **sempre de ofício**. Justificação: **de ofício ou a pedido** do oficial, na hipótese prevista no art. 2º, I.
+> Disciplina: **sempre de ofício**. Justificação: **de ofício ou a pedido** do oficial (caput do art. 2º; o pedido costuma ser ligado ao inciso I).
 
 > [!pegadinha] Capitão presidindo
 > No Conselho de Disciplina o presidente deve ser, no mínimo, capitão (oficial intermediário). Dizer que um tenente pode presidi-lo é erro; o tenente pode atuar como interrogante, relator ou escrivão.

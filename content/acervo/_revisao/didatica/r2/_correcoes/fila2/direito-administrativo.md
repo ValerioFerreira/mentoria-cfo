@@ -62,3 +62,65 @@
 ## `direito-administrativo/inexequibilidade-engenharia-desempate-negociacao-habilitacao-encerramento`
 - RETIRADA [FIXACAO ALTA] tec_3098443: nenhuma alternativa exata; a D (gabarito) exige garantia adicional "de qualquer licitante" e "para os equipamentos", mas o art. 59, § 5º, a exige só do vencedor em obras e serviços de engenharia (l14133.clean.txt). Seção fica com 8 questões.
 - CORRIGIDO [FIXACAO ALTA] tec_2028568: comentário calculava a garantia só pela letra do § 5º (orçado − proposta), ao contrário do corpo (85% do orçado − proposta, manual do TCU) — prova: art. 59, § 5º, e decisão da 1ª fila (PARCIAL, https://licitacoesecontratos.tcu.gov.br/5-4-4-garantia-adicional-2/) — comentário passou a avisar as duas leituras, como a pegadinha da seção.
+
+## `direito-administrativo/jurisprudencia-sobre-contas-controle-judicial`
+- ADIADO [FIXACAO ALTA] cobertura — tec_4142313 cobra a Lei 12.846/2013 (CNEP/CEIS, leniência), fora da seção; 37,5% de inéditas.
+
+## `direito-administrativo/jurisprudencia-tribunais-superiores-sobre-servicos-publicos`
+- ADIADO [FIXACAO ALTA] cobertura — tec_2334351 cobra Organizações Sociais (fora do recorte), duas inéditas cobram letra de lei de outra seção e nenhuma cobra ADI 2.946, IAC 8, loterias ou transporte/táxi.
+
+## `direito-administrativo/licitacao-contrato-concessao-encargos-concessionaria`
+- ADIADO [FIXACAO ALTA] cobertura — 5 de 7 questões (tec_3535604, tec_3020332, tec_3100176, tec_2016327, tec_2021155) cobram seções anteriores; nenhuma cobra os arts. 15, 23, 23-A ou 25 da Lei 8.987/1995.
+
+## `direito-administrativo/nepotismo-criacao-cargos-comissao`
+- ADIADO [FIXACAO ALTA] cobertura — nenhuma das 5 questões cobra graus de parentesco, nepotismo cruzado, cargos políticos ou o Tema 1010; tec_510019 é de telefonia/Anatel, fora do recorte.
+
+## `direito-administrativo/outras-regras-constitucionais-sobre-remuneracao-direitos`
+- ADIADO [FIXACAO ALTA] cobertura — tec_2610057 (publicidade) fora do recorte, 3 questões sobre o art. 37, XII, que o texto não trata, e nenhuma sobre o art. 39, § 3º, as SVs 6, 15 e 16 ou militares.
+
+## `direito-administrativo/penalidades-prescricao-processo-administrativo-disciplinar-lei`
+- FALSO [FIXACAO ALTA] tec_3554728: comentário trataria como vigente o art. 137, parágrafo único — prova: comentário e nota D atuais já dizem que a proibição perpétua foi declarada inconstitucional (ADI 2.975), como a linha 68 do texto (corrigido na primeira fila); nada mudou. O bizu "Cinco, dois e 180" retirado na retomada não foi reposto.
+- ADIADO [FIXACAO ALTA] cobertura — só 4 questões numa seção de nota 99; nenhuma sobre fases, prazos e rito do PAD (comissão, afastamento preventivo, rito sumário, revisão).
+
+## `direito-administrativo/poder-hierarquico-poder-disciplinar`
+- ADIADO [FIXACAO ALTA] cobertura — tec_3451281 e tec_3103593 cobram poder regulamentar (outra seção); nenhuma questão sobre delegação/avocação (Lei 9.784/1999) ou súmulas do PAD.
+
+## `direito-administrativo/poder-regulamentar-poder-normativo`
+- ADIADO [FIXACAO ALTA] cobertura — 3 de 7 questões fora do recorte: tec_2063639 (aposentadoria, ato complexo), tec_2063667 (Tema 1055, responsabilidade civil) e tec_607327 (poder de polícia).
+
+## `direito-administrativo/principios-controle-motivacao-continuidade-ampla-defesa`
+- ADIADO [FIXACAO ALTA] cobertura — 6 de 7 questões cobram autotutela e 1 organização administrativa; nenhuma sobre motivação, continuidade ou SV 5.
+
+## `direito-administrativo/principios-implicitos-indisponibilidade-razoabilidade-proporcionalidade`
+- ADIADO [FIXACAO ALTA] cobertura — nenhuma das 6 questões (tec_3526893 a tec_3256846) cobra indisponibilidade, razoabilidade ou proporcionalidade; todas tratam de princípios de seções vizinhas.
+
+## `direito-administrativo/procedimento-apuracao-aplicacao-sancoes`
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_145_041557: comentário e notas tratavam da comissão do art. 158, mas a questão pergunta o rol de sanções — prova: enunciado no _pdf.json + art. 156, I a IV, §§ 4º e 7º, da Lei 14.133/2021 (l14133.clean.txt) — comentário e as cinco notas reescritos sobre o rol, a cumulação com a multa e o fim da suspensão temporária.
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_146_0f805f: comentário e notas tratavam do prazo de defesa, mas a questão pergunta o alcance da inidoneidade — prova: enunciado no _pdf.json + art. 156, §§ 4º a 6º, e art. 158 — comentário e notas reescritos (todos os entes, 3 a 6 anos, processo com comissão, contraste com o impedimento).
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_147_6b94b1: comentário já incluía autarquias e fundações (primeira fila), mas a nota B ainda limitava a competência a Ministro e Secretários e a dizia "indelegável" — prova: art. 156, § 6º, I — nota B passou a citar o Poder Executivo e a autoridade máxima de autarquia ou fundação.
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_148_7afc7a: comentário já tinha uma interrupção e duas suspensões (primeira fila); a nota D dizia "ciência inequívoca" — prova: art. 158, § 4º — nota D passou a "ciência da infração pela Administração".
+
+## `direito-administrativo/procedimentos-auxiliares-i-credenciamento-pre-qualificacao`
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_267_92e4ba: nota E situava amostra ou prova de conceito no § 4º do art. 80 (prazo de 10 dias úteis) — prova: art. 80, § 1º, II e § 4º, da Lei 14.133/2021 (l14133.clean.txt) — nota E passou a "pode ser exigida a comprovação de qualidade (§ 1º, II)".
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_268_667ad2: nota B citava § 2º, I e II, para ressarcimento e remuneração; nota E citava o § 1º para a aceitação dos estudos — prova: art. 81, § 2º, III e IV, e § 3º — notas B e E com os dispositivos certos; a E descreve o parecer fundamentado do § 3º.
+- FALSO [FIXACAO ALTA] mentoria_direito-administrativo_057_3eb79c: leitura errada do art. 84 — prova: art. 84, parágrafo único (l14133.clean.txt) — o comentário atual já diz que o contrato tem a vigência fixada conforme a própria ata, como a tabela do texto (linha 167); nada mudou.
+
+## `direito-administrativo/quesitos-tecnicos-maior-retorno-economico-maior`
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_direito-administrativo_062_c28c75: nota E afirmava piso de 30% para a técnica — prova: arts. 36, § 2º (teto de 70%), e 37, § 2º, II (proporção de 70%), da Lei 14.133/2021 (l14133.clean.txt) — nota E: técnica 70% e preço 30% nesse caso, sem piso nos demais; comentário passou a avisar que os 300 mil reais são atualizados por decreto.
+
+## `direito-administrativo/regras-especiais-concursos-publicos`
+- ADIADO [FIXACAO ALTA] cobertura — 6 de 9 questões (tec_2853241 a tec_2627512) repetem a validade de 2 + 2 anos; nenhuma sobre remarcação de TAF (Temas 335 e 973), escusa religiosa (Temas 386 e 1.021), SV 44 ou ACS/ACE.
+
+## `direito-administrativo/responsabilidade-atos-legislativos-jurisdicionais-regimes-especiais`
+- ADIADO [FIXACAO ALTA] cobertura — só 3 questões, 2 inéditas (mentoria_mcn_210 e 211); tec_3526880 cobra o Tema 1237, que o texto não trata; nenhuma sobre os Temas 777, 362 e 1055. Seção abaixo de 3 questões do banco.
+
+## `direito-administrativo/responsabilidade-objetiva-causas-excludentes-atenuantes`
+- ADIADO [FIXACAO ALTA] cobertura — 2 de 4 questões (tec_2900718, omissão; tec_1911879, prescrição quinquenal) cobram a seção seguinte; nenhuma sobre o Tema 130, ato lícito ou fortuito interno e externo.
+
+## `direito-administrativo/responsabilidade-servidor-jurisprudencia-recente-sobre-agentes`
+- ADIADO [FIXACAO ALTA] cobertura — 8 de 8 questões inéditas (teto de 25%), 4 repetem independência de instâncias; nenhuma sobre a Súmula 18, os Temas 1.164, 1.189, 1.388 e 1.427 ou a ADPF 1.095.
+
+## `direito-administrativo/conselho-disciplina-conselho-justificacao`
+- CORRIGIDO [DUVIDA MEDIA] só o inciso I admitiria instauração a pedido — prova: https://www.planalto.gov.br/ccivil_03/leis/1970-1979/L5836.htm (caput do art. 2º: "a pedido ou ex officio" para todo o rol) — o aviso passou a dizer que a ligação do pedido ao inciso I é interpretação; tabela comparativa e bizu ajustados.
+- CORRIGIDO [DUVIDA MEDIA] oitiva do Ministério Público na fase do tribunal — prova: mesma página, arts. 14 a 16 (relator, 5 dias para a defesa, julgamento; não há oitiva do MP) — retirada a oitiva; o item cita o art. 15 e parágrafo único.
+- CORRIGIDO [DUVIDA MEDIA] alteração do Decreto 3.639/1975 pelo Decreto 28.841/2006 — prova: https://legis.alepe.pe.gov.br/?de288412006= (nova redação do art. 3º: afastamento automático nos incisos III e IV do art. 2º e a critério do Comandante-Geral no inciso I) — o texto dizia afastamento sempre automático; art. 3º, título do bloco e pegadinha corrigidos. Fixação não repetia o erro.
