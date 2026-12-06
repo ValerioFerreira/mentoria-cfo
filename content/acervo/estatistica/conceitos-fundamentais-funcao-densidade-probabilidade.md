@@ -40,7 +40,7 @@ Por outro lado, uma variável aleatória é classificada como contínua quando a
 
 *Tabela 1: Síntese comparativa entre variáveis aleatórias discretas e contínuas.*
 
-Como o conjunto dos números reais em qualquer intervalo contém infinitos pontos não enumeráveis, a probabilidade de uma variável contínua assumir exatamente um valor real específico é igual a zero: P(X = c) = 0 para qualquer constante c real. Desse modo, na análise contínua não se calculam probabilidades para pontos isolados, mas sim probabilidades associadas a intervalos numéricos.
+Na variável contínua, probabilidade é área sob a curva de densidade. Um ponto isolado corresponde a um segmento vertical, de largura zero, e portanto de área zero. Assim, a probabilidade de uma variável contínua assumir exatamente um valor real específico é igual a zero: P(X = c) = 0 para qualquer constante c real. Desse modo, na análise contínua não se calculam probabilidades para pontos isolados, mas sim probabilidades associadas a intervalos numéricos.
 
 Uma consequência matemática direta dessa propriedade é que a inclusão ou exclusão dos extremos em uma desigualdade intervalar não altera o resultado numérico da probabilidade calculada:
 
@@ -101,7 +101,7 @@ P(a ≤ X ≤ b) = F(b) − F(a)
 | Potência simples (n ≠ −1) | f(x) = x^n | F(x) = x^(n+1) / (n+1) | Soma 1 ao expoente e divide pelo novo valor |
 | Constante pura | f(x) = c | F(x) = c · x | Multiplica a constante pela variável x |
 | Constante multiplicativa | f(x) = c · x^n | F(x) = c · x^(n+1) / (n+1) | Preserva a constante e integra a potência |
-| Inverso simples (n = −1) | f(x) = 1/x | F(x) = ln(x) | Aplica a função logarítmica natural |
+| Inverso simples (n = −1) | f(x) = 1/x | F(x) = ln(abs(x)), ou ln(x) quando x > 0 | Aplica a função logarítmica natural |
 | Exponencial padrão | f(x) = e^x | F(x) = e^x | A derivada e a integral coincidem |
 | Exponencial com coeficiente | f(x) = e^(k·x) | F(x) = (1/k) · e^(k·x) | Divide pelo coeficiente linear k do expoente |
 

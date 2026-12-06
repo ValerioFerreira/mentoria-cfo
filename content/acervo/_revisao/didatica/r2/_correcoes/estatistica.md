@@ -166,3 +166,32 @@
 - CORRIGIDO [ALTA] p = 0,0004 lido como "probabilidade de as divergências decorrerem de mera flutuação aleatória" e "solidez inquestionável" — prova: https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf (princípio 2: o p-valor não mede a probabilidade de os dados terem sido produzidos só pelo acaso) — agora: probabilidade, sob H0, de divergências tão ou mais extremas; não é P(acaso) nem P(H0); evidência forte, ao lado do tamanho do efeito. Exercício F refeito (3,60/1,20 = 3,00; 0,025 < p < 0,05) correto.
 - PARCIAL [MEDIA, era DUVIDA] p-valor "indicador supremo" e teste F "prévio obrigatório" — prova: mesmo documento da ASA (princípios 3 e 5) — "supremo" virou "mais usado", sem medir efeito nem decidir sozinho; o "teste prévio obrigatório" de homocedasticidade ficou como está (sem fonte primária aberta nesta execução).
 - CORRIGIDO [ALTA] (coordenador, 06/12) frase sem fonte sobre P10/P90 em "cidades brasileiras" e no Iphan trocada por descrição genérica das caudas.
+
+## `estatistica/variancia-soma-covariancia`
+- CORRIGIDO [ALTA] ρ(k, X) = 0 para constante — prova: definição ρ = Cov/(σk·σX), com σk = 0 dá 0/0 — tirada a linha ρ(k, X) = 0; texto e diagrama dizem "não definida".
+- CORRIGIDO [BAIXA, era DUVIDA] CV só com μ ≠ 0 — prova: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm (escala de razão, zero significativo) — acrescentada uma frase sobre dados positivos com zero absoluto.
+
+## `estatistica/variaveis-aleatorias-discretas-funcao-probabilidade`
+- CORRIGIDO [ALTA] colunas coladas = contínua, separadas = discreta como regra — prova: https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs (exemplo 2.8: histograma de dado discreto) — bizu e "Para fixar" viraram "indício, não regra".
+- CORRIGIDO [MEDIA, era DUVIDA] estimador confundido com estimativa — prova: definição (estimador = regra; estimativa = valor) — item da lista e linha da tabela ajustados.
+
+## `estatistica/transformacao-propriedades-entre-distribuicoes-normais`
+- CORRIGIDO [MEDIA] 68,26/95,44/99,74% chamados "exatos" — prova: conta (scipy: 2Φ(k) − 1 = 0,6827; 0,9545; 0,9973) — agora "pela tabela … ; valor preciso …".
+- CORRIGIDO [MEDIA] fórmula de subtração falha com dois extremos negativos — prova: conta/simetria da normal — fórmula reescrita com módulos para os dois casos.
+- CORRIGIDO [BAIXA] Φ(−0,42) = 0,338 — prova: conta (Φ(−0,42) = 0,3372) — 0,337 e resultado 0,163.
+
+## `estatistica/distribuicao-exponencial`
+- CORRIGIDO [MEDIA] paralelo "colapsa só com falhas simultâneas" — prova: https://www.itl.nist.gov/div898/handbook/apr/section1/apr183.htm (falha do sistema na última falha; F_S = ΠF_i) — texto diz que as falhas não precisam ser simultâneas.
+- CORRIGIDO [MEDIA] potência n supõe taxas iguais sem dizer — prova: mesma página (produto das F_i) — explicitado "se todas tiverem a mesma taxa λ".
+
+## `estatistica/intervalos-confianca-regressao`
+- CORRIGIDO [MEDIA] "Para fixar": p unilateral sempre metade do bilateral — prova: conta (t com sinal contrário a H1 dá P = 1 − p_bilateral/2; a página PSU stat462/node/102 falhou por certificado) — item ganhou a condição do sinal (o bizu da linha 176 já a tinha).
+- CORRIGIDO [MEDIA] t "rigorosa" só pela estimação da variância — prova: teoria do modelo normal de regressão (mesma falha de acesso) — acrescentadas as hipóteses: erros independentes, normais, variância constante.
+
+## `estatistica/media-aritmetica-simples-propriedades`
+- CORRIGIDO [MEDIA] mediana "não se desloca" com valor isolado — prova: conta (10, 11, 12, 15 → 11,5; com 52 → 12) — agora "quase não se altera", com os números do exemplo.
+- CORRIGIDO [MEDIA] média das médias "só" com grupos iguais — prova: conta (grupos de tamanhos 2 e 3 com médias iguais a 5 dão média geral 5) — quadro, tabela-resumo e "Para fixar" ganharam "ou médias de grupo iguais".
+
+## `estatistica/conceitos-fundamentais-funcao-densidade-probabilidade`
+- CORRIGIDO [MEDIA] P(X = c) = 0 justificado pela não enumerabilidade — prova: https://openstax.org/books/introductory-statistics-2e/pages/5-1-continuous-probability-functions (linha vertical tem largura zero) — justificativa trocada por área de largura zero.
+- CORRIGIDO [BAIXA] primitiva de 1/x sem módulo — prova: regra do cálculo (d/dx ln(abs(x)) = 1/x) — célula da tabela: ln(abs(x)), ou ln(x) quando x > 0.

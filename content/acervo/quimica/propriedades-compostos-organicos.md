@@ -81,7 +81,7 @@ O **fenol** é um sólido corrosivo e tóxico, pouco solúvel em água em compar
 
 ## Ácidos carboxílicos
 
-Os de poucos carbonos são líquidos de cheiro forte e solúveis em água; os aromáticos e os diácidos costumam ser sólidos. Têm os **pontos de ebulição mais altos** entre funções comuns de massa semelhante porque formam **dímeros**: duas moléculas unidas por duas ligações de hidrogênio, no líquido puro e em solventes pouco polares. Em água, ionizam-se parcialmente, são **ácidos fracos** e baixam o pH.
+Os de poucos carbonos são líquidos de cheiro forte e solúveis em água; os aromáticos e os diácidos costumam ser sólidos. Têm pontos de ebulição **mais altos que os dos álcoois** de massa semelhante (só as amidas com N−H os superam) porque formam **dímeros**: duas moléculas unidas por duas ligações de hidrogênio, no líquido puro e em solventes pouco polares. Em água, ionizam-se parcialmente, são **ácidos fracos** e baixam o pH.
 
     CH₃COOH + H₂O → CH₃COO⁻ + H₃O⁺ (reação reversível)
 

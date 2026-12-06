@@ -29,7 +29,7 @@ Os coeficientes estimados a e b da reta de regressão são variáveis aleatória
 
 A precisão dos estimadores depende de três fatores essenciais. O primeiro fator é o tamanho n da amostra. O segundo fator é a variância do erro residual populacional desconhecido (σ²). O terceiro fator é a dispersão observada na variável explicativa X em torno da sua média amostral.
 
-Na prática inferencial, a variância populacional dos erros σ² é desconhecida. Nós a estimamos a partir dos dados pelo Quadrado Médio do Erro (QMErro). Por conta dessa estimação amostral da variância, as estatísticas padronizadas dos coeficientes não seguem a distribuição normal padrão Z. Elas seguem rigorosamente a distribuição **t de Student**. 
+Na prática inferencial, a variância populacional dos erros σ² é desconhecida. Nós a estimamos a partir dos dados pelo Quadrado Médio do Erro (QMErro). Por conta dessa estimação amostral da variância, as estatísticas padronizadas dos coeficientes não seguem a distribuição normal padrão Z. Supondo que os erros sejam independentes, normais e de variância constante, elas seguem exatamente a distribuição **t de Student**. 
 
 Em amostras pequenas, as caudas da distribuição t de Student são mais pesadas que as da normal. À medida que o tamanho amostral n cresce substancialmente, a distribuição t de Student aproxima-se assintoticamente da distribuição normal padrão.
 
@@ -275,6 +275,6 @@ flowchart TD
 - O intervalo de predição individual contém o termo extra "1 +" dentro da raiz, sendo substancialmente mais largo do que o intervalo para a resposta média.
 - A incerteza preditiva atinge seu valor mínimo exatamente quando a variável explicativa coincide com a média amostral (X0 = X̄).
 - A estatística t de significância individual calcula-se por t = b / sb e possui rigorosamente o mesmo sinal do coeficiente angular b.
-- O p-valor de um teste unilateral é exatamente a metade do p-valor do teste bilateral correspondente.
+- O p-valor de um teste unilateral é a metade do p-valor do teste bilateral quando o sinal de t concorda com a hipótese alternativa; com sinal contrário, ele vale 1 menos essa metade.
 - Na regressão linear simples, vale a identidade matemática fundamental F = t², gerando conclusões inferenciais idênticas entre o teste global e o teste individual.
 - Na regressão múltipla, o teste F avalia o efeito conjunto de todas as variáveis, enquanto o teste t isola o impacto marginal de cada regressor.

@@ -207,7 +207,7 @@ Acrescenta-se o prefixo **ciclo** ao nome do hidrocarboneto de mesmo número de 
 Regras de numeração:
 
 - Com **um só ramo**, não se numera: metilciclopentano.
-- Com **dois ou mais**, o carbono do primeiro ramo na ordem alfabética recebe o número 1, e segue-se o sentido que dá os menores números aos demais.
+- Com **dois ou mais**, escolhem-se o ponto de partida e o sentido que dão o **menor conjunto** de números aos ramos; só havendo empate, o primeiro ramo na ordem alfabética recebe o número 1.
 - Havendo **ligação dupla** no anel, seus carbonos são 1 e 2, e o sentido escolhido dá o menor número ao ramo.
 
 A figura mostra três ciclos.

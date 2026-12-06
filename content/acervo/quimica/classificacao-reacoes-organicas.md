@@ -118,12 +118,11 @@ A classificação mais cobrada olha o saldo de átomos e de ligações no substr
 
 ```mermaid Roteiro para classificar uma reação orgânica
 flowchart TD
-  A[Compare o substrato] --> B{Ganhou átomos?}
-  B -->|Sim e nada saiu| C[Adição]
-  B -->|Não| D{Perdeu átomos?}
-  D -->|Sim e nada entrou| E[Eliminação]
-  D -->|Trocou grupos| F[Substituição]
-  D -->|Só reorganizou| G[Rearranjo]
+  A[Compare o substrato] --> B{O que mudou nos átomos?}
+  B -->|Só ganhou| C[Adição]
+  B -->|Só perdeu| E[Eliminação]
+  B -->|Ganhou um grupo e perdeu outro| F[Substituição]
+  B -->|Mesmos átomos, nova ordem| G[Rearranjo]
 ```
 
 ### Adição

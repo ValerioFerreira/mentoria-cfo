@@ -234,7 +234,7 @@ Quando o grupo de menor prioridade não está para trás, há dois caminhos: gir
 
 ### Séries D e L
 
-Em açúcares e aminoácidos, usa-se também a notação **D** e **L**, que compara a molécula com o gliceraldeído. Na projeção de Fischer, com a cadeia na vertical e o carbono mais oxidado no alto, o grupo do carbono quiral mais distante dele indica a série: OH à direita é **D**; à esquerda, **L**. Os aminoácidos das proteínas são, em geral, **L**. Essas letras **não** informam o sentido da rotação da luz.
+Em açúcares e aminoácidos, usa-se também a notação **D** e **L**, que compara a molécula com o gliceraldeído. Na projeção de Fischer, com a cadeia na vertical e o carbono mais oxidado no alto, nos açúcares o grupo do carbono quiral mais distante dele indica a série: OH à direita é **D**; à esquerda, **L**. Nos aminoácidos, olha-se o grupo −NH₂ do carbono alfa (vizinho do −COOH, que fica no alto): à direita é **D**; à esquerda, **L**. Os aminoácidos das proteínas são, em geral, **L**. Essas letras **não** informam o sentido da rotação da luz.
 
 ## Projeção de Fischer
 

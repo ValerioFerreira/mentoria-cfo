@@ -173,11 +173,11 @@ Na engenharia de segurança contra incêndio, equipamentos vitais utilizam circu
 
 No planejamento de comunicações para prestar assistência rápida em desastres públicos, os transmissores de rádio operam em regime ininterrupto. Em um sistema com n geradores de emergência independentes, o serviço permanece operacional enquanto pelo menos uma unidade continuar funcionando. Esse arranjo impede a paralisação do centro de operações em momentos de crise severa.
 
-O sistema só entra em colapso total se todas as unidades falharem simultaneamente. Como as falhas são eventos independentes, a probabilidade de falha conjunta até o instante t equivale ao produto das probabilidades individuais de falha:
+O sistema só entra em colapso total quando todas as unidades já tiverem falhado (não precisam falhar ao mesmo tempo: o colapso ocorre na última falha). Como as falhas são eventos independentes, a probabilidade de falha conjunta até o instante t equivale ao produto das probabilidades individuais de falha:
 
 F_sistema(t) = F1(t) vezes F2(t) vezes ... vezes Fn(t).
 
-Substituindo a função de distribuição acumulada da distribuição exponencial, a probabilidade de colapso total assume a forma analítica:
+Se todas as unidades tiverem a mesma taxa λ, basta substituir a função de distribuição acumulada da exponencial, e a probabilidade de colapso total assume a forma analítica:
 
 F_sistema(t) = [1 - e^(-λ × t)]^n.
 

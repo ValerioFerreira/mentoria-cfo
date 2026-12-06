@@ -70,7 +70,7 @@ A ordem decrescente de eletronegatividade dos principais ametais é memorizada p
 
 F > O > N > Cl > Br > I > S > C > P > H > Metais
 
-O flúor lidera a escala com 4,0, seguido pelo oxigênio (3,5) e pelo nitrogênio e cloro (3,0). Os metais apresentam valores tipicamente inferiores a 2,0.
+A sequência é um recurso de memória: na escala de Pauling, N e Cl empatam (3,0), assim como I, S e C (2,5) e P e H (2,1). O flúor lidera a escala com 4,0, seguido pelo oxigênio (3,5) e pelo nitrogênio e cloro (3,0). Os metais apresentam valores tipicamente inferiores a 2,0.
 
 | Elemento | Símbolo | Família | Eletronegatividade (Pauling) |
 | :--- | :--- | :--- | :--- |
@@ -214,7 +214,7 @@ Entre os compostos iônicos de relevância prática e operacional, destacam-se:
 - Cloreto de sódio (NaCl): conhecido como sal de cozinha e precursor de eletrólitos. A energia necessária para liquefazer o sal exige mais de 800 °C, tornando o composto líquido um ótimo condutor de eletricidade.
 - Hidróxido de sódio (NaOH): soda cáustica, base forte de alta corrosividade utilizada em desincrustações industriais.
 - Óxido de cálcio (CaO): cal virgem, empregada na fabricação de argamassa e no tratamento alcalino de águas.
-- Bauxita: minério que contém óxidos e hidróxidos de alumínio e ferro (Al(OH)₃ e Fe₂O₃), submetido a eletrólise ígnea industrial para produção de alumínio metálico.
+- Bauxita: minério que contém óxidos e hidróxidos de alumínio e ferro (Al(OH)₃ e Fe₂O₃). Dela se extrai a alumina (Al₂O₃) purificada, que, dissolvida em criolita fundida, passa por eletrólise ígnea industrial para produzir alumínio metálico.
 
 | Propriedade Física | Comportamento Observado | Explicação Microscópica |
 | :--- | :--- | :--- |

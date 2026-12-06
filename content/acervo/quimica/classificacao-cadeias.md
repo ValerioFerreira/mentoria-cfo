@@ -89,7 +89,7 @@ No metoximetano, CH₃−O−CH₃, o oxigênio está entre carbonos: cadeia het
 
 ### Normal e ramificada
 
-A cadeia **normal**, ou reta, tem só carbonos primários e secundários e duas extremidades. A **ramificada** tem pelo menos um carbono terciário ou quaternário, com mais de duas extremidades. Em compostos cíclicos, fala-se em anel ramificado quando há grupos ligados ao ciclo.
+A cadeia **normal**, ou reta, tem só duas extremidades. A **ramificada** tem mais de duas extremidades. Em cadeia homogênea, isso equivale a ter pelo menos um carbono terciário ou quaternário; em cadeia heterogênea, o heteroátomo também conta como átomo da cadeia, então um carbono ligado a dois carbonos e a um heteroátomo já cria a terceira ponta. Em compostos cíclicos, fala-se em anel ramificado quando há grupos ligados ao ciclo.
 
 ### Cadeias cíclicas: aromáticas e alicíclicas
 
@@ -102,7 +102,7 @@ Entre as fechadas, a **aromática** contém um anel com nuvem de elétrons π de
 > [!resolvido] Classificação completa de uma cadeia
 > **Enunciado:** classifique a cadeia do CH₃−CH=CH−O−CH(CH₃)₂.
 >
-> **Raciocínio:** não há anel (aberta). Há uma dupla entre carbonos (insaturada). O oxigênio está entre dois carbonos (heterogênea). O CH do grupo isopropil liga-se a dois metilas e ao O; para a classificação de carbonos, ele tem dois vizinhos de carbono, mas o grupo cria uma terceira extremidade (ramificada).
+> **Raciocínio:** não há anel (aberta). Há uma dupla entre carbonos (insaturada). O oxigênio está entre dois carbonos (heterogênea). O CH do grupo isopropil liga-se a dois metilas e ao O; para a classificação de carbonos, ele tem dois vizinhos de carbono (secundário), mas, com o O, liga-se a três átomos da cadeia e cria uma terceira extremidade (ramificada).
 >
 > **Resposta:** aberta, insaturada, heterogênea e ramificada.
 

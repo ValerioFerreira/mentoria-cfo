@@ -174,8 +174,9 @@ Quando um sólido não possui formato geométrico regular (como uma pedra, um fr
 ### O Densímetro e o Princípio de Flutuação de Arquimedes
 O **densímetro** (ou hidrômetro) é um instrumento de vidro lastreado em sua base inferior por esferas de chumbo e provido de uma haste superior graduada:
 - Quando inserido verticalmente em um líquido, o instrumento flutua em equilíbrio estável pelo Princípio de Arquimedes (o peso do densímetro iguala o empuxo do líquido deslocado).
-- **Em líquidos muito densos**: o empuxo é intenso; o densímetro afunda pouco e a leitura na haste fica mais alta.
-- **Em líquidos pouco densos**: o empuxo é fraco; o densímetro afunda mais profundamente.
+- Como flutua, o empuxo é sempre igual ao seu peso, em qualquer líquido. O que muda é o **volume submerso** necessário para gerar esse empuxo (E = d_líquido · V_submerso · g).
+- **Em líquidos muito densos**: basta um volume submerso pequeno; o densímetro afunda pouco e a leitura na haste é um valor maior.
+- **Em líquidos pouco densos**: é preciso deslocar mais líquido; o densímetro afunda mais profundamente.
 - Procedimento de leitura: o líquido é colocado em uma proveta. O densímetro é inserido com cuidado para não quebrar. Aguarda-se a estabilização completa sem que o instrumento encoste nas paredes ou no fundo. Faz-se a leitura da graduação na linha da superfície do líquido.
 - Em misturas de água e álcool, como o etanol é menos denso (`d ≈ 0,79 g/cm³`) que a água (`d = 1,00 g/cm³`), uma densidade maior na mistura acusa menor teor alcoólico.
 

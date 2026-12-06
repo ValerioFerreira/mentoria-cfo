@@ -33,7 +33,7 @@ Considere as variáveis X, Y e Z e as constantes reais k, l, a e b.
 flowchart TD
     A["Propriedades da Covariância e Correlação"] --> B["Simetria: Cov(X, Y) = Cov(Y, X)"]
     A --> C["Mesma Variável: Cov(X, X) = Var(X) e ρ = 1"]
-    A --> D["Constante: Cov(k, X) = 0 e ρ = 0"]
+    A --> D["Constante: Cov(k, X) = 0 e ρ não definida"]
     A --> E["Translação: Cov(X ± a, Y ± b) = Cov(X, Y)"]
     A --> F["Escalares: Cov(k · X, l · Y) = k · l · Cov(X, Y)"]
 ```
@@ -65,10 +65,9 @@ A correlação de qualquer variável consigo mesma é sempre igual a 1.
 
 A covariância entre uma variável aleatória X e uma constante fixa k é nula:
 
-Cov(k, X) = 0  
-ρ(k, X) = 0
+Cov(k, X) = 0
 
-Uma constante não varia. Seus desvios são sempre nulos. Por isso, grandezas fixas não covariam com nenhuma variável.
+Uma constante não varia. Seus desvios são sempre nulos. Por isso, grandezas fixas não covariam com nenhuma variável. Já a correlação ρ(k, X) **não é definida**: o desvio padrão da constante é zero, e a fórmula ρ = Cov / (σk · σX) vira 0 / 0.
 
 ### Adição e Subtração de Constantes
 
@@ -251,7 +250,7 @@ Propriedades fundamentais do CV:
 
 1. Grandeza adimensional: o desvio padrão e a média têm a mesma unidade física. As unidades cancelam-se na divisão. O CV é um número puro.
 2. Comparação intergrupos: permite comparar variáveis de naturezas distintas. Podemos comparar a dispersão da altura em metros com salários em reais.
-3. Exigência matemática: só pode ser calculado se a média for diferente de zero (μ ≠ 0).
+3. Exigência matemática: só pode ser calculado se a média for diferente de zero (μ ≠ 0). Na prática, usa-se com dados positivos medidos a partir de um zero absoluto; com média negativa ou próxima de zero, o CV perde o sentido.
 
 Calculando para as equipes citadas:
 - Equipe 1: CV1 = 20 / 100 = 0,20 (20%).

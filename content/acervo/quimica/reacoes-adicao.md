@@ -311,7 +311,7 @@ A tabela resume orientação e condições de cada adição.
 | --- | --- | --- | --- |
 | Hidrogenação | Ni, Pt ou Pd | sin | alcano ou alceno |
 | HX | sem peróxido | Markovnikov | haleto |
-| HBr | com peróxido | anti-Markovnikov | haleto primário |
+| HBr | com peróxido | anti-Markovnikov | haleto com Br no carbono menos substituído |
 | X₂ | solvente inerte | anti | di-haleto vicinal |
 | X₂ em água | água | anti | haloidrina |
 | H₂O | H⁺ | Markovnikov | álcool |

@@ -368,13 +368,16 @@ O fluxo abaixo organiza a resolução de uma questão de pilha.
 
 ```mermaid Roteiro para resolver questões de pilha
 flowchart TD
-  A[Ler os potenciais] --> B[Maior E° de redução: cátodo]
+  A[Ler os potenciais] --> Q{O que a questão pede?}
+  Q -->|Montar a pilha| B[Maior E° de redução: cátodo]
   B --> C[Menor E°: ânodo]
-  C --> D[ΔE° = cátodo menos ânodo]
-  D --> E{ΔE° positivo?}
+  C --> D[ΔE° = cátodo menos ânodo, sempre positivo]
+  D --> H[Elétrons: ânodo para cátodo]
+  Q -->|Testar uma reação dada| R[Cátodo = quem reduz na equação; ânodo = quem oxida]
+  R --> S[ΔE° = cátodo menos ânodo]
+  S --> E{ΔE° positivo?}
   E -->|sim| F[Reação espontânea]
   E -->|não| G[Não ocorre nesse sentido]
-  F --> H[Elétrons: ânodo para cátodo]
 ```
 
 | Ideia | Regra |

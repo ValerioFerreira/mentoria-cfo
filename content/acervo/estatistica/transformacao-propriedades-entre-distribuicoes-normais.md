@@ -47,7 +47,7 @@ flowchart LR
 Na combinação de áreas com a tabela central P(0 < Z < z):
 
 1. **Extremos em Lados Opostos da Média (za < 0 e zb > 0)**: somam-se as áreas centrais correspondentes aos dois módulos: P(za < Z < zb) = P(0 < Z < |za|) + P(0 < Z < zb).
-2. **Extremos no Mesmo Lado da Média (ambos positivos ou ambos negativos)**: subtrai-se a área menor da área maior: P(za < Z < zb) = P(0 < Z < zb) - P(0 < Z < za).
+2. **Extremos no Mesmo Lado da Média (ambos positivos ou ambos negativos)**: subtrai-se a área menor da área maior: P(za < Z < zb) = P(0 < Z < |zb|) - P(0 < Z < |za|) quando ambos são positivos, e P(0 < Z < |za|) - P(0 < Z < |zb|) quando ambos são negativos (sempre a área do extremo mais afastado de zero menos a do mais próximo).
 
 ## O Caminho Inverso: Determinação de Percentis e Valores de Corte
 
@@ -73,9 +73,9 @@ flowchart TD
 
 A **Regra Empírica**, também conhecida como regra dos três σs, descreve a concentração percentual de probabilidade em intervalos simétricos centrados na média para qualquer distribuição normal:
 
-- **Intervalo de 1 Desvio Padrão (μ - σ até μ + σ)**: encerra aproximadamente **68%** (exatamente 68,26%) da área total sob a curva.
-- **Intervalo de 2 Desvios Padrões (μ - 2 σ até μ + 2 σ)**: encerra aproximadamente **95%** (exatamente 95,44%) da área sob a curva.
-- **Intervalo de 3 Desvios Padrões (μ - 3 σ até μ + 3 σ)**: encerra aproximadamente **99,7%** (exatamente 99,74%) da probabilidade total.
+- **Intervalo de 1 Desvio Padrão (μ - σ até μ + σ)**: encerra aproximadamente **68%** (pela tabela de duas casas, 68,26%; o valor preciso é 68,27%) da área total sob a curva.
+- **Intervalo de 2 Desvios Padrões (μ - 2 σ até μ + 2 σ)**: encerra aproximadamente **95%** (pela tabela, 95,44%; o valor preciso é 95,45%) da área sob a curva.
+- **Intervalo de 3 Desvios Padrões (μ - 3 σ até μ + 3 σ)**: encerra aproximadamente **99,7%** (pela tabela, 99,74%; o valor preciso é 99,73%) da probabilidade total.
 
 | Intervalo Simétrico Central | Escore Padronizado z | Probabilidade Exata Tabelada | Percentual Aproximado (Regra Empírica) |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Como a curva gaussiana é simétrica, o complemento de cada intervalo reparte-se
 
 A análise de certames recentes revela padrões recorrentes de contextualização de variáveis normais:
 
-- **Peso de Recém-Nascido em Maternidade Pública**: O peso de um recém-nascido segue distribuição normal com média μ = 3600 gramas e desvio padrão σ = 300 gramas. Para uma criança com 3475 gramas, temos z = (3475 - 3600) / 300 = -125 / 300 = -0,42. Se a tabela acumulada fornece P(Z < -0,42) = 0,338 e sabendo que P(Z < 0) = 0,50, a probabilidade entre esses valores é 0,50 - 0,338 = 0,162.
+- **Peso de Recém-Nascido em Maternidade Pública**: O peso de um recém-nascido segue distribuição normal com média μ = 3600 gramas e desvio padrão σ = 300 gramas. Para uma criança com 3475 gramas, temos z = (3475 - 3600) / 300 = -125 / 300 = -0,42. Se a tabela acumulada fornece P(Z < -0,42) = 0,337 e sabendo que P(Z < 0) = 0,50, a probabilidade entre esses valores é 0,50 - 0,337 = 0,163.
 - **Rendimento em Concurso Público de Servidor**: As notas de uma prova com média μ = 2500 pontos e desvio padrão σ = 1500 pontos exigem nota de corte para os 5% melhores candidatos. O enunciado informa P(Z <= 1,64) = 0,95. Aplicando a fórmula inversa: x = 2500 + 1,64 × 1500 = 2500 + 2460 = 4960 pontos.
 - **Cálculo de Cauda Unilateral**: Para uma variável com média μ = 100 e desvio padrão σ = 10, a probabilidade de assumir valor superior a 110 corresponde a z = 1,00. Pela Regra Empírica, como 68% concentram-se entre 90 e 110, os 32% restantes dividem-se em 16% para cada cauda, resultando P(X > 110) aproximadamente 16%.
 - **Probabilidades Acumuladas em z = 2**: Para z = 2,00, a probabilidade central é 0,4772 e a cauda superior é 0,0228. A área total acumulada à esquerda corresponde a 0,50 + 0,4772 = 0,9772, restando apenas 2,28% na extremidade superior.

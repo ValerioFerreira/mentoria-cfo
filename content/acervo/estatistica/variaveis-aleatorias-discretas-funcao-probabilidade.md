@@ -39,7 +39,7 @@ flowchart LR
 Três noções técnicas fundamentam esse processo:
 
 1. Parâmetro populacional: medida numérica fixa que descreve uma característica da população. Quase sempre permanece desconhecida pelo analista.
-2. Estimador amostral: grandeza numérica calculada com os dados observados na amostra sorteada.
+2. Estimador amostral: regra de cálculo aplicada aos dados da amostra (por exemplo, a média amostral). O número que ele produz numa amostra concreta chama-se estimativa.
 3. Inferência estatística: procedimento que estende os resultados da amostra para toda a população.
 
 Cada amostra sorteada ao acaso produz resultados ligeiramente diferentes. Em razão dessa oscilação natural, as estimativas amostrais são tratadas como variáveis aleatórias.
@@ -49,7 +49,7 @@ Cada amostra sorteada ao acaso produz resultados ligeiramente diferentes. Em raz
 | População | Conjunto total de indivíduos | Todos os cidadãos brasileiros |
 | Amostra | Subconjunto representativo | Amostra de mil pessoas sorteadas |
 | Parâmetro | Medida fixa da população | Média real de renda populacional |
-| Estimador | Valor calculado na amostra | Média observada no grupo amostrado |
+| Estimador | Regra de cálculo aplicada à amostra | Média amostral x̄ (o valor obtido é a estimativa) |
 
 ## O Conceito de Variável Aleatória (Variável Aleatória Discreta)
 
@@ -241,7 +241,7 @@ O tipo de gráfico deve acompanhar a natureza da variável:
 - Histograma com barras unidas: utilizado para variáveis contínuas agrupadas em classes. As barras ficam coladas umas às outras, sem intervalos vagos entre si.
 
 > [!bizu] Identificação Visual nas Provas
-> Se uma questão apresentar um gráfico com colunas **separadas por espaços vazios**, a variável é **discreta**. Se as colunas estiverem **juntas e coladas**, trata-se de um histograma de **variável contínua**. Esse detalhe visual resolve muitos itens objetivos.
+> Colunas **separadas por espaços vazios** costumam indicar barras de valores isolados (variável **discreta**) ou de categorias. Colunas **juntas e coladas** indicam um histograma, típico de **variável contínua** agrupada em classes. É um indício, não uma regra: dados discretos também podem ser mostrados em histograma, por isso confira sempre o que o eixo horizontal representa.
 
 ## Variáveis Independentes e Identicamente Distribuídas (i.i.d.)
 
@@ -294,5 +294,5 @@ flowchart TD
 - Variáveis contínuas cobrem intervalos reais, decorrem de dados em que a grandeza é medida e têm probabilidade pontual nula.
 - A função de probabilidade exige probabilidades não negativas e soma total exatamente igual a 1.
 - Constantes desconhecidas na função de probabilidade são calculadas igualando a soma de todas as chances a 1.
-- Gráficos de barras separadas representam variáveis discretas; histogramas de barras coladas retratam variáveis contínuas.
+- Gráficos de barras separadas costumam representar variáveis discretas; histogramas de barras coladas, variáveis contínuas agrupadas em classes (dados discretos também podem aparecer em histograma).
 - Variáveis i.i.d. são mutuamente independentes e apresentam o mesmo suporte e a mesma lei de probabilidade.

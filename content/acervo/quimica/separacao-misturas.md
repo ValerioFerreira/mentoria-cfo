@@ -162,7 +162,7 @@ A decisão depende do que está dissolvido e da distância entre as temperaturas
 | Mistura | Exemplo | Destilação |
 |---|---|---|
 | Sólido não volátil em líquido | salmoura | simples: o sal fica no balão |
-| Líquidos miscíveis, ebulições distantes | água e um óleo pouco volátil dissolvido | simples |
+| Líquidos miscíveis, ebulições distantes | água e etilenoglicol (100 °C e cerca de 197 °C) | simples |
 | Líquidos miscíveis, ebulições próximas | metanol e etanol (cerca de 65 °C e 78 °C) | fracionada |
 
 Na destilação simples de dois líquidos, o primeiro destilado é rico no componente mais volátil, mas carrega um pouco do outro. Quanto mais próximas as temperaturas, pior a pureza, e a coluna passa a ser necessária. O termômetro fica no alto, junto à saída para o condensador, para medir a temperatura do vapor que está sendo recolhido.
@@ -251,7 +251,7 @@ Nas sequências com vários componentes, siga a lógica: retire o que tem propri
 
 Ao ler um enunciado, escreva a lista de componentes e marque, ao lado de cada um, a propriedade que o distingue dos demais. A ordem correta costuma aparecer sozinha. Desconfie de alternativas que mandam destilar uma mistura com sólidos insolúveis antes de filtrar, ou que usam filtração para recuperar algo dissolvido.
 
-> [!resolvido] Quatro componentes em um frasco
+> [!resolvido] Cinco componentes em um frasco
 > **Enunciado.** Separe uma mistura de limalha de ferro, areia, sal de cozinha e água com óleo vegetal.
 >
 > **Passo 1:** passar o ímã e retirar o ferro.

@@ -143,12 +143,14 @@ O fluxograma ajuda a decidir sobre o oxigênio.
 
 ```mermaid Roteiro para um oxigênio da molécula
 flowchart TD
-  A[Há C igual a O] -->|sim| B{Vizinho da carbonila}
-  A -->|não| C{Há OH}
+  A{Este O está em C=O?} -->|sim| B{Vizinho da carbonila}
+  A -->|não| C{Este O tem H?}
   B --> D[H aldeído, C cetona]
   B --> E[OH ácido, O-C éster, N amida]
   C -->|sim| F[Álcool, enol ou fenol]
-  C -->|não| G[Éter]
+  C -->|não| H{Está ligado a N?}
+  H -->|sim, em NO₂| I[Nitrocomposto]
+  H -->|não, entre dois C| G[Éter, se nenhum C for de carbonila; senão, éster]
 ```
 
 ## Nomes que ajudam a reconhecer

@@ -112,12 +112,13 @@ A ordem tem uma sutileza. Pelos potenciais padrão, a água seria oxidada um pou
 flowchart TD
   A[Solução aquosa] --> B[Cátodo]
   A --> C[Ânodo]
-  B --> D{Cátion 1A, 2A ou Al³⁺?}
-  D -->|sim| E[Água reduz: H₂]
-  D -->|não| F[Metal se deposita]
-  C --> G{Haleto ou sulfeto?}
+  B --> D{Qual cátion?}
+  D -->|1A, 2A ou Al³⁺| E[Água reduz: H₂]
+  D -->|H⁺ de ácido| E2[H⁺ reduz: H₂]
+  D -->|outro metal| F[Metal se deposita]
+  C --> G{Cl⁻, Br⁻, I⁻ ou S²⁻?}
   G -->|sim| H[Ânion oxida]
-  G -->|não| I[Água oxida: O₂]
+  G -->|não: F⁻ ou oxigenado| I[Água oxida: O₂]
 ```
 
 > [!resolvido] Prever os produtos em duas soluções

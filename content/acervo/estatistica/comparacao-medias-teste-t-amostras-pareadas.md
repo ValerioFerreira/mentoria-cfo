@@ -33,10 +33,10 @@ H0: mu1 = mu2 (ou mu1 - mu2 = 0).
 
 Em situações específicas, o comando pode fixar uma diferença mínima de referência Delta_0 diferente de zero (por exemplo, exigir que o novo método reduza o tempo em pelo menos dez minutos, postulando H0: mu1 - mu2 = 10).
 
-A hipótese alternativa H1 define a direção da investigação:
-- Bilateral: H1: mu1 != mu2 (ou mu1 - mu2 != Delta_0). Rejeita-se H0 se a diferença observada for excessivamente positiva ou excessivamente negativa.
-- Unilateral à esquerda: H1: mu1 < mu2 (ou mu1 - mu2 < Delta_0). Rejeita-se H0 apenas se a primeira média for substancialmente inferior à segunda.
-- Unilateral à direita: H1: mu1 > mu2 (ou mu1 - mu2 > Delta_0). Rejeita-se H0 quando a primeira média supera significativamente a segunda.
+A hipótese alternativa H1 define a direção da investigação (as formas com mu1 e mu2 valem quando Delta_0 = 0; com Delta_0 diferente de zero, use as formas com a diferença):
+- Bilateral: H1: mu1 != mu2 (no geral, mu1 - mu2 != Delta_0). Rejeita-se H0 se a diferença observada se afastar demais de Delta_0, para cima ou para baixo.
+- Unilateral à esquerda: H1: mu1 < mu2 (no geral, mu1 - mu2 < Delta_0). Rejeita-se H0 apenas se a diferença observada ficar bem abaixo de Delta_0.
+- Unilateral à direita: H1: mu1 > mu2 (no geral, mu1 - mu2 > Delta_0). Rejeita-se H0 quando a diferença observada fica bem acima de Delta_0.
 
 ```mermaid Estrutura de decisão para duas médias
 flowchart TD
@@ -139,7 +139,7 @@ A estatística calculada t_calc segue uma distribuição t de Student aproximada
 
 k = [ (s₁² / n₁) + (s₂² / n₂) ]² / [ ((s₁² / n₁)² / (n₁ - 1)) + ((s₂² / n₂)² / (n₂ - 1)) ].
 
-O valor numérico de k raramente resulta em um número inteiro. Ele costuma ser arredondado para o inteiro mais próximo ou truncado para baixo. Isso assegura decisões conservadoras no julgamento.
+O valor numérico de k raramente resulta em um número inteiro. Na tabela, usa-se o inteiro imediatamente abaixo (truncamento), o que dá valor crítico um pouco maior e decisão conservadora. Arredondar para o inteiro mais próximo pode subir k e não garante essa cautela.
 
 | Cenário de Variâncias | Estimador de Dispersão | Fórmula do Erro Padrão | Graus de Liberdade |
 |---|---|---|---|
@@ -264,12 +264,12 @@ A aplicação detalhada do teste t pareado consolida a compreensão prática das
 >
 > 4. **Cálculo do erro padrão e da estatística t:**
 > SE_d = sd / √n = 1,633 / √10 = 1,633 / 3,162 = 0,516 segundos.
-> t_calc = (d̄ - 0) / SE_d = 6,0 / 0,516 = 11,63.
+> t_calc = (d̄ - 0) / SE_d = 6,0 / 0,5164 ≈ 11,62 (com o erro padrão arredondado para 0,516, sai 11,63; a conclusão é a mesma).
 >
 > 5. **Determinação dos graus de liberdade e julgamento:**
 > - Graus de liberdade: gl = n - 1 = 10 - 1 = 9 graus de liberdade.
 > - Valor crítico unilateral a 5% com gl = 9: t_crit = 1,833.
-> - Comparação: o valor calculado t_calc = 11,63 supera expressivamente o valor crítico tabelado 1,833 (11,63 > 1,833), situando-se profundamente na região crítica de rejeição.
+> - Comparação: o valor calculado t_calc ≈ 11,62 supera expressivamente o valor crítico tabelado 1,833 (11,62 > 1,833), situando-se profundamente na região crítica de rejeição.
 > Decisão: rejeita-se H0 ao nível de significância de 5%.
 > Conclusão: há evidências amostrais extremamente robustas de que o treinamento tático reduziu o tempo médio de cumprimento da pista, com ganho médio estimado em 6 segundos por servidor.
 

@@ -52,3 +52,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura parcial (BASE): tabelas, quadros e Para fixar. Refeitos: volume por deslocamento e densidade 8,9 g/cm³, volume de 316 g de solvente (400 mL). Conferidos dureza x tenacidade, critérios de pureza (X, Y, Z), tabela de propriedades, densidades (gasolina, etanol, água, ferro, chumbo, mercúrio), densímetro e flutuação. Fixação: gabaritos conferidos com o banco. Sem correções.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas. Ver r2/_correcoes/quimica.md.

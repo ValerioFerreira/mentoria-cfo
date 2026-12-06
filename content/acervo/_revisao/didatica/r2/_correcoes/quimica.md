@@ -75,3 +75,49 @@
 - CORRIGIDO [ALTA] pH "recomendado entre 6,0 e 9,0" atribuído à Portaria GM/MS 888/2021 — prova: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_07_05_2021.html (pH só nos arts. 30, 31 e 42 e nos Anexos 3, 4, 6, 13 e 15; 6,0–9,0 só nas tabelas de tempo de contato) — item diz que o pH é monitorado e que a faixa aparece só nas tabelas da desinfecção. Página consultada é o texto da portaria que altera o Anexo XX da Consolidação 5/2017 (não a compilação).
 - PARCIAL [BAIXA] oxigênio "abaixo de 14%" diverge dos 15% de outra seção — limiar depende do combustível; sem fonte primária aberta — número retirado ("a ponto de a chama não se manter").
 - Aviso antigo: 1268 palavras fora da faixa usual.
+
+## `quimica/classificacao-cadeias`
+- CORRIGIDO [ALTA] definição de ramificada só por C terciário/quaternário contradiz o resolvido do éter (CH₃−CH=CH−O−CH(CH₃)₂ ramificado sem C terciário) — prova: contradição interna da seção; convenção escolar brasileira (não há norma IUPAC, ver nota da seção; https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers só define ramificado/linear para alcanos) — critério passa a ser "mais de duas extremidades"; C terciário/quaternário vale em cadeia homogênea, heteroátomo conta como átomo da cadeia; resolvido explica as três pontas.
+- Aviso antigo: nenhum.
+
+## `quimica/classificacao-reacoes-organicas`
+- CORRIGIDO [ALTA] diagrama perguntava "ganhou?" e "perdeu?" como excludentes e não chegava à substituição (o substrato ganha e perde) — prova: https://openstax.org/books/organic-chemistry/pages/6-1-kinds-of-organic-reactions (substituição: dois reagentes trocam partes) — diagrama com uma pergunta e quatro saídas: só ganhou (adição), só perdeu (eliminação), ganhou um grupo e perdeu outro (substituição), mesmos átomos em nova ordem (rearranjo). Tabela e "Para fixar" já estavam certos.
+
+## `quimica/eletrolise`
+- CORRIGIDO [ALTA] diagrama mandava todo "haleto" oxidar (incluía F⁻, contra a tabela) e levava H⁺ ao ramo "metal se deposita" — prova: https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials (F₂/F⁻ +2,87 V; O₂ oxida antes) e https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis — diagrama: cátion 1A/2A/Al³⁺ → H₂ da água; H⁺ de ácido → H₂; outro metal → depósito; ânodo pergunta "Cl⁻, Br⁻, I⁻ ou S²⁻?" e o "não" cita F⁻ e oxigenados.
+
+## `quimica/funcoes-organicas`
+- CORRIGIDO [ALTA] diagrama do oxigênio levava a "éter" todo O sem C=O e sem OH (inclusive o de NO₂ e o O simples do éster) e não amarrava a pergunta ao O examinado — prova: https://openstax.org/books/organic-chemistry/pages/3-1-functional-groups (éter R−O−R'; nitro −NO₂; éster) — perguntas passam a ser sobre "este O"; novo ramo "ligado a N (NO₂) → nitrocomposto"; nó final: éter se nenhum C vizinho for de carbonila, senão éster.
+
+## `quimica/isomeria-optica`
+- CORRIGIDO [ALTA] regra D/L pelo carbono quiral mais distante aplicada também a aminoácidos — prova: https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids (L-aminoácido: −NH₂ à esquerda na Fischer, −COOH no alto) e https://openstax.org/books/organic-chemistry/pages/25-3-d-l-sugars — regra do C mais distante restrita aos açúcares; aminoácidos pelo −NH₂ do carbono alfa.
+
+## `quimica/nomenclatura-hidrocarbonetos`
+- CORRIGIDO [ALTA] regra de anel com dois ou mais ramos dava o número 1 ao primeiro ramo alfabético antes do menor conjunto (contradizia o resolvido 2-etil-1,1-dimetilciclopentano) — prova: https://openstax.org/books/organic-chemistry/pages/4-1-naming-cycloalkanes (menores localizadores primeiro; alfabeto só desempata) — regra reescrita: menor conjunto, alfabeto no empate. Pegadinha e resolvidos já estavam certos.
+- Aviso antigo: cobertura da fonte 0,57 (nota da seção já registrava 0,58).
+
+## `quimica/petroleo-combustiveis`
+- CORRIGIDO [ALTA] gasolina comum com 30% de etanol; desde 01/08/2026 vale E32 temporário — prova: https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/e32-gasolina-com-32-de-etanol-passa-a-valer-temporariamente-a-partir-de-amanha-1-8 (Resolução CNPE nº 9/2026, 32% na comum e aditivada, premium 25%, 180 dias prorrogáveis uma vez) — texto com a regra vigente e quadro [!atencao] com o E30 (01/08/2025 a 31/07/2026); resolvido da proveta refeito (65,5 mL → 15,5 × 2 + 1 = 32%); teste simplificado (16 mL → 32%); "Para fixar" atualizado. Lista de fontes do cabeçalho não alterada.
+- Aviso antigo: palavras abaixo da faixa usual.
+
+## `quimica/pilhas`
+- CORRIGIDO [ALTA] diagrama do Mapa escolhia o cátodo pelo maior E° e depois testava "ΔE° positivo?", ramo negativo que nunca ocorre — prova: https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials (E°cel = E°cátodo − E°ânodo; positivo = espontânea para a reação escrita) — diagrama separa "montar a pilha" (ΔE° sempre positivo) de "testar uma reação dada" (cátodo e ânodo pela equação; sinal decide).
+
+## `quimica/propriedades-compostos-organicos`
+- CORRIGIDO [ALTA] ácidos carboxílicos dados como os de ebulição mais alta entre funções comuns de massa semelhante, mas amidas fervem acima (e o diagrama da seção já o diz) — prova: https://webbook.nist.gov/cgi/cbook.cgi?ID=C60355&Mask=4 (acetamida, Tboil ≈ 494 K ≈ 221 °C, contra ≈ 118 °C do ácido acético) — "mais altos que os dos álcoois de massa semelhante (só as amidas com N−H os superam)".
+- DUVIDA [MEDIA] diagrama põe toda amina acima de aldeído e cetona — valores conhecidos sugerem que amina primária fica próxima (etilamina ≈ 17 °C × etanal ≈ 20 °C) e a terciária abaixo; sem fonte primária aberta nesta execução, não mexi. Sugestão: nó "Aldeído, cetona e amina primária (próximos)".
+- Aviso antigo: cobertura da fonte 0,56 (endereços e exemplos do material-base, já explicado nas notas).
+
+## `quimica/propriedades-materiais-pureza`
+- CORRIGIDO [ALTA] densímetro explicado com empuxo "intenso" no líquido denso e "fraco" no pouco denso, mas em flutuação o empuxo iguala o peso — prova: https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy (objeto flutuante: empuxo = peso; muda o volume submerso) — item novo: empuxo igual ao peso em qualquer líquido, muda o volume submerso (E = d · V · g); os dois itens passam a falar em volume submerso. Tabela já estava certa.
+
+## `quimica/reacoes-adicao`
+- CORRIGIDO [ALTA] Mapa dizia que HBr com peróxido dá "haleto primário", mas o Br vai ao carbono menos substituído, que pode ser secundário (ex.: 2-metilbut-2-eno → 2-bromo-3-metilbutano) — prova: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Alkenes/Reactivity_of_Alkenes/Free_Radical_Reactions_of_Alkenes/Radical_Additions:_Anti-Markovnikov_Product_Formation — célula: "haleto com Br no carbono menos substituído". Texto e "Para fixar" já estavam certos.
+
+## `quimica/ligacao-ionica`
+- CORRIGIDO [MEDIA] bauxita "submetida a eletrólise ígnea" direto — prova: https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals (Hall–Héroult: alumina purificada dissolvida em criolita fundida; página citada pela auditoria, não reaberta) — frase passa pela alumina dissolvida em criolita.
+- CORRIGIDO [BAIXA] sequência F > O > N > Cl > … com "maior" estrito entre elementos que a própria tabela dá como iguais — prova: tabela da seção (Pauling: N = Cl = 3,0; I = S = C = 2,5; P = H = 2,1) — frase logo após a sequência diz que é recurso de memória e aponta os empates.
+
+## `quimica/separacao-misturas`
+- CORRIGIDO [MEDIA] exemplo de líquidos miscíveis com ebulições distantes usava água e óleo, que são imiscíveis — prova: https://openstax.org/books/chemistry-2e/pages/11-3-solubility (água e óleo: imiscíveis) — exemplo trocado por água e etilenoglicol (100 °C e cerca de 197 °C), miscíveis.
+- CORRIGIDO [BAIXA] resolvido "Quatro componentes" com cinco no enunciado (ferro, areia, sal, água, óleo) — prova: contagem do enunciado — título passa a "Cinco componentes em um frasco".

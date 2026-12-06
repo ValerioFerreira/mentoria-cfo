@@ -117,7 +117,7 @@ A média é sensível a valores muito maiores ou muito menores que os demais. Co
 
 Quando um dado novo é **igual** à média, a média não muda. Quando é maior, a média sobe, e quando é menor, a média cai. A variação é pequena se o grupo é grande e grande se o grupo é pequeno.
 
-Esse comportamento tem consequência prática. Em um conjunto de poucos dados, uma única pane isolada, um valor atípico ou um erro de digitação desloca o resumo inteiro. Por isso, ao receber uma média, convém verificar a quantidade de dados e conferir se algum valor foge muito dos demais. Se houver um extremo, vale calcular a média sem ele e comparar, ou usar a mediana, que não se desloca com um valor isolado.
+Esse comportamento tem consequência prática. Em um conjunto de poucos dados, uma única pane isolada, um valor atípico ou um erro de digitação desloca o resumo inteiro. Por isso, ao receber uma média, convém verificar a quantidade de dados e conferir se algum valor foge muito dos demais. Se houver um extremo, vale calcular a média sem ele e comparar, ou usar a mediana, que quase não se altera com um valor isolado (nos tempos acima, passa de 11,5 para 12, enquanto a média vai de 12 para 20).
 
 ## Problemas de grupos
 
@@ -153,7 +153,7 @@ Os problemas de concurso usam quase sempre as mesmas operações: incluir, retir
 Dois casos particulares economizam tempo. Se o novo valor é igual à média, nada muda. E se o número de elementos é muito grande, um único valor altera pouco a média.
 
 > [!atencao] Média das médias
-> A média das médias só é igual à média geral quando os grupos têm o **mesmo tamanho**. Com tamanhos diferentes, é preciso ponderar. Nesse caso usa-se a média ponderada pelos tamanhos dos grupos.
+> A média das médias só é garantidamente igual à média geral quando os grupos têm o **mesmo tamanho** (ou, por coincidência, quando todas as médias dos grupos são iguais). Com tamanhos e médias diferentes, é preciso ponderar. Nesse caso usa-se a média ponderada pelos tamanhos dos grupos.
 
 ## Como a banca cobra este assunto
 
@@ -179,7 +179,7 @@ A tabela reúne os pontos centrais.
 | Produto por constante | A média multiplica pela constante | Não soma |
 | Limites | Entre o menor e o maior dado | Pode não ser um dado |
 | Extremos | Alteram muito a média | A mediana resiste mais |
-| Grupos | Média geral = soma total / total de elementos | Média das médias só com grupos iguais |
+| Grupos | Média geral = soma total / total de elementos | Média das médias só com grupos de mesmo tamanho (ou médias iguais) |
 
 ### Para fixar
 
@@ -191,4 +191,4 @@ A tabela reúne os pontos centrais.
 - A média minimiza a soma dos quadrados dos desvios.
 - Um valor extremo altera muito a média; um valor igual à média não a altera.
 - Nos problemas de grupos, converta a média em soma, altere a soma e divida de novo.
-- A média das médias só vale com grupos de mesmo tamanho.
+- A média das médias só é garantida com grupos de mesmo tamanho (ou com médias de grupo todas iguais).

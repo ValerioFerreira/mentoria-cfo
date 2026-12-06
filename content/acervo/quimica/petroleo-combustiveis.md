@@ -227,7 +227,10 @@ Adulterar um combustível é acrescentar substâncias não permitidas ou alterar
 
 ### Etanol na gasolina
 
-A gasolina vendida nos postos (gasolina C) leva etanol anidro, em teor fixado pelo Conselho Nacional de Política Energética. Desde 1º de agosto de 2025, a **comum** tem **30%** em volume e a **premium**, **25%**. A gasolina sem etanol (gasolina A) é a vendida às distribuidoras. Como o etanol contém oxigênio, reduz a emissão de CO e aumenta a octanagem. A **premium** tem octanagem mais alta que a comum. Os valores mudam por norma, então use o que a questão informar.
+A gasolina vendida nos postos (gasolina C) leva etanol anidro, em teor fixado pelo Conselho Nacional de Política Energética. Desde 1º de agosto de 2026, pela Resolução CNPE nº 9/2026, a **comum** tem **32%** em volume (E32), em caráter temporário por 180 dias, prorrogáveis uma vez; a **premium** segue com **25%**. A gasolina sem etanol (gasolina A) é a vendida às distribuidoras. Como o etanol contém oxigênio, reduz a emissão de CO e aumenta a octanagem. A **premium** tem octanagem mais alta que a comum. Os valores mudam por norma, então use o que a questão informar.
+
+> [!atencao] Regra anterior
+> De 1º de agosto de 2025 a 31 de julho de 2026, a gasolina comum tinha 30% de etanol (E30). Questões e editais anteriores à mudança usam esse valor.
 
 ### Teste da proveta
 
@@ -238,13 +241,13 @@ Um teste rápido detecta excesso de etanol. Numa proveta de 100 mL, colocam-se 5
 Isso funciona porque o etanol é polar e forma ligações de hidrogênio com a água, enquanto a gasolina é apolar.
 
 > [!resolvido] Teor de etanol pela proveta
-> Enunciado: no teste, a fase aquosa passa de 50 mL para 64,5 mL. Qual é o teor de etanol?
-> Passo 1: aumento = 64,5 − 50 = 14,5 mL.
-> Passo 2: teor = 14,5 × 2 + 1 = 30%.
-> Resposta: 30%, dentro do previsto para a gasolina comum.
+> Enunciado: no teste, a fase aquosa passa de 50 mL para 65,5 mL. Qual é o teor de etanol?
+> Passo 1: aumento = 65,5 − 50 = 15,5 mL.
+> Passo 2: teor = 15,5 × 2 + 1 = 32%.
+> Resposta: 32%, o teor atual da gasolina comum.
 
 > [!atencao] Teste simplificado
-> Algumas questões dispensam a correção de 1 e usam só a proporção: aumento sobre 50 mL de gasolina. Nesse caso, 15 mL dão 30%. Siga o enunciado.
+> Algumas questões dispensam a correção de 1 e usam só a proporção: aumento sobre 50 mL de gasolina. Nesse caso, 16 mL dão 32%. Siga o enunciado.
 
 > [!resolvido] Lendo a octanagem
 > Enunciado: uma amostra se comporta como a mistura de 92% de isoctano e 8% de n-heptano. Qual é o índice?
@@ -409,6 +412,6 @@ O quadro reúne as etapas e as características que mais caem.
 - Craqueamento quebra moléculas, reforma as rearranja e alquilação as une.
 - Hidrotratamento usa H₂ para remover enxofre, nitrogênio e oxigênio.
 - Isoctano tem octanagem 100 e n-heptano tem octanagem 0.
-- A gasolina comum contém 30% de etanol anidro desde agosto de 2025.
+- A gasolina comum contém 32% de etanol anidro desde agosto de 2026 (temporário; antes, 30%).
 - Gás natural é principalmente metano, e GLP é propano com butano.
 - Biogás resulta da decomposição anaeróbia e contém metano e CO₂.
