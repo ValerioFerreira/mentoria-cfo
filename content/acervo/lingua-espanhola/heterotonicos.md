@@ -44,12 +44,12 @@ Antes de começarmos a estudar as extensas listas de vocábulos, convém analisa
 As palavras heterotônicas (também denominadas na tradição filológica como heteroprosódicas ou heterofônicas) apresentam grafia idêntica ou muito parecida nos dois idiomas, mas **a sílaba tônica ocupa posições diferentes**.
 
 A classificação da tonicidade em espanhol divide os vocábulos em quatro categorias acentuais fundamentais:
-- **Agudas (oxítonas)**: sílaba tônica na última posição (*al-guien*, *re-loj*).
+- **Agudas (oxítonas)**: sílaba tônica na última posição (*can-ción*, *re-loj*).
 - **Llanas ou graves (paroxítonas)**: sílaba tônica na penúltima posição (*cón-dor*, *im-bé-cil*).
 - **Esdrújulas (proparoxítonas)**: sílaba tônica na antepenúltima posição (*a-ris-tó-cra-ta*, *te-lé-fo-no*).
 - **Sobreesdrújulas**: sílaba tônica antes da antepenúltima sílaba (*en-tré-ga-me-lo*).
 
-Quando a palavra recebe acento gráfico em uma das línguas, a divergência prosódica torna-se imediatamente visível na escrita. Por outro lado, quando o termo não ostenta acento diacrítico, a distinção depende do conhecimento prévio da norma padrão oral.
+Quando a palavra recebe acento gráfico em uma das línguas, a divergência prosódica torna-se imediatamente visível na escrita. Por outro lado, quando o termo não ostenta acento gráfico, a distinção depende do conhecimento prévio da norma padrão oral.
 
 | Vocábulo em Espanhol | Posição Tônica no Espanhol | Vocábulo em Português | Posição Tônica no Português |
 |---|---|---|---|

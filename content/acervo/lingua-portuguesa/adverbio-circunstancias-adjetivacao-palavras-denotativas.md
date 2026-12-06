@@ -60,7 +60,7 @@ O critério definitivo para identificar a classe gramatical reside no termo a qu
 | Outro advérbio | Advérbio | Invariável (intensificador) | *Eles chegaram muito cedo.* |
 | Substantivo | Pronome indefinido | Variável (concorda com o nome) | *Havia bastantes ocorrências na escala.* |
 
-Observe com cuidado o comportamento do vocábulo *bastante*. Quando modifica o verbo *trabalhar* ou o adjetivo *preparada*, permanece invariável como advérbio. Quando determina o substantivo *ocorrências*, atua como pronome indefinido adjetivo. Por isso, vai ao plural concordando com o substantivo (*bastantes problemas*, *bastantes pessoas*). Da mesma forma, em *O servidor teve muito prazer* (pronome indefinido associado ao substantivo *prazer*, de sentido prazeroso), o termo quantifica o nome, enquanto em *Ele ficou muito satisfeito*, o advérbio intensifica o adjetivo *satisfeito*. Em um contexto de hiperconsumo, quem adquire bens compulsivamente não desiste com facilidade de novas compras.
+Observe com cuidado o comportamento do vocábulo *bastante*. Quando modifica o verbo *trabalhar* ou o adjetivo *preparada*, permanece invariável como advérbio. Quando determina o substantivo *ocorrências*, atua como pronome indefinido adjetivo. Por isso, vai ao plural concordando com o substantivo (*bastantes problemas*, *bastantes pessoas*). Da mesma forma, em *O servidor teve muito prazer* (pronome indefinido que acompanha o substantivo *prazer* e varia: *muitas alegrias*), o termo quantifica o nome, enquanto em *Ele ficou muito satisfeito*, o advérbio intensifica o adjetivo *satisfeito* e não varia.
 
 > [!bizu] O teste prático da palavra bastante
 > Substitua mentalmente a palavra *bastante* por *muito*:
@@ -81,7 +81,7 @@ flowchart TD
   CIRC --> I[Intensidade: muito, pouco, bastante, demais]
   CIRC --> N[Negação: não, nunca, jamais, tampouco]
   CIRC --> A[Afirmação: sim, certamente, realmente, decerto]
-  CIRC --> D[Dúvida: talvez, quiçá, porventura, decerto]
+  CIRC --> D[Dúvida: talvez, quiçá, porventura, provavelmente]
 ```
 
 A circunstância pode manifestar-se por meio de três estruturas formais:
@@ -171,7 +171,7 @@ Um tipo frequente de item pergunta: *"A eliminação da expressão 'é que' no s
 O vocábulo *só* pode transitar entre diferentes classes gramaticais e sentidos dependendo da sua posição no período:
 
 1. *Só o coordenador fuma charutos.* (Palavra denotativa de exclusão, delimitando o sujeito).
-2. *O coordenador só fuma charutos.* (Advérbio de exclusão, restringindo o processo verbal de fumar).
+2. *O coordenador só fuma charutos.* (Também palavra denotativa de exclusão, aqui junto do verbo; parte das gramáticas a chama de advérbio de exclusão, sem mudar o sentido de *somente*).
 3. *O coordenador fuma só charutos.* (Palavra denotativa de exclusão, restringindo o complemento *charutos*).
 4. *O coordenador permaneceu só no gabinete.* (Adjetivo, com sentido de *sozinho*, variável no plural: *Eles permaneceram sós*).
 

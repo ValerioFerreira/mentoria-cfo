@@ -75,3 +75,45 @@
 - CORRIGIDO [ALTA] contraexemplo "danificada pela via esburacada" passava no teste da voz ativa ("a via esburacada danificou a viatura") — prova: o teste da própria seção — contraexemplo trocado por "danificada pela manhã" (adjunto adverbial de tempo); frase de abertura ajustada.
 - CORRIGIDO [MEDIA] "ficaram sem resposta" como adjunto adverbial — prova: *ficar* é verbo de ligação na lista da seção — predicativo do sujeito.
 - Fixação com 2 questões (já estava abaixo de 3).
+
+## `lingua-portuguesa/verbo-ser-concordancia-nominal`
+- CORRIGIDO [ALTA] "Estavam organizados a lista e a planilha" (dois femininos) dado como alternativa e "organizadas" descrita como feminino singular — prova: regra da concordância do predicativo anteposto com núcleos de gêneros diferentes (masculino plural ou o mais próximo) — exemplo trocado por "a lista e o relatório" ("Estava organizada" / "Estavam organizados"), reescrita ajustada.
+- CORRIGIDO [MEDIA] "anexo, incluso, obrigado, mesmo, próprio, quite" ligados à regra de "é proibido" — prova: a própria seção (linha do quadro e Para fixar: concordam sempre) — frase reescrita: são adjetivos e concordam sempre, com ou sem determinante.
+
+## `lingua-portuguesa/atestado-certidao-circular-comunicado-convite-edital`
+- PARCIAL [ALTA] edital "deve sair em três veículos cumulativos" — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 54) — procede que a lista de três veículos não é regra legal; não procede "o resto é facultativo": o § 1º (veto derrubado) exige extrato no Diário Oficial **e** em jornal diário de grande circulação; facultativo é o sítio do órgão (§ 2º). Texto e item 6 do Para fixar reescritos: três veículos como lição dos manuais; obrigatórios são os da lei (licitação: PNCP + extrato no DO + jornal).
+
+## `lingua-portuguesa/coesao-sequencial-coerencia-reescrita-frases`
+- CORRIGIDO [ALTA] tabela de conectivos punha "pois (depois do verbo)" na Explicação, contra o próprio texto (depois do verbo = conclusivo) — prova: regra da posição do "pois" (item 3 e Para fixar da seção; gramáticas normativas) — tabela: "pois (no início da oração)" em Explicação e "pois (depois do verbo)" acrescentado em Conclusão.
+
+## `lingua-portuguesa/fecho-assinatura-formatacao-siglas-exposicao-motivos`
+- CORRIGIDO [ALTA] Decreto 9.191/2017 citado como vigente — prova: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12002.htm (art. 77, I; art. 78: vigência 1º/6/2024; art. 11, II, f: sete regras de siglas; arts. 56–58: pareceres) — fontes, objetivo, lista de siglas (5 → 7 regras) e parágrafo da exposição de motivos passam a citar o Decreto 12.002/2024; quadro de atenção com a regra anterior.
+
+## `lingua-portuguesa/futuro-preterito-modo-subjuntivo-modo-imperativo`
+- CORRIGIDO [ALTA] imperativo negativo de vós "Não operais" e "Não cumpram" — prova: imperativo negativo = presente do subjuntivo (2ª pl.: opereis, cumprais), conjugação de "cumprir" no VOLP/dicionários — tabela corrigida para "Não opereis" e "Não cumprais".
+- CORRIGIDO [ALTA] "caso" entre os conectivos do futuro do subjuntivo e exemplo "Caso a equipe mantiver" — prova: regra normativa (caso + presente/imperfeito do subjuntivo; gramáticas de Bechara e Cegalla) — "caso" tirado da lista com nota curta; exemplo trocado para "Se a equipe mantiver".
+
+## `lingua-portuguesa/emprego-hifen-compostos-prefixacao`
+- CORRIGIDO [MEDIA] exemplo "re-fazer" com hífen — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/hifen (re- não leva hífen) — trocado por "refazer".
+- CORRIGIDO [MEDIA] "passatempo" e "pontapé" como justaposição com hífen — prova: Acordo, Base XV 1º (compostos que perderam a noção de composição grafam-se aglutinados) — frase completa: sem hífen quando se perdeu a noção de composição.
+- CORRIGIDO [BAIXA] "intermunicipal (r + m)" em "consoante diante de vogal" — prova: conta das letras — trocado por "interestadual (r + e)".
+- CORRIGIDO [BAIXA] "pólos" com acento — prova: Acordo, Base IX 9º (fim do acento diferencial de polo) — "polos".
+- PARCIAL [ALTA] mal- só diante de vogal ou h omite o l — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/hifen — o Acordo (Base XV 5º) fala só em vogal e h; o Senado/VOLP aceitam mal- + l. Ressalva curta acrescentada, regra principal mantida.
+- DUVIDA [BAIXA] antiprojeto, aquém-fronteira e sob-roda não conferidos no VOLP nesta execução; não mexi.
+
+## `lingua-portuguesa/pontuacao-periodo-composto-coordenadas-adjetivas-aposto`
+- CORRIGIDO [MEDIA] "inclusive" entre as denotativas de situação e também como inclusão na tabela — prova: classificação das palavras denotativas (NGB; a tabela da própria seção) — tirado da lista de situação; criado item "inclusão: inclusive, até".
+- CORRIGIDO [MEDIA] 3º exemplo de oração interferente não tinha oração interferente — prova: análise do período — trocado por "Os processos encerrados, convém lembrar, ficam guardados no depósito."
+- PARCIAL [BAIXA] "agradeceu-lhes" sob o título de objeto direto pleonástico; "veneza" minúscula — prova: análise (lhes = objeto indireto); nome próprio em epíteto — nota "pleonasmo do objeto indireto" no exemplo; "Veneza".
+- CORRIGIDO [BAIXA] exemplos de "sujeitos distintos" com mesmo sujeito (legislação/ela) e tempos misturados (esforçava/sobe/aumentam) — prova: análise — 2ª oração com sujeito "os cidadãos"; "subia/aumentavam".
+
+## `lingua-portuguesa/adjetivo-classificacao-flexoes-locucoes-graus`
+- CORRIGIDO [MEDIA] "bispado → episcopal" e "aluno → discente" como derivação direta — prova: https://www.dicio.com.br/episcopal/ (latim episcopalis) — item reescrito: derivam do substantivo ou correspondem a ele por radical erudito; "bispado" → "bispo".
+- CORRIGIDO [MEDIA] predicativo definido só com verbo de ligação, contra o exemplo "retornaram ao setor cansados" — prova: predicado verbo-nominal (NGB) — definição inclui verbo significativo no predicado verbo-nominal.
+- CORRIGIDO [BAIXA] só "-ílimo" gera proparoxítonas, mas a lista tem -íssimo/-érrimo — prova: a própria lista — "as terminações -íssimo, -érrimo e -ílimo".
+
+## `lingua-portuguesa/adverbio-circunstancias-adjetivacao-palavras-denotativas`
+- CORRIGIDO [MEDIA] "decerto" listado em Afirmação e em Dúvida no mapa — prova: classificação usual (decerto = certamente, afirmação; gramáticas normativas) — no nó de Dúvida, "decerto" trocado por "provavelmente". (Edição feita pelo lote lingua-portuguesa__c02, interrompido antes do registro; conferida e registrada na retomada de 06/12.)
+- CORRIGIDO [BAIXA] frase solta sobre hiperconsumo e explicação circular de "muito prazer" — prova: leitura do parágrafo — frase solta retirada; "muito" explicado como pronome indefinido que varia (*muitas alegrias*), advérbio invariável.
+- CORRIGIDO [MEDIA] "só" como advérbio de exclusão no caso 2 e denotativa nos casos 1 e 3, contra a tabela da seção — prova: a tabela de denotativas da própria seção (NGB não enquadra as denotativas; a seção as trata como classe à parte) — caso 2 passa a palavra denotativa de exclusão, com nota de que parte das gramáticas a chama de advérbio.
+- DUVIDA [MEDIA] "já" em "já que", "altamente" como "em voz alta" — não tratado (só ERRO nesta rodada).

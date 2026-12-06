@@ -27,10 +27,10 @@ O emprego do hífen constitui um dos temas mais alterados pelo Acordo Ortográfi
 
 Para compreender o emprego do hífen, convém analisar como as palavras se formam no idioma. Existem dois processos fundamentais que utilizam o hífen: a **derivação prefixal** e a **composição**.
 
-Na **derivação prefixal**, adiciona-se um afixo (prefixo) antes de um radical primitivo. O prefixo não possui autonomia vocabular isolada. Ele apenas agrega valor semântico de oposição, repetição, intensidade ou posição (*re-fazer*, *anti-inflamatório*, *sub-região*).
+Na **derivação prefixal**, adiciona-se um afixo (prefixo) antes de um radical primitivo. O prefixo não possui autonomia vocabular isolada. Ele apenas agrega valor semântico de oposição, repetição, intensidade ou posição (*refazer*, *anti-inflamatório*, *sub-região*).
 
 Na **composição**, unem-se dois ou mais radicais com sentido próprio no léxico para formar um novo vocábulo com significado único. A composição pode ocorrer por:
-1. **Justaposição**: os radicais juntam-se sem perda de elementos fonéticos nem alteração em sua pronúncia individual. Exemplos: *guarda-chuva*, *arco-íris*, *pé-de-meia*, *passatempo*, *pontapé*. Quando os elementos mantêm individualidade morfológica e fonética, emprega-se o hífen.
+1. **Justaposição**: os radicais juntam-se sem perda de elementos fonéticos nem alteração em sua pronúncia individual. Exemplos: *guarda-chuva*, *arco-íris*, *pé-de-meia*, *passatempo*, *pontapé*. Quando os elementos mantêm individualidade morfológica e fonética, emprega-se o hífen; quando se perdeu a noção de composição, escreve-se junto, sem hífen (*passatempo*, *pontapé*).
 2. **Aglutinação**: os radicais fundem-se com perda ou alteração de fonemas, havendo subordinação a um único acento tônico principal. Exemplos: *planalto* (plano + alto), *lobisomem* (lobo + homem), *vinagre* (vinho + acre), *petróleo* (pedra + óleo). Palavras aglutinadas nunca utilizam hífen.
 
 O **hífen** é um sinal gráfico que atua como separador mórfico. Sua função é delimitar fronteiras entre unidades mórficas. Ele facilita a identificação fonética e evita ambiguidades de pronúncia.
@@ -90,7 +90,7 @@ Vogal diante de consoante diferente:
 
 Consoante diante de vogal:
 - *hiperativo* (r + a)
-- *intermunicipal* (r + m)
+- *interestadual* (r + e)
 - *superinteressante* (r + i)
 - *subentendido* (b + e)
 
@@ -209,7 +209,7 @@ Determinados prefixos exigem hífen em quaisquer circunstâncias, independenteme
 A regra de *bem* e *mal* exige atenção meticulosa:
 - O prefixo **bem** exige hífen diante de palavras iniciadas por **vogal**, **h** ou **consoante**: *bem-vindo*, *bem-estar*, *bem-aventurado*, *bem-humorado*, *bem-nascido*, *bem-sucedido*, *bem-criado*.
   Exceção: salvo em formas oriundas dos verbos querer ou fazer, nas quais ocorre aglutinação com *n*: *benquerer*, *benquerença*, *benfeitor*, *benfeito*, *benfazejo*.
-- O prefixo **mal** só exige hífen diante de **vogal** ou **h**: *mal-educado*, *mal-estar*, *mal-humorado*, *mal-afortunado*, *mal-intencionado*.
+- O prefixo **mal** só exige hífen diante de **vogal** ou **h**: *mal-educado*, *mal-estar*, *mal-humorado*, *mal-afortunado*, *mal-intencionado*. Ressalva: o texto do Acordo fala só em vogal e *h*, mas o VOLP registra também *mal-* com hífen diante de *l* (*mal-limpo*), como orienta o Manual de Comunicação do Senado.
   Diante de consoante, aglutina-se diretamente sem hífen: *malcriado*, *malditoso*, *malfalante*, *malpassado*, *malfeito*, *malvisto*.
 
 A tabela abaixo compara o emprego de bem e mal:
@@ -267,7 +267,7 @@ O próprio Acordo Ortográfico ressalvou duas categorias fundamentais que **mant
 
 ### Encadeamentos vocabulares e expressões com não
 
-- **Encadeamentos de termos**: utiliza-se hífen para associar palavras que marcam itinerários, rotas ou pólos de relacionamento: *ponte Rio-Niterói*, *eixo Rio-São Paulo*, *percurso escritório-residência*.
+- **Encadeamentos de termos**: utiliza-se hífen para associar palavras que marcam itinerários, rotas ou polos de relacionamento: *ponte Rio-Niterói*, *eixo Rio-São Paulo*, *percurso escritório-residência*.
 - **Expressões com "não" e "quase"**: dispensam o uso do hífen, grafando-se as palavras separadamente: *não agressão*, *não fumante*, *não violência*, *quase delito*, *quase acidente*.
 
 A tabela a seguir contrasta o uso do hífen em compostos e locuções:

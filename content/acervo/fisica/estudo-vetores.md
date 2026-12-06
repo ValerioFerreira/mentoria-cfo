@@ -29,11 +29,12 @@ No estudo dos fenômenos físicos, mensurar significa comparar uma grandeza com 
 
 As grandezas escalares são aquelas que ficam integralmente determinadas apenas pelo seu valor numérico (módulo) acompanhado da respectiva unidade de medida. Para compreender uma grandeza escalar, nenhuma orientação espacial é necessária. Por exemplo, ao afirmar que um reservatório de viatura contém 4000 litros de água, ou que a temperatura de combustão de um material alcançou 600 °C, a informação é autossuficiente e completa.
 
-Por outro lado, as grandezas vetoriais exigem quatro características obrigatórias:
+Por outro lado, as grandezas vetoriais exigem três características obrigatórias:
 1. Módulo: a magnitude ou intensidade numérica positiva associada à unidade de medida.
 2. Direção: a linha reta no espaço sobre a qual a grandeza opera (horizontal, vertical ou oblíqua).
 3. Sentido: o rumo específico adotado ao longo dessa reta suporte, indicado pela ponta da seta.
-4. Ponto de aplicação: a posição física exata onde a ação é introduzida no corpo ou sistema.
+
+O ponto de aplicação não faz parte da definição do vetor (dois vetores com módulo, direção e sentido iguais são iguais, onde quer que estejam desenhados), mas importa no estudo das forças sobre corpos extensos, porque muda o torque.
 
 Informar que um barco de resgate deslocou-se 500 metros é insuficiente para orientar a equipe. É indispensável especificar a direção do rio e o sentido da correnteza.
 
@@ -186,7 +187,7 @@ flowchart TD
 ### Para fixar
 
 - **Grandezas Escalares:** Ficam completas com módulo numérico e unidade de medida, sem orientação espacial.
-- **Grandezas Vetoriais:** Exigem simultaneamente módulo, direção, sentido e ponto de aplicação para sua determinação.
+- **Grandezas Vetoriais:** Exigem simultaneamente módulo, direção e sentido para sua determinação.
 - **Igualdade Vetorial:** Exige identidade concomitante de módulo, direção e sentido.
 - **Regra do Paralelogramo:** Aplica-se a pares de vetores concorrentes com mesma origem, formando a diagonal principal.
 - **Regra do Polígono:** Encadeia vetores extremidade com origem sucessivamente; a resultante fecha a poligonal.

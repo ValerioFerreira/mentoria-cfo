@@ -134,7 +134,7 @@ A função v = v₀ + a·t é uma função polinomial do primeiro grau em relaç
 | -15 m/s | -2 m/s² | v = -15 - 2·t | v = -15 - 2·3 = -21 m/s |
 
 > [!bizu]
-> Inversão do sentido de movimento: Quando um corpo em MRU ou MRUV atinge a parada momentânea para inverter o seu rumo de movimento, sua velocidade anula-se instantaneamente (v = 0). Para calcular o instante de inversão, basta impor v = 0 na equação da velocidade. Por exemplo, na função v = 20 - 5·t, faz-se 0 = 20 - 5·t -> 5·t = 20 -> t = 4 s. No instante t = 4 s o móvel para, e a partir desse instante passa a se deslocar em sentido retrógrado.
+> Inversão do sentido de movimento: Quando um corpo em MRUV (no MRU a velocidade é constante e o sentido nunca se inverte) atinge a parada momentânea para inverter o seu rumo de movimento, sua velocidade anula-se instantaneamente (v = 0). Para calcular o instante de inversão, basta impor v = 0 na equação da velocidade. Por exemplo, na função v = 20 - 5·t, faz-se 0 = 20 - 5·t -> 5·t = 20 -> t = 4 s. No instante t = 4 s o móvel para, e a partir desse instante passa a se deslocar em sentido retrógrado.
 
 ## Mapa da seção
 

@@ -31,7 +31,7 @@ Um referencial é um corpo físico ou um sistema de coordenadas espaciais em rel
 
 Considere o exemplo tradicional de um ônibus de transporte coletivo em marcha por uma avenida movimentada:
 - O ônibus e todos os seus passageiros sentados estão em movimento acelerado ou uniforme em relação à Terra (a calçada e as árvores).
-- No entanto, dois passageiros sentados lado a lado no interior do ônibus encontram-se em repouso absoluto um em relação ao outro.
+- No entanto, dois passageiros sentados lado a lado no interior do ônibus encontram-se em repouso um em relação ao outro (repouso relativo, não absoluto).
 - Uma pessoa parada na calçada está em repouso em relação à Terra e em movimento em relação ao ônibus.
 - Para o chefe da equipe ou coordenador de tráfego, fica claro que qualquer cálculo cinemático depende de qual referencial o observador utilizou como base de medição.
 
@@ -228,7 +228,7 @@ A tabela a seguir apresenta os valores notáveis mais recorrentes em questões d
 | 54 km/h | 54 / 3,6 | 15 m/s | Tráfego em avenida coletora urbana |
 | 72 km/h | 72 / 3,6 | 20 m/s | Trânsito em via arterial metropolitana |
 | 90 km/h | 90 / 3,6 | 25 m/s | Deslocamento de viatura pesada em rodovia |
-| 108 km/h | 108 / 3,6 | 30 m/s | Velocidade máxima permitida em rodovia plana |
+| 108 km/h | 108 / 3,6 | 30 m/s | Velocidade de cruzeiro de um carro em rodovia (o limite legal para automóveis é 100 ou 110 km/h, conforme a pista) |
 | 126 km/h | 126 / 3,6 | 35 m/s | Resposta rápida de veículo leve de emergência |
 
 > [!exemplo]

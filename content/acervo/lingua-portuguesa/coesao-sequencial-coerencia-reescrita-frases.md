@@ -36,8 +36,8 @@ A tabela abaixo reúne as relações de sentido mais cobradas e os conectivos de
 | Adição | e, nem, além disso, também | O técnico estudou **e** treinou. |
 | Oposição | mas, porém, contudo, todavia, entretanto, no entanto | Treinou muito, **porém** não passou. |
 | Alternância | ou, ora... ora, quer... quer | **Ou** estuda, **ou** perde a vaga. |
-| Conclusão | logo, portanto, por isso, assim, então | Estudou; **logo**, passou. |
-| Explicação | pois (depois do verbo), porque, que | Corra, **que** a prova é hoje. |
+| Conclusão | logo, portanto, por isso, assim, então, pois (depois do verbo) | Estudou; **logo**, passou. |
+| Explicação | pois (no início da oração), porque, que | Corra, **que** a prova é hoje. |
 | Causa | porque, já que, visto que, uma vez que, como | Faltou **porque** estava doente. |
 | Consequência | tão... que, de modo que, tanto que | Estudou **tanto que** passou. |
 | Concessão | embora, ainda que, mesmo que, apesar de, conquanto | **Embora** cansada, continuou. |

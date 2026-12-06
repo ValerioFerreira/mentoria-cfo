@@ -62,7 +62,7 @@ A dissertação estrutura-se em três partes interdependentes:
 
 Marcas da dissertação em espanhol:
 
-- Linguagem imindividual, culta e objetiva. Emprego frequente da voz passiva pronominal (*se considera, se observa, se debate*).
+- Linguagem culta, objetiva e impessoal. Emprego frequente da voz passiva pronominal (*se considera, se observa, se debate*).
 - Presença marcante de operadores argumentativos e conectores lógicos de causa, consequência, conclusão e oposição.
 
 ### A Injunção Instrucional (El Texto Instructivo o Inyuntivo)
@@ -114,11 +114,11 @@ Marcas verbais da narração:
 
 Para consolidar o contraste entre narração e descrição, as análises de concursos utilizam frequentemente fábulas literárias universais em versão hispânica. Observe o excerto clássico da narrativa de Branca de Neve (*Blancanieves*):
 
-> *«Había una vez una reina que cosía junto a una ventana con marco de ébano negro mientras caían copos de nieve. Al pincharse el dedo con la aguja, tres gotas de sangre tiñeron la nieve blanca. Tiempo después, la soberana dio a luz a una hermosa niña de piel tan blanca como la nieve y cabellos oscuros como el ébano, a quien llamaron Blancanieves. Años más tarde, la madrastra consultaba a diario su espejo encantado exclamando: «¡Espejito, espejito mágico en la pared! ¿Quién es la más hermosa de este reino?». Y el espejo respondía con fidelidade absoluta».*
+> *«Había una vez una reina que cosía junto a una ventana con marco de ébano negro mientras caían copos de nieve. Al pincharse el dedo con la aguja, tres gotas de sangre tiñeron la nieve blanca. Tiempo después, la soberana dio a luz a una hermosa niña de piel tan blanca como la nieve y cabellos oscuros como el ébano, a quien llamaron Blancanieves. Años más tarde, la madrastra consultaba a diario su espejo encantado exclamando: “¡Espejito, espejito mágico en la pared! ¿Quién es la más hermosa de este reino?”. Y el espejo respondía con fidelidad absoluta».*
 
 Examinando a coexistência de tipologias no trecho:
 
-1. **Ação Narrativa (Verbos no Passado)**: A sucessão de eventos cronológicos progride com os verbos no pretérito (*cosía, cayó, dio a luz, llamaron, consultaba*).
+1. **Ação Narrativa (Verbos no Passado)**: A sucessão de eventos cronológicos progride com os verbos no pretérito (*cosía, caían, tiñeron, dio a luz, llamaron, consultaba*).
 2. **Quadro Descritivo (Adjetivação)**: A caracterização física da menina combina substantivos e adjetivos sensoriais: pele branca como a neve (*nieve*), cabelos escuros como o ébano (*ébano*) e a condição da mais formosa (*la más hermosa*) perante o espelho (*espejo*).
 3. **Discurso Direto**: A fala ritual da rainha diante do pequeno espelho (*espejito*) é marcada por aspas angulares e pelos sinais duplos de exclamação e interrogação.
 

@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "fisica/a11/s03", "partes": "todas"}]
 blocos: [{"titulo": "Pressão, volume e temperatura de um gás", "trecho": "fisica/a11/s03"}, {"titulo": "Transformações particulares", "trecho": "fisica/a11/s03"}, {"titulo": "Equação geral dos gases", "trecho": "fisica/a11/s03"}, {"titulo": "Lei de Avogadro e equação de Clapeyron", "trecho": "fisica/a11/s03"}, {"titulo": "Como a banca cobra este assunto", "trecho": "fisica/a11/s03"}]
 ---
-O estado de um gás é descrito por três variáveis: **pressão (p)**, **volume (V)** e **temperatura absoluta (T)**. Nesta seção, o **gás ideal** é o modelo simplificado em que as moléculas não interagem entre si e só colidem com as paredes do recipiente. O modelo descreve bem os gases reais em pressões baixas e temperaturas altas.
+O estado de um gás é descrito por três variáveis: **pressão (p)**, **volume (V)** e **temperatura absoluta (T)**. Nesta seção, o **gás ideal** é o modelo simplificado em que as moléculas têm volume desprezível e só interagem nas colisões (entre si e com as paredes), que são elásticas; fora delas, não há forças entre as moléculas. O modelo descreve bem os gases reais em pressões baixas e temperaturas altas.
 
 > [!objetivos]
 > - Descrever as transformações isotérmica, isobárica e isovolumétrica.

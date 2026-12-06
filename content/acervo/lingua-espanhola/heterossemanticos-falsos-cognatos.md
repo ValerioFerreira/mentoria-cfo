@@ -93,14 +93,12 @@ Para fixação consolidada, os principais falsos cognatos dividem-se em núcleos
 | *trampa* | Armadilha, golpe ardiloso | Trampolim de salto | *trampolín* |
 | *sobremesa* | Conversa amigável após o almoço | Doce ou sobremesa de refeição | *postre* |
 | *seta* | Cogumelo comestível da floresta | Flecha de trânsito ou seta indicativa | *flecha* |
-| *prestar* | Emprestar objetos a terceiros | Prestar atenção ou socorrer | *prestar atención* |
 | *hinchada* | Torcida entusiasmada de estádio | Parte do corpo inflamada ou inchada | *hinchada* / *inflamada* |
 | *faro* | Farol costeiro ou lanterna de viatura | Faro olfativo de cão farejador | *olfato* |
 | *tuerto* | Indivíduo cego de um dos olhos | Linha curva ou caminho torto | *torcido* / *chueco* |
 | *disfraz* | Fantasia de teatro e carnaval | Fantasia imaginária e devaneio | *fantasía* |
 | *edén* | Paraíso bíblico (oxítona: e-dén) | Éden (paroxítona no português) | *edén* |
 | *acordar* | Entrar em harmonia e combinar | Despertar do sono matinal | *despertarse* |
-| *gratificación*| Bônus salarial ou gratificação | Agradecimento verbal pessoal | *agradecimiento* |
 | *acostar* | Deitar-se na cama para repousar | Encostar em objeto ou acostamento | *apoyar* / *arrimar* |
 | *firma* | Assinatura formal de documento | Empresa comercial ou firma jurídica | *empresa* / *compañía* |
 | *mala* | Mulher má, perversa ou nociva | Mala de viagem para roupas | *maleta* / *valija* |
@@ -132,7 +130,7 @@ Os verbos concentram divergências que afetam a descrição de ordens e ocorrên
 
 - *asistir*: não significa apenas prestar socorro; seu emprego mais frequente traduz-se como **frequentar** ou comparecer a eventos (*asistir a clase* significa frequentar a aula).
 - *apresar*: significa prender, capturar ou apreender pessoas ou embarcações sob custódia legal.
-- *cancelar*: na esfera financeira e comercial, significa **pagar** ou liquidar uma dívida pendente (*cancelar la cuenta*).
+- *cancelar*: além de anular ou suspender (como em português), significa também **pagar** ou liquidar uma dívida pendente (*cancelar una deuda*); o contexto decide.
 - *contestar*: significa **responder** a uma pergunta ou interrogatório (*el testigo contestó con calma*). A contestação jurídica expressa-se por *impugnar*.
 - *prender*: significa **acender** a luz ou o fogo (*prender la luz*), além de poder significar agarrar fisicamente.
 
@@ -145,7 +143,7 @@ Os verbos concentram divergências que afetam a descrição de ordens e ocorrên
 | Verbo em Espanhol | Significado Real no Português | Verbo Parecido em Português | Tradução do Verbo Português |
 |---|---|---|---|
 | *asistir* | Frequentar, comparecer | Assistir (ver filme) | *ver*, *mirar* |
-| *cancelar* | Pagar, liquidar débitos | Cancelar (anular) | *anular*, *revocar* |
+| *cancelar* | Anular; também pagar, liquidar débitos | Cancelar (só anular) | *cancelar*, *anular* |
 | *contestar* | Responder | Contestar (impugnar) | *impugnar*, *reclamar* |
 | *borrar* | Apagar escrita ou dados | Borrar (manchar) | *manchar* |
 | *quitar* | Tirar, remover | Quitar (pagar dívida) | *pagar*, *liquidar* |
@@ -193,9 +191,7 @@ Nos conectores e expressões temporais, a atenção deve ser redobrada para mant
 - *azar*: sorte casual e destino.
 - *aborrecer*: odiar intensamente algo.
 - *agasajar*: acolher hóspedes com carinho.
-- *vídeo*: gravação audiovisual.
 - *pegar*: significa colar com adesivo.
-- *toalla*: toalha de banho.
 - *garrafa*: garrafão ou jarro de água.
 - *salsa*: molho culinário.
 

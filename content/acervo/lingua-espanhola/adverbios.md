@@ -174,7 +174,7 @@ flowchart TD
 |---|---|---|---|
 | *muy* | Advérbio apocopado (antes de adj/adv) | muito | *El rescate fue muy difícil.* |
 | *mucho* | Advérbio invariável (após verbo) | muito | *El director dialogó mucho.* |
-| *muchos / muchas* | Determinante indefinido flexionado | muitos / muitas | *Hay muitas patrullas activas.* |
+| *muchos / muchas* | Determinante indefinido flexionado | muitos / muitas | *Hay muchas patrullas activas.* |
 | *más* (com tilde) | Advérbio de quantidade | mais | *Se necesita más combustible.* |
 | *mas* (sem tilde) | Conjunção adversativa | mas, porém | *Aceleró, mas el camino cayó.* |
 | *apenas* | Advérbio de intensidade/modo | mal, quase não | *Apenas se veía con el humo.* |
@@ -360,12 +360,12 @@ flowchart TD
 ```
 
 > [!bizu]
-> Guarde a locução *a lo melhor*:
+> Guarde a locução *a lo mejor*:
 > 1. Traduz-se por "talvez" ou "quem sabe", e não por "*na melhor das hipóteses*".
 > 2. Na norma culta oficial da RAE, exige **obrigatoriamente o verbo no modo indicativo** (*A lo mejor vamos a festejar el aniversario*, e nunca com subjuntivo).
 
 Aplicações práticas em orações de dúvida:
-- *Quizá viajemos a Europa si no perderemos el vuelo*: probabilidade de viagem.
+- *Quizá viajemos a Europa si no perdemos el vuelo*: probabilidade de viagem.
 - *Nos casaremos pronto tras festejar el aniversario*: expectativa temporal com *pronto*.
 - *Tal vez compremos la camioneta si no falta presupuesto*: estimativa financeira.
 - *¿Cuándo sentiste los primeros síntomas musculares?*: interrogativa temporal direta.

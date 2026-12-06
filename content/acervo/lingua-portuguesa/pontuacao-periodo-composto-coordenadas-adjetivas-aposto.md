@@ -75,9 +75,9 @@ A tabela a seguir sistematiza as regras essenciais para o emprego da vírgula di
 | Mesmo sujeito simples | Desaconselhável | Evitar ruptura indevida entre o sujeito e o segundo verbo. | O oficial redigiu a portaria e assinou o despacho final. |
 
 Quando duas orações coordenadas aditivas possuem **sujeitos gramaticais distintos**, o emprego da vírgula antes de "e" é **facultativo**. A tradição gramatical considera esse uso altamente recomendável para conferir clareza à leitura:
-- A legislação regula a convivência desde o dia em que *nascemos*, e ela orienta nossas condutas até o instante em que *morremos*, para que os cidadãos *saibam* conciliar seus *interesses* com a *integração* e a *inserção* social.
+- A legislação regula a convivência desde o dia em que *nascemos*, e os cidadãos *precisam* conhecê-la para conciliar seus *interesses* com a *integração* e a *inserção* social.
 - Os *educadores* realizavam as oficinas formativas na ala *norte*, e coube à equipe *gestora* arrecadar as taxas de ocupação territorial.
-- A casa rústica *protegia* os moradores do vendaval *temível*, e no interior dela a família se *esforçava* por manter a calma enquanto a maré *sobe* e as ondas *altas* *aumentam* o risco.
+- A casa rústica *protegia* os moradores do vendaval *temível*, e no interior dela a família se *esforçava* por manter a calma enquanto a maré *subia* e as ondas *altas* *aumentavam* o risco.
 
 > [!bizu] Sujeitos distintos e o "e" aditivo
 > Identifique sempre os sujeitos de cada oração coordenada pelo conectivo:
@@ -99,7 +99,8 @@ No desenvolvimento textual, o redator recorre a termos que esclarecem, corrigem,
 As principais expressões desse grupo compreendem:
 - **Explicativas e exemplificativas**: *isto é*, *ou seja*, *a saber*, *por exemplo*, *com efeito*, *por assim dizer*.
 - **Retificativas**: *ou melhor*, *ou antes*, *aliás*, *digo*.
-- **Palavras denotativas de situação ou remate**: *afinal*, *enfim*, *ora*, *agora*, *então*, *inclusive*.
+- **Palavras denotativas de situação ou remate**: *afinal*, *enfim*, *ora*, *agora*, *então*.
+- **Palavras denotativas de inclusão**: *inclusive*, *até*.
 
 A tabela seguinte ilustra o uso normativo dessas expressões no texto formal.
 
@@ -119,7 +120,7 @@ As expressões explicativas e acessórias podem ser delimitadas por parênteses 
 As **orações interferentes** (ou incidentais) constituem uma interrupção da linha sintática. Elas introduzem uma reflexão, um comentário ou uma advertência do autor no meio da frase:
 - O diretor, *todos no departamento sabiam disso*, mantinha conduta austera.
 - A decisão superior, *descobriu-se mais tarde*, continha vício formal grave.
-- Por trás do depósito, um corredor estreito, com arquivos antigos sob poeira fina pelo chão, *esconde* os processos encerrados.
+- Os processos encerrados, *convém lembrar*, ficam guardados no depósito.
 
 Essas orações exigem isolamento por vírgulas ou travessões. A retirada de apenas uma das pontuações quebra a harmonia sintática do período.
 
@@ -172,7 +173,7 @@ A tabela a seguir confronta as duas espécies de orações adjetivas.
 
 O **objeto direto pleonástico** ocorre quando um complemento verbal é antecipado na oração por motivo de ênfase estilística e, em seguida, é retomado por um pronome oblíquo átono junto ao verbo. A norma culta exige separar o termo inicial por vírgula em relação à oração que o retoma:
 - Os novos armamentos da equipe, o gerente *os* inspecionou cuidadosamente antes da missão.
-- Aos valorosos socorristas, a comunidade agradeceu-*lhes* com calorosa homenagem pelo resgate.
+- Aos valorosos socorristas, a comunidade agradeceu-*lhes* com calorosa homenagem pelo resgate. (Aqui o pleonasmo é do objeto **indireto**, retomado por *lhes*; a vírgula segue a mesma regra.)
 
 > [!exemplo] Objeto direto pleonástico
 > - "As ordens emanadas do escritório, os servidores as executam prontamente."
@@ -199,7 +200,7 @@ A tabela a seguir consolida as espécies de aposto e seus respectivos regimes de
 
 | Espécie de aposto | Regra de pontuação | Função comunicativa | Exemplo prático |
 | --- | --- | --- | --- |
-| Explicativo | Sempre entre vírgulas, travessões ou parênteses. | Esclarece ou qualifica um antecedente substantivo. | Recife, a veneza brasileira, atrai milhares de visitantes. |
+| Explicativo | Sempre entre vírgulas, travessões ou parênteses. | Esclarece ou qualifica um antecedente substantivo. | Recife, a Veneza brasileira, atrai milhares de visitantes. |
 | Resumitivo | Precedido de vírgula ou travessão simples. | Resume uma série por meio de pronome indefinido. | Coragem, vigor físico, retidão, nada faltava ao servidor. |
 | Distributivo | Precedido de dois-pontos, travessão ou vírgula. | Discrimina partes de uma totalidade indicada. | Dois estagiários se destacaram: um no tiro e outro no salvamento. |
 | De oração | Precedido de vírgula (habitualmente com "o que"). | Avalia ou resume o conteúdo da oração anterior. | A barragem transbordou na madrugada, o que isolou o povoado. |

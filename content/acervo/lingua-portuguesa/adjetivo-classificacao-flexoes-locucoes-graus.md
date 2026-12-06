@@ -136,7 +136,7 @@ Os adjetivos podem transmitir fatos concretos ou juízos de valor. As bancas exp
 
 Os adjetivos de relação formam uma subclasse de adjetivos objetivos com presença constante em concursos. Eles possuem quatro características obrigatórias:
 
-1. Derivam diretamente de substantivos (*mês* → *mensal*; *governo* → *governamental*; *bispado* → *episcopal*; *aluno* → *discente*).
+1. Derivam de substantivos (*mês* → *mensal*; *governo* → *governamental*) ou correspondem a eles por um radical erudito, latino ou grego (*bispo* → *episcopal*; *aluno* → *discente*).
 2. Estabelecem vínculo objetivo de tempo, espaço, instrumento, matéria, procedência, posse ou finalidade (*eleição presidencial* = eleição do presidente; *política salarial* = política de salários).
 3. **Não admitem variação de grau**: não é gramaticalmente aceito dizer *decreto muito presidencial* ou *reunião superpedagógica*.
 4. **Colocam-se obrigatoriamente após o substantivo**: a ordem natural não pode ser invertida. Não dizemos *mensal relatório*, mas unicamente *relatório mensal*.
@@ -163,7 +163,7 @@ flowchart LR
 ```
 
 - **Adjunto adnominal**: integra diretamente o sintagma nominal. Ele qualifica o substantivo de maneira estável, sem mediação de verbo de ligação. Forma um bloco coeso com o nome (*O servidor experiente coordenou a equipe*). Se o sujeito for deslocado na frase, o adjunto adnominal acompanha o substantivo.
-- **Predicativo do sujeito**: situa-se fora do sintagma do sujeito. Ele se liga ao nome por meio de um verbo de ligação, explícito ou implícito. Atribui ao sujeito um estado circunstancial ou passageiro (*A equipe estava atenta*; *O oficial parecia calmo*).
+- **Predicativo do sujeito**: situa-se fora do sintagma do sujeito. Ele se liga ao nome por meio de um verbo de ligação ou, no predicado verbo-nominal, de um verbo significativo (*Os policiais retornaram cansados*). Atribui ao sujeito um estado circunstancial ou passageiro (*A equipe estava atenta*; *O oficial parecia calmo*).
 - **Predicativo do objeto**: atribui uma qualidade temporária ao objeto direto ou indireto, em virtude do processo verbal (*O tribunal declarou o réu culpado*).
 
 > [!exemplo] Teste prático de distinção sintática
@@ -309,7 +309,7 @@ flowchart TD
    - **Analítico**: formado com o apoio de um advérbio de intensidade (*extremamente dedicado*, *muito veloz*, *bastante rigoroso*).
    - **Sintético**: formado pela junção de sufixos eruditos ao radical (*-íssimo*, *-érrimo*, *-ílimo*).
 
-As regras de **acentuação gráfica** merecem atenção especial nos superlativos sintéticos. A terminação *-ílimo* gera vocábulos proparoxítonos. Pela regra de acentuação gráfica da língua portuguesa, todas as palavras proparoxítonas recebem acento gráfico obrigatoriamente:
+As regras de **acentuação gráfica** merecem atenção especial nos superlativos sintéticos. As terminações *-íssimo*, *-érrimo* e *-ílimo* geram vocábulos proparoxítonos. Pela regra de acentuação gráfica da língua portuguesa, todas as palavras proparoxítonas recebem acento gráfico obrigatoriamente:
 
 - *fácil* → *facílimo* (proparoxítona acentuada graficamente)
 - *difícil* → *dificílimo* (proparoxítona acentuada graficamente)

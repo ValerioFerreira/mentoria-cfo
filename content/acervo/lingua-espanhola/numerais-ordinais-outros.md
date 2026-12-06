@@ -107,7 +107,7 @@ Os multiplicativos exprimem a quantidade multiplicada de uma grandeza:
 
 Os substantivos coletivos nomeiam conjuntos com quantidades determinadas de seres:
 - Agrupamentos pequenos: ***par***, ***pareja***, ***dúo*** ou ***dueto*** (2 seres); ***trío*** ou ***terceto*** (3 seres); ***cuarteto*** (4 seres); ***quinteto*** (5 seres); ***sexteto*** (6 componentes).
-- Agrupamentos de base decimal: ***decena*** (10), ***docena*** (12), ***quincena*** (15), ***veintena*** (20), ***cuarentena*** (40), ***centena*** (100) e ***milenio*** (1.000). Frações dividem um todo em pedaços ou partes.
+- Agrupamentos de base decimal: ***decena*** (10), ***docena*** (12), ***quincena*** (15), ***veintena*** (20), ***cuarentena*** (40), ***centena*** (100) e ***millar*** (1.000); *milenio* é o período de mil anos. Frações dividem um todo em pedaços ou partes.
 
 ```mermaid Categorias de fracionários, multiplicativos e coletivos
 flowchart TD
@@ -133,7 +133,7 @@ Analise a decomposição de grandezas complexas:
   - Leitura oficial: ***siete millones cincuenta mil trescientos***.
 - Número `645.302.078.540`:
   - 645 | 302 | 078 | 540
-  - 645 mil + 302 milhões + 78 mil + 540 unidades.
+  - 645 mil milhões (645 bilhões no Brasil) + 302 milhões + 78 mil + 540 unidades; em espanhol, os dois primeiros blocos se leem juntos: 645.302 *millones*.
   - Leitura oficial: ***seiscientos cuarenta y cinco mil trescientos dos millones setenta y ocho mil quinientos cuarenta***.
 
 > [!bizu]
@@ -169,6 +169,6 @@ flowchart TD
 - A partir do denominador 11, as frações recebem o sufixo *-avo* (*un onceavo, un quinceavo*).
 - Termos terminados em *-avo* indicam estritamente divisão fracionária e nunca devem ser usados como ordinais.
 - Numerais multiplicativos indicam fatores de escala e repetição, como *doble, triple, cuádruple* e *décuplo*.
-- Substantivos coletivos delimitam conjuntos exatos, como *par, dúo, docena, quincena, veintena* e *milenio*.
+- Substantivos coletivos delimitam conjuntos exatos, como *par, dúo, docena, quincena, veintena* e *millar*.
 - A leitura de números grandes processa-se em blocos ternários da direita para a esquerda, ligando classes sem conjunção.
 - A conjunção *y* intervém exclusivamente entre a dezena e a unidade na faixa de 31 a 99 (*cuarenta y cinco*).

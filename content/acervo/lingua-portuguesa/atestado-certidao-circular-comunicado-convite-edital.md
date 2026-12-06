@@ -56,7 +56,7 @@ Esta seção é um dicionário de expedientes. Cada um tem um conceito curto, um
 
 ## Edital
 
-**Edital** é o instrumento com que a Administração abre concorrência e concurso público, trata do provimento de cargo público, convoca servidor, realiza licitações e divulga atos deliberativos. Estrutura: timbre, título com número de ordem e data, autoria com o fundamento legal e os "considerandos", ementa (não obrigatória, mas comum em concorrências e tomadas de preço), texto, e assinatura com nome, cargo e função da autoridade. Quanto à divulgação, o edital deve sair em três veículos: a imprensa oficial, o jornal privado de maior circulação e o boletim de serviço do órgão. O primeiro cuida da publicidade formal do ato, o segundo amplia o alcance junto ao público e o terceiro alcança os servidores. Em prova, lembre que a lista é cumulativa e que o edital precisa de fundamento legal, porque é um ato de comunicação com efeitos jurídicos para quem participa do certame.
+**Edital** é o instrumento com que a Administração abre concorrência e concurso público, trata do provimento de cargo público, convoca servidor, realiza licitações e divulga atos deliberativos. Estrutura: timbre, título com número de ordem e data, autoria com o fundamento legal e os "considerandos", ementa (não obrigatória, mas comum em concorrências e tomadas de preço), texto, e assinatura com nome, cargo e função da autoridade. Quanto à divulgação, os manuais de redação costumam citar três veículos: a imprensa oficial, o jornal de grande circulação e o boletim de serviço do órgão. O primeiro cuida da publicidade formal do ato, o segundo amplia o alcance junto ao público e o terceiro alcança os servidores. Os veículos obrigatórios, porém, são os que a lei de cada caso exige: na licitação, a Lei 14.133/2021 (art. 54) manda manter o inteiro teor do edital no Portal Nacional de Contratações Públicas e publicar o extrato no Diário Oficial e em jornal diário de grande circulação; o sítio eletrônico do órgão é facultativo. Lembre também que o edital precisa de fundamento legal, porque é um ato de comunicação com efeitos jurídicos para quem participa do certame.
 
 ## Ordem de serviço e portaria
 
@@ -114,7 +114,7 @@ Algumas confusões se repetem. **Atestado e declaração** parecem iguais: ambos
 3. A circular é interna, enviada a vários destinatários, e tem numeração própria; não regulamenta atos oficiais.
 4. O comunicado é recado oficial, com circulação interna ou externa.
 5. O convite chama ao evento; a convocação chama à reunião.
-6. O edital abre concursos e licitações e convoca servidores; deve ser publicado na imprensa oficial, na imprensa privada de maior circulação e no boletim de serviço.
+6. O edital abre concursos e licitações e convoca servidores; os veículos de divulgação obrigatórios são os da lei de cada caso (na licitação: Portal Nacional de Contratações Públicas, extrato no Diário Oficial e em jornal de grande circulação).
 7. A ordem de serviço é detalhista e voltada à execução; a portaria é mais ampla e trata também de atos de pessoal.
 8. Portaria e ordem de serviço usam o "resolve"; com considerandos, ele vem depois deles.
 9. O requerimento termina com a fórmula de deferimento e traz a assinatura do requerente.

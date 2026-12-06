@@ -8,7 +8,7 @@ edital: ["cfoa:12", "pcpe:6.4", "pcpe:7.1", "pcpe:7.2", "pcpe:7.3", "pcpe:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATB-13"
-fontes: ["Manual de Redação da Presidência da República, 3ª edição, 2018 — https://www.gov.br/planalto/pt-br/acesso-a-informacao/publicacoes/manual-de-redacao — consultado em 2026-10-30", "Decreto 9.191/2017, art. 14, II, e — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/D9191.htm — consultado em 2026-10-30", "Constituição Federal de 1988, art. 84, XI — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-30"]
+fontes: ["Manual de Redação da Presidência da República, 3ª edição, 2018 — https://www.gov.br/planalto/pt-br/acesso-a-informacao/publicacoes/manual-de-redacao — consultado em 2026-10-30", "Decreto 12.002/2024, arts. 11, II, f, e 52 a 58 (revogou o Decreto 9.191/2017) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12002.htm — consultado em 2026-12-06", "Constituição Federal de 1988, art. 84, XI — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-30"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a13/s03", "partes": "todas"}]
@@ -19,7 +19,7 @@ Depois do texto do ofício vêm o fecho, a assinatura e as regras de formataçã
 > [!objetivos]
 > - Escolher o fecho correto conforme a hierarquia e formatar o fecho e a assinatura.
 > - Aplicar as regras de numeração de páginas e de formatação do padrão ofício.
-> - Escrever siglas e acrônimos de acordo com o Manual e com o Decreto 9.191/2017.
+> - Escrever siglas e acrônimos de acordo com o Manual e com o Decreto 12.002/2024.
 > - Reconhecer as variações do ofício, a exposição de motivos e a mensagem.
 
 ## Fecho
@@ -112,13 +112,18 @@ Quanto à grafia:
 
 Uma questão clássica pede a grafia incorreta entre INSS, TREs, MERCOSUL, IBGE e OAB. O erro está em MERCOSUL: lida como palavra e com mais de três letras, a forma correta é **Mercosul**. A exceção do plural: em siglas que já terminam em "s", o plural é indicado pelo artigo (os DVS).
 
-Para **atos normativos**, o Decreto 9.191/2017 (art. 14, II, e) acrescenta cinco limitações.
+Para **atos normativos**, o Decreto 12.002/2024 (art. 11, II, f) acrescenta sete limitações.
 
-1. Não usar sigla para designar órgãos da administração direta.
+1. Não usar sigla para designar órgãos ou unidades da administração direta.
 2. Para entidades da administração indireta, usar apenas se prevista em lei.
 3. Não usar para designar ato normativo.
-4. Usar apenas se consagrada pelo uso geral, e não apenas por um setor ou grupo.
-5. Na primeira menção, explicar o significado.
+4. Para colegiado, política pública, projeto, programa ou sistema, usar apenas se prevista em lei ou no ato que o instituiu.
+5. Não criar novo uso para sigla que já existe.
+6. Usar apenas se consagrada pelo uso geral, e não apenas por um setor ou grupo.
+7. Na primeira menção, escrever o nome por extenso, seguido de travessão e da sigla.
+
+> [!atencao] Decreto revogado
+> O Manual de Redação (3ª edição, 2018) cita o Decreto 9.191/2017, que trazia cinco dessas regras (sem a 4 e a 5). Ele foi revogado pelo Decreto 12.002/2024, em vigor desde 1º de junho de 2024.
 
 > [!pegadinha] Ponto na sigla e apóstrofo
 > "O.A.B." e "TRE's" estão errados. Sigla não leva ponto, e o plural usa "s" minúsculo, sem apóstrofo.
@@ -150,7 +155,7 @@ Exposição de motivos é o expediente dirigido ao **Presidente ou ao Vice-Presi
 | Desenvolvimento | A razão de a medida ser a ideal e as alternativas; ou mais detalhes do assunto informado |
 | Conclusão | Nova proposição da medida ou do ato; ou as considerações finais, se apenas informativa |
 
-Quando a exposição de motivos encaminha proposta normativa, segue o Decreto 9.191/2017 e deve estar instruída com parecer jurídico e parecer de mérito. O Decreto busca permitir a reflexão sobre o problema, avaliar causas e efeitos, dar transparência, resumir a proposta e evitar a devolução para complementação.
+Quando a exposição de motivos encaminha proposta normativa, segue o Decreto 12.002/2024 (que substituiu o Decreto 9.191/2017) e deve estar instruída com parecer jurídico e parecer de mérito (arts. 56 a 58). As regras buscam permitir a reflexão sobre o problema, avaliar causas e efeitos, dar transparência, resumir a proposta e evitar a devolução para complementação.
 
 Duas particularidades de forma: o endereçamento traz **apenas o pronome de tratamento**, sem nome nem cargo, e **não há campo de assunto**.
 

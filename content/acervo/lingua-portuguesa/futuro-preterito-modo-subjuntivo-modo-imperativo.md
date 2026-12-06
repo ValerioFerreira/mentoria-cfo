@@ -151,7 +151,7 @@ O subjuntivo possui duas formas compostas com os auxiliares *ter* ou *haver*:
 
 ### Futuro do subjuntivo simples e composto
 
-O futuro do subjuntivo expressa ação eventual ou hipotética que poderá ocorrer no futuro. Surge com conectivos condicionais ou temporais (*se*, *caso*, *quando*, *assim que*, *enquanto*).
+O futuro do subjuntivo expressa ação eventual ou hipotética que poderá ocorrer no futuro. Surge com conectivos condicionais ou temporais (*se*, *quando*, *assim que*, *enquanto*). *Caso* não entra nessa lista: pede presente ou pretérito imperfeito do subjuntivo (*caso a equipe mantenha*, *caso mantivesse*), e "caso mantiver" é condenado pela norma-padrão.
 
 Sua formação deriva da 3ª pessoa do plural do pretérito perfeito do indicativo. Retira-se a terminação *-ram* e acrescenta-se a desinência **-r-**:
 
@@ -212,7 +212,7 @@ A tabela abaixo apresenta o contraste direto nesses verbos fundamentais.
 | Vir | vir, vires, vir, virmos, virdes, virem | vier, vieres, vier, viermos, vierdes, vierem | *Quando o socorro **vier**, embarque.* |
 | Ter | ter, teres, ter, termos, terdes, terem | tiver, tiveres, tiver, tivermos, tiverdes, tiverem | *Se o servidor **tiver** dúvidas, consulte a norma.* |
 | Pôr | pôr, pores, pôr, pormos, pordes, porem | puser, puseres, puser, pusermos, puserdes, puserem | *Quando você **puser** o cinto, avise.* |
-| Manter (*ter*) | manter, manteres, mantermos... | mantiver, mantiveres, mantivermos... | *Caso a equipe **mantiver** a calma, vencerá.* |
+| Manter (*ter*) | manter, manteres, mantermos... | mantiver, mantiveres, mantivermos... | *Se a equipe **mantiver** a calma, vencerá.* |
 | Propor (*pôr*) | propor, propores, propormos... | propuser, propuseres, propusermos... | *Se o instrutor **propuser** o teste, cumpra.* |
 | Intervir (*vir*) | intervir, intervires, intervirmos... | intervier, intervieres, interviermos... | *Se o policial **intervier**, evitará o roubo.* |
 | Prever (*ver*) | prever, preveres, prevermos... | previr, previres, previrmos... | *Assim que o perito **previr** o risco...* |
@@ -271,7 +271,7 @@ A tabela compara o imperativo afirmativo e negativo nas três conjugações.
 | Tu | Opera / Não operes | Bebe / Não bebas | Cumpre / Não cumpras |
 | Você | Opere / Não opere | Beba / Não beba | Cumpra / Não cumpra |
 | Nós | Operemos / Não operemos | Bebamos / Não bebamos | Cumpramos / Não cumpramos |
-| Vós | Operai / Não operais | Bebei / Não bebais | Cumpri / Não cumpram |
+| Vós | Operai / Não opereis | Bebei / Não bebais | Cumpri / Não cumprais |
 | Vocês | Operem / Não operem | Bebam / Não bebam | Cumpram / Não cumpram |
 
 ### Princípio da uniformidade de tratamento

@@ -103,7 +103,7 @@ O atrito é também o que permite a um veículo acelerar e frear. Nas rodas motr
 >
 > **Conta.** Seco: a = 0,5 · 10 = 5 m/s², e d = 20²/(2 · 5) = 400/10 = 40 m. Molhado: a = 0,25 · 10 = 2,5 m/s², e d = 400/5 = 80 m.
 >
-> **Resposta.** A distância é de 40 m no seco e de 80 m no molhado. Dobrar a desaceleração (ou reduzir pela metade o atrito) dobra a distância necessária. Se o carro colidisse com uma árvore a 40 m, o mesmo carro, no molhado, a atingiria ainda com velocidade de cerca de 14 m/s (v² = 400 − 2 · 2,5 · 40 = 200).
+> **Resposta.** A distância é de 40 m no seco e de 80 m no molhado. Reduzir pela metade o atrito (e, com ele, a desaceleração) dobra a distância necessária, porque d = v²/(2a). Se o carro colidisse com uma árvore a 40 m, o mesmo carro, no molhado, a atingiria ainda com velocidade de cerca de 14 m/s (v² = 400 − 2 · 2,5 · 40 = 200).
 
 Note que a massa não aparece na distância de frenagem: o atrito é proporcional à massa, e a inércia também. Veículos leves e pesados, com o mesmo pneu e a mesma pista, param na mesma distância. O que muda a distância é a velocidade (ao quadrado), o coeficiente de atrito e, se houver, a inclinação da pista.
 

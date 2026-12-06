@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "lingua-espanhola/a12/s01", "partes": "todas"}]
 blocos: [{"titulo": "Palavras Iniciais e Conceitos Fundamentais", "trecho": "lingua-espanhola/a12/s01"}, {"titulo": "Classificação Tônica e Regras Gerais de Acentuação", "trecho": "lingua-espanhola/a12/s01"}, {"titulo": "A Tilde Diacrítica (El Acento Diacrítico)", "trecho": "lingua-espanhola/a12/s01"}, {"titulo": "Acentuação em Hiatos (Hiato Acentual)", "trecho": "lingua-espanhola/a12/s01"}]
 ---
-A acentuação gráfica é tema recorrente nas provas de espanhol. Ao contrário do português, o espanhol adota um único sinal gráfico: a tilde. Compreender as regras gerais e a tilde diacrítica é fundamental para diferenciar significados. O candidato deve aplicar as normas da acentuação com absoluta precisão gramatical. Nesta seção, você estudará a classificação tônica e as normas oficiais da RAE.
+A acentuação gráfica é tema recorrente nas provas de espanhol. Ao contrário do português, o espanhol adota um único acento gráfico: a tilde (a diérese de *pingüino* não marca tonicidade). Compreender as regras gerais e a tilde diacrítica é fundamental para diferenciar significados. O candidato deve aplicar as normas da acentuação com absoluta precisão gramatical. Nesta seção, você estudará a classificação tônica e as normas oficiais da RAE.
 
 > [!objetivos]
 > Ao concluir esta seção, você será capaz de:
@@ -84,12 +84,12 @@ A regra das llanas é o inverso da regra das agudas. As palavras llanas recebem 
 
 Portanto, palavras llanas terminadas em vogal, em N ou em S **não recebem tilde**:
 
-- *mesa*, *policia*, *volumen*, *joven*, *crisis*, *tarea*.
+- *mesa*, *casa*, *volumen*, *joven*, *crisis*, *tarea*.
 
 Exceção crucial das llanas (ponto de atenção da fonte):
 
 - As palavras llanas que terminam na letra S precedida de outra consoante **recebem tilde obrigatoriamente**:
-  - *bíceps*, *tríceps*, *fórceps*, *cómics*, *rékords*.
+  - *bíceps*, *tríceps*, *fórceps*, *cómics*, *récords*.
 
 > [!pegadinha]
 > Compare as palavras *volumen* e *volúmenes*, *joven* e *jóvenes*. No singular, *volumen* e *joven* são palavras llanas terminadas na consoante N, logo **não recebem tilde**. Ao passarem para o plural, o acréscimo da sílaba *-es* desloca a posição tônica para a antepenúltima sílaba, tornando-as **esdrújulas** (*volúmenes, jóvenes*), razão pela qual recebem tilde obrigatória.
@@ -221,7 +221,7 @@ Os pronomes e advérbios interrogativos e exclamativos recebem tilde diacrítica
 Quando esses mesmos vocábulos atuam como meros pronomes relativos, conjunções ou advérbios subordinativos sem valor enfático interrogativo, eles **não recebem tilde**:
 
 - *El informe **que** leí era claro.* (Relativo sem tilde).
-- *El oficial **quien** dio la orden fue condecorado.* (Relativo sem tilde).
+- *El oficial, **quien** dio la orden, fue condecorado.* (Relativo sem tilde).
 - *Llegaron **cuando** el fuego ya estaba controlado.* (Temporal sem tilde).
 - *El hospital **donde** prestamos servicio es seguro.* (Locativo sem tilde).
 
@@ -235,7 +235,7 @@ Na língua espanhola, as vogais dividem-se foneticamente em duas categorias:
 - **Vogais Fortes ou Abertas**: **A, E, O**.
 - **Vogais Fracas ou Fechadas**: **I, U**.
 
-Um **ditongo** ocorre quando se encontram na mesma sílaba uma vogal aberta e uma fechada átona (*cau-sa, viu-do, pai-sa-je*).
+Um **ditongo** ocorre quando se encontram na mesma sílaba uma vogal aberta e uma fechada átona (*cau-sa, pai-sa-je*) ou duas vogais fechadas distintas (*viu-do, ciu-dad, cui-da-do*).
 
 O **hiato** ocorre quando duas vogais vizinhas pertencem a sílabas distintas (*te-a-tro, hé-ro-e*).
 

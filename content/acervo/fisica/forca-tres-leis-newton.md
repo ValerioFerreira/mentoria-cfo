@@ -97,7 +97,7 @@ Além disso, as duas forças são da mesma natureza (se uma é de contato, a out
 > [!atencao] Ação e reação não se anulam
 > Como as duas forças atuam em corpos diferentes, elas **não se anulam**. Somar forças para achar a resultante vale apenas para forças aplicadas no **mesmo** corpo. E o peso de um objeto sobre uma mesa e a força normal da mesa sobre ele **não** são um par ação e reação, porque atuam no mesmo corpo e têm naturezas diferentes. A reação do peso da Terra sobre o objeto é a atração do objeto sobre a Terra.
 
-```svg Par ação e reação entre um bloco e a mesa
+```svg Normal e peso no bloco: forças que não formam par ação e reação
 <svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg">
   <rect x="150" y="150" width="260" height="30" fill="none" stroke="#0e1b2e" stroke-width="2"/>
   <rect x="240" y="90" width="80" height="60" fill="none" stroke="#0e1b2e" stroke-width="2"/>
