@@ -6,6 +6,7 @@
 //   npx tsx scripts/material-questoes.ts --volume direito-penal-militar/m01
 //   npx tsx scripts/material-questoes.ts --wave 1        # todos os volumes da onda 1
 //   npx tsx scripts/material-questoes.ts --subject direito-penal-militar
+//   npx tsx scripts/material-questoes.ts --acervo-pdf [--remoto]   # questões das Fixações do acervo, para os PDFs
 import "dotenv/config";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -34,7 +35,16 @@ const maxPerChapter = Number(arg("--max-por-capitulo") ?? 8);
 const PCPE_SUBJECTS = ["contabilidade-geral", "direito-penal/", "direito-processual-penal/", "legislacao-pcpe", "legislacao-penal-especial"];
 const isPcpeVolume = (id: string) => PCPE_SUBJECTS.some((s) => id.startsWith(s.endsWith("/") ? s : s + "/"));
 
-const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL || "" }) });
+// --remoto (06/12/2026): lê do banco de produção (web/.env.remote: REMOTE_DATABASE_URL). Só leitura.
+function dbUrl(): string {
+  if (!process.argv.includes("--remoto")) return process.env.DATABASE_URL || "";
+  const f = resolve(__dirname, "..", ".env.remote");
+  if (!existsSync(f)) throw new Error("web/.env.remote não existe");
+  const m = readFileSync(f, "utf8").match(/^\s*REMOTE_DATABASE_URL\s*=\s*"?([^"\r\n]+)"?/m);
+  if (!m) throw new Error("REMOTE_DATABASE_URL ausente em web/.env.remote");
+  return m[1].replace(/([?&])pgbouncer=true(&|$)/, (_, a, b) => (b ? a : ""));
+}
+const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: dbUrl() }) });
 
 // Acervo de seções (22/11/2026): --secao <disc>/<slug> exporta as candidatas da Fixação de uma seção, a partir dos trechos
 // do planejador que ela cobre (content/acervo/_secoes.json, gerado por pipeline/acervo_fila.py --gerar). AOCP e Cebraspe
