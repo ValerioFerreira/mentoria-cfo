@@ -20,7 +20,7 @@ blocos: [{"titulo": "Gênese e Pressupostos do Processo de Poisson", "trecho": "
 > - Executar a mudança de escala temporal ou espacial da taxa média λ em problemas operacionais.
 > - Dominar a propriedade reprodutiva da soma de variáveis de Poisson independentes e o cálculo por complementares.
 
-O planejamento de recursos operacionais exige modelar contagens contínuas. Nos servidores, estimamos chamadas de resgate por turno. Na polícia, analisamos acidentes em rodovias. Também monitoramos denúncias em fins de semana. O evento individual é raro em cada instante. Porém, ocorrem contagens expressivas em intervalos consolidados. A distribuição de Poisson rege esses fenômenos.
+O planejamento de recursos operacionais exige modelar contagens (variáveis discretas) ao longo de um intervalo contínuo. Nos servidores, estimamos chamadas de resgate por turno. Na polícia, analisamos acidentes em rodovias. Também monitoramos denúncias em fins de semana. O evento individual é raro em cada instante. Porém, ocorrem contagens expressivas em intervalos consolidados. A distribuição de Poisson rege esses fenômenos.
 
 ## Gênese e Pressupostos do Processo de Poisson
 
@@ -163,14 +163,14 @@ Atenção conceitual: enquanto a soma de variáveis de Poisson independentes é 
 |---|---|---|---|
 | Soma de independentes: X + Y | X e Y independentes | Distribuição de Poisson | λ_total = λ_X + λ_Y |
 | Soma de m variáveis com média 1 | Variáveis i.i.d. | Distribuição de Poisson | λ_total = m |
-| Filtro proporcional de fluxo: p · X | Eventos retidos com prob. p | Distribuição de Poisson | λ_filtrado = p · λ_X |
+| Filtragem: contagem dos eventos retidos (não o produto p · X) | Cada evento retido com prob. p, de forma independente | Distribuição de Poisson | λ_filtrado = p · λ_X |
 | Diferença direta: X − Y | X e Y independentes | NÃO é distribuição de Poisson | Admite suporte com valores negativos |
 
 ## A Aproximação da Binomial pela Poisson
 
 A distribuição de Poisson funciona como uma aproximação de alta precisão para a distribuição Binomial quando o número de ensaios n é muito grande e a probabilidade de sucesso p é muito pequena (regra dos eventos raros).
 
-Na prática de concursos, utiliza-se a aproximação de Poisson quando n ≥ 50 e p ≤ 0,10, ou quando n · p < 10. O parâmetro da Poisson correspondente é simplesmente o produto médio:
+Na prática, utiliza-se a aproximação de Poisson quando n ≥ 50 e p ≤ 0,10, com n · p pequeno (em geral n · p < 10). As duas exigências andam juntas: n · p < 10 sozinho não basta, porque com p grande a binomial não se parece com a Poisson. O parâmetro da Poisson correspondente é simplesmente o produto médio:
 
 λ = n · p
 

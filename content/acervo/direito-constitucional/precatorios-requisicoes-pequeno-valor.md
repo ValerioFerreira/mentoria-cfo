@@ -62,9 +62,9 @@ Se o credor optar por renunciar ao excedente para receber apenas até o limite d
 
 Créditos alimentares têm preferência sobre os demais débitos, observada a prioridade especial prevista para certos titulares. A Constituição inclui na natureza alimentar débitos decorrentes da relação laboral ou previdenciária, independentemente de sua natureza tributária, inclusive repetição de indébito incidente sobre remuneração ou proventos de aposentadoria, e indenizações por morte ou invalidez fundadas em responsabilidade civil, por sentença transitada em julgado. Essa redação foi atualizada pela EC 136/2025.
 
-Dentro dos créditos alimentares, titulares originários ou sucessores hereditários que tenham 60 anos de idade, sejam pessoas com doença grave ou pessoas com deficiência, definidos na forma da lei, têm preferência até o triplo do valor fixado para RPV. Admite-se fracionamento para essa finalidade; o restante segue a ordem cronológica. Na ordem geral do art. 107-A, § 8º, do ADCT, figuram primeiro obrigações de pequeno valor; depois a faixa especial alimentar; em seguida os demais alimentares, e por fim os demais precatórios, respeitados os termos constitucionais vigentes.
+Dentro dos créditos alimentares, titulares originários ou sucessores hereditários que tenham 60 anos de idade, sejam pessoas com doença grave ou pessoas com deficiência, definidos na forma da lei, têm preferência até o triplo do valor fixado para RPV. Admite-se fracionamento para essa finalidade; o restante segue a ordem cronológica. No regime transitório da União do art. 107-A do ADCT (previsto até o fim de 2026), o § 8º fixa a ordem: obrigações de pequeno valor; faixa especial alimentar até o triplo da RPV; demais alimentares até o triplo da RPV; alimentares além desse valor; e, por fim, os demais precatórios.
 
-> [!lei] CF, art. 100, § 2º
+> [!atencao] Superpreferência (CF, art. 100, § 2º)
 > A preferência especial não quita automaticamente o precatório inteiro. Ela alcança até o triplo do limite da RPV, com fracionamento para essa finalidade; o saldo segue a ordem cronológica de apresentação.
 
 ## Precatório de grande valor

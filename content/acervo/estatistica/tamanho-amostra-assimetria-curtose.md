@@ -26,7 +26,7 @@ Esta seção fecha dois pontos do edital de Estatística da Polícia Civil: o **
 
 A **população** é o conjunto completo que se quer estudar, de tamanho N; a **amostra** é um subconjunto dela, de tamanho n. O **parâmetro** é uma medida da população (a média μ, a proporção p, o desvio padrão σ); a **estimativa** é a medida calculada na amostra (x̄, p̂, s). O **erro amostral máximo** E, ou margem de erro, é a distância máxima tolerada entre a estimativa e o parâmetro: "erro de no máximo 3 pontos percentuais" significa E = 0,03.
 
-O **nível de confiança** é a probabilidade de o intervalo construído conter o parâmetro. Para cada nível há um valor crítico z da normal padrão:
+O **nível de confiança** é a proporção dos intervalos que conteriam o parâmetro se a amostragem fosse repetida muitas vezes pelo mesmo método; depois de calculado, um intervalo específico contém ou não o parâmetro. Para cada nível há um valor crítico z da normal padrão:
 
 | Confiança | z |
 | --- | --- |
@@ -85,7 +85,7 @@ Com população finita e N = 2.000, o primeiro caso cai para n = 1.067,11/(1 + 1
 | --- | --- |
 | Reduzir o erro máximo E pela metade | n fica quatro vezes maior |
 | Passar de 95% para 99% de confiança | n cresce na razão (2,576/1,96)², cerca de 1,73 |
-| Aumentar o desvio padrão ou p(1 − p) | n cresce proporcionalmente ao quadrado de σ |
+| Aumentar o desvio padrão ou p(1 − p) | n cresce com o quadrado de σ (média) ou na mesma proporção de p(1 − p) (proporção) |
 | Dobrar a população | n não dobra; só muda se N for pequeno |
 
 > [!pegadinha]
@@ -137,8 +137,10 @@ A **curtose** mede o achatamento da distribuição em relação à curva normal.
 | Tipo | Forma | Interpretação |
 | --- | --- | --- |
 | Mesocúrtica | Como a normal | Curtose de referência |
-| Leptocúrtica | Mais afunilada, de pico alto | Mais concentrada em torno do centro |
-| Platicúrtica | Mais achatada | Mais dispersa |
+| Leptocúrtica | Mais afunilada, de pico alto | Caudas mais pesadas que a normal (mais valores extremos) |
+| Platicúrtica | Mais achatada | Caudas mais leves que a normal (menos valores extremos) |
+
+A curtose descreve o formato (pico e caudas), não a dispersão: duas distribuições com o mesmo desvio padrão podem ter curtoses diferentes.
 
 O **coeficiente percentílico de curtose** é K = (Q₃ − Q₁)/[2 · (P₉₀ − P₁₀)]. Para a normal, K = 0,263. Se K < 0,263, a distribuição é leptocúrtica; se K > 0,263, é platicúrtica. Pelo momento de quarta ordem, m₄/s⁴ vale 3 para a normal: acima de 3 é leptocúrtica e abaixo de 3, platicúrtica. A curtose em excesso é m₄/s⁴ − 3, com zero para a normal.
 

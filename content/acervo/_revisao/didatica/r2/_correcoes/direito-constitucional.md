@@ -240,3 +240,17 @@
 - CORRIGIDO [ALTA] Súmula 206/STJ com enunciado inventado (prefeito e verba incorporada) — prova: https://arquivocidadao.stj.jus.br/index.php/precsum-sum206;isad?sf_culture=en (vara privativa criada por lei estadual não altera a competência territorial) — tema dos prefeitos atribuído às Súmulas 208 e 209 (já citadas no texto); quadro da 206 virou aviso "não confunda" com o enunciado real; título, blocos, tabelas, Para fixar, fontes e notas ajustados.
 - CORRIGIDO [MEDIA] "TST funciona junto ao CSJT e à Escola" — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 111-A, § 2º) — Escola e CSJT funcionam junto ao TST.
 - DUVIDA [BAIXA] exemplo do celetista municipal (tec_4163314) — prioridade baixa, não tratado.
+
+## `direito-constitucional/precatorios-requisicoes-pequeno-valor`
+- PARCIAL [ALTA] degraus de 15 pontos no regime dos entes subnacionais — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 100, § 23, I a IX, EC 136/2025) — a tabela detalhada já estava certa; corrigida a frase-resumo ("primeira faixa até 15%, depois degraus de 10 pontos") e "percentuais mínimos" virou "limites percentuais de pagamento" (o § 23 diz "estão limitados").
+- CORRIGIDO [MEDIA] triplo da RPV atribuído à ADI 4357 — prova: mesma página, art. 100, § 2º — quadro passou a citar o § 2º (como [!atencao], pois não é transcrição literal).
+- PARCIAL [MEDIA] ordem do ADCT, art. 107-A, § 8º, como geral; aviso dos 40% — prova: mesma página, ADCT, art. 107-A (regime da União até o fim de 2026; § 3º com renúncia de 40%; "Vide ADI 7064") — ordem reescrita como regime transitório da União, com as cinco faixas. DUVIDA no aviso dos 40%: o § 3º segue no texto, mas não conferi o alcance da ADI 7064; aviso mantido para o dono decidir.
+
+## `direito-constitucional/saude-sistema-unico-saude`
+- CORRIGIDO [ALTA] "só entidades sem fins lucrativos recebem recursos públicos" — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 199, §§ 1º e 2º) — preferência às filantrópicas e sem fins lucrativos; vedação só de auxílios ou subvenções às lucrativas (resumo final).
+- CORRIGIDO [MEDIA] "em regra" deslocado na tese do Tema 500 — prova: https://noticias.stf.jus.br/postsnoticias/decisao-do-stf-desobriga-estado-de-fornecer-medicamento-sem-registro-na-anvisa/ — experimental: nunca; sem registro: em regra.
+- DUVIDA [BAIXA] ADI 7222 e admissão sem concurso após a EC 140/2026 — prioridade baixa, não tratado.
+
+## `direito-constitucional/controle-concentrado-constitucionalidade-acao-direta-inconstitucionalidade`
+- CORRIGIDO [ALTA] quadro negava controle concentrado sobre normas regimentais (Tema 1120 distorcido) — prova: https://portal.stf.jus.br/jurisprudenciaRepercussao/detalharProcesso.asp?numeroTema=1120 (tese via busca no portal) e https://noticias.stf.jus.br/?p=10471 (ADI 3.619) — o Tema 1120 veda controlar a interpretação de normas regimentais (interna corporis), salvo ofensa às normas constitucionais do processo legislativo; ADI contra regimento que contraria a CF é cabível (ADI 3.619), coerente com o diagrama da seção.
+- DUVIDA [MEDIA] litisconsórcio, ADI 1.922 e alcance da ADI 145 — prioridade média, não conferido nesta rodada; texto mantido.

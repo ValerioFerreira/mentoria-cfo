@@ -45,7 +45,7 @@ Embora no direito brasileiro o controle concentrado coincida quase sempre com a 
 O processo de controle abstrato não comporta partes em sentido estrito (autor e réu tradicionais), litisconsórcio nem assistência de terceiros. Trata-se de um processo de feição marcadamente objetiva.
 
 > [!pegadinha]
-> Em respeito ao princípio da separação dos Poderes (artigo 2º da Constituição Federal), o Poder Judiciário não pode exercer controle concentrado sobre normas meramente regimentais das Casas legislativas (matéria *interna corporis*). A intervenção jurisdicional só é admitida quando houver inequívoca violação direta a norma constitucional do processo legislativo (Tema 1120 do STF, RE 1.297.884).
+> Em respeito à separação dos Poderes (art. 2º da Constituição Federal), o Poder Judiciário não controla a **interpretação** que as Casas legislativas dão a normas meramente regimentais no processo legislativo (matéria *interna corporis*), salvo desrespeito às normas constitucionais do processo legislativo (Tema 1120 do STF, RE 1.297.884). Isso não impede a ADI contra o próprio regimento interno quando ele contraria a Constituição: na ADI 3.619, o STF derrubou regras do regimento da Assembleia de São Paulo que condicionavam a criação de CPI à aprovação do Plenário.
 
 ## Ação Direta de Inconstitucionalidade (Ação Direta de Inconstitucionalidade)
 

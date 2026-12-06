@@ -51,7 +51,7 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | biologia__c04 | 10 | 06/12 | cortado pelo limite: 1 seção feita, 9 voltam à fila |
 | direito-constitucional__c02 | 12 (fase A) | 06/12 02:32 | concluído: 26 corrigidos, 1 parcial, 1 dúvida; 4 Fixações com 2 questões |
 | direito-constitucional__c03 | 12 | 06/12 02:40 | concluído: 55 corrigidos, 2 dúvidas (aposentadoria compulsória, AO 2870) |
-| direito-constitucional__c04 | 14 | 06/12 03:00 | em andamento |
+| direito-constitucional__c04 | 14 | 06/12 03:00 | concluído: 39 corrigidos, 4 parciais, 7 dúvidas |
 | biologia__c05 | 12 | 06/12 02:32 | concluído: 18 corrigidos (pólio só VIP, NT 64/2026) |
 | biologia__c06 | 19 (final) | 06/12 02:45 | concluído: 27 corrigidos; tec_1902633 e tec_1429640 retiradas. **Biologia 64/64 tratada** |
 | direito-administrativo__c04 | 14 | 06/12 02:55 | concluído: 33 corrigidos, 3 dúvidas; questão 124 retirada |

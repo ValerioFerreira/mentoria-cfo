@@ -46,7 +46,7 @@ flowchart LR
 
 ### Classificação quanto ao Número de Modas
 
-Ao contrário da média e da mediana, que são sempre únicas para uma dada distribuição, a moda pode se apresentar de diferentes maneiras:
+A média é sempre única; a mediana também fica única quando se adota a convenção do ponto médio vista adiante (sem ela, pode haver um intervalo inteiro de medianas). Já a moda pode se apresentar de diferentes maneiras:
 
 1. Unimodal: a distribuição possui uma única moda bem definida (apenas um ponto de probabilidade máxima).
 2. Bimodal: ocorrem dois valores distintos empatados com a mesma probabilidade máxima.
@@ -89,14 +89,14 @@ graph LR
 
 ## A Mediana de Variáveis Aleatórias (Mediana)
 
-A **mediana**, indicada habitualmente por Md, é o ponto de corte central que reparte a distribuição de probabilidades em duas metades rigorosamente equivalentes.
+A **mediana**, indicada habitualmente por Md, é o ponto de corte central que deixa pelo menos metade da probabilidade de cada lado.
 
 Em termos formais, a mediana é o valor para o qual:
 
 - A probabilidade acumulada referente a desfechos até a mediana atinge patamar de 50% ou mais: P(X ≤ Md) ≥ 0,50.
 - A probabilidade de valores maiores ou iguais à mediana também alcança a cota de 50% ou mais: P(X ≥ Md) ≥ 0,50.
 
-A mediana divide a massa probabilística total em duas metades de 0,50 cada.
+Na variável contínua, a mediana divide a massa probabilística em duas metades de 0,50 cada. Na discreta, o valor da mediana pode ter probabilidade própria, e então os dois lados somam mais que 0,50 cada (contando a própria mediana nos dois).
 
 ```mermaid Repartição da Mediana na Reta
 flowchart LR
@@ -175,18 +175,18 @@ O posicionamento relativo entre a média, a mediana e a moda reflete a forma gr�
 
 ```mermaid Curvas e Padrões de Assimetria
 flowchart TD
-    A["Forma da Distribuição"] --> B["Distribuição Simétrica: Média = Mediana = Moda"]
+    A["Forma da Distribuição"] --> B["Simétrica unimodal: Média = Mediana = Moda"]
     A --> C["Assimetria Positiva (Cauda Longa à Direita): Moda < Mediana < Média"]
     A --> D["Assimetria Negativa (Cauda Longa à Esquerda): Média < Mediana < Moda"]
 ```
 
 ### Distribuição Perfeitamente Simétrica
 
-Em uma distribuição simétrica, os valores distribuem-se com idêntica probabilidade em ambos os lados do centro. Nesse caso ideal, as três medidas coincidem:
+Em uma distribuição simétrica, os valores distribuem-se com idêntica probabilidade em ambos os lados do centro. A média e a mediana coincidem no centro de simetria. Se a distribuição for também unimodal, a moda cai no mesmo ponto:
 
-Média = Mediana = Moda
+Média = Mediana = Moda (simétrica e unimodal)
 
-Exemplo clássico: curva normal padrão e distribuições binomiais simétricas com p = 0,5.
+Exemplo clássico: curva normal padrão e a binomial com p = 0,5 e n par. Cuidado: simetria sozinha não garante a moda no centro. A binomial com n = 3 e p = 0,5 é simétrica, mas tem duas modas (1 e 2, cada uma com probabilidade 0,375); o lançamento de um dado honesto é simétrico e amodal.
 
 ### Distribuição Assimétrica Positiva (à Direita)
 
@@ -206,7 +206,7 @@ Exemplo: idade de aposentadoria de policiais veteranos, com raras baixas precoce
 
 | Tipo de Distribuição | Padrão Geométrico das Caudas | Relação entre as Medidas | Medida Mais Representativa |
 | --- | --- | --- | --- |
-| Simétrica | Caudas perfeitamente equilibradas | Média = Mediana = Moda | Média aritmética E(X) |
+| Simétrica | Caudas perfeitamente equilibradas | Média = Mediana (= Moda, se unimodal) | Média aritmética E(X) |
 | Assimétrica Positiva | Cauda longa estendida à direita | Moda < Mediana < Média | Mediana (resistente a extremos) |
 | Assimétrica Negativa | Cauda longa estendida à esquerda | Média < Mediana < Moda | Mediana (resistente a extremos) |
 
@@ -237,9 +237,9 @@ flowchart TD
 - A moda é o valor da variável aleatória associado à maior probabilidade pontual na distribuição.
 - Uma distribuição pode ser unimodal, bimodal, multimodal ou amodal (quando os valores são equiprováveis).
 - A moda é um valor do eixo da variável, e nunca o valor da probabilidade correspondente.
-- A mediana reparte a distribuição em duas metades com cinquenta por cento de probabilidade acumulada.
+- A mediana deixa pelo menos cinquenta por cento da probabilidade de cada lado: P(X ≤ Md) ≥ 0,50 e P(X ≥ Md) ≥ 0,50.
 - Na tabela discreta, a mediana é encontrada onde a probabilidade acumulada alcança ou supera 0,50.
 - Moda e mediana obedecem às propriedades lineares: a multiplicação por constante multiplica a medida e a soma desloca a medida.
-- Numa distribuição simétrica, média, mediana e moda coincidem no mesmo valor central.
+- Numa distribuição simétrica e unimodal, média, mediana e moda coincidem no mesmo valor central.
 - Na assimetria positiva (cauda longa à direita), a ordem crescente é moda, mediana e média.
 - Na assimetria negativa (cauda longa à esquerda), a média é puxada para baixo, sendo superada pela mediana e pela moda.

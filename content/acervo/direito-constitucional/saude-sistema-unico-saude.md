@@ -112,7 +112,7 @@ O art. 200 relaciona as atribuições do SUS, em **rol não exaustivo**: a lei p
 Pelo art. 199, o setor privado tem **liberdade** para atuar na assistência à saúde. As instituições privadas podem participar de forma **complementar** do SUS, segundo as diretrizes dele, por meio de **contrato de direito público ou convênio**, com preferência para as **entidades filantrópicas e as sem fins lucrativos**. Há duas vedações importantes: não pode haver auxílio ou subvenção com recursos públicos às instituições privadas **com fins lucrativos**, e a Constituição impede, direta ou indiretamente, a entrada de **empresas ou capital estrangeiro** na assistência à saúde, exceto nos casos que a lei previr. O § 4º manda a lei disciplinar a remoção de órgãos, tecidos e substâncias humanas para transplante, pesquisa e tratamento, e a coleta e a transfusão de sangue, **vedada toda comercialização**.
 
 > [!atencao] Medicamentos sem registro
-> Segundo o STF, o Estado, em regra, não pode ser obrigado a fornecer medicamento experimental, e a falta de registro na Anvisa impede o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão quando houver demora irrazoável da Anvisa em analisar o pedido e estiverem presentes três requisitos: pedido de registro no Brasil (dispensado para medicamentos órfãos de doenças raras e ultrarraras), registro em agências renomadas do exterior e ausência de substituto terapêutico registrado no país. Essas ações devem ser propostas contra a **União** (Tema 500).
+> Segundo o STF, o Estado não pode ser obrigado a fornecer medicamento experimental, e a falta de registro na Anvisa impede, em regra, o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão quando houver demora irrazoável da Anvisa em analisar o pedido e estiverem presentes três requisitos: pedido de registro no Brasil (dispensado para medicamentos órfãos de doenças raras e ultrarraras), registro em agências renomadas do exterior e ausência de substituto terapêutico registrado no país. Essas ações devem ser propostas contra a **União** (Tema 500).
 
 ## Agentes de saúde e pisos salariais
 
@@ -135,7 +135,7 @@ Os padrões mais frequentes são:
 
 - **Direção única:** o SUS tem direção única em cada esfera, e não direção central no Ministério da Saúde.
 - **Admissão de agentes:** possibilidade de seleção pública, e não de concurso obrigatório, para os agentes comunitários e de combate às endemias; a banca pode também cobrar a vedação à contratação temporária, trazida pela EC 140/2026.
-- **Iniciativa privada:** só entidades filantrópicas e sem fins lucrativos recebem recursos públicos; instituições com fins lucrativos, não.
+- **Iniciativa privada:** participa do SUS de forma complementar, com preferência para filantrópicas e sem fins lucrativos; às instituições com fins lucrativos é vedado destinar recursos públicos como auxílio ou subvenção.
 - **Percentual da União:** 15% da receita corrente líquida.
 - **Direito de todos:** a saúde independe de contribuição, ao contrário da previdência.
 - **Acesso igualitário:** vedação de pagar diferença para acomodação superior no SUS.
