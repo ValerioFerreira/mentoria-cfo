@@ -254,3 +254,22 @@
 ## `direito-constitucional/controle-concentrado-constitucionalidade-acao-direta-inconstitucionalidade`
 - CORRIGIDO [ALTA] quadro negava controle concentrado sobre normas regimentais (Tema 1120 distorcido) — prova: https://portal.stf.jus.br/jurisprudenciaRepercussao/detalharProcesso.asp?numeroTema=1120 (tese via busca no portal) e https://noticias.stf.jus.br/?p=10471 (ADI 3.619) — o Tema 1120 veda controlar a interpretação de normas regimentais (interna corporis), salvo ofensa às normas constitucionais do processo legislativo; ADI contra regimento que contraria a CF é cabível (ADI 3.619), coerente com o diagrama da seção.
 - DUVIDA [MEDIA] litisconsórcio, ADI 1.922 e alcance da ADI 145 — prioridade média, não conferido nesta rodada; texto mantido.
+
+## `direito-constitucional/seguranca-publica-orgaos-constitucionais`
+- CORRIGIDO [MEDIA] Polícia Federal definida como "carreira estável" — prova: Planalto recusou a conexão; cópia oficial pipeline/.cache/leis-oficiais/leis/cf.clean.txt (art. 144, § 1º) — órgão permanente, instituído por lei, organizado e mantido pela União e estruturado em carreira.
+- CORRIGIDO [MEDIA] esquema final sem a polícia penal no rol do art. 144 — prova: mesma cópia (art. 144, caput, VI, EC 104/2019, e § 8º) — rol completo do caput, com as polícias penais; guardas municipais marcadas como fora do rol (§ 8º). Bombeiros mantidos: integram o rol do caput, V.
+
+## `direito-constitucional/educacao-cultura-desporto`
+- CORRIGIDO [MEDIA] custeio por contribuições sociais estendido a todos os programas suplementares — prova: Planalto recusou a conexão; cópia oficial pipeline/.cache/leis-oficiais/leis/cf.clean.txt (art. 212, § 4º, e art. 208, VII) — só os programas de alimentação e de assistência à saúde, com a citação do § 4º.
+
+## `direito-constitucional/militares-estado-seguranca-publica-constituicao-pernambuco`
+- CORRIGIDO [MEDIA] art. 97, V, da CE-PE lido como ausência geral de limite de idade em concurso — prova: https://legis.alepe.pe.gov.br/texto.aspx?id=4937&tipo=TEXTOATUALIZADO (art. 97, V) — a regra vale para o servidor público do Estado ou dos Municípios em atividade, em concurso de provas e títulos, ressalvada a legislação militar (quadro [!atencao]).
+
+## `direito-constitucional/previdencia-social-assistencia-social`
+- CORRIGIDO [MEDIA] critério do BPC como renda "inferior" a um quarto do salário mínimo — prova: https://www.planalto.gov.br/ccivil_03/leis/l8742.htm (art. 20, § 3º, redação da Lei 14.176/2021) — "igual ou inferior a um quarto", com a citação do dispositivo.
+
+## `direito-constitucional/sistemas-momentos-vias-controle-tecnicas-decisao`
+- CORRIGIDO [MEDIA] "a hipótese do art. 49, V, trata de ato do Executivo, e não de leis" — prova: Planalto recusou a conexão; cópia oficial pipeline/.cache/leis-oficiais/leis/cf.clean.txt (art. 49, V, "limites de delegação legislativa") — a sustação alcança também a lei delegada que exorbita da delegação (ato normativo editado pelo Presidente); lei do Congresso segue fora.
+
+## `direito-constitucional/sumula-vinculante-meios-acesso-controle-difuso`
+- CORRIGIDO [MEDIA] tabela de meios de acesso sem a exigência de decisão denegatória no recurso ordinário ao STF — prova: Planalto recusou a conexão; cópia oficial pipeline/.cache/leis-oficiais/leis/cf.clean.txt (art. 102, II, a e b) — linha da tabela com HC, MS, HD e MI de tribunal superior "se denegatória a decisão" e o crime político.

@@ -72,7 +72,7 @@ Ocorre **depois** que a lei já entrou no ordenamento, para retirá-la ou afast�
 > [!lei] CF, art. 49, V
 > sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
 
-Esse é o caso em que o Congresso, por **decreto legislativo**, retira a eficácia de um decreto do Presidente que extrapole a lei. Note que a hipótese trata de ato **do Executivo**, e não de leis.
+Esse é o caso em que o Congresso, por **decreto legislativo**, retira a eficácia de um decreto do Presidente que extrapole a lei ou de uma **lei delegada** que ultrapasse os limites da delegação. Note que o alvo é sempre ato normativo **do Executivo** (a lei delegada é editada pelo Presidente); a lei votada pelo próprio Congresso não é sustada por essa via.
 
 > [!pegadinha]
 > Dizer que todo controle repressivo é exercido pelo Judiciário, ou que o Judiciário nunca faz controle preventivo. A regra é essa, mas há exceções: o Legislativo sustando atos do Executivo, o Executivo vetando por inconstitucionalidade (preventivo) e o Judiciário, no mandado de segurança de parlamentar. A associação mais segura é: **preventivo, regra do Legislativo e do Executivo; repressivo, regra do Judiciário**.

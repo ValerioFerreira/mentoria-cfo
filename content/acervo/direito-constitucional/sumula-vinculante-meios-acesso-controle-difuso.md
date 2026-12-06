@@ -78,7 +78,7 @@ A questão constitucional levantada em um processo pode chegar ao STF pelos meca
 | Ações ordinárias | Servem de veículo para a questão incidente |
 | Mandado de segurança, *habeas corpus*, *habeas data* e mandado de injunção | Podem veicular a inconstitucionalidade incidentalmente |
 | Ação civil pública | Pode discutir a inconstitucionalidade como causa de pedir |
-| Recurso ordinário constitucional | Em casos específicos, como MS e HC decididos em única instância pelos tribunais superiores |
+| Recurso ordinário constitucional | HC, MS, HD e MI decididos em única instância pelos tribunais superiores, **se denegatória a decisão**, e crime político (art. 102, II) |
 
 ### Recurso extraordinário e repercussão geral
 

@@ -70,7 +70,7 @@ As promoções são por **merecimento e antiguidade**, na forma da legislação 
 Por fim, o militar **posto à disposição** de outro órgão continua em função militar quando o cargo em comissão ou a função de confiança que ocupa é, segundo a lei, de natureza policial militar ou bombeiro militar (§ 14).
 
 > [!atencao] Limite de idade é matéria de lei militar
-> A CE-PE não fixa o limite de idade para ingresso e transferência para a inatividade: a lei dispõe sobre isso. No art. 97, V, a Constituição diz que não há limite de idade para concurso, ressalvada a legislação militar. Os dois dispositivos se completam.
+> A CE-PE não fixa o limite de idade para ingresso e transferência para a inatividade: a lei dispõe sobre isso. No art. 97, V, a Constituição afasta o limite de idade só para o servidor público do Estado ou de seus Municípios, em atividade, que participa de concurso de provas e títulos, ressalvada a legislação militar. Os dois dispositivos se completam.
 
 ## Do sistema de segurança pública (arts. 101 e 102)
 

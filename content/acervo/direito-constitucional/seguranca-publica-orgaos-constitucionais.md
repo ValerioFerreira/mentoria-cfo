@@ -52,7 +52,7 @@ A tabela resume a competência expressa de cada órgão. Polícia judiciária re
 
 ## Órgãos federais
 
-A Polícia Federal é carreira estável mantida nacionalmente. Entre suas atribuições está investigar delitos que afetem a ordem política ou prejudiquem bens e atividades da União, inclusive de autarquias e empresas públicas federais. Também apura outras infrações com repercussão interestadual ou internacional que exijam repressão uniforme, conforme a lei.
+A Polícia Federal é órgão permanente, instituído por lei, organizado e mantido pela União e estruturado em carreira. Entre suas atribuições está investigar delitos que afetem a ordem política ou prejudiquem bens e atividades da União, inclusive de autarquias e empresas públicas federais. Também apura outras infrações com repercussão interestadual ou internacional que exijam repressão uniforme, conforme a lei.
 
 A PF atua também na prevenção e repressão de tráfico de drogas, entrada ou saída clandestina de mercadorias e fraude tributária aduaneira, sem retirar as competências fazendárias e de outras entidades. Exerce funções de polícia marítima, aeroportuária e de fronteiras, além de desempenhar de modo privativo a função de polícia judiciária federal. Exclusividade limita-se à polícia judiciária da União; não significa que só a PF possa investigar qualquer crime federal.
 
@@ -138,8 +138,8 @@ A segurança viária é um componente de mobilidade urbana e proteção nas vias
 
 > [!esquema]
 > - Federação: coordenação sem perda das competências de cada ente.
-> - Órgãos policiais: PF, PRF, PFF, Polícias Civis, PMs e Corpos de Bombeiros Militares.
-> - Polícia Penal e guardas municipais possuem funções específicas e delimitadas.
+> - Órgãos do art. 144: PF, PRF, PFF, polícias civis, polícias militares e corpos de bombeiros militares, e polícias penais.
+> - Polícia penal (segurança dos estabelecimentos penais) e guardas municipais (§ 8º, fora do rol) têm funções específicas e delimitadas.
 
 ## Cooperação sem confusão de papéis
 
