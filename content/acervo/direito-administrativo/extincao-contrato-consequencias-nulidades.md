@@ -102,7 +102,7 @@ Nas hipóteses de suspensão (mais de 3 meses e 90 dias úteis) e de atraso de p
 1. em **calamidade pública, grave perturbação da ordem interna ou guerra**;
 2. quando a suspensão ou o atraso decorrer de ato ou fato que o próprio contratado praticou, de que participou ou para o qual contribuiu.
 
-Em compensação, nessas mesmas situações o contratado pode optar por **suspender o cumprimento das suas obrigações** até a normalização, com direito ao restabelecimento do equilíbrio econômico-financeiro. Imagine que a Administração passou de dois meses sem pagar a nota fiscal de uma empresa de manutenção predial. A empresa comunica que interrompe os serviços até o pagamento e, quando o dinheiro entra, retoma a execução do ponto em que parou, com o equilíbrio econômico-financeiro recomposto se houve custo adicional.
+Fora dessas exceções, nas hipóteses de suspensão e de atraso, o contratado pode, em vez de pedir a extinção, optar por **suspender o cumprimento das suas obrigações** até a normalização, com direito ao restabelecimento do equilíbrio econômico-financeiro. Imagine que a Administração passou de dois meses sem pagar a nota fiscal de uma empresa de manutenção predial. A empresa comunica que interrompe os serviços até o pagamento e, quando o dinheiro entra, retoma a execução do ponto em que parou, com o equilíbrio econômico-financeiro recomposto se houve custo adicional.
 
 > [!atencao] Supressão, suspensão e atraso: não confunda os prazos
 > Supressão acima de 25%: extinção por direito do contratado. Suspensão contínua acima de **3 meses**. Suspensões repetidas somando **90 dias úteis**. Atraso de pagamento acima de **2 meses**. A banca troca meses por dias, dias úteis por dias corridos e 25% por outros percentuais.
@@ -160,7 +160,7 @@ A execução da garantia e a retenção de créditos revelam uma **autoexecutori
 > [!resolvido] Questão comentada: extinção com culpa da Administração
 > A Administração suspendeu por ordem escrita, por quatro meses, a obra de um pavilhão, sem culpa da construtora. A construtora pediu a extinção e, concedida, reclamou ressarcimento. Quais direitos tem?
 >
-> **Resolução.** A suspensão por mais de três meses é fato da Administração e dá direito à extinção. Como a culpa é exclusiva da Administração, a construtora tem direito ao ressarcimento dos prejuízos comprovados, à devolução da garantia, ao pagamento do que executou até a extinção e ao custo da desmobilização. Não sofre as consequências do art. 139, reservadas à extinção unilateral por culpa do contratado.
+> **Resolução.** A suspensão por mais de três meses é fato da Administração e dá direito à extinção. Como a culpa é exclusiva da Administração, a construtora tem direito ao ressarcimento dos prejuízos comprovados, à devolução da garantia, ao pagamento do que executou até a extinção e ao custo da desmobilização. Não sofre as consequências do art. 139, próprias da extinção por ato unilateral da Administração.
 
 > [!pegadinha] Extinção unilateral com culpa da própria Administração
 > A Administração não pode extinguir o contrato por ato unilateral quando o descumprimento decorre da sua própria conduta (art. 138, I). Nesse caso, resta ao contratado exigir a extinção e ser ressarcido.
@@ -231,7 +231,7 @@ Quatro linhas se repetem. A primeira exige reconhecer o motivo de extinção cor
 4. Caso fortuito ou força maior que apenas aumente custos leva à revisão, e não à extinção.
 5. Razões de interesse público são justificadas pela autoridade máxima do órgão ou da entidade.
 6. O contratado pode exigir a extinção por supressão acima do limite, suspensão acima de três meses, 90 dias úteis de suspensões, atraso de pagamento acima de dois meses ou não liberação de áreas.
-7. Em calamidade pública, grave perturbação da ordem interna ou guerra, não há direito à extinção por suspensão ou atraso, mas o contratado pode suspender as suas obrigações.
+7. Em calamidade pública, grave perturbação da ordem interna ou guerra, não há direito à extinção por suspensão ou atraso. Fora disso, nessas hipóteses o contratado pode optar por suspender as suas obrigações em vez de pedir a extinção.
 8. A extinção unilateral não é cabível quando o descumprimento decorre da conduta da própria Administração.
 9. Com culpa exclusiva da Administração, o contratado recebe ressarcimento, garantia, pagamentos e custo da desmobilização.
 10. A nulidade exige vício insanável e interesse público, opera retroativamente e pode ter eficácia futura por até seis meses, prorrogável uma vez.

@@ -104,7 +104,7 @@ Por esse motivo, o art. 12-E, § 2º, da Lei nº 9.868/1999 estabelece que o min
 
 A Lei nº 12.063/2009 supriu a lacuna legislativa anterior ao disciplinar expressamente a medida cautelar em sede de ADO no art. 12-F da Lei nº 9.868/1999. O Supremo Tribunal Federal pode conceder medida cautelar por maioria absoluta (ao menos 6 ministros concordes), com quórum mínimo de instalação de 8 ministros.
 
-A concessão de liminar exige audiência prévia dos órgãos ou autoridades omissas no prazo improrrogável de 5 dias. Em caso de excepcional urgência, o Tribunal poderá dispensar essa audiência prévia.
+A concessão de liminar exige excepcional urgência e relevância da matéria e audiência prévia dos órgãos ou autoridades responsáveis pela omissão, no prazo de 5 dias (art. 12-F, caput). Diferentemente da cautelar na ADI (art. 10, § 3º), o art. 12-F não prevê a dispensa dessa audiência.
 
 O conteúdo da medida cautelar na ADO pode compreender:
 - A suspensão da aplicação da lei ou ato normativo impugnado, quando se tratar de inconstitucionalidade por omissão parcial.
@@ -176,7 +176,7 @@ O procedimento da representação interventiva divide-se entre a esfera federal 
 > "A decretação da intervenção dependerá: [...] III - de provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República, na hipótese do art. 34, VII, e no caso de recusa à execução de lei federal."
 
 > [!jurisprudencia] STF, Súmula 614
-> "Somente o Procurador-Geral de Justiça tem legitimidade para propor ação direta de inconstitucionalidade de lei municipal arguida em face da Constituição Estadual, quando se tratar de representação interventiva."
+> Na representação interventiva estadual por inconstitucionalidade de lei municipal, a legitimidade para propor a ação é exclusiva do Procurador-Geral de Justiça.
 
 ### Dinâmica Executiva do Decreto Interventivo
 
@@ -246,7 +246,7 @@ No processo da Ação Direta de Inconstitucionalidade genérica, a participaçã
 > - **ADI Genérica**: AGU atua obrigatoriamente como curador da lei.
 > - **ADO**: AGU atua facultativamente se o Ministro Relator requisitar.
 > - **ADC**: AGU não intervém nem é citado.
-> - **Representação Interventiva Federal**: AGU não atua (a iniciativa é exclusiva do PGR).
+> - **Representação Interventiva Federal**: a iniciativa é exclusiva do PGR, mas o AGU é ouvido, depois das informações, no prazo de 10 dias (Lei nº 12.562/2011, art. 6º, § 1º).
 
 ### Medida Cautelar em ADC
 

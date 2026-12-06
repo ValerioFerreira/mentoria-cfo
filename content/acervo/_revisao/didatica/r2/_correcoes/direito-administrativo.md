@@ -162,3 +162,8 @@
 - CORRIGIDO [ALTA] contrato por escopo como sinônimo de "execução imediata" — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 6º, X e XVII) — sinônimo retirado; acrescentada a diferença (compra imediata = entrega em até 30 dias; serviço por escopo = período predeterminado prorrogável até a conclusão).
 - CORRIGIDO [ALTA] Fixação 275_0fb9db: prorrogação "nunca tácita", sempre por termo formal — prova: mesmo link (arts. 107 e 111) — nota E refeita: contínuos dependem de edital e atestado de vantagem; escopo prorroga automaticamente. Gabarito D mantido.
 - DUVIDA [MEDIA] vedação de chegar a 10 anos para aluguel e programas como armadilha no mapa — prioridade média, controvérsia apontada só pelo manual do TCU; texto não mexido.
+
+## `direito-administrativo/extincao-contrato-consequencias-nulidades`
+- CORRIGIDO [ALTA] opção de suspender as obrigações ligada a calamidade/guerra — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 137, § 3º, I e II; cópia oficial em pipeline/.cache/leis-oficiais) — texto e Para fixar 7: a opção vale nas hipóteses de suspensão e atraso, em vez da extinção, fora das exceções.
+- CORRIGIDO [ALTA] Fixação m_284_00f098 repetia o erro — prova: mesmo link — comentário refeito; gabarito C mantido.
+- PARCIAL [MEDIA] art. 139 restrito à culpa do contratado; art. 138 § 2º no interesse público — prova: mesmo link (arts. 138 e 139) — resolução diz agora "próprias da extinção por ato unilateral"; o § 2º não aparece aplicado ao interesse público no texto (parte falsa).

@@ -168,3 +168,16 @@
 - CORRIGIDO [ALTA] ADPF negada contra súmula comum — prova: https://noticias.stf.jus.br/?p=51511 (ADPF 501 AgR, Plenário, 2020, súmula do TST) — item restrito às súmulas vinculantes, com a ressalva do julgado.
 - CORRIGIDO [MEDIA] ADI 5.548 atribuída a Minas Gerais — prova: https://noticias.stf.jus.br/?p=40263 (ação do PGR contra a Constituição de Pernambuco) — título do quadro "ADI 5.548/PE".
 - CORRIGIDO [BAIXA] eficácia imediata pelo art. 10, § 3º — prova: Lei 9.882/1999, art. 10, §§ 1º e 3º — cumprimento imediato pelo § 1º; eficácia erga omnes e vinculante pelo § 3º.
+
+## `direito-constitucional/acao-direta-omissao-representacao-interventiva-adc`
+- CORRIGIDO [ALTA] enunciado da Súmula 614 com acréscimos — prova: https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=3596 — quadro com o conteúdo do enunciado oficial, parafraseado (a citação literal acusava cópia no validador).
+- CORRIGIDO [ALTA] bizu: AGU não atua na representação interventiva federal — prova: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12562.htm, art. 6º, § 1º — AGU ouvido em 10 dias após as informações.
+- CORRIGIDO [MEDIA] cautelar em ADO com dispensa de audiência — prova: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm, art. 12-F — audiência em 5 dias sem previsão de dispensa (diferente do art. 10, § 3º).
+- Fixação com 3 questões (aviso antigo; abaixo do mínimo).
+
+## `direito-constitucional/nocoes-origem-historico-especies-inconstitucionalidade`
+- CORRIGIDO [ALTA] tabela iguala vício orgânico a subjetivo e põe o vício de iniciativa na linha objetiva — prova: coerência interna (a própria seção chama o vício de iniciativa de "formal subjetivo") e classificação doutrinária corrente; sem fonte primária aberta — tabela em três linhas (orgânica; propriamente dita subjetiva = iniciativa; propriamente dita objetiva = demais etapas) e conclusão do [!resolvido] sem "também chamada de subjetiva".
+- CORRIGIDO [ALTA] prazo em dobro da Defensoria dado como já inconstitucional e estendido ao MP — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo442.htm (voto que cita a decisão de 1994: "lei ainda constitucional", privilégio da Defensoria) — texto ensina a regra "ainda constitucional" da Defensoria no processo penal, sem afirmar que já se tornou inconstitucional.
+- CORRIGIDO [ALTA] atos de efeitos concretos excluídos — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo502.htm (ADI 4.048 MC, 2008) — exclusão restrita aos atos administrativos de efeitos concretos, com a ressalva das leis formais.
+- CORRIGIDO [MEDIA] ADPF como criada depois de 1988 — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local: art. 102, § 1º, "transformado em § 1º pela EC 3/1993", antes parágrafo único) — linha de 1988 com a ADPF no texto original e a ADC pela EC 3/1993.
+- Fixação com 3 questões (aviso antigo; abaixo do mínimo).

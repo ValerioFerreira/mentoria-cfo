@@ -41,7 +41,7 @@ Há quem inclua também a existência de uma Constituição escrita como pressup
 
 O **parâmetro** é a norma em face da qual se mede a validade das demais. No Brasil, é a **Constituição vigente**, em seu texto permanente e nas emendas, e, segundo o STF, o conjunto de normas constitucionais que forma o chamado **bloco de constitucionalidade**. Esse conjunto inclui o texto da Constituição, as emendas, os princípios implícitos e os tratados internacionais de direitos humanos aprovados com o quórum das emendas (art. 5º, § 3º). O preâmbulo, para o STF, não é parâmetro de controle, porque não tem força normativa autônoma. Os tratados de direitos humanos sem esse quórum têm hierarquia supralegal, e, portanto, servem de parâmetro para o controle de **convencionalidade**, e não de constitucionalidade.
 
-O **objeto** é o ato do Poder Público que se quer controlar. Entram: emendas constitucionais, leis complementares, ordinárias e delegadas, medidas provisórias, decretos legislativos, resoluções, decretos autônomos e tratados internacionais já incorporados. Ficam de fora, em regra, os atos de efeitos concretos e as normas já revogadas, as normas constitucionais originárias (o Brasil não admite a tese das normas constitucionais inconstitucionais) e os atos meramente regulamentares, que violam apenas a lei.
+O **objeto** é o ato do Poder Público que se quer controlar. Entram: emendas constitucionais, leis complementares, ordinárias e delegadas, medidas provisórias, decretos legislativos, resoluções, decretos autônomos e tratados internacionais já incorporados. Ficam de fora, em regra, os atos administrativos de efeitos concretos (as leis em sentido formal, mesmo de efeitos concretos, como as orçamentárias, podem ser impugnadas: ADI 4.048, 2008) e as normas já revogadas, as normas constitucionais originárias (o Brasil não admite a tese das normas constitucionais inconstitucionais) e os atos meramente regulamentares, que violam apenas a lei.
 
 > [!pegadinha]
 > Dizer que uma norma constitucional originária pode ser declarada inconstitucional. Para o STF, não existe hierarquia entre normas da Constituição originária, e a tese das "normas constitucionais inconstitucionais" foi rejeitada. As **emendas**, por sua vez, podem ser inconstitucionais, se violarem as cláusulas pétreas ou o procedimento do art. 60.
@@ -82,7 +82,7 @@ A evolução em linhas gerais:
 | 1891 | Controle difuso, por influência americana |
 | 1934 | Reserva de plenário, suspensão pelo Senado e representação interventiva |
 | 1965 (EC 16) | Representação de inconstitucionalidade, primeira ação direta |
-| 1988 | ADI, ADO, ampliação dos legitimados e, depois, ADC e ADPF |
+| 1988 | ADI, ADO, ADPF (prevista no texto original e regulamentada em 1999), ampliação dos legitimados e, depois, a ADC (EC 3/1993) |
 
 Vale reparar na lógica dessa história. Cada Constituição acrescentou uma ferramenta sem retirar as anteriores, de modo que o sistema brasileiro é cumulativo: a pessoa que se sente lesada por uma lei pode levantar a questão em qualquer processo (difuso), e os legitimados do art. 103 podem levar a lei em tese ao STF (concentrado). Por isso, a mesma lei pode ser discutida ao mesmo tempo nas duas vias, e a decisão do STF no concentrado prevalece sobre as demais, por seu efeito vinculante. Em provas de nível médio, a pergunta típica é qual Constituição criou determinado instrumento, e a melhor forma de errar menos é guardar as três datas: 1891, 1934 e 1965.
 
@@ -101,8 +101,9 @@ A inconstitucionalidade é **formal** quando o vício está no **processo de cri
 
 | Espécie | Onde está o vício | Exemplos |
 | --- | --- | --- |
-| Formal orgânica (subjetiva) | Autor incompetente | Lei estadual que legisla sobre matéria privativa da União |
-| Formal propriamente dita (objetiva) | Etapa do processo legislativo | Lei complementar aprovada por maioria simples; vício de iniciativa |
+| Formal orgânica | Ente ou órgão incompetente para editar a norma | Lei estadual que legisla sobre matéria privativa da União |
+| Formal propriamente dita subjetiva | Iniciativa (fase introdutória do processo legislativo) | Projeto de parlamentar em matéria de iniciativa privativa do Presidente |
+| Formal propriamente dita objetiva | Demais etapas do processo legislativo | Lei complementar aprovada por maioria simples |
 | Material | Conteúdo incompatível | Lei que cria pena de morte em tempo de paz |
 
 Quando uma lei de iniciativa privativa do Presidente nasce de projeto de parlamentar, o vício é **formal subjetivo**, e é considerado insanável: a sanção não o corrige. Existe ainda a inconstitucionalidade formal **por violação de pressupostos objetivos**, como a edição de medida provisória sem relevância e urgência.
@@ -121,7 +122,7 @@ A inconstitucionalidade é **originária** quando a lei nasce em conflito com a 
 
 **Por arrastamento (atração ou reverberação normativa).** Quando o STF declara inconstitucional um dispositivo, pode estender a declaração a outros dispositivos que dependem dele, mesmo que ninguém os tenha impugnado. É a inconstitucionalidade por **arrastamento**: a norma dependente cai junto com a principal, por uma relação de subordinação lógica. É uma exceção à regra de que o tribunal fica adstrito ao pedido, e só vale quando a ligação entre as normas é clara. Em ADI contra um decreto regulamentar, por exemplo, a declaração de inconstitucionalidade da lei regulamentada leva o decreto de arrasto.
 
-**Progressiva (ou "norma ainda constitucional").** Em certas situações, a norma é constitucional hoje, mas deixa de ser com a mudança da realidade, e o STF a mantém por um tempo, em atenção às circunstâncias. O caso clássico é o do prazo em **dobro** para a Defensoria Pública e o do Ministério Público: enquanto a Defensoria não estava organizada em todo o País, a regra que dava prazos diferentes era tida como "ainda constitucional", e passou a inconstitucional quando a instituição se estruturou. A inconstitucionalidade é, assim, **circunstancial**: depende do contexto de fato.
+**Progressiva (ou "norma ainda constitucional").** Em certas situações, a norma é constitucional hoje, mas deixa de ser com a mudança da realidade, e o STF a mantém por um tempo, em atenção às circunstâncias. O caso clássico é o do prazo em **dobro** para a Defensoria Pública no processo penal: como a Defensoria ainda não estava organizada como o Ministério Público, que acusa, o STF tratou a regra como "ainda constitucional", admitindo que ela pode tornar-se inconstitucional quando a Defensoria estiver estruturada em paridade com o Ministério Público. A inconstitucionalidade é, assim, **circunstancial**: depende do contexto de fato.
 
 **Total e por vício de iniciativa.** Quando o vício de iniciativa contamina todo o diploma, a declaração é total; se apenas um artigo foi inserido por emenda parlamentar sem pertinência temática, a declaração é parcial.
 
@@ -134,7 +135,7 @@ A inconstitucionalidade é **direta** quando a lei contraria a Constituição de
 >
 > **Raciocínio.** O vício não está no conteúdo da lei, mas em quem a editou: o ente federativo não tinha competência.
 >
-> **Conclusão.** É inconstitucionalidade **formal orgânica**, também chamada de subjetiva, porque o autor da norma era incompetente.
+> **Conclusão.** É inconstitucionalidade **formal orgânica**, porque o ente que editou a norma era incompetente.
 
 ## Teoria da nulidade e efeito da declaração
 
