@@ -76,7 +76,7 @@ flowchart TD
     Adaptador --> Traducao
 ```
 
-O pareamento de bases no RNA segue a regra: adenina pareia com uracila por duas pontes (A=U) e guanina pareia com citosina por três pontes (G-C). O RNAt contém bases quimicamente modificadas (inosina e pseudouridina) que conferem flexibilidade no pareamento da terceira base.
+O pareamento de bases no RNA segue a regra: adenina pareia com uracila por duas pontes (A=U) e guanina pareia com citosina por três pontes (G-C). O RNAt contém bases quimicamente modificadas, como a pseudouridina, presente na alça TΨC de quase todos os RNAt e ligada sobretudo à estabilidade da molécula, e a inosina. Na primeira posição do anticódon, a inosina pareia com U, C ou A e dá flexibilidade ao pareamento com a terceira base do códon (oscilação), permitindo que um só RNAt leia vários códons.
 
 > [!exemplo]
 > Quando o RNA mensageiro traz o códon 5'-AGC-3', o RNA transportador pareia por meio da trinca complementar e antiparalela 3'-UCG-5' (lida convencionalmente como 5'-GCU-3'), posicionando com precisão o resíduo de serina na síntese proteica.

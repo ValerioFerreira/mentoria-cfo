@@ -216,7 +216,7 @@ Além das trocas de solutos, a placenta funciona como uma poderosa glândula end
 ```mermaid Cronologia do desenvolvimento humano
 flowchart TD
     A["Cronologia Gestacional Humana"] --> B["3ª Semana: Gastrulação, linha primitiva, 3 folhetos e notocorda"]
-    A --> C["4ª Semana: Neurulação, fechamento de neuroporos, início dos batimentos cardíacos"]
+    A --> C["Fim da 3ª e 4ª Semana: Placa neural, tubo neural, fechamento de neuroporos, início dos batimentos cardíacos"]
     A --> D["5ª a 8ª Semana: Organogênese acelerada, membros e face humana"]
     A --> E["9ª Semana ao Nascimento: Período fetal, crescimento e diferenciação dos pulmões"]
 ```

@@ -145,7 +145,7 @@ O PNUD classifica os países em quatro grupos:
 
 - O IDH vai de **0 a 1**; quanto mais próximo de 1, maior o desenvolvimento humano.
 - **Brasil:** no RDH divulgado em **maio de 2025** (dados de 2023), o Brasil teve IDH de **0,786**, na **84ª posição** entre 193 países — faixa de **desenvolvimento humano alto**, a mesma de 2022 (0,780). O topo do ranking foi a Islândia (0,972) e a última posição ficou com o Sudão do Sul (0,388).
-- **IDHM** é a adaptação **municipal** do IDH para o Brasil (usa dados do Censo e adapta os indicadores à realidade brasileira). O último cálculo para todos os municípios usa o Censo de 2010; a escala do IDHM é de 0 a 1, com faixas próprias (muito baixo, baixo, médio, alto e muito alto).
+- **IDHM** é a adaptação **municipal** do IDH para o Brasil (usa dados do Censo e adapta os indicadores à realidade brasileira). O último cálculo para todos os municípios usa o Censo de 2010; para o país e os estados, o PNUD divulga também séries anuais mais recentes (o Radar IDHM, até 2024, a partir de pesquisas amostrais); a escala do IDHM é de 0 a 1, com faixas próprias (muito baixo, baixo, médio, alto e muito alto).
 - **IDH ajustado à desigualdade (IDHAD)** e **IDH ajustado às pressões planetárias (IDHP)** são variações que descontam a desigualdade interna e a pegada de carbono, respectivamente.
 
 ### Limitações
@@ -250,7 +250,7 @@ A estudo de parasitologia e infectologia trata a biologia da tuberculose; aqui, 
 | **Dengue** | *Aedes aegypti* | Sinais de alarme (dor abdominal intensa, vômitos persistentes, sangramentos) exigem atendimento imediato; a forma grave chama-se **dengue grave** (o termo "dengue hemorrágica" foi abandonado pela OMS em 2009, porque o sangramento nem sempre ocorre) |
 | **Febre amarela** | **Silvestre:** mosquitos *Haemagogus* e *Sabethes* (macacos são hospedeiros) · **Urbano:** *Aedes aegypti* | A **vacina** (vírus atenuado) é a única prevenção eficaz; **não há ciclo urbano registrado no Brasil há décadas**, mas o risco é a reurbanização |
 
-Vacinas contra dengue e chikungunya foram aprovadas e incorporadas ao SUS de forma **gradual** (por faixa etária e município) entre 2024 e 2026; o esquema muda com frequência, portanto a regra de prova é o princípio: **o controle do vetor continua sendo a principal medida de prevenção**, e a vacinação complementa.
+A vacina contra a dengue entrou no SUS em 2024, de forma **gradual** (por faixa etária e município). A vacina contra a chikungunya, registrada pela Anvisa em 2025, começou a ser aplicada no SUS em 2026 em caráter piloto, em municípios de alta incidência. O esquema muda com frequência, portanto a regra de prova é o princípio: **o controle do vetor continua sendo a principal medida de prevenção**, e a vacinação complementa.
 
 **Controle do *Aedes*:** eliminar criadouros (pneus, pratos de vasos, caixas d'água destampadas, calhas, garrafas), tampar reservatórios, usar telas e repelentes, e manter o saneamento e a coleta de lixo. O ciclo do mosquito (ovo → larva → pupa → adulto) leva cerca de **7 a 10 dias** no verão: por isso as campanhas pedem a **inspeção semanal** dos domicílios.
 

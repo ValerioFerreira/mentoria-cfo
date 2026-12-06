@@ -86,3 +86,69 @@
 ### Conferência do orquestrador (06/12/2026)
 
 - `biologia/especiacao-conceito-especie-historia-vida`: tec_1225160 (Lucy) RETIRADA em vez de mantida. O enunciado traz um dado errado (achado em 1978; foi em 1974, Hadar), e pelo AXIOMA de 26/11/2026 dúvida no enunciado tira a questão, mesmo sem afetar o gabarito.
+
+## `biologia/evolucao-biologica-selecao-natural-evidencias-filogenia`
+- CORRIGIDO [DUVIDA MEDIA] *Pax-6* apresentado como gene Hox e "adaptabilidade" definida como capacidade de deixar descendentes — prova: https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution (aptidão darwiniana = contribuição para o conjunto gênico da geração seguinte, relativa aos demais) e https://pubmed.ncbi.nlm.nih.gov/7892602/ (Halder e outros, 1995: *eyeless*/Pax-6, domínio pareado + homeodomínio, gene mestre do olho; Pax-6 do camundongo induz olhos na mosca, pela busca) — termo passa a "Aptidão (valor adaptativo)", com aviso de que alguns textos dizem "adaptabilidade"; *Pax-6* descrito como outro gene de desenvolvimento conservado, não Hox.
+- Neutralidade: "A banca apresenta" → "Uma confusão comum é apresentar" no quadro vizinho.
+- Fixação (tec_3629149, tec_3262072, tec_3554783) conferida no _pdf.json: comentários e notas corretos.
+
+## `biologia/gastrulacao-folhetos-embrionarios-anexos`
+- PARCIAL [DUVIDA MEDIA] Neurulação na quarta semana no texto × terceira semana na questão — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development (gastrulação no início da 3ª semana; a neurulação segue a gastrulação; pregas e tubo neural durante a 4ª) — o texto corrido já dizia "placa neural ao fim da terceira semana, tubo neural fecha durante a quarta", coerente com tec_1092460 (início na 3ª); só o nó do diagrama da cronologia ("4ª Semana: Neurulação") passa a "Fim da 3ª e 4ª Semana: Placa neural, tubo neural...".
+- Fixação (tec_1718947, tec_1092460, mentoria_mcn_biologia_068_931bb2) conferida no _pdf.json: comentários e notas corretos.
+
+## `biologia/hemorragias-desobstrucao-vias-aereas-parada-cardiorrespiratoria`
+- CORRIGIDO [DUVIDA MEDIA] Classe III do ATLS com sistólica "abaixo de 90 mmHg" e possível divergência com a 10ª edição — prova: https://wikem.org/wiki/Template:Hemorrhagic_shock_classes (reproduz a tabela do ATLS 10ª ed., 2018, cap. 3: FC sem alteração/aumentada/muito aumentada, PA da Classe III "sem alteração a diminuída", déficit de bases; nenhum corte de 90 mmHg) e busca com as tabelas da 9ª ed. (FC < 100, 100–120, 120–140, > 140; PA diminuída na III) — o corte de 90 sai do texto ("a sistólica começa a cair; o manual não fixa número"); tabela: Classe III com FC 120 a 140 e PA "Começa a cair"; quadro [!atencao] diz que os limites de FC são da 9ª edição e o que a 10ª mudou.
+- Neutralidade: "armadilhas de prova da banca examinadora" retirado do quadro vizinho.
+- Fixação (tec_2119449, tec_1092369, tec_1126889, tec_792261) conferida no _pdf.json: comentários e notas corretos (compressões abdominais no epigástrio; lavagem ocular; segurança da cena; ventilação 30:2 desde o início).
+
+## `biologia/impactos-aguas-continentais-monitoramento-energias-renovaveis`
+- CORRIGIDO [DUVIDA MEDIA] Respiração bacteriana "elevando a DBO" e flúor em excesso só por erro de dosagem — prova: definição de DBO (oxigênio que a matéria orgânica exige para ser decomposta; o próprio quadro da seção já o dizia) e https://www.who.int/docs/default-source/wash-documents/wash-chemicals/fluoride-chemical-fact-sheet.pdf (pela busca: valor-guia de 1,5 mg/L; teor natural varia com as rochas do aquífero) — passo 6 da eutrofização: a matéria orgânica eleva a DBO e a respiração bacteriana esgota o OD; fluorose: origem natural (águas subterrâneas) ou erro de dosagem, com o limite de 1,5 mg/L da OMS; linha da tabela ajustada (origem e controle, sem "cloração").
+- Fixação (tec_3449721, tec_3536083) conferida no _pdf.json: comentários e notas corretos.
+- Registro: Fixação com 2 questões (abaixo do mínimo de 3).
+
+## `biologia/infeccoes-bacterianas-importancia-medica-principais-protozooses`
+- CORRIGIDO [DUVIDA MEDIA] Método de Willis indicado para "cistos leves" — prova: https://edisciplinas.usp.br/pluginfile.php/7718614/mod_resource/content/1/Apostila%20-%20M%C3%A9todos%20Parasitol%C3%B3gicos%202023.pdf (pela busca: Willis = flutuação espontânea em NaCl saturado, apropriado para ovos leves como os de ancilostomídeos; Faust = centrífugo-flutuação em sulfato de zinco para cistos de protozoários e ovos leves) — frase passa a distinguir Willis (ovos leves de helmintos) e Faust (cistos de protozoários).
+- Fixação (tec_3535710, tec_3554874, tec_3554877, tec_3548889) conferida no _pdf.json: comentários e notas corretos.
+
+## `biologia/introducao-biologia-molecular-acidos-nucleicos`
+- CORRIGIDO [DUVIDA MEDIA] Pseudouridina posta ao lado da inosina como causa da flexibilidade na terceira base — prova: https://academic.oup.com/nar/article/42/5/3492/1061396 (Ψ na alça TΨC de quase todos os RNAt; efeito sobre estabilidade conforme a posição; não trata de oscilação) e https://pmc.ncbi.nlm.nih.gov/articles/PMC6467012 (pela busca: inosina na posição 34, por desaminação da adenosina, permite que um só RNAt decodifique três códons) — frase separa as duas: pseudouridina ligada à estabilidade; inosina na 1ª posição do anticódon pareia com U, C ou A (oscilação).
+- Ajuste extra: notas A, C, D e E de tec_3449706 começavam com minúscula após "Incorreta." — capitalizadas; comentário conferido no _pdf.json (correto).
+- Registro: Fixação com 1 questão (abaixo do mínimo de 3).
+
+## `biologia/membrana-plasmatica-transportes-juncoes-celulares`
+- PARCIAL [DUVIDA MEDIA] Desmossomos "com queratina" também no músculo cardíaco, onde o filamento é a desmina — prova: https://pubmed.ncbi.nlm.nih.gov/37972529/ e https://pmc.ncbi.nlm.nih.gov/articles/PMC555178 (pela busca: nos cardiomiócitos os filamentos intermediários são de desmina, presos aos desmossomos dos discos intercalares; nos epitélios, citoqueratina) — a descrição principal já dizia "queratina nos epitélios e desmina no músculo cardíaco"; o quadro "Desmossomo vs Hemidesmossomo" e a linha da tabela, que diziam só "queratina", passam a citar as duas.
+- Ajuste extra: notas que começavam com minúscula após "Correta."/"Incorreta." (tec_3554761 B e D; tec_3262082 E) — capitalizadas.
+- Fixação (tec_3554761, tec_3262082, tec_2562698) conferida no _pdf.json: comentários e notas corretos.
+
+## `biologia/pantanal-ecossistemas-transicao-formacoes-florestais`
+- CORRIGIDO [DUVIDA MEDIA] Contagens de répteis (127), aves (mais de 650) e mamíferos (152) diferentes das do artigo — prova: https://www.scielo.br/j/bjb/a/cTbDFzkGmpNjD4RKnsxfTwn/?lang=en (Alho, 2008, Braz. J. Biol. 68(4 supl.): 263 peixes, 41 anfíbios, 113 répteis — 177 na bacia —, 463 aves e 132 mamíferos na planície) — lista refeita com esses números ("cerca de"; item de répteis e anfíbios passa a citar os dois), frase avisando que as contagens variam com o levantamento e a área; "maior densidade global de onças" → "uma das maiores densidades do mundo"; "ave símbolo oficial" → "ave símbolo do Pantanal".
+- RETIRADA [FIXACAO] tec_3554792: erro factual no enunciado — a capivara é herbívora (gramíneas, ciperáceas, plantas aquáticas) e a questão a faz comer invertebrados aquáticos, base do gabarito (D); a A também descreve a causa direta — prova: enunciado no _pdf.json + https://www.nhm.ac.uk/discover/things-you-might-not-know-about-capybaras.html e https://scielo.br/j/aabc/a/Pkz9fMfnyDxfVmGYdr5CKnf/?lang=en (pela busca: herbívora seletiva, gramíneas e ciperáceas).
+- Fixação (tec_3449683, tec_3449742) conferida no _pdf.json: comentários e notas corretos.
+- Registro: Fixação com 2 questões (abaixo do mínimo de 3).
+
+## `biologia/pelos-unhas-processo-biologico-cicatrizacao`
+- CORRIGIDO [DUVIDA MEDIA] Cabelos claros com "predomínio de feomelanina" no quadro e no Para fixar — prova: https://medlineplus.gov/genetics/understanding/traits/haircolor (loiro = muito pouca eumelanina; ruivo = sobretudo feomelanina) e https://pubmed.ncbi.nlm.nih.gov/22077870/ (Ito e Wakamatsu, 2011: a eumelanina cai do preto ao loiro, feomelanina em traço constante; no ruivo, feomelanina em nível comparável ao da eumelanina) — quadro: feomelanina abundante nos ruivos, loiro por pouca eumelanina; Para fixar: muita eumelanina nos escuros, pouca nos loiros, muita feomelanina nos ruivos.
+- CORRIGIDO [FIXACAO] mentoria_mcn_biologia_023_5a08b8: notas D e E de outra redação (falavam do início da inflamação "semanas depois" e da duração da remodelação "em minutos") — prova: enunciado no _pdf.json — notas refeitas sobre as alternativas reais (coágulo na hemostasia, não na remodelação; inflamação ocorre em toda ferida).
+- Fixação: tec_1718940 conferida no _pdf.json (correta).
+- Registro: Fixação com 2 questões (abaixo do mínimo de 3).
+
+## `biologia/qualidade-vida-saude-publica-desenvolvimento-humano`
+- PARCIAL [DUVIDA MEDIA] Vacina de chikungunya dita incorporada ao SUS e IDHM com Censo 2010 possivelmente desatualizados — prova: https://site.cff.org.br/noticia/Noticias-gerais/15/04/2025/ministerio-da-saude-pedira-incorporacao-da-vacina-contra-Chikungunya-no-sus (registro na Anvisa e pedido de incorporação à Conitec, abril de 2025) e https://agenciagov.ebc.com.br/noticias/202605/anvisa-autoriza-producao-nacional-da-vacina-contra-a-chikungunya (pela busca: aplicação piloto no SUS desde fevereiro de 2026 em municípios de alta incidência; decisão final da Conitec não encontrada); https://brasil.un.org/pt-br/316290-brasil-alcan%C3%A7a-pela-primeira-vez-patamar-de-muito-alto-desenvolvimento-humano-aponta-pnud (Radar IDHM 2012–2024, só país e estados; nenhum IDHM municipal com o Censo 2022 encontrado) — chikungunya: "registrada em 2025, aplicada em caráter piloto desde 2026" (dengue: SUS desde 2024, gradual); IDHM: mantido o Censo 2010 para todos os municípios, com a menção ao Radar IDHM para país e estados.
+- CORRIGIDO [FIXACAO] mentoria_mcn_biologia_126_0741a3: questão pede a INCORRETA e as notas marcavam "Correta." nas quatro afirmações verdadeiras e "Incorreta (Gabarito da questão)" no gabarito B — notas reescritas: só a B é "Correta." (afirmação falsa pedida), as demais "Incorreta. A afirmação é verdadeira...".
+- Fixação (mentoria_mcn_biologia_124_c44edd, _127_bc4a2c, _129_595ce7) conferida no _pdf.json: comentários e notas corretos.
+- Registro: Fixação com 4 questões (abaixo da meta de 8 do validador).
+
+## `biologia/replicacao-dna-estrutura-cromossomica-anomalias`
+- FALSO [DUVIDA MEDIA] Pleiotropia apresentada como via especial do dogma central — prova: a própria seção — já corrigido na primeira fila; o texto diz que a pleiotropia "não é via especial do dogma". Sem mudança.
+- RETIRADA [FIXACAO] tec_1721026: duas respostas — o enunciado pergunta o que a não disjunção na meiose I "pode" causar; além da Down (A), a Angelman (B) também pode surgir de não disjunção (dissomia uniparental paterna do 15, ~2–5% dos casos, em geral por resgate de monossomia após não disjunção materna; casos meióticos descritos), e a nota B o negava — prova: enunciado no _pdf.json + https://www.ncbi.nlm.nih.gov/books/NBK1144/ e https://core.ac.uk/works/140287245 (pela busca). Decisão para o dono conferir: retirada pelo AXIOMA, embora a Down seja a resposta pretendida.
+- Ajuste extra: notas de tec_3554866 começavam com minúscula após "Incorreta." — capitalizadas; comentário conferido no _pdf.json (correto).
+- Registro: Fixação com 1 questão (abaixo do mínimo de 3).
+
+## `biologia/sistema-digestorio-cavidade-abdominal-boca-faringe`
+- RETIRADA [DUVIDA MEDIA] tec_1429640: gabarito B omite o estômago na sequência, como todas as alternativas — já retirada na primeira fila (está em `descartes` e não consta do _pdf.json). Sem mudança.
+- Fixação (mentoria_mcn_biologia_053_d4f71d, mentoria_mcn_biologia_054_92a10e) conferida no _pdf.json: comentários e notas corretos.
+- Registro: Fixação com 2 questões (abaixo do mínimo de 3).
+
+## `biologia/sistemas-urinario-reprodutor`
+- FALSO [DUVIDA MEDIA] Ducto coletor contado como parte do néfron — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney e a própria seção — o texto já diz que o túbulo "desemboca no ducto coletor, que recolhe a urina de vários néfrons e, em geral, não é contado como parte do néfron" (corrigido antes); resumo e tabela falam só em corpúsculo e túbulo. Sem mudança.
+- Ajuste extra: nota E de tec_701557 avisa que, a rigor, o gameta fecundado é o ovócito secundário (a questão diz "óvulo"). Demais (tec_1225165, tec_1429666) conferidas no _pdf.json: comentários e notas corretos.

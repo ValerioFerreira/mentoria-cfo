@@ -56,9 +56,11 @@ O Pantanal não possui vegetação uniforme. Os botânicos o definem como um **m
 A fauna apresenta concentração excepcional de biomassa animal. O endemismo do bioma é baixo, pois a maioria dos animais vem de regiões vizinhas. Todavia, a densidade de indivíduos é surpreendente:
 
 - Peixes: cerca de 263 espécies registradas, como pacu, pintado e dourado.
-- Répteis e anfíbios: 127 répteis, com destaque para multidões de jacarés-do-pantanal (*Caiman yacare*).
-- Aves: mais de 650 espécies. O tuiuiú (*Jabiru mycteria*) é a ave símbolo oficial.
-- Mamíferos: 152 espécies, registrando a maior densidade global de onças-pintadas (*Panthera onca*).
+- Répteis e anfíbios: cerca de 113 répteis e 41 anfíbios na planície, com destaque para multidões de jacarés-do-pantanal (*Caiman yacare*).
+- Aves: cerca de 463 espécies registradas na planície. O tuiuiú (*Jabiru mycteria*) é a ave símbolo do Pantanal.
+- Mamíferos: cerca de 132 espécies, com uma das maiores densidades de onças-pintadas (*Panthera onca*) do mundo.
+
+As contagens variam conforme o levantamento e a área considerada: somando o planalto da bacia do Alto Paraguai, os números sobem (por exemplo, 177 répteis).
 
 ```mermaid Mosaico Vegetal do Pantanal
 graph TD

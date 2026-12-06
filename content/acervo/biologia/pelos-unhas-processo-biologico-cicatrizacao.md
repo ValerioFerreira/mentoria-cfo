@@ -71,7 +71,7 @@ flowchart TD
 > [!esquema] Pigmentação Capilar e Envelhecimento
 > A cor dos cabelos depende de dois pigmentos de melanina:
 > - **Eumelanina:** confere tons escuros (castanhos e pretos), com alto poder fotoprotetor.
-> - **Feomelanina:** pigmento rico em enxofre com tons claros (amarelados e avermelhados).
+> - **Feomelanina:** pigmento rico em enxofre com tons amarelados e avermelhados; é abundante nos cabelos ruivos. O loiro resulta sobretudo de pouca eumelanina.
 > - **Canície (cabelos brancos):** resulta da cessação mitótica dos melanócitos da matriz associada a microbolhas de ar na haste.
 
 ## As Unhas
@@ -153,7 +153,7 @@ flowchart TD
 2. **Camadas do pelo**: medula central frouxa, córtex espesso rico em melanina e cutícula externa protetora.
 3. **Músculo eretor do pelo**: músculo liso simpático que ergue a haste em dias frios ou momentos de alerta.
 4. **Ciclo capilar**: fases sucessivas de crescimento ativo (anágena), involução celular (catágena) e repouso (telógena).
-5. **Pigmentos foliculares**: predomínio de eumelanina nos cabelos escuros e feomelanina nos cabelos claros e ruivos.
+5. **Pigmentos foliculares**: muita eumelanina nos cabelos escuros, pouca eumelanina nos loiros e muita feomelanina nos ruivos.
 6. **Lâmina ungueal**: placa resistente de queratina dura secretada continuamente pela matriz ungueal proximal.
 7. **Perfusão capilar ungueal**: teste clínico em que o leito ungueal comprimido deve retornar à cor normal em menos de dois segundos.
 8. **Hemostasia**: controle imediato da hemorragia por vasoespasmo reflexo, tampão de plaquetas e rede de fibrina.

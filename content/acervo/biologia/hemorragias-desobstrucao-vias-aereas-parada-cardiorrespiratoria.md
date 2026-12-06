@@ -76,18 +76,21 @@ O Advanced Trauma Life Support classifica a hemorragia sistêmica em quatro clas
 
 - **Classe I**: perda sanguínea de até 750 mililitros de sangue, correspondendo a menos de quinze por cento da volemia corporal total. O indivíduo permanece hemodinamicamente estável, mantendo a frequência cardíaca abaixo de cem batimentos por minuto e pressão arterial sistólica rigorosamente normal.
 - **Classe II (Hemorragia Moderada)**: perda de 750 a 1500 mililitros, equivalente a quinze a trinta por cento do volume sanguíneo. Ocorre taquicardia compensatória reflexa entre 100 e 120 batimentos por minuto e taquipneia discreta, embora a pressão arterial sistólica permaneça normal ou discretamente compensada pela intensa vasoconstrição periférica.
-- **Classe III (Hemorragia Severa)**: perda de 1500 a 2000 mililitros, alcançando trinta a quarenta por cento da volemia total. Instala-se hipotensão arterial evidente com queda da pressão sistólica abaixo de noventa milímetros de mercúrio, taquicardia pronunciada acima de cento e vinte batimentos por minuto, sudorese fria, confusão mental e redução acentuada da diurese.
+- **Classe III (Hemorragia Severa)**: perda de 1500 a 2000 mililitros, alcançando trinta a quarenta por cento da volemia total. A pressão arterial sistólica começa a cair (o manual não fixa um número para essa queda), com taquicardia pronunciada acima de cento e vinte batimentos por minuto, sudorese fria, confusão mental e redução acentuada da diurese.
 - **Classe IV (Hemorragia Gravíssima)**: perda superior a dois mil mililitros de sangue, superando quarenta por cento do volume circulatório. O paciente encontra-se em choque hipovolêmico profundo descompensado, com pulso periférico quase impalpável, letargia profunda ou coma, pele acinzentada fria e parada cardiorrespiratória iminente.
 
 | Classe ATLS | Perda Sanguínea (mL) | % do Volume Corporal | Frequência Cardíaca (bpm) | Nível de Pressão Arterial |
 |---|---|---|---|---|
 | Classe I | Menos de 750 mL | Menos de 15% | Normal (menos de 100) | Normal |
 | Classe II | 750 a 1.500 mL | 15% a 30% | Taquicardia (100 a 120) | Mantida ou normal |
-| Classe III | 1.500 a 2.000 mL | 30% a 40% | Taquicardia severa (mais de 120) | Hipotensão evidente |
+| Classe III | 1.500 a 2.000 mL | 30% a 40% | Taquicardia severa (120 a 140) | Começa a cair |
 | Classe IV | Mais de 2.000 mL | Mais de 40% | Extrema (mais de 140) ou filiforme | Hipotensão profunda crítica |
 
+> [!atencao]
+> Os limites de frequência cardíaca da tabela são os da 9ª edição do ATLS. A 10ª edição (2018) trocou os números por "sem alteração", "aumentada" e "muito aumentada", acrescentou o déficit de bases e descreve a pressão da Classe III como normal ou diminuída; os volumes e percentuais não mudaram.
+
 > [!pegadinha]
-> Fique atento às armadilhas de prova da banca examinadora: as questões frequentemente misturam os valores limites de volume em mililitros e porcentagens da volemia, ou tentam afirmar que a pressão arterial cai logo na Classe I. A hipotensão arterial sistólica só surge como sinal clínico mensurável a partir da Classe III de hemorragia, quando os mecanismos corporais de compensação adrenérgica entram em colapso.
+> As questões frequentemente misturam os valores limites de volume em mililitros e porcentagens da volemia, ou tentam afirmar que a pressão arterial cai logo na Classe I. A hipotensão arterial sistólica só surge como sinal clínico mensurável a partir da Classe III de hemorragia, quando os mecanismos corporais de compensação adrenérgica entram em colapso.
 
 ## Desobstrução das Vias Aéreas Superiores e Manobra de Heimlich
 

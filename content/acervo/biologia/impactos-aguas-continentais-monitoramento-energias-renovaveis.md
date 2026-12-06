@@ -60,7 +60,7 @@ graph TD
 3. Bloqueio luminoso: a camada densa de algas esverdeadas impede a penetração dos raios solares nas camadas profundas.
 4. Morte da vegetação bentônica: as plantas submersas deixam de realizar fotossíntese por falta de luz solar, morrem e afundam, acumulando imensa biomassa morta no leito.
 5. Explosão de decompositores aeróbios: bactérias saprófitas multiplicam-se para digerir a matéria orgânica em decomposição.
-6. Queda do oxigênio dissolvido (anóxia): a respiração bacteriana esgota o oxigênio dissolvido (OD) na água, elevando a Demanda Bioquímica de Oxigênio (DBO).
+6. Queda do oxigênio dissolvido (anóxia): a grande carga de matéria orgânica eleva a Demanda Bioquímica de Oxigênio (DBO), e a respiração das bactérias que a decompõem esgota o oxigênio dissolvido (OD) na água.
 7. Mortandade da fauna aquática: peixes, moluscos e crustáceos morrem por asfixia coletiva.
 8. Decomposição anaeróbia: esgotado o oxigênio, bactérias anaeróbias assumem a degradação da matéria, liberando gases de odor repugnante e tóxicos, como o gás sulfídrico (H2S) e o metano (CH4).
 
@@ -77,12 +77,12 @@ O excesso de nitrato (NO3-) na água potável decorre da lixiviação de fertili
 
 ### Fluoretos e Fluorose
 
-O flúor é adicionado às Estações de Tratamento de Água (fluoretação) em concentrações rigorosamente controladas (cerca de 0,7 mg/L) para prevenir cáries dentárias na população. Contudo, a ingestão continuada de água com teor excessivo de fluoretos provoca a **fluorose**: alteração no esmalte dentário que causa manchas esbranquiçadas e amarronzadas nos dentes, além de fragilização óssea em crianças.
+O flúor é adicionado às Estações de Tratamento de Água (fluoretação) em concentrações rigorosamente controladas (cerca de 0,7 mg/L) para prevenir cáries dentárias na população. O excesso pode vir de erro na dosagem ou, com frequência, da própria natureza: águas subterrâneas que atravessam certas rochas trazem fluoreto acima do limite de 1,5 mg/L recomendado pela Organização Mundial da Saúde. A ingestão continuada de água com teor excessivo de fluoretos provoca a **fluorose**: alteração no esmalte dentário que causa manchas esbranquiçadas e amarronzadas nos dentes, além de fragilização óssea em crianças.
 
 | Contaminante Químico | Origem Principal | Impacto Ecológico e Clínico | Medida de Controle |
 | --- | --- | --- | --- |
 | Nitratos (NO3-) | Adubos agrícolas e fossas | Metemoglobinemia infantil e eutrofização | Proteção de poços e tratamento biológico |
-| Fluoretos em excesso | Dosagem incorreta na ETA | Fluorose dentária e fragilidade óssea | Calibração de dosagem na cloração e fluoretação |
+| Fluoretos em excesso | Rochas do aquífero (origem natural) ou dosagem incorreta na ETA | Fluorose dentária e fragilidade óssea | Controle da dosagem na fluoretação; desfluoretação ou troca de manancial |
 | Metais Pesados (Pb, Hg) | Garimpos e descarte de pilhas | Bioacumulação e danos neurológicos | Logística reversa de baterias e fiscalização |
 | Pesticidas e Herbicidas | Lavouras de monocultura | Contaminação difusa de lençóis freáticos | Transição para manejo agroecológico |
 

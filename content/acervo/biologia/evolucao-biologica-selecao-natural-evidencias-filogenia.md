@@ -58,10 +58,10 @@ O raciocínio tem quatro passos:
 O **darwinismo** defende que todas as espécies têm um **ancestral comum** e que a seleção natural é o mecanismo principal da mudança. Dois termos aparecem sempre juntos:
 
 - **Adaptação:** ajuste de um indivíduo ou de uma população ao ambiente, resultado da seleção natural.
-- **Adaptabilidade:** capacidade de deixar descendentes. Pesa mais que as outras características, porque um organismo muito adaptado que não se reproduz nada transmite.
+- **Aptidão (valor adaptativo):** capacidade de sobreviver e deixar descendentes, medida pela contribuição do indivíduo para a geração seguinte, em comparação com os outros da população. Pesa mais que as outras características, porque um organismo muito adaptado que não se reproduz nada transmite. Alguns textos usam "adaptabilidade" nesse sentido, mas o termo também designa a capacidade de se ajustar a mudanças do ambiente.
 
 > [!pegadinha]
-> A banca apresenta a seleção natural como se o indivíduo "se esforçasse" para se adaptar, que é a lógica de Lamarck. Em Darwin, a variação já existe e o ambiente apenas seleciona. O indivíduo não muda a si mesmo para sobreviver.
+> Uma confusão comum é apresentar a seleção natural como se o indivíduo "se esforçasse" para se adaptar, que é a lógica de Lamarck. Em Darwin, a variação já existe e o ambiente apenas seleciona. O indivíduo não muda a si mesmo para sobreviver.
 
 | Aspecto | Lamarck | Darwin |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ Só a homologia indica parentesco. A analogia mostra apenas que o ambiente exigi
 
 ### Genética
 
-Os genes **Hox**, chamados homeóticos, comandam a formação das partes do corpo no embrião. Eles existem em moscas, aves e seres humanos e funcionam de modo tão parecido que um gene como o *Pax-6*, ligado ao olho, pode ser trocado entre espécies sem estragar o desenvolvimento. Essa conservação ao longo de milhões de anos reforça a ideia de ancestral comum.
+Os genes **Hox**, chamados homeóticos, comandam a formação das partes do corpo no embrião. Eles existem em moscas, aves e seres humanos e funcionam de modo muito parecido. Outros genes de desenvolvimento são igualmente conservados: o *Pax-6*, gene mestre da formação do olho (não é um gene Hox, embora também tenha homeobox), é tão semelhante que o *Pax-6* do camundongo, expresso na mosca, induz olhos de mosca. Essa conservação ao longo de milhões de anos reforça a ideia de ancestral comum.
 
 > [!esquema] Evidências da evolução
 > - **Fósseis:** sucessão de espécies e formas de transição.

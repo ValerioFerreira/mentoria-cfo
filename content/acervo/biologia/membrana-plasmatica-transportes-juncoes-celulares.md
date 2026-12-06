@@ -161,14 +161,14 @@ A tabela a seguir sistematiza as principais modalidades de junção e suas funç
 
 > [!esquema]
 > **Diferenciação Crítica: Desmossomo vs Hemidesmossomo:**
-> - **Desmossomo**: une **célula com célula** vizinha, conferindo grande resistência à tração mecânica por meio de filamentos intermediários de queratina.
+> - **Desmossomo**: une **célula com célula** vizinha, conferindo grande resistência à tração mecânica por meio de filamentos intermediários (queratina nos epitélios, desmina no músculo cardíaco).
 > - **Hemidesmossomo**: une a **célula à lâmina basal e à matriz extracelular**, ancorando o tecido epitelial sobre o tecido conjuntivo subjacente.
 > A confusão entre essas duas estruturas de ancoragem é um dos erros mais frequentes em provas de ciências biológicas.
 
 | Estrutura Juncional | Proteínas Envolvidas | Associação ao Citoesqueleto | Função Fisiológica Primordial |
 |---|---|---|---|
 | **Junção Oclusiva** | Ocludinas e claudinas. | Filamentos de actina apicais. | Vedação do espaço intercelular e barreira física. |
-| **Desmossomo** | Caderinas (desmogleína). | Filamentos intermediários de queratina. | Adesão mecânica firme contra forças de cisalhamento. |
+| **Desmossomo** | Caderinas (desmogleína). | Filamentos intermediários (queratina nos epitélios; desmina no músculo cardíaco). | Adesão mecânica firme contra forças de cisalhamento. |
 | **Hemidesmossomo** | Integrinas e colágeno. | Filamentos intermediários de queratina. | Fixação da camada epitelial à lâmina basal subjacente. |
 | **Junção Gap (Nexo)** | Conexinas (hexâmeros). | Não ancorado a filamentos estruturais. | Comunicação citoplasmática direta e propagação iônica. |
 
