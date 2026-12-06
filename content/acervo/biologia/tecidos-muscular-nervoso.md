@@ -35,11 +35,11 @@ O sarcoplasma é repleto de feixes de miofibrilas que exibem estriações transv
 
 ```mermaid Organização do sarcômero muscular
 flowchart LR
-    A["Linha Z"] --- B["Filamentos Finos de Actina (Banda I)"]
-    B --- C["Sobreposição Actina-Miosina (Banda A)"]
-    C --- D["Filamentos Espessos de Miosina (Banda H)"]
-    D --- E["Linha M Central"]
-    E --- F["Sobreposição Contrária"]
+    A["Linha Z"] --- B["Metade da banda I: só actina"]
+    B --- C["Banda A: sobreposição actina-miosina"]
+    C --- D["Banda A, zona H: só miosina, linha M no centro"]
+    D --- E["Banda A: sobreposição actina-miosina"]
+    E --- F["Metade da banda I: só actina"]
     F --- G["Linha Z Subsequente"]
 ```
 
@@ -116,7 +116,7 @@ Ultrapassam os neurônios em número e exercem suporte metabólico, proteção e
 - **Astrócitos:** células estreladas do sistema nervoso central. Emitem expansões denominadas **pés vasculares** que cobrem capilares cerebrais, integrando a **barreira hematoencefálica** e controlando o microambiente iônico extracelular;
 - **Oligodendrócitos:** produzem e mantêm a **bainha de mielina** ao redor de múltiplos axônios no Sistema Nervoso Central (SNC);
 - **Células de Schwann:** sintetizam a bainha de mielina em torno de um único segmento axonal no Sistema Nervoso Periférico (SNP);
-- **Micróglia:** pequenas células fagocíticas móveis derivadas de monócitos mesodérmicos, responsáveis pela defesa imune e fagocitose no encéfalo e medula.
+- **Micróglia:** pequenas células fagocíticas móveis de provável origem em células do tipo macrófago que entram no sistema nervoso no desenvolvimento (origem ainda não totalmente estabelecida), responsáveis pela defesa imune e fagocitose no encéfalo e medula.
 
 ```mermaid Células da glia e mielinização
 flowchart LR
