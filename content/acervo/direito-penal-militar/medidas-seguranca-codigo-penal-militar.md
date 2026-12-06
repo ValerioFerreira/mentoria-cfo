@@ -53,8 +53,8 @@ Na teoria geral do Direito Penal, existem dois grandes modelos sancionatórios p
 1. **Sistema do duplo binário**: o agente cumpre sucessivamente pena privativa de liberdade e medida de segurança.
 2. **Sistema vicariante (unitário)**: o juiz aplica apenas uma espécie de sanção. O imputável recebe pena. O inimputável recebe medida de segurança. No caso do semi-imputável (art. 48, parágrafo único, do CPM), a pena pode ser substituída por medida curativa (art. 113).
 
-> [!atencao] Prevalência do Sistema Vicariante na Justiça Militar
-> A doutrina amplamente majoritária e a jurisprudência consolidada do Superior Tribunal Militar (STM) consagram que o CPM adota o **sistema vicariante**. É vedado cumular pena e medida de segurança em relação ao mesmo fato. A imposição da medida decorre ordinariamente de sentença absolutória imprópria (art. 48 do CPM).
+> [!atencao] Sistema vicariante na Justiça Militar: alcance
+> Quanto ao agente com perturbação mental, a doutrina majoritária lê o CPM como **vicariante**: o inimputável recebe medida de segurança, em regra por sentença absolutória imprópria (arts. 48 e 112), e o semi-imputável recebe pena **ou** internação/tratamento em substituição a ela (art. 113), nunca as duas pela mesma razão. O sistema não é puro: o CPM ainda permite medida de segurança a condenado imputável, como a cassação da licença para dirigir (art. 115), o exílio local e a proibição de frequentar lugares, cumpridos depois da pena (arts. 116 e 117), e as medidas patrimoniais. Não há súmula do STM sobre o tema.
 
 ## Regime da internação e tratamento ambulatorial
 
@@ -67,7 +67,7 @@ O procedimento rege-se pelos seguintes parâmetros fundamentais:
 - **Prazo mínimo**: o magistrado fixa na sentença absolutória imprópria um período inicial de **1 a 3 anos**.
 - **Perícia médica de verificação de periculosidade**: é realizada ao término do prazo mínimo. Deve ser repetida anualmente ou a qualquer momento por ordem judicial.
 - **Desinternação condicional**: cessada a periculosidade, a liberação é sempre condicional. O indivíduo permanece em período de prova durante um ano. Se praticar fato indicativo de persistência do quadro nesse período, a internação é restabelecida.
-- **Limite máximo temporal**: a medida de segurança não pode ser perpétua. Para o inimputável, o limite é a pena máxima cominada em abstrato ao delito militar. Para o semi-imputável (art. 113), o teto é a pena fixada na sentença.
+- **Limite máximo temporal**: o CPM fala em tempo indeterminado (art. 112, § 1º; e art. 113, § 2º, quando persiste o estado mórbido do semi-imputável), sem teto. Como a Constituição veda pena de caráter perpétuo (art. 5º, XLVII, "b"), os tribunais superiores limitam a medida na lei penal comum: o STJ, pela Súmula 527, ao máximo da pena abstratamente cominada ao delito; o STF, ao limite máximo de cumprimento de pena. A transposição desses limites para o CPM é leitura da doutrina, sem súmula do STM.
 
 ## Pessoas sujeitas às medidas de segurança no art. 111
 
@@ -91,7 +91,7 @@ O art. 110, § 1º, inciso II, do CPM prevê quatro modalidades de medidas pesso
 
 A medida de segurança não pode subsistir quando demonstrada a cura clínica do paciente ou a completa ausência de risco à sociedade. Caso o laudo pericial oficial ateste a higidez psíquica do agente, impõe-se a pronta desinternação condicional pelo juiz da execução.
 
-O Superior Tribunal Militar assentou que eventual indulto presidencial que verse sobre penas corporais não se estende de modo automático às medidas de segurança. A cessação da medida curativa subordina-se de modo inafastável à realização da perícia médica legal. Por conseguinte, tem sido reiteradamente rechaçado em sede de habeas corpus (writ constitucional) qualquer pleito defensivo de liberação sumária desprovido de suporte pericial nos autos executórios. A via estreita da ação mandamental não comporta dilação probatória psiquiátrica complexa. Compete exclusivamente ao juiz da execução penal militar avaliar a persistência ou cessação da periculosidade após regular contraditório entre defesa e Ministério Público Militar.
+Indulto que verse sobre penas não alcança automaticamente as medidas de segurança, salvo se o decreto as incluir expressamente. A cessação da medida curativa depende da perícia médica (art. 112, § 2º). Por isso, pedidos de liberação sem suporte pericial nos autos da execução costumam ser recusados em habeas corpus. A via estreita da ação mandamental não comporta dilação probatória psiquiátrica complexa. Compete exclusivamente ao juiz da execução penal militar avaliar a persistência ou cessação da periculosidade após regular contraditório entre defesa e Ministério Público Militar.
 
 ## Mapa da seção
 
@@ -101,7 +101,7 @@ flowchart TD
     M1 --> M1B["Pessoais não detentivas: tratamento ambulatorial, exílio e restrição"]
     M1 --> M1C["Patrimoniais: interdição de sociedade e confisco de bens"]
 
-    M2["Regras Operacionais (Arts. 112-113)"] --> M2A["Sistema vicariante: pena ou medida, jamais duplo binário"]
+    M2["Regras Operacionais (Arts. 112-113)"] --> M2A["Vicariante para o semi-imputável: pena ou internação (art. 113)"]
     M2 --> M2B["Prazo mínimo: 1 a 3 anos com perícia psiquiátrica anual"]
     M2 --> M2C["Desinternação sempre condicional: período de prova de 1 ano"]
     M2 --> M2D["Destinatários restritos do art. 111: civis, excluídos e inimputáveis"]
@@ -111,8 +111,8 @@ flowchart TD
 
 1. **Natureza e finalidade**: as medidas de segurança fundam-se na periculosidade social do agente com anomalia mental, possuindo finalidade essencialmente preventiva e terapêutica.
 2. **Espécies do art. 110**: dividem-se em pessoais (detentivas e não detentivas) e patrimoniais. A Lei nº 14.688/2023 inseriu o tratamento ambulatorial.
-3. **Adoção do sistema vicariante**: a jurisprudência consolidada do STM consagra a aplicação alternativa e exclusiva de pena ou de medida de segurança, vedando a cumulação do duplo binário.
-4. **Prazos da internação**: duração indeterminada vinculada à persistência da periculosidade, com prazo mínimo obrigatório fixado entre um e três anos.
+3. **Sistema vicariante**: para a doutrina majoritária, o semi-imputável recebe pena ou internação/tratamento em substituição (art. 113), não os dois; o CPM, porém, ainda admite medidas não detentivas e patrimoniais ao condenado imputável (arts. 115 a 119).
+4. **Prazos da internação**: duração indeterminada vinculada à persistência da periculosidade, com prazo mínimo obrigatório fixado entre um e três anos; o teto vem da jurisprudência sobre a lei penal comum (Súmula 527 do STJ), não do CPM.
 5. **Perícia médica**: realizada ao final do prazo mínimo e repetida anualmente para atestar a higidez mental e a eventual cessação da periculosidade.
 6. **Desinternação condicional**: a liberação do paciente submete-se a período de prova de um ano, restabelecendo-se a internação se houver fato indicador de regressão psiquiátrica.
 7. **Pessoas sujeitas (art. 111)**: aplicáveis a civis, a militares inimputáveis pelo art. 48 e a condenados a mais de dois anos que perderam o posto ou sofreram exclusão militar.

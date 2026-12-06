@@ -99,7 +99,7 @@ O artigo 153 estabelece importante regra de cumulação: as penas cominadas para
 
 O Código Penal Militar antecipa a tutela preventiva da disciplina incriminando a instigação, o aliciamento e a exaltação pública de delitos militares.
 
-O crime de aliciação para motim ou revolta (art. 154) pune quem atrai, convida ou seduz militar a aderir aos crimes previstos no capítulo do motim. A pena é de reclusão de dois a quatro anos. O sujeito ativo pode ser qualquer pessoa (militar ou civil). A consumação opera-se quando o militar aliciado aceita a proposta de insubordinação; se o militar convidado rejeita incontinenti o convite, resta caracterizada a tentativa punível.
+O crime de aliciação para motim ou revolta (art. 154) pune quem atrai, convida ou seduz militar a aderir aos crimes previstos no capítulo do motim. A pena é de reclusão de dois a quatro anos. O sujeito ativo pode ser qualquer pessoa (militar ou civil). O art. 154 não diz quando o crime se consuma, e a doutrina diverge: para a corrente que o trata como crime formal, basta o ato de aliciar, ainda que o militar recuse; para outra, a consumação exige a adesão do aliciado, e a recusa deixa o fato na tentativa. Não há súmula sobre o ponto.
 
 O delito de incitamento (art. 155) incrimina incitar militar à desobediência, à indisciplina ou à prática de crime militar. A sanção é de reclusão de dois a quatro anos. O parágrafo único pune com a mesma pena quem introduz, afixa ou distribui em lugar militar matéria impressa, manuscrita, copiada ou eletrônica que contenha incitamento. O crime exige dolo específico e consuma-se com a percepção do estímulo delitivo pelo destinatário.
 
@@ -163,15 +163,15 @@ O sujeito ativo da violência contra militar de serviço pode ser tanto militar 
 > [!exemplo]
 > Durante a madrugada, um soldado embriagado retorna ao quartel e, ao ter seu ingresso barrado pelo soldado sentinela do portão das armas por desobediência às normas de identificação, desfere socos e coronhadas no sentinela, causando-lhe escoriações corporais. O agressor responde pelo crime de violência contra militar de serviço (art. 158), qualificado pelo uso de arma (§ 1º) e somado à pena das lesões corporais (§ 2º).
 
-Uma regra fundamental para as provas de concurso relaciona-se à gradação subjetiva do resultado mais grave previsto no artigo 159 do Código Penal Militar:
+Uma regra fundamental relaciona-se à gradação subjetiva do resultado mais grave prevista no artigo 159 do Código Penal Militar:
 
 > [!lei] CPM, art. 159
 > Quando da violência resulta morte ou lesão corporal e as circunstâncias evidenciam que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena do crime contra a pessoa é diminuída de metade.
 
-O artigo 159 cuida da hipótese preterdolosa. Quando o militar desfere empurrão ou golpe físico pretendendo apenas agredir (dolo de violência), mas a vítima cai, bate a cabeça e sofre lesão grave ou falece por negligência ou imperícia do agressor (culpa no resultado), o agente responde pela violência contra superior ou de serviço, e a pena autônoma do homicídio culposo ou lesão corporal culposa é obrigatoriamente diminuída de metade.
+O artigo 159 cuida da hipótese preterdolosa: o militar quer a violência (por exemplo, um empurrão), mas não quer nem assume o risco do resultado mais grave. Para a lesão corporal, a leitura é direta: os arts. 157, § 3º, e 158, § 2º, mandam somar à pena da violência a do crime contra a pessoa, e o art. 159 reduz essa pena de metade.
 
 > [!pegadinha]
-> Fique muito atento à sistemática do artigo 159: ele não afasta a responsabilidade pelo resultado danoso culposo. Em vez disso, reduz pela metade a pena cominada ao crime autônomo contra a pessoa que for somada à pena do crime de violência. Se o resultado morte decorrer de dolo direto ou eventual, incide a forma qualificada plena (reclusão de doze a trinta anos), afastando a redução do artigo 159.
+> O artigo 159 não afasta a responsabilidade pelo resultado: reduz de metade a pena do crime contra a pessoa. Para a morte, porém, os arts. 157, § 4º, e 158, § 3º, cominam pena própria (reclusão de doze a trinta anos), e a lei não diz como ela se combina com o art. 159. A doutrina diverge: há quem aplique a redução de metade sobre a pena da forma qualificada quando a morte não foi querida nem assumida, e há quem entenda que a forma qualificada vale para o resultado culposo e que a morte dolosa leva ao homicídio, em concurso com a violência. Não há súmula sobre o ponto; trate-o como controvertido.
 
 ```mermaid Cúmulo de penas na violência militar
 flowchart TD
@@ -188,8 +188,8 @@ flowchart TD
   G --> H
   H -- Sim, com dolo no resultado --> I[Soma pena do crime de lesão integral]
   H -- Sim, culposo no resultado --> J[Soma pena do crime de lesão reduzida de 1/2 art. 159]
-  H -- Resultou morte culposa --> K[Pena do homicídio culposo reduzida de 1/2 art. 159]
-  H -- Resultou morte dolosa --> L[Qualificadora autônoma: Reclusão de 12 a 30 anos]
+  H -- Resultou morte --> K[Forma qualificada: Reclusão de 12 a 30 anos]
+  K --> L[Combinação com o art. 159 é controvertida]
 ```
 
 ## Mapa da seção
@@ -203,7 +203,7 @@ A tabela abaixo sintetiza os principais crimes contra a autoridade e disciplina 
 | Organização de grupo armado | Art. 150 | Concurso de dois ou mais militares | Reclusão de 4 a 8 anos | Exige emprego de material bélico militar e violência real |
 | Omissão de lealdade | Art. 151 | Unissubjetivo (um militar da ativa) | Reclusão de 3 a 5 anos | Omitir comunicação tempestiva ou não tentar impedir |
 | Conspiração | Art. 152 | Concurso de dois ou mais militares | Reclusão de 3 a 5 anos | Ajuste prévio; isenção de pena por denúncia antecipada |
-| Aliciação para motim | Art. 154 | Qualquer pessoa (militar ou civil) | Reclusão de 2 a 4 anos | Consuma-se com a concordância do militar aliciado |
+| Aliciação para motim | Art. 154 | Qualquer pessoa (militar ou civil) | Reclusão de 2 a 4 anos | Momento consumativo divergente (ato de aliciar ou adesão do aliciado) |
 | Incitamento | Art. 155 | Qualquer pessoa | Reclusão de 2 a 4 anos | Estimula à indisciplina; parágrafo único pune panfletagem |
 | Apologia | Art. 156 | Qualquer pessoa | Detenção de 6 meses a 1 ano | Exige que o elogio ocorra em lugar sob administração militar |
 | Violência contra superior | Art. 157 | Militar subordinado | Detenção de 3 meses a 2 anos | Qualifica se comandante ou general (3 a 9 anos); morte 12 a 30 |
@@ -221,4 +221,4 @@ A tabela abaixo sintetiza os principais crimes contra a autoridade e disciplina 
 - A apologia (art. 156) só configura crime militar se praticada expressamente em lugar sujeito à administração militar.
 - A violência contra superior (art. 157) é qualificada com pena de reclusão de três a nove anos se a vítima comanda a unidade do agressor ou é oficial-general.
 - A violência contra militar de serviço (art. 158) tem pena básica de reclusão de três a oito anos e tutela sentinelas, vigias, plantões e oficiais de serviço.
-- Na violência qualificada pelo resultado culposo de lesão ou morte, a pena do crime contra a pessoa é reduzida de metade pelo artigo 159.
+- Na violência com resultado lesão não querido nem assumido, a pena do crime contra a pessoa somada à da violência é reduzida de metade pelo artigo 159; com resultado morte, a combinação do art. 159 com a forma qualificada (12 a 30 anos) é controvertida.

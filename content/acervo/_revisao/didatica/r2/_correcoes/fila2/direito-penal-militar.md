@@ -96,3 +96,82 @@ Fonte primária das leis: cópias oficiais do Planalto em `pipeline/.cache/leis-
 - Retiradas: tec_2782484 (crimes-contra-patrimonio) e mentoria_mcn_direito-penal-militar_091_93b097 (usurpacao-autoridade-resistencia-custodia-presos).
 - Para o dono: o STF, na ADI 7555 (acórdão de 12/09/2025), declarou inconstitucional o art. 232, § 3º, do CPM e não recepcionados os incisos I a III do art. 236; a seção de crimes sexuais foi atualizada (aplica-se o art. 217-A do CP), com quadro [!atencao]. Vale conferir se outras disciplinas ou o material antigo ensinam o § 3º como vigente.
 - Validador: 0 erros nas 15 seções; acervo_fixacao_notas.py: 0 ocorrências.
+
+## `direito-penal-militar/acao-penal-militar`
+Lote `direito-penal-militar__f2-02` (06/12/2026); mesmas fontes do lote anterior (cópias oficiais do Planalto em `pipeline/.cache/leis-oficiais/leis/`).
+- CORRIGIDO [DUVIDA MEDIA] requisição "de natureza vinculante" e requisitos da queixa subsidiária sem base no art. 121 — prova: CPM arts. 121 e 122 (cpm.clean.txt) e CPP art. 29 (cpp.clean.txt) — a pegadinha passa a dizer que a requisição é condição de procedibilidade e não obriga o Ministério Público a denunciar (Para fixar alinhado); a frase sobre diligências e arquivamento passa a ser atribuída ao entendimento firmado para o art. 29 do CPP, que o art. 121 não detalha. De passagem: "Ministro da Justiça" virou "Ministério da Justiça" (texto do art. 122) e saiu o "Nas provas".
+- Fixação: as duas questões (069_99f3ec e 070_75ce0b) foram conferidas e estão certas.
+- Validador: 0 erros; avisos antigos (tamanho; Fixação com 2 questões).
+
+## `direito-penal-militar/crime-militar-fato-tipico-nexo-causal`
+- CORRIGIDO [DUVIDA MEDIA] posições do STM e do STF sobre insignificância sem súmula nem julgado — prova: busca (https://www.direitopenalbrasileiro.com.br/stm-reforca-que-nao-se-aplica-a-lei-de-drogas-por-posse-de-drogas-por-militar/, https://noticias.stf.jus.br/?p=17434; fontes secundárias e notícia do STF, acórdãos não abertos; o dspace do STM recusou acesso) — a pegadinha passa a falar em jurisprudência predominante do STM, cita a Súmula 14 do STM (afasta a Lei 11.343/2006 pela especialidade), diz que o STF também nega a bagatela no art. 290 e só a admitiu em casos isolados de crime patrimonial, e que não há súmula geral; linha do Mapa alinhada; saiu o "Na prova objetiva".
+- Fixação: as duas questões (tec_2920973 e tec_2524023) foram conferidas com os arts. 30 a 43 do CPM e estão certas.
+- Validador: 0 erros.
+
+## `direito-penal-militar/crimes-contra-administracao-justica-militar`
+- CORRIGIDO [DUVIDA MEDIA] CC 88.600/RJ do STJ (corrupção ativa de civil, JMU) não encontrado em fonte aberta — prova: busca sem resultado para o número; https://www.conjur.com.br/?p=503139 (notícia: 2ª Turma do STF, 2012, civil que ofereceu propina a cabo da Marinha, art. 9º, III, "a"; acórdão não aberto), CF art. 125, § 4º, e Súmula 53 do STJ — o número de processo saiu (texto, fontes e notas); a frase passa a dizer que o STF já reconheceu a competência da JMU nesse caso, com base no art. 9º, III, "a", e que a Justiça Militar estadual não julga civis.
+- CORRIGIDO [conexo, conferência da Fixação] mentoria_mcn_direito-penal-militar_168_a30851: comentário citava o art. 349 com "ou obstar a sua execução" e dava ao art. 341 ofensa a membro do Ministério Público — prova: CPM arts. 341 e 349 (cpm.clean.txt: "ou retardar ou fraudar o seu cumprimento"; "Desacatar autoridade judiciária militar") — comentário corrigido.
+- CORRIGIDO [conexo] tec_2775343: nota C com a mesma redação errada do art. 349 e comentário com "cobrada pela banca" — nota reescrita com o texto da lei; menção à banca retirada.
+- Validador: 0 erros.
+
+## `direito-penal-militar/crimes-contra-incolumidade-publica`
+- FALSO [DUVIDA MEDIA] Súmula 14 do STM descrita como especialidade da lei militar sem ler o enunciado — prova: o dspace do STM recusou acesso (erro 500); o enunciado transcrito em https://revista.mpm.mp.br/rmpm/article/download/199/191/382 (revista do MPM, fonte secundária) diz que a Lei 11.343/2006 não se aplica à JMU, pela especialidade da lei militar — é o que a seção diz; a insignificância é tema conexo, tratado no quadro do art. 290. Ressalva: texto oficial da súmula não aberto nesta execução.
+- CORRIGIDO [conexo, conferência da Fixação] mentoria_mcn_direito-penal-militar_146_d9b45e: comentário e nota B punham a pena da explosão nuclear no caput; comentário e nota E chamavam de § 2º a forma culposa — prova: CPM art. 269 (cpm.clean.txt: caput reclusão até quatro anos; § 1º dinamite; § 3º energia nuclear, cinco a vinte anos; § 4º culposa) — comentário e notas B, C, D e E corrigidos; gabarito B confirmado.
+- CORRIGIDO [conexo] mentoria_mcn_direito-penal-militar_149_053ab8: comentário e nota D davam o § 2º do art. 290 a "enfermeiros" e exigiam exercício da função — prova: CPM art. 290, § 2º ("farmacêutico, médico, dentista ou veterinário") — comentário e nota D corrigidos.
+- Validador: 0 erros; avisos antigos.
+
+## `direito-penal-militar/crimes-contra-liberdade`
+- CORRIGIDO [DUVIDA MEDIA] entrada de dia "por mandado judicial ou diligência determinada por autoridade militar", fora do texto do art. 226, § 3º, e sem confronto com o art. 5º, XI, da CF — prova: CPM art. 226, § 3º (cpm.clean.txt: "para efetuar prisão ou outra diligência em cumprimento de lei ou regulamento militar") e CF art. 5º, XI (cf.clean.txt) — lista do § 3º com o texto da lei, parágrafo novo dizendo que, pela CF, fora de flagrante, desastre ou socorro, a entrada de dia exige determinação judicial; linha da tabela e Para fixar alinhados.
+- CORRIGIDO [conexo, conferência da Fixação] mentoria_mcn_direito-penal-militar_124_678e65: o gabarito C soma a pena da violência, mas o comentário não citava o § 2º do art. 222; nota D falava de perda do posto por condenação superior a dois anos — prova: CPM art. 222, §§ 1º e 2º — comentário e notas C e D reescritos.
+- CORRIGIDO [conexo] mentoria_mcn_direito-penal-militar_125_59e351: nota D dizia que o § 3º "exclui a ilicitude" e as notas C e E, a tipicidade — prova: CPM art. 222, § 3º ("Não constitui crime") — notas C, D e E passam a usar a fórmula da lei. A questão tec_2723535 (ameaça, art. 223) foi conferida e está certa.
+- Validador: 0 erros.
+
+## `direito-penal-militar/crimes-contra-servico-militar-desercao`
+- CORRIGIDO [DUVIDA MEDIA] natureza "declaratória" do Termo de Deserção atribuída a jurisprudência "firme e sumulada" do STM, sem súmula nem julgado — prova: CPPM arts. 451 e 452 (cppm.clean.txt: termo lavrado depois de "consumado o crime"; "caráter de instrução provisória") e CPM art. 187 — a pegadinha passa a fundamentar-se nos arts. 451 e 452 do CPPM (o termo formaliza o crime já consumado), sem atribuir súmula ao STM; o Para fixar foi alinhado; a frase sobre telefonemas passou de "é categórica" a "costuma entender" (sem julgado aberto).
+- Fixação: as duas questões (tec_3571169 e tec_2063672) foram conferidas com os arts. 63, 152, 183, 187, 189, 190, 195 e 298 do CPM e estão certas.
+- Validador: 0 erros.
+
+## `direito-penal-militar/crimes-licitacoes-contratos-administrativos`
+- CORRIGIDO [DUVIDA MEDIA] Súmula 90 do STJ citada para o coautor civil e crime licitatório como crime militar por extensão apresentado como regra firme — prova: enunciado da Súmula 90 do STJ (policial militar: Justiça Militar estadual para o crime militar e Comum para o crime comum simultâneo; não trata de civil), Súmula 53 do STJ, CF art. 125, § 4º (cf.clean.txt), e CPM art. 9º, II, "e" (cpm.clean.txt, redação da Lei 13.491/2017) — a Súmula 90 saiu; o civil coautor passa a responder na Justiça Comum porque a Justiça Militar estadual não julga civis (CF, art. 125, § 4º; Súmula 53); o enquadramento como crime militar por extensão passou a "pode ser enquadrado", com a ressalva de que decorre do texto legal, é entendimento predominante e não tem súmula. De passagem, o exemplo deixou de nomear corporação específica.
+- Fixação: as duas questões (tec_1716365 e tec_3822193) foram conferidas com os arts. 337-E a 337-N do CP e estão certas.
+- Validador: 0 erros; aviso antigo (Fixação com 2 questões).
+
+## `direito-penal-militar/crimes-militares-praticados-militar-inativo-civil`
+- CORRIGIDO [DUVIDA MEDIA] STF "sedimentou" o dolo específico e STM adota "ofensa objetiva presumida", sem julgado — prova: busca (https://noticias.stf.jus.br/?p=35914, 1ª Turma do STF manteve na Justiça Militar civil acusada de desacato a militar; votos em https://www.migalhas.com.br/arquivos/2023/11/93B7593564652E_voto-nunes.pdf e https://www.conjur.com.br/?p=525019 sobre a interpretação restritiva e excepcional; acórdãos não abertos) e CPM art. 9º, III (cpm.clean.txt) — a tabela, os dois parágrafos, o quadro de jurisprudência e o Para fixar passam a falar em "tendências" (leitura restritiva em julgados do STF: ofensa ao menos potencial à instituição; leitura ampliativa em julgados do STM: basta a alínea), sem súmula, com a ressalva de que o STF não é uniforme; saiu o exemplo da viatura sem fonte e o "Nas provas".
+- Fixação: as duas questões (001_8f7b5b e 002_0d6a59) foram conferidas com o art. 9º, III (redação da Lei 14.688/2023) e estão certas.
+- Validador: 0 erros; avisos antigos.
+
+## `direito-penal-militar/crimes-militares-tempo-guerra-complementares`
+- CORRIGIDO [DUVIDA MEDIA] graça ou comutação da pena de morte "dentro do intervalo de sete dias do art. 57", que o artigo não prevê — prova: CPM art. 57 (cpm.clean.txt: só comunicação ao Presidente e espera de sete dias; execução imediata em zona de operações) e CF art. 84, XII (cf.clean.txt: indulto e comutação) — a frase passa a dizer que o art. 57 não explica o prazo, que a doutrina o relaciona à clemência presidencial (CF, art. 84, XII) e que a execução imediata é exceção condicionada.
+- CORRIGIDO [conexo, conferência da Fixação] mentoria_mcn_direito-penal-militar_190_a39f8b: nota B descrevia a traição (art. 355) como "auxiliar o inimigo" — prova: CPM art. 355 — nota com o núcleo da lei. A questão 191_ad31fa (art. 399) foi conferida e está certa.
+- Validador: 0 erros.
+
+## `direito-penal-militar/desrespeito-insubordinacao-militar`
+- PARCIAL [DUVIDA MEDIA] sujeito ativo civil ou superior da sentinela no art. 164 sem fonte; art. 301 chamado de delito comum — prova: CPM arts. 9º, III, 164 ("Opor-se às ordens da sentinela", sem restrição de sujeito) e 301 ("Desobedecer a ordem legal de autoridade militar"), CF art. 125, § 4º (cpm.clean.txt, cf.clean.txt) — o superior como autor é leitura da doutrina compatível com o texto (mantido, agora atribuído à doutrina); o civil passou a depender do enquadramento no art. 9º, III, com a ressalva de que a Justiça Militar estadual não julga civis (quadro, tabela e Para fixar); o art. 301 passou a ser chamado de crime militar de desobediência.
+- Fixação: as duas questões (tec_3571170 e tec_2189570) foram conferidas com os arts. 5º, 9º, 40, 42, 149 a 175, 162, 196 e 202 do CPM e estão certas.
+- Validador: 0 erros; avisos antigos.
+
+## `direito-penal-militar/medidas-seguranca-codigo-penal-militar`
+- CORRIGIDO [DUVIDA MEDIA] limite máximo da medida pela pena abstrata, sistema vicariante e posições do STM sem decisão, quando o art. 112 fala em tempo indeterminado — prova: CPM arts. 110 a 117 (cpm.clean.txt, redação da Lei 14.688/2023: art. 112, § 1º, tempo indeterminado; art. 113 substituição para o semi-imputável e § 2º internação indeterminada se persistir o estado mórbido; arts. 115 a 117 medidas para condenados), CF art. 5º, XLVII, "b", e enunciado da Súmula 527 do STJ — o limite passa a ser apresentado como construção dos tribunais superiores para a lei penal comum (Súmula 527 do STJ; STF pelo limite de cumprimento de pena), transposta ao CPM pela doutrina; saiu o teto "pena fixada na sentença" para o semi-imputável; o quadro do vicariante passa a dizer que vale para o agente com perturbação mental e que o CPM não é puro (arts. 115 a 117 e medidas patrimoniais), sem súmula do STM; nó do diagrama e Para fixar alinhados; o parágrafo sobre indulto e habeas corpus deixou de ser atribuído ao STM.
+- CORRIGIDO [conexo, conferência da Fixação] mentoria_mcn_direito-penal-militar_062_1ef71f: nota D justificava com a internação, não com o confisco da alternativa — prova: CPM art. 110, §§ 1º e 2º — nota reescrita.
+- CORRIGIDO [conexo] mentoria_mcn_direito-penal-militar_064_c9e1ae: nota A exigia "comprovação de periculosidade", que a redação nova do art. 112 não menciona — prova: CPM art. 112 ("o juiz poderá determinar") — nota reescrita; gabarito C confirmado.
+- Validador: 0 erros; aviso antigo (Fixação com 2 questões).
+
+## `direito-penal-militar/motim-revolta-violencia-contra-superior-ou`
+- CORRIGIDO [DUVIDA MEDIA] aliciação consumada só com a aceitação do militar e interação do art. 159 com o § 4º do art. 157, sem fonte — prova: CPM arts. 154, 157, 158 e 159 (cpm.clean.txt: o art. 154 não define o momento consumativo; os §§ 3º do art. 157 e 2º do art. 158 somam a pena do crime contra a pessoa; os §§ 4º e 3º cominam pena própria para a morte; o art. 159 reduz "a pena do crime contra a pessoa") — sem fonte que resolva, as duas afirmações viraram aviso de divergência: aliciação como crime formal ou dependente da adesão (texto e tabela); para a lesão, a redução de metade sobre a pena somada é leitura direta; para a morte, a combinação do art. 159 com a forma qualificada é controvertida (texto, pegadinha, diagrama e Para fixar). Saiu o "para as provas de concurso".
+- CORRIGIDO [conexo, conferência da Fixação] tec_2063646: nota C descrevia a traição como "auxílio ao inimigo" — prova: CPM art. 355 — nota com o núcleo da lei. A questão tec_2189575 (art. 150) foi conferida e está certa.
+- Validador: 0 erros.
+
+## `direito-penal-militar/sumulas-parte-especial-complementar-cpm`
+- CORRIGIDO [DUVIDA MEDIA] Súmula 298 do STF parafraseada de forma permissiva; Súmulas 172 e 47 do STJ sem enunciado e sem status — prova: enunciado da Súmula 298 do STF ("só pode sujeitar civis à Justiça Militar, em tempo de paz, nos crimes contra a segurança externa do País ou as instituições militares"); Súmula 47 do STJ em https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=47.num. (Terceira Seção, 20/08/1992, referência ao art. 9º, II, "f"; página listada na busca, acesso direto recusado com erro 403) e CPM art. 9º, II, "f" revogada pela Lei 9.299/1996 (cpm.clean.txt); Súmula 172 do STJ listada sem cancelamento (conferido no lote anterior) — a linha da 298 passa a ser restritiva ("só pode"), com a nota de que é limite, não autorização; a da 172 ganha o núcleo do enunciado e o status (não cancelada, considerada superada pela Lei 13.491/2017 na leitura predominante); a da 47 ganha o núcleo e a revogação da alínea "f" pela Lei 9.299/1996.
+- CORRIGIDO [conexo, conferência da Fixação] tec_3447899: nota E atribuía a "orientação jurisprudencial" sem fonte a dispensa de testemunha — prova: CPM art. 238 — nota passa a se apoiar no texto do tipo. A questão 183_16e155 (CF, art. 125, § 5º) foi conferida e está certa.
+- Fixação abaixo do mínimo (registro, não é achado): a seção tem 6.139 palavras e só 2 questões (o validador pede 8); não há como escolher questões novas sem o banco.
+- Validador: 0 erros; aviso antigo (Fixação com 2 questões).
+
+## Resumo do lote `direito-penal-militar__f2-02`
+- 15 seções; 15 achados da fila 2 (todos DUVIDA MEDIA) conferidos: 13 CORRIGIDO, 1 PARCIAL, 1 FALSO, 0 RETIRADA, 0 ADIADO, 0 DUVIDA; mais 12 correções conexas achadas ao conferir todas as 31 questões das Fixações (comentários com texto de lei errado: art. 349, art. 269 com a pena nuclear no caput, art. 290, § 2º, com "enfermeiros", art. 355; notas que não explicavam a própria alternativa).
+- Retiradas: nenhuma.
+- Nenhuma seção do lote ensina o art. 232, § 3º, ou lista hediondos militares; o art. 9º segue a redação da Lei 14.688/2023.
+- Pontos que ficaram como divergência declarada (sem fonte que resolva): momento consumativo da aliciação (art. 154); combinação do art. 159 com a morte nos arts. 157, § 4º, e 158, § 3º; retroativa entre o fato e a instauração do processo no CPM (art. 125, § 1º).
+- Ressalvas de fonte secundária: Súmula 14 do STM (dspace do STM com erro 500), texto das teses do Tema 1200 (página do STF sem a tese).
+- Validador: 0 erros nas 15 seções; acervo_fixacao_notas.py: 0 ocorrências.

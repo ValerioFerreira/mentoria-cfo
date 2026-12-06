@@ -231,11 +231,13 @@ afastam condutas incapazes de lesionar, como o disparo que não expõe ninguém 
 controlada. O tipo formal está preenchido, mas falta dano ou perigo relevante.
 
 > [!pegadinha] Insignificância no crime militar
-> O STM rejeita o princípio da insignificância na Justiça Militar, inclusive em crimes de entorpecentes em local
-> sob administração militar, qualquer que seja a quantidade. O STF já admitiu a insignificância em crime militar
-> de furto de valor ínfimo, exigindo mínima ofensividade, ausência de periculosidade, baixa reprovabilidade e
-> lesão inexpressiva. Na prova objetiva, adote o não cabimento; na discursiva, apresente as duas posições e diga
-> qual prevalece em cada tribunal.
+> A jurisprudência predominante do STM recusa o princípio da insignificância na Justiça Militar, sobretudo na posse
+> de entorpecente em local sob administração militar (art. 290), qualquer que seja a quantidade; a Súmula 14 do STM
+> afasta a Lei 11.343/2006 nesse âmbito, pela especialidade da lei militar. O STF também nega a bagatela no art. 290
+> em julgados do Plenário e das Turmas, mas já a admitiu, em casos isolados, em crime militar patrimonial de valor
+> ínfimo, exigindo mínima ofensividade, ausência de periculosidade, baixa reprovabilidade e lesão inexpressiva. Não
+> há súmula que resolva o tema em geral: em questão objetiva, a regra é o não cabimento; em resposta discursiva,
+> apresente as duas posições e o tribunal de cada uma.
 
 ## Ilicitude
 
@@ -351,7 +353,7 @@ homicídio, mas pode ter outro efeito, como afastar a ilicitude em lesão despor
 | Desistência e arrependimento | Responde só pelos atos praticados | Trocar o momento de cada um |
 | Crime impossível | Ineficácia absoluta do meio ou impropriedade absoluta do objeto | Tratar ineficácia relativa como impossibilidade |
 | Ilicitude | Art. 42: quatro excludentes e a do comandante | Chamar a do comandante de estado de necessidade |
-| Insignificância | STM não admite; STF admite em casos excepcionais | Aplicar sem distinguir o tribunal |
+| Insignificância | STM, em regra, não admite; STF nega no art. 290 e admitiu em casos isolados | Aplicar sem distinguir o tribunal |
 
 ### Para fixar
 

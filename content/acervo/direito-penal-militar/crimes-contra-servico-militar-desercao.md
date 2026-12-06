@@ -80,9 +80,9 @@ timeline
 A contagem desse prazo possui regramento técnico objetivo: inicia-se à zero hora do dia subsequente àquele em que se constatou oficialmente a falta injustificada do militar ao serviço. Durante os oito primeiros dias de ausência, o agente não comete crime militar; ele é considerado tecnicamente um ausente ou emansor, sujeito exclusivamente a sanções de natureza disciplinar administrativa. O crime militar de deserção só se consuma à zero hora do nono dia de ausência contínua.
 
 > [!pegadinha]
-> Fique atento à natureza jurídica do Termo de Deserção lavrado pela autoridade militar. Segundo jurisprudência firme e sumulada do Superior Tribunal Militar, o Termo de Deserção possui natureza meramente declaratória e formalizadora da ocorrência. O crime consuma-se de pleno direito com o término do oitavo dia de ausência. Se o militar retornar voluntariamente à unidade no décimo dia, o crime já estará consumado, sendo totalmente indiferente se o comandante da corporação já lavrou ou ainda não expediu o respectivo Termo de Deserção.
+> Fique atento à natureza jurídica do Termo de Deserção lavrado pela autoridade militar. O art. 451 do CPPM manda lavrar o termo depois de "consumado o crime de deserção", e o art. 452 lhe dá o caráter de instrução provisória, destinada a fornecer os elementos para a ação penal. O termo, portanto, formaliza a deserção e não a cria: o crime consuma-se pelo decurso do prazo com o término do oitavo dia de ausência. Se o militar retornar voluntariamente à unidade no décimo dia, o crime já estará consumado, sendo totalmente indiferente se o comandante da corporação já lavrou ou ainda não expediu o respectivo Termo de Deserção.
 
-Ademais, a jurisprudência militar é categórica no sentido de que telefonemas, mensagens por aplicativos ou contatos feitos por parentes não têm o condão de interromper o curso do período de graça. A interrupção da ausência exige o comparecimento físico e formal do militar perante a sua unidade militar de lotação.
+Ademais, a jurisprudência militar costuma entender que telefonemas, mensagens por aplicativos ou contatos feitos por parentes não têm o condão de interromper o curso do período de graça. A interrupção da ausência exige o comparecimento físico e formal do militar perante a sua unidade militar de lotação.
 
 A deserção classifica-se como crime permanente. Isso implica que a conduta delitiva protrai-se no tempo durante todo o período em que o militar se mantiver foragido, possibilitando a sua captura e prisão em flagrante a qualquer dia e hora, sem necessidade de mandado judicial (CPPM, art. 452).
 
@@ -205,7 +205,7 @@ A tabela a seguir compila os elementos estruturais, sujeitos e peculiaridades do
 - O refratário comete mera falta administrativa perante a Lei do Serviço Militar; apenas o convocado designado para incorporação comete insubmissão.
 - A deserção comum (art. 187) consuma-se à zero hora do nono dia consecutivo de ausência desautorizada do militar.
 - Os oito primeiros dias de afastamento do militar configuram o período de graça, constituindo apenas transgressão disciplinar de ausência.
-- A lavratura do Termo de Deserção tem natureza meramente declaratória, não impedindo a consumação do crime pelo simples decurso do prazo legal.
+- O Termo de Deserção formaliza o crime já consumado e tem caráter de instrução provisória (CPPM, arts. 451 e 452), não impedindo a consumação do crime pelo simples decurso do prazo legal.
 - Telefonemas ou contatos informais não suspendem nem interrompem o prazo do período de graça da deserção.
 - A apresentação voluntária em até oito dias da consumação reduz a pena de metade; entre oito e sessenta dias, reduz de um terço (art. 189).
 - A deserção especial (art. 190) não possui período de graça, consumando-se no momento exato da partida da aeronave, embarcação ou tropa.

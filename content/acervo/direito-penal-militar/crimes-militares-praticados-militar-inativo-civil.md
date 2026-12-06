@@ -65,21 +65,21 @@ Em contrapartida, o artigo 125, § 4º, da Constituição dispõe taxativamente 
 
 O caput do artigo 9º, inciso III, exige que o crime seja praticado contra as instituições militares. Esses delitos abrangem as matérias do inciso I e do inciso II do CPM, desde que preenchidas as condições de suas alíneas. Trata-se de hipótese expressa de tipicidade indireta.
 
-Diante da expressão "contra as instituições militares", surgiu controvérsia sobre a necessidade de intenção deliberada de atingir a corporação. A jurisprudência dos Tribunais Superiores dividiu-se em duas correntes:
+Diante da expressão "contra as instituições militares", surgiu controvérsia sobre o que é preciso demonstrar, além do enquadramento numa alínea, para que o fato praticado por civil ou inativo seja crime militar. Não há súmula nem tese vinculante que resolva o ponto; há duas tendências, resumidas a seguir.
 
-A tabela comparativa a seguir evidencia o contraste entre as orientações jurisprudenciais sobre a exigência do elemento subjetivo na ofensa institucional.
+A tabela comparativa a seguir evidencia o contraste entre as duas leituras.
 
-| Corrente | Principais defensores | Pressuposto exigido | Consequência prática |
+| Leitura | Onde aparece | Pressuposto exigido | Consequência prática |
 | --- | --- | --- | --- |
-| 1ª Corrente (Subjetiva) | Supremo Tribunal Federal e doutrina de Cícero Coimbra Neves | Exige intenção deliberada (*animus*) de ofender, frustrar ou desmoralizar a Força Militar | Sem o dolo específico de afrontar a instituição militar, a conduta desloca-se para a Justiça Comum |
-| 2ª Corrente (Objetiva) | Superior Tribunal Militar (STM) e Ministério Público Militar | A ofensa é presumida a partir do enquadramento formal nas hipóteses das alíneas do art. 9º, III | Basta a prática da conduta em local militar ou contra tropa para configurar o crime militar |
+| Restritiva | Julgados do STF e parte da doutrina | Ofensa, ao menos potencial, à integridade, à dignidade ou ao funcionamento da instituição militar; parte da doutrina fala em intenção de atingi-la | Sem essa ofensa, o fato tende a ser tratado como crime comum |
+| Ampliativa | Julgados do STM | O enquadramento nas alíneas do art. 9º, III, já indica a ofensa à instituição | O enquadramento na alínea basta, em regra, para o crime militar |
 
-O Supremo Tribunal Federal, em reiterados julgados de suas Turmas, sedimentou a tese de que a locução "contra as instituições militares" constitui elemento subjetivo especial do tipo. Para a Corte Suprema, a simples condição de militar da vítima não basta para configurar crime militar quando o autor é civil ou inativo. É indispensável demonstrar a intenção de atingir, enfraquecer ou desmoralizar a instituição armada ou a função exercida. Sem esse dolo específico, o fato é crime comum.
+Em julgados de suas Turmas, o Supremo Tribunal Federal tem tratado o julgamento de civil pela Justiça Militar da União em tempo de paz como excepcional e interpretado o art. 9º, III, de modo restritivo: a simples condição de militar da vítima não basta, e é preciso que a conduta afete, ao menos potencialmente, a instituição militar ou a função exercida. A jurisprudência do STF não é uniforme (há decisões que mantiveram civis na Justiça Militar, como em casos de desacato a militar em serviço), e o tema depende do caso.
 
-Em sentido contrário, o Superior Tribunal Militar adota a teoria da ofensa objetiva presumida. Para o tribunal militar, o legislador já presumiu a ofensa institucional ao descrever as alíneas do inciso III. Desse modo, se o civil ou inativo atenta contra o patrimônio administrado ou invade local militar, o crime militar estará configurado formalmente. Não se exige a demonstração de dolo específico.
+Em sentido oposto, julgados do Superior Tribunal Militar tendem a considerar que o legislador já indicou a ofensa institucional ao descrever as alíneas do inciso III. Desse modo, se o civil ou inativo atenta contra o patrimônio sob administração militar ou age em local militar contra militar em serviço, o crime militar estaria configurado, sem exigência de intenção especial.
 
-> [!jurisprudencia] STF e STM, Divergência sobre ofensa institucional
-> Enquanto o STF entende que a lesão culposa provocada por motorista civil em viatura militar em via pública constitui crime comum de trânsito pela ausência de dolo de menoscabar a Força, o STM reconhece a competência da Justiça Militar da União, reputando que a danificação culposa de viatura militar lesa o patrimônio e a operacionalidade das Forças Armadas. Nas provas, atente para o texto do enunciado: se for cobrada a literalidade da lei ou julgados do STM, adota-se a corrente objetiva; se mencionada jurisprudência do STF, prestigia-se a tese subjetiva do dolo específico.
+> [!jurisprudencia] STF e STM, divergência sobre a ofensa institucional
+> Diante de um mesmo fato praticado por civil (por exemplo, dano a bem militar ou agressão a militar), a leitura restritiva, mais frequente no STF, examina se houve ofensa real ou potencial à instituição, e a leitura ampliativa, mais frequente no STM, se contenta com o enquadramento na alínea. Em questão objetiva, atente para o que o enunciado pede: o texto da lei, a posição do STM ou a do STF.
 
 ## Artigo 9º, inciso III, alínea a: patrimônio e ordem administrativa
 
@@ -202,7 +202,7 @@ flowchart TD
 - A Justiça Militar da União detém competência constitucional plena para julgar civis que cometam crimes militares contra as Forças Armadas (CF, art. 124).
 - O integrante da reserva não remunerada é tratado juridicamente como civil para todos os fins do Direito Penal Militar.
 - O militar inativo que presta tarefa por tempo certo na administração militar equipara-se ao militar da ativa (art. 12 do CPM), submetendo-se aos incisos I e II do artigo 9º.
-- O STF exige dolo específico de afrontar a instituição militar no artigo 9º, inciso III; o STM adota a teoria da ofensa objetiva presumida a partir da adequação típica às alíneas.
+- No artigo 9º, inciso III, julgados do STF tendem a exigir ofensa, ao menos potencial, à instituição militar; julgados do STM tendem a considerar suficiente o enquadramento nas alíneas. Não há súmula sobre o tema.
 - Na alínea a, o cometimento de crime de civil contra civil no interior de estabelecimento militar federal (como Colégio Militar) atrai a competência da Justiça Militar da União pela lesão à ordem administrativa militar.
 - A Lei nº 14.688/2023 atualizou a alínea b, trocando a menção anacrônica a ministérios militares pela referência ao servidor público das instituições militares ou da Justiça Militar, desde que no exercício de função ligada ao cargo.
 - A atuação das Forças Armadas nas operações de preservação da ordem pública e GLO constitui função de natureza militar (art. 142 da CF), submetendo agressões de civis contra a tropa à jurisdição da Justiça Militar da União (alínea d).

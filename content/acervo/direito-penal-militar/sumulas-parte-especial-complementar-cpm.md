@@ -51,7 +51,7 @@ Súmula é enunciado que resume entendimento jurisprudencial. Uma súmula comum 
 
 | Enunciado | Núcleo do entendimento | Limite útil para a prova |
 | --- | --- | --- |
-| STF 298 | A lei pode sujeitar civil à Justiça Militar, em tempo de paz, em crimes contra segurança externa ou instituições militares | Enunciado antigo; não amplia por si só a competência constitucional vigente |
+| STF 298 | Restritivo: o legislador ordinário só pode submeter civil à Justiça Militar, em tempo de paz, nos crimes contra a segurança externa do País ou contra as instituições militares | Enunciado anterior a 1988; é um limite, não uma autorização ampla, e a Justiça Militar estadual não julga civis (CF, art. 125, § 4º) |
 | STF 297 | Tratava do policial militar estadual em função policial civil | É anterior à Constituição de 1988; não use sem confrontar com o regime constitucional atual |
 | STF 555 | Conflito entre juiz de direito e Justiça Militar local é decidido pelo Tribunal de Justiça | Não atribuir automaticamente ao STJ |
 | SV 36 | Civil acusado de falsificar CIR ou CHA, mesmo expedidas pela Marinha, é julgado pela Justiça Federal comum | O documento naval não transforma o acusado civil em jurisdicionado militar |
@@ -60,9 +60,9 @@ Súmula é enunciado que resume entendimento jurisprudencial. Uma súmula comum 
 | STJ 78 | Justiça Militar julga policial militar por crime militar ainda que o fato ocorra em outra unidade da Federação | O local, isoladamente, não descaracteriza o crime militar |
 | STJ 90 | Justiça Militar julga o crime militar; Justiça Comum julga crime comum simultâneo | Não confundir conexão fática com unidade de competência |
 | STJ 75 | Justiça Comum Estadual julga PM acusado de promover ou facilitar fuga de preso de estabelecimento penal | A qualidade de militar não converte automaticamente o tipo comum em militar |
-| STJ 172 | Texto antigo sobre abuso de autoridade cometido por militar em serviço | A ampliação do art. 9º do CPM pela Lei 13.491/2017 exige reexaminar a aplicação do enunciado; não tratá-lo como regra atual irrestrita |
+| STJ 172 | Justiça Comum julga militar por crime de abuso de autoridade, ainda que praticado em serviço | Não foi cancelada, mas seu fundamento (o abuso de autoridade não estava no CPM) foi atingido pela Lei 13.491/2017, que permite crime militar com tipo da lei penal comum (art. 9º, II); a doutrina e a jurisprudência predominante a consideram superada; não a trate como regra atual irrestrita |
 | STJ 192 | Execução de pena da Justiça Militar em estabelecimento estadual cabe ao juízo estadual de execução | A execução pode ser atribuída a juízo distinto daquele que condenou |
-| STJ 47 | Enunciado apoiado em redação antiga da alínea “f” do art. 9º, II, do CPM | A alínea foi revogada; não usar o enunciado para afirmar competência militar atual |
+| STJ 47 | Justiça Militar julgava crime de militar contra civil com arma da corporação, mesmo fora de serviço (base: alínea “f” do art. 9º, II, do CPM) | A alínea foi revogada pela Lei 9.299/1996; o enunciado perdeu a base legal e não serve para afirmar competência militar atual |
 
 A Súmula 711 do STF trata da lei penal mais grave aplicada a crime continuado ou permanente quando sua vigência antecede o fim da continuidade ou permanência. A Súmula 231 do STJ registra que atenuante não reduz a pena abaixo do mínimo legal. Elas são lembradas aqui apenas como revisão de assuntos de parte geral, sem substituir o estudo de suas condições de aplicação.
 

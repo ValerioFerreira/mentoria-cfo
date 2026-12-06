@@ -151,12 +151,14 @@ Em contrapartida, excluem-se do conceito tutelado os estabelecimentos de hospeda
 ### Causas legais de entrada lícita (§ 3º)
 
 O § 3º estabelece que a entrada ou permanência em casa alheia não caracteriza crime nas seguintes circunstâncias:
-1. **Durante o dia:** com observância das formalidades da lei, para cumprir mandado judicial de prisão ou diligência determinada por autoridade militar;
-2. **A qualquer hora do dia ou da noite:** para prestar socorro a vítimas de desastres ou quando estiver sendo praticada infração penal no recinto (flagrante delito) ou na sua iminência inequívoca.
+1. **Durante o dia:** com observância das formalidades legais, para efetuar prisão ou outra diligência em cumprimento de lei ou regulamento militar;
+2. **A qualquer hora do dia ou da noite:** para acudir vítima de desastre ou quando alguma infração penal está sendo ali praticada ou na iminência de o ser.
+
+O inciso I deve ser lido com o art. 5º, XI, da Constituição: a casa só pode ser penetrada sem consentimento do morador em flagrante delito, desastre ou para prestar socorro (a qualquer hora) ou, durante o dia, por determinação judicial. Assim, fora dessas hipóteses, a prisão ou diligência no interior da casa exige mandado judicial; ordem de autoridade militar ou previsão de regulamento, sozinhas, não bastam.
 
 | Circunstância de Ingresso | Horário Permitido | Requisitos Normativos Indispensáveis |
 |---|---|---|
-| **Cumprimento de Mandado / Prisão** | Apenas durante o dia | Formalidades legais e ordem fundamentada da autoridade |
+| **Prisão ou outra diligência** | Apenas durante o dia | Formalidades legais e, pela CF (art. 5º, XI), determinação judicial |
 | **Socorro em caso de Desastre** | Dia ou noite | Perigo concreto iminente à vida ou saúde dos moradores |
 | **Flagrante Delito** | Dia ou noite | Infração penal em curso ou na iminência imediata de consumação |
 
@@ -185,4 +187,4 @@ A tabela consolida a disciplina dogmática dos crimes contra a liberdade no CPM:
 - O duelo (art. 224) consuma-se com o simples desafio ou aceitação entre militares; lesões ou morte absorvem o tipo formal.
 - O sequestro ou cárcere privado (art. 225) comina reclusão de 2 a 5 anos nas formas agravadas do § 1º e até 30 anos se sobrevier morte culposa (§ 3º).
 - A violação de domicílio (art. 226) qualifica-se no repouso noturno, por arrombamento ou concurso de agentes, e eleva-se em um terço se praticada por militar com abuso de poder.
-- O ingresso em casa alheia sem autorização é lícito a qualquer hora para socorro ou em flagrante delito; mandados de prisão exigem período diurno.
+- O ingresso em casa alheia sem autorização é lícito a qualquer hora para socorro ou em flagrante delito; prisão ou diligência exigem período diurno e, pela CF (art. 5º, XI), determinação judicial.

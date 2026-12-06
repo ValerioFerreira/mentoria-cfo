@@ -39,7 +39,7 @@ flowchart TD
 
 No desenho institucional da Justiça Militar da União e das Justiças Militares estaduais, a titularidade originária para iniciar o processo criminal pertence com exclusividade ao Ministério Público (Ministério Público Militar na esfera federal e Ministério Público do Estado nas corporações estaduais). A peça inaugural acusatória é a denúncia, formulada sempre que presentes os elementos constitutivos de justa causa (prova da materialidade delitiva e indícios suficientes de autoria).
 
-O parágrafo único do art. 121 introduziu expressamente na codificação militar a garantia constitucional da ação penal privada subsidiária da pública (art. 5º, inciso LIX, da CF/88). Trata-se de modalidade subsidiária e excepcionalíssima: a vítima ou seu representante legal somente adquire legitimidade extraordinária para ajuizar queixa-crime subsidiária quando o órgão do Ministério Público Militar permanecer inerte, deixando transcorrer integralmente o prazo legal sem oferecer denúncia, sem requisitar diligências e sem promover o arquivamento formal do inquérito policial militar.
+O parágrafo único do art. 121 introduziu expressamente na codificação militar a garantia constitucional da ação penal privada subsidiária da pública (art. 5º, inciso LIX, da CF/88). Trata-se de modalidade subsidiária e excepcionalíssima: a vítima ou seu representante legal somente adquire legitimidade extraordinária para ajuizar queixa-crime subsidiária quando o órgão do Ministério Público permanecer inerte, deixando transcorrer o prazo legal sem oferecer denúncia. O art. 121 não detalha o que é inércia; aplica-se o entendimento firmado para a regra equivalente do processo comum (art. 29 do CPP): se, no prazo, o Ministério Público requisita diligências ou pede o arquivamento do inquérito, não há inércia e a queixa subsidiária não cabe.
 
 ## Modalidades de ação penal militar e a regra da incondicionada
 
@@ -71,10 +71,10 @@ A exigência legal de requisição restringe-se aos crimes contra a segurança e
 
 A autoridade competente para expedir o ato requisitório varia segundo a condição funcional do agente:
 1. **Agente militar (arts. 136 a 141)**: a ação penal depende de requisição do respectivo **Comando da Força** (Comando da Marinha, Comando do Exército ou Comando da Aeronáutica) a que o militar estiver subordinado. A reforma de 2023 suprimiu a arcaica referência a "Ministério Militar".
-2. **Agente civil no art. 141 sem concurso de militar**: a requisição compete com exclusividade ao **Ministro da Justiça**, por se tratar de civil desprovido de subordinação hierárquica às Forças Armadas.
+2. **Agente civil no art. 141 sem concurso de militar**: a requisição compete com exclusividade ao **Ministério da Justiça**, por se tratar de civil desprovido de subordinação hierárquica às Forças Armadas.
 
 > [!pegadinha] Terminologia Técnica: Requisição versus Representação
-> Nas provas, é comum a substituição capciosa do termo legal. A legislação militar exige **requisição** (que constitui ato político-administrativo de natureza vinculante), e não "representação" da vítima nem "autorização" presidencial. Sem a juntada formal da requisição nos autos, o Ministério Público Militar carece de legitimidade processual para oferecer a denúncia nos crimes dos arts. 136 a 141.
+> É comum a troca do termo legal. A legislação militar exige **requisição** (ato político-administrativo que funciona como condição de procedibilidade), e não "representação" da vítima nem "autorização" presidencial. A requisição autoriza a acusação, mas não obriga o Ministério Público a denunciar: ele continua livre para avaliar a justa causa. Sem a requisição, a denúncia não pode ser oferecida nos crimes dos arts. 136 a 141.
 
 ## Mapa da seção
 
@@ -97,4 +97,4 @@ flowchart TD
 4. **Inexistência de representação**: o direito penal militar não acolhe a ação pública condicionada à representação do ofendido.
 5. **Hipóteses de requisição (art. 122)**: incide unicamente nos crimes contra a segurança externa do país (arts. 136 a 141 do CPM).
 6. **Autoridades requisitantes**: cabe ao Comando da Força Armada do réu militar ou ao Ministério da Justiça quando o réu for civil no art. 141 sem coautor militar.
-7. **Natureza da requisição**: configura verdadeira condição objetiva de procedibilidade, sem a qual a denúncia não pode ser validamente ofertada.
+7. **Natureza da requisição**: configura condição de procedibilidade, sem a qual a denúncia não pode ser validamente ofertada; não vincula o Ministério Público, que pode deixar de denunciar se faltar justa causa.

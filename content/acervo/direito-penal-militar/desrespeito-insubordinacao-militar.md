@@ -109,7 +109,7 @@ O núcleo consiste em recusar cumprimento a ordem direta de superior hierárquic
 
 O Código Penal Militar não acolhe o princípio da obediência cega. O dever de cumprimento alcança exclusivamente a ordem legal. Se o superior emite determinação manifestamente criminosa ou manifestamente ilegal (como torturar um suspeito detido ou fraudar boletim de ocorrência), o subordinado tem o dever jurídico de não cumpri-la, sem que incorra no artigo 163. A ordem precisa atender aos requisitos essenciais do ato administrativo: competência da autoridade emissora, forma adequada e finalidade pública.
 
-Além disso, a ordem deve versar sobre assunto ou matéria de serviço militar. Se o superior determina a prática de ato legal de natureza estritamente privada ou alheia ao serviço da corporação (como lavar o automóvel particular do comandante), a recusa não é criminosa. Se a ordem legal não se refere a matéria de serviço, mas possui respaldo funcional genérico, a eventual recusa pode configurar o delito comum de desobediência (CPM, art. 301), mas não a recusa de obediência militar do artigo 163.
+Além disso, a ordem deve versar sobre assunto ou matéria de serviço militar. Se o superior determina a prática de ato legal de natureza estritamente privada ou alheia ao serviço da corporação (como lavar o automóvel particular do comandante), a recusa não é criminosa. Se a ordem legal não se refere a matéria de serviço, mas possui respaldo funcional genérico, a eventual recusa pode configurar o crime militar de desobediência (CPM, art. 301: desobedecer a ordem legal de autoridade militar), de natureza genérica e pena menor, mas não a recusa de obediência militar do artigo 163.
 
 Trata-se de crime de mão própria e unissubjetivo. Se houver recusa coletiva concertada de dois ou mais militares, a conduta atinge maior gravidade e transmuda-se no crime de motim (art. 149, I).
 
@@ -118,7 +118,7 @@ Trata-se de crime de mão própria e unissubjetivo. Se houver recusa coletiva co
 A figura delitiva prevista no artigo 164 do Código Penal Militar sanciona a conduta de quem resiste passivamente ou contraria determinações comunicadas pelo militar em posto de sentinela, estabelecendo pena de detenção de seis meses a um ano sob cláusula de subsidiariedade expressa.
 
 > [!atencao] Natureza da ordem da sentinela
-> A sentinela não cria a ordem militar; ela é a executora e transmissora de determinação geral originada do comando da unidade militar ou do oficial de dia. Por isso, a ordem tem natureza impessoal e vinculada ao serviço de segurança da instalação. Qualquer pessoa pode figurar no polo ativo, inclusive civil ou militar que ostente posto ou graduação superior à da sentinela.
+> A sentinela não cria a ordem militar; ela é a executora e transmissora de determinação geral originada do comando da unidade militar ou do oficial de dia. Por isso, a ordem tem natureza impessoal e vinculada ao serviço de segurança da instalação. O art. 164 não restringe o sujeito ativo ("opor-se às ordens da sentinela"), e a doutrina admite como autor o militar de posto ou graduação superior à da sentinela, porque a ordem não é dela, e sim do comando. O civil também pode praticá-lo, mas só há crime militar se o fato se enquadrar numa das alíneas do art. 9º, III (por exemplo, em lugar sujeito à administração militar, contra militar da ativa no exercício da função); na esfera estadual, o civil não é julgado pela Justiça Militar (CF, art. 125, § 4º).
 
 O crime é subsidiário em relação à resistência (art. 177) e à violência contra militar de serviço (art. 158). Se o militar opõe-se verbalmente ou por desobediência simples, responde pelo artigo 164; se emprega força física ou violência contra a sentinela, responde pelo artigo 158.
 
@@ -151,7 +151,7 @@ A tabela comparativa a seguir sintetiza os tipos de insubordinação estudados:
 | Crime de Insubordinação | Dispositivo | Sujeito Ativo | Conduta Principal | Sanção Penal Básica |
 | --- | --- | --- | --- | --- |
 | Recusa de obediência | Art. 163 | Militar subordinado | Recusar ordem legal de serviço | Detenção de 1 a 2 anos |
-| Oposição a sentinela | Art. 164 | Militar (mesmo superior) ou civil | Opor-se a ordens da guarda | Detenção de 6 meses a 1 ano |
+| Oposição a sentinela | Art. 164 | Militar (mesmo superior) ou civil (este, nas hipóteses do art. 9º, III) | Opor-se a ordens da guarda | Detenção de 6 meses a 1 ano |
 | Reunião ilícita | Art. 165 | Militares reunidos | Promover ou integrar debate censório | Promotor: 6m a 1a; Membro: 2m a 6m |
 | Publicação ou crítica | Art. 166 | Militar em atividade | Publicar ato oficial ou criticar governo | Detenção de 2 meses a 1 ano |
 
@@ -177,6 +177,6 @@ O quadro a seguir resume a estrutura geral das infrações de desrespeito e insu
 - O despojamento desprezível (art. 162) exige ânimo especial de vilipêndio e só pode ser praticado em relação ao fardamento, insígnia ou medalha do próprio autor.
 - A insubordinação é gênero no Código Penal Militar que compreende quatro espécies: recusa de obediência, oposição a ordem de sentinela, reunião ilícita e crítica indevida.
 - Na recusa de obediência (art. 163), o militar não é obrigado a cumprir ordem manifestamente ilegal.
-- O crime de oposição a ordem de sentinela (art. 164) pode ser cometido por qualquer pessoa, inclusive por superior hierárquico da sentinela.
+- O crime de oposição a ordem de sentinela (art. 164) pode ser cometido por qualquer militar, inclusive por superior hierárquico da sentinela, e por civil quando o fato se enquadrar no art. 9º, III.
 - Na reunião ilícita (art. 165), a pena cominada ao promotor (seis meses a um ano) é superior à do mero participante (dois a seis meses).
 - O crime de publicação ou crítica indevida (art. 166) permanece plenamente em vigor quanto à crítica a atos e resoluções do Governo, em razão do veto à Lei 14.688/2023.

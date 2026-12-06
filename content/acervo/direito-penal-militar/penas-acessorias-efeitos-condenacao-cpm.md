@@ -91,8 +91,10 @@ Historicamente, controvertia-se na doutrina e nos tribunais sobre a aplicação 
 Essa controvérsia jurídica foi definitivamente pacificada pelo Supremo Tribunal Federal no julgamento do **Tema 1200 da Repercussão Geral** (Recurso Extraordinário com Agravo nº 1.320.744/DF), oportunidade em que a Suprema Corte fixou as seguintes teses de observância obrigatória:
 
 > [!bizu] Teses Vinculantes do Tema 1200 do STF
-> 1. A perda da graduação da praça militar pode ser decretada pelo juiz competente na própria sentença condenatória criminal, como efeito secundário da condenação, quer em crime militar (art. 102 do CPM), quer em crime comum (art. 92, I, *b*, do CP comum).
-> 2. A competência atribuída ao Tribunal de Justiça Militar estadual ou ao Tribunal de Justiça do Estado pelo art. 125, § 4º, da Constituição de 1988 refere-se a processo autônomo instaurado por representação do Ministério Público, o qual não afasta nem anula a possibilidade de decretação incidental da perda de graduação pelo juiz na própria sentença condenatória penal transitada em julgado.
+> 1. A própria sentença que condena a praça pode declarar, como efeito secundário, a perda da graduação: com base no art. 102 do CPM, se o crime é militar, e no art. 92, I, "b", do Código Penal, se o crime é comum.
+> 2. Pelo art. 125, § 4º, da Constituição, cabe ao Tribunal de Justiça Militar (nos estados que o têm) ou ao Tribunal de Justiça julgar, em processo próprio aberto por representação do Ministério Público, a perda do posto e da patente do oficial e a da graduação da praça já condenados, seja o crime militar ou comum.
+>
+> (Paráfrase das teses aprovadas pelo Plenário em junho de 2023; leia as duas juntas: a primeira autoriza a perda da graduação na própria sentença; a segunda mantém a via do processo autônomo no tribunal, para oficiais e praças.)
 
 A decisão do STF fortaleceu a resposta punitiva estatal, admitindo que o magistrado militar condene a praça e determine concomitantemente sua exclusão da corporação militar estadual ou federal, desde que a reprimenda imposta supere dois anos de privação da liberdade.
 
@@ -191,7 +193,7 @@ flowchart TD
 
 1. **Catálogo do art. 98**: elenca taxativamente as penas acessórias militares, incluindo perda de posto, exclusão das praças, perda da função, inabilitação de 2 a 20 anos e incapacidade familiar.
 2. **Perda de posto e patente (art. 99)**: reservada aos oficiais com pena superior a dois anos, dependendo exclusivamente de representação do Ministério Público perante o STM ou Tribunal de Justiça estadual.
-3. **Tema 1200 do STF**: fixou que a perda da graduação da praça militar pode ser decretada na própria sentença pelo juiz singular militar, não afastando a via autônoma perante o Tribunal.
+3. **Tema 1200 do STF**: fixou que a sentença que condena a praça pode declarar, como efeito secundário, a perda da graduação, por crime militar (art. 102 do CPM) ou comum (art. 92, I, "b", do CP), sem afastar o processo autônomo no tribunal competente (CF, art. 125, § 4º), qualquer que seja a natureza do crime.
 4. **Inabilitação funcional (art. 104)**: exige condenação à reclusão superior a quatro anos com quebra do dever militar, operando por dois a vinte anos contados do término da pena carcerária.
 5. **Incapacidade familiar pós-2023**: exige crime doloso apenado com reclusão praticado contra filho, tutelado ou companheiro titular do mesmo poder familiar, motivada no melhor interesse do menor.
 6. **Declaração expressa (art. 107)**: em regra a pena acessória exige expressa motivação, ressalvadas a perda de posto, perda da função do civil com mais de dois anos e direitos políticos.
