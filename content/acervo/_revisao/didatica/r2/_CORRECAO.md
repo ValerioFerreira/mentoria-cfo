@@ -84,3 +84,13 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 - 05/12: corretores com poucas páginas reabertas em achados MEDIA/BAIXA (anotado em cada registro); 3 seções de Biologia
   com Fixação de 2 questões (aviso antigo) e coração com 2 após retirada de tec_701558.
 - 05/12: Planalto recusou conexão num lote; a cópia oficial em pipeline/.cache/leis-oficiais serviu de fonte.
+
+## Segunda fila (06/12/2026): FIXACAO ALTA e DUVIDA MEDIA
+A primeira fila (todos os 719 ERRO e as DUVIDA ALTA; 403 seções) terminou em 06/12. A segunda trata, por seção, os achados
+FIXACAO de prioridade ALTA (comentário/nota errada, questão com duas respostas; cobertura fica ADIADA) e DUVIDA MEDIA:
+308 seções. Briefing: `pipeline/briefs/acervo-correcao-fila2.md`; fila: `acervo_correcoes.py --fila2 --status|--pendentes|--achados`;
+registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_EXPLICARIA ficam para a Fase C.
+
+| Lote | Seções | Início | Situação |
+|---|---|---|---|
+| direito-administrativo__f2-01 | 18 | 06/12 | em andamento |
