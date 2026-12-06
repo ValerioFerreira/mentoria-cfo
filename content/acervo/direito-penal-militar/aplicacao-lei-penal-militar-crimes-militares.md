@@ -225,7 +225,7 @@ Para atender à qualificação de **lugar sujeito à administração militar**, 
 3. **Segurança e guarnição**: presença de postos de guarda, sentinelas ou defensas físicas militares visíveis.
 
 > [!pegadinha] Próprio Nacional Residencial (PNR)
-> O Próprio Nacional Residencial (PNR), imóvel funcional destinado à habitação familiar particular do militar, **não constitui lugar sujeito à administração militar**. Trata-se de asilo inviolável domiciliar (CF, art. 5º, XI). Infrações praticadas em seu interior submetem-se à Justiça Comum. Postos bancários e cantinas comerciais terceirizadas no quartel também não caracterizam local militar.
+> O Próprio Nacional Residencial (PNR) é imóvel funcional destinado à habitação familiar do militar e, por dentro, é domicílio protegido pela inviolabilidade (CF, art. 5º, XI). Não há tese firme dos tribunais sobre ser ou não lugar sujeito à administração militar: parte da doutrina o exclui desse conceito, e a solução depende do caso (quem são os envolvidos, se o fato atinge a instituição militar). Não presuma automaticamente a competência da Justiça Militar só porque o fato ocorreu em vila ou imóvel funcional.
 
 Por outro lado, uma base operacional avançada montada em tendas de campanha pelo Corpo de Bombeiros Militar para coordenar socorros públicos, guarnecida e sob comando de oficial, é considerada lugar sujeito à administração militar.
 

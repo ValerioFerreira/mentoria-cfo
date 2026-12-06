@@ -70,7 +70,7 @@ O artigo 175 tipifica a violência contra inferior, punindo o militar que empreg
 
 A única excludente legal expressa para essa conduta repousa no artigo 42, parágrafo único, do Código Penal Militar: não há crime quando o comandante de embarcação, aeronave ou praça de guerra, sob perigo iminente ou grave calamidade, compele subordinados por meios violentos a executar manobras urgentes indispensáveis para salvar vidas ou evitar a destruição da unidade.
 
-Por sua vez, o artigo 176 tipifica a ofensa aviltante a inferior, punida com detenção de um a dois anos. Cuida-se da violência que, pela sua própria natureza ou pelo meio utilizado, possui como objetivo primário humilhar moralmente o subordinado perante terceiros (como desferir bofetadas com luvas, puxões de orelha infantis ou agressões vexatórias). Se não for comprovado o propósito de ultraje moral, a conduta desclassifica-se para a violência simples do artigo 175.
+Por sua vez, o artigo 176 tipifica a ofensa aviltante a inferior, punida com detenção de um a dois anos. Cuida-se do ato de violência que, pela sua própria natureza ou pelo meio utilizado, seja considerado aviltante, isto é, humilhante para o subordinado (como desferir bofetadas com luvas, puxões de orelha infantis ou agressões vexatórias). O caráter aviltante é aferido pela natureza do ato ou pelo meio, e não por uma finalidade especial descrita no tipo; basta que o dolo do agente abranja esse caráter. Se a violência não tiver natureza nem meio aviltante, a conduta enquadra-se na violência simples do artigo 175.
 
 ```mermaid Diferenciação entre abusos de poder e agressões a subordinados
 flowchart TD
@@ -78,7 +78,7 @@ flowchart TD
   B -- Sim --> C[Rigor excessivo art. 174: Detenção 1 a 2 anos]
   B -- Não --> D{Houve emprego de agressão física?}
   D -- Violência física pura --> E[Violência contra inferior art. 175: Detenção 3 meses a 2 anos]
-  D -- Violência com ânimo de humilhação moral --> F[Ofensa aviltante art. 176: Detenção 1 a 2 anos]
+  D -- Violência aviltante pela natureza ou pelo meio --> F[Ofensa aviltante art. 176: Detenção 1 a 2 anos]
   
   E --> G{Resultou lesão ou morte?}
   F --> G
@@ -106,7 +106,7 @@ O artigo 177 apresenta duas formas qualificadas de suma importância para provas
 1. **Frustração do ato legal (§ 1º)**: se, em virtude da resistência violenta ou ameaçadora oposta pelo agente, a autoridade pública não consegue dar cumprimento ao ato legal que determinara, a pena eleva-se substancialmente para reclusão de dois a quatro anos.
 2. **Resultado morte (§ 1º-A)**: inovação de grande relevo inserida pela Lei 14.688/2023, estabelecendo pena de reclusão de seis a vinte anos se da conduta de resistência resultar o falecimento do executor ou de terceiro que o auxiliava.
 
-Além disso, o parágrafo 2º comina a regra do cúmulo material obrigatório: as penas da resistência básica ou qualificada aplicam-se sem prejuízo das penas relativas à violência física efetivamente perpetrada (como as lesões corporais causadas no policial que executava a diligência).
+Além disso, o parágrafo 2º comina a regra do cúmulo material obrigatório: as penas da resistência básica ou qualificada aplicam-se sem prejuízo das penas relativas à violência física efetivamente perpetrada (como as lesões corporais causadas no policial que executava a diligência). O § 2º menciona só o caput e o § 1º: não manda somar a pena da violência à forma com resultado morte do § 1º-A.
 
 > [!exemplo]
 > Durante patrulhamento em Recife, uma guarnição da Polícia Militar aborda um militar que transporta munições desautorizadas em veículo. Ao ser cientificado de sua prisão em flagrante por porte ilegal, o militar reage com violência desferindo socos e coronhadas nos componentes da viatura policial. Em virtude do tumulto e das agressões, o militar consegue evadir-se do local, impedindo a consumação da prisão. O agente responde pelo crime de resistência qualificada pela não execução do ato (art. 177, § 1º), em cúmulo material com as sanções de lesão corporal (CPM, art. 209).
@@ -123,7 +123,7 @@ O artigo 178 incrimina a ação de terceiro que auxilia pessoa sob custódia leg
 > Promover ou facilitar a fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva:
 > Pena - detenção, de seis meses a dois anos.
 > § 1º Se o crime é praticado a mão armada, ou por mais de uma pessoa, ou mediante arrombamento: Pena - reclusão, de dois a seis anos.
-> § 2º As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
+> § 2º Se há emprego de violência contra pessoa, aplica-se também a pena correspondente à violência.
 > § 3º Se o crime é praticado por pessoa sob cuja guarda, custódia ou condução está o preso ou internado: Pena - reclusão, até quatro anos.
 
 O tipo pune tanto quem promove (planeja e deflagra a fuga) quanto quem facilita (colabora pontualmente para o sucesso da evasão). As qualificadoras incidem se o crime for executado com uso de arma própria ou imprópria, mediante concurso de duas ou mais pessoas, por arrombamento físico das instalações, ou pelo agente público que ostentava o dever legal específico de vigilância e custódia do preso (§ 3º).
@@ -131,7 +131,7 @@ O tipo pune tanto quem promove (planeja e deflagra a fuga) quanto quem facilita 
 > [!jurisprudencia] STJ, Súmula 75
 > O julgamento de policial militar acusado de promover ou facilitar a fuga de detento em presídio comum pertence à Justiça Comum Estadual, e não à Justiça Militar.
 
-A fixação da competência nos crimes de facilitação de fuga depende do local da custódia. O entendimento consagrado na Súmula 75 do Superior Tribunal de Justiça estabelece que, se o policial militar facilita a fuga de detento recolhido em presídio ou penitenciária pública comum, a competência é da Justiça Comum Estadual. Para que o fato configure crime militar perante a Justiça Militar estadual, é indispensável que o estabelecimento seja militar (presídio militar de corporação) ou que o preso esteja sob escolta estritamente militar no momento da fuga.
+A fixação da competência nos crimes de facilitação de fuga depende do local da custódia. O entendimento consagrado na Súmula 75 do Superior Tribunal de Justiça estabelece que, se o policial militar facilita a fuga de detento recolhido em presídio ou penitenciária pública comum, a competência é da Justiça Comum Estadual. A súmula trata de fuga de estabelecimento penal comum; quando o preso está sob custódia militar (por exemplo, recolhido em presídio militar da corporação), o fato pode configurar o crime militar do art. 178, a ser examinado conforme o caso.
 
 O artigo 179 cuida da fuga culposa: pune com detenção de três meses a um ano quem deixa fugir, por culpa in vigilando, pessoa legalmente presa confiada à sua guarda.
 
@@ -181,7 +181,7 @@ O quadro abaixo sintetiza os principais eixos normativos estudados relativos aos
 | Conservação ilegal | Art. 168 | Reter função após ordem legítima de saída | Detenção de 1 a 3 anos | Pressupõe investidura originária regular |
 | Rigor excessivo | Art. 174 | Exceder faculdade regulamentar de punir | Detenção de 1 a 2 anos | Subsidiário a lesão corporal ou homicídio |
 | Violência contra inferior | Art. 175 | Agredir fisicamente subordinado militar | Detenção de 3 meses a 2 anos | Aplica excludente de emergência do art. 42 p. único |
-| Ofensa aviltante | Art. 176 | Violência com ânimo de humilhação moral | Detenção de 1 a 2 anos | Exige elemento subjetivo especial de aviltar |
+| Ofensa aviltante | Art. 176 | Violência aviltante pela natureza ou pelo meio | Detenção de 1 a 2 anos | Caráter aviltante aferido pela natureza do ato ou pelo meio |
 | Resistência | Art. 177 | Opor-se com violência à execução de ato legal | Detenção de 6 meses a 2 anos | Qualifica com morte (6 a 20 anos, Lei 14.688/2023) |
 | Fuga facilitada | Art. 178 | Auxiliar fuga de preso sob custódia militar | Detenção de 6 meses a 2 anos | Súmula 75 do STJ: presídio comum é Justiça Comum |
 | Fuga culposa | Art. 179 | Deixar preso fugir por negligência funcional | Detenção de 3 meses a 1 ano | Só atinge preso; não pune fuga de internado |
@@ -195,7 +195,7 @@ O quadro abaixo sintetiza os principais eixos normativos estudados relativos aos
 - O crime de conservação ilegal de comando (art. 168) pressupõe que o militar assumiu a função legitimamente e recusa-se a transferi-la após ordem de substituição.
 - O rigor excessivo (art. 174) é crime subsidiário e pune o militar com faculdade de punir que impõe sanções desumanas ou ofensas verbais.
 - A violência contra inferior (art. 175) exige agressão física direta; a excludente do artigo 42, parágrafo único, afasta o crime em perigo iminente de unidade militar.
-- A ofensa aviltante a inferior (art. 176) distingue-se da violência comum pelo dolo específico de ultrajar moralmente a honra do subordinado.
+- A ofensa aviltante a inferior (art. 176) distingue-se da violência comum porque o ato, pela natureza ou pelo meio, é aviltante (humilhante).
 - Na resistência militar (art. 177), a Lei 14.688/2023 criou a qualificadora de morte (§ 1º-A, 6 a 20 anos), exigindo-se ameaça ou violência à pessoa, sendo atípica a violência contra coisas.
 - A Súmula 75 do STJ firma que a facilitação de fuga praticada por policial militar em estabelecimento penal comum é da competência da Justiça Comum Estadual.
 - A fuga culposa (art. 179) é exclusiva para pessoas presas, não incriminando a fuga negligente de internados em medida de segurança.

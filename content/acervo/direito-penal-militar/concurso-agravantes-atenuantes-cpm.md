@@ -58,7 +58,7 @@ Quando as circunstâncias concorrentes ostentam idêntica gravidade e relevânci
 
 | Categoria | Circunstâncias Classificadas | Efeito Prático no Concurso |
 |---|---|---|
-| Preponderantes Subjetivas | Menoridade (menor de 21 anos), maioridade (maior de 70 anos) e reincidência | Atraem a dosimetria para o seu sentido (elevação ou redução) |
+| Preponderantes Subjetivas | Reincidência e personalidade (texto do art. 75); menoridade (menor de 21 anos) e maioridade (maior de 70 anos), por construção jurisprudencial ligada à personalidade | Atraem a dosimetria para o seu sentido (elevação ou redução) |
 | Preponderantes Teleológicas | Motivo de relevante valor social/moral e motivo fútil/torpe | Sobrepõem-se a circunstâncias meramente objetivas ou de ocasião |
 | Circunstâncias Acessórias | Delito em calamidade, em país estrangeiro ou com arma de serviço | Cedem diante das circunstâncias preponderantes |
 
@@ -67,7 +67,7 @@ Quando as circunstâncias concorrentes ostentam idêntica gravidade e relevânci
 A aplicação do art. 75 do CPM dialoga diretamente com as súmulas e precedentes vinculantes dos Tribunais Superiores (STM, STF e STJ), delineando soluções pacificadas para controvérsias clássicas:
 
 > [!atencao] Súmula e Precedentes: Prevalência da Menoridade Relativa
-> O entendimento pacificado tanto no âmbito do Superior Tribunal de Justiça quanto no Superior Tribunal Militar consagra que a atenuante da menoridade de 21 anos à época do fato (art. 72, I, do CPM) ostenta preponderância absoluta sobre qualquer agravante, inclusive sobre a reincidência. A personalidade em formação do jovem justifica a mitigação punitiva prioritária.
+> O art. 75 do CPM não cita a menoridade entre as circunstâncias preponderantes. Há julgados, sobretudo do Superior Tribunal de Justiça no processo penal comum, que dão à atenuante da menoridade de 21 anos à época do fato (art. 72, I, do CPM) preponderância sobre as agravantes, inclusive a reincidência, ligando-a à personalidade em formação do jovem; a tese é jurisprudencial e não unânime, e não decorre do texto da lei.
 
 ### A compensação entre reincidência e confissão espontânea
 
@@ -102,7 +102,7 @@ Concorrendo duas ou mais causas especiais, o julgador pode aplicar uma única ca
 
 Em perspectiva histórica, o antigo art. 78 do CPM previa pena indeterminada para o criminoso habitual ou com desvio por tendência. A habitualidade era presumida na reincidência dolosa ou na prática sucessiva de quatro infrações demonstrando inclinação delitiva. Já a tendência aplicava-se a delitos com extraordinária torpeza. A Lei nº 14.688/2023 revogou expressamente o art. 78 e o art. 82.
 
-No concurso de crimes do art. 79 do CPM, praticadas infrações mediante pluralidade de condutas, opera-se o cúmulo material das penas, quer sejam elas iguais ou distintas. No crime continuado (art. 80), exige-se estreita homogeneidade de tempo, lugar e execução, exigindo os tribunais intervalo ou lapso não superior a 30 dias para caracterizar a continuidade entre ações delituosas sucessivas.
+No concurso de crimes do art. 79 do CPM, praticadas infrações mediante pluralidade de condutas, opera-se o cúmulo material das penas, quer sejam elas iguais ou distintas. No crime continuado (art. 80), exige-se estreita homogeneidade de tempo, lugar e execução, e a jurisprudência do STJ, construída sobre o crime continuado do Código Penal (art. 71), costuma usar como parâmetro intervalo não superior a 30 dias entre as ações; esse prazo não está no texto do art. 80 do CPM.
 
 ## Autonomia das penas não privativas de liberdade no art. 83
 
@@ -123,7 +123,7 @@ flowchart TD
     M1 --> M1B["Espécies opostas (art. 75): prevalecem motivos, personalidade e reincidência"]
     M1 --> M1C["Equivalência valorativa: compensação integral das circunstâncias"]
 
-    M2["Jurisprudência Aplicada"] --> M2A["Menoridade de 21 anos: prevalência sobre todas as demais"]
+    M2["Jurisprudência Aplicada"] --> M2A["Menoridade de 21 anos: preponderância reconhecida em julgados, não no texto legal"]
     M2 --> M2B["Reincidência x Confissão: compensação admitida (Tema 585 STJ)"]
     M2 --> M2C["Trava do art. 77: atenuante não reduz abaixo do piso (Súmula 231 STJ)"]
 
@@ -137,7 +137,7 @@ flowchart TD
 1. **Pluralidade homogênea do art. 74**: o magistrado possui faculdade legal de limitar-se a uma única agravação ou atenuação quando concorrem várias da mesma espécie.
 2. **Critério da preponderância do art. 75**: no concurso entre agravantes e atenuantes, prevalecem as que resultam dos motivos determinantes, da personalidade do autor e da reincidência.
 3. **Compensação integral**: havendo equilíbrio de forças morais entre circunstâncias concorrentes opostas, opera-se a anulação mútua, permanecendo a pena-base inalterada.
-4. **Primazia da menoridade**: a menoridade relativa (menor de 21 anos na data do crime) prevalece dogmaticamente sobre qualquer circunstância desfavorável.
+4. **Primazia da menoridade**: há julgados que dão à menoridade relativa (menor de 21 anos na data do crime) preponderância sobre as circunstâncias desfavoráveis, mas o art. 75 do CPM não a inclui entre as preponderantes.
 5. **Reincidência versus confissão**: no STJ (Tema 585), compensam-se integralmente; no STM, a confissão exige que a autoria fosse ignorada ou atribuída a outro para ter eficácia atenuante plena.
 6. **Limites da unificação (art. 81)**: o cúmulo executório militar não pode superar 30 anos para a reclusão e 15 anos para a detenção.
 7. **Equiparação da pena de morte**: para fins de tentativa e graduação dosimétrica, a pena de morte corresponde a trinta anos de reclusão.

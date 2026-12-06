@@ -40,8 +40,8 @@ O tipo tutela a segurança da instalação militar e a regular continuidade das 
 
 A consumação opera-se de forma instantânea: no exato momento em que o militar afasta-se fisicamente do local designado sem autorização prévia, o crime está consumado. A lei não exige tempo mínimo de afastamento (um quarto de hora ou várias horas caracterizam o delito).
 
-> [!jurisprudencia] STM, Apelação 7000580-49.2022.7.00.0000
-> O abandono de posto (CPM, art. 195) possui natureza de delito de mera conduta e de perigo abstrato. O tipo dispensa resultado lesivo concreto à administração militar. Por essa razão, não se aplicam os princípios da insignificância e da intervenção mínima.
+> [!jurisprudencia] STM, jurisprudência sobre o abandono de posto
+> O STM trata o abandono de posto (CPM, art. 195) como delito de mera conduta, instantâneo e de perigo abstrato: o tipo dispensa resultado lesivo concreto à administração militar, e a tolerância informal a ausências não equivale a autorização. Por isso, a jurisprudência militar tende a recusar os princípios da insignificância e da intervenção mínima nesse crime.
 
 O Superior Tribunal Militar reconhece a consumação por perigo abstrato. Por essa razão, o militar que abandona o posto para resolver interesses particulares comete o delito militar. É irrelevante que a unidade não sofra qualquer invasão durante sua ausência. Se o agente deixa o posto para comprar drogas e retorna ao quartel, responde por abandono de posto em concurso material com porte de entorpecente (CPM, art. 290).
 
@@ -117,7 +117,7 @@ O tipo contempla duas condutas comissivas:
 
 O delito exige embriaguez voluntária, pelo consumo intencional de álcool ou drogas. A ingestão involuntária por caso fortuito ou força maior afasta a culpabilidade.
 
-A prova da embriaguez faz-se por perícia médica clínica ou laboratorial. O perito avalia marcha, hálito, equilíbrio e fala. A substância é indiferente: o crime abrange álcool, entorpecentes ilícitos ou sedativos sem prescrição.
+A prova da embriaguez faz-se por perícia médica clínica ou laboratorial. O perito avalia marcha, hálito, equilíbrio e fala. O art. 202 não define a substância; a doutrina costuma admitir a embriaguez por álcool ou por substância de efeitos análogos, como faz o art. 28, II, do Código Penal comum. Não confunda com o art. 290 do CPM, que pune trazer consigo, guardar ou entregar a consumo substância entorpecente em lugar sujeito à administração militar, crime autônomo que pode concorrer com o art. 202.
 
 > [!pegadinha]
 > Atenção à elementar da apresentação no artigo 202. Se o policial militar bebe em excesso na folga e veste a farda, mas adormece no trajeto e não chega ao quartel, não há o crime do artigo 202. Sem a apresentação efetiva do militar em serviço, a conduta é atípica na via penal, restando apenas infração disciplinar.

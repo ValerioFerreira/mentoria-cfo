@@ -40,7 +40,7 @@ flowchart TD
     B --> B1["Caput: Conjunção carnal ou ato libidinoso (6 a 10 anos)"]
     B --> B2["§ 1º: Lesão grave ou vítima de 14 a 18 anos (8 a 12 anos)"]
     B --> B3["§ 2º: Resultado morte preterdoloso (12 a 30 anos)"]
-    B --> B4["§ 3º: Estupro de vulnerável (8 a 15 anos)"]
+    B --> B4["§ 3º: Estupro de vulnerável, inconstitucional (ADI 7555): aplica-se o art. 217-A do CP"]
     C --> C1["Corrupção de Menores: art. 234 (2 a 5 anos)"]
     C --> C2["Ato de Libidinagem em Local Militar: art. 235"]
     D --> D1["Ofensa às Forças Armadas: art. 219"]
@@ -62,7 +62,7 @@ O art. 232 tipifica a agressão máxima contra a liberdade e a dignidade sexual:
 
 O verbo central é "constranger", exigindo o emprego de violência real física (*vis corporalis*) ou grave ameaça idônea (*vis compulsiva*). A conjunção carnal restringe-se estritamente à penetração pênis-vagina. O ato libidinoso abrange toda conduta de satisfação da lascívia diversa da conjunção carnal, como coito anal, felação forçada ou toques voluptuosos íntimos.
 
-A jurisprudência do Superior Tribunal de Justiça (STJ) firmou que toques lascivos involuntários de conotação sexual explícita e o beijo voluptuoso forçado configuram o estupro consumado, e não mera contravenção ou importunação.
+Há julgados do Superior Tribunal de Justiça (STJ), como o RHC 93.906, segundo os quais o toque ou o beijo lascivo obtido mediante violência ou grave ameaça é ato libidinoso e configura estupro consumado. Sem violência nem grave ameaça, a conduta contra vítima não vulnerável tende a ser enquadrada como importunação sexual (CP, art. 215-A), conforme o caso.
 
 ### Qualificadoras e resultado morte (§§ 1º e 2º)
 
@@ -74,19 +74,24 @@ O § 2º comina reclusão de 12 a 30 anos para o estupro qualificado pela morte.
 
 ### Estupro de vulnerável (§ 3º)
 
-O § 3º consagrou formalmente a figura do estupro de vulnerável no CPM com pena de reclusão de 8 a 15 anos, correspondendo em substância ao art. 217-A do CP comum. São consideradas vulneráveis:
+A Lei 14.688/2023 incluiu no § 3º a figura do estupro de vulnerável, com pena de reclusão de 8 a 15 anos, mas sem as formas qualificadas por lesão grave ou morte. O STF, na ADI 7555 (acórdão de 12/09/2025), declarou esse § 3º inconstitucional e determinou que ao estupro de vulnerável praticado por militar se aplique o art. 217-A do Código Penal (caput e §§ 1º a 5º: reclusão de 8 a 15 anos, de 10 a 20 anos se resulta lesão grave e de 12 a 30 anos se resulta morte), com efeitos a partir da publicação da ata do julgamento.
+
+> [!atencao]
+> Antes da ADI 7555, o estupro de vulnerável cometido como crime militar era punido pelo art. 232, § 3º, do CPM (incluído pela Lei 14.688/2023), sem qualificadoras próprias. Desde o julgamento do STF (2025), vale o art. 217-A do Código Penal; a decisão tem efeito só para frente.
+
+O conceito de vulnerável continua o mesmo nos dois diplomas. São consideradas vulneráveis:
 1. Pessoas menores de 14 anos;
 2. Pessoas que, por enfermidade ou deficiência mental, carecem de discernimento sexual;
 3. Pessoas que, por qualquer motivo (embriaguez involuntária, coma, anestesia ou sonolência induzida), não podem oferecer resistência física.
 
-O art. 236 do CPM mantém menção à presunção de violência, mas a doutrina e a jurisprudência assentam que a matéria encontra tratamento autônomo e definitivo no art. 232, § 3º.
+O art. 236 do CPM, que presumia a violência (presunção relativa) quando a vítima não era maior de 14 anos, era doente ou deficiente mental ou não podia resistir, ainda aparece no texto compilado, mas o STF, na mesma ADI 7555, declarou não recepcionados os seus incisos I a III; a vulnerabilidade passou a ser tratada pelo art. 217-A do Código Penal.
 
 | Figura do Art. 232 | Circunstância Tipificadora | Limites da Pena Privativa de Liberdade |
 |---|---|---|
 | **Estupro Simples (Caput)** | Violência ou grave ameaça para conjunção carnal ou ato libidinoso | Reclusão, 6 a 10 anos |
 | **Grave / Idade (§ 1º)** | Lesão grave decorrente do fato ou vítima entre 14 e 18 anos | Reclusão, 8 a 12 anos |
 | **Preterdoloso Letal (§ 2º)** | Morte involuntária decorrente da violência empregada | Reclusão, 12 a 30 anos |
-| **Vulnerável (§ 3º)** | Vítima menor de 14 anos, sem discernimento ou impossibilitada | Reclusão, 8 a 15 anos |
+| **Vulnerável (§ 3º)** | Declarado inconstitucional (ADI 7555); aplica-se o art. 217-A do CP | Reclusão, 8 a 15 anos (CP, art. 217-A) |
 
 > [!bizu]
 > Regra do STJ sobre continuidade delitiva (Tema 1202, firmado sobre o art. 71 do Código Penal comum): no estupro de vulnerável, cabe o patamar máximo de aumento da continuidade (dois terços) mesmo sem a contagem exata dos atos sexuais, desde que o longo período e a recorrência das condutas permitam concluir que houve sete ou mais repetições. A escala usual vai de um sexto (duas infrações) a dois terços (sete ou mais).
@@ -124,11 +129,11 @@ O art. 237 prescreve a agravação da sanção se o delito sexual militar for co
 
 A Lei nº 14.688/2023 inseriu o inciso VI no parágrafo único do art. 1º da Lei nº 8.072/1990 (Lei dos Crimes Hediondos). A norma estabelece que são considerados hediondos os crimes previstos no Código Penal Militar que apresentem perfeita identidade com as modalidades hediondas comuns.
 
-Por esse critério da identidade normativa, ostentam caráter hediondo militar:
+A lei não enumera artigos do CPM; a lista abaixo é leitura por correspondência com o art. 1º, V e VI, da Lei 8.072/1990. Por esse critério da identidade normativa, ostentam caráter hediondo militar:
 - O estupro do art. 232 em todas as suas modalidades simples e qualificadas;
-- O estupro de vulnerável tipificado no art. 232, § 3º, do CPM.
+- O estupro de vulnerável praticado por militar, hoje punido pelo art. 217-A do Código Penal (ADI 7555), que figura expressamente no rol da Lei 8.072/1990 (art. 1º, VI).
 
-Na hipótese em que o autor estupra vítima menor de 18 anos e simultaneamente filma a cena em dispositivo telefônico, a jurisprudência pacificou a incidência de concurso material entre o estupro (art. 232) e o crime de registro de pornografia infantojuvenil (art. 240 do ECA), repelindo a consunção ou absorção por se tratar de desígnios autônomos. A jurisprudência da Corte Superior mantém firme convicção de que qualquer alegação defensiva de crime único deve ser afastada perante a grande gravidade e a autonomia das condutas.
+Na hipótese em que o autor estupra vítima menor de 18 anos e simultaneamente filma a cena em dispositivo telefônico, costuma-se reconhecer concurso de crimes entre o estupro (art. 232) e o registro de cena de sexo envolvendo criança ou adolescente (art. 240 do ECA), porque são condutas distintas, que ofendem bens jurídicos diversos; a alegação de crime único ou de consunção costuma ser afastada, e a forma do concurso (material ou formal) depende das circunstâncias do caso.
 
 ## Crimes conexos: ofensa às Forças Armadas e duelo
 
@@ -146,7 +151,7 @@ O art. 224 pune com detenção de até três meses o ato de desafiar militar par
 |---|---|---|---|
 | **Estupro** | Art. 232, caput | Reclusão, 6 a 10 anos | Liberdade sexual e incolumidade individual |
 | **Estupro com Morte** | Art. 232, § 2º | Reclusão, 12 a 30 anos | Resultado letal decorrente de culpa (preterdolo) |
-| **Estupro de Vulnerável** | Art. 232, § 3º | Reclusão, 8 a 15 anos | Vulnerabilidade etária ou física absoluta |
+| **Estupro de Vulnerável** | CP, art. 217-A (o art. 232, § 3º, foi declarado inconstitucional na ADI 7555) | Reclusão, 8 a 15 anos | Vulnerabilidade etária ou física absoluta |
 | **Corrupção de Menores** | Art. 234 | Reclusão, 2 a 5 anos | Formação moral sexual de menor de 14 anos |
 | **Ato de Libidinagem** | Art. 235 | Detenção, 6 meses a 1 ano | Disciplina militar em recinto ou serviço militar |
 | **Ofensa às Instituições**| Art. 219 | Detenção, 6 meses a 1 ano | Crédito e respeitabilidade das Forças Armadas |
@@ -161,7 +166,7 @@ A tabela consolida as diretrizes fundamentais dos delitos examinados no capítul
 | **Estupro Geral** | Art. 232, caput | Reclusão, 6 a 10 anos | Conjunção carnal ou ato libidinoso; neutralidade de gênero |
 | **Estupro Grave / Idade**| Art. 232, § 1º | Reclusão, 8 a 12 anos | Lesão grave decorrente ou vítima entre 14 e 18 anos |
 | **Estupro com Morte** | Art. 232, § 2º | Reclusão, 12 a 30 anos | Homicídio preterdoloso; dolo na morte atrai concurso material |
-| **Estupro Vulnerável** | Art. 232, § 3º | Reclusão, 8 a 15 anos | Vítima menor de 14 anos ou incapaz de resistir; crime hediondo |
+| **Estupro Vulnerável** | CP, art. 217-A (ADI 7555) | Reclusão, 8 a 15 anos | Vítima menor de 14 anos ou incapaz de resistir; crime hediondo |
 | **Corrupção de Menores** | Art. 234 | Reclusão, 2 a 5 anos | Induzir menor de 14 anos a satisfazer lascívia de outrem |
 | **Ato de Libidinagem** | Art. 235 | Detenção, 6 meses a 1 ano | Conduta consentida em local militar ou em serviço; tutela a ordem |
 | **Majorante Especial** | Art. 237 | Aumento de 1/5 a 1/3 | Concurso de pessoas, praticado por oficial ou militar de serviço |
@@ -172,8 +177,8 @@ A tabela consolida as diretrizes fundamentais dos delitos examinados no capítul
 
 - O estupro (art. 232) unificou a conjunção carnal e atos libidinosos em tipo neutro, revogando o atentado violento ao pudor (art. 233).
 - O estupro qualificado por morte (art. 232, § 2º) comina reclusão de 12 a 30 anos e é preterdoloso; morte intencional gera concurso com homicídio.
-- O estupro de vulnerável (art. 232, § 3º) protege menores de 14 anos ou pessoas sem resistência, punido com reclusão de 8 a 15 anos.
-- Filmar estupro de menor configura concurso material entre estupro e o crime do art. 240 do ECA.
+- O estupro de vulnerável do art. 232, § 3º, foi declarado inconstitucional pelo STF (ADI 7555, 2025): ao militar aplica-se o art. 217-A do Código Penal, com reclusão de 8 a 15 anos e formas qualificadas por lesão grave e morte.
+- Filmar estupro de menor configura, em regra, concurso entre o estupro e o crime do art. 240 do ECA, e não crime único.
 - A corrupção de menores (art. 234) pune quem induz menor de 14 anos a satisfazer lascívia alheia, diferindo do crime do art. 244-B do ECA.
 - O ato de libidinagem (art. 235) é consensual e pune a ofensa à disciplina militar em quartel ou serviço ativo.
 - O estupro militar é crime hediondo por identidade legal com a Lei nº 8.072/1990.

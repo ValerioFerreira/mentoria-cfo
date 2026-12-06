@@ -29,7 +29,7 @@ A redação do § 1º do artigo 9º do Código Penal Militar consagra a regra ge
 > [!lei] CPM, art. 9º, § 1º
 > § 1º Os crimes de que trata este artigo, quando dolosos contra a vida e cometidos por militares contra civil, serão da competência do Tribunal do Júri.
 
-A Lei nº 9.299/1996 havia inserido originariamente um parágrafo único no artigo 9º do CPM, remetendo esses delitos à Justiça Comum. Mais tarde, a Lei nº 13.491/2017 conferiu a redação do § 1º, prevendo expressamente a competência do Tribunal do Júri. A Lei nº 14.688/2023, por sua vez, deu nova redação ao § 2º. O § 1º permaneceu com o texto vigente desde a Lei de 2017. O dispositivo que sofreu veto presidencial na reforma de 2023 foi o § 3º.
+A Lei nº 9.299/1996 havia inserido originariamente um parágrafo único no artigo 9º do CPM, remetendo esses delitos à Justiça Comum. Mais tarde, a Lei nº 13.491/2017 conferiu a redação do § 1º, prevendo expressamente a competência do Tribunal do Júri. A Lei nº 14.688/2023, por sua vez, deu nova redação ao § 2º. O § 1º permaneceu com o texto vigente desde a Lei de 2017, porque a nova redação aprovada para ele foi vetada. Na reforma de 2023, os vetos no art. 9º atingiram essa nova redação do § 1º e o § 3º.
 
 No plano constitucional, cabe destacar uma distinção basilar entre a jurisdição militar estadual e a federal:
 - **Militares Estaduais (PM e CBM)**: o artigo 125, § 4º, da Carta da República disciplina a Justiça Militar Estadual e contém ressalva categórica: "ressalvada a competência do júri quando a vítima for civil". Dessa forma, para policiais e bombeiros militares estaduais, a competência do Júri possui assento constitucional expresso e inafastável.

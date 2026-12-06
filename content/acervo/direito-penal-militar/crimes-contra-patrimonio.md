@@ -27,7 +27,7 @@ A preservação do patrimônio material assume relevância estratégica no Direi
 
 A tutela patrimonial militar abrange bens de propriedade particular e bens pertencentes à Fazenda Pública. A disciplina desses delitos aproxima-se das linhas mestras do Código Penal comum, mas apresenta peculiaridades dogmáticas expressivas:
 
-1. **Momento consumativo:** a jurisprudência militar e dos tribunais superiores consagra a *teoria da amotio* (ou *apreensio*). O delito de furto ou roubo consuma-se no exato instante em que o infrator inverte a posse da coisa alheia móvel, retirando-a da esfera de disponibilidade da vítima, sendo irrelevante que tenha havido posse mansa ou pacífica ou que o agente seja imediatamente perseguido e capturado por guarnições militares.
+1. **Momento consumativo:** a jurisprudência militar e dos tribunais superiores consagra a *teoria da amotio* (ou *apreensio*). O delito de furto ou roubo consuma-se no exato instante em que o infrator inverte a posse da coisa alheia móvel, retirando-a da esfera de disponibilidade da vítima, sendo irrelevante que tenha havido posse mansa ou pacífica ou que o agente seja imediatamente perseguido e capturado por guarnições militares. Para o roubo, essa é a tese da Súmula 582 do STJ.
 2. **Condição do sujeito ativo e competência jurisdicional:** militares da ativa, da reserva e reformados respondem perante a Justiça Militar da União ou Estadual conforme o caso. Todavia, a competência para julgar civis varia: na esfera federal, o civil que atenta contra o patrimônio sob administração das Forças Armadas comete crime militar (CPM, art. 9º, III, "a") e é julgado pela Justiça Militar da União. Já na esfera estadual, a Constituição Federal veda expressamente o julgamento de civis pela Justiça Militar Estadual (art. 125, § 4º); logo, o civil que subtrai bem de quartel da Polícia Militar ou Corpo de Bombeiros Militar comete furto comum (CP, art. 155) e é processado perante a Justiça Comum Estadual (Súmula 53 do STJ).
 
 ```mermaid Estrutura dos Crimes Patrimoniais no CPM
@@ -58,7 +58,7 @@ O furto traduz a apropriação clandestina de patrimônio alheio móvel sem empr
 
 ### Furto simples e equiparação da energia
 
-A conduta descrita no caput comina pena de reclusão de até seis anos (mínimo de um ano por força do art. 58 do CPM). O objeto material é a coisa móvel corpórea passível de apreensão e transporte. O § 3º equipara expressamente à coisa móvel a energia elétrica ou qualquer outra fonte de utilidade econômica (como energia térmica, solar ou genética). O Supremo Tribunal Federal (STF), no julgamento do HC 97.261, firmou entendimento de que a captação clandestina de sinal de televisão por assinatura não configura furto de energia, tendo em vista a impossibilidade de analogia prejudicial ao réu.
+A conduta descrita no caput comina pena de reclusão de até seis anos (mínimo de um ano por força do art. 58 do CPM). O objeto material é a coisa móvel corpórea passível de apreensão e transporte. O § 3º equipara expressamente à coisa móvel a energia elétrica ou qualquer outra fonte de utilidade econômica (como energia térmica, solar ou genética). A Segunda Turma do Supremo Tribunal Federal (STF), no HC 97.261 (2011), entendeu que a captação clandestina de sinal de televisão por assinatura não configura furto de energia, tendo em vista a impossibilidade de analogia prejudicial ao réu; o STJ já decidiu em sentido contrário, de modo que o tema é controvertido.
 
 ### Furto atenuado ou privilegiado (§§ 1º e 2º)
 
@@ -202,14 +202,14 @@ A configuração do latrocínio militar exige demonstração de que a morte dolo
 
 O dispositivo contém duas determinações normativas de extrema relevância:
 1. **Consumação pelo resultado morte:** o crime aperfeiçoa-se integralmente no momento da ocorrência da morte dolosa, sendo absolutamente irrelevante que a subtração patrimonial reste frustrada por circunstâncias alheias à vontade do agente.
-2. **Pluralidade de mortes e concurso material:** havendo duas ou mais vítimas fatais da violência corporal, o próprio § 3º determina a aplicação do art. 79 do CPM (que, na vigência da Lei nº 14.688/2023, disciplina a cumulação formal das penas privativas de liberdade no concurso material), afastando a tese de crime único.
+2. **Pluralidade de mortes e concurso material:** havendo duas ou mais vítimas fatais da violência corporal, o próprio § 3º determina a aplicação do art. 79 do CPM (que, na redação da Lei nº 14.688/2023, manda aplicar cumulativamente as penas privativas de liberdade no concurso material), afastando a tese de crime único.
 
 > [!jurisprudencia] STF, Súmula 610: Latrocínio Consumado e Jurisprudência dos Tribunais Superiores
 > O entendimento pacificado na jurisprudência penal militar e comum orienta as seguintes diretrizes nos certames:
 > 1. **Momento da consumação (Súmula 610 do STF):** "Há crime de latrocínio, quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima." A morte é o resultado mais gravoso do tipo complexo.
 > 2. **Erro na execução (*aberratio ictus*):** se o assaltante, ao disparar contra a vítima da subtração, atinge por erro de pontaria seu comparsa ou terceira pessoa, incide no art. 37 do CPM (equivalente ao art. 73 do CP comum), respondendo por latrocínio consumado como se tivesse atingido a pessoa visada.
 > 3. **Tentativa de latrocínio:** a tentativa admite-se quando o agente atua com dolo letal para subtrair os bens, mas a vítima sobrevive aos disparos por socorro médico eficaz e os bens não são subtraídos (ou mesmo se subtraídos).
-> 4. **Multiplicidade de mortes e concurso de infrações:** no regime do CPM, a menção expressa ao art. 79 no § 3º afasta a teoria da unidade delitiva adotada em certos precedentes da lei penal comum, impondo o cúmulo das sanções quando a violência letal vitimar múltiplas pessoas.
+> 4. **Multiplicidade de mortes e concurso de infrações:** no regime do CPM, a menção expressa ao art. 79 no § 3º impõe a soma das penas quando a violência letal vitimar mais de uma pessoa, sem espaço para tratar o fato como crime único.
 
 | Situação Fática | Natureza do Crime no CPM | Pena Aplicável |
 |---|---|---|
@@ -271,10 +271,10 @@ O art. 256 estatui que a receptação é punível ainda que o autor do delito pa
 
 A Lei nº 14.688/2023 pacificou controvérsia histórica a respeito da aplicabilidade da Lei nº 8.072/1990 (Lei dos Crimes Hediondos) no âmbito da Justiça Militar. A reforma inseriu o inciso VI no parágrafo único do art. 1º daquele diploma, estabelecendo que ostentam natureza de crime hediondo militar todas as figuras delituosas previstas no Código Penal Militar que apresentem correspondência material e identidade descritiva com os delitos hediondos da legislação comum.
 
-Sob esse postulado da identidade normativa estrita, revestem-se de hediondez patrimonial militar:
+A Lei nº 8.072/1990 não enumera artigos do CPM: exige apenas identidade com os crimes do seu art. 1º. A lista abaixo é, portanto, leitura por correspondência, e pode haver divergência na doutrina e nos tribunais sobre figuras isoladas. Sob esse critério, revestem-se de hediondez patrimonial militar:
 1. **Latrocínio militar (art. 242, § 3º):** roubo com resultado morte dolosa, independentemente de haver a consumação do desfalque patrimonial;
-2. **Roubo qualificado pelo resultado morte culposa (art. 242, § 2º, VI):** figura preterdolosa com evento letal;
-3. **Extorsão qualificada pela morte (art. 243 c/c art. 242, § 3º):** coação econômica com desfecho letal consumado;
+2. **Roubo com resultado morte não querida (art. 242, § 2º, VI):** figura preterdolosa com evento letal, que corresponde ao roubo com resultado morte do art. 157, § 3º, do CP (o Código comum não distingue morte dolosa de culposa nesse parágrafo);
+3. **Extorsão qualificada pela morte (art. 243, § 2º, que remete ao art. 242, § 3º):** coação econômica com desfecho letal consumado;
 4. **Extorsão mediante sequestro no ambiente militar (art. 244 do CPM):** privação da liberdade com exigência de resgate financeiro.
 
 A categorização hedionda acarreta reflexos gravosos na execução penal militar, tais como vedação de anistia, graça e indulto, além de exigir prazos mais rigorosos e cumprimento de frações diferenciadas para a concessão de livramento condicional e progressão de regime prisional.
@@ -317,4 +317,4 @@ A tabela consolida as figuras penais patrimoniais no Código Penal Militar:
 - O latrocínio militar (art. 242, § 3º) exige dolo letal e comina reclusão de 15 a 30 anos, consumando-se com a morte ainda que a subtração patrimonial reste frustrada.
 - Havendo multiplicidade de mortes no latrocínio, aplica-se o art. 79 do CPM (concurso material de penas).
 - A receptação culposa (art. 255) admite perdão judicial para réu primário e valor diminuto, subsistindo a punibilidade ainda que o autor do crime principal seja desconhecido.
-- Latrocínio e roubo qualificado por morte são crimes hediondos por identidade com a Lei nº 8.072/1990.
+- Latrocínio e roubo com resultado morte são tidos como hediondos por identidade com a Lei nº 8.072/1990, que não enumera artigos do CPM.

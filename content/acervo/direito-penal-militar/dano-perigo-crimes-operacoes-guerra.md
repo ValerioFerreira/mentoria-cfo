@@ -75,7 +75,7 @@ Favorecimento culposo (art. 397) consiste em contribuir por culpa para que outra
 
 ## Violência carnal e homicídio
 
-O art. 408 pune a prática de crimes de violência sexual previstos nos arts. 232 e 233 em lugar de efetivas operações militares. O art. 233 foi revogado pela Lei 14.688/2023; atos que integravam a redação anterior devem ser analisados à luz do texto vigente do art. 232 e das regras atuais, sem repetir referência revogada como se fosse tipo em vigor. O art. 408 prevê pena básica e formas mais graves se resultar lesão grave ou morte.
+O art. 408 pune a prática de crimes de violência sexual previstos nos arts. 232 e 233 em lugar de efetivas operações militares. O art. 233 foi revogado pela Lei 14.688/2023, mas o art. 408 não foi atualizado e ainda remete a ele. Como o art. 232 vigente passou a abranger também "outro ato libidinoso", uma leitura possível é que a remissão funcione pelo art. 232; essa consequência, porém, não está consolidada, e o art. 233 não deve ser tratado como tipo em vigor. O art. 408 prevê pena básica e formas mais graves se resultar lesão grave ou morte.
 
 O homicídio em presença do inimigo (art. 400) remete às modalidades do art. 205: simples, privilegiado ou qualificado, com penas próprias de guerra. A figura privilegiada conserva a possibilidade de redução de um sexto a um terço nos casos legais; a modalidade qualificada tem escala especial que pode chegar à pena capital, dentro da permissão constitucional para guerra declarada. O inciso V do § 2º reúne a conexão teleológica (para assegurar a execução de outro crime) e a consequencial (para assegurar a ocultação, impunidade ou vantagem).
 

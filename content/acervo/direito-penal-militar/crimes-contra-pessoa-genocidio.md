@@ -50,9 +50,9 @@ Não há no Código Penal Militar o homicídio praticado por grupo de extermíni
 O § 1º do art. 205 prevê causa especial de diminuição de pena para hipóteses de menor culpabilidade:
 
 > [!lei] Art. 205, § 1º, do Código Penal Militar
-> Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, a pena pode ser diminuída de um sexto a um terço.
+> Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena, de um sexto a um terço.
 
-Embora o texto legal utilize a expressão "pode ser diminuída", a jurisprudência militar consolidou que a redução é **direito subjetivo do réu**:
+O texto legal diz que o juiz "pode reduzir" a pena. Há divergência: parte da doutrina, seguindo o entendimento firmado para o art. 121, § 1º, do Código Penal, sustenta que, reconhecido o privilégio, a redução é **direito subjetivo do réu** e só a fração fica a critério do juiz; outros leem a expressão como faculdade. As hipóteses são:
 - **Relevante valor social:** interesse que atende ao bem coletivo (exemplo: eliminar espião infiltrado em quartel durante conspiração armada);
 - **Relevante valor moral:** interesse de cunho individual, porém nobre e altruísta perante a sensibilidade média;
 - **Domínio de violenta emoção:** perturbação emocional intensa que afeta o autocontrole do agente. Exige reação imediata (*logo em seguida*) e que a provocação da vítima tenha sido injusta.
@@ -94,9 +94,9 @@ flowchart LR
 
 > [!pegadinha]
 > **Homicídio qualificado-privilegiado no CPM:**
-> É plenamente admissível a coexistência entre o privilégio (§ 1º) e qualificadoras (§ 2º), desde que as qualificadoras sejam de **natureza estritamente objetiva** (incisos III, IV ou VI).
+> É plenamente admissível a coexistência entre o privilégio (§ 1º) e qualificadoras (§ 2º), desde que as qualificadoras sejam de **natureza estritamente objetiva** (incisos III e IV; a doutrina costuma incluir o VI, situação de serviço).
 > Não pode haver combinação de privilégio com qualificadora subjetiva (motivo fútil, torpe ou funcional), pois são incompatíveis.
-> O homicídio qualificado-privilegiado **não é considerado crime hediondo**.
+> O homicídio qualificado-privilegiado **não é considerado crime hediondo**, segundo o entendimento predominante do STJ firmado para o Código Penal comum (por falta de previsão na Lei 8.072/1990).
 
 ## Competência nos crimes dolosos contra a vida de civil
 
@@ -131,7 +131,7 @@ A reforma penal militar promovida pela Lei nº 14.688/2023 pacificou controvérs
 
 O legislador acolheu o critério da **identidade material típica**:
 - São hediondos os crimes previstos no Código Penal Militar que apresentem correspondência conceitual com os delitos listados no art. 1º da Lei nº 8.072/1990;
-- Sob essa ótica, qualificam-se como hediondos o homicídio qualificado (art. 205, § 2º), o estupro militar (art. 232), o latrocínio militar (art. 242, § 3º), a extorsão qualificada pela morte (art. 243, § 2º) e a epidemia com resultado morte (art. 292, § 1º);
+- A lei não enumera artigos do CPM; por correspondência, costumam ser apontados como hediondos o homicídio qualificado (art. 205, § 2º), o estupro militar (art. 232), o latrocínio militar (art. 242, § 3º), a extorsão qualificada pela morte (art. 243, § 2º) e a epidemia com resultado morte (art. 292, § 1º), lista interpretativa sobre a qual pode haver divergência;
 - A hediondez acarreta inafiançabilidade, vedação a anistia e graça, e lapsos temporais mais rigorosos para progressão de regime.
 
 ## Homicídio culposo militar: artigo 206 do CPM
@@ -236,8 +236,8 @@ A tabela consolida os crimes contra a vida no Código Penal Militar:
 ### Para fixar
 
 - O homicídio simples no CPM comina reclusão de 6 a 20 anos; o homicídio qualificado comina de 12 a 30 anos.
-- O privilégio do art. 205, § 1º, reduz a pena de um sexto a um terço e constitui direito subjetivo do réu.
-- Qualificadoras de meio e modo (III, IV e VI) são objetivas e podem coexistir com o privilégio (não sendo hediondo).
+- O privilégio do art. 205, § 1º, reduz a pena de um sexto a um terço; a lei diz que o juiz "pode" reduzir, e parte da doutrina vê nisso direito subjetivo do réu.
+- Qualificadoras de meio e modo (III e IV, e para a doutrina também o VI) são objetivas e podem coexistir com o privilégio; para o STJ, o qualificado-privilegiado não é hediondo.
 - Prevalecer-se de situação de serviço (VI) e qualificadora funcional (VII) são qualificadoras exclusivas ou renovadas pela Lei 14.688/2023.
 - Homicídio doloso militar praticado contra civil compete ao Tribunal do Júri (art. 125, § 4º, CF/88 c/c art. 9º, § 1º, CPM).
 - Homicídio qualificado militar é crime hediondo militar por identidade com a Lei 8.072/1990 (Lei 14.688/2023).
