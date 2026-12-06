@@ -47,7 +47,10 @@ flowchart TD
 
 O art. 16 estabelece parâmetros estritos para que a indisponibilidade não configure confisco abusivo:
 - **Limite global em caso de múltiplos réus (art. 16, § 5º):** na hipótese de litisconsórcio passivo, a soma dos bens tornados indisponíveis não pode ultrapassar o teto apontado na inicial como prejuízo estatal ou acréscimo indevido.
-- **Multa civil excluída da indisponibilidade (art. 16, § 10):** a sanção pecuniária punitiva de multa civil está totalmente livre de constrição provisória, vedando a lei qualquer bloqueio preventivo a esse título.
+- **Multa civil na indisponibilidade (art. 16, § 10, e ADIs 7156 e 7236):** o STF afastou a vedação absoluta e deu interpretação conforme para que a indisponibilidade, decretada com fundamentação adequada, alcance o valor necessário à reparação integral do dano, à multa civil e ao enriquecimento ilícito.
+
+> [!atencao] Regra anterior ao julgamento do STF
+> Até as ADIs 7156 e 7236 (julgamento concluído em 1º/7/2026), o texto do art. 16, § 10, proibia que a indisponibilidade incidisse sobre a multa civil. A vedação absoluta caiu; o texto da lei ainda traz a redação de 2021.
 - **Impenhorabilidade da poupança e aplicações (art. 16, § 13):** resguarda-se a quantia limite de até 40 salários mínimos mantida em reservas de poupança, aplicações financeiras ou contas bancárias.
 - **Proteção do bem de família (art. 16, § 14):** é vedada a decretação de indisponibilidade do bem de família, salvo se comprovado que o imóvel foi adquirido com o produto ou o proveito do ato de improbidade previsto no art. 9º desta Lei.
 
@@ -74,7 +77,7 @@ A tabela a seguir sistematiza a ordem legal de preferência do art. 16, § 11:
 > [!bizu] Regras de Ouro da Indisponibilidade de Bens
 > - Bloqueio bancário é a última opção: a ordem do art. 16, § 11, prioriza veículos e imóveis, deixando o dinheiro em último lugar.
 > - Proteção da poupança: são intocáveis até quarenta salários mínimos em poupança, conta-corrente ou renda fixa.
-> - Multa civil não entra na indisponibilidade: a constrição restringe-se ao dano e enriquecimento ilícito, vedada a inclusão da multa civil (art. 16, § 10).
+> - Multa civil pode entrar na indisponibilidade: o texto do art. 16, § 10, a excluía, mas o STF (ADIs 7156 e 7236) admitiu que a constrição alcance o dano, a multa civil e o enriquecimento ilícito.
 > - Bem de família protegido: só pode ser bloqueado se foi adquirido com a vantagem do ato do art. 9º (art. 16, § 14).
 
 ## Competência jurisdicional e regime dos agentes políticos
@@ -158,7 +161,7 @@ As despesas processuais da ação de improbidade regem-se pelo art. 23-B da Lei 
 > Em ação de improbidade administrativa ajuizada perante a Vara da Fazenda Pública Estadual, o Ministério Público postulou a condenação de um diretor de autarquia estadual por enriquecimento ilícito (art. 9º), pleiteando a decretação de indisponibilidade de bens no valor de quinhentos mil reais. O magistrado decretou cautelarmente o bloqueio imediato das contas bancárias do militar, atingindo uma aplicação financeira de trinta e cinco salários mínimos, e incluiu na constrição o valor projetado de multa civil. Anos depois, sobreveio sentença condenatória definitiva transitada em julgado com perda do cargo público. À época da execução, o réu exercia também o cargo de docente em universidade pública estadual, defendendo que a perda funcional não poderia atingir seu cargo docente.
 >
 > **Solução jurídica comentada:**
-> 1. A decisão cautelar é ilegal em dois pontos: violou a ordem do art. 16, § 11 (que posiciona o bloqueio de contas bancárias em último lugar, após veículos e imóveis), desrespeitou a impenhorabilidade de até 40 salários mínimos em conta ou aplicação financeira (art. 16, § 13) e incluiu a multa civil, vedada expressamente pelo art. 16, § 10.
+> 1. A decisão cautelar é ilegal em dois pontos: violou a ordem do art. 16, § 11 (que posiciona o bloqueio de contas bancárias em último lugar, após veículos e imóveis), e desrespeitou a impenhorabilidade de até 40 salários mínimos em conta ou aplicação financeira (art. 16, § 13). A inclusão da multa civil, que o texto do art. 16, § 10, vedava, passou a ser admitida pelo STF nas ADIs 7156 e 7236, desde que fundamentada.
 > 2. Quanto à perda da função pública, o STF assentou nas ADIs 7156 e 7236 a inconstitucionalidade da limitação da perda funcional ao cargo de origem. A perda da função pública atinge como regra todos os vínculos públicos que o agente mantenha com a administração, alcançando o cargo docente, salvo se o juiz, justificadamente, decidir excetuar essa função específica.
 
 ## Mapa da seção
@@ -168,7 +171,7 @@ A tabela a seguir compila os temas estruturantes da tutela cautelar, competênci
 | Instituto | Regra Positivada | Dispositivo Legal |
 |---|---|---|
 | **Indisponibilidade: Requisitos** | Com indícios especialmente fortes de irregularidade, dispensa a demonstração de urgência (ADIs 7156 e 7236). | Art. 16, § 3º |
-| **Limite da Constrição** | Restringe-se ao valor do dano e acréscimo; vedada inclusão de multa civil. | Art. 16, §§ 5º e 10 |
+| **Limite da Constrição** | Valor do dano, da multa civil e do enriquecimento ilícito (o STF afastou a vedação da multa no § 10). | Art. 16, §§ 5º e 10; ADIs 7156 e 7236 |
 | **Impenhorabilidade de 40 SM** | Proteção absoluta de até 40 salários mínimos em poupança, conta ou renda fixa. | Art. 16, § 13 |
 | **Ordem de Preferência** | Veículos (1º), imóveis (2º), móveis (3º)... bloqueio bancário em último lugar (8º). | Art. 16, § 11 |
 | **Competência Jurisdicional** | Juízo de 1º grau da Justiça Comum; ausente foro privilegiado (ADI 2.797 e Pet 3240). Tema 576: o processo do prefeito por crime de responsabilidade não impede a ação de improbidade. | STF (ADI 2.797, Pet 3240 e Tema 576) |
@@ -183,7 +186,7 @@ A tabela a seguir compila os temas estruturantes da tutela cautelar, competênci
 ### Para fixar
 
 - A indisponibilidade de bens pode ser decretada com indícios especialmente fortes de irregularidade, mesmo sem demonstração de urgência, depois que o STF derrubou a exigência de risco concreto (ADIs 7156 e 7236).
-- A ordem legal do art. 16, § 11, prioriza veículos e imóveis, deixando o bloqueio de contas em último lugar, sendo impenhoráveis até quarenta salários mínimos e vedada a constrição de multa civil.
+- A ordem legal do art. 16, § 11, prioriza veículos e imóveis, deixando o bloqueio de contas em último lugar, sendo impenhoráveis até quarenta salários mínimos; pelo STF (ADIs 7156 e 7236), a constrição pode alcançar também a multa civil.
 - Os agentes públicos respondem perante a 1ª instância sem foro privilegiado (STF, ADI 2.797 e Pet 3240), salvo o Presidente da República, que responde no Senado por crime de responsabilidade (Pet 3240).
 - A perda da função pública e a suspensão de direitos políticos dependem do trânsito em julgado (art. 20), mas admite-se afastamento cautelar de 90 dias com remuneração.
 - A perda da função pública estende-se como regra aos demais vínculos públicos exercidos pelo condenado, podendo o juiz excetuar função específica de forma justificada (STF, ADIs 7156 e 7236).

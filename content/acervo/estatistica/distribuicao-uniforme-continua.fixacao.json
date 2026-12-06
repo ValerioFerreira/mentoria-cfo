@@ -10,23 +10,13 @@
     {
       "id": "tec_1014372",
       "gabarito": "C",
-      "comentario": "Nos modelos lineares generalizados, a variável resposta pertence à família exponencial de distribuições. A distribuição uniforme contínua e a discreta não integram essa família canônica, pois o suporte da densidade depende diretamente dos parâmetros a e b que delimitam o intervalo. A assertiva correta consagra a exclusão técnica da distribuição uniforme do rol de modelos pertencentes à família exponencial.",
+      "comentario": "Escreve-se a densidade normal como exponencial de um expoente e reorganizam-se os termos: f(y) = exp{−(y − μ)²/(2σ²) − ½ ln(2πσ²)}. Abrindo o quadrado, −(y² − 2yμ + μ²)/(2σ²) = (yμ − μ²/2)/σ² − y²/(2σ²). Com θ = μ e φ = σ², fica f(y | θ, φ) = exp{(yθ − θ²/2)/φ − ½[y²/φ + ln(2πφ)]}, que é a forma da família exponencial com a(φ) = φ, b(θ) = θ²/2 e c(y, φ) = −½[y²/φ + ln(2πφ)]. Assim, E[Y] = b′(θ) = θ = μ e Var[Y] = a(φ) · b″(θ) = φ = σ².",
       "alternativas": {
-        "A": "Incorreta porque a distribuição normal pertence integralmente à família exponencial clássica.",
-        "B": "Incorreta visto que o modelo binomial é membro consagrado da família exponencial.",
-        "C": "Correta ao reconhecer que a distribuição uniforme não pertence à família exponencial.",
-        "D": "Incorreta porque a distribuição gama faz parte dos modelos lineares generalizados.",
-        "E": "Incorreta pois a distribuição de Poisson compõe a família exponencial para dados de contagem."
-      },
-      "trecho": "estatistica/a10/s01"
-    },
-    {
-      "id": "tec_2173655",
-      "gabarito": "C",
-      "comentario": "O item está certo. Cada barra cai em exatamente uma de três categorias: A (menor que 10,5 mm), B (de 10,5 a 11,8 mm) ou C (maior que 11,8 mm), com P(A) = 0,20, P(B) = 0,60 e P(C) = 0,20, e as barras são independentes. Contar quantas das 10 barras caem em cada categoria é um problema da distribuição multinomial, a extensão da binomial para mais de dois resultados. Exatamente 5 em A e exatamente 3 em C obriga as outras 2 a ficarem em B. A probabilidade é o número de maneiras de distribuir as barras, 10!/(5! · 2! · 3!) = 3.628.800/1.440 = 2520, vezes 0,2⁵ · 0,6² · 0,2³ = 0,00032 · 0,36 · 0,008. Logo, P = 2520 · 0,00032 · 0,36 · 0,008 ≈ 0,00232, cerca de 0,23%. Observação: numa uniforme em [10, 12] essas chances seriam 0,25, 0,65 e 0,10, mas o item fixa os valores 0,20, 0,60 e 0,20, e o julgamento se faz com eles.",
-      "alternativas": {
-        "C": "Correto ao validar a relevância epistemológica e analítica da teoria das probabilidades.",
-        "E": "Incorreto ao rejeitar a conceituação doutrinária da teoria probabilística no estudo da incerteza."
+        "A": "Incorreta. Na normal, a(φ) = φ e b(θ) = θ²/2; além disso, c(y, φ) precisa conter o termo −y²/(2φ).",
+        "B": "Incorreta. A média é b′(θ), e não b″(φ); a variância é a(φ) · b″(θ).",
+        "C": "Correta. f(y | θ, φ) = exp{(yθ − θ²/2)/φ − ½[y²/φ + ln(2πφ)]}, com θ = μ e φ = σ².",
+        "D": "Incorreta. E[Y] = b′(θ) está certo, mas Var[Y] = a(φ) · b″(θ); sem o fator a(φ) = σ², a variância daria 1.",
+        "E": "Incorreta. O denominador é φ = σ², e não φ²; com φ² a variância deixaria de ser σ²."
       },
       "trecho": "estatistica/a10/s01"
     },
@@ -42,6 +32,12 @@
         "E": "Correta ao assinalar com precisão que a média vale 5 e a variância equivale a 3."
       },
       "trecho": "estatistica/a10/s01"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_2173655",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026). Enunciado com trechos ilegíveis (fórmulas partidas no meio da frase) e probabilidades P(A) = 0,20, P(B) = 0,60 e P(C) = 0,20 que contradizem a uniforme em [10, 12] (seriam 0,25, 0,65 e 0,10)."
     }
   ]
 }

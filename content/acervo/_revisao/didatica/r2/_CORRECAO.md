@@ -93,4 +93,5 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 
 | Lote | Seções | Início | Situação |
 |---|---|---|---|
-| direito-administrativo__f2-01 | 18 | 06/12 | em andamento |
+| direito-administrativo__f2-01 | 18 | 06/12 | concluído: 11 corrigidos, 3 retiradas, 11 adiados (cobertura), 2 falsos. Para o dono: multa civil na indisponibilidade (ADIs 7156/7236) pode estar desatualizada em prescricao-geral-intercorrente e improbidade-administrativa-base |
+| estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |

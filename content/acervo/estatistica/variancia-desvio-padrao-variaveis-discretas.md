@@ -158,6 +158,8 @@ O desvio padrão é a medida por excelência da variabilidade e da homogeneidade
 - Quanto menor o desvio padrão, menor é o espalhamento dos dados ao redor da média e mais **homogêneo** é o grupo analisado.
 - Quanto maior o desvio padrão, maior é a dispersão dos valores e mais **heterogêneo** é o conjunto.
 
+Essa comparação direta vale para conjuntos medidos na mesma unidade e com médias próximas. Se as unidades ou as médias forem muito diferentes, compara-se a dispersão relativa, o coeficiente de variação (CV = desvio padrão ÷ média).
+
 Se uma questão de concurso indagar qual parâmetro mede a homogeneidade de uma turma de formandos em um teste, a resposta correta será o desvio padrão (ou a variância), e não a média ou a mediana.
 
 > [!bizu] Translação Não Altera a Dispersão
@@ -274,6 +276,6 @@ flowchart TD
 - O atalho fundamental da variância é Var(X) = E(X²) - μ², em que E(X²) é a média dos quadrados.
 - Nunca confunda E(X²) com a variância; subtrair o quadrado da média é etapa obrigatória.
 - O desvio padrão é a raiz quadrada da variância e expressa a dispersão na unidade original dos dados.
-- O desvio padrão mede a homogeneidade do conjunto: menor desvio padrão indica maior homogeneidade.
+- O desvio padrão mede a homogeneidade do conjunto: menor desvio padrão indica maior homogeneidade (com mesma unidade e médias próximas; senão, compara-se o coeficiente de variação).
 - A variância populacional divide por N, enquanto a variância amostral divide por n - 1 para corrigir o viés.
 - Somar ou subtrair uma constante não altera a variância nem o desvio padrão da variável aleatória.

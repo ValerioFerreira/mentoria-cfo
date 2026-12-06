@@ -10,41 +10,34 @@
     {
       "id": "tec_1430100",
       "gabarito": "A",
-      "comentario": "A distribuição exponencial com parâmetro λ expressa o modelo contínuo fundamental de tempos até a ocorrência de falhas ou eventos com taxa constante. A média da variável exponencial é dada pelo inverso da taxa, de modo que E(X) = 1 / λ, enquanto a variância equivale ao quadrado do inverso, resultando em Var(X) = 1 / λ^2. O desvio padrão coincide rigorosamente com a média.",
+      "comentario": "A questão confere a família certa de cada modelo. A Weibull é a distribuição clássica para o tempo até a falha de componentes mecânicos, inclusive por fadiga, porque seu parâmetro de forma permite taxa de falha crescente com o desgaste. As demais trocam propriedades: a F é a razão (não o produto) de duas qui-quadrado independentes divididas pelos graus de liberdade; a Poisson é discreta; a normal é contínua, e quem trata de dois resultados é a binomial; a exponencial é contínua.",
       "alternativas": {
-        "A": "Correta ao sintetizar com exatidão as fórmulas da média e da variância da distribuição exponencial.",
-        "B": "Incorreta ao igualar a variância à taxa λ sem aplicar a operação do inverso quadrático.",
-        "C": "Incorreta por afirmar que a distribuição exponencial apresenta coeficiente de variação nulo.",
-        "D": "Incorreta ao atribuir domínio negativo para o suporte temporal da densidade exponencial.",
-        "E": "Incorreta ao confundir os momentos da exponencial com os da distribuição uniforme contínua."
+        "A": "Correta: a Weibull modela o tempo até a falha por fadiga em sistemas mecânicos.",
+        "B": "Incorreta: a F é a razão de duas qui-quadrado independentes, cada uma dividida por seus graus de liberdade, e não o produto.",
+        "C": "Incorreta: a Poisson é limite da binomial, mas é discreta, não contínua.",
+        "D": "Incorreta: dois resultados (sucesso e falha) caracterizam a Bernoulli e a binomial, não a normal.",
+        "E": "Incorreta: a exponencial modela tempo de vida, mas é contínua, não discreta."
       },
       "trecho": "estatistica/a10/s02"
     },
     {
       "id": "tec_624619",
       "gabarito": "B",
-      "comentario": "O cálculo da probabilidade de uma variável exponencial superar determinado limite temporal apoia-se na função de sobrevivência P(X > x) = e^(-λ × x). Para uma conversa telefônica modelada por taxa exponencial, a probabilidade de a duração exceder o tempo estipulado decorre diretamente da substituição da taxa e do intervalo na base logarítmica natural decrescente.",
+      "comentario": "Para a exponencial de parâmetro λ, a densidade é f(x) = λ·e^(−λx) para x ≥ 0. A função de distribuição acumulada é a integral de 0 até x: F(x) = 1 − e^(−λx). Conferência rápida: F(0) = 0 e F(x) tende a 1 quando x cresce. O complemento, e^(−λx), é a função de sobrevivência P(X > x), e não a acumulada.",
       "alternativas": {
-        "A": "Incorreta ao aplicar a função acumulada complementar de falha em vez da função de sobrevivência.",
-        "B": "Correta ao determinar a probabilidade exponencial mediante a expressão decrescente adequada.",
-        "C": "Incorreta por utilizar modelo linear retangular inadequado para tempos de conversação contínua.",
-        "D": "Incorreta ao calcular a probabilidade por meio de integrais da curva normal padrão.",
-        "E": "Incorreta por desconsiderar o valor correto da taxa λ no expoente da função."
+        "A": "Incorreta: −e^(−λx) é negativa e não pode ser probabilidade acumulada.",
+        "B": "Correta: F(x) = 1 − e^(−λx), que vale 0 em x = 0 e tende a 1.",
+        "C": "Incorreta: 1 + e^(−λx) vale 2 em x = 0, acima de 1.",
+        "D": "Incorreta: 1 − e^(λx) fica negativa para x > 0; falta o sinal negativo no expoente.",
+        "E": "Incorreta: 1 − λe^(−λx) mistura a densidade com a acumulada e não vale 0 em x = 0."
       },
       "trecho": "estatistica/a10/s02"
-    },
+    }
+  ],
+  "descartes": [
     {
       "id": "tec_1420213",
-      "gabarito": "D",
-      "comentario": "O tempo de espera em uma fila de atendimento modelado por distribuição exponencial requer a determinação da probabilidade de permanência superior ou inferior a um marco temporal. A probabilidade de esperar menos que um tempo limite t é dada pela função acumulada F(t) = 1 - e^(-λ × t), fornecendo o percentual de clientes atendidos com rapidez.",
-      "alternativas": {
-        "A": "Incorreta por aplicar a função de sobrevivência direta em vez do evento complementar de espera menor.",
-        "B": "Incorreta ao inverter as unidades de tempo entre a taxa de chegada e o intervalo analisado.",
-        "C": "Incorreta por utilizar fórmula de probabilidade discreta incompatível com a variável contínua.",
-        "D": "Correta ao aplicar com exatidão a função de distribuição acumulada da variável exponencial.",
-        "E": "Incorreta ao assinalar valor probabilístico superior a 1 em desacordo com os axiomas de Kolmogorov."
-      },
-      "trecho": "estatistica/a10/s02"
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026). Alternativas A e E corrompidas na extração (\"a) 1–e -10λ\", \"e) 10 λ\") e enunciado com a densidade partida."
     }
   ]
 }

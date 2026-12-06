@@ -14,8 +14,8 @@
       "cargo": "ATI (UFBA)",
       "enunciado": "A Teoria de Probabilidades tornou acessível ao ser humano o conhecimento acerca das medidas de erro envolvidas em muitas atividades de seu interesse. Isso possibilitou não só o entendimento dos motivos pelos quais o erro ocorre, como também permitiu controlar (ou conviver com) as fontes de erros. Tendo em mente os conceitos mais comuns no estudo da Teoria de Probabilidades, julgue, como VERDADEIRO ou FALSO, o item a seguir.\n\nHá muitos anos, 30% dos produtos de uma indústria vêm sendo classificados na categoria dequalidade Classe A, de modo que se acabou supondo que a probabilidade de um produto ser classificado na Classe A é igual a 0,3. Entre os próximos quatro produtos a saírem da linha de produção, a probabilidade de que dois deles sejam classificados na classe A é de aproximadamente 0,2646.",
       "alternativas": {
-        "C": "Correto. A assertiva conceitua adequadamente os parâmetros e a utilidade da distribuição de probabilidades na mensuração do erro amostral.",
-        "E": "Incorreto. A formulação apresentada no item está estritamente alinhada à teoria clássica das probabilidades."
+        "C": "Correto. P(X = 2) = C(4, 2) · 0,3² · 0,7² = 6 · 0,0441 = 0,2646.",
+        "E": "Incorreto. A conta binomial com n = 4 e p = 0,3 dá exatamente 0,2646, o valor afirmado no item."
       },
       "gabarito": "C",
       "comentario": "O item está certo. Cada produto é da Classe A com probabilidade p = 0,3, independentemente dos outros, e se observam n = 4 produtos: o número X de produtos da Classe A segue a binomial. A probabilidade de exatamente k sucessos é P(X = k) = C(n, k) · pᵏ · (1 − p)ⁿ⁻ᵏ. Para k = 2, há C(4, 2) = 6 maneiras de escolher quais dois produtos são da Classe A, e cada uma tem probabilidade 0,3² · 0,7² = 0,09 · 0,49 = 0,0441. Logo, P(X = 2) = 6 · 0,0441 = 0,2646, exatamente o valor do item.",

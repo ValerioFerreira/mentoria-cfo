@@ -10,26 +10,26 @@
     {
       "id": "tec_1423190",
       "gabarito": "A",
-      "comentario": "Em processos de controle estatístico de qualidade com empacotamento normal, a proporção de produtos com peso abaixo da tolerância mínima admissível é obtida padronizando o peso limite pela média operacional e desvio padrão do equipamento. A consulta à tabela padronizada Z permite calcular as perdas industriais e calibrar o ponto central de enchimento.",
+      "comentario": "O peso que deixa 90% dos pacotes abaixo dele é o percentil 90 da normal com média 1,0 kg e desvio-padrão 0,05 kg. O enunciado dá P(Z < 1,28) = 0,90. Voltando à escala original: x = μ + z · σ = 1,0 + 1,28 × 0,05 = 1,0 + 0,064 = 1,064 kg. Assim, 90% dos pacotes pesam menos de 1,064 kg.",
       "alternativas": {
-        "A": "Correta ao calcular com rigor analítico a proporção de embalagens em conformidade com o peso.",
-        "B": "Incorreta por aplicar escore com sinal positivo em ponto situado abaixo da média do processo.",
-        "C": "Incorreta ao desconsiderar a dispersão do maquinário no cálculo da probabilidade de refugo.",
-        "D": "Incorreta ao estimar a proporção por meio de aproximação linear desprovida de base normal.",
-        "E": "Incorreta por cometer equívoco na consulta da área acumulada da tabela gaussiana padronizada."
+        "A": "Correta. x = 1,0 + 1,28 × 0,05 = 1,064 kg.",
+        "B": "Incorreta. 1,280 é o próprio valor de z tomado como peso, sem multiplicar pelo desvio-padrão nem somar a média.",
+        "C": "Incorreta. 1,045 fica a menos de 1 desvio-padrão da média e deixa abaixo dele menos de 90% dos pacotes.",
+        "D": "Incorreta. 1,900 confunde o peso com a probabilidade 0,90.",
+        "E": "Incorreta. 1,286 não resulta de 1,0 + 1,28 × 0,05; fica a mais de 5 desvios-padrão da média."
       },
       "trecho": "estatistica/a10/s05"
     },
     {
       "id": "mentoria_mcn_estatistica_290_43605e",
       "gabarito": "A",
-      "comentario": "Dada uma variável aleatória normal X com média μ = 10 e variância σ ao quadrado = 4 (desvio padrão σ = 2), define-se a transformação linear Y = 3X + 5. A nova variável Y segue distribuição normal com média E(Y) = 3 × 10 + 5 = 35 e variância Var(Y) = 3² vezes Var(X) = 9 × 4 = 36, confirmando que a constante entra quadrática na dispersão.",
+      "comentario": "Uma transformação linear de uma normal continua normal. Para Y = aX + b valem E(Y) = a · E(X) + b e Var(Y) = a² · Var(X); a constante somada desloca a média, mas não altera a dispersão. Com a = 3, b = −2, E(X) = 10 e Var(X) = 4: E(Y) = 3 × 10 − 2 = 28 e Var(Y) = 3² × 4 = 9 × 4 = 36. Logo, Y ~ N(28; 36), com desvio-padrão 6.",
       "alternativas": {
-        "A": "Correta ao determinar com precisão a média 35 e a variância 36 da combinação linear normal.",
-        "B": "Incorreta por multiplicar a variância original por 3 em vez de aplicar o fator quadrático 9.",
-        "C": "Incorreta ao somar a constante aditiva 5 na variância da nova variável transformada.",
-        "D": "Incorreta por esquecer de adicionar o deslocamento 5 no cálculo da esperança matemática de Y.",
-        "E": "Incorreta ao apontar que a combinação linear de uma variável normal perde a sua normalidade."
+        "A": "Correta. Média 3 × 10 − 2 = 28 e variância 9 × 4 = 36.",
+        "B": "Incorreta. A média 30 esquece de subtrair 2 (3 × 10 − 2 = 28).",
+        "C": "Incorreta. A variância foi multiplicada por 3, e não por 3² = 9.",
+        "D": "Incorreta. A variância de Y não é a de X: multiplica-se por 3² = 9.",
+        "E": "Incorreta. 6 é o desvio-padrão de Y (3 × 2), não a variância."
       },
       "trecho": "estatistica/a10/s05"
     },
@@ -38,11 +38,11 @@
       "gabarito": "A",
       "comentario": "Para duas variáveis aleatórias normais e independentes X ~ N(50, 16) e Y ~ N(30, 9), a variável diferença D = X - Y segue distribuição normal. Sua média é a subtração das médias: E(D) = 50 - 30 = 20. Sua variância é a soma indispensável das variâncias individuais: Var(D) = 16 + 9 = 25, gerando desvio padrão igual a 5 unidades.",
       "alternativas": {
-        "A": "Correta ao assinalar que a diferença segue distribuição normal com média 20 e variância 25.",
-        "B": "Incorreta por subtrair as variâncias individuais resultando em variância errônea de 7 unidades.",
-        "C": "Incorreta ao calcular o desvio padrão como a diferença direta entre os desvios originais 4 e 3.",
-        "D": "Incorreta ao somar as médias no cálculo da variável diferença entre as duas populações normais.",
-        "E": "Incorreta ao indicar que a diferença entre variáveis normais independentes gera distribuição t."
+        "A": "Correta. Média 50 − 30 = 20 e variância 16 + 9 = 25.",
+        "B": "Incorreta. As variâncias de variáveis independentes se somam também na diferença: 16 + 9 = 25, não 16 − 9 = 7.",
+        "C": "Incorreta. 5 é o desvio-padrão de X − Y (raiz de 25), não a variância.",
+        "D": "Incorreta. A média da diferença é 50 − 30 = 20; 80 é a média da soma X + Y.",
+        "E": "Incorreta. Soma as médias (80) e subtrai as variâncias (7), os dois erros ao mesmo tempo."
       },
       "trecho": "estatistica/a10/s05"
     }

@@ -15,3 +15,6 @@ Correção revisada em 26/11/2026: pedidos do parecer atendidos e validador sem 
 
 # Correção pós-auditoria — 2026-12-06
 1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas; 1 questão retirada. Ver r2/_correcoes/direito-administrativo.md.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido (2 pontos): 0 corrigidos, 0 retiradas, 1 adiado, 1 falso, 0 dúvidas. Ver r2/_correcoes/fila2/direito-administrativo.md.

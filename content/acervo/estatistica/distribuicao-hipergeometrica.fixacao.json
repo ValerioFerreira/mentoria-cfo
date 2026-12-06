@@ -31,11 +31,11 @@
       "cargo": null,
       "enunciado": "Uma urna contém 10 bolas, das quais 4 são vermelhas. Retiram-se 2 bolas, sem reposição. Assinale a opção que indica a probabilidade de ambas serem vermelhas.",
       "alternativas": {
-        "A": "Incorreta. 1/3 = 5/15, valor superestimado para a ocorrência simultânea.",
-        "B": "Incorreta. 8/15 corresponderia à probabilidade de retirar ao menos uma bola vermelha.",
+        "A": "Incorreta. 1/3 = 3/9 é só a chance de a segunda bola ser vermelha dado que a primeira foi; falta multiplicar por 4/10.",
+        "B": "Incorreta. 8/15 = C(4, 1) · C(6, 1)/C(10, 2) = 24/45 é a probabilidade de exatamente uma vermelha.",
         "C": "Incorreta. 4/25 = (4/10)² seria o cálculo com reposição (modelo binomial independente).",
-        "D": "Correta. Sem reposição: (4/10) · (3/9) = 12/90 = 2/15.",
-        "E": "Incorreta. 1/45 representa C(4, 2) / C(10, 2) sem considerar as combinações de escolha."
+        "D": "Correta. Sem reposição: (4/10) · (3/9) = 12/90 = 2/15, o mesmo que C(4, 2)/C(10, 2) = 6/45.",
+        "E": "Incorreta. 1/45 = 1/C(10, 2) é a chance de sair um par específico de bolas; há C(4, 2) = 6 pares de vermelhas."
       },
       "gabarito": "D",
       "comentario": "Em uma urna com N = 10 bolas, das quais S = 4 são vermelhas e 6 são pretas, retiram-se n = 2 bolas sem reposição. A probabilidade de ambas serem vermelhas (k = 2) pode ser calculada pelo produto de probabilidades condicionais: P(V1 e V2) = (4/10) · (3/9) = 12 / 90 = 2 / 15. Pela fórmula da Hipergeométrica, temos [C(4, 2) · C(6, 0)] / C(10, 2) = (6 · 1) / 45 = 6 / 45 = 2 / 15.",

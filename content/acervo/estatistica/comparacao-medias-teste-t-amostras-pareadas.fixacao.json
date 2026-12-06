@@ -11,13 +11,13 @@
       "id": "tec_2920146",
       "tipo": "MULTIPLA_ESCOLHA",
       "gabarito": "A",
-      "comentario": "A questão aborda a avaliação de eficiência de duas equipes independentes do Corpo de Bombeiros. Para comparar as médias de duas populações normais com variâncias desconhecidas e supostas homogêneas, calcula-se a variância combinada sp² ponderando os graus de liberdade de cada grupo. A estatística t resultante obedece rigorosamente à distribuição t de Student com n₁ + n₂ - 2 graus de liberdade.",
+      "comentario": "Na versão de Aspin-Welch as variâncias não são combinadas: cada grupo entra com a sua no erro-padrão da diferença. EP = √(s₁²/n₁ + s₂²/n₂) = √(0,55²/20 + 0,40²/30) = √(0,015125 + 0,005333) = √0,020458 ≈ 0,14303. A estatística é t = (X̄₁ − X̄₂)/EP = (10 − 12)/0,14303 ≈ −13,9828. Os graus de liberdade vêm da aproximação de Satterthwaite (cerca de 32 aqui), mas a questão só pede o valor de t. Com a variância combinada da versão clássica, o resultado seria outro (≈ −14,89).",
       "alternativas": {
-        "A": "Correta porque estrutura a comparação independente com variância combinada e gl = n₁ + n₂ - 2.",
-        "B": "Incorreta porque aplica graus de liberdade errôneos para o delineamento de duas amostras.",
-        "C": "Incorreta porque confunde a variância agrupada com a simples soma aritmética dos desvios padrão.",
-        "D": "Incorreta porque trata grupos distintos e independentes como se fossem dados pareados.",
-        "E": "Incorreta porque conclui de modo incompatível com a estatística do teste calculada."
+        "A": "Correta. t = (10 − 12)/√(0,55²/20 + 0,40²/30) ≈ −2/0,14303 ≈ −13,9828.",
+        "B": "Incorreta. −2,1035 não resulta da divisão da diferença −2 pelo erro-padrão 0,143; está na ordem de grandeza de um valor crítico, não da estatística.",
+        "C": "Incorreta. −14,2123 não confere com o erro-padrão de Welch, √(s₁²/n₁ + s₂²/n₂) ≈ 0,14303.",
+        "D": "Incorreta. −10,1521 superestima o erro-padrão; a conta correta dá −13,9828.",
+        "E": "Incorreta. −2,1535 não é a estatística do teste, que vale cerca de −13,98."
       },
       "trecho": "estatistica/a11/s04"
     },
@@ -25,13 +25,13 @@
       "id": "tec_1421140",
       "tipo": "MULTIPLA_ESCOLHA",
       "gabarito": "C",
-      "comentario": "O teste t de Student para dois grupos independentes possui duas formulações consagradas na doutrina. A versão clássica assume homocedasticidade (variâncias populacionais iguais) e utiliza a variância agrupada com gl = n₁ + n₂ - 2. A versão de Aspin-Welch não requer variâncias iguais e ajusta os graus de liberdade pela equação de Satterthwaite, admitindo variâncias heterogêneas.",
+      "comentario": "A versão clássica do teste t para dois grupos supõe variâncias populacionais iguais e estima essa variância comum pela variância conjunta, que pondera cada variância amostral pelos seus graus de liberdade: s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/(n₁ + n₂ − 2); a estatística segue t com n₁ + n₂ − 2 graus de liberdade. A versão de Aspin-Welch não supõe variâncias iguais, usa s₁²/n₁ + s₂²/n₂ no erro-padrão e calcula os graus de liberdade pela aproximação de Satterthwaite; os tamanhos das amostras podem ser diferentes.",
       "alternativas": {
-        "A": "Incorreta porque afirma falsamente que a versão de Welch exige tamanhos amostrais rigorosamente iguais.",
-        "B": "Incorreta porque a versão clássica pressupõe igualdade de variâncias e não heterocedasticidade.",
-        "C": "Correta porque sintetiza as hipóteses de homocedasticidade da versão clássica e flexibilidade de Welch.",
-        "D": "Incorreta porque os graus de liberdade da versão de Welch são ajustados e raramente inteiros puros.",
-        "E": "Incorreta porque confunde a comparação de médias com testes não paramétricos de postos."
+        "A": "Incorreta. A média simples (s₁² + s₂²)/2 ignora os tamanhos das amostras; a clássica usa a média ponderada pelos graus de liberdade.",
+        "B": "Incorreta. Na clássica são n₁ + n₂ − 2 graus de liberdade, e não n₁ + n₂.",
+        "C": "Correta. A clássica usa s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/(n₁ + n₂ − 2).",
+        "D": "Incorreta. Na de Aspin-Welch os graus de liberdade vêm da aproximação de Satterthwaite, em geral não inteiros, e não de n − 2.",
+        "E": "Incorreta. A versão de Aspin-Welch admite amostras de tamanhos diferentes."
       },
       "trecho": "estatistica/a11/s04"
     }

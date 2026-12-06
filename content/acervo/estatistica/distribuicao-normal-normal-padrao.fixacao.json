@@ -10,39 +10,39 @@
     {
       "id": "tec_2632018",
       "gabarito": "D",
-      "comentario": "Na análise de variáveis biológicas contínuas que seguem distribuição normal com média μ e desvio padrão σ conhecidos, a probabilidade de uma medição clínica exceder determinado limiar patológico é calculada padronizando o valor pela transformação z = (x - μ) / σ e consultando a cauda superior na tabela da normal padrão Z.",
+      "comentario": "Os 10% com maiores níveis ficam acima do percentil 90. Pelo dado do enunciado, P(Z > 1,28) = 0,10. Basta voltar à escala original: x = μ + z · σ = 141 + 1,28 × 10 = 141 + 12,8 = 153,8 mg/dl. Quem tem colesterol a partir desse valor está entre os 10% maiores. Erros comuns: usar o z de 5% (1,6), que dá 157,0, ou o de 2,5% (1,96), que dá 160,6.",
       "alternativas": {
-        "A": "Incorreta por efetuar a divisão pela variância populacional em vez do desvio padrão na escala Z.",
-        "B": "Incorreta ao inverter os termos na subtração da média populacional no numerador do escore.",
-        "C": "Incorreta ao calcular a área interna central sem subtrair o valor obtido da metade da curva.",
-        "D": "Correta ao determinar com precisão a probabilidade clínica de cauda superior na distribuição normal.",
-        "E": "Incorreta ao apontar porcentagem discrepante dos valores tabelados para o escore z obtido."
+        "A": "Incorreta. 157,4 não corresponde a 141 + 1,28 × 10; o valor de corte dos 10% maiores é 153,8.",
+        "B": "Incorreta. 163,8 fica a mais de 2 desvios da média e separaria bem menos de 10% dos pacientes.",
+        "C": "Incorreta. 167,4 fica a 2,64 desvios da média, muito acima do percentil 90.",
+        "D": "Correta. x = 141 + 1,28 × 10 = 153,8 mg/dl.",
+        "E": "Incorreta. 160,6 = 141 + 1,96 × 10 usa o z de 2,5% na cauda, e não o de 10%."
       },
       "trecho": "estatistica/a10/s04"
     },
     {
       "id": "mentoria_mcn_estatistica_284_fa89c0",
       "gabarito": "D",
-      "comentario": "Para uma variável normal X com média 70 e desvio padrão 8, a padronização do valor x = 86 fornece z = (86 - 70) / 8 = 16 / 8 = 2,00. Pela tabela da normal padrão, a área central entre 0 e 2 vale 0,4772. A probabilidade de X assumir valores entre a média 70 e 86 corresponde exatamente à área tabelada P(0 < Z < 2) = 0,4772 ou 47,72%.",
+      "comentario": "O escore Z mede quantos desvios-padrão o valor está acima ou abaixo da média: z = (x − μ)/σ. Com μ = 70, σ = 8 e x = 86: z = (86 − 70)/8 = 16/8 = 2. O valor 86 está, portanto, 2 desvios-padrão acima da média. O erro mais comum é parar na diferença 16, sem dividir pelo desvio-padrão.",
       "alternativas": {
-        "A": "Incorreta por apresentar a probabilidade de cauda superior em vez da área central desejada.",
-        "B": "Incorreta ao indicar o percentual bilateral abrangendo as duas metades da curva gaussiana.",
-        "C": "Incorreta por calcular o escore z com divisor quadrático correspondente à variância 64.",
-        "D": "Correta ao assinalar com exatidão que a probabilidade central procurada equivale a 0,4772.",
-        "E": "Incorreta ao confundir o valor de z = 2 com o quantil tabelado correspondente a z = 1."
+        "A": "Incorreta. 1,5 corresponderia a x = 70 + 1,5 × 8 = 82, e não a 86.",
+        "B": "Incorreta. 0,5 corresponderia a x = 74.",
+        "C": "Incorreta. 16 é só a diferença x − μ; falta dividir pelo desvio-padrão 8.",
+        "D": "Correta. z = (86 − 70)/8 = 2.",
+        "E": "Incorreta. 8 é o desvio-padrão, não o escore padronizado."
       },
       "trecho": "estatistica/a10/s04"
     },
     {
       "id": "mentoria_mcn_estatistica_286_23d18e",
       "gabarito": "D",
-      "comentario": "Na distribuição normal padrão Z com média zero e variância 1, o conhecimento de que P(0 < Z < 1) = 0,3413 permite derivar as demais áreas por simetria axial. A probabilidade central no intervalo bilateral entre -1 e +1 é dada pelo dobro da área tabelada: P(-1 < Z < 1) = 2 × 0,3413 = 0,6826, confirmando com perfeição a Regra Empírica dos três σs.",
+      "comentario": "A normal padrão é simétrica em torno de 0, com metade da área (0,5) de cada lado. A área acima de 1 é o que sobra da metade direita depois de tirar a faixa de 0 a 1: P(Z > 1) = 0,5 − P(0 < Z < 1) = 0,5 − 0,3413 = 0,1587.",
       "alternativas": {
-        "A": "Incorreta ao apresentar o valor da cauda unilateral que resta fora do intervalo central de um desvio.",
-        "B": "Incorreta ao manter apenas a área de uma das metades sem duplicar para a porção negativa.",
-        "C": "Incorreta ao arredondar grosseiramente o valor tabelado sem considerar os decimais de cálculo.",
-        "D": "Correta ao reconhecer que a probabilidade simétrica entre -1 e +1 é de aproximadamente 0,6826.",
-        "E": "Incorreta ao apontar a área central de dois desvios padrões correspondente a 0,9544."
+        "A": "Incorreta. 0,6587 = 1 − 0,3413 subtrai a faixa do total, e não da metade.",
+        "B": "Incorreta. 0,0228 é P(Z > 2), não P(Z > 1).",
+        "C": "Incorreta. 0,3413 é a área entre 0 e 1, dada no enunciado.",
+        "D": "Correta. P(Z > 1) = 0,5 − 0,3413 = 0,1587.",
+        "E": "Incorreta. 0,8413 é P(Z < 1) = 0,5 + 0,3413, o complemento da resposta."
       },
       "trecho": "estatistica/a10/s04"
     }

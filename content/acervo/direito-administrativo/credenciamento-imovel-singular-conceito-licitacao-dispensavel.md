@@ -28,6 +28,9 @@ O credenciamento serve a situações em que a Administração quer contratar **t
 
 A primeira é a merenda escolar. Uma prefeitura em região de acesso difícil não consegue atrair grandes fornecedores de hortifrutigranjeiros, mas tem estrutura para consumir toda a produção local. Ela publica um edital de credenciamento e contrata todos os pequenos produtores rurais que tiverem interesse e atenderem às exigências. Os contratos são paralelos e não excludentes: ninguém "vence", e a Administração fomenta a produção local. Não há competição, então a licitação é inexigível.
 
+> [!atencao] Agricultura familiar com recursos do PNAE
+> Se a compra for de gêneros da agricultura familiar com recursos federais do Programa Nacional de Alimentação Escolar, há regra específica: a Lei nº 11.947/2009 (art. 14, § 1º) permite dispensar a licitação, desde que os preços sejam compatíveis com os do mercado local e os alimentos atendam ao controle de qualidade.
+
 A segunda é a rede de saúde. Um município precisa de atendimento complementar em consultas e exames e credencia todas as clínicas que aceitarem a tabela de preços. O usuário escolhe onde ser atendido, e a Administração paga pelo serviço efetivamente prestado.
 
 Em ambos os casos, o credenciamento é um **procedimento auxiliar**. Nele há chamamento público, requisitos objetivos e cadastro aberto. Mas, do ponto de vista da contratação, o que importa é que se trata de **hipótese de inexigibilidade**.
@@ -35,7 +38,7 @@ Em ambos os casos, o credenciamento é um **procedimento auxiliar**. Nele há ch
 > [!resolvido] Questão comentada: credenciamento de produtores
 > Um município credenciou fornecedores de hortifrutigranjeiros, pequenos produtores rurais, para a merenda escolar. Essa contratação é hipótese de inexigibilidade?
 >
-> **Resolução.** Sim. O credenciamento cria uma lista de fornecedores aptos, sem competição entre eles, e a contratação é paralela e não excludente, pois todos os interessados que cumprirem os requisitos são contratados. O art. 74, IV, prevê a inexigibilidade para objetos que possam ser contratados por credenciamento.
+> **Resolução.** Sim. O credenciamento cria uma lista de fornecedores aptos, sem competição entre eles, e a contratação é paralela e não excludente, pois todos os interessados que cumprirem os requisitos são contratados. O art. 74, IV, prevê a inexigibilidade para objetos que possam ser contratados por credenciamento. (Na compra da agricultura familiar com recursos do PNAE, vale a dispensa específica do art. 14, § 1º, da Lei nº 11.947/2009.)
 
 ## Imóvel singular na prática
 

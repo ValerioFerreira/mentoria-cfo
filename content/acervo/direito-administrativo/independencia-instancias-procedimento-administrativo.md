@@ -9,7 +9,7 @@ prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-27"
 fontes: ["Lei nº 8.429/1992 (arts. 12, 13, 14, 15, 19, 21, 22 e 23) — https://www.planalto.gov.br/ccivil_03/leis/l8429.htm", "Constituição da República Federativa do Brasil de 1988 (art. 37, § 4º) — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm", "STF, ADIs 7156 e 7236 (julgamento concluído em 1º/7/2026) — https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/supremo-segue-mpf-ao-analisar-acoes-contra-nova-lei-de-improbidade-administrativa"]
-notas: "direito-administrativo/a24/s06: Estudo da independência das instâncias na Lei nº 8.429/1992 reformada pela Lei nº 14.230/2021 e jurisprudência vinculante do STF nas ADIs 7156 e 7236: reflexos da absolvição penal (art. 21, § 3º e inconstitucionalidade do § 4º), compensação de sanções e dedução de ressarcimento (art. 12, §§ 6º e 7º, e art. 21, § 5º), declaração de bens e imposto de renda (art. 13), representação administrativa (art. 14) e prazos do inquérito civil (art. 22 e art. 23, § 2º)."
+notas: "direito-administrativo/a24/s06: Estudo da independência das instâncias na Lei nº 8.429/1992 reformada pela Lei nº 14.230/2021 e jurisprudência vinculante do STF nas ADIs 7156 e 7236: reflexos da absolvição penal (art. 21, § 3º e inconstitucionalidade parcial do § 4º), compensação de sanções e dedução de ressarcimento (art. 12, §§ 6º e 7º, e art. 21, § 5º), declaração de bens e imposto de renda (art. 13), representação administrativa (art. 14) e prazos do inquérito civil (art. 22 e art. 23, § 2º)."
 costura: "nenhuma"
 origem: [{"trecho": "direito-administrativo/a24/s06", "partes": "todas"}]
 blocos: [{"titulo": "A regra da independência das instâncias", "trecho": "direito-administrativo/a24/s06"}, {"titulo": "Exceções à independência: reflexos da absolvição criminal", "trecho": "direito-administrativo/a24/s06"}, {"titulo": "Compensação de sanções e dedução de ressarcimento", "trecho": "direito-administrativo/a24/s06"}, {"titulo": "Declaração de bens e valores: artigo 13", "trecho": "direito-administrativo/a24/s06"}, {"titulo": "Procedimento administrativo de apuração", "trecho": "direito-administrativo/a24/s06"}]
@@ -55,9 +55,9 @@ A absolvição criminal extingue a ação de improbidade ou impede a sua proposi
 1. **Inexistência material do fato ou da conduta:** o juízo criminal declara categoricamente que o fato imputado não ocorreu no mundo fenomênico (CPP, art. 386, I).
 2. **Negativa categórica de autoria:** o juízo penal reconhece de forma inequívoca que o acusado não foi o autor nem concorreu para a prática da infração (CPP, art. 386, IV).
 
-### A declaração de inconstitucionalidade do art. 21, § 4º (ADIs 7156 e 7236)
+### A inconstitucionalidade parcial do art. 21, § 4º (ADIs 7156 e 7236)
 
-A Lei nº 14.230/2021 havia inserido o § 4º no art. 21 da LIA para vincular a improbidade a qualquer absolvição criminal colegiada do art. 386 do CPP. Todavia, no julgamento das **ADIs 7156 e 7236** (concluído em 1º/7/2026), o STF declarou a **inconstitucionalidade do art. 21, § 4º**, reafirmando que a independência das esferas decorre do art. 37, § 4º, da CF/88. Pelo entendimento do STF, só encerram a ação de improbidade a absolvição criminal transitada em julgado por **inexistência do fato**, por **negativa de autoria** ou por **excludente de ilicitude** (legítima defesa, estrito cumprimento do dever legal e exercício regular de direito), e também o arquivamento ou a rejeição da denúncia por esses fundamentos.
+A Lei nº 14.230/2021 havia inserido o § 4º no art. 21 da LIA para vincular a improbidade a qualquer absolvição criminal colegiada do art. 386 do CPP. Todavia, no julgamento das **ADIs 7156 e 7236** (concluído em 1º/7/2026), o STF declarou o **art. 21, § 4º, parcialmente inconstitucional** (afastou a eficácia automática de qualquer absolvição), reafirmando que a independência das esferas decorre do art. 37, § 4º, da CF/88. Pelo entendimento do STF, só encerram a ação de improbidade a absolvição criminal transitada em julgado por **inexistência do fato**, por **negativa de autoria** ou por **excludente de ilicitude** (legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito), e também o arquivamento ou a rejeição da denúncia por esses fundamentos.
 
 A tabela a seguir sistematiza as repercussões da sentença criminal na esfera de improbidade:
 
@@ -69,7 +69,7 @@ A tabela a seguir sistematiza as repercussões da sentença criminal na esfera d
 | **Extinção da Punibilidade (Prescrição Penal)** | **Não Vincula:** a prescrição penal não interfere no regime autônomo da LIA. | Art. 12 e art. 23 da LIA |
 
 > [!pegadinha]
-> **Absolvição por falta de provas não vincula:** preste atenção nas pegadinhas de prova. Se o réu foi absolvido no juízo criminal por insuficiência de provas (art. 386, VII, do CPP), essa decisão **não** impede a condenação por improbidade. O art. 21, § 4º, que ampliava a vinculação para todas as hipóteses do art. 386 do CPP, foi declarado inconstitucional pelo STF nas ADIs 7156 e 7236.
+> **Absolvição por falta de provas não vincula:** preste atenção nas pegadinhas de prova. Se o réu foi absolvido no juízo criminal por insuficiência de provas (art. 386, VII, do CPP), essa decisão **não** impede a condenação por improbidade. O art. 21, § 4º, que ampliava a vinculação para todas as hipóteses do art. 386 do CPP, foi declarado parcialmente inconstitucional pelo STF nas ADIs 7156 e 7236.
 
 ## Compensação de sanções e dedução de ressarcimento
 
@@ -157,7 +157,7 @@ A tabela sintetiza os eixos centrais do capítulo:
 |---|---|---|
 | **Independência das Instâncias** | As esferas penal, civil, disciplinar e de improbidade são autônomas e cumuláveis. | Art. 12, caput |
 | **Vinculação da Decisão Penal** | A sentença penal por inexistência do fato ou negativa de autoria vincula a ação de improbidade; o STF incluiu as excludentes de ilicitude. | Art. 21, § 3º, e ADIs 7156 e 7236 |
-| **Inconstitucionalidade do § 4º** | O STF invalidou a vinculação por todos os incisos do art. 386 do CPP (ADIs 7156 e 7236). | STF (ADIs 7156 e 7236) |
+| **Inconstitucionalidade parcial do § 4º** | O STF invalidou a vinculação automática por todos os incisos do art. 386 do CPP (ADIs 7156 e 7236). | STF (ADIs 7156 e 7236) |
 | **Dedução do Ressarcimento** | O ressarcimento deduz quantias já recuperadas nas instâncias penal, civil ou administrativa. | Art. 12, § 6º |
 | **Compensação de Sanções** | Sanções aplicadas em outras esferas devem ser compensadas com as da LIA. | Art. 21, § 5º |
 | **Non bis in idem** | Aplicação harmônica e não cumulativa de sanções com a Lei nº 12.846/2013. | Art. 12, § 7º |
@@ -170,7 +170,7 @@ A tabela sintetiza os eixos centrais do capítulo:
 
 - A responsabilização por improbidade possui natureza civil-política e opera de forma autônoma em relação às sanções penais e disciplinares.
 - A sentença penal absolutória transitada em julgado vincula compulsoriamente a ação de improbidade quando fundada em negativa de autoria ou inexistência material do fato (art. 21, § 3º) e, pelo STF, também em excludente de ilicitude.
-- O STF declarou inconstitucional o art. 21, § 4º, nas ADIs 7156 e 7236, afastando a vinculação da improbidade em casos de absolvição penal por insuficiência de provas.
+- O STF declarou parcialmente inconstitucional o art. 21, § 4º, nas ADIs 7156 e 7236, afastando a vinculação da improbidade em casos de absolvição penal por insuficiência de provas.
 - A reparação do dano em improbidade deduz os valores já ressarcidos nas esferas penal, civil e administrativa pelos mesmos fatos (art. 12, § 6º).
 - A entrega de declaração de imposto de renda à Receita Federal é condição para a posse e exercício, sendo atualizada anualmente e no desligamento do agente público (art. 13).
 - A recusa voluntária na apresentação da declaração de bens ou a prestação de informações falsas sujeita o servidor à pena de demissão (art. 13, § 3º).

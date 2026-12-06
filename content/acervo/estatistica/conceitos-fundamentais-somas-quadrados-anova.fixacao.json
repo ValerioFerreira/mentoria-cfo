@@ -28,26 +28,6 @@
       "trecho": "estatistica/a14/s01"
     },
     {
-      "id": "tec_788433",
-      "tipo": "MULTIPLA_ESCOLHA",
-      "banca": "AOCP",
-      "ano": 2018,
-      "orgao": "SUSIPE-PA",
-      "cargo": "Estatístico",
-      "assunto": "Teste de Kruskal-Wallis",
-      "enunciado": "O teste de Kruskal-Wallis é um teste que foi desenvolvido com o objetivo de substituir o teste F aplicado na estatística paramétrica, ou seja, sua finalidade é confrontar k amostras. Quanto às pressuposições a respeito da distribuição das observações para a aplicação desse teste, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência **correta**.\n\n( ) As observações são todas independentes.\n\n( ) As k populações são aproximadamente da mesma forma e discretas.\n\n( ) Dentro de uma dada amostra, todas as observações são provenientes de uma mesma população.\n\n( ) As k populações são aproximadamente da mesma forma e contínuas.\n\n( ) As observações são independentes entre as amostras.",
-      "gabarito": "A",
-      "comentario": "O teste de Kruskal-Wallis compara k amostras independentes sem supor normalidade: os dados são substituídos pelos postos (a posição de cada valor no conjunto todo) e se comparam as somas dos postos das amostras. Seus pressupostos clássicos são três: todas as observações são independentes; dentro de cada amostra, as observações vêm da mesma população; e as k populações têm aproximadamente a mesma forma e são contínuas. Assim: 1ª, V; 2ª, F, porque as populações devem ser contínuas, e não discretas (com dados discretos surgem muitos empates de postos); 3ª, V; 4ª, V. A banca julgou a 5ª falsa: o pressuposto é a independência de todas as observações, e não só entre as amostras. As quatro primeiras já bastam: a única alternativa que começa por V – F – V – V é a A.",
-      "alternativas": {
-        "A": "Correta. V (observações independentes), F (as populações devem ser contínuas), V (cada amostra vem de uma só população), V (mesma forma e contínuas) e F.",
-        "B": "Incorreta. a primeira afirmação é verdadeira: a independência de todas as observações é pressuposto do teste.",
-        "C": "Incorreta. a terceira afirmação é verdadeira: dentro de cada amostra, as observações vêm de uma mesma população.",
-        "D": "Incorreta. a primeira e a quarta afirmações são verdadeiras: observações independentes e populações de mesma forma e contínuas.",
-        "E": "Incorreta. a segunda é falsa, pois as populações devem ser contínuas, e não discretas; e a quarta, que diz contínuas, é verdadeira."
-      },
-      "trecho": "estatistica/a14/s01"
-    },
-    {
       "id": "tec_1421136",
       "tipo": "MULTIPLA_ESCOLHA",
       "banca": "AOCP",
@@ -66,6 +46,12 @@
         "E": "Incorreta. A variância dos erros deve ser rigorosamente constante entre os diferentes níveis, configurando a homoscedasticidade."
       },
       "trecho": "estatistica/a14/s01"
+    }
+  ],
+  "descartes": [
+    {
+      "id": "tec_788433",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026). A 5ª afirmação (observações independentes entre as amostras) é pressuposto do Kruskal-Wallis (independência dentro e entre as amostras) e foi dada como falsa no gabarito A."
     }
   ]
 }
