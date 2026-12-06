@@ -54,12 +54,13 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | direito-constitucional__c04 | 14 | 06/12 03:00 | concluído: 39 corrigidos, 4 parciais, 7 dúvidas |
 | lingua-portuguesa__c01 | 12 | 06/12 03:30 | concluído: 40 corrigidos (13 por análise, sem fonte aberta) |
 | quimica__c01 | 12 | 06/12 07:40 | concluído: 32 corrigidos, 5 parciais, 1 falso, 1 dúvida |
+| quimica__c02 | 13 | 06/12 07:55 | em andamento |
 | biologia__c05 | 12 | 06/12 02:32 | concluído: 18 corrigidos (pólio só VIP, NT 64/2026) |
 | biologia__c06 | 19 (final) | 06/12 02:45 | concluído: 27 corrigidos; tec_1902633 e tec_1429640 retiradas. **Biologia 64/64 tratada** |
 | direito-administrativo__c04 | 14 | 06/12 02:55 | concluído: 33 corrigidos, 3 dúvidas; questão 124 retirada |
 | estatistica__c01 | 12 | 06/12 03:10 | concluído: 30 corrigidos (contas refeitas), 4 dúvidas |
 | estatistica__c02 | 12 | 06/12 03:36 | concluído: 25 corrigidos, 2 falsos, 2 dúvidas |
-| estatistica__c03 | 14 | 06/12 07:45 | em andamento |
+| estatistica__c03 | 14 | 06/12 07:45 | concluído: 14 corrigidos, 1 parcial, 5 dúvidas (frase do Iphan retirada pelo coordenador) |
 | direito-administrativo__c01 | 10 (fase A) | 05/12 | concluído: 16 corrigidos, 2 dúvidas (RMS 28.243; Decreto 12.807/2025) |
 | direito-administrativo__c02 | 13 (11 fase A) | 05/12 | concluído: 22 corrigidos, 1 parcial, 1 falso, 5 dúvidas |
 | direito-administrativo__c03 | 10 | 05/12 | concluído: 46 corrigidos, 2 parciais, 4 dúvidas (lei lida da cópia oficial em pipeline/.cache/leis-oficiais) |

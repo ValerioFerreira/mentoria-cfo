@@ -59,7 +59,7 @@ Na estatística descritiva e análise exploratória de dados, a grande vantagem 
 
 O estudo das medidas de tendência central (médias, moda e mediana) ganha amplitude quando articulado com os percentis. Enquanto a média aritmética utiliza a totalidade dos valores e a moda aponta o dado de maior frequência simples, a mediana ancora-se como o percentil cinquenta (P50).
 
-Em distribuições simétricas unimodais, a média aritmética, a moda e o percentil cinquenta coincidem exatamente no ápice central da distribuição. Contudo, na presença de forte assimetria, a média aritmética é puxada na direção dos valores extremos. A mediana (P50) preserva a estabilidade posicional, separando metade dos indivíduos. Por essa razão, percentis como P10 e P90 são adotados em avaliações de desempenho de cidades brasileiras e em levantamentos de bens culturais catalogados por órgãos como o Iphan para isolar extremos atípicos.
+Em distribuições simétricas unimodais, a média aritmética, a moda e o percentil cinquenta coincidem exatamente no ápice central da distribuição. Contudo, na presença de forte assimetria, a média aritmética é puxada na direção dos valores extremos. A mediana (P50) preserva a estabilidade posicional, separando metade dos indivíduos. Por essa razão, percentis como P10 e P90 são usados para descrever as caudas de uma distribuição e isolar valores extremos atípicos.
 
 ```mermaid Comparação de Tendência Central e Percentis
 flowchart LR
