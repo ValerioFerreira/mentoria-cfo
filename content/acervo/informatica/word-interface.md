@@ -27,7 +27,7 @@ Nesta seção, você dominará a anatomia completa do aplicativo. Exploraremos a
 
 ## Novidades do Word 2019 e Ecossistema Microsoft 365
 
-A evolução recente do processador de textos da Microsoft combina o modelo de versões perpétuas (como o Office 2019 e 2021, referenciadas em ementas pelo tópico de novidades e por vezes truncadas como ovidades Word 201) com a plataforma de assinatura contínua denominada Microsoft 365.
+A evolução recente do processador de textos da Microsoft combina o modelo de versões perpétuas (como o Office 2019 e 2021) com a plataforma de assinatura contínua denominada Microsoft 365.
 
 ```mermaid Evolução recente do Word e Microsoft 365
 flowchart TD
@@ -60,7 +60,7 @@ A grande diferenciação operacional do Microsoft 365 reside no ciclo de atualiz
 
 ## Anatomia da Interface Gráfica do Word
 
-Ao iniciar um documento em branco ou selecionar um modelo estruturado (`.dotx`), o usuário se depara com a interface visual do programa (mencionada em sumários técnicos pela expressão interface ou nterface gráfica). A tela é organizada verticalmente em faixas horizontais bem delimitadas.
+Ao iniciar um documento em branco ou selecionar um modelo estruturado (`.dotx`), o usuário se depara com a interface visual do programa. A tela é organizada verticalmente em faixas horizontais bem delimitadas.
 
 ```mermaid Topografia da interface do Microsoft Word
 flowchart TD

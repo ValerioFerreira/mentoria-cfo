@@ -47,3 +47,6 @@
 
 ## `informatica/web-deep-dark-iot-acesso`
 - CORRIGIDO [ALTA] Diagrama do Tor levava o nó de saída a um servidor .onion — prova: https://community.torproject.org/onion-services/overview/ (fase A; serviço onion é alcançado por 6 relays e ponto de encontro, sem sair da rede) — nó de saída passa a apontar para "Site comum da internet" e nova ligação do cliente ao serviço .onion "via ponto de encontro, sem nó de saída".
+
+## `informatica/word-interface`
+- CORRIGIDO [ALTA] Frases espúrias apresentando cabeçalhos cortados ("ovidades Word 201", "nterface gráfica") como nomes usados em ementas — prova: o próprio arquivo (fase A) — os dois parênteses removidos; validador com 0 erros.
