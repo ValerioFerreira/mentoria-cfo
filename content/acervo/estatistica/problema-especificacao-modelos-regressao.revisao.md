@@ -35,3 +35,6 @@ Correções: 4 frases reescritas (direcionamento), 3 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-26 — APROVADO (seção)
 
 Correção revisada em 26/11/2026: pedidos do parecer atendidos e validador sem erros. Acréscimos conferidos contra o texto aprovado.
+
+# Correção pós-auditoria — 2026-12-06
+3 achados conferidos: 3 corrigidos, 0 falsos, 0 dúvidas. Ver r2/_correcoes/estatistica.md.

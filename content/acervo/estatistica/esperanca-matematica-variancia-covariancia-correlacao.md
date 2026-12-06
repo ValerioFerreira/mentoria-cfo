@@ -49,20 +49,20 @@ A esperança matemática obedece a propriedades de linearidade fundamentais que 
 | Aditividade da soma | E(X + Y) = E(X) + E(Y) | Sempre válida, independentemente de X e Y serem dependentes |
 | Subtração de variáveis | E(X − Y) = E(X) − E(Y) | Sempre válida, independentemente de dependência mútua |
 | Transformação linear mista | E(a · X + b) = a · E(X) + b | Válida para quaisquer constantes a e b reais |
-| Multiplicação de variáveis | E(X · Y) = E(X) · E(Y) | Válida exclusivamente se X e Y forem variáveis independentes |
+| Multiplicação de variáveis | E(X · Y) = E(X) · E(Y) | Válida quando Cov(X, Y) = 0 (em particular, se X e Y forem independentes) |
 
 *Tabela 1: Propriedades operatórias universais da esperança matemática.*
 
 A linearidade da média permite avaliar transformações sem a necessidade de recalcular integrais complexas. Se conhecemos a esperança de uma variável aleatória V, expressa por E(V) = 5, e desejamos obter a média de uma nova grandeza W = 4V + 12, basta aplicar a relação direta: E(W) = 4 · E(V) + 12 = 4 · 5 + 12 = 32.
 
 > [!pegadinha]
-> A esperança da soma, E(X + Y) = E(X) + E(Y), é sempre verdadeira, mesmo quando X e Y são fortemente correlacionadas. Por outro lado, a esperança do produto só se decompõe no produto das esperanças, E(X · Y) = E(X) · E(Y), se as variáveis forem estritamente independentes. Em provas, jamais separe o produto sem antes confirmar a independência das variáveis.
+> A esperança da soma, E(X + Y) = E(X) + E(Y), é sempre verdadeira, mesmo quando X e Y são fortemente correlacionadas. Por outro lado, a esperança do produto só se decompõe no produto das esperanças, E(X · Y) = E(X) · E(Y), se Cov(X, Y) = 0, pois E(X · Y) = E(X) · E(Y) + Cov(X, Y); a independência garante isso, mas não é exigida. Em provas, jamais separe o produto sem antes confirmar que a covariância é nula (por exemplo, pela independência).
 
 ## O Atalho da Simetria na Determinação da Média
 
-Em diversas situações práticas, o traçado da função densidade de probabilidade apresenta simetria perfeita em relação a um eixo vertical central x = c. Se uma distribuição contínua é simétrica em relação ao ponto c e unimodal (possui um único ponto de máximo), a média teórica, a mediana e a moda coincidem rigorosamente no centro de simetria:
+Em diversas situações práticas, o traçado da função densidade de probabilidade apresenta simetria perfeita em relação a um eixo vertical central x = c. Se uma distribuição contínua é simétrica em relação ao ponto c (e a média existe), a média teórica e a mediana coincidem no centro de simetria; se, além disso, for unimodal (um único ponto de máximo), a moda também está em c:
 
-E(X) = Mediana(X) = Moda(X) = c
+E(X) = Mediana(X) = c (e Moda(X) = c quando a curva é unimodal)
 
 Essa propriedade geométrica permite obter a média instantaneamente sem calcular nenhuma integral. Consideremos os seguintes modelos clássicos:
 1. Parábola simétrica voltada para baixo: se f(x) = (3/4) · (1 − x²) no intervalo entre −1 e +1, as raízes reais são x = −1 e x = +1. O ponto médio entre as raízes é zero. Como o intervalo é perfeitamente centrado em zero, temos diretamente E(X) = 0.
@@ -120,7 +120,7 @@ A variância possui propriedades operatórias peculiares sob transformações li
 | Multiplicação por constante | Var(c · X) = c² · Var(X) | A constante multiplicativa sai da variância elevada ao quadrado |
 | Divisão por constante | Var(X / c) = Var(X) / c² | O divisor sai da variância elevado ao quadrado |
 | Desvio padrão com constante | DP(c · X) = abs(c) · DP(X) | O desvio padrão é multiplicado pelo módulo de c |
-| Soma de variáveis independentes | Var(X + Y) = Var(X) + Var(Y) | A variância da soma é a soma das variâncias apenas se independentes |
+| Soma de variáveis não correlacionadas | Var(X + Y) = Var(X) + Var(Y) | A variância da soma é a soma das variâncias sempre que Cov(X, Y) = 0 (basta não serem correlacionadas) |
 
 *Tabela 2: Efeito de operações lineares sobre a variância e o desvio padrão.*
 
@@ -214,7 +214,7 @@ flowchart TD
     MOM --> COV["Covariância e Correlação de Pearson"]
     
     ESP --> LIN["Propriedades: E(aX + b) = a·E(X) + b"]
-    ESP --> SIM["Atalho da Simetria: Curva Unimodal => Média = Centro"]
+    ESP --> SIM["Atalho da Simetria: Curva Simétrica => Média = Centro"]
     
     VAR --> SCA["Regra de Escala: Var(aX + b) = a²·Var(X)"]
     VAR --> DESV["Desvio Padrão: σ = √Var(X)"]
@@ -230,7 +230,7 @@ flowchart TD
    - Integra-se o produto da variável x pela sua função densidade f(x) em todo o suporte em que a densidade é positiva.
 
 2. **Atalho da Simetria**: Em quais condições a média coincide diretamente com o centro de simetria?
-   - Quando a função densidade f(x) e seu intervalo de definição forem simultaneamente simétricos e a distribuição for unimodal.
+   - Quando a função densidade f(x) e seu intervalo de definição forem simultaneamente simétricos em relação ao mesmo ponto (a unimodalidade só é necessária para que a moda também fique no centro).
 
 3. **Cálculo da Variância pelos Momentos**: Qual a expressão prática computacional da variância?
    - A diferença entre o segundo momento ordinário e o quadrado da média: Var(X) = E(X²) − [E(X)]².

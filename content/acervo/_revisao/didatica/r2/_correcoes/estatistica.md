@@ -59,3 +59,43 @@
 - CORRIGIDO [MEDIA] TCL com soma e média convergindo a normais de parâmetros dependentes de n — prova: https://en.wikipedia.org/wiki/Central_limit_theorem — enunciado pela soma/média padronizada → N(0, 1), com N(nμ, nσ²) como aproximação para n grande (texto, mapa, "Para fixar").
 - CORRIGIDO [MEDIA] soma de variâncias "exige independência" — prova: https://www.stat.cmu.edu/~cshalizi/uADA/12/reminders/uncorrelated-vs-independent.pdf (Var(X + Y) = Var X + Var Y + 2Cov) — linha da tabela: basta covariância nula.
 - Aviso antigo do validador ("PMPE") não é desta correção.
+
+## `estatistica/tipos-erros-funcao-potencia-distribuicoes-uniformes`
+- CORRIGIDO [ALTA] pegadinha definia erro tipo II como "omissão de reter H0 falsa" (= rejeitar) — prova: https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors — agora "deixar de rejeitar (reter) H0 falsa".
+- CORRIGIDO [MEDIA] potência unilateral "tende a zero para valores negativos" — prova: https://online.stat.psu.edu/stat415/Lesson10.html — "quando theta fica muito abaixo (acima) de theta_0".
+- CORRIGIDO [MEDIA] existência de UMP sem restringir a alternativa unilateral — prova: https://stat210a.berkeley.edu/fall-2025/reader/testing-one-parameter.html (Karlin-Rubin) — texto e tabela limitados a hipóteses unilaterais com RVM; bilateral em geral sem UMP; "exponencial unimodal" → "exponencial de um parâmetro".
+
+## `estatistica/box-plot`
+- CORRIGIDO [ALTA] exemplo de 15 dados com Q3 = 70/69 — prova: https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm + conta (posição 12 = 72) — Q3 = 72, DIQ = 10, cercas 47 e 87; 98 segue outlier, bigode até 78.
+- CORRIGIDO [MEDIA] caixa com "exatamente 50%" — prova: o próprio exemplo {4,4,4,6,8,8,8,12} (7 de 8 na caixa) — "cerca de 50%" no texto, tabela, mapa e "Para fixar".
+- FALSO [BAIXA] simetria pela mediana centrada e traços parecidos — leitura usual do box-plot; sem mudança.
+
+## `estatistica/distribuicao-normal-normal-padrao`
+- CORRIGIDO [ALTA] variância da normal associada a curvas platicúrticas/leptocúrticas — prova: https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm (normal tem curtose 3 qualquer que seja σ) — variância muda só a largura; toda normal é mesocúrtica.
+- CORRIGIDO [MEDIA] células erradas na tabela de z (3,2–3,4) — prova: https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm + conta (scipy norm.cdf) — eram 6 células: 3,26 → 0,4994; 3,32 → 0,4995; 3,38 → 0,4996; 3,46 e 3,48 → 0,4997 (3,36 já arredonda a 0,4996).
+- Aviso de cobertura da fonte (0,60) é antigo.
+
+## `estatistica/esperanca-matematica-variancia-covariancia-correlacao`
+- CORRIGIDO [ALTA] produto das esperanças e soma das variâncias "só com independência" — prova: https://www.stat.cmu.edu/~cshalizi/uADA/12/reminders/uncorrelated-vs-independent.pdf (E(XY) = E(X)E(Y) + Cov; Var(X+Y) = VarX + VarY + 2Cov) — tabelas e pegadinha: basta Cov(X, Y) = 0; independência é caso particular.
+- CORRIGIDO [MEDIA] atalho da simetria exigindo unimodalidade para a média — prova: https://en.wikipedia.org/wiki/Symmetric_probability_distribution (simetria + média existente ⇒ média = mediana = centro; o próprio exemplo da uniforme não é unimodal) — texto, mapa e "Para fixar": unimodalidade só para a moda.
+
+## `estatistica/mediana-dados-simples-agrupados`
+- CORRIGIDO [ALTA] "50% abaixo ou igual e 50% acima" falha com empates — prova: https://openstax.org/books/introductory-statistics-2e/pages/2-3-measures-of-the-location-of-the-data — "pelo menos metade ≤ Md e pelo menos metade ≥ Md".
+- CORRIGIDO [MEDIA] média = mediana dada como prova de simetria — prova: https://jse.amstat.org/v13n2/vonhippel.html + conta (0, 4, 5, 5, 11: média = Md = 5, assimétrica) — lista e diagrama: "compatível com simetria, não prova"; a ida (simétrica ⇒ média = Md) mantida.
+- DUVIDA [BAIXA] frase "teoria clássica consolidada desde 1985" sem referente — não mexido; sugerir remoção ao dono.
+
+## `estatistica/permutacoes-especiais-arranjos-combinacoes`
+- CORRIGIDO [ALTA] colar contado por (n − 1)! — prova: https://ximera.osu.edu/math/combinatorics/combinatoricsBook/combinatoricsBook/combinatorics/circularPermutations/circularPermutations — colar saiu dos exemplos de (n − 1)!; nova frase: objeto que pode ser virado vale (n − 1)! / 2 (n ≥ 3).
+- CORRIGIDO [MEDIA] auditoria com veto a parentes tratada como desarranjo — prova: https://dlmf.nist.gov/26.13 (Dn conta só a ausência de pontos fixos) — exemplo reduzido a "ninguém analisa o próprio relatório", com aviso de que restrições extras mudam a contagem.
+
+## `estatistica/problema-especificacao-modelos-regressao`
+- CORRIGIDO [ALTA] "Para fixar": intrinsecamente não lineares "podem ser linearizados" — prova: https://docs.tibco.com/data-science/GUID-62306CFC-BAC7-49A3-87DF-D8C408787C99.html — agora: os intrinsecamente lineares (exponencial, potência) linearizam; os intrinsecamente não lineares não.
+- CORRIGIDO [MEDIA] variância maior na superespecificação atribuída só aos graus de liberdade — prova: https://online.stat.psu.edu/stat462/node/180/ (Var(bj) = σ²/[SQTj(1 − Rj²)]) — texto e comentário de mentoria_mcn_estatistica_325_b70b13: inflação vem da correlação com os relevantes; graus de liberdade pesam em σ² e nos testes.
+- CORRIGIDO [ALTA, era DUVIDA] exercício: θ1 > 0 tirado de correlação simples positiva, θ chamado de correlação, "subestimaria a idade" sem base — prova: conta (simulação: corr(X1, X2²) = 0,91 com θ1 ≈ 0,002 quando X1 = 5·X2 + ruído) — θ definido como coeficiente da regressão auxiliar; premissa do exercício passa a dar θ1 > 0; nota de que correlação simples não basta; conclusão sobre a idade refeita.
+- Aviso antigo: fixação com 2 questões.
+
+## `estatistica/propriedades-variancia-covariancia-correlacao`
+- CORRIGIDO [ALTA] "variâncias nunca se subtraem, sempre se somam" sem a condição de covariância nula — prova: https://www.probabilitycourse.com/chapter5/5_3_1_covariance_correlation.php (Var(X ± Y) = VarX + VarY ± 2Cov) — texto, pegadinha, diagrama e mapa condicionados a independência/covariância nula, com a fórmula geral.
+- CORRIGIDO [MEDIA] recíproca "só para binárias" — prova: https://www.probabilitycourse.com/chapter5/5_3_2_bivariate_normal_dist.php — quadro, tabela e "Para fixar" incluem a normal bivariada.
+- FALSO [BAIXA] faixas de intensidade da correlação e leitura da covariância — convenção didática; sem mudança.
+- Aviso antigo: fixação com 2 questões.

@@ -60,13 +60,15 @@ Total = P8(5, 3) = 8! / (5! · 3!) = (8 · 7 · 6 · 5!) / (5! · 6) = 56 trajet
 
 ## Permutação Circular
 
-A **permutação circular** estuda as disposições de n elementos distintos ao redor de um círculo fechado (como convidados ao redor de uma mesa redonda, crianças em roda de ciranda ou contas em um colar).
+A **permutação circular** estuda as disposições de n elementos distintos ao redor de um círculo fechado (como convidados ao redor de uma mesa redonda, crianças em roda de ciranda).
 
 Em uma linha reta, existem posições absolutas bem definidas (primeiro, segundo, extremidade esquerda, extremidade direita). Em um círculo, não existem posições absolutas. Girar todos os ocupantes da mesa no mesmo sentido e pelo mesmo número de cadeiras não altera as posições relativas entre eles. Cada arranjo circular pode ser rotacionado n vezes sem gerar uma ordem inédita.
 
 Para eliminar as repetições rotacionais, **fixamos um dos elementos em qualquer cadeira** para que sirva de marco referencial. Uma vez travado esse elemento guia, as n - 1 posições restantes tornam-se distinguíveis e podem ser ordenadas como uma permutação linear simples:
 
 PCn = (n - 1)!
+
+Quando o arranjo pode ser virado do avesso sem mudar (contas distintas em um colar ou chaveiro), cada disposição coincide com a sua imagem espelhada, e o total cai à metade: (n - 1)! / 2 (para n ≥ 3).
 
 ```mermaid Princípio de Invariância por Rotação na Permutação Circular
 flowchart TD
@@ -142,7 +144,7 @@ Total = 6! / (3! · 2!) = 720 / (6 · 2) = 60 anagramas.
 
 Uma **permutação caótica** (também denominada **desarranjo** ou desordem estrita) é uma permutação de elementos na qual **nenhum elemento ocupa a sua posição original de partida**. A quantidade de desarranjos de n elementos é representada pelo símbolo **Dn** (ou !n).
 
-Esse modelo aplica-se a problemas típicos de concursos onde cada pessoa deve receber um objeto que não seja o seu, ou quando em uma auditoria cada servidor analisa o processo de outro colega sem que nenhum funcionário analise o processo de um parente ou o próprio relatório. O objetivo é que ninguém permaneça no seu lugar de origem.
+Esse modelo aplica-se a problemas típicos de concursos onde cada pessoa deve receber um objeto que não seja o seu, ou quando em uma auditoria cada servidor analisa o processo de outro colega sem que nenhum funcionário analise o próprio relatório (restrições extras, como vetar parentes, mudam a contagem e exigem outro cálculo). O objetivo é que ninguém permaneça no seu lugar de origem.
 
 Para deduzir a fórmula de Dn, utiliza-se o Princípio da Inclusão-Exclusão. Subtraem-se as permutações que deixam pelo menos um elemento fixo, somam-se as que fixam dois, e assim sucessivamente:
 

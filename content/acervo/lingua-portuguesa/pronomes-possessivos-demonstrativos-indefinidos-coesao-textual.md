@@ -146,8 +146,8 @@ Quando dois elementos antecedentes precisam ser resgatados sem ambiguidade, a gr
 
 > [!exemplo] Aplicação de este e aquele na distinção de termos
 > Analise o período:
-> *A Defesa Civil e a Polícia Judiciária desempenham papéis vitais; esta investiga as infrações penais com atenção seletiva, aquele combate sinistros em situações de calamidade.*
-> O pronome *esta* retoma o referente mais próximo (*a Polícia Judiciária*), enquanto o pronome *aquele* resgata o referente citado em primeiro lugar (*a Defesa Civil*). Traremos adiante a definição exata de cada mecanismo de referenciação.
+> *A Defesa Civil e a Polícia Judiciária desempenham papéis vitais; esta investiga as infrações penais com atenção seletiva, aquela combate sinistros em situações de calamidade.*
+> O pronome *esta* retoma o referente mais próximo (*a Polícia Judiciária*), enquanto o pronome *aquela* resgata o referente citado em primeiro lugar (*a Defesa Civil*). Traremos adiante a definição exata de cada mecanismo de referenciação.
 
 ### Outros pronomes demonstrativos
 
@@ -189,9 +189,9 @@ A **dêixis** ocorre quando o sentido do pronome demonstrativo depende das coord
 
 As regras de **acentuação gráfica** da língua portuguesa incidem sobre diversas formas pronominais:
 
-- **Monossílabos tônicos**: pronomes como *nós*, *vós* e *só* recebem acento gráfico por terminarem em *-os* e *-es*. Formas átonas como *me*, *te*, *se*, *nos* e *vos* não levam acento gráfico.
+- **Monossílabos tônicos**: pronomes como *nós* e *vós* recebem acento gráfico por serem monossílabos tônicos terminados em *-os*. Formas átonas como *me*, *te*, *se*, *nos* e *vos* não levam acento gráfico.
 - **Oxítonos terminados em -em e -ens**: pronomes indefinidos como *alguém* e *ninguém* recebem acento gráfico agudo na última sílaba, obedecendo à regra das palavras oxítonas.
-- **Paroxítonas terminadas em -er**: o pronome *quaisquer* não leva acento gráfico na forma plural, seguindo as diretrizes ortográficas vigentes.
+- **Oxítonas terminadas em -r**: *qualquer* (qual-quer) e o plural *quaisquer* (quais-quer) não levam acento gráfico.
 - **Pronomes demonstrativos**: vocábulos como *este*, *esta*, *esse* e *essa* são paroxítonos terminados em *-e* e *-a*, não devendo receber acento gráfico.
 
 O domínio dessas diretrizes consolida a precisão necessária para pontuar alto em questões de acentuação gráfica e morfossintaxe.

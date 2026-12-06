@@ -83,12 +83,12 @@ A ordem de análise é sempre a mesma. Primeiro localize o verbo da oração pri
 
 Em "convém que ele venha", o verbo *convém* não tem sujeito expresso antes dele. A oração *que ele venha* é o sujeito: "isso convém". Em "ignoro se ele virá", a oração *se ele virá* é objeto direto de *ignoro*: "ignoro isso".
 
-> [!exemplo] Objetiva indireta e predicativa no mesmo período
+> [!exemplo] Objetiva indireta e adverbial causal no mesmo período
 > "Precisava de que o setor fornecesse o horário, porque a instalação ficava no interior." A primeira oração subordinada é objetiva indireta: a preposição *de* aparece antes do conectivo *que*, e o verbo *precisar* a exige. A segunda, introduzida por *porque*, é adverbial causal. Identificar cada uma exige separar os níveis do período.
 
 ### Substantivas justapostas
 
-Quando não há conectivo, a oração substantiva fica **justaposta**. O sinal é a pausa, marcada por dois-pontos ou vírgula. "Só peço uma coisa: que me acompanhem." "Desejo isto: que o candidato seja ouvido."
+Quando não há conectivo, a oração substantiva fica **justaposta**. O sinal é a pausa, marcada por dois-pontos ou vírgula. "Só peço uma coisa: acompanhem-me." "O comandante avisou: a reunião foi adiada." Com o *que* ("Só peço uma coisa: que me acompanhem"), a oração deixa de ser justaposta e passa a ser desenvolvida comum.
 
 A justaposição não muda a função: a oração continua exercendo papel de aposto ou de objeto, conforme o termo que a antecede. O que não existe é a conjunção integradora.
 

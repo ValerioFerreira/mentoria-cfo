@@ -54,7 +54,7 @@ Se o analista estima um modelo incompleto apenas com X1 e X2, o termo `β3 · X3
 
 `E(b2) = β2 + θ2 · β3`
 
-Onde `θi` mede a correlação linear entre as variáveis incluídas e a variável excluída. A inclinação estimada passa a capturar indevidamente a influência do fator omitido. Nem mesmo o aumento indefinido da amostra elimina esse vício estrutural.
+Onde `θi` é o coeficiente da variável incluída `Xi` na regressão auxiliar da variável omitida `X3` sobre as variáveis incluídas (não é a correlação simples: mede a associação de `Xi` com `X3` depois de descontadas as demais incluídas). A inclinação estimada passa a capturar indevidamente a influência do fator omitido. Nem mesmo o aumento indefinido da amostra elimina esse vício estrutural.
 
 > [!exemplo]
 > Em uma análise do custo de intervenções de servidores, o analista usa apenas a distância e a área atingida. Ele omite o tipo de material em combustão.
@@ -75,7 +75,7 @@ Nessa circunstância:
 - O coeficiente associado à variável supérflua converge para zero: `E(b3) = 0`.
 - Os estimadores permanecem **não tendenciosos (não viciados)**.
 
-Entretanto, a inclusão supérflua consome graus de liberdade desnecessariamente. Como resultado direto, **a variância dos estimadores aumenta**. As estimativas perdem precisão estatística e os intervalos de confiança tornam-se mais largos.
+Entretanto, **a variância dos estimadores aumenta** quando a variável supérflua é correlacionada com os regressores relevantes: Var(bj) = σ² / [SQTj · (1 − Rj²)], e o Rj² de cada regressor cresce com a nova variável correlacionada. A inclusão também consome graus de liberdade, o que pesa na estimativa de σ² e nos valores críticos dos testes. As estimativas perdem precisão estatística e os intervalos de confiança tornam-se mais largos.
 
 | Erro de Especificação | Impacto no Viés (Tendenciosidade) | Impacto na Variância e Eficiência | Consequência Inferencial Prática |
 |---|---|---|---|
@@ -99,7 +99,7 @@ A análise de questões práticas demonstra como os examinadores cobram a omiss�
 > 
 > `Y = β0 + β1 · X1 + β2 · X2 + β3 · X2² + ε`, com `β3 > 0`
 > 
-> Ao estimar, o analista usou só os termos lineares em `X1` e `X2` e deixou de fora `X2²`. Na amostra, as viaturas mais velhas também rodam mais, de modo que a quilometragem e o termo quadrático da idade têm correlação positiva.
+> Ao estimar, o analista usou só os termos lineares em `X1` e `X2` e deixou de fora `X2²`. Na amostra, as viaturas mais velhas também rodam mais, e, mesmo entre viaturas de idade parecida, as que rodam mais tendem a estar no extremo mais velho da faixa, de modo que a regressão auxiliar de `X2²` sobre `X1` e `X2` dá coeficiente positivo para `X1` (`θ1 > 0`).
 > 
 > Julgue as consequências metodológicas:
 > 1. O estimador `b1` permanecerá não viesado?
@@ -110,11 +110,11 @@ A análise de questões práticas demonstra como os examinadores cobram a omiss�
 > 1. **Avaliação do viés:**
 >    - Pela teoria da subespecificação, a esperança do estimador é:
 >      `E(b1) = β1 + θ1 · β3`, em que `θ1` é o coeficiente de `X1` na regressão auxiliar de `X2²` sobre os regressores incluídos.
->    - Como `β3 > 0` e a correlação é positiva (`θ1 > 0`), o produto `θ1 · β3` é positivo.
+>    - Como `β3 > 0` e `θ1 > 0`, o produto `θ1 · β3` é positivo. Atenção: uma correlação simples positiva entre `X1` e `X2²` não basta; se `X1` não acrescentar nada além de `X2` para explicar `X2²`, `θ1` fica perto de zero e quase não há viés em `b1`.
 >    - Logo, `b1` é **viesado para cima**: atribui à quilometragem parte do consumo que, na verdade, vem do envelhecimento da viatura.
 > 
 > 2. **Reflexos na tomada de decisão:**
->    - O modelo superestimaria o efeito de cada quilômetro rodado e subestimaria o peso da idade; a cota sairia alta demais para viaturas novas e muito rodadas e baixa demais para as velhas.
+>    - O modelo superestimaria o efeito de cada quilômetro rodado; a cota das viaturas muito rodadas ficaria inflada pela quilometragem, quando parte do consumo vem da idade, e o efeito da idade também sairia distorcido, porque a reta em `X2` não acompanha a curvatura de `X2²`.
 >    - A correção estatisticamente válida é reincluir o regressor `X2²` no modelo.
 
 ## Mapa da seção
@@ -138,7 +138,7 @@ flowchart TD
 
 - Especificar o modelo compreende a escolha da forma matemática e das variáveis explicativas adequadas.
 - A forma funcional pode ser identificada por meio de conhecimento teórico e diagramas de dispersão.
-- Modelos intrinsecamente não lineares podem ser linearizados por transformações logarítmicas ou polinomiais.
+- Modelos não lineares nas variáveis, mas intrinsecamente lineares (como o exponencial e o potência), podem ser linearizados por transformações logarítmicas; os intrinsecamente não lineares não admitem essa transformação.
 - A omissão de variáveis relevantes provoca viés sistemático nos estimadores dos coeficientes remanescentes.
 - O viés da omissão decorre da correlação entre as variáveis incluídas e a variável excluída.
 - A inclusão de variáveis irrelevantes preserva o caráter não viciado dos estimadores pontuais.

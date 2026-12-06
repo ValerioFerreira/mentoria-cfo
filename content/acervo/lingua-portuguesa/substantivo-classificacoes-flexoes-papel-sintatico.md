@@ -109,7 +109,7 @@ Os substantivos biformes apresentam duas formas distintas para indicar o gênero
 | cavalo | égua | Radicais distintos (heterônimo) |
 | bode | cabra | Radicais distintos (heterônimo) |
 | carneiro | ovelha | Radicais distintos (heterônimo) |
-| chefe | chefe | Desinência / terminação específica |
+| genro | nora | Radicais distintos (heterônimo) |
 | cônsul | consulesa | Sufixo feminino específico |
 
 ### Substantivos uniformes
@@ -118,7 +118,7 @@ Os substantivos uniformes possuem uma única forma para ambos os sexos, subdivid
 
 1. **Epicenos**: aplicam-se a animais e designam machos e fêmeas com o mesmo vocábulo. A distinção de sexo é feita adicionando-se as palavras *macho* ou *fêmea* (*a cobra macho*, *a cobra fêmea*, *o jacaré macho*, *o jacaré fêmea*).
 2. **Sobrecomuns**: aplicam-se a pessoas e possuem um único gênero gramatical para referir-se tanto a homens quanto a mulheres. O artigo que os acompanha não se altera (*a vítima*, *a testemunha*, *a criança*, *o cônjuge*, *o carrasco*). Dizer *o vítima* constitui erro grave.
-3. **Comuns de dois gêneros**: possuem forma única para o substantivo, mas admitem a flexão dos determinantes (artigos, pronomes, adjetivos) para apontar o sexo do indivíduo (*o coordenador / a coordenadora*, *o motorista / a motorista*, *o paciente / a paciente*, *o colega / a colega*).
+3. **Comuns de dois gêneros**: possuem forma única para o substantivo, mas admitem a flexão dos determinantes (artigos, pronomes, adjetivos) para apontar o sexo do indivíduo (*o jovem / a jovem*, *o motorista / a motorista*, *o paciente / a paciente*, *o colega / a colega*).
 
 > [!pegadinha] Troca de significado pela mudança de gênero
 > Certos substantivos mudam completamente de sentido quando flexionados em gênero. A banca costuma explorar pares como:
@@ -137,7 +137,7 @@ A regra básica para o plural dos substantivos simples consiste no acréscimo do
 Os substantivos oxítonos ou monossilábicos terminados em *-ão* formam o plural por três vias distintas:
 
 - Terminação em **-ões** (a terminação mais comum na língua): *operação/operações*, *patrulhão/patrulhões*, *canhão/canhões*, *leão/leões*.
-- Terminação em **-ães**: *chefe/chefes*, *escrivão/escrivães*, *tabelião/tabeliães*, *alemão/alemães*, *charlatão/charlatães*.
+- Terminação em **-ães**: *pão/pães*, *escrivão/escrivães*, *tabelião/tabeliães*, *alemão/alemães*, *charlatão/charlatães*.
 - Terminação em **-ãos** (regra comum aos paroxítonos e a certos oxítonos): *cidadão/cidadãos*, *órgão/órgãos*, *bênção/bênçãos*, *irmão/irmãos*, *cristão/cristãos*.
 
 Diversos substantivos admitem mais de uma forma correta de plural no padrão culto:
@@ -157,7 +157,7 @@ Diversos substantivos admitem mais de uma forma correta de plural no padrão cul
 
 ### Plural das demais terminações consonantais e casos especiais
 
-1. **Terminados em -r e -z**: recebem *-es* (*oficial-general/oficiais-generais*, *líder/líderes*).
+1. **Terminados em -r e -z**: recebem *-es* (*líder/líderes*, *rapaz/rapazes*).
 2. **Terminados em -m**: trocam *-m* por *-ns* (*homem/homens*, *origem/origens*).
 3. **Terminados em -al, -el, -ol, -ul**: trocam *-l* por *-is* (*papel/papéis*, *farol/faróis*). Exceções: *cônsul/cônsules* e *mal/males*.
 4. **Terminados em -il**: oxítonos trocam por *-is* (*fuzil/fuzis*); paroxítonos trocam por *-eis* (*projétil/projéteis*).

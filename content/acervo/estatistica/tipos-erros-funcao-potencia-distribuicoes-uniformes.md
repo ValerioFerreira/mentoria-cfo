@@ -37,7 +37,7 @@ O Erro Tipo I ocorre quando o procedimento analítico rejeita a hipótese nula s
 O Erro Tipo II ocorre quando o analista deixa de rejeitar a hipótese nula quando ela é na realidade falsa. No paralelo penal, corresponde a absolver um criminoso culpado por insuficiência de elementos probatórios. Trata-se de um falso negativo, no qual a pesquisa fracassa em detectar um efeito real. A probabilidade de cometer o Erro Tipo II é denotada pela letra grega beta.
 
 > [!pegadinha]
-> Distinga rigorosamente o erro da probabilidade do erro. O Erro Tipo I é o evento de rejeitar a declaração nula que é faticamente exata; alfa é a probabilidade matemática desse evento. O Erro Tipo II é a omissão de reter a proposição nula falha; beta é a probabilidade desse evento. Bancas examinadoras costumam explorar essa confusão linguística em enunciados teóricos.
+> Distinga rigorosamente o erro da probabilidade do erro. O Erro Tipo I é o evento de rejeitar a declaração nula que é faticamente exata; alfa é a probabilidade matemática desse evento. O Erro Tipo II é o evento de deixar de rejeitar (reter) a proposição nula que é falsa; beta é a probabilidade desse evento. Bancas examinadoras costumam explorar essa confusão linguística em enunciados teóricos.
 
 > [!bizu]
 > Guarde a analogia clássica do alarme de incêndio no escritório:
@@ -100,8 +100,8 @@ Essa formulação analítica apresenta propriedades geométricas marcantes:
 
 | Tipo de Teste | Hipótese Alternativa (H1) | Comportamento da Função Potência pi(theta) | Ponto Mínimo |
 |---|---|---|---|
-| Unilateral à direita | theta > theta_0 | Função estritamente crescente à medida que theta cresce acima de theta_0 | Tende a zero para valores negativos |
-| Unilateral à esquerda | theta < theta_0 | Função estritamente decrescente à medida que theta se distancia para a esquerda | Tende a zero para valores altos |
+| Unilateral à direita | theta > theta_0 | Função estritamente crescente à medida que theta cresce acima de theta_0 | Tende a zero quando theta fica muito abaixo de theta_0 |
+| Unilateral à esquerda | theta < theta_0 | Função estritamente decrescente à medida que theta se distancia para a esquerda | Tende a zero quando theta fica muito acima de theta_0 |
 | Bilateral (bicaudal) | theta != theta_0 | Função não monótona com formato de U; atinge o mínimo alfa em theta_0 e cresce para ambos os lados | Mínimo local estrito em theta = theta_0 |
 
 ```mermaid Geometria da função potência
@@ -135,13 +135,13 @@ Razão = L(theta_0 | amostra) / L(theta_1 | amostra) <= k.
 
 Rejeita-se a hipótese nula quando a plausibilidade dos dados sob H0 for substancialmente menor do que a verossimilhança dos dados sob H1, segundo uma constante crítica k determinada pelo nível alfa escolhido. Esse resultado prova que nenhum outro teste com o mesmo nível alfa pode atingir poder analítico superior.
 
-Quando a hipótese alternativa é composta (como H1: theta > theta_0), surge o conceito de Teste Uniformemente Mais Poderoso (UMP). Um teste é dito UMP se ele maximiza a potência estatística para todo e qualquer valor do parâmetro dentro do domínio de H1, mantendo a probabilidade do Erro Tipo I controlada em alfa. A existência de testes UMP é garantida em famílias paramétricas que exibem a propriedade de razão de verossimilhança monótona, como os modelos da família exponencial unimodal.
+Quando a hipótese alternativa é composta (como H1: theta > theta_0), surge o conceito de Teste Uniformemente Mais Poderoso (UMP). Um teste é dito UMP se ele maximiza a potência estatística para todo e qualquer valor do parâmetro dentro do domínio de H1, mantendo a probabilidade do Erro Tipo I controlada em alfa. Para hipóteses unilaterais (como H0: theta ≤ theta_0 contra H1: theta > theta_0), a existência de testes UMP é garantida em famílias paramétricas que exibem a propriedade de razão de verossimilhança monótona, como a família exponencial de um parâmetro (teorema de Karlin-Rubin). Para a alternativa bilateral (theta ≠ theta_0), em geral não existe teste UMP.
 
 | Conceito Analítico | Definição Teórica | Condição de Aplicação |
 |---|---|---|
 | Lema de Neyman-Pearson | Teste mais poderoso baseado na razão de verossimilhanças amostrais | Hipótese nula simples versus alternativa simples |
 | Razão de Verossimilhanças | Quociente entre a densidade sob H0 e a densidade sob H1 | Base para determinação dos pontos críticos de corte |
-| Teste UMP | Maximiza o poder para qualquer valor do parâmetro alternativo | Famílias exponenciais com razão monótona |
+| Teste UMP | Maximiza o poder para qualquer valor do parâmetro alternativo | Hipóteses unilaterais em famílias com razão de verossimilhança monótona |
 
 ## Testes de Hipóteses para a Distribuição Uniforme Contínua
 

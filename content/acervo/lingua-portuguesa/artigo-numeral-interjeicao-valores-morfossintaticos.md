@@ -88,7 +88,7 @@ flowchart LR
 3. **Fracionários**: indicam frações ou divisões de uma quantidade (*meio*, *metade*, *terço*).
 4. **Multiplicativos**: expressam o aumento proporcional de uma quantidade (*dobro*, *triplo*).
 
-A flexão de gênero ocorre apenas nos cardinais *um/uma*, *dois/duas* e nas centenas a partir de *duzentos* (*duzentas*, *trezentas*, *quatrocentas*). Os demais cardinais são invariáveis em gênero (*três*, *quatro*, *dez*). Palavras como *ambos* e *ambas* possuem valor de numeral dual (= os dois, as duas).
+Entre os cardinais, a flexão de gênero ocorre apenas em *um/uma*, *dois/duas* e nas centenas a partir de *duzentos* (*duzentas*, *trezentas*, *quatrocentas*); os demais cardinais são invariáveis em gênero (*três*, *quatro*, *dez*). Os ordinais variam sempre em gênero e número (*primeiro*, *primeira*, *primeiros*, *primeiras*). Palavras como *ambos* e *ambas* possuem valor de numeral dual (= os dois, as duas).
 
 Os numerais coletivos são substantivos que designam um conjunto com quantidade exata de seres: *dúzia* (doze), *dezena* (dez), *centena* (cem), *milhar* (mil), *década* (dez anos), *século* (cem anos) e *biênio* (dois anos).
 
@@ -147,13 +147,11 @@ flowchart TD
 ### O comportamento dos vocábulos só, até e ainda
 
 - **Só**:
-  - Advérbio de modo/exclusão (ligado a verbo): *O servidor só treina pela manhã.*
-  - Palavra denotativa de exclusão: *Só o coordenador foi chamado à reunião.*
+  - Palavra denotativa de exclusão (equivale a *somente*; muitas gramáticas a chamam de advérbio): *O servidor só treina pela manhã*; *Só o coordenador foi chamado à reunião.*
   - Adjetivo (equivale a *sozinho*, variável em número): *O sentinela ficou só no posto* / *Eles ficaram sós*.
 - **Até**:
   - Preposição indicadora de limite: *A equipe marchou até o rio.*
-  - Palavra denotativa de inclusão: *A instituição carece de recursos até para o atendimento mais básico*, onde *mais* intensifica *básico*.
-  - Advérbio de inclusão: *O suspeito até confessou a infração.*
+  - Palavra denotativa de inclusão (equivale a *inclusive*; muitas gramáticas a chamam de advérbio de inclusão): *A instituição carece de recursos até para o atendimento mais básico*; *O suspeito até confessou a infração.*
 - **Ainda**:
   - Circunstância de tempo (continuidade): *O policial ainda aguarda a viatura.*
   - Valor enfático ou de reforço: *Ele é ainda mais experiente que o colega.*
@@ -172,7 +170,7 @@ As regras de **acentuação gráfica** aplicam-se com frequência aos numerais e
 
 1. **Monossílabos tônicos**: formas tônicas como *três*, *um* e *só* seguem as regras gerais de acentuação gráfica. A palavra *três* recebe acento circunflexo por ser monossílabo tônico terminado em *-es*. O vocábulo *só* é acentuado graficamente por terminar em *-o*.
 2. **Cardinais e ordinais proparoxítonos**: numerais como *décimo*, *centésimo* e *milésimo* são proparoxítonos. Pela regra de acentuação gráfica, todos os vocábulos proparoxítonos recebem acento gráfico obrigatório.
-3. **Formas oxítonas terminadas em ditongos e nasais**: numerais como *dezesseis* e *vinte e três* obedecem à regra de acentuação gráfica das palavras oxítonas terminadas em ditongo aberto ou *-es*.
+3. **Oxítonas e compostos**: *dezesseis* (de-zes-seis) é oxítona terminada em ditongo fechado *ei* e não leva acento; em *vinte e três*, só *três* é acentuado, por ser monossílabo tônico terminado em *-es*.
 
 O conhecimento rigoroso da acentuação gráfica assegura a correção ortográfica na produção textual e na resolução de itens do edital.
 
@@ -210,7 +208,7 @@ flowchart TD
 - Topônimos sem artigo passam a exigi-lo quando acompanhados de adjetivo ou delimitador (*a Roma antiga*).
 - A expressão *toda viatura* significa qualquer viatura; *toda a viatura* indica a viatura inteira.
 - Os numerais dividem-se em cardinais, ordinais, fracionários e multiplicativos.
-- Apenas os cardinais *um/uma*, *dois/duas* e as centenas a partir de *duzentos* sofrem flexão de gênero.
+- Entre os cardinais, só *um/uma*, *dois/duas* e as centenas a partir de *duzentos* flexionam em gênero; os ordinais sempre flexionam.
 - A palavra *um* é numeral cardinal se indicar quantificação exata contrastiva; é artigo indefinido se denotar ser genérico.
 - As interjeições são invariáveis e expressam estados emocionais que dependem do contexto para sua correta classificação.
 - As formas *o, a, os, as* atuam como artigos definidos, pronomes oblíquos átonos ou pronomes demonstrativos (equivalentes a *aquele*).

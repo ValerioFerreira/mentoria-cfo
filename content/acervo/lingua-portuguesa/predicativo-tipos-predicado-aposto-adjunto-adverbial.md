@@ -135,7 +135,7 @@ O uso de *de* aparece com verbos como *cercar*, *acompanhar*, *conhecer* e *teme
 
 O agente pode ser omitido, e isso é comum: "o radar foi vistoriado". A voz passiva sem agente aparece quando o interesse está no fato, não em quem o praticou.
 
-A confusão clássica é entre agente da passiva e adjunto adverbial de causa ou de meio. O teste é a transformação para a voz ativa: só o termo que vira sujeito na ativa é agente da passiva. Em "a viatura foi danificada pela chuva", a ativa correspondente seria "a chuva danificou a viatura", e o termo é agente. Em "a viatura foi danificada pela via esburacada", não há ação praticada por *a via*: o termo é adjunto adverbial de causa ou de meio.
+A confusão clássica é entre agente da passiva e adjunto adverbial introduzido por *por* (*pelo*, *pela*). O teste é a transformação para a voz ativa: só o termo que vira sujeito na ativa é agente da passiva. Em "a viatura foi danificada pela chuva", a ativa correspondente seria "a chuva danificou a viatura", e o termo é agente. Em "a viatura foi danificada pela manhã", a ativa "a manhã danificou a viatura" não faz sentido: *pela manhã* não pratica a ação e é adjunto adverbial de tempo.
 
 > [!atencao] Agente da passiva não é sujeito
 > Na voz passiva, o sujeito é o paciente, isto é, o termo que sofre a ação. O agente da passiva é acessório e pode até ser retirado. Quem confunde os dois erra a classificação do sujeito em toda a questão.
@@ -156,7 +156,7 @@ A confusão clássica é entre agente da passiva e adjunto adverbial de causa ou
 | A menina soltou a pipa cultural. | cultural | adjunto adnominal |
 | Preceitos morais orientam a conduta. | morais | adjunto adnominal |
 | A identidade cultural da região se mantém. | da região | adjunto adnominal |
-| As perguntas complexas ficaram sem resposta. | sem resposta | adjunto adverbial |
+| As perguntas complexas ficaram sem resposta. | sem resposta | predicativo do sujeito (*ficar* é verbo de ligação) |
 | O malandro dormiu na praia. | na praia | adjunto adverbial de lugar |
 | Os pássaros e os gatos convivem no pátio. | no pátio | adjunto adverbial de lugar |
 | O edital, documento oficial, resume as regras. | documento oficial | aposto explicativo |

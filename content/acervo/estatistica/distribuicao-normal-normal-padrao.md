@@ -29,7 +29,7 @@ A variável aleatória contínua X segue distribuição normal com média μ e v
 
 - **Simetria Axial**: o gráfico é rigorosamente simétrico em torno da média vertical μ. Essa simetria acarreta a coincidência exata das três medidas de tendência central: média = mediana = moda = μ. O ponto de altura máxima da ordenada situa-se precisamente sobre a média.
 - **Parâmetro de Posição (μ)**: a média governa a localização horizontal do sino ao longo do eixo das abscissas. A alteração de μ apenas translada a curva para a direita ou para a esquerda, preservando sua largura e seu formato original.
-- **Parâmetro de Dispersão (σ^2)**: a variância determina o grau de achatamento do sino. Variâncias elevadas produzem curvas achatadas (platicúrticas), com pico baixo e caudas volumosas. Variâncias pequenas geram curvas afiladas (leptocúrticas), com pico elevado e alta concentração de probabilidade ao redor da média.
+- **Parâmetro de Dispersão (σ^2)**: a variância determina a largura do sino. Variâncias elevadas produzem curvas mais largas e baixas, com a probabilidade mais espalhada. Variâncias pequenas geram curvas mais estreitas e altas, com alta concentração de probabilidade ao redor da média. A forma, porém, não muda: toda curva normal é mesocúrtica (curtose 3, excesso de curtose 0), qualquer que seja σ^2; platicúrtica e leptocúrtica são termos para distribuições de outra forma, não para normais de variância diferente.
 - **Área Total Unitária**: a área geométrica total confinada sob a curva normal equivale a 1, o que representa cem por cento do espaço amostral.
 - **Assíntotas Horizontais**: a curva é duplamente assintótica. Suas extremidades aproximam-se continuamente do eixo horizontal tanto para x tendendo a mais infinito quanto para x tendendo a menos infinito, sem nunca interceptar o eixo.
 - **Pontos de Inflexão**: a concavidade da curva muda de sentido exatamente a uma distância de um desvio padrão σ em relação à média. Os pontos de inflexão situam-se em μ - σ e em μ + σ.
@@ -126,9 +126,9 @@ Para compreender como a curva normal se aproxima do eixo assintótico, examinamo
 | z = 1,2 | 0,3849 | 0,3888 | 0,3925 | 0,3962 | 0,3997 (vizinho 0,4015) |
 | z = 3,0 | 0,4987 | 0,4987 | 0,4988 | 0,4989 | 0,4990 |
 | z = 3,1 | 0,4990 | 0,4991 | 0,4992 | 0,4992 | 0,4993 |
-| z = 3,2 | 0,4993 | 0,4994 | 0,4994 | 0,4995 | 0,4995 |
-| z = 3,3 | 0,4995 | 0,4996 | 0,4996 | 0,4997 | 0,4997 |
-| z = 3,4 | 0,4997 | 0,4997 | 0,4997 | 0,4998 | 0,4998 |
+| z = 3,2 | 0,4993 | 0,4994 | 0,4994 | 0,4994 | 0,4995 |
+| z = 3,3 | 0,4995 | 0,4995 | 0,4996 | 0,4996 | 0,4996 |
+| z = 3,4 | 0,4997 | 0,4997 | 0,4997 | 0,4997 | 0,4997 |
 | z = 3,5 | 0,4998 | 0,4998 | 0,4998 | 0,4998 | 0,4998 |
 
 Observa-se que a probabilidade central cresce de forma rápida entre z = 0 e z = 2. A partir de z = 3,0, os acréscimos tornam-se diminutos: o valor 0,4987 na linha 3,0 avança para 0,4990, atinge 0,4993 na linha 3,1 e estabiliza-se em 0,4998 na linha 3,5. Em z = 1,96 temos a área canônica 0,475 ou 0,4750.

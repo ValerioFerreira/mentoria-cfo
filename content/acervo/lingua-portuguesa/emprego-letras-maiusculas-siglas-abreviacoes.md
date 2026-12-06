@@ -131,7 +131,7 @@ Grafam-se com **ss** os substantivos derivados de:
 - Verbos terminados em **-ceder** (geram *-cess-*): *anteceder* -> *antecessor*; *conceder* -> *concessão*; *exceder* -> *excesso*, *excessivo*.
 - Verbos terminados em **-primir** (geram *-press-*): *imprimir* -> *impressão*; *comprimir* -> *compressa*; *deprimir* -> *depressão*.
 - Verbos terminados em **-gredir** (geram *-gress-*): *agredir* -> *agressão*; *progredir* -> *progresso*; *transgredir* -> *transgressor*.
-- Verbos terminados em **-meter** (geram *-miss-* ou *-mess-*): *comprometer* -> *compromisso*; *remeter* -> *remessa*; *omitir* -> *omissão*.
+- Verbos terminados em **-meter** (geram *-miss-* ou *-mess-*): *comprometer* -> *compromisso*; *remeter* -> *remessa*; *submeter* -> *submissão*.
 
 ### Palavras grafadas com Ç e SC
 
@@ -171,7 +171,7 @@ Usa-se a letra **x**:
 2. **Após a sílaba inicial EN-**: *enxada*, *enxame*, *enxaqueca*, *enxaguar*, *enxofre*.
    Exceção decisiva: palavras formadas pelo prefixo *en-* sobre vocábulos primitivos que já possuem *ch*. Exemplos: *cheio* -> *encher*, *enchente*, *enchimento*; *charco* -> *encharcar*; *chiqueiro* -> *enchiqueirar*; *chapéu* -> *enchapelar*.
 3. **Após a sílaba inicial ME-**: *mexer*, *mexilhão*, *mexerica*, *mexicano*.
-   Exceção: o substantivo *mecha* (porção de cabelo) e palavras derivadas de *mefistofélico*.
+   Exceção: o substantivo *mecha* (porção de cabelo) e seus derivados (*mechar*, *mechado*).
 4. **Palavras de origem indígena ou africana e termos ingleses aportuguesados**: *xavante*, *orixá*, *xará*, *xampu* (do inglês *shampoo*).
 
 A tabela abaixo sintetiza o emprego de X e as exceções com CH:
@@ -193,14 +193,14 @@ A letra maiúscula assinala a individualização, o valor solene ou a notoriedad
 ### Casos de emprego de maiúscula
 
 Emprega-se letra maiúscula:
-- Nos nomes próprios de pessoas, locais e instituições: *Pernambuco*, *Recife*, cidades estrangeiras como *Lisboa*, marcas como *Petrobras*, além de órgãos oficiais como o *Defesa Civil*.
+- Nos nomes próprios de pessoas, locais e instituições: *Pernambuco*, *Recife*, cidades estrangeiras como *Lisboa*, marcas como *Petrobras*, além de órgãos oficiais como a *Defesa Civil*.
 - Nos substantivos comuns em caso de personificação: *A Morte rondava o acampamento*, em que a personificação atribui traços humanos ao termo.
 - Nos nomes de logradouros públicos: *Avenida Brasil*, *Rua da Aurora*, *Praça do Carmo*.
 - No início de períodos, parágrafos e citações diretas.
 - Em datas oficiais, nomes de fatos e épocas históricas solenes: *Sete de Setembro*, *Proclamação da República*, *Idade Média*, *Natal*.
-- Em títulos de publicações e obras artísticas: *Os Lusíadas*, *Memórias Póstumas de Brás Cubas*, *Jornal do Comércio*. Conjunções e preposições internas nesses títulos ficam em minúscula.
+- Em títulos de publicações e obras artísticas, na primeira palavra e nos nomes próprios; nas demais palavras, a maiúscula é facultativa: *Os Lusíadas*, *Memórias Póstumas de Brás Cubas* ou *Memórias póstumas de Brás Cubas*. Conjunções e preposições internas ficam em minúscula.
 - Em nomes de pontos cardeais quando designam grandes regiões geopolíticas: *o Nordeste*, *o Sul do país*, *o Oriente Médio*.
-- Nos nomes de disciplinas científicas e ramos do saber: *Língua Portuguesa*, *Matemática*, *Direito Constitucional*.
+- Facultativamente, nos nomes de disciplinas, cursos e ramos do saber: *português* ou *Português*, *matemática* ou *Matemática*.
 
 ### Casos de emprego de minúscula
 

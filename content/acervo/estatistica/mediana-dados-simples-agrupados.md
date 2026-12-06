@@ -37,7 +37,7 @@ flowchart TD
     MS --> P["Percentis (P1 a P99)<br>Dividem o rol em 100 partes iguais de 1%"]
 ```
 
-A principal medida dessa família é a **mediana**. Ela reparte os dados em duas partes iguais. Cinquenta por cento dos dados ficam abaixo ou no mesmo valor da mediana, e cinquenta por cento ficam acima. Além dos quartis, decis e percentis, a literatura cita os **quintis**, que particionam a série ordenada em cinco partes iguais de vinte por cento cada. As outras separatrizes derivam dessa mesma lógica de partição em rol. A teoria clássica consolidada desde 1985 trata os quantis como ferramentas ideais para descrever distribuições com frequências desiguais e caudas pesadas.
+A principal medida dessa família é a **mediana**. Ela reparte os dados em duas partes iguais. Pelo menos metade dos dados é menor ou igual à mediana, e pelo menos metade é maior ou igual a ela (com valores repetidos no centro, as duas metades se sobrepõem). Além dos quartis, decis e percentis, a literatura cita os **quintis**, que particionam a série ordenada em cinco partes iguais de vinte por cento cada. As outras separatrizes derivam dessa mesma lógica de partição em rol. A teoria clássica consolidada desde 1985 trata os quantis como ferramentas ideais para descrever distribuições com frequências desiguais e caudas pesadas.
 
 ## Conceito e Definição da Mediana
 
@@ -209,14 +209,14 @@ O uso da mediana em análises estatísticas traz vantagens relevantes sobre a m�
 2. **Existência e unicidade:** para qualquer conjunto numérico finito ordenado, a mediana sempre existe e tem valor único.
 3. **Aplicação em dados ordinais:** a mediana pode ser obtida em variáveis qualitativas ordinais, como níveis hierárquicos e graus de escolaridade, que admitem rol mas não admitem somas aritméticas.
 4. **Leitura de assimetria:** a comparação entre média e mediana indica a forma da distribuição:
-   - Se Média = Md: distribuição **simétrica**.
+   - Se Média = Md: resultado **compatível com simetria**, mas não prova (0, 4, 5, 5, 11 tem média = Md = 5 e não é simétrica). A ida vale: distribuição simétrica tem média = Md.
    - Se Média > Md: **assimetria positiva** (cauda longa à direita).
    - Se Média < Md: **assimetria negativa** (cauda longa à esquerda).
 
 ```mermaid Assimetria da Distribuição por Comparação de Medidas
 flowchart TD
     C["Relação entre Média e Mediana"]
-    C --> S["Média = Mediana<br>Distribuição Simétrica"]
+    C --> S["Média = Mediana<br>Compatível com simetria (não prova)"]
     C --> AP["Média > Mediana<br>Assimetria Positiva (Cauda à direita)"]
     C --> AN["Média < Mediana<br>Assimetria Negativa (Cauda à esquerda)"]
 ```

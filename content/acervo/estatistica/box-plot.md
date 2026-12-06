@@ -34,7 +34,7 @@ A construção do boxplot fundamenta-se no resumo dos cinco números da estatís
 
 O diagrama pode ser orientado horizontalmente ou verticalmente. Na disposição horizontal, o eixo das abscissas expressa a escala da variável em estudo. A haste central serve como linha de apoio, sobre a qual repousam os componentes gráficos do modelo:
 
-A **caixa central (box)** é um retângulo cujos limites coincidem precisamente com o primeiro quartil Q1 e o terceiro quartil Q3. O comprimento do retângulo delimita a distância interquartílica da distribuição. Consequentemente, a caixa abriga em seu interior exatamente cinquenta por cento das observações centrais.
+A **caixa central (box)** é um retângulo cujos limites coincidem precisamente com o primeiro quartil Q1 e o terceiro quartil Q3. O comprimento do retângulo delimita a distância interquartílica da distribuição. Consequentemente, a caixa abriga em seu interior cerca de cinquenta por cento das observações centrais (em amostras pequenas ou com valores repetidos, a proporção pode ser maior, porque os quartis são incluídos).
 
 A **linha da mediana** corta o retângulo na posição exata de Q2. Essa divisória não precisa situar-se no ponto médio geométrico da caixa: se a distribuição for assimétrica, a linha ficará deslocada para mais perto de Q1 ou de Q3.
 
@@ -56,7 +56,7 @@ flowchart LR
 |---|---|---|---|
 | **Bigode Inferior** | Do mínimo (ou cerca) até Q1 | Cerca de 25% | Dispersão dos menores valores |
 | **Borda Inferior da Caixa** | Ponto de corte Q1 (P25) | Ponto divisor | Separa os 25% inferiores |
-| **Interior da Caixa** | Intervalo entre Q1 e Q3 | Exatamente 50% | Dispersão e amplitude central |
+| **Interior da Caixa** | Intervalo entre Q1 e Q3 | Cerca de 50% | Dispersão e amplitude central |
 | **Linha Interna** | Posição da mediana Q2 (P50) | Ponto divisor | Tendência central e assimetria |
 | **Borda Superior da Caixa** | Ponto de corte Q3 (P75) | Ponto divisor | Separa os 75% inferiores |
 | **Bigode Superior** | De Q3 até o máximo (ou cerca) | Cerca de 25% | Dispersão dos maiores valores |
@@ -116,17 +116,17 @@ O roteiro sistemático de construção do boxplot segue etapas bem definidas:
 > - O valor mínimo é 55 e o máximo absoluto é 98.
 > - O primeiro quartil Q1 é 62 (posição 4), delimitando os 25% inferiores.
 > - O valor mediano está localizado em 67 (posição 8), ocupando o centro da distribuição.
-> - O terceiro quartil Q3 é 70 (posição 12). Se considerarmos outra partição com Q3 = 69, o procedimento segue análogo. Adotando Q1 = 62 e Q3 = 69:
-> DIQ = 69 - 62 = 7.
+> - O terceiro quartil Q3 é 72 (posição 12).
+> DIQ = 72 - 62 = 10.
 > Limites de corte:
-> LI = 62 - (1,5 · 7) = 62 - 10,5 = 51,5.
-> LS = 69 + (1,5 · 7) = 69 + 10,5 = 79,5.
+> LI = 62 - (1,5 · 10) = 62 - 15 = 47.
+> LS = 72 + (1,5 · 10) = 72 + 15 = 87.
 > 
 > Análise dos dados:
-> - O menor valor (55) é maior que 51,5. Logo, o bigode inferior inicia-se em 55.
-> - O valor 98 supera o limite de 79,5, sendo classificado como **outlier**.
-> - O maior valor que não ultrapassa 79,5 é 78, que forma a ponta do bigode superior.
-> - Os valores 62, 65, 66, 67, 68 e 69 permanecem confortavelmente no corpo central do gráfico.
+> - O menor valor (55) é maior que 47. Logo, o bigode inferior inicia-se em 55.
+> - O valor 98 supera o limite de 87, sendo classificado como **outlier**.
+> - O maior valor que não ultrapassa 87 é 78, que forma a ponta do bigode superior.
+> - Os valores de 62 a 72 (posições 4 a 12) ficam dentro da caixa.
 
 Em problemas frequentes de concurso, a banca fornece apenas os quartis. Se um enunciado indicar Q1 = 40 e Q3 = 52, temos DIQ = 12. As cercas serão LI = 40 - 18 = 22 e LS = 52 + 18 = 70. Nesse caso, registros de 30 e 66 são comuns, ao passo que 71 é categorizado como outlier por superar a cerca de 70.
 
@@ -163,7 +163,7 @@ A comparação visual de múltiplos diagramas traçados sobre a mesma escala per
 flowchart TD
     BP["Boxplot (Tukey)"]
     BP --> RES["Resumo dos Cinco Números<br>Mínimo, Q1, Mediana, Q3 e Máximo"]
-    BP --> BOX["Caixa Central: DIQ = Q3 - Q1<br>Abriga 50% das observações centrais"]
+    BP --> BOX["Caixa Central: DIQ = Q3 - Q1<br>Abriga cerca de 50% das observações centrais"]
     BP --> WHI["Hastes e Bigodes<br>Traços com cerca de 25% inferiores e superiores"]
     BP --> OUT["Cercas de Outliers: Q1 - 1,5·DIQ e Q3 + 1,5·DIQ<br>Valores discrepantes marcados isoladamente"]
     BP --> ASY["Diagnóstico de Simetria<br>Posição da mediana e proporção relativa dos traços"]
@@ -173,7 +173,7 @@ flowchart TD
 
 - O boxplot resume cinco medidas de posição: mínimo, primeiro quartil, mediana, terceiro quartil e máximo.
 - O gráfico expressa proporções percentuais acumuladas e não exibe a média aritmética nem o total absoluto de dados.
-- A caixa central é delimitada por Q1 e Q3, contendo cinquenta por cento das observações amostrais.
+- A caixa central é delimitada por Q1 e Q3, contendo cerca de cinquenta por cento das observações amostrais.
 - A distância interquartílica é dada por DIQ = Q3 - Q1 e expressa a largura da caixa.
 - O desvio quartílico equivale à metade da DIQ: Dq = (Q3 - Q1) / 2.
 - Valores além das cercas LI = Q1 - 1,5 · DIQ e LS = Q3 + 1,5 · DIQ são considerados outliers.

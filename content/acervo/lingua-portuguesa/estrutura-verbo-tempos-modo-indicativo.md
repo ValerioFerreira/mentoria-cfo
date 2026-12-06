@@ -90,7 +90,7 @@ A conjugação do presente do indicativo nas três conjugações regulares toma 
 | Pessoa | 1ª Conjugação (*resgatar*) | 2ª Conjugação (*atender*) | 3ª Conjugação (*cumprir*) |
 | --- | --- | --- | --- |
 | *Eu* | *resgato* | *atendo* | *cumpro* |
-| *Tu* | *resgatas* | *atendes* | *cumpris* |
+| *Tu* | *resgatas* | *atendes* | *cumpres* |
 | *Ele / Ela* | *resgata* | *atende* | *cumpre* |
 | *Nós* | *resgatamos* | *atendemos* | *cumprimos* |
 | *Vós* | *resgatais* | *atendeis* | *cumpris* |
@@ -192,7 +192,7 @@ O **pretérito mais-que-perfeito do indicativo** expressa um evento pretérito q
 
 ### Forma simples e desinência -ra
 
-Na modalidade simples, o pretérito mais-que-perfeito leva a desinência átona **-ra-** (com acento na 1ª e na 2ª pessoa do plural: *-ráramos*, *-ráreis*). O verbo *levantar* flexiona-se como *levantara*, *levantaras*, *levantara*, *levantáramos*, *levantáreis*, *levantaram*; o verbo *beber*, como *bebera*, *beberas*, *bebera*, *bebêramos*, *bebêreis*, *beberam*; e o verbo *cair*, como *caíra*, *caíras*, *caíra*, *caíramos*, *caíreis*, *caíram*.
+Na modalidade simples, o pretérito mais-que-perfeito leva a desinência átona **-ra-** (na 1ª e na 2ª pessoa do plural, o acento gráfico recai na vogal temática, antes do *-ra-*: *levantáramos*, *bebêreis*). O verbo *levantar* flexiona-se como *levantara*, *levantaras*, *levantara*, *levantáramos*, *levantáreis*, *levantaram*; o verbo *beber*, como *bebera*, *beberas*, *bebera*, *bebêramos*, *bebêreis*, *beberam*; e o verbo *cair*, como *caíra*, *caíras*, *caíra*, *caíramos*, *caíreis*, *caíram*.
 
 - Exemplo: "O gerente *pedira* reforço e a equipe já *levantara* o posto quando a viatura que *invertera* o sentido chegou ao local."
 
@@ -282,7 +282,7 @@ A tabela a seguir sintetiza os valores semânticos do futuro do presente:
 
 > [!pegadinha] Grafia: terminação -am versus terminação -ão
 > Uma das falhas mais punidas pelas bancas consiste na confusão entre as terminações *-am* (átona, indicativa da 3ª pessoa do plural do pretérito perfeito ou do presente) e *-ão* (tônica e nasal, indicativa da 3ª pessoa do plural do futuro do presente).
-> - "Ontem os servidores *resgataram* os feridos" (pretérito perfeito, sílaba tônica em *ga*);
+> - "Ontem os servidores *resgataram* os feridos" (pretérito perfeito, sílaba tônica em *ta*: res-ga-ta-ram);
 > - "Amanhã os servidores *resgatarão* os feridos" (futuro do presente, sílaba tônica em *rão*).
 
 ## Mapa da seção

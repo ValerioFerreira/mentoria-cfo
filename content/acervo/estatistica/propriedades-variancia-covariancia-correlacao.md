@@ -120,7 +120,7 @@ Var(X - Y) = Var(X) + Var(Y), para X e Y independentes.
 flowchart TD
     A["Variáveis X e Y Independentes"] --> B["Variância da Soma: Var(X + Y) = Var(X) + Var(Y)"]
     A --> C["Variância da Diferença: Var(X - Y) = Var(X) + Var(Y)"]
-    B --> D["Incertezas Acumulam-se: Variâncias Sempre se Somam"]
+    B --> D["Sem covariância: as variâncias se somam nos dois casos"]
     C --> D
 ```
 
@@ -133,12 +133,12 @@ Pela propriedade da multiplicação por constante, a variância de (-1) · Y é 
 
 Var(X - Y) = Var(X) + (-1)² · Var(Y) = Var(X) + Var(Y).
 
-A subtração entre variáveis não reduz a incerteza do sistema. Ao combinar grandezas aleatórias sujeitas a erros e oscilações, as variabilidades sempre se acumulam.
+Com variáveis independentes (ou só não correlacionadas), a subtração não reduz a incerteza: as variabilidades se acumulam. No caso geral, Var(X ± Y) = Var(X) + Var(Y) ± 2 · Cov(X, Y); com covariância positiva, a diferença pode ter variância menor que a soma das variâncias.
 
 > [!pegadinha] Nunca Subtraia Variâncias e Não Some Desvios Padrão
 > Dois erros graves e recorrentes devem ser evitados em concursos:  
-> 1. Afirmar que Var(X - Y) = Var(X) - Var(Y). Isso é absurdo; variâncias nunca se subtraem. A variabilidade da diferença é sempre a soma das variâncias: Var(X) + Var(Y).  
-> 2. Somar diretamente os desvios padrão: DP(X + Y) = DP(X) + DP(Y). O desvio padrão **não é uma função aditiva**. O desvio padrão da soma é a raiz quadrada da soma das variâncias: DP(X + Y) = √(Var(X) + Var(Y)). Se Var(X) = 9 e Var(Y) = 16, o desvio padrão da soma é √(9 + 16) = √25 = 5, e não 3 + 4 = 7.
+> 1. Afirmar que Var(X - Y) = Var(X) - Var(Y). Isso está errado: para X e Y independentes (ou não correlacionadas), a variância da diferença é a soma Var(X) + Var(Y); no caso geral, Var(X - Y) = Var(X) + Var(Y) - 2 · Cov(X, Y).  
+> 2. Somar diretamente os desvios padrão: DP(X + Y) = DP(X) + DP(Y). O desvio padrão **não é uma função aditiva**. Para X e Y independentes, o desvio padrão da soma é a raiz quadrada da soma das variâncias: DP(X + Y) = √(Var(X) + Var(Y)). Se Var(X) = 9 e Var(Y) = 16, o desvio padrão da soma é √(9 + 16) = √25 = 5, e não 3 + 4 = 7.
 
 | Operação com Independentes | Expressão da Variância | Expressão do Desvio Padrão |
 | --- | --- | --- |
@@ -334,15 +334,15 @@ Cov(X, Y) = E(X · Y) - E(X) · E(Y) = 0 - 0 · (2/3) = 0.
 
 A covariância é rigorosamente igual a zero e a correlação linear é nula. Contudo, as variáveis X e Y **são totalmente dependentes**: o valor de Y é calculado diretamente a partir de X sem qualquer incerteza. A covariância é zero apenas porque a relação entre elas é uma parábola perfeita e não uma linha reta.
 
-> [!atencao] A Exceção das Variáveis Binárias
-> Existe uma importante exceção formal a essa regra. Se X e Y forem **variáveis aleatórias binárias** (variáveis que assumem apenas dois valores possíveis, como zero ou um no modelo de Bernoulli), a covariância nula **implica sim independência estatística mútua**. Para variáveis binárias, a equivalência é bilateral completa.
+> [!atencao] As Exceções: Binárias e Normal Bivariada
+> Existe uma importante exceção formal a essa regra. Se X e Y forem **variáveis aleatórias binárias** (variáveis que assumem apenas dois valores possíveis, como zero ou um no modelo de Bernoulli), a covariância nula **implica sim independência estatística mútua**. Para variáveis binárias, a equivalência é bilateral completa. O mesmo vale quando (X, Y) segue distribuição normal bivariada (conjuntamente normal): ali, ρ = 0 equivale a independência. Fora desses casos, não.
 
 | Situação Analisada | Covariância | Correlação Linear | Grau de Independência |
 | --- | --- | --- | --- |
 | Variáveis Independentes | Cov(X, Y) = 0 | ρ(X, Y) = 0 | Perfeitamente independentes |
 | Relação Linear Forte | Cov(X, Y) ≠ 0 | abs(ρ) próximo de 1 | Fortemente dependentes |
 | Relação Não Linear Perfeita | Cov(X, Y) = 0 | ρ(X, Y) = 0 | Totalmente dependentes (ex.: Y = X²) |
-| Variáveis Binárias com Cov = 0 | Cov(X, Y) = 0 | ρ(X, Y) = 0 | Independentes (exceção comprovada) |
+| Binárias ou normal bivariada com Cov = 0 | Cov(X, Y) = 0 | ρ(X, Y) = 0 | Independentes (exceções comprovadas) |
 
 ## Mapa da seção
 
@@ -353,7 +353,7 @@ flowchart TD
     A --> D["Covariância: Cov(X, Y) = E(XY) - E(X) · E(Y)"]
     A --> E["Correlação: ρ = Cov(X,Y) / (σX · σY), no intervalo [-1, +1]"]
     B --> F["Somar constante não altera a dispersão"]
-    C --> G["Variâncias sempre se somam; desvio padrão não é aditivo"]
+    C --> G["Sem covariância, variâncias se somam; desvio padrão não é aditivo"]
     D --> H["Mede a direção da relação linear conjunta"]
     E --> I["Independência gera correlação nula, mas a volta requer cautela"]
 ```
@@ -368,4 +368,4 @@ flowchart TD
 - A covariância mede a variação linear conjunta de duas variáveis: Cov(X, Y) = E(X · Y) - E(X) · E(Y).
 - O coeficiente de correlação de Pearson é adimensional e situa-se obrigatoriamente no intervalo entre -1 e +1.
 - Valores extremos de correlação (ρ = +1 ou ρ = -1) expressam relação linear perfeita entre as variáveis.
-- Variáveis independentes possuem covariância e correlação nulas; a recíproca só vale para variáveis binárias.
+- Variáveis independentes possuem covariância e correlação nulas; a recíproca só vale em casos especiais, como variáveis binárias e a normal bivariada.

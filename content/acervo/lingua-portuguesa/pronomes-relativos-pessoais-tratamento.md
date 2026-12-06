@@ -74,7 +74,7 @@ Analise os exemplos:
 > Nas provas, é comum a omissão da preposição regencial: *"O regulamento que precisamos foi atualizado."* Essa frase é errônea na norma culta, pois o verbo *precisar* exige a preposição *de*. A forma correta é: *O regulamento **de que** precisamos foi atualizado*. Do mesmo modo, com o relativo *cujo*: *O autor **de cujos** textos gosto* (e não *cujos textos gosto*).
 
 > [!exemplo] Desfazendo ambiguidades com o qual e flexões
-> O pronome relativo *que* é universal, mas pode gerar duplo sentido quando houver dois antecedentes possíveis. Veja a frase: *A representante do escritório de enfeites caríssimos, a qual foi muito elogiada pela diretoria, apresentou os relatórios*. O emprego de *a qual* (feminino) esclarece que a elogiada foi a representante, e não o escritório. Do mesmo modo, em *A prima do aluno que roubava livros foi advertida*, o pronome *que* deixa dúvida sobre quem praticou o ato; *a qual* aponta a prima e *o qual*, o aluno. O recurso só funciona quando os antecedentes diferem em gênero ou número.
+> O pronome relativo *que* é universal, mas pode gerar duplo sentido quando houver dois antecedentes possíveis. Veja a frase: *O representante da loja de enfeites caríssimos, o qual foi muito elogiado pela diretoria, apresentou os relatórios*. O emprego de *o qual* (masculino) esclarece que o elogiado foi o representante, e não a loja. Do mesmo modo, em *A prima do aluno que roubava livros foi advertida*, o pronome *que* deixa dúvida sobre quem praticou o ato; *a qual* aponta a prima e *o qual*, o aluno. O recurso só funciona quando os antecedentes diferem em gênero ou número.
 
 ### O emprego do relativo cujo
 
