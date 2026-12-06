@@ -233,3 +233,7 @@
 
 ## `estatistica/fatorial-permutacoes-simples-restricoes`
 - CORRIGIDO [BAIXA] fatorial "cresce de forma exponencial" — prova: conta (aⁿ/n! → 0 para todo a > 0; ex.: 25! ≈ 1,55·10²⁵ > 10²⁵) e https://dlmf.nist.gov/5.11 (Stirling) — agora "mais rápido que qualquer exponencial a partir de certo n".
+
+## Retomada das dúvidas (06/12/2026)
+- RESOLVIDO-CORRIGIDO `estatistica/percentis` (linha 156): a frase das "cidades brasileiras"/Iphan já não existe (o § após a tabela fala só de caudas da distribuição); restava afirmação sem fonte na linha 168 ("como nos testes de aptidão física de órgãos estaduais, notas de corte costumam ser fixadas com base em percentis") — prova: conferência do próprio texto (grep P10/P90/Iphan) — generalizada para "uma nota de corte pode ser fixada por um percentil" e "se uma seleção estabelece"; "chamados mais complexos" → "chamados".
+- SEGUE-DUVIDA `estatistica/correlacao-parcial-autocorrelacao` (linha 126): não tratada (sem cota) — sem mudança.

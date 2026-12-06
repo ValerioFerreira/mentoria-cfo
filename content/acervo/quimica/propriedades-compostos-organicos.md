@@ -43,7 +43,7 @@ Não confunda forças intermoleculares com ligações químicas: ao ferver, o et
 
 ### Ponto de ebulição
 
-Comparando compostos de massas próximas, as forças seguem a ordem **dispersão < dipolo-dipolo < ligação de hidrogênio**. Compostos com H ligado a O ou N (álcoois, ácidos, aminas primárias e secundárias, amidas com N−H) fazem ligações de hidrogênio entre si e fervem mais alto. Os que têm polaridade, mas não têm esse H (éteres, aldeídos, cetonas, ésteres, haletos, aminas terciárias), ficam no meio, e os hidrocarbonetos, abaixo.
+Comparando compostos de massas próximas, as forças seguem a ordem **dispersão < dipolo-dipolo < ligação de hidrogênio**. Compostos com H ligado a O ou N (álcoois, ácidos, aminas primárias e secundárias, amidas com N−H) fazem ligações de hidrogênio entre si e fervem mais alto; nas aminas essa ligação é fraca, e elas ficam perto dos aldeídos e cetonas. Os que têm polaridade, mas não têm esse H (éteres, aldeídos, cetonas, ésteres, haletos, aminas terciárias), ficam no meio, e os hidrocarbonetos, abaixo.
 
 A tabela compara substâncias de massa molar próxima.
 
@@ -60,14 +60,13 @@ A tabela mostra que o álcool supera o éter isômero em cerca de 100 °C, só p
 ```mermaid Ordem geral de ebulição em massas próximas
 flowchart LR
   A[Hidrocarboneto] --> B[Éter e haleto]
-  B --> C[Aldeído e cetona]
-  C --> D[Amina]
-  D --> E[Álcool]
+  B --> C[Aldeído, cetona e amina: valores próximos]
+  C --> E[Álcool]
   E --> F[Ácido carboxílico]
   F --> G[Amida]
 ```
 
-A ordem é uma tendência; massa molar muito diferente pode invertê-la.
+A ordem é uma tendência; massa molar muito diferente pode invertê-la. As aminas, com ligação de hidrogênio fraca, fervem perto dos aldeídos e cetonas de massa parecida, e até um pouco abaixo: etilamina, cerca de 18 °C, × etanal, cerca de 21 °C; propan-1-amina, cerca de 49 °C, × propanona, cerca de 56 °C.
 
 ## Álcoois e fenóis
 

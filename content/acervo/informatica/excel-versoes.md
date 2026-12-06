@@ -92,7 +92,7 @@ Destaques da versão 2016 cobrados em concurso:
 - **Coautoria em Tempo Real**: Múltiplos usuários podem visualizar e editar a mesma pasta de trabalho simultaneamente.
 - **Novas Famílias de Gráficos**: Introdução de tipos gráficos contemporâneos, como Mapa de Árvores (Treemap), Explosão Solar, Histograma, Gráfico de Pareto, Gráfico de Cascata e Diagrama de Caixa (Box-plot).
 - **Power Query Nativo**: O módulo de extração e tratamento de dados deixou de ser um suplemento externo. Ele foi integrado permanentemente na guia Dados, sob o grupo Obter e Transformar Dados.
-- **Diga-me o Que Você Deseja Fazer**: Caixa de busca de comandos situada na faixa superior. Permite localizar ferramentas rapidamente pelo atalho Alt + G sem que o usuário precise saber em qual guia o comando reside.
+- **Diga-me o Que Você Deseja Fazer**: Caixa de busca de comandos situada na faixa superior. Permite localizar ferramentas rapidamente pelo atalho Alt + Q (em algumas versões em português, Alt + G) sem que o usuário precise saber em qual guia o comando reside.
 - **Pesquisa Inteligente (Insights)**: Permite pesquisar conceitos e termos das células na internet por meio do motor de buscas Bing sem sair da planilha.
 
 > [!pegadinha]
@@ -148,7 +148,7 @@ O candidato a concurso público deve ter clareza total sobre as edições. O Exc
 
 ```mermaid Linha do tempo da evolução do Microsoft Excel
 flowchart TD
-    V2013["Excel 2013: Nuvem, Preenchimento Relâmpago, Análise Rápida"] --> V2016["Excel 2016: Coautoria, Power Query Nativo, Treemap, Alt + G"]
+    V2013["Excel 2013: Nuvem, Preenchimento Relâmpago, Análise Rápida"] --> V2016["Excel 2016: Coautoria, Power Query Nativo, Treemap, Diga-me"]
     V2016 --> V2019["Excel 2019: MÁXIMOSES, UNIRTEXTO, Mapas 2D"]
     V2019 --> V2021["Excel 2021: PROCX, Arrays Dinâmicos, Spilling, ÚNICO"]
     V2021 --> M365["Microsoft 365: Assinatura Contínua em Nuvem e IA"]
@@ -157,7 +157,7 @@ flowchart TD
 | Marco Tecnológico | Versão Marcante | Principais Recursos Introduzidos |
 |---|---|---|
 | **Automação por Padrão** | Excel 2013 | Preenchimento Relâmpago (Flash Fill) e Análise Rápida |
-| **Colaboração e BI** | Excel 2016 | Coautoria em tempo real, Power Query nativo e Diga-me (Alt + G) |
+| **Colaboração e BI** | Excel 2016 | Coautoria em tempo real, Power Query nativo e Diga-me (Alt + Q) |
 | **Funções Condicionais** | Excel 2019 | MÁXIMOSES, MÍNIMOSES, UNIRTEXTO e mapas 2D |
 | **Matrizes Dinâmicas** | Excel 2021 | PROCX, FILTRO, ÚNICO, SEQUÊNCIA e derramamento (*spill*) |
 | **Ecossistema em Nuvem** | Microsoft 365 | Modelo de assinatura contínua, OneDrive integrado e segurança avançada |
@@ -168,7 +168,7 @@ flowchart TD
 - A licença perpétua é paga uma única vez e recebe apenas correções de segurança, mantendo os recursos congelados.
 - O Microsoft 365 opera por assinatura mensal ou anual com atualizações contínuas de recursos na nuvem.
 - O Excel 2013 inaugurou o Preenchimento Relâmpago, a Análise Rápida e a segmentação de dados em tabelas comuns.
-- O Excel 2016 incorporou coautoria em tempo real, novos gráficos (treemap, cascata, histograma), Power Query nativo e a ferramenta Diga-me (Alt + G).
+- O Excel 2016 incorporou coautoria em tempo real, novos gráficos (treemap, cascata, histograma), Power Query nativo e a ferramenta Diga-me (Alt + Q).
 - O Excel 2019 trouxe funções modernas como MÁXIMOSES, MÍNIMOSES, UNIRTEXTO e gráficos de mapas 2D.
 - O Excel 2021 consagrou os arrays dinâmicos com spilling e introduziu as funções PROCX, CORRESPX, FILTRO e ÚNICO.
 - Se células vizinhas estiverem ocupadas impedindo o derramamento de uma matriz dinâmica, o Excel emite o erro `#DESPEJAR!`.

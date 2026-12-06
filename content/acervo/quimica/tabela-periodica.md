@@ -205,7 +205,7 @@ flowchart TD
 | Tendência de oxirredução | Eletropositivos (formam cátions) | Eletronegativos (formam ânions) | Comportamento anfótero / misto |
 
 > [!atencao]
-> Atualização IUPAC moderna: A IUPAC recomenda atualmente a abolição do termo semimetal, classificando os elementos em apenas duas grandes classes: metais e não metais. Nessa classificação simplificada mais recente, germânio (Ge), antimônio (Sb) e polônio (Po) foram alocados entre os metais, enquanto boro (B), silício (Si), arsênio (As) e telúrio (Te) foram inseridos entre os ametais. Contudo, em concursos públicos, a divisão clássica em quatro categorias (metais, ametais, semimetais e gases nobres) continua sendo amplamente cobrada.
+> Classificação sem padrão oficial: a categoria dos semimetais (metaloides) não é definida pela IUPAC, cujas recomendações de nomenclatura inorgânica não trazem essa classe, e a lista de elementos incluídos varia entre os livros. Alguns livros didáticos usam só duas classes, metais e não metais: nesse caso, germânio (Ge), antimônio (Sb) e polônio (Po) ficam entre os metais, e boro (B), silício (Si), arsênio (As) e telúrio (Te), entre os não metais. A divisão clássica em quatro categorias (metais, ametais, semimetais e gases nobres) continua muito usada em questões de prova.
 
 ## Elementos de transição interna: lantanídeos e actinídeos
 
