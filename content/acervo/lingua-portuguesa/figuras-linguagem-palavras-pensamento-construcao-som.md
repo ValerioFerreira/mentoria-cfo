@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/c01/s01", "partes": "todas"}]
 blocos: [{"titulo": "As quatro famílias de figuras", "trecho": "lingua-portuguesa/c01/s01"}, {"titulo": "Figuras de palavras (tropos)", "trecho": "lingua-portuguesa/c01/s01"}, {"titulo": "Figuras de pensamento", "trecho": "lingua-portuguesa/c01/s01"}, {"titulo": "Figuras de construção", "trecho": "lingua-portuguesa/c01/s01"}, {"titulo": "Figuras de som", "trecho": "lingua-portuguesa/c01/s01"}, {"titulo": "Como a banca costuma cobrar", "trecho": "lingua-portuguesa/c01/s01"}]
 ---
-Figura de linguagem é um recurso que afasta a frase do sentido literal para dar mais força, humor, delicadeza ou beleza ao que se diz. O edital cobra o tema com o nome de "figuras de linguagem", e a prova o pede de dois modos: reconhecer a figura em um trecho e explicar o efeito que ela produz. Quem decora só os nomes erra o segundo modo. Por isso, para cada figura, guarde o que ela faz e um exemplo curto. O sentido pode ser denotativo (literal) ou conotativo (figurado); as figuras são os usos organizados do sentido conotativo.
+Figura de linguagem é um recurso que afasta a frase do modo comum de dizer (no sentido, na construção ou no som) para dar mais força, humor, delicadeza ou beleza ao que se diz. O edital cobra o tema com o nome de "figuras de linguagem", e a prova o pede de dois modos: reconhecer a figura em um trecho e explicar o efeito que ela produz. Quem decora só os nomes erra o segundo modo. Por isso, para cada figura, guarde o que ela faz e um exemplo curto. O sentido pode ser denotativo (literal) ou conotativo (figurado). As figuras de palavras e de pensamento (metáfora, metonímia, ironia) mexem no sentido e criam conotação; as de construção (elipse, pleonasmo, anáfora) e as de som (aliteração, assonância) mexem na estrutura ou na sonoridade da frase, que pode continuar literal.
 
 > [!objetivos]
 > - Classificar uma figura em uma das quatro famílias.
@@ -136,7 +136,7 @@ A cobrança segue quatro modelos, e cada um pede um tipo de resposta. Conhecê-l
 1. **Identificação direta**: "no trecho, ocorre a figura denominada...".
 2. **Efeito de sentido**: "o emprego da hipérbole tem o objetivo de...". Responda ligando a figura à intenção do autor: exagerar para enfatizar, suavizar para evitar dureza, ironizar para criticar.
 3. **Troca de figuras parecidas**: metáfora × comparação, antítese × paradoxo, elipse × zeugma, metonímia × sinédoque.
-4. **Sentido figurado × literal**: as figuras são sempre conotativas.
+4. **Sentido figurado × literal**: as figuras de palavras e de pensamento produzem sentido conotativo; as de construção e de som podem aparecer em frase de sentido literal (*Na sala, apenas dois alunos* é elipse sem nenhum sentido figurado).
 
 > [!exemplo] Do trecho à figura
 > "A cidade dormia, e o silêncio gritava nas ruas vazias." O verbo *dormia* dá ação humana à cidade (prosopopeia). A expressão *silêncio gritava* une opostos numa só ideia (paradoxo). O efeito: dar vida e tensão à cena.

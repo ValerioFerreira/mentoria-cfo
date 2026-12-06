@@ -53,7 +53,7 @@ flowchart TD
 
 ## Casos Obrigatórios de Crase
 
-A aplicação do acento grave é obrigatória em três circunstâncias normativas fundamentais:
+A aplicação do acento grave é obrigatória nos casos a seguir. O item 1 é a regra geral; o item 5 é uma aplicação dela a um verbo muito cobrado, e o item 6 é o caso especial da expressão "à moda de" subentendida:
 
 1. **Diante de palavras femininas que exigem preposição e admitem artigo**:
    - Quando o termo regente (verbo ou nome) rege a preposição *a* e o termo seguinte é um substantivo feminino determinado (*O candidato compareceu à audiência*; *Faremos referência à legislação vigente*; *Dedicação à carreira pública*).
@@ -66,7 +66,7 @@ A aplicação do acento grave é obrigatória em três circunstâncias normativa
 4. **Antes de nomes de lugares que admitem artigo feminino**:
    - Aplica-se a clássica regra mnemônica: *Vou a, volto da, crase no a; Vou a, volto de, crase pra quê?*.
    - Exemplos: *Vou à Bahia (volto da Bahia -> tem crase)*; *Vou a Roma ou vou a Ipanema (volto de Roma, volto de Ipanema -> sem crase)*; *Vou à Ipanema de Tom Jobim (Ipanema qualificada -> tem crase)*.
-5. **Regência do verbo visar**:
+5. **Regência do verbo visar (aplicação do item 1)**:
    - O verbo **visar**, quando empregado no sentido de almejar ou ter em vista um objetivo, é transitivo indireto e rege a preposição *a*. Portanto, a construção *visando à aprovação* ou *visar à posse* exige crase diante de substantivo feminino determinado (*Visando à vitória no concurso*). No sentido de mirar ou apor visto, o verbo visar dispensa preposição (*O fiscal visou o passaporte*).
 6. **Expressão subentendida "à moda de" ou "à maneira de"**:
    - Ocorre crase mesmo antes de palavras masculinas quando a expressão estiver elíptica (*Fez um gol à Pelé = à moda de Pelé*; *Usava sapatos à Luís XV*).

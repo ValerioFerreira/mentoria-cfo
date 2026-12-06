@@ -100,22 +100,22 @@ O repertório das **preposições essenciais** da língua portuguesa abrange ter
 Existem também as preposições acidentais. São vocábulos de outras classes que atuam transitoriamente como conectivos (*conforme*, *segundo*, *durante*, *mediante*, *salvo*, *exceto*).
 
 Valores semânticos das preposições em contexto operacional:
-1. **Lugar e sentido locativo**: *Moro em Recife*; *A viatura patrulhava a orla marítima*; *O perito fotografa as casas vistoriadas*.
+1. **Lugar e sentido locativo**: *Moro em Recife*; *A viatura patrulhava pela orla marítima*; *O perito esperou sob a marquise*.
 2. **Tempo e duração**: *A instrução começará após o almoço*; *Estudou desde cedo para a vaga no concurso*.
-3. **Modo e postura**: *Os policiais avançaram com coragem*; *O suspeito confessou tristemente o delito*; *A testemunha falou dando detalhes*.
+3. **Modo e postura**: *Os policiais avançaram com coragem*; *O suspeito confessou o delito em voz baixa*; *A testemunha falou às pressas*.
 4. **Causa e motivo**: *O cidadão tremia de frio*; *A viatura parou por falta de combustível*.
-5. **Instrumento técnico**: *A equipe pericial operava os magnetômetros e espectrômetros com extrema precisão*; *Cortou a fita com a tesoura*.
+5. **Instrumento técnico**: *A equipe pericial examinou a amostra com o espectrômetro*; *Cortou a fita com a tesoura*.
 6. **Companhia e escolta**: *O gerente viajou com a equipe, evitando indivíduos estranhos*.
 7. **Assunto e conteúdo**: *Lia revistas sobre segurança pública e táticas de defesa*; *Discutiram sobre o valor cobrado*.
-8. **Finalidade institucional**: *Treinou muito para a conquista da vaga*; *Serei aprovado se mantiver a dedicação*. Usamos os conectivos para dar sentido à mensagem entre o falante e o ouvinte. Enquanto o pássaro canta, a equipe cumpre o dever.
+8. **Finalidade institucional**: *Treinou muito para a conquista da vaga*; *Estudou a fim de ser aprovado*.
 
 ```mermaid Valores Semanticos da Preposicao
 flowchart TD
     PREP["Valores Semanticos da Preposicao"] --> LUG["Lugar e Locativo: moro na orla, sob a ponte"]
     PREP --> TEM["Tempo: apos as dezoito horas, desde cedo"]
-    PREP --> MOD["Modo: agiu com coragem, falou tristemente"]
+    PREP --> MOD["Modo: agiu com coragem, falou em voz baixa"]
     PREP --> CAU["Causa: tremia de frio, parou por falta"]
-    PREP --> INS["Instrumento: inspecionou com magnetometros"]
+    PREP --> INS["Instrumento: examinou com o espectrometro"]
     PREP --> FIN["Finalidade: treinou para a vaga"]
 ```
 

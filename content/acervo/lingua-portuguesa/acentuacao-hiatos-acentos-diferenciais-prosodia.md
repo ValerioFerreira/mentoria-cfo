@@ -123,7 +123,7 @@ A tabela a seguir sintetiza o panorama dos acentos diferenciais:
 | Extinto | para, pelo, polo, pera | Acentos eliminados pelo Acordo Ortográfico | O tráfego para no cruzamento do polo |
 
 > [!atencao] Singular e plural nos derivados de ter e vir
-> Não confunda verbos primitivos (*tem* sem acento / *têm* com circunflexo) com derivados (*manter*, *reter*, *intervir*). Os derivados possuem duas sílabas e terminam em *-em*. Por isso, o singular leva **acento agudo** pela regra geral das oxítonas (*mantém*, *retém*, *intervém*). O plural leva **acento circunflexo** como diferencial de número (*mantêm*, *retêm*, *intervêm*).
+> Não confunda verbos primitivos (*tem* sem acento / *têm* com circunflexo) com derivados (*manter*, *reter*, *intervir*). Os derivados têm duas sílabas ou mais (*man-tém*, *in-ter-vém*) e terminam em *-em*. Por isso, o singular leva **acento agudo** pela regra geral das oxítonas (*mantém*, *retém*, *intervém*). O plural leva **acento circunflexo** como diferencial de número (*mantêm*, *retêm*, *intervêm*).
 
 ## Ortoépia e prosódia em concursos
 

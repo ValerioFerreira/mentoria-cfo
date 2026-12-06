@@ -41,3 +41,6 @@ Dúvida: as Questões 1 e 2 levam "(Adaptada)" e podem ter vindo do material de 
 ## Parecer do revisor — 2026-11-26 — APROVADO (seção)
 
 Correção revisada em 26/11/2026: pedidos do parecer atendidos e validador sem erros. O revisor cortou restos sem sentido do material antigo, tirou menções a banca e edital e trocou "(Adaptada)" por "(Inédita)" nas questões, que não repetem a fonte.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas. Ver r2/_correcoes/lingua-portuguesa.md.

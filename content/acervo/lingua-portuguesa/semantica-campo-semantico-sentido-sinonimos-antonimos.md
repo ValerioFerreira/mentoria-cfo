@@ -160,7 +160,7 @@ As questões seguem alguns modelos que se repetem. Reconhecer o modelo economiza
 - **Antônimo ou sinônimo**: "qual palavra tem sentido contrário?".
 - **Hiperônimo**: "qual termo geral completa a definição?".
 
-Alguns pares costumam aparecer como armadilhas porque têm sentidos que se aproximam, mas não coincidem: *patente* (evidente) e *latente* (oculto); *notório* (conhecido); *infligir* (aplicar pena) e *infringir* (violar a lei). Os dois últimos são parônimos: palavras de grafia e som parecidos e sentidos diferentes.
+Alguns pares costumam aparecer como armadilhas. *Patente* (evidente) e *latente* (oculto) têm sentidos **opostos**; *notório* (conhecido de todos) aproxima-se de *patente*, não de *latente*. Já *infligir* (aplicar pena) e *infringir* (violar a lei) não têm sentidos próximos: confundem-se pela forma, porque são parônimos, palavras de grafia e som parecidos e sentidos diferentes.
 
 > [!exemplo] Raciocínio completo
 > A questão cita "a carga horária é **exígua**" e pede o sentido. Passo 1: leia o contexto (a carga é baixa e causa preocupação). Passo 2: levante hipóteses (pequena, insuficiente). Passo 3: veja o prefixo e a família (*exiguidade*, ligado à escassez). Passo 4: confira a alternativa que combina com o contexto: *escassa*.

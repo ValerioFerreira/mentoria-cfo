@@ -139,7 +139,7 @@ O quadro comparativo a seguir reúne os principais verbos com particípio duplo 
 
 Bancas examinadoras adoram criar alternativas com formas inexistentes no padrão culto. Fique alerta aos seguintes casos:
 
-1. **Os verbos trazer e chegar não são abundantes**: possuem exclusivamente o particípio regular terminado em *-ido*. As formas *"trago"* e *"chego"* como particípio são erros grosseiros na modalidade padrão. O correto é *tinha trazido* e *havia chegado*.
+1. **Os verbos trazer e chegar não são abundantes**: possuem só o particípio regular, *trazido* (em *-ido*, da 2ª conjugação) e *chegado* (em *-ado*, da 1ª). As formas *"trago"* e *"chego"* como particípio são erros grosseiros na modalidade padrão. O correto é *tinha trazido* e *havia chegado*.
 2. **O verbo escrever não admite particípio regular**: o único particípio registrado é a forma irregular **escrito**. A palavra *"escrevido"* não existe na língua portuguesa.
 3. **O verbo dizer possui apenas dito**: construções como *"dizido"* inexistem formalmente.
 4. **O verbo fazer possui apenas feito**: não se admite *"fazido"*.

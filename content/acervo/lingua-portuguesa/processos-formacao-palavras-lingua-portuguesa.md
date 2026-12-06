@@ -152,7 +152,7 @@ flowchart TD
 | Modalidade | Critério distintivo | Exemplo modelo |
 | --- | --- | --- |
 | Prefixal | Prefixo sem mudar a classe | *reler*, *desleal* |
-| Sufixal | Sufixo com mudança de classe | *lealdade*, *chuvoso* |
+| Sufixal | Sufixo após o radical (pode mudar a classe ou não) | *lealdade*, *chuvoso*, *casinha* |
 | Prefixal e sufixal | Afixos independentes em etapas | *infelizmente* |
 | Parassíntese | Afixos simultâneos obrigatórios | *anoitecer*, *entardecer* |
 | Regressiva | Substantivo de ação reduzido do verbo | *o combate*, *o resgate* |

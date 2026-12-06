@@ -138,7 +138,7 @@ flowchart TD
 
 ### Cabeçalho e identificação
 
-O cabeçalho aparece **apenas na primeira página**, centralizado. Contém o brasão de Armas da República no topo (não precisa ser colorido, e o uso de marca da instituição deve ser evitado), o nome do órgão principal e, quando necessário, os dos órgãos secundários, da maior para a menor hierarquia, separados por barra. O espaçamento entre linhas é simples. Endereço, telefone e sítio da instituição podem ir no rodapé.
+O cabeçalho aparece **apenas na primeira página**, centralizado. Contém o brasão de Armas da República no topo (não precisa ser colorido, e o uso de marca da instituição deve ser evitado), o nome do órgão principal e, quando necessário, os dos órgãos secundários, da maior para a menor hierarquia, cada um em sua linha (a barra separa as siglas na identificação do expediente, não os nomes no cabeçalho). O espaçamento entre linhas é simples. Endereço, telefone e sítio da instituição podem ir no rodapé.
 
 A identificação do documento tem quatro elementos: o nome do expediente por extenso e em maiúsculas; a abreviatura de número na forma "Nº"; o número, o ano com quatro dígitos e as siglas do setor emissor, **da menor para a maior hierarquia**, separados por barra; e o alinhamento à margem esquerda. Exemplo: *OFÍCIO Nº 652/2018/SAA/SE/MT*.
 

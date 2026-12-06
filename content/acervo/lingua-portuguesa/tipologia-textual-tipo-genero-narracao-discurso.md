@@ -157,7 +157,7 @@ Dois exemplos de passagem completa:
 
 Uma ordem no discurso direto ("Sentem-se!") vira oração subordinada com verbo no imperfeito do subjuntivo: "Ordenou que se sentassem". Uma pergunta ("Você viu o acidente?") vira oração iniciada por **se**: "Perguntou se ele tinha visto o acidente".
 
-O caminho inverso, do indireto para o direto, exige o raciocínio oposto. Retire o *que* ou o *se*, volte o verbo ao tempo da fala (imperfeito vira presente), troque a terceira pessoa pela primeira ou segunda, e use dois-pontos ou travessão. A frase "O guarda disse que sairia dali em seguida" passa a "O guarda disse: — Saio daqui em seguida."
+O caminho inverso, do indireto para o direto, exige o raciocínio oposto. Retire o *que* ou o *se*, volte o verbo ao tempo da fala (imperfeito vira presente; futuro do pretérito vira futuro do presente), troque a terceira pessoa pela primeira ou segunda, e use dois-pontos ou travessão. A frase "O guarda disse que sairia dali em seguida" passa a "O guarda disse: — Sairei daqui em seguida."
 
 A prova também mistura formas: um mesmo parágrafo pode trazer discurso direto, indireto e indireto livre. Quando houver dúvida, procure por três sinais. O primeiro é a pontuação de citação (travessão, aspas, dois-pontos). O segundo é a conjunção *que* ou *se* depois de um verbo de dizer. O terceiro é a presença de exclamação, pergunta ou palavra de tom coloquial dentro de um trecho em terceira pessoa. Esses três sinais indicam, nessa ordem, o discurso direto, o indireto e o indireto livre.
 

@@ -117,7 +117,8 @@ No formato certo/errado, cada afirmação ("assertiva") é comparada com o texto
 > **Texto:** "A maioria dos municípios pernambucanos realizou, em 2023, simulados de evacuação; contudo, poucos estenderam o treinamento às escolas particulares."
 >
 > **Assertiva 1:** "Todos os municípios pernambucanos fizeram simulados de evacuação em 2023." → **Errada** (generalização: o texto diz "a maioria").
-> **Assertiva 2:** "O treinamento chegou a poucas escolas particulares." → **Certa** (paráfrase fiel).
+> **Assertiva 2:** "Foram poucos os municípios que levaram o treinamento às escolas particulares." → **Certa** (paráfrase fiel).
+> **Assertiva 2b:** "O treinamento chegou a poucas escolas particulares." → **Errada** (troca de referente: "poucos" se refere aos municípios, e o texto não diz quantas escolas foram atendidas).
 > **Assertiva 3:** "As escolas particulares recusaram o treinamento." → **Errada** (extrapolação: o texto não fala em recusa).
 
 > [!bizu] Palavras que acendem o alerta

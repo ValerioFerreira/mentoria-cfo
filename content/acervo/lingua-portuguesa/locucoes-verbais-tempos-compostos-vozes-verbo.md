@@ -149,9 +149,9 @@ Observe a aplicação prática dessa transposição em diferentes contextos de p
 - *Voz ativa*: *Os agricultores davam sinais de vigor antes da estiagem prolongada.*
   - *Voz passiva*: *Sinais de vigor eram dados pelos agricultores antes da estiagem prolongada.*
 - *Voz ativa*: *O governador instituiu um plano eficaz de segurança pública.*
-  - *Voz passiva*: *Um plano eficaz de segurança pública foi criado pelo governador.*
+  - *Voz passiva*: *Um plano eficaz de segurança pública foi instituído pelo governador.*
 - *Voz ativa*: *A brigada inspecionou os canais de irrigação no sertão.*
-  - *Voz passiva*: *Os canais de irrigação foram inspecionados pela brigada no sertão para que se resolva o problema.*
+  - *Voz passiva*: *Os canais de irrigação foram inspecionados pela brigada no sertão.*
 - *Voz ativa*: *As normas permitem a assinatura do termo e o pagamento das taxas.*
   - *Voz passiva*: *A assinatura do termo e o pagamento das taxas são permitidos pelas normas.* (Com sujeito composto de gêneros diferentes, o particípio *permitidos* vai para o masculino plural).
 - *Voz ativa*: *A sentinela ouviu a voz de Wagner no posto avançado.*

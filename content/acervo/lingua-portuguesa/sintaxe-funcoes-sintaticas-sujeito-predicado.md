@@ -78,7 +78,7 @@ Em "A equipe de resgate chegou rápido", *a equipe de resgate* é o sujeito e *c
 A identificação do sujeito se faz por duas perguntas ao verbo: **quem?** ou **o que?** antes dele. Em "O supervisor organizou o treinamento", a pergunta "quem organizou o treinamento?" devolve "o supervisor". É o sujeito.
 
 > [!exemplo] O teste em uma ocorrência
-> "Os dois caminhões do escritório saíram às seis." Pergunta ao verbo: quem saiu às seis? Resposta: *os dois caminhões do escritório*. Sujeito composto, com dois núcleos (*caminhões* e *escritório*? não: o núcleo é *caminhões*; *do escritório* apenas especifica). Cuidado com esse detalhe — ele volta na seção de sujeito determinado.
+> "Os dois caminhões do escritório saíram às seis." Pergunta ao verbo: quem saiu às seis? Resposta: *os dois caminhões do escritório*. É sujeito **simples**: há um só núcleo, *caminhões*; *os*, *dois* e *do escritório* apenas o acompanham. Não conte como núcleo o substantivo que está dentro de um adjunto (*escritório*, em *do escritório*): o sujeito não é composto. Esse detalhe volta na classificação do sujeito determinado.
 
 O predicado, por sua vez, se classifica pelo que o seu núcleo é. Se o núcleo é um verbo significativo, o predicado é **verbal**. Se o núcleo é um nome (com verbo de ligação), é **nominal**. Se há verbo significativo e nome, é **verbo-nominal**. O capítulo *Predicativo, tipos de predicado e termos acessórios* detalha cada um; aqui basta guardar a lógica: verbo significativo pede complemento, verbo de ligação pede predicativo.
 

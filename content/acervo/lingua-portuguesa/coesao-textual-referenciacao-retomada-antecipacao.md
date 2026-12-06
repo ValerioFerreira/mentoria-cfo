@@ -216,7 +216,7 @@ A questão costuma trazer um texto com um trecho destacado e uma afirmação sob
 O teste da substituição vale em todos os casos. Retire o termo destacado e ponha o referente. Se o sentido se mantém, a retomada está correta. Se mudar, a afirmação da questão provavelmente é falsa.
 
 > [!exemplo] Teste da substituição
-> Frase original: "Para proteger as tartarugas, o melhor é vigiá-las na desova. Os animais que a comunidade vigia raramente somem." Substituição de *as* (em *vigiá-las*): "vigiar as tartarugas". Faz sentido. Já *os animais*, no segundo período, é uma generalização: refere-se a todos os animais vigiados pela comunidade, e não apenas às tartarugas. Se a questão disser que são o mesmo referente, está errada.
+> Frase original: "Para proteger as tartarugas, o melhor é vigiá-las na desova. Os animais que a comunidade vigia raramente somem." Substituição de *as* (em *vigiá-las*): "vigiar as tartarugas". Faz sentido. Já *os animais*, no segundo período, é hiperônimo que retoma *as tartarugas*: "As tartarugas que a comunidade vigia raramente somem" mantém o sentido, então o referente é o mesmo. Compare com "O **pronto-socorro** atendeu bem. **Os hospitais** da cidade estão lotados": aqui o teste falha (*os hospitais* não são aquele pronto-socorro), e quem disser que os dois termos têm o mesmo referente erra.
 
 ## Mapa da seção
 

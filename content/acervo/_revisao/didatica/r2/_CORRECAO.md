@@ -67,7 +67,8 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | estatistica__c04 | 18 (final) | 06/12 08:05 | concluído: 30 corrigidos; tec_1014348 retirada. Estatística sem ALTA |
 | direito-penal-militar__c01 | 17 (toda a matéria) | 06/12 08:20 | concluído: 23 corrigidos, 1 parcial, 2 dúvidas (súmulas do STM fora do ar) |
 | lingua-portuguesa__c03 | 12 | 06/12 retomada | concluído: 25 corrigidos, 3 parciais, 1 falso; tec_2177375 retirada (duas respostas); ~18 por análise sem fonte aberta; "a banca a tratou" tirado de comentário (neutralidade) |
-| lingua-portuguesa__c04 | 16 (final) | 06/12 retomada | em andamento |
+| lingua-portuguesa__c04 | 16 (final) | 06/12 retomada | concluído: 16 corrigidos (2 pelo Manual da Presidência; 14 por análise, sem fonte aberta). **Português sem pendência** |
+| direito-constitucional__c05 | 6 (final) | 06/12 retomada | em andamento |
 | direito-administrativo__c05 | 14 (final) | 06/12 retomada | concluído: 16 corrigidos (lei lida da cópia oficial local; Planalto recusou). **Direito Administrativo sem pendência** |
 | quimica__c03 | 10 (final) | 06/12 retomada | concluído: 10 corrigidos (O₂ em pH 7, Geiger-Marsden, média isotópica, AgF, sílica, poliuretana). **Química sem pendência** |
 | lingua-espanhola__c01 | 8 (final) | 06/12 retomada | concluído: 8 corrigidos, 1 parcial, 1 falso; "esta semana estudié" = variação (Nueva gramática §23.7–23.8, por fonte secundária). **Espanhol sem pendência** |

@@ -151,11 +151,14 @@ O quadro resume os níveis e a pista de reconhecimento.
 flowchart TD
   A[Situação de comunicação] --> B{Há autoridade ou documento oficial?}
   B -- sim --> C[Formal]
-  B -- não --> D{Público conhece o jargão?}
-  D -- sim --> E[Técnico]
-  D -- não --> F{Há intimidade?}
+  B -- não --> F{Há intimidade?}
   F -- sim --> G[Informal]
   F -- não --> H[Semiformal]
+  C --> D{Público conhece o jargão?}
+  G --> D
+  H --> D
+  D -- sim --> E[Termos técnicos com precisão]
+  D -- não --> I[Explicar termos e siglas]
 ```
 
 ### Para fixar

@@ -225,7 +225,7 @@ A tabela a seguir consolida os pares parônimos mais frequentes em concursos:
 | Tampouco / Tão pouco | Tampouco = também não, nem | Tão pouco = muito pouco (intensidade) |
 | Mas / Mais | Mas = porém, contudo (oposição) | Mais = oposto de menos (quantidade) |
 | Mal / Mau | Mal = oposto de bem; advérbio | Mau = oposto de bom; adjetivo |
-| Desprezível / Enxergar | Desprezível (com Z) = sem valor | Enxergar (com X) = ver com clareza |
+| Descrição / Discrição | Descrição = ato de descrever | Discrição = qualidade de quem é discreto, reserva |
 
 Atenção especial ao verbo **intervir**: seus derivados oxítonos recebem acento gráfico conforme o número (*o comando intervém* no singular; *as forças intervêm* no plural). Além disso, o **trema** foi abolido nas palavras portuguesas pelo Acordo Ortográfico. Palavras como *linguiça*, *tranquilo*, *cinquenta* e *sequestro* escrevem-se sem sinal diacrítico. Ele só se mantém em nomes próprios estrangeiros e seus derivados (*Müller*, *mülleriano*).
 

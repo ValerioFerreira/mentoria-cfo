@@ -138,7 +138,7 @@ A impessoalidade vem do art. 37 e tem dois sentidos: a administração não pode
 
 Não há lugar para as impressões pessoais que aparecem numa carta a um amigo, num artigo assinado de jornal ou num texto literário. Expressões como "encarecidamente" ferem a impessoalidade por carregarem emoção.
 
-Há uma ressalva importante. Impessoalidade não proíbe a primeira pessoa quando o autor exerce uma atribuição própria. Formas como "cumpre-me informar" ou "indeferi o pedido" são naturais, porque quem fala é o agente no exercício do cargo.
+Há uma ressalva importante. Impessoalidade não proíbe a primeira pessoa quando o autor exerce uma atribuição própria. Formas como "informo" ou "indeferi o pedido" são naturais, porque quem fala é o agente no exercício do cargo. O Manual de Redação da Presidência da República (item 5.1.6) pede justamente essa forma direta ("Informo", "Solicito", "Comunico") e manda evitar fórmulas como "Tenho a honra de" e "Cumpre-me informar que".
 
 > [!atencao] Primeira pessoa
 > O uso da primeira pessoa **não fere**, por si só, a impessoalidade. O que a fere é a opinião, o afeto, a intimidade. A banca costuma julgar como errada a assertiva que diga que o verbo em primeira pessoa invalida o texto oficial.

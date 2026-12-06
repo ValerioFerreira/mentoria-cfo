@@ -171,3 +171,51 @@
 ## `lingua-portuguesa/sujeito-concordancia-verbal-basica`
 - CORRIGIDO [MEDIA] "Os 1,6 milhão de litros foram armazenados" com artigo plural junto de "milhão" singular — prova: https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros ("1,5 milhão", não "1,5 milhões": a parte inteira 1 mantém "milhão" no singular) + análise: o artigo concorda com "milhão" — frase trocada por "O 1,6 milhão de litros foi armazenado" (e não "Os 1,6 milhão").
 - CORRIGIDO [BAIXA] exemplo "As pessoas passassem pela portaria" (fragmento sem oração principal) — prova: análise (sem fonte aberta) — trocado por "Passaram pela portaria dezenas de pessoas" (sujeito plural posposto).
+
+## `lingua-portuguesa/acentuacao-hiatos-acentos-diferenciais-prosodia`
+- CORRIGIDO [MEDIA] quadro de atenção diz que os derivados de ter e vir "possuem duas sílabas", mas intervém e entretém têm três — prova: análise (sem fonte aberta): divisão silábica in-ter-vém — quadro passou a "duas sílabas ou mais (man-tém, in-ter-vém)", como o item 4 da lista.
+
+## `lingua-portuguesa/classes-palavras-substantivo-adjetivo-preposicao-interjeicao`
+- CORRIGIDO [MEDIA] lista de valores da preposição com exemplos sem preposição ("patrulhava a orla", "fotografa as casas", "tristemente", "dando detalhes", "se mantiver") e "com extrema precisão" (modo) como instrumento — prova: análise (sem fonte aberta): só há valor de preposição onde há preposição — exemplos trocados (pela orla, sob a marquise, em voz baixa, às pressas, com o espectrômetro, a fim de), frases soltas do item 8 retiradas e nós do diagrama ajustados.
+
+## `lingua-portuguesa/coesao-textual-referenciacao-retomada-antecipacao`
+- CORRIGIDO [MEDIA] teste da substituição dizia que "os animais" não retoma "as tartarugas", contra a própria lição de hiperônimo — prova: análise (sem fonte aberta): "As tartarugas que a comunidade vigia raramente somem" mantém o sentido — o exemplo passou a mostrar a retomada por hiperônimo e ganhou um contraexemplo em que o teste falha (pronto-socorro × os hospitais).
+
+## `lingua-portuguesa/crase-semantica-interpretacao-textos`
+- CORRIGIDO [MEDIA] abertura anuncia "três circunstâncias" e a lista tem seis, com o item "visar" sendo regência — prova: leitura da lista — abertura reescrita (item 1 = regra geral; item 5 = aplicação dela ao verbo visar; item 6 = "à moda de" subentendida) e título do item 5 marcado "aplicação do item 1".
+
+## `lingua-portuguesa/expressoes-problematicas-paronimos-homonimos`
+- CORRIGIDO [MEDIA] linha "Desprezível / Enxergar" na tabela de parônimos (não são parônimos) — prova: análise (sem fonte aberta): parônimos têm forma parecida e sentido diferente — linha trocada por "Descrição / Discrição".
+
+## `lingua-portuguesa/figuras-linguagem-palavras-pensamento-construcao-som`
+- CORRIGIDO [MEDIA] "as figuras são sempre conotativas" e abertura "usos do sentido conotativo", contra as figuras de construção e de som da própria tabela — prova: análise (sem fonte aberta): elipse, anáfora e aliteração ocorrem em frase literal — abertura e item 4 reescritos (palavras e pensamento criam conotação; construção e som atuam na estrutura e no som), com o exemplo de elipse literal.
+
+## `lingua-portuguesa/intertextualidade-compreensao-julgamento-assertivas`
+- CORRIGIDO [MEDIA] exemplo resolvido julgava Certa "O treinamento chegou a poucas escolas particulares", mas o texto diz que poucos municípios estenderam o treinamento — prova: análise (sem fonte aberta): "poucos" retoma "municípios" — assertiva 2 virou paráfrase fiel ("Foram poucos os municípios que levaram o treinamento às escolas particulares", Certa) e a frase antiga ficou como 2b, Errada por troca de referente.
+
+## `lingua-portuguesa/locucoes-verbais-tempos-compostos-vozes-verbo`
+- CORRIGIDO [MEDIA] transposição para a passiva trocava o verbo ("instituiu" → "foi criado") e acrescentava oração ("para que se resolva o problema") — prova: análise (sem fonte aberta): a passiva conserva o verbo, o tempo e os termos — "foi instituído pelo governador" e "foram inspecionados pela brigada no sertão".
+
+## `lingua-portuguesa/niveis-linguagem-formal-informal-tecnica-fala`
+- CORRIGIDO [MEDIA] fluxograma do Mapa punha "Técnico" como saída alternativa a Formal/Informal, contra o texto (o técnico cruza com os outros níveis) — prova: leitura da própria seção (parágrafo após a tabela) — diagrama refeito: primeiro o grau de formalidade (formal, semiformal, informal), depois, para qualquer um deles, "Público conhece o jargão?" (termos técnicos × explicar termos e siglas).
+
+## `lingua-portuguesa/nocoes-redacao-oficial-atributos`
+- CORRIGIDO [MEDIA] "cumpre-me informar" dado como forma natural da primeira pessoa, mas o Manual (5.1.6) manda evitar "Cumpre-me informar que" — prova: https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf (via reprodução em https://juspodium.net/manual_redacao_oficial.pdf, 3ª ed., 5.1.6: "Tenho a honra de, Tenho o prazer de, Cumpre-me informar que" → forma direta "Informo, Solicito, Comunico") — exemplo trocado por "informo" e acrescentada a recomendação do Manual.
+
+## `lingua-portuguesa/processos-formacao-palavras-lingua-portuguesa`
+- CORRIGIDO [MEDIA] tabela "Resumo para revisar" definia derivação sufixal como "sufixo com mudança de classe" — prova: análise (sem fonte aberta): o diminutivo (casa → casinha) é sufixação sem mudar a classe — linha passou a "sufixo após o radical (pode mudar a classe ou não)", com *casinha* nos exemplos.
+
+## `lingua-portuguesa/pronomes-tratamento-vocativo-concordancia-estrutura-padrao`
+- CORRIGIDO [MEDIA] cabeçalho do padrão ofício com órgãos "separados por barra" — prova: https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf (5.1.1: nome do órgão principal e nomes dos órgãos secundários, da maior para a menor hierarquia, sem barra; a barra está em 5.1.2, identificação do expediente) — "cada um em sua linha", com a observação sobre a barra.
+
+## `lingua-portuguesa/semantica-campo-semantico-sentido-sinonimos-antonimos`
+- CORRIGIDO [MEDIA] patente/latente e infligir/infringir apresentados como pares de "sentidos que se aproximam", e "notório" solto sem par — prova: análise (sem fonte aberta): latente = oculto, patente = evidente (antônimos); infligir × infringir são parônimos — parágrafo reescrito: patente × latente opostos, notório próximo de patente, infligir × infringir confundidos só pela forma.
+
+## `lingua-portuguesa/sintaxe-funcoes-sintaticas-sujeito-predicado`
+- CORRIGIDO [MEDIA] quadro "O teste em uma ocorrência" chamava de composto o sujeito "Os dois caminhões do escritório" e depois dizia que só há um núcleo — prova: análise (sem fonte aberta): um núcleo (caminhões) = sujeito simples — quadro corrigido para sujeito simples, com a regra de não contar o substantivo do adjunto ("do escritório") como núcleo.
+
+## `lingua-portuguesa/tipologia-textual-tipo-genero-narracao-discurso`
+- CORRIGIDO [MEDIA] volta do indireto ao direto: "disse que sairia dali" virava "Saio daqui" — prova: análise (sem fonte aberta): futuro do pretérito no indireto corresponde ao futuro do presente no direto (a fala real seria "Sairei") — frase trocada por "Sairei daqui em seguida" e regra acrescentada ("futuro do pretérito vira futuro do presente").
+
+## `lingua-portuguesa/formas-nominais-participios-abundantes-transitividade-predicacao`
+- CORRIGIDO [BAIXA] "trazer e chegar têm particípio regular terminado em -ido" (chegar faz chegado) — prova: análise (sem fonte aberta): 1ª conjugação forma particípio em -ado; a própria seção usa "havia chegado" — frase passou a "trazido (em -ido, 2ª conjugação) e chegado (em -ado, 1ª)".
