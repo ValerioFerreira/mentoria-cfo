@@ -158,7 +158,7 @@ flowchart TD
     V2 --> Proc2["Procedimento Disciplinar Originário Concorrente (STF, ADI 4.638)"]
     
     Proc2 -. "Poder de Avocação (Art. 103-B, § 4º, III)" .-> Proc1
-    Proc2 --> Sanção["Sanções Administrativas: Advertência, Remoção ou Aposentadoria Compulsória"]
+    Proc2 --> Sanção["Sanções Administrativas: Advertência, Remoção ou Disponibilidade"]
 ```
 
 ### Fiscalização dos Serviços Notariais e Ouvidorias
@@ -181,7 +181,7 @@ O Conselho Nacional de Justiça pode impor as seguintes sanções administrativa
 1. Advertência e censura;
 2. Remoção compulsória para outra unidade judiciária por relevante interesse público;
 3. Disponibilidade com subsídios proporcionais ao tempo de serviço;
-4. Aposentadoria compulsória com subsídios proporcionais ao tempo de serviço, prevista no art. 42, V, da LOMAN (pena administrativa disciplinar máxima). Cumpre registrar que a EC 103/2019 reformulou o art. 103-B, § 4º, III, da Carta Magna para prever que o conselho pode ordenar a transferência compulsória, decretar a disponibilidade remunerada e impor demais penalidades disciplinares legalmente admitidas, suprimindo o termo 'aposentadoria' do dispositivo constitucional; a sanção, contudo, subsiste hígida no texto da LOMAN.
+4. Aposentadoria compulsória com subsídios proporcionais ao tempo de serviço, prevista no art. 42, V, da LOMAN. Cumpre registrar que a EC 103/2019 reformulou o art. 103-B, § 4º, III, da Carta Magna para prever que o conselho pode ordenar a transferência compulsória, decretar a disponibilidade remunerada e impor demais penalidades disciplinares legalmente admitidas, suprimindo o termo 'aposentadoria' do dispositivo constitucional. A LOMAN ainda a prevê, mas a 1ª Turma do STF, na AO 2870 (26/5/2026), entendeu que essa pena foi extinta pela EC 103/2019 e anulou decisão do CNJ que a aplicava; o caso não foi levado ao Plenário.
 
 O conselho **não possui poder para decretar a demissão ou a perda de cargo** de juiz togado vitalício. Nos termos do art. 95, I, da Carta Magna, a perda definitiva da investidura judicial pressupõe o trânsito em julgado de sentença judicial proferida em ação condenatória própria. Caso vislumbre a prática de crime comum, delito funcional contra a administração pública ou abuso de autoridade, o CNJ limita-se a encaminhar representação oficial com as peças pertinentes ao Ministério Público competente para a deflagração da respectiva ação penal (art. 103-B, § 4º, IV).
 
@@ -198,7 +198,7 @@ flowchart TD
     CNJ --> D["Poder Disciplinar Originário<br>Concorrente com corregedorias locais (ADI 4.638)"]
     CNJ --> L["Limitações Constitucionais<br>Sem jurisdição, sem poder sobre o STF, sem demissão"]
     
-    D --> D1["Sanção máxima: aposentadoria compulsória proporcional (LOMAN)"]
+    D --> D1["Remoção, disponibilidade e outras sanções (art. 103-B, § 4º, III)"]
     L --> L1["Controle de seus atos realizado exclusivamente pelo STF"]
 ```
 
@@ -211,5 +211,5 @@ flowchart TD
 5. **Corregedoria Nacional**: liderada por Ministro do Superior Tribunal de Justiça, incumbido de inspeções gerais e apurações funcionais.
 6. **Competência concorrente**: o CNJ possui competência disciplinar originária concorrente com os tribunais locais (ADI 4638 do STF), podendo avocar feitos e agir diretamente.
 7. **Poder normativo**: capacidade de expedir resoluções cogentes para uniformizar rotinas judiciais e combater o nepotismo (Resolução 7 do CNJ).
-8. **Limite sancionador**: a sanção administrativa mais gravosa aplicável é a aposentadoria compulsória com subsídios proporcionais prevista na LOMAN (art. 42, V), cabendo ao CNJ impor remoção, disponibilidade e demais sanções legais (CF, art. 103-B, § 4º, III), vedada a decretação de perda de cargo.
+8. **Limite sancionador**: o CNJ impõe remoção, disponibilidade e demais sanções legais (CF, art. 103-B, § 4º, III, redação da EC 103/2019), vedada a decretação de perda de cargo; a aposentadoria compulsória como pena saiu do texto constitucional, e a 1ª Turma do STF a considerou extinta (AO 2870, 2026).
 9. **Cartórios e serventias**: o CNJ exerce fiscalização correcional direta sobre os serviços notariais e registrais delegados do poder público.

@@ -213,7 +213,7 @@ O primeiro caso é simples: quando a União contrata um financiamento ou refinan
 
 A Lei 14.133/2021 contém vários valores em reais, como os limites da dispensa por valor e do contrato verbal. O art. 182 manda atualizá-los **anualmente** por decreto, conforme índice previsto na própria lei. Isso cria uma diferença entre o texto original e o valor efetivamente aplicado. Para as provas, trabalhe com os dois: o valor que está no texto da lei (muito cobrado literalmente) e o valor atualizado, quando a questão indicar o decreto vigente.
 
-O Decreto 12.807/2025 fixou, para o ano em que foi editado, estes valores de referência:
+O Decreto 12.807, de 29/12/2025, fixou estes valores de referência, em vigor desde 1º/1/2026:
 
 | Situação | Valor no texto da lei, em reais | Valor atualizado pelo Decreto 12.807/2025, em reais |
 | --- | --- | --- |

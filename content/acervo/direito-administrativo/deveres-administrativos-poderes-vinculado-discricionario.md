@@ -166,7 +166,7 @@ Esse controle jurisdicional alcança:
 - A conferência da existência material dos motivos invocados pelo administrador (Teoria dos Motivos Determinantes).
 - O exame da adequação e da necessidade da medida à luz dos princípios da razoabilidade e da proporcionalidade.
 
-> [!jurisprudencia] STJ, RMS 28.243/SP
+> [!atencao] Controle judicial do ato discricionário
 > O controle jurisdicional do ato administrativo discricionário não configura invasão indevida do mérito quando se limita a verificar a conformidade do ato com os princípios da legalidade, moralidade, razoabilidade e proporcionalidade. O Judiciário pode anular o ato desproporcional ou arbitrário, restabelecendo a juridicidade da atuação estatal.
 
 ```mermaid Limites do controle judicial sobre atos discricionários

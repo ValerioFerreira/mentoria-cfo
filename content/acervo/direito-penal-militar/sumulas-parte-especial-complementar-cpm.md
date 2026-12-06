@@ -8,7 +8,7 @@ edital: ["geral:11", "geral:9.4", "geral:9.5", "geral:9.6", "geral:9.8"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-16"
-fontes: ["Constituição Federal, arts. 5º, 124 e 125 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — redação consultada no cache oficial do pipeline", "Código Penal Militar (Decreto-Lei nº 1.001/1969), arts. 9º, 12, 226 a 231, 238 a 239, 245 a 267, 268 a 297 e 340 a 354 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm — redação compilada consultada no cache do pipeline", "STF, Súmulas 297, 298, 555, 711 e Vinculantes 11 e 36 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp", "STJ, Súmulas 47, 53, 75, 78, 90, 172, 192 e 231 — https://www.stj.jus.br/sites/portalp/Inicio", "STM, Súmulas — https://www.stm.jus.br/servicos-stm/jurisprudencia/sumulas"]
+fontes: ["Constituição Federal, arts. 5º, 124 e 125 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — redação consultada no cache oficial do pipeline", "Código Penal Militar (Decreto-Lei nº 1.001/1969), arts. 9º, 12, 226 a 231, 238 a 239, 245 a 267, 268 a 297 e 340 a 354 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm — redação compilada consultada no cache do pipeline", "STF, Súmulas 297, 298, 555, 711 e Vinculantes 11 e 36 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp", "STJ, Súmulas 47, 53, 75, 78, 90, 172, 192 e 231 — https://www.stj.jus.br/sites/portalp/Inicio", "STM, Súmulas (Regimento Interno, 16ª ed., anexo de súmulas) — https://dspace.stm.jus.br/bitstream/handle/123456789/193430/Regimento%20interno%20-%2016%C2%AA%20Edi%C3%A7%C3%A3o.pdf"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "direito-penal-militar/c01/s01", "partes": "todas"}]
@@ -82,8 +82,8 @@ As súmulas do STM são produzidas no âmbito da Justiça Militar da União. Nã
 | 9 | Lei nº 9.099/1995 não se aplica à Justiça Militar da União | Juizados especiais |
 | 11 | Trata da condição de prisão para apelar em relação ao foragido e ao revel, nos termos do CPPM | Foragido x revel |
 | 12 | Denúncia por deserção exige reinclusão da praça sem estabilidade ou reversão da praça estável | Condição processual |
-| 13 | Extinção da punibilidade em inquérito policial militar deve ser objeto de decisão com arquivamento | Decisão formal |
-| 14 | Lei nº 11.343/2006 não substitui o tipo militar do art. 290 do CPM na Justiça Militar da União | Especialidade |
+| 13 | Extinção da punibilidade declarada em IPM, IPD ou IPI deve ser objeto de decisão, que também determina o arquivamento | Decisão formal |
+| 14 | Pela especialidade da legislação militar, a Lei nº 11.343/2006 (Lei de Drogas) não se aplica à Justiça Militar da União | Especialidade |
 | 16 | Sursis não é espécie de pena nem conta como pena cumprida para requisito de indulto | Natureza do sursis |
 | 17 | Conselhos Especial e Permanente julgam acusados que, em tese, praticaram crime na condição de militar das Forças Armadas | Órgão julgador |
 | 18 | Acordo de não persecução penal do art. 28-A do CPP não se aplica à Justiça Militar da União | ANPP |
@@ -94,9 +94,9 @@ As Súmulas 1, 2, 4, 6, 10 e 15 do STM estão canceladas. Não se deve citar enu
 > A força e o alcance de uma súmula dependem do tribunal e da matéria. Indique se o enunciado é vinculante, comum ou oriundo do STM; não use “jurisprudência pacífica” sem base.
 
 > [!jurisprudencia] STM, Súmulas 9, 12, 14 e 18
-> Na jurisprudência sumulada do Superior Tribunal Militar, não se aplicam à Justiça Militar da União os institutos despenalizadores da Lei nº 9.099/1995 (Súmula 9), o princípio da insignificância ou o art. 28 da Lei nº 11.343/2006 ao crime do art. 290 do CPM (Súmula 14), nem o acordo de não persecução penal do art. 28-A do CPP (Súmula 18). Além disso, a reinclusão da praça sem estabilidade ou a reversão da praça estável constitui condição de procedibilidade para o recebimento da denúncia no crime de deserção (Súmula 12).
+> Na jurisprudência sumulada do Superior Tribunal Militar, não se aplicam à Justiça Militar da União os institutos despenalizadores da Lei nº 9.099/1995 (Súmula 9), a Lei nº 11.343/2006, em razão da especialidade da legislação militar (Súmula 14), nem o acordo de não persecução penal do art. 28-A do CPP (Súmula 18). Além disso, a reinclusão da praça sem estabilidade ou a reversão da praça estável constitui condição de procedibilidade para o recebimento da denúncia no crime de deserção (Súmula 12).
 
-Na aplicação prática das súmulas do STM, vale observar três distinções cobradas com frequência nos concursos. Em primeiro lugar, a Súmula 7 exige prova inequívoca de que o conscrito tinha ciência prévia da data e do local de apresentação para que se configure o crime de insubmissão (art. 183 do CPM), evitando responsabilidade penal objetiva por falha de notificação administrativa. Em segundo lugar, a Súmula 8 harmoniza o rigor penal com a aptidão física ou mental: se o insubmisso ou o desertor sem estabilidade for considerado incapaz definitivamente em inspeção de saúde, fica isento do processo penal militar. Em terceiro lugar, a Súmula 5 consagra que, se a prova dos autos demonstrar fato menos grave do que o descrito na peça acusatória, o órgão julgador militar pode operar a desclassificação em benefício do réu mesmo sem pedido expresso do Ministério Público Militar.
+Na aplicação prática das súmulas do STM, vale observar três distinções cobradas com frequência nos concursos. Em primeiro lugar, a Súmula 7 exige prova inequívoca de que o conscrito tinha ciência prévia da data e do local de apresentação para que se configure o crime de insubmissão (art. 183 do CPM), evitando responsabilidade penal objetiva por falha de notificação administrativa. Em segundo lugar, a Súmula 8 harmoniza o rigor penal com a aptidão física ou mental: se o insubmisso ou o desertor sem estabilidade for julgado incapaz para o serviço militar em inspeção de saúde, pode ser isento do processo, depois do pronunciamento do Ministério Público. Em terceiro lugar, a Súmula 5 consagra que, se a prova dos autos demonstrar fato menos grave do que o descrito na peça acusatória, o órgão julgador militar pode operar a desclassificação em benefício do réu mesmo sem pedido expresso do Ministério Público Militar.
 
 ## Domicílio, correspondência e segredos
 

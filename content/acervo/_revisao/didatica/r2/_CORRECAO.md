@@ -73,7 +73,8 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | quimica__c03 | 10 (final) | 06/12 retomada | concluído: 10 corrigidos (O₂ em pH 7, Geiger-Marsden, média isotópica, AgF, sílica, poliuretana). **Química sem pendência** |
 | lingua-espanhola__c01 | 8 (final) | 06/12 retomada | concluído: 8 corrigidos, 1 parcial, 1 falso; "esta semana estudié" = variação (Nueva gramática §23.7–23.8, por fonte secundária). **Espanhol sem pendência** |
 | legislacoes-pe__c01 | 8 (toda a matéria) | 06/12 retomada | concluído: 12 corrigidos, 3 parciais, 1 dúvida. **Dono decide**: estabilidade (Estatuto PE 10 anos × Lei 14.751 3 anos); Portaria SDS 395/2015 talvez revogada (sem fonte oficial). Firecrawl sem créditos ao final |
-| pendencias-juridicas | dúvidas de DPM, DC e DA | 06/12 retomada | em andamento |
+| pendencias-juridicas | dúvidas de DPM, DC e DA | 06/12 retomada | concluído: 7 de 8 resolvidas (Súmulas do STM pelo Regimento Interno 16ª ed.; AO 2870 harmonizada; RMS 28.243 sem número; Dec. 12.807; IRPJ/CSLL suavizado); tec_3569508 retirada. **Segue dúvida**: filiação do militar agregado (Res. TSE 23.609 art. 9º-A § 6º, TSE recusa conexão). DÚVIDAS MÉDIAS de DC (44, 231, 232, 256) e DA (90, 159, 164, 191) não tratadas |
+| pendencias-ciencias | dúvidas de Bio, Quí, Est, Inf, Inglês | 06/12 retomada | em andamento |
 | lingua-portuguesa__c02 | 12 | 06/12 08:40 | interrompido pelo limite: 9 seções feitas (8 registradas + 1 registrada na retomada), 3 voltaram à fila |
 | direito-administrativo__c01 | 10 (fase A) | 05/12 | concluído: 16 corrigidos, 2 dúvidas (RMS 28.243; Decreto 12.807/2025) |
 | direito-administrativo__c02 | 13 (11 fase A) | 05/12 | concluído: 22 corrigidos, 1 parcial, 1 falso, 5 dúvidas |
