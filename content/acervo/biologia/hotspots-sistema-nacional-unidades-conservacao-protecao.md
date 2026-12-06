@@ -31,7 +31,7 @@ Nesta seção, estudaremos os critérios definidores dos hotspots mundiais e a r
 
 A distribuição das espécies no planeta é profundamente desigual. Certas regiões concentram uma riqueza biológica excepcional associada a altos níveis de ameaça antrópica. Para identificar essas áreas críticas, o ecólogo britânico Norman Myers formulou o conceito de **hotspot de biodiversidade** em 1988.
 
-Atualmente, a organização *Conservation International* reconhece cerca de 36 hotspots ao redor do globo. Somados, esses territórios cobrem apenas 2,3% da superfície emersa da Terra. Todavia, eles abrigam mais de 50% de todas as espécies de plantas vasculares e mais de 40% dos vertebrados terrestres conhecidos.
+Atualmente, a organização *Conservation International* reconhece cerca de 36 hotspots ao redor do globo. Somados, esses territórios cobrem apenas 2,3% da superfície emersa da Terra. Todavia, eles abrigam, como espécies endêmicas (exclusivas de cada hotspot), mais da metade das espécies de plantas vasculares e cerca de 43% das espécies de aves, mamíferos, répteis e anfíbios conhecidas.
 
 ```mermaid Critérios de Definição de Hotspots
 flowchart TD
@@ -174,13 +174,13 @@ O grupo abrange sete categorias:
    - É de **posse e domínio públicos**. Dispõe de Conselho Consultivo.
 4. **Reserva Extrativista (RESEX)**:
    - Destinada a salvaguardar os meios de vida e a cultura de populações tradicionais extrativistas.
-   - É de **posse e domínio públicos**, com uso concedido às comunidades tradicionais. São proibidas a exploração de recursos minerais e a caça amadorística ou profissional. Dispõe de Conselho Deliberativo.
+   - É de **domínio público**, com uso concedido às populações extrativistas tradicionais; as áreas particulares em seus limites são desapropriadas. São proibidas a exploração de recursos minerais e a caça amadorística ou profissional. Dispõe de Conselho Deliberativo.
 5. **Reserva de Fauna (REFAU)**:
    - Área natural com populações animais nativas adequada para estudos sobre manejo econômico sustentável da fauna.
    - É de **posse e domínio públicos**. É proibida a caça amadorística ou profissional.
 6. **Reserva de Desenvolvimento Sustentável (RDS)**:
    - Abriga populações tradicionais que utilizam sistemas sustentáveis de exploração há várias gerações.
-   - É de **posse e domínio públicos**. Dispõe de Conselho Deliberativo.
+   - É de **domínio público**; as áreas particulares incluídas em seus limites são desapropriadas **quando necessário**. Dispõe de Conselho Deliberativo.
 7. **Reserva Particular do Patrimônio Natural (RPPN)**:
    - Área privada gravada com **perpetuidade** mediante termo averbado no Registro de Imóveis competente.
    - O proprietário mantém o domínio da terra, permitindo-se apenas pesquisa científica e visitação com objetivos turísticos, recreativos e educacionais.
@@ -191,7 +191,7 @@ O grupo abrange sete categorias:
 > [!pegadinha] Domínio da Terra no SNUC
 > Memorize as regras de desapropriação cobradas em concursos:
 > - Na Proteção Integral, **ESEC, REBIO e Parques são 100% públicos**; **MONA e RVS aceitam terras particulares**.
-> - No Uso Sustentável, **FLONA, RESEX, RDS e Reserva de Fauna são 100% públicas**; **APA e ARIE aceitam privadas**; e a **RPPN é a única 100% privada**.
+> - No Uso Sustentável, **FLONA, RESEX, RDS e Reserva de Fauna são de domínio público** (na RDS, a área particular só é desapropriada quando necessário); **APA e ARIE aceitam privadas**; e a **RPPN é a única 100% privada**.
 
 ---
 

@@ -94,13 +94,13 @@ graph TD
 
 ### Fauna Amazônica e Dinâmica da Piracema
 
-A bacia amazônica abriga a mais rica ictiofauna de água doce do planeta Terra, ultrapassando 2.400 espécies catalogadas de peixes (cerca de 80% de todas as espécies de peixes continentais da América do Sul). Destacam-se espécies emblemáticas como o pirarucu (*Arapaima gigas*), o tambaqui e o tucunaré. No período das enchentes sazonais, ocorre o fenômeno biológico da piracema: cardumes sobem as cabeceiras dos rios em migração reprodutiva sincronizada para desovar em trechos protegidos e oxigenados.
+A bacia amazônica abriga a mais rica ictiofauna de água doce do planeta Terra, com mais de 2.700 espécies válidas de peixes descritas, das quais cerca de 1.700 só existem nela. Destacam-se espécies emblemáticas como o pirarucu (*Arapaima gigas*), o tambaqui e o tucunaré. No período das enchentes sazonais, ocorre o fenômeno biológico da piracema: cardumes sobem as cabeceiras dos rios em migração reprodutiva sincronizada para desovar em trechos protegidos e oxigenados.
 
 A avifauna conta com mais de 1.300 espécies, incluindo grandes rapinantes como o gavião-real ou harpia (*Harpia harpyja*). Entre os mamíferos, a Amazônia destaca-se como o maior centro global de radiação adaptativa de primatas, abrigando mais de cem espécies de macacos arborícolas. A mastofauna inclui ainda botos fluviais (boto-cor-de-rosa e tucuxi), peixes-bois e grandes predadores terrestres, como a onça-pintada e a ariranha.
 
 ### O Solo Amazônico e o Mecanismo dos Rios Voadores
 
-O solo amazônico não é fértil por natureza. Ele é muito antigo, arenoso, ácido e pobre em nutrientes minerais. As chuvas diárias tendem a lixiviar os sais solúveis.
+O solo amazônico não é fértil por natureza. Ele é muito antigo, profundo, intemperizado, ácido e pobre em nutrientes minerais; predominam latossolos e argissolos, em geral de textura média a argilosa, com manchas arenosas em algumas áreas. As chuvas diárias tendem a lixiviar os sais solúveis.
 
 A exuberância da floresta mantém-se graças a um circuito fechado de ciclagem de nutrientes:
 
@@ -136,7 +136,7 @@ O Cerrado funciona como a caixa-d'água do Brasil. Ele abriga os divisores de ba
 
 ```mermaid O Cerrado como Caixa-d'Água da América do Sul
 flowchart TD
-    A["Planalto Central do Cerrado (Aquíferos Guarani e Urucuia)"] --> B["Bacia Amazônica (Rios Araguaia e Tocantins)"]
+    A["Planalto Central do Cerrado (Aquíferos Guarani e Urucuia)"] --> B["Bacia Tocantins-Araguaia (Rios Araguaia e Tocantins)"]
     A --> C["Bacia do São Francisco (Nascentes em Minas Gerais)"]
     A --> D["Bacia do Prata (Nascentes dos Rios Paraná e Paraguai)"]
     E["Veredas com Buritis e Solos Hidromórficos"] --> A
@@ -190,7 +190,7 @@ O fogo natural por raios no início das chuvas quebra a dormência de sementes e
 > Em provas de biologia, muitos erram ao pensar que o Cerrado é xerófilo. As árvores do Cerrado mantêm folhas verdes e florescem em plena seca de agosto porque suas raízes profundas alcançam o lençol d'água subterrâneo. Seus ramos retorcidos decorrem do solo ácido e da toxidade do alumínio.
 
 > [!bizu] Resumo Operacional dos Biomas
-> - **Amazônia:** Maior bioma, clima equatorial úmido, solo arenoso sustentado pela serrapilheira superficial; matas de igapó, várzea e terra firme; rios voadores sustentam as chuvas do centro-sul.
+> - **Amazônia:** Maior bioma, clima equatorial úmido, solo antigo, ácido e pobre, sustentado pela serrapilheira superficial; matas de igapó, várzea e terra firme; rios voadores sustentam as chuvas do centro-sul.
 > - **Cerrado:** Savana mais rica do mundo (hotspot), clima tropical com seca invernal; raízes profundas, troncos tortuosos com cortiça e xilopódios; berço hidrográfico nacional.
 
 ## Mapa da seção
@@ -208,7 +208,7 @@ flowchart TD
 
 - O Brasil abriga seis biomas continentais; o Pampa é o único inteiramente subtropical, e a Mata Atlântica, com a Mata de Araucárias, alcança o clima subtropical do Sul.
 - Os serviços ecossistêmicos dividem-se em provisão, regulação, suporte e culturais.
-- O solo da Amazônia é arenoso e pobre; a fertilidade depende da reciclagem rápida da serrapilheira por fungos.
+- O solo da Amazônia é antigo, ácido e pobre; a fertilidade depende da reciclagem rápida da serrapilheira por fungos.
 - Os rios voadores amazônicos transportam massas colossais de vapor que regulam o clima no Centro-Sul brasileiro.
 - Na Amazônia madura em clímax, a produção de oxigênio equilibra-se com a respiração total da biota (produtividade líquida do ecossistema ≈ 0; a PPL das plantas segue positiva).
 - O Cerrado é a savana mais rica do mundo e atua como a caixa-d'água das grandes bacias hidrográficas nacionais.

@@ -59,7 +59,7 @@ Fenômenos de poluição química transfronteiriça afetam tanto áreas industri
 
 ### Gênese e Efeitos da Chuva Ácida
 
-Toda chuva natural apresenta leve acidez (pH em torno de 5,6) devido à dissolução normal do gás carbônico atmosférico, gerando ácido carbônico fraco (H2CO3). Fala-se em chuva ácida quando a precipitação pluviométrica atinge pH inferior a 5,0, resultante de emissões industriais maciças de óxidos de enxofre e óxidos de nitrogênio:
+Toda chuva natural apresenta leve acidez (pH em torno de 5,6) devido à dissolução normal do gás carbônico atmosférico, gerando ácido carbônico fraco (H2CO3). Chama-se chuva ácida a precipitação com pH abaixo desse valor natural de 5,6 (alguns autores só usam o termo abaixo de 5,0, para descontar outros ácidos naturais), resultante de emissões industriais maciças de óxidos de enxofre e óxidos de nitrogênio:
 
 - O dióxido de enxofre (SO2) oxida-se a trióxido de enxofre (SO3) e reage com gotículas de água na atmosfera, formando ácido sulfúrico forte (H2SO4).
 - Os óxidos de nitrogênio (NO2) reagem com radicais hidroxila e vapor d'água, produzindo ácido nítrico (HNO3).
@@ -68,7 +68,7 @@ Toda chuva natural apresenta leve acidez (pH em torno de 5,6) devido à dissolu�
 graph LR
     A["Emissões: SO2 e NOx de Queimadas e Indústrias"] --> B["Reação na Atmosfera com H2O e Radicais"]
     B --> C["Formação de H2SO4 e HNO3"]
-    C --> D["Precipitação Ácida (pH < 5,0)"]
+    C --> D["Precipitação Ácida (pH < 5,6)"]
     D --> E["Acidificação de Solos e Lagos"]
     D --> F["Corrosão de Prédios e Monumentos"]
     D --> G["Lixiviação de Metais Tóxicos (Alumínio)"]
@@ -96,10 +96,10 @@ graph TD
     D --> E["Ave Pescadora / Ser Humano (100,0 ppm de Mercúrio)"]
 ```
 
-As substâncias químicas sujeitas à biomagnificação caracterizam-se por alta lipossolubilidade (afinidade por gordura) e ausência de mecanismos enzimáticos de metabolização no fígado e rins. Exemplos célebres incluem pesticidas organoclorados como o DDT, metais pesados tóxicos como o metilmercúrio proveniente do garimpo fluvial ilegal de ouro, cádmio, chumbo de baterias e, contemporaneamente, os **microplásticos**.
+As substâncias químicas sujeitas à biomagnificação são absorvidas com facilidade e eliminadas muito devagar, por serem lipossolúveis (afinidade por gordura) ou por se ligarem às proteínas dos tecidos, e por não serem bem metabolizadas no fígado e excretadas pelos rins. Exemplos célebres são os pesticidas organoclorados, como o DDT, e o metilmercúrio, liberado pelo garimpo ilegal de ouro. Outros metais, como o chumbo e o cádmio, acumulam-se nos organismos (bioacumulação), mas em geral não se concentram de forma consistente ao longo das cadeias. Os **microplásticos** também são ingeridos e retidos, mas os dados de campo ainda não mostram biomagnificação geral nas cadeias marinhas.
 
 > [!pegadinha] Predador de Topo versus Base Trófica
-> Em questões de biomagnificação, a banca pergunta em qual nível trófico é detectada a maior concentração de poluente por quilograma de biomassa. A resposta correta sempre aponta para o **consumidor do topo** da cadeia alimentar (último nível trófico), que consome centenas de presas previamente contaminadas.
+> Em questões de biomagnificação, costuma-se perguntar em qual nível trófico é detectada a maior concentração de poluente por quilograma de biomassa. A resposta correta sempre aponta para o **consumidor do topo** da cadeia alimentar (último nível trófico), que consome centenas de presas previamente contaminadas.
 
 ## Camada de Ozônio, Efeito Estufa e Mudanças Climáticas
 

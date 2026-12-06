@@ -127,7 +127,7 @@ A cadeia alimentar representa uma sequência linear e unidirecional de transfer�
 3. Consumidores secundários (3º nível trófico): carnívoros que predam os herbívoros primários. Exemplo: sapos alimentando-se de gafanhotos.
 4. Consumidores terciários e quaternários (4º e 5º níveis tróficos): predadores de topo que caçam carnívoros dos níveis precedentes. Exemplo: serpentes e gaviões.
 5. Detritívoros: animais que se alimentam de dejetos e fragmentos macroscópicos de matéria orgânica morta, como minhocas, urubus, besouros rola-bosta e siris.
-6. Decompositores: fungos e bactérias heterótrofas que atuam sobre resíduos microscópicos, quebrando moléculas orgânicas complexas em sais minerais, água e gás carbônico, disponibilizando nutrientes de volta aos produtores.
+6. Decompositores: fungos e bactérias heterótrofas que atuam sobre a matéria orgânica morta em geral (cadáveres, excrementos, folhas, troncos e os fragmentos deixados pelos detritívoros), digerindo-a fora do corpo e quebrando moléculas orgânicas complexas em sais minerais, água e gás carbônico, disponibilizando nutrientes de volta aos produtores.
 
 | Nível Trófico | Categoria Ecológica | Dieta Primordial | Organismos Típicos |
 | --- | --- | --- | --- |

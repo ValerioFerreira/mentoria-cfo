@@ -106,7 +106,8 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | lingua-portuguesa__f2-01 | 15 | 06/12 14h15 | concluído: 26 corrigidos, 3 parciais, 2 falsos, 2 retiradas (tec_1429064 vírgula facultativa dada como obrigatória; tec_702578 duas leituras); divergências entre gramáticas avisadas no texto. Fixações de fundamentos-virgula e periodo-composto com 1 questão, funcoes-que-se-como com 2 |
 | lingua-portuguesa__f2-02 | 15 | 06/12 15h | concluído: 15 corrigidos, 1 parcial; "um dos que" com plural como regra; vírgula após conectivo depois de ponto e vírgula facultativa; notas refeitas em 6 questões. concordancia-pronomes-oracoes, conjuncoes-coordenativas-efeitos e formas-abreviadas com 2 questões |
 | lingua-portuguesa__f2-03 | 14 (final) | 06/12 17h | concluído: 17 corrigidos, 1 parcial, 1 falso; tec_3840862 ("assinale a INCORRETA") tinha as notas Correta/Incorreta invertidas; Lei 14.063/2020 (assinaturas) e Decreto 9.758/2019, art. 4º, na redação oficial. **Português sem pendência na 2ª fila**; 12 das 14 seções com 2 ou 3 questões |
-| biologia__f2-01 | 14 | 06/12 18h | em andamento |
+| biologia__f2-01 | 14 | 06/12 18h | concluído: 20 corrigidos, 5 falsos (já corrigidos na 1ª fila), 8 retiradas (7 do agente + tec_1225160 pelo orquestrador: enunciado com data errada), 1 adiado. Pressão arterial pela Diretriz Brasileira de Hipertensão 2025 (só fontes secundárias); SNUC (RDS/RESEX de domínio público). **conceitos-fundamentais-ecologia-fluxo-energia ficou sem questão na Fixação**; 9 seções abaixo do mínimo |
+| biologia__f2-02 | 13 (final) | 06/12 18h30 | em andamento |
 
 ## Estado em 06/12/2026, 12h30 (retomada)
 - Primeira fila: **403/403 seções tratadas** (todos os ERRO de todas as prioridades). Dúvidas pendentes jurídicas e de

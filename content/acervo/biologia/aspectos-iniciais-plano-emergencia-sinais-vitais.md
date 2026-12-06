@@ -125,7 +125,7 @@ Durante o toque, a polpa digital do socorrista avalia a presença de crepitaçã
 
 Os sinais vitais refletem o estado funcional dos sistemas cardiovascular, respiratório e neurológico. Alterações nesses parâmetros revelam descompensações hemodinâmicas precoces. O socorrista deve registrar esses dados com exatidão para transmiti-los à equipe de suporte médico avançado.
 
-A **temperatura corporal** retrata o equilíbrio térmico interno do organismo. Em adultos normais, os valores de referência oscilam entre 36,0 e 37,2 graus Celsius. A temperatura axilar superior a 37,8 graus caracteriza febre ou hipertermia. Valores inferiores a 35,0 graus definem hipotermia, distúrbio frequente em vítimas de trauma expostas ao vento e à chuva.
+A **temperatura corporal** retrata o equilíbrio térmico interno do organismo. Em adultos normais, os valores de referência oscilam entre 36,0 e 37,2 graus Celsius. A temperatura axilar superior a 37,8 graus indica temperatura elevada, que pode ser de dois tipos: **febre**, quando o hipotálamo reajusta o "termostato" para cima (como nas infecções), ou **hipertermia**, quando o corpo aquece sem esse reajuste, por calor ambiental ou esforço intenso (como na insolação). Valores inferiores a 35,0 graus definem hipotermia, distúrbio frequente em vítimas de trauma expostas ao vento e à chuva.
 
 O **pulso arterial** corresponde à onda de expansão sentida nas artérias a cada sístole ventricular. Em adultos em repouso, a frequência cardíaca situa-se entre 60 e 100 batimentos por minuto, estado denominado normocardia. Frequências superiores a 100 batimentos por minuto caracterizam taquicardia, sinal precoce de dor, medo ou perda de sangue. Frequências abaixo de 60 batimentos por minuto configuram bradicardia, comum em atletas e em lesões do sistema nervoso central. Em crianças, a frequência de repouso é mais alta, variando de 80 a 120 batimentos.
 
@@ -133,12 +133,15 @@ O **pulso arterial** corresponde à onda de expansão sentida nas artérias a ca
 |---|---|---|---|
 | Frequência Cardíaca | 60 a 100 batimentos por minuto | Bradicardia (menos de 60 bpm) | Taquicardia (mais de 100 bpm) |
 | Frequência Respiratória | 12 a 20 incursões por minuto | Bradipneia (menos de 12 ipm) | Taquipneia (mais de 20 ipm) |
-| Pressão Sistólica | 100 a 120 milímetros de mercúrio | Hipotensão (menos de 90 mmHg) | Hipertensão (mais de 140 mmHg) |
-| Temperatura Axilar | 36,0 a 37,2 graus Celsius | Hipotermia (menos de 35,0 graus) | Hipertermia (mais de 37,8 graus) |
+| Pressão Arterial | Abaixo de 120 por 80 milímetros de mercúrio | Hipotensão (sistólica abaixo de 90 mmHg) | Pré-hipertensão (120 a 139 por 80 a 89 mmHg); hipertensão (140 por 90 mmHg ou mais) |
+| Temperatura Axilar | 36,0 a 37,2 graus Celsius | Hipotermia (menos de 35,0 graus) | Febre ou hipertermia (mais de 37,8 graus) |
 
 A **frequência respiratória** avalia o intercâmbio de gases nos pulmões. O padrão eupneico adulto oscila entre 12 e 20 incursões ventilatórias por minuto. A taquipneia sinaliza dor intensa, hipoxemia tecidual ou acidose metabólica. A bradipneia decorre de intoxicações exógenas ou traumatismo cranioencefálico com lesão de tronco encefálico. A dispneia consiste na dificuldade objetiva e subjetiva para respirar.
 
-A **pressão arterial** mede a força exercida pelo sangue contra a parede interna dos vasos condutores. A pressão sistólica em repouso varia em torno de 120 milímetros de mercúrio. A pressão diastólica situa-se em torno de 80 milímetros. Pressão sistólica abaixo de 90 milímetros de mercúrio sinaliza colapso circulatório grave e choque descompensado.
+A **pressão arterial** mede a força exercida pelo sangue contra a parede interna dos vasos condutores. No adulto em repouso, a pressão normal fica abaixo de 120 milímetros de mercúrio na sistólica e de 80 na diastólica; de 120 a 139 por 80 a 89 fala-se em pré-hipertensão, e a partir de 140 por 90, em hipertensão. Pressão sistólica abaixo de 90 milímetros de mercúrio sinaliza colapso circulatório grave e choque descompensado.
+
+> [!atencao] Classificação da pressão mudou em 2025
+> A Diretriz Brasileira de Hipertensão Arterial de 2025 passou a chamar de pré-hipertensão a faixa de 120 a 139 por 80 a 89 mmHg. Pela diretriz anterior (2020), abaixo de 120 por 80 era "ótima", 120 a 129 por 80 a 84 era "normal" e a pré-hipertensão começava em 130 por 85; o limite da hipertensão (140 por 90) não mudou.
 
 O **exame pupilar** fornece dados sobre o tronco cerebral e a oxigenação cerebral. Pupilas de diâmetro idêntico denominam-se isocóricas. Quando ambas se apresentam contraídas, tem-se a miose. Quando ambas estão amplamente dilatadas, define-se a midríase. A anisocoria caracteriza-se por pupilas de tamanhos desiguais. Diferença pequena, de até cerca de um milímetro, pode ser fisiológica (existe em até vinte por cento das pessoas); anisocoria nova e acentuada após trauma craniano sugere compressão do terceiro par craniano.
 
@@ -152,7 +155,7 @@ No ambiente pré-hospitalar, devemos checar a perfusão tecidual periférica de 
 
 Quando o retorno capilar demora mais de dois segundos, isso indica má perfusão periférica. Essa lentidão traduz vasoconstrição intensa por choque ou hipotermia. Em ambientes externos sob temperatura fria, o teste pode apresentar falso atraso pelo frio local. Por essa razão, a análise da perfusão deve ser combinada com a aferição dos pulsos periféricos e a temperatura cutânea.
 
-A oximetria de pulso mede a porcentagem de hemoglobina saturada de oxigênio no sangue arterial. Em condições normais ao nível do mar, a saturação de oxigênio situa-se entre 95 e 100 por cento. Valores abaixo de 94 por cento revelam hipoxemia leve a moderada. Níveis inferiores a 90 por cento configuram hipoxemia grave que exige oferta imediata de oxigênio medicinal sob máscara facial com reservatório.
+A oximetria de pulso mede a porcentagem de hemoglobina saturada de oxigênio no sangue arterial. Em condições normais ao nível do mar, a saturação de oxigênio situa-se entre 95 e 100 por cento. Valores entre 90 e 94 por cento revelam hipoxemia leve a moderada. Níveis inferiores a 90 por cento configuram hipoxemia grave que exige oferta imediata de oxigênio medicinal sob máscara facial com reservatório.
 
 A leitura do oxímetro de pulso pode sofrer interferências no atendimento de campo. Esmaltes escuros nas unhas, tremores musculares por frio e choque hipovolêmico reduzem a precisão da leitura digital. Na vigência de intoxicação por monóxido de carbono em incêndios, o aparelho comete leitura falsa de saturação normal. O gás liga-se à hemoglobina formando carboxiemoglobina, que engana o sensor óptico do equipamento.
 

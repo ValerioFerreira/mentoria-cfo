@@ -16,7 +16,7 @@ blocos: [{"titulo": "Limiares Ecológicos e Conectividade Funcional", "trecho": 
 ---
 A conservação da diversidade biológica contemporânea enfrenta desafios complexos. O isolamento de populações em fragmentos florestais reduz a variabilidade genética e eleva o risco de extinção. Para mitigar esses impactos, a ecologia aplicada desenvolve ferramentas de restauração da conectividade e planos de manejo populacional.
 
-Ao mesmo tempo, as atividades econômicas globais aceleram a perda de espécies nativas. A degradação ambiental e a introdução desordenada de organismos exóticos afetam ecossistemas inteiros. O avanço de espécies alóctones invasoras constitui a segunda principal causa de perda de biodiversidade no planeta.
+Ao mesmo tempo, as atividades econômicas globais aceleram a perda de espécies nativas. A degradação ambiental e a introdução desordenada de organismos exóticos afetam ecossistemas inteiros. O avanço de espécies alóctones invasoras está entre as cinco grandes causas diretas da perda de biodiversidade.
 
 Nesta seção, estudaremos a estrutura e a função dos corredores ecológicos na legislação e na ciência. Analisaremos as fases e modalidades da dispersão biológica e seu papel no fluxo gênico. Examinaremos as causas globais do declínio de espécies e confrontaremos os métodos de conservação in situ e ex situ. Por fim, investigaremos os estágios de invasão biológica e os impactos socioambientais de espécies exóticas no Brasil.
 
@@ -89,8 +89,8 @@ flowchart LR
 ### Modalidades de Dispersão
 
 A dispersão pode ocorrer por duas vias operacionais:
-- **Dispersão ativa (dependente)**: Ocorre por esforço locomotor próprio do indivíduo. A intensidade da dispersão cresce quando a densidade populacional local se eleva, gerando intensa competição por alimentos e parceiros.
-- **Dispersão passiva (independente)**: O organismo ou seus propágulos são transportados por agentes externos, como o vento (anemocoria), a água (hidrocoria) ou outros animais (zoocoria).
+- **Dispersão ativa**: Ocorre por esforço locomotor próprio do indivíduo. Em muitas espécies, sua intensidade cresce quando a densidade populacional local se eleva e aumenta a competição por alimentos e parceiros (dispersão dependente da densidade).
+- **Dispersão passiva**: O organismo ou seus propágulos são transportados por agentes externos, como o vento (anemocoria), a água (hidrocoria) ou outros animais (zoocoria).
 
 A permanência do indivíduo no sítio de nascimento denomina-se **filopatria**. A filopatria é comum em animais sociais, nos quais o grupo familiar oferece proteção coletiva contra predadores.
 
@@ -180,7 +180,7 @@ A conservação *ex situ* consiste na manutenção e multiplicação de componen
 
 A introdução de espécies exóticas pelo ser humano representa uma perturbação profunda nas comunidades nativas. Uma **espécie exótica (ou alóctone)** é aquela que se encontra fora de sua área de distribuição biogeográfica natural histórica.
 
-Quando essa espécie se adapta ao novo local, prolifera sem controle e passa a gerar impactos ecológicos, econômicos ou sanitários severos, ela é classificada como **espécie exótica invasora**. A invasão biológica constitui a segunda principal causa de extinção de espécies no planeta, superada apenas pela perda direta de habitats.
+Quando essa espécie se adapta ao novo local, prolifera sem controle e passa a gerar impactos ecológicos, econômicos ou sanitários severos, ela é classificada como **espécie exótica invasora**. A invasão biológica está entre as cinco grandes causas diretas de perda de biodiversidade, ao lado da mudança no uso da terra e do mar, da exploração direta dos organismos, da mudança climática e da poluição; segundo a avaliação global da IPBES de 2023, as espécies invasoras contribuíram, sozinhas ou com outros fatores, para cerca de 60% das extinções registradas de animais e plantas.
 
 ```mermaid Etapas da Invasão Biológica
 flowchart LR

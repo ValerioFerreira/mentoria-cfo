@@ -53,7 +53,7 @@ flowchart TD
 
 ## A Pele: Arquitetura Geral
 
-Anatomicamente, a pele é formada por duas camadas fundamentais de origens embriológicas e naturezas histológicas distintas: a **epiderme** e a **derme**. Abaixo da derme situa-se a **hipoderme** (ou tecido celular subcutâneo), que funciona como base de ancoragem e amortecimento, embora não seja considerada histologicamente uma camada integrante da pele propriamente dita:
+Anatomicamente, a pele é formada por duas camadas fundamentais de origens embriológicas e naturezas histológicas distintas: a **epiderme** e a **derme**. Abaixo da derme situa-se a **hipoderme** (ou tecido celular subcutâneo), que funciona como base de ancoragem e amortecimento, embora não seja considerada histologicamente uma camada integrante da pele propriamente dita. Muitos livros e questões, porém, descrevem a pele com três camadas (epiderme, derme e hipoderme); as duas descrições convivem, e a diferença está só em incluir ou não a hipoderme:
 
 - **Epiderme:** camada epitelial superficial, derivada da ectoderme embrionária. Trata-se de um epitélio estratificado pavimentoso queratinizado, totalmente desprovido de vasos sanguíneos ou linfáticos próprios. Sua nutrição e oxigenação dependem exclusivamente da difusão de nutrientes a partir dos capilares sanguíneos presentes na derme subjacente.
 - **Derme:** camada profunda de tecido conjuntivo denso e frouxo, de origem mesodérmica. É ricamente vascularizada, inervada e dotada de abundantes fibras colágenas e elásticas, conferindo resistência à tração e elasticidade à superfície corporal.
