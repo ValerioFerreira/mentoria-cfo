@@ -64,7 +64,7 @@ flowchart LR
 
 ## Neurulação e os derivados da ectoderme
 
-A **organogênese** inicia-se ao redor da quarta semana com a **neurulação**, conjunto de transformações que molda o primórdio do sistema nervoso a partir da ectoderme dorsal.
+A **organogênese** começa com a **neurulação**, logo após a gastrulação: a placa neural se forma ao fim da terceira semana e o tubo neural se fecha durante a quarta. A neurulação é o conjunto de transformações que molda o primórdio do sistema nervoso a partir da ectoderme dorsal.
 
 ```mermaid Etapas da neurulação primária
 flowchart LR
@@ -203,7 +203,7 @@ Evaginação tubular da parede posterior do intestino primitivo (endoderme e mes
 
 ## Desenvolvimento embrionário humano e a placenta
 
-A **placenta** é um órgão temporário discoide hemo-corial exclusivo dos mamíferos eutérios, formado pela íntima associação entre dois tecidos:
+A **placenta** humana é um órgão temporário discoide hemo-corial. A placenta corioalantoica é característica dos mamíferos eutérios (os marsupiais têm apenas uma placenta vitelínica, de curta duração). Ela é formada pela íntima associação entre dois tecidos:
 1. **Porção fetal:** representada pelo **córion viloso** e suas árvores de vilosidades coriônicas ricas em capilares fetais;
 2. **Porção materna:** representada pela **decídua basal** do endométrio gravídico, rica em glândulas secretoras e lacunas vasculares maternas.
 

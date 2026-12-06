@@ -25,7 +25,7 @@ As Justiças Eleitoral e Militar são ramos especializados, cada qual com órgã
 
 São órgãos da Justiça Eleitoral o Tribunal Superior Eleitoral (TSE), os Tribunais Regionais Eleitorais (TREs), os juízes eleitorais e as juntas eleitorais. A Constituição determina que a lei complementar disponha sobre a organização e competência dos tribunais, juízes e juntas. Assim, o texto constitucional indica a estrutura, enquanto a legislação eleitoral detalha atribuições e procedimentos.
 
-O TSE compõe-se de, no mínimo, sete membros: três dentre ministros do STF, dois dentre ministros do STJ e dois advogados de reconhecida capacidade jurídica e conduta ilibada, escolhidos a partir de indicação do STF e nomeados pelo Presidente da República. A presidência e vice-presidência cabem a ministros do STF; a corregedoria, a ministro do STJ. Cada Estado e o Distrito Federal têm um TRE. A Constituição ainda prevê regras para escolha de seus membros, incluindo magistrados, advogado e juiz federal, conforme a composição constitucional.
+O TSE compõe-se de, no mínimo, sete membros: três dentre ministros do STF, dois dentre ministros do STJ e dois juízes nomeados pelo Presidente da República dentre seis advogados de notável saber jurídico e idoneidade moral indicados pelo STF (art. 119, II). A presidência e vice-presidência cabem a ministros do STF; a corregedoria, a ministro do STJ. Cada Estado e o Distrito Federal têm um TRE. A Constituição ainda prevê regras para escolha de seus membros, incluindo magistrados, advogado e juiz federal, conforme a composição constitucional.
 
 Uma característica importante é a irrecorribilidade das decisões do TSE, ressalvadas as hipóteses constitucionais: decisões que contrariem a Constituição ou deneguem habeas corpus ou mandado de segurança podem ser recorridas ao STF. Já as decisões dos TREs só admitem recurso nas hipóteses do art. 121, § 4º (como inelegibilidade e perda de mandato federal ou estadual).
 
@@ -58,7 +58,7 @@ Exemplo: para decidir se um fato praticado por civil contra bem ou serviço mili
 
 Cada Estado organiza seu próprio ramo judiciário dentro dos limites fixados pela Constituição Federal. A Constituição estadual define atribuições da Corte de Justiça; ao Tribunal compete iniciar o projeto da lei de organização judiciária. A Corte também pode propor ao Legislativo medidas sobre cargos, remuneração dos serviços auxiliares, estrutura administrativa e provimento de funções na forma constitucional. Lei estadual de iniciativa do Tribunal pode instituir órgão de Justiça Militar.
 
-O Tribunal de Justiça pode funcionar descentralizadamente por câmaras regionais e deve instalar justiça itinerante, nos limites territoriais de sua jurisdição, para ampliar o acesso à Justiça. O quinto constitucional também se aplica aos tribunais estaduais com mais de dez julgadores: um quinto dos lugares é reservado integrantes do Ministério Público com carreira superior a dez anos e profissionais da advocacia com mais de dez anos de atividade profissional, notório saber jurídico e reputação ilibada, indicados em lista sêxtupla pelas entidades de classe.
+O Tribunal de Justiça pode funcionar descentralizadamente por câmaras regionais e deve instalar justiça itinerante, nos limites territoriais de sua jurisdição, para ampliar o acesso à Justiça. O quinto constitucional também se aplica aos Tribunais dos Estados (art. 94): um quinto dos lugares é reservado a integrantes do Ministério Público com carreira superior a dez anos e profissionais da advocacia com mais de dez anos de atividade profissional, notório saber jurídico e reputação ilibada, indicados em lista sêxtupla pelas entidades de classe.
 
 O foro por prerrogativa de função de autoridades estaduais deve respeitar a Constituição Federal e a interpretação do STF. A constituição estadual não pode ampliar livremente as hipóteses de competência originária do Tribunal de Justiça para criar foro não autorizado pelo modelo constitucional. Em mandado de segurança contra ato de autoridade, a competência também deve derivar de regra constitucional válida; não é matéria que possa ser criada livremente por regimento interno, pois envolve competência jurisdicional.
 
@@ -73,9 +73,11 @@ A jurisdição estadual alcança integrantes das corporações militares estadua
 
 ```mermaid Competências da Justiça Militar estadual
 flowchart TD
-A[Militar estadual e fato relacionado à atividade?] --> B{Crime militar definido em lei?}
+A[Causa envolvendo militar estadual] --> X{Ação judicial contra ato disciplinar militar?}
+X -->|Sim| G[Juiz de direito do juízo militar]
+X -->|Não| B{Crime militar definido em lei?}
 B -->|Não| C[Verificar Justiça comum ou outro ramo competente]
-B -->|Sim| D{Vítima civil ou ação contra ato disciplinar?}
+B -->|Sim| D{Vítima civil?}
 D -->|Sim| E[Juiz de direito do juízo militar, ressalvado o júri para crime doloso contra a vida de civil]
 D -->|Não| F[Conselho de Justiça, conforme a lei]
 ```
@@ -88,7 +90,7 @@ Há distinções essenciais: a existência de um Tribunal de Justiça Militar de
 
 ### Composição e funcionamento eleitoral
 
-A composição plural dos órgãos eleitorais procura combinar experiência de magistrados de diferentes ramos e participação da advocacia. No TSE, a presidência e a vice-presidência são exercidas por ministros oriundos do STF, e a corregedoria eleitoral cabe a ministro do STJ. Nos TREs, integram o colegiado desembargadores do Tribunal de Justiça, juízes de direito, juiz federal quando houver, e dois advogados. A escolha dos advogados segue lista elaborada pelo Tribunal de Justiça e nomeação presidencial. Os mandatos têm duração definida pela Constituição, com possibilidade de recondução limitada.
+A composição plural dos órgãos eleitorais procura combinar experiência de magistrados de diferentes ramos e participação da advocacia. No TSE, a presidência e a vice-presidência são exercidas por ministros oriundos do STF, e a corregedoria eleitoral cabe a ministro do STJ. Nos TREs, integram o colegiado desembargadores do Tribunal de Justiça, juízes de direito, um juiz do Tribunal Regional Federal com sede na capital ou, não havendo, um juiz federal (a vaga federal existe sempre), e dois advogados. A escolha dos advogados segue lista elaborada pelo Tribunal de Justiça e nomeação presidencial. Os mandatos têm duração definida pela Constituição, com possibilidade de recondução limitada.
 
 O caráter especializado da Justiça Eleitoral não elimina o controle pelo STF. A irrecorribilidade das decisões do TSE é regra, mas não absoluta. Nas hipóteses do art. 121, § 3º e § 4º, cabe recurso. Para a prova, leia o tipo de decisão e a eleição envolvida: várias hipóteses de recurso ao TSE dependem de eleição federal ou estadual, e há regras específicas para decisões dos TREs.
 
@@ -119,12 +121,14 @@ A Justiça estadual possui competência residual: aprecia as matérias que não 
 
 ```mermaid Competências da Justiça Militar estadual
 flowchart LR
-A[Militar estadual] --> B{Crime militar?}
+A[Militar estadual] --> X{Ação contra ato disciplinar?}
+X -->|Sim| G[Juiz de direito do juízo militar]
+X -->|Não| B{Crime militar?}
 B -->|Não| C[Justiça comum competente]
 B -->|Sim| D{Crime doloso contra vida de civil?}
 D -->|Sim| E[Tribunal do Júri]
-D -->|Não| F{Vítima civil ou ato disciplinar?}
-F -->|Sim| G[Juiz de direito do juízo militar]
+D -->|Não| F{Vítima civil?}
+F -->|Sim| G
 F -->|Não| H[Conselho de Justiça, conforme lei]
 ```
 

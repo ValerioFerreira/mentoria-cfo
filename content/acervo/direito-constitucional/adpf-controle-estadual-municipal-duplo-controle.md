@@ -75,7 +75,7 @@ A Lei nº 9.882/1999, em seu art. 2º, inciso I, equiparou os legitimados ativos
 8. Partido político com representação no Congresso Nacional.
 9. Entidades sindicais confederativas ou associações de classe com representatividade nacional.
 
-O projeto de lei original previa a faculdade de qualquer cidadão ou pessoa jurídica lesada ajuizar representação para que o Procurador-Geral da República propusesse a ADPF. No entanto, tal dispositivo foi vetado pelo Presidente da República para evitar a vulgarização do controle abstrato e a sobrecarga indevida do Tribunal. Cidadãos e entidades desprovidas de representação nacional não dispõem de capacidade postulatória autônoma para propor a ação.
+O projeto de lei original previa que qualquer pessoa lesada ou ameaçada por ato do Poder Público pudesse propor a ADPF (art. 2º, II), mas esse inciso foi vetado pelo Presidente da República. Ficou mantida, no art. 2º, § 1º, a faculdade de o interessado, mediante representação, solicitar ao Procurador-Geral da República a propositura da arguição; cabe ao PGR decidir se a ajuíza. Cidadãos e entidades desprovidas de representação nacional não dispõem, portanto, de legitimidade autônoma para propor a ação.
 
 A exigência de pertinência temática também se aplica rigorosamente à ADPF: os legitimados especiais (Governadores, Mesas legislativas locais e entidades de classe) devem demonstrar vínculo direto e imediato entre o conteúdo do ato atacado e seus objetivos institucionais ou corporativos.
 
@@ -145,7 +145,7 @@ flowchart LR
 
 Em contrapartida, o STF rejeita expressamente a ADPF nas seguintes hipóteses:
 - **Atos políticos típicos**: Decisões políticas praticadas nos limites da discricionariedade constitucional, como o veto legislativo motivado do Chefe do Executivo.
-- **Súmulas comuns ou vinculantes**: Súmula não é ato normativo autônomo, mas consolidação de orientação pretoriana. A revisão de súmula vinculante possui rito próprio previsto no art. 103-A, § 2º, da CF.
+- **Súmulas vinculantes**: a revisão e o cancelamento seguem rito próprio (art. 103-A, § 2º, da CF). Atenção: súmula comum de tribunal que enuncie preceito geral e abstrato pode ser impugnada por ADPF (ADPF 501 AgR, Plenário, 2020, contra súmula do TST).
 - **Normas constitucionais originárias**: O constituinte originário não pratica inconstitucionalidade; a tese de normas constitucionais inconstitucionais originárias não é acolhida no Brasil.
 - **Controvérsias de mera legalidade**: Questões de estrita ofensa reflexa ou indireta à Constituição.
 
@@ -171,7 +171,7 @@ A concessão de medida cautelar (liminar) rege-se pelas seguintes regras:
 
 ### Eficácia Imediata e Irrecorribilidade da Decisão
 
-A decisão de mérito proferida pelo Supremo Tribunal Federal em sede de ADPF apresenta uma singularidade temporal relevante quando comparada à sistemática da ADI e da ADC. Em conformidade com o art. 10, § 3º, da Lei nº 9.882/1999, a decisão na arguição possui **eficácia imediata**. A produção de efeitos vinculantes e contra todos não depende da publicação formal do acórdão no Diário da Justiça, bastando a divulgação da ata do julgamento.
+A decisão de mérito proferida pelo Supremo Tribunal Federal em sede de ADPF apresenta uma singularidade temporal relevante quando comparada à sistemática da ADI e da ADC. Em conformidade com o art. 10, § 1º, da Lei nº 9.882/1999, o Presidente do Tribunal manda **cumprir de imediato** a decisão, e o acórdão é redigido depois; a eficácia contra todos e o efeito vinculante vêm do § 3º. A produção de efeitos vinculantes e contra todos não depende da publicação formal do acórdão no Diário da Justiça, bastando a divulgação da ata do julgamento.
 
 Além disso, a decisão final do Tribunal é absolutamente irrecorrível, admitindo-se tão somente a oposição tempestiva de embargos de declaração saneadores de omissão, contradição ou obscuridade. É categoricamente vedado o ajuizamento de ação rescisória (art. 12 da Lei nº 9.882/1999), consolidando em definitivo a segurança jurídica da orientação assentada pela Suprema Corte. Caso o pronunciamento envolva norma anterior a 1988, a decisão declarará a recepção ou revogação formal do preceito pré-constitucional.
 
@@ -235,7 +235,7 @@ A estrutura material do controle estadual apresenta contornos definidos:
 2. **Parâmetro de controle**: O único parâmetro admitido é a **Constituição estadual** (ou a Lei Orgânica do Distrito Federal no caso de matérias distritais de natureza estadual).
 3. **Vedação da Lei Orgânica Municipal como parâmetro abstrato**: O Tribunal de Justiça não pode julgar ação direta tendo como parâmetro a Lei Orgânica de um Município. Essa pretensão reflete conflito de mera legalidade municipal, insuscetível de justificar jurisdição constitucional concentrada.
 
-> [!jurisprudencia] STF, ADI 5.548/MG
+> [!jurisprudencia] STF, ADI 5.548/PE
 > A Constituição Federal não autoriza que os Tribunais de Justiça exerçam controle concentrado abstrato de validade de leis municipais tendo por parâmetro leis orgânicas municipais. O parâmetro exclusivo é a Constituição do respectivo Estado-membro.
 
 > [!jurisprudencia] STF, Súmula 642

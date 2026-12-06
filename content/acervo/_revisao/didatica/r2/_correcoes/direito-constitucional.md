@@ -98,3 +98,73 @@
 
 ## `direito-constitucional/acumulacao-cargos-mandato-eletivo-regime-servidor`
 - CORRIGIDO [BAIXA] disponibilidade com remuneração proporcional ao "tempo de contribuição" no "Para fixar" — prova: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc19.htm, art. 41, § 3º (fase A) — "tempo de serviço", como no texto da seção.
+
+## `direito-constitucional/estatuto-crianca-adolescente-lei-8-069`
+- CORRIGIDO [ALTA] art. 4º sem "à natureza" e com "parágrafo único" — prova: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15512.htm (art. 33) e cópia do compilado em pipeline/.cache/leis-oficiais/leis/l8069.htm — caput com "à natureza", § 1º (Lei 15.240/2025) no texto e no [!lei]; quadro [!atencao] com a regra anterior e as datas (22/9/2026; 28/10/2025).
+- CORRIGIDO [ALTA] art. 19 na redação anterior à Lei 13.257/2016 — prova: compilado do Planalto (cópia local) — "ambiente que garanta seu desenvolvimento integral".
+- CORRIGIDO [MEDIA] art. 23 § 1º como "programas de auxílio e renda" — prova: idem — "serviços e programas oficiais de proteção, apoio e promoção".
+- CORRIGIDO [ALTA] art. 112 sem o inciso VII — prova: idem — item 7 acrescentado na lista.
+- CORRIGIDO [ALTA] art. 122 § 2º com "em meio aberto" — prova: idem — "outra medida adequada".
+- CORRIGIDO [MEDIA] [!lei] com regra de "salvamento militar" fora da lei — prova: idem — frase retirada; linha do resumo neutralizada.
+
+## `direito-constitucional/lei-maria-penha-lei-11-340`
+- CORRIGIDO [ALTA] cinco formas de violência, sem a vicária (art. 7º, VI) — prova: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15384.htm e compilado (cópia em pipeline/.cache/leis-oficiais/leis/l11340.htm) — linha da tabela, nó do diagrama, objetivo, título do bloco, resumo, Mapa e "Para fixar" com seis formas; [!atencao] com a regra anterior e a data (9/4/2026).
+- CORRIGIDO [ALTA] [!lei] do art. 12-C com caput anterior à Lei 15.411/2026 — prova: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15411.htm — caput com integridade física, sexual, psicológica, moral ou patrimonial; [!atencao] com a redação anterior e a data (20/5/2026); linha do resumo ajustada.
+- CORRIGIDO [ALTA] [!pegadinha] exige dominação ou vulnerabilidade — prova: compilado, art. 40-A (Lei 14.550/2023) — item reescrito com a aplicação independente da causa ou motivação.
+- CORRIGIDO [MEDIA] art. 17 como vedação de prestação pecuniária "isolada" — prova: compilado, art. 17 — frase com o texto da lei.
+- CORRIGIDO [ALTA] Súmula 588 sem a exigência de violência ou grave ameaça — prova: https://arquivocidadao.stj.jus.br/index.php/sumula-588-2 — linha da tabela completa.
+
+## `direito-constitucional/conselho-nacional-justica-estrutura-composicao-fiscalizacao`
+- CORRIGIDO [ALTA] voto de desempate do Presidente pelo art. 103-B, § 1º — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (cópia em pipeline/.cache/leis-oficiais/leis/cf.htm; a regra do voto em empate saiu com a EC 61/2009) — texto, tabela e "Para fixar" ficam com a presidência e a substituição pelo Vice-Presidente do STF.
+- CORRIGIDO [ALTA] idade acima de 35 anos dos cidadãos — prova: mesma página, art. 103-B, caput e XIII (EC 61/2009) — sem limite de idade; indicação "pela Câmara" e "pelo Senado".
+- DUVIDA [ALTA] aposentadoria compulsória como pena vigente (AO 2870) — prova consultada: https://noticias.stf.jus.br/postsnoticias/stf-mantem-proibicao-de-aposentadoria-compulsoria-como-pena-maxima-para-juizes/ (26/5/2026) — decisão da 1ª Turma no caso concreto, sem repercussão geral nem Plenário; alcance geral não confirmado; texto não mexido (já registra que a EC 103/2019 tirou a palavra do art. 103-B, § 4º, III). Decisão do dono.
+- CORRIGIDO [MEDIA] ouvidorias atribuídas também aos Estados — prova: CF, art. 103-B, § 7º — "a União, inclusive no Distrito Federal e nos Territórios".
+- CORRIGIDO [MEDIA] "tese com repercussão geral" na ADI 4.638 — prova: CF, art. 102, § 3º (instituto do recurso extraordinário) — "decidiu que".
+- CORRIGIDO [BAIXA] abrangência nacional pelo art. 92, § 2º — prova: CF, art. 92, §§ 1º e 2º — sede pelo § 1º; alcance pelo art. 103-B, § 4º.
+
+## `direito-constitucional/supremo-tribunal-federal-composicao-competencias-jurisprudencia`
+- CORRIGIDO [ALTA] foro por prerrogativa só pela AP 937 — prova: https://noticias.stf.jus.br/postsnoticias/acoes-contra-autoridades-permanecem-no-stf-mesmo-apos-saida-do-cargo/ (Plenário, HC 232.627 e Inq 4.787, 12/3/2025) — [!jurisprudencia] com a regra atual (foro mantido após a saída do cargo, crime no cargo e em razão dele) e [!atencao] com a regra anterior (instrução encerrada) e a data.
+- CORRIGIDO [ALTA] Rcl 4.374 usada para a regra da reclamação contra súmula vinculante — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo702.htm (Rcl 4.374 tratou do critério de renda da LOAS e revisão da ADI 1.232) — quadro vira [!lei] do art. 103-A, § 3º, com a Lei 11.417/2006, art. 7º, § 1º, para o esgotamento administrativo.
+- CORRIGIDO [ALTA] Súmula 330 com conteúdo trocado — prova: https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=2626 — item com o enunciado real (MS contra atos dos tribunais de justiça dos Estados).
+- CORRIGIDO [MEDIA] conflitos entre Estados estrangeiros — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, art. 102, I, "e" — causas entre Estado estrangeiro ou organismo internacional e União, Estado, DF ou Território.
+- CORRIGIDO [MEDIA] crime de responsabilidade de parlamentares "Casa ou STF" — prova: mesma página, arts. 102, I, "b" e "c", e 55 — linha da tabela: parlamentar não responde por crime de responsabilidade; decoro é com a Casa.
+- Fixação com 3 questões (aviso antigo; abaixo do mínimo).
+
+## `direito-constitucional/processo-julgamento-efeitos-adi-cautelar-modulacao`
+- CORRIGIDO [ALTA] [!lei] do art. 7º, § 2º, sem "observado o prazo fixado no parágrafo anterior" e com frase quebrada — prova: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm — texto completo do parágrafo.
+- CORRIGIDO [ALTA] oitiva prévia na cautelar como faculdade — prova: mesma lei, art. 10, caput, § 1º e § 3º — audiência em cinco dias é a regra; AGU/PGR em três dias se indispensável; dispensa só em excepcional urgência.
+- CORRIGIDO [ALTA] [!pegadinha] nega o prazo de dez dias — prova: mesma lei, arts. 6º, parágrafo único, e 12 — 30 dias no rito comum; 10 dias (e 5 para AGU e PGR) no rito abreviado.
+- CORRIGIDO [MEDIA] ex tunc "desconstituindo todos os efeitos passados" — prova: https://noticias.stf.jus.br/postsnoticias/inconstitucionalidade-nao-tem-efeito-automatico-sobre-sentencas-decide-stf-atualizada/ (RE 730.462, repercussão geral, 2015) — ressalva da coisa julgada e da ação rescisória.
+- Fixação com 3 questões (aviso antigo; abaixo do mínimo).
+
+## `direito-constitucional/justicas-eleitoral-militar-tribunais-estaduais`
+- CORRIGIDO [ALTA] quinto constitucional só em tribunais estaduais com mais de dez julgadores — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, art. 94 — condição retirada (o art. 94 vale para os Tribunais dos Estados, sem esse recorte).
+- CORRIGIDO [ALTA] diagramas só chegam à ação contra ato disciplinar depois de haver crime militar — prova: mesma página, art. 125, §§ 4º e 5º — os dois diagramas testam primeiro a ação contra ato disciplinar (juiz de direito do juízo militar) e depois o crime militar.
+- CORRIGIDO [ALTA] vaga federal do TRE "quando houver" — prova: mesma página, art. 120, § 1º, II — juiz do TRF com sede na capital ou, não havendo, juiz federal.
+- CORRIGIDO [BAIXA] requisitos dos advogados do TSE e escolha entre seis — prova: mesma página, art. 119, II — "dentre seis advogados de notável saber jurídico e idoneidade moral indicados pelo STF".
+
+## `direito-constitucional/ministerio-publico-garantias-vedacoes-controle`
+- CORRIGIDO [ALTA] CNMP aplicando aposentadoria — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, art. 130-A, § 2º, III (EC 103/2019) — remoção, disponibilidade e outras sanções; nota de que a EC 103/2019 tirou a aposentadoria do texto.
+- CORRIGIDO [ALTA] CNMP "representar ao MP por crime ou abuso" (competência do CNJ, art. 103-B, § 4º, IV) — prova: mesma página, art. 130-A, § 2º — frase trocada pelo relatório anual (inciso V).
+- CORRIGIDO [ALTA] vedação partidária "não impede candidatura" — prova: mesma página, arts. 128, § 5º, II, "e", e 14, § 3º, V — para se candidatar o membro precisa deixar o cargo; texto e tabela.
+
+## `direito-constitucional/estatuto-magistratura-garantias-vedacoes-carreira-judicial`
+- DUVIDA [ALTA] aposentadoria compulsória disciplinar "extinta" (AO 2870) — prova consultada: https://noticias.stf.jus.br/postsnoticias/stf-mantem-proibicao-de-aposentadoria-compulsoria-como-pena-maxima-para-juizes/ (26/5/2026) — decisão da 1ª Turma no caso concreto (pedido de levar ao Plenário rejeitado), sem repercussão geral; alcance geral não confirmado; texto não mexido (já registra a supressão do termo pela EC 103/2019). Decisão do dono.
+- CORRIGIDO [ALTA] afastamento só para juízes anteriores à EC 45 — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, arts. 95, parágrafo único, III, e 14, § 3º, V — sem recorte de data: para concorrer, o magistrado deixa o cargo.
+- CORRIGIDO [MEDIA] merecimento com "presteza e segurança" — prova: mesma página, art. 93, II, "c" (EC 45/2004) — desempenho, produtividade, presteza e cursos; texto e nó do diagrama.
+- CORRIGIDO [MEDIA] teto dos demais magistrados — prova: mesma página, art. 93, V — frase sobre o escalonamento (95% do STF para os Tribunais Superiores; demais até 95% destes), mantido o teto geral do art. 37, XI.
+- CORRIGIDO [MEDIA] ADI 3.460 usada para a magistratura — prova: https://noticias.stf.jus.br/postsnoticias/comprovacao-de-atividade-juridica-para-ingresso-no-cargo-de-juiz-substituto-se-da-na-inscricao-definitiva/ (RE 655.265, Plenário, 13/4/2016) — quadro passa a citar o RE 655.265; ADI 3.460 fica como precedente do Ministério Público.
+- CORRIGIDO [BAIXA] bizu com maioria absoluta pelo art. 95, I — prova: mesma página, art. 95, I — "deliberação do tribunal", sem quórum no dispositivo.
+- Fixação com 3 questões (aviso antigo; abaixo do mínimo).
+
+## `direito-constitucional/estrutura-organica-garantias-institucionais-poder-judiciario`
+- CORRIGIDO [ALTA] ADI 2.321 citada para iniciativa reservada — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo208.htm (a ADI tratou do reajuste de 11,98% da URV) — quadro deixa de citar o julgado e passa a [!esquema] do art. 96, II (conteúdo mantido).
+- CORRIGIDO [ALTA] proposta não enviada no prazo atribuída ao § 4º — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, art. 99, §§ 3º e 4º — esquema e diagrama com § 3º (intempestiva) e § 4º (fora dos limites).
+- CORRIGIDO [MEDIA] § 5º como limite dos créditos da lei anual — prova: mesma página, art. 99, § 5º — limites da LDO, salvo créditos suplementares ou especiais.
+- CORRIGIDO [MEDIA] "Câmaras Militares" condicionadas ao efetivo — prova: mesma página, art. 125, § 3º — segundo grau pelo TJM onde o efetivo passa de vinte mil, ou pelo TJ.
+
+## `direito-constitucional/adpf-controle-estadual-municipal-duplo-controle`
+- CORRIGIDO [ALTA] veto à representação do interessado ao PGR — prova: https://www.planalto.gov.br/ccivil_03/leis/l9882.htm, art. 2º, II (vetado) e § 1º (vigente) — o veto atingiu a propositura por qualquer lesado; a representação ao PGR continua.
+- CORRIGIDO [ALTA] ADPF negada contra súmula comum — prova: https://noticias.stf.jus.br/?p=51511 (ADPF 501 AgR, Plenário, 2020, súmula do TST) — item restrito às súmulas vinculantes, com a ressalva do julgado.
+- CORRIGIDO [MEDIA] ADI 5.548 atribuída a Minas Gerais — prova: https://noticias.stf.jus.br/?p=40263 (ação do PGR contra a Constituição de Pernambuco) — título do quadro "ADI 5.548/PE".
+- CORRIGIDO [BAIXA] eficácia imediata pelo art. 10, § 3º — prova: Lei 9.882/1999, art. 10, §§ 1º e 3º — cumprimento imediato pelo § 1º; eficácia erga omnes e vinculante pelo § 3º.

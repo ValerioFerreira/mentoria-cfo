@@ -24,7 +24,7 @@ A criação do Conselho Nacional de Justiça representou o marco mais profundo d
 
 ## Conselho Nacional de Justiça (art. 103-B, CF/88): Origem e Natureza
 
-O Conselho Nacional de Justiça integra formalmente a estrutura orgânica do Poder Judiciário, figurando de modo expresso no art. 92, inciso I-A, da Constituição Federal. Sua sede situa-se na Capital Federal (Brasília) e sua competência fiscalizatória estende-se por todo o território nacional (art. 92, §§ 1º e 2º).
+O Conselho Nacional de Justiça integra formalmente a estrutura orgânica do Poder Judiciário, figurando de modo expresso no art. 92, inciso I-A, da Constituição Federal. Sua sede situa-se na Capital Federal (Brasília) (art. 92, § 1º), e seu controle alcança os órgãos do Judiciário de todo o país (art. 103-B, § 4º).
 
 Apesar de integrar a estrutura judicial, o Conselho Nacional de Justiça é órgão estritamente administrativo, financeiro e correcional. Ele **não desempenha função jurisdicional**. O conselho não julga recursos ordinários, não profere sentenças de mérito em litígios privados e não possui competência processual para anular ou reformar provimentos de cunho estritamente jurisdicional emanados de juízes singulares ou colegiados de tribunais.
 
@@ -83,7 +83,7 @@ flowchart TD
 A repartição minuciosa dos quinze assentos do Conselho Nacional de Justiça divide-se da seguinte forma:
 
 1. **Nove membros originários da Magistratura:**
-   - O Presidente do Supremo Tribunal Federal, que exerce compulsoriamente a presidência do conselho, votando também nas situações de empate colegiado (art. 103-B, § 1º). Nas suas ausências e impedimentos, a presidência é exercida pelo Vice-Presidente do STF.
+   - O Presidente do Supremo Tribunal Federal, que exerce compulsoriamente a presidência do conselho (art. 103-B, § 1º). Nas suas ausências e impedimentos, a presidência é exercida pelo Vice-Presidente do STF.
    - Um Ministro do Superior Tribunal de Justiça, indicado pela respectiva corte, que desempenha com exclusividade as funções de Ministro-Corregedor Nacional de Justiça (art. 103-B, § 5º), ficando dispensado da distribuição ordinária de processos no tribunal de origem.
    - Um Ministro pertencente aos quadros do Tribunal Superior do Trabalho, escolhido por indicação do próprio colegiado trabalhista superior.
    - Um Desembargador de Tribunal de Justiça estadual, indicado pelo colegiado do Supremo Tribunal Federal.
@@ -101,11 +101,11 @@ A repartição minuciosa dos quinze assentos do Conselho Nacional de Justiça di
    - Dois juristas regularmente inscritos na advocacia, indicados pela diretoria nacional do Conselho Federal da OAB.
 
 4. **Dois membros da Sociedade Civil:**
-   - Dois cidadãos com idade superior a trinta e cinco anos, detentores de reputação ilibada e comprovado saber jurídico, sendo um nome indicado pela Mesa da Câmara dos Deputados e outro indicado pelo Plenário do Senado Federal.
+   - Dois cidadãos de notável saber jurídico e reputação ilibada, um indicado pela Câmara dos Deputados e outro pelo Senado Federal (art. 103-B, XIII). Desde a EC 61/2009 não há limite de idade para os conselheiros.
 
 | Categoria Institucional | Quantidade | Órgão Indicador Competente | Observação Funcional Relevante |
 |---|---|---|---|
-| **STF (Presidência)** | 1 | Membro nato (Presidente do STF) | Preside o CNJ e vota no desempate colegiado |
+| **STF (Presidência)** | 1 | Membro nato (Presidente do STF) | Preside o CNJ; o Vice-Presidente do STF o substitui |
 | **STJ (Corregedoria)** | 1 | Superior Tribunal de Justiça | Efetiva a Corregedoria Nacional (Inspeções e Ordens) |
 | **TST (Trabalhista)** | 1 | Tribunal Superior do Trabalho | Representa a cúpula judiciária do trabalho |
 | **Magistratura Estadual** | 2 | Supremo Tribunal Federal | 1 Desembargador de TJ e 1 Juiz de Direito |
@@ -142,7 +142,7 @@ No âmbito da fiscalização da legalidade (inciso II), o conselho atua tanto po
 As atribuições disciplinares do CNJ concentram-se no art. 103-B, § 4º, incisos III e V, e no § 5º, sob a liderança operacional do Ministro-Corregedor. Compete ao conselho receber reclamações, denúncias e representações contra magistrados, delegatários de serviços notariais e servidores judiciais, determinando inspeções e sindicâncias nos foros e tribunais.
 
 > [!jurisprudencia] STF, Ação Direta de Inconstitucionalidade 4.638 e MS 28.003: Competência Concorrente Originária
-> O Plenário do Supremo Tribunal Federal fixou a tese com repercussão geral de que a competência correcional e disciplinar do Conselho Nacional de Justiça é **originária e concorrente** com as corregedorias dos tribunais de justiça estaduais e regionais. A atuação sancionadora do CNJ não ostenta natureza meramente subsidiária. O conselho pode instaurar de ofício procedimento disciplinar contra juiz ou desembargador, sem necessidade de aguardar a manifestação da corregedoria local ou o esgotamento das instâncias do tribunal de origem.
+> O Plenário do Supremo Tribunal Federal decidiu que a competência correcional e disciplinar do Conselho Nacional de Justiça é **originária e concorrente** com as corregedorias dos tribunais de justiça estaduais e regionais. A atuação sancionadora do CNJ não ostenta natureza meramente subsidiária. O conselho pode instaurar de ofício procedimento disciplinar contra juiz ou desembargador, sem necessidade de aguardar a manifestação da corregedoria local ou o esgotamento das instâncias do tribunal de origem.
 
 > [!exemplo] Exemplo Prático de Atuação Disciplinar do CNJ
 > Suponha que surjam denúncias graves de desvios éticos reiterados praticados por magistrados em tribunal de justiça estadual, havendo fortes indícios de que a corregedoria local esteja retardando a abertura de apuração por laços corporativos. Em tal conjuntura, o Ministro-Corregedor Nacional de Justiça pode instaurar diretamente a investigação no âmbito federal do CNJ, determinando correição extraordinária imediata e avocando os procedimentos preliminares em trâmite no Estado, sem necessidade de prévia provocação ou conclusão da via local.
@@ -165,7 +165,7 @@ flowchart TD
 
 O alcance da atuação correcional do Conselho Nacional de Justiça não se limita aos juízes e servidores do quadro funcional dos tribunais. Por mandamento expresso do art. 103-B, § 4º, III, a competência fiscalizatória estende-se sobre as estruturas de apoio administrativo dos tribunais e estabelecimentos privados que operam serviços de notas e registros públicos por delegação estatal. Os titulares de cartórios de notas e de registro de imóveis submetem-se aos provimentos, inspeções e penalidades administrativas aplicadas pelo CNJ.
 
-Adicionalmente, o art. 103-B, § 7º, determina que a União e as unidades estaduais criem ouvidorias de justiça. Esses órgãos funcionam como canais de comunicação direta com a cidadania, sendo competentes para receber queixas, denúncias e sugestões de qualquer interessado sobre a conduta de juízes e servidores, encaminhando as peças pertinentes diretamente ao CNJ quando constatados indícios de desvio funcional.
+Adicionalmente, o art. 103-B, § 7º, determina que a União, inclusive no Distrito Federal e nos Territórios, crie ouvidorias de justiça. Esses órgãos funcionam como canais de comunicação direta com a cidadania, sendo competentes para receber queixas, denúncias e sugestões de qualquer interessado sobre a conduta de juízes e servidores, encaminhando as peças pertinentes diretamente ao CNJ quando constatados indícios de desvio funcional.
 
 ### Planejamento Estratégico e Relatórios Estatísticos
 
@@ -207,7 +207,7 @@ flowchart TD
 1. **Inserção institucional**: o CNJ figura no art. 92, I-A, da Carta Magna, ostentando atribuição exclusivamente administrativa, financeira e disciplinar, sem qualquer função jurisdicional.
 2. **Imunidade do STF**: a Suprema Corte não está sujeita à fiscalização do CNJ, cabendo ao STF julgar as ações contra atos do próprio conselho (art. 102, I, r).
 3. **Composição numérica**: quinze conselheiros com mandato de dois anos, admitida uma recondução consecutiva, exigida maioria absoluta do Senado.
-4. **Presidência nata**: exercida pelo Presidente do STF, com voto de qualidade em caso de empate nos julgamentos plenários.
+4. **Presidência nata**: exercida pelo Presidente do STF e, nas ausências e impedimentos, pelo Vice-Presidente do STF.
 5. **Corregedoria Nacional**: liderada por Ministro do Superior Tribunal de Justiça, incumbido de inspeções gerais e apurações funcionais.
 6. **Competência concorrente**: o CNJ possui competência disciplinar originária concorrente com os tribunais locais (ADI 4638 do STF), podendo avocar feitos e agir diretamente.
 7. **Poder normativo**: capacidade de expedir resoluções cogentes para uniformizar rotinas judiciais e combater o nepotismo (Resolução 7 do CNJ).

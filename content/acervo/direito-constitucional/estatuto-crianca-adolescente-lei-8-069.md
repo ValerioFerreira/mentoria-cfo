@@ -56,14 +56,17 @@ A definição dos destinatários das normas estatutárias estabelece uma divisã
 
 Em caráter excepcionalíssimo, o Estatuto aplica-se a pessoas entre dezoito e vinte e um anos de idade nos casos expressamente previstos em lei (art. 2º, parágrafo único), a exemplo da execução continuada da medida socioeducativa de internação e da semiliberdade até o limite etário de vinte e um anos.
 
-O artigo 4º impõe à família, à comunidade, à sociedade em geral e ao poder público o dever indeclinável de assegurar, com **absoluta prioridade**, a efetivação dos direitos fundamentais referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária. A garantia constitucional e estatutária de prioridade compreende quatro desdobramentos operacionais indeclináveis:
+O artigo 4º impõe à família, à comunidade, à sociedade em geral e ao poder público o dever indeclinável de assegurar, com **absoluta prioridade**, a efetivação dos direitos fundamentais referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade, à natureza e à convivência familiar e comunitária. A garantia de prioridade (art. 4º, § 1º) compreende quatro desdobramentos operacionais indeclináveis:
 1. **Primazia de receber proteção e socorro** em quaisquer circunstâncias;
 2. **Precedência de atendimento** nos serviços públicos ou de relevância pública;
 3. **Preferência na formulação e na execução** das políticas sociais públicas;
 4. **Destinação privilegiada de recursos públicos** nas áreas relacionadas com a proteção à infância e à juventude.
 
-> [!lei] Primazia no Socorro e Salvamento Militar (art. 4º, parágrafo único, a)
-> A alínea a do parágrafo único do art. 4º assegura expressamente a primazia de receber proteção e socorro em quaisquer circunstâncias. Em salvamentos e emergências, crianças e adolescentes devem ser socorridos com absoluta precedência em relação a outros indivíduos.
+> [!lei] Primazia no Socorro (art. 4º, § 1º, a)
+> A alínea a do § 1º do art. 4º assegura a primazia de receber proteção e socorro em quaisquer circunstâncias.
+
+> [!atencao] Mudanças recentes no art. 4º
+> A Lei nº 15.512, de 22/9/2026, incluiu o direito "à natureza" no caput do art. 4º. Antes dela, a lista terminava em "à liberdade e à convivência familiar e comunitária"; e o antigo parágrafo único (as quatro garantias de prioridade) virou § 1º com a Lei nº 15.240, de 28/10/2025.
 
 Complementando os princípios fundamentais:
 - **Art. 3º:** Gozam de todos os direitos fundamentais inerentes à pessoa humana, sem prejuízo da proteção integral, assegurando-se-lhes oportunidades e facilidades para desenvolvimento físico, mental, moral, espiritual e social, sem qualquer discriminação de nascimento, etnia, raça, sexo, religião ou condição socioeconômica.
@@ -102,14 +105,14 @@ Com o advento da Lei Federal nº 13.010/2014 (conhecida como Lei Menino Bernardo
 
 ### Direito à Convivência Familiar e Comunitária (arts. 19 a 52-D)
 
-O artigo 19 consagra a regra geral de que toda criança ou adolescente tem direito a ser criado e educado no seio de sua **família natural** e, excepcionalmente, em **família substituta**, assegurada a convivência familiar e comunitária em ambiente livre da presença de pessoas dependentes de substâncias entorpecentes.
+O artigo 19 consagra a regra geral de que toda criança ou adolescente tem direito a ser criado e educado no seio de sua **família natural** e, excepcionalmente, em **família substituta**, assegurada a convivência familiar e comunitária, em ambiente que garanta seu desenvolvimento integral (redação dada pela Lei nº 13.257/2016).
 
 O acolhimento institucional e o acolhimento familiar configuram medidas protetivas rigorosamente provisórias e excepcionais. A situação jurídica e psicossocial da criança acolhida deve ser reavaliada judicialmente no prazo máximo de **três meses**, e a permanência na instituição de acolhimento não pode exceder o período limite de **dezoito meses**, salvo comprovada e justificada necessidade que atenda ao superior interesse do acolhido.
 
 O poder familiar (arts. 21 a 24) é exercido em perfeita igualdade de condições entre pai e mãe. Compete aos genitores o dever recíproco de sustento, guarda e educação dos filhos menores.
 
 > [!pegadinha] Pobreza Não Justifica Destituição do Poder Familiar
-> O artigo 23 estabelece expressamente que **a falta ou a carência de recursos materiais não constitui motivo suficiente para a perda ou a suspensão do poder familiar**. Questões de prova costumam tentar induzir em erro afirmando que a extrema penúria financeira dos genitores autoriza a destituição familiar. Diante de carência socioeconômica, a determinação legal consiste na inclusão compulsória da família em programas oficiais de auxílio e renda governamentais.
+> O artigo 23 estabelece expressamente que **a falta ou a carência de recursos materiais não constitui motivo suficiente para a perda ou a suspensão do poder familiar**. Questões de prova costumam tentar induzir em erro afirmando que a extrema penúria financeira dos genitores autoriza a destituição familiar. Diante de carência socioeconômica, a criança ou o adolescente é mantido na família de origem, que deve obrigatoriamente ser incluída em serviços e programas oficiais de proteção, apoio e promoção (art. 23, § 1º).
 
 O Estatuto conceitua três modalidades de arranjo familiar:
 - **Família Natural (art. 25):** Comunidade formada pelos pais ou por qualquer deles e seus descendentes.
@@ -196,13 +199,14 @@ flowchart TD
     SL --> INT["Internação: Privação de liberdade em entidade exclusiva"]
 ```
 
-O rol do artigo 112 abrange seis medidas socioeducativas principais:
+O rol do artigo 112 abrange seis medidas socioeducativas típicas e, no inciso VII, permite aplicar ao adolescente qualquer das medidas de proteção do art. 101, I a VI:
 1. **Advertência (art. 115):** Admoestação verbal reduzida a termo escrito e assinada perante a autoridade judicial.
 2. **Obrigação de Reparar o Dano (art. 116):** Restituição da coisa subtraída, ressarcimento financeiro ou compensação do prejuízo experimentado pela vítima.
 3. **Prestação de Serviços à Comunidade (art. 117):** Realização de tarefas gratuitas em entidades assistenciais ou órgãos públicos, por prazo máximo de **seis meses**, com jornada semanal máxima de **oito horas**.
 4. **Liberdade Assistida (art. 118):** Acompanhamento, orientação e supervisão de equipe pedagógica, pelo período mínimo legal de **seis meses**.
 5. **Semiliberdade (art. 120):** Medida de privação parcial da liberdade sem prazo determinado prefixado, com frequência escolar e capacitação profissional obrigatórias no meio aberto durante o período diurno.
 6. **Internação em Estabelecimento Educacional (art. 121):** Medida de privação total de liberdade em ambiente especializado.
+7. **Medidas de proteção (art. 112, VII):** qualquer das previstas no art. 101, I a VI.
 
 ### Regime Jurídico da Medida de Internação
 
@@ -221,7 +225,7 @@ O artigo 122 estabelece hipóteses taxativas (numerus clausus) que autorizam a d
 2. **Reiteração** no cometimento de outras infrações de natureza grave;
 3. **Descumprimento reiterado e injustificável** de medida socioeducativa anteriormente imposta. Nesta hipótese específica de descumprimento, o prazo de internação sanção não poderá ultrapassar o limite temporal de **três meses**.
 
-Em nenhuma hipótese será admitida a decretação de internação se houver qualquer outra medida socioeducativa em meio aberto que se mostre adequada ao caso concreto (art. 122, § 2º).
+Em nenhuma hipótese será admitida a decretação de internação se houver outra medida adequada ao caso concreto (art. 122, § 2º).
 
 > [!lei] Hipóteses Taxativas de Internação (art. 122)
 > A internação só é cabível em três situações excepcionais: 1) ato infracional com grave ameaça ou violência à pessoa; 2) reiteração de infrações graves; 3) descumprimento reiterado e injustificável de medida anterior (com limite de três meses).
@@ -270,7 +274,7 @@ Para consolidar a revisão estratégica dos pontos mais frequentes em provas de 
 | Instituto Jurídico | Regra Chave do ECA | Ponto Crítico em Provas |
 |---|---|---|
 | **Criança vs Adolescente** | Criança até 12 incompletos; adolescente de 12 a 18 anos | Criança só recebe medida de proteção (art. 101) |
-| **Prioridade Absoluta** | Primazia de proteção e socorro em qualquer circunstância | Prioridade militar e policial em resgates e sinistros |
+| **Prioridade Absoluta** | Primazia de proteção e socorro em qualquer circunstância | Vale em qualquer emergência, inclusive resgates e sinistros |
 | **Maus-tratos e Castigo** | Comunicação obrigatória ao Conselho Tutelar (arts. 13 e 18-A) | Envolve agentes públicos, escolas e unidades de saúde |
 | **Poder Familiar** | Falta de recursos materiais não justifica suspensão ou perda | Vedada a destituição por mera pobreza familiar |
 | **Acolhimento Institucional** | Medida excepcional com reavaliação a cada 3 meses e teto de 18 meses | Não implica privação de liberdade individual |

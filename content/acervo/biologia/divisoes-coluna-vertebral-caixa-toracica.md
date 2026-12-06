@@ -81,13 +81,13 @@ flowchart TD
     C["Doze Pares de Costelas"]
     
     C --> V["7 Pares Verdadeiras (1ª a 7ª)<br>União direta ao esterno por cartilagem própria"]
-    C --> F["3 Pares Falsas (8ª a 10ª)<br>União indireta ao esterno pela cartilagem da 7ª"]
+    C --> F["3 Pares Falsas (8ª a 10ª)<br>União indireta: cada cartilagem prende-se à da costela de cima"]
     C --> FL["2 Pares Flutuantes (11ª e 12ª)<br>Extremidades livres sem fixação anterior"]
 ```
 
 Os doze pares de **costelas** conectam-se posteriormente aos corpos e processos transversos das vértebras torácicas. De acordo com o modo como se conectam ao esterno pela sua extremidade anterior, são agrupadas em três categorias:
 - **Costelas Verdadeiras (1ª a 7ª costela):** unem-se diretamente ao esterno através de suas próprias barras de cartilagem hialina (cartilagens costais).
-- **Costelas Falsas Propriamente Ditas (8ª a 10ª costela):** suas cartilagens costais fundem-se à cartilagem da sétima costela, alcançando o esterno de forma indireta para constituir a margem costal inferior.
+- **Costelas Falsas Propriamente Ditas (8ª a 10ª costela):** a cartilagem costal de cada uma prende-se à da costela imediatamente acima (a 8ª à 7ª, a 9ª à 8ª, a 10ª à 9ª), alcançando o esterno de forma indireta para constituir a margem costal inferior.
 - **Costelas Flutuantes (11ª e 12ª costela):** não possuem cartilagem anterior ligada ao esterno. Suas pontas afiladas terminam livres na parede muscular do abdome. Elas conferem proteção mecânica direta aos rins na região lombar posterior.
 
 > [!bizu] Reanimação Cardiopulmonar e o Processo Xifoide

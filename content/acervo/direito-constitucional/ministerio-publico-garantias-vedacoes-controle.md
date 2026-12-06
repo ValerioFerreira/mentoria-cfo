@@ -99,7 +99,7 @@ A chefia do MPU não se projeta sobre os MPEs. O PGR pode atuar em hipóteses co
 
 ## Vedações como proteção institucional
 
-As vedações preservam imparcialidade e confiança pública. A proibição de advocacia impede que o membro atue como representante privado em conflito com seu dever público. A proibição de atividade político-partidária procura afastar compromisso formal com partido, mas não apaga direitos políticos em geral. A Constituição disciplina candidatura e afastamento para integrantes de carreiras jurídicas de modo específico; por isso, não se deve converter vedação de filiação em proibição absoluta de candidatura.
+As vedações preservam imparcialidade e confiança pública. A proibição de advocacia impede que o membro atue como representante privado em conflito com seu dever público. A proibição de atividade político-partidária procura afastar compromisso formal com partido, mas não apaga direitos políticos em geral. Como a filiação partidária é condição de elegibilidade (art. 14, § 3º, V) e a atividade político-partidária é vedada ao membro (art. 128, § 5º, II, "e"), quem quer se candidatar precisa antes deixar o cargo.
 
 A participação em sociedade comercial é regulada por lei. A regra não deve ser ampliada sem examinar a forma de participação e a legislação aplicável. O membro não pode exercer outra função pública, mas a Constituição ressalva uma de magistério. Atividades acadêmicas precisam respeitar horários, produtividade, sigilo e impedimentos funcionais.
 
@@ -108,7 +108,7 @@ O membro também não pode receber honorários, percentagens ou custas processua
 | Vedação | Finalidade prática | Cuidado de prova |
 | --- | --- | --- |
 | Advocacia | Evitar conflito de representação | Não confundir com atuação institucional do MP |
-| Atividade partidária | Preservar independência pública | Vedação não é automaticamente proibição de candidatura |
+| Atividade partidária | Preservar independência pública | Para se candidatar, o membro precisa deixar o cargo (sem filiação não há elegibilidade) |
 | Honorários/custas | Impedir remuneração privada por função pública | Subsídio segue regime constitucional próprio |
 | Outra função pública | Dedicação e ausência de conflito | Há exceção para uma função de magistério |
 
@@ -125,7 +125,7 @@ As corregedorias realizam atividade correcional dentro das respectivas institui�
 
 A composição do Conselho combina representantes do próprio Ministério Público com membros de outras instituições e cidadãos. Essa pluralidade traz perspectivas de fiscalização sem transferir para um órgão externo a condução cotidiana das funções finalísticas. A Constituição fixa integrantes, forma de indicação e mandato; a lei e o regimento detalham funcionamento dentro desses limites.
 
-Entre as competências do CNMP estão zelar pela autonomia funcional e administrativa do Ministério Público, expedir atos regulamentares no âmbito de sua competência, receber reclamações contra membros e serviços auxiliares, avocar processos disciplinares em curso e rever processos julgados dentro do intervalo de um ano. Pode determinar remoção, disponibilidade ou aposentadoria com subsídios proporcionais ao tempo de serviço, assegurada ampla defesa, conforme a Constituição. Também pode representar ao MP quando houver crime contra a Administração Pública ou abuso de autoridade.
+Entre as competências do CNMP estão zelar pela autonomia funcional e administrativa do Ministério Público, expedir atos regulamentares no âmbito de sua competência, receber reclamações contra membros e serviços auxiliares, avocar processos disciplinares em curso e rever processos julgados dentro do intervalo de um ano. Pode determinar remoção ou disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa (art. 130-A, § 2º, III, na redação da EC 103/2019, que retirou a aposentadoria do texto). Também elabora relatório anual sobre a situação do Ministério Público no País (art. 130-A, § 2º, V).
 
 A revisão disciplinar não é ilimitada no tempo. O prazo constitucional de um ano refere-se à revisão de processos disciplinares julgados, sem confundir com a possibilidade de receber reclamações ou avocar processo em curso. Em prova, identifique qual poder do Conselho está sendo descrito e confira o marco temporal correspondente.
 

@@ -234,3 +234,91 @@
 ## `biologia/tecidos-muscular-nervoso`
 - CORRIGIDO [ALTA] Diagrama do sarcômero restringia a banda A à sobreposição e punha a zona H fora dela — prova: https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion ("Thick filaments occur only in the A band"; H zone = "central region of the A band"; M line no meio da zona H; Z no meio da banda I) — nós do diagrama refeitos: Z, meia banda I, banda A (sobreposição, zona H com linha M, sobreposição), meia banda I, Z.
 - CORRIGIDO [BAIXA, dúvida tratada] Micróglia "derivada de monócitos" — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue (podem se originar de macrófagos que entram no SNC no desenvolvimento; origem não estabelecida) — frase com a ressalva.
+
+## `biologia/vasos-sanguineos-circuitos-circulacao`
+- CORRIGIDO [ALTA] Duas safenas deságuam na femoral — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways (magna → femoral; parva → poplítea, Tabela 20.16) — item da lista das veias.
+- CORRIGIDO [ALTA, dúvida tratada] tec_1902633 com B defensável — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels (vênulas de parede fina; pós-capilares descritas como sítio de trocas em fisiologia) — questão retirada pelo axioma.
+- CORRIGIDO [fora da lista] Comentários de tec_2189343 e tec_739957 eram de outras questões (gabarito do comentário divergia) — reescritos conforme o enunciado e o gabarito do banco.
+- Questão retirada: tec_1902633 — alternativa B também defensável.
+- Registro: Fixação com 2 questões.
+
+## `biologia/esqueleto-apendicular-inferior-cintura-pelvica-membros`
+- CORRIGIDO [MEDIA] Bacia formada só pelos dois ossos do quadril — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis ("pelvis consists of four bones": dois ossos do quadril, sacro e cóccix) — cintura = um osso do quadril de cada lado; bacia = os quatro ossos.
+- CORRIGIDO [MEDIA] Entorse como causa frequente de fratura bimaleolar — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints (lesão mais comum = entorse em inversão; fratura só nas torções forçadas) — frase refeita.
+- Não tratada [BAIXA] prótese no colo do fêmur e ângulo subpúbico (dúvida de baixa prioridade).
+
+## `biologia/pantanal-ecossistemas-transicao-formacoes-florestais`
+- CORRIGIDO [MEDIA] Mata das Araucárias tratada como ecótono — prova: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm (art. 2º: "Floresta Ombrófila Mista, também denominada de Mata de Araucárias" integra o bioma Mata Atlântica) — objetivo, frase de abertura do quadro, nó do diagrama, texto e nó do mapa da seção.
+- CORRIGIDO [MEDIA] Manguezal "protegido integralmente" sem a exceção — prova: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm (art. 4º, VII; art. 8º, § 2º) — bizu com a exceção de regularização fundiária de interesse social.
+- CORRIGIDO [ALTA, dúvida] Porção boliviana e paraguaia chamada de Chaco — prova: https://www.pew.org/pt/research-and-analysis/fact-sheets/2024/08/why-south-americas-pantanal-and-gran-chaco-region-is-crucial-to-conserve (≈80% do Pantanal no Brasil, resto na Bolívia e no Paraguai) e https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1138084/1/PL-Caracteristicas-biofisicas-Chaco-2021.pdf (Chaco é savana estépica que entra no sul do Pantanal) — frase refeita.
+- Não tratada [MEDIA] contagens de répteis, aves e mamíferos (dúvida de média prioridade; sem fonte primária aberta).
+
+## `biologia/tecido-epitelial-tecnicas-histologicas`
+- CORRIGIDO [MEDIA] Cúbico e colunar estratificados "apenas" em ductos sudoríparos e salivares — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue (Fig. 4.8: cúbico em sudoríparas, salivares e mamárias; colunar nas uretras e ductos de algumas glândulas) — item da lista.
+- CORRIGIDO [MEDIA] Mamárias entre as glândulas que secretam em cavidades viscerais — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system (ductos lactíferos se abrem na superfície do mamilo) — movidas para o grupo da superfície externa.
+- Não tratada [BAIXA] epiderme "exemplo exclusivo" e axilares apócrinas.
+- Registro: Fixação com 3 questões (aviso antigo, não alterado).
+
+## `biologia/ombro-joelho-quadril-cotovelo`
+- CORRIGIDO [MEDIA] Labrum glenoidal "aumenta o espaço de movimento" — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints (lábio de fibrocartilagem que aprofunda levemente a cavidade glenoide) — frase refeita.
+- CORRIGIDO [BAIXA] Ligamento da cabeça do fêmur e transverso do acetábulo "com nome dos ossos" — prova: mesma página (capsulares: iliofemoral, pubofemoral, isquiofemoral; ligamento da cabeça do fêmur frouxo, leva artéria) — só os três capsulares têm nome dos ossos.
+- Não tratada [BAIXA] ligamento poplíteo (oblíquo × arqueado).
+- Avisos antigos do validador (coincidência de 10 palavras no labrum acetabular; item 2.5b) não foram criados por esta correção.
+
+## `biologia/articulacoes-tipos-estrutura-articulacoes-coluna`
+- CORRIGIDO [MEDIA] Membrana sinovial "com fina camada de células epiteliais" — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues (membrana de tecido conjuntivo, "formed solely from connective tissue"; fibroblastos da camada interna liberam hialuronano) — frase refeita.
+- Não tratada [BAIXA] função igual para todas as classes; sinoviais só nas extremidades dos ossos longos.
+
+## `biologia/biotecnologia-molecular-engenharia-genetica`
+- CORRIGIDO [MEDIA] Lei de Lambert-Beer sem a concentração — prova: https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Spectroscopy/Electronic_Spectroscopy/Electronic_Spectroscopy_Basics/The_Beer-Lambert_Law (A = ε c l) — frase com a concentração e a fórmula.
+- Não tratada [BAIXA] nanoporos "quarta geração" e insulina de 1978 com cDNA.
+- Registro: Fixação com 2 questões (aviso antigo, não alterado).
+
+## `biologia/ciclo-celular-divisao-mitose`
+- CORRIGIDO [MEDIA] G0 como quiescência sempre permanente — prova: https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle (G0 temporário por condições do ambiente; permanente em neurônios e músculo cardíaco maduros) — texto e nó do diagrama.
+- CORRIGIDO [fora da lista] tec_2178038 (pede a INCORRETA) tinha "Correta" nas quatro afirmativas verdadeiras — notas refeitas: "Correta" só no gabarito C.
+
+## `biologia/divisoes-coluna-vertebral-caixa-toracica`
+- CORRIGIDO [MEDIA] Cartilagens da 8ª à 10ª costela ligadas todas à 7ª — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage ("attached to the cartilage of the next higher rib") — texto e nó do diagrama.
+- Não tratada [BAIXA] veias vertebrais, colar rígido e costelas nos processos transversos.
+
+## `biologia/esqueleto-apendicular-superior-cintura-escapular-membros`
+- CORRIGIDO [MEDIA] Oposição do polegar atribuída às duas falanges — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements (oposição na primeira articulação carpometacarpal, em sela) — texto e nó do diagrama.
+- Registro: Fixação com 2 questões (aviso antigo, não alterado).
+
+## `biologia/esquistossomose-mansonica-mecanismos-imunidade`
+- CORRIGIDO [MEDIA] Imunidade passiva artificial reduzida a soros heterólogos — prova: https://www.msdmanuals.com/pt/profissional/doenças-infecciosas/imunização/imunização-passiva (imunoglobulina humana, globulina hiperimune, antissoros animais e monoclonais como nirsevimabe) — soros como exemplo principal, mais imunoglobulinas humanas e monoclonais.
+
+## `biologia/infeccoes-bacterianas-importancia-medica-principais-protozooses`
+- CORRIGIDO [MEDIA] Fase crônica de Chagas como cardiomegalia e megas em todos — prova: https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (até um terço dos crônicos com alterações cardíacas; 1 em 10 digestivas, neurológicas ou mistas) — texto e nó do diagrama com a proporção.
+- Não tratada [MEDIA] método de Willis "para cistos leves" (dúvida de média prioridade; sem fonte primária aberta).
+
+## `biologia/introducao-biologia-molecular-acidos-nucleicos`
+- CORRIGIDO [MEDIA] Termo "efeito hipercromômico" inexistente — prova: https://pt.wikipedia.org/wiki/Hipercromicidade (hipercromicidade = aumento da absorvância) — "efeito hipercrômico, ou hipercromicidade".
+- Não tratada [MEDIA/BAIXA] pseudouridina ao lado da inosina na oscilação; estabilidade "termodinâmica" × química do 2'-OH.
+- Registro: Fixação com 1 questão (aviso antigo, não alterado).
+
+## `biologia/principais-verminoses-humanas-nematelmintos-complexo-teniase`
+- CORRIGIDO [MEDIA] Oncosferas eclodindo no estômago do hospedeiro intermediário — prova: https://www.cdc.gov/dpdx/taeniasis/index.html ("In the animal's intestine, the oncospheres hatch") — "no intestino do animal".
+
+## `biologia/processo-respiratorio-hematose-regulacao-bulbar`
+- CORRIGIDO [MEDIA] Ligação do CO à hemoglobina "praticamente irreversível" — prova: https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning (COHb cai após a exposição; meia-vida ≈ 4,5 h em ar ambiente e 1,5 h com O₂ a 100%) — quadro "pegadinha" e comentário da Fixação.
+
+## `biologia/sistema-digestorio-cavidade-abdominal-boca-faringe`
+- CORRIGIDO [MEDIA] Camada muscular do tubo dada como lisa sem ressalva — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus (faringe de músculo esquelético; esôfago: terço superior esquelético, médio misto, inferior liso) — frase com a ressalva.
+- CORRIGIDO [MEDIA, dúvida] tec_1429640: pede a sequência "correta", mas todas as alternativas, inclusive o gabarito B, omitem o estômago — questão retirada pelo axioma.
+- Questão retirada: tec_1429640 — sequência sem o estômago em todas as alternativas.
+- Registro: Fixação com 2 questões. Aviso antigo do item 2.5f não foi criado por esta correção.
+
+## `biologia/sistema-endocrino-hormonios-glandulas-obesidade`
+- CORRIGIDO [MEDIA] "neurohipófise"/"adenohipófise" apresentadas como grafias alternativas — prova: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm (Base XVI, 1º, a: hífen quando o segundo elemento começa por h) — frase diz que as formas sem hífen aparecem em provas, mas estão fora da norma.
+- Avisos antigos do validador (parte "Como a banca cobra" curta; item 2.5h) não foram criados por esta correção.
+
+## `biologia/gastrulacao-folhetos-embrionarios-anexos`
+- CORRIGIDO [BAIXA] Placenta "exclusiva dos eutérios" — prova: https://openstax.org/books/biology-2e/pages/29-6-mammals (marsupiais: "yolk-sac placenta"; eutérios: "chorioallantoic placenta") — placenta corioalantoica típica dos eutérios; marsupiais com placenta vitelínica de curta duração.
+- CORRIGIDO [MEDIA, dúvida] Neurulação "ao redor da quarta semana" × início na terceira na Fixação — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development (neurulação segue a gastrulação da terceira semana; pregas convergem no tubo neural durante a quarta) — texto: placa neural ao fim da terceira semana, tubo neural fechado na quarta; Fixação e diagrama ficaram coerentes.
+
+## `biologia/pelos-unhas-processo-biologico-cicatrizacao`
+- CORRIGIDO [BAIXA] Nomes dos tipos de fio ("Lisotríquio", "Cinotríquio", "Ulótrio") — prova: https://en.wiktionary.org/wiki/cymotrichous (gr. kŷma "onda" + thrix "cabelo"; esp. "cimótrico") — nós do diagrama: leiótrico, cimótrico, ulótrico.
+- Não tratada [MEDIA] cabelos claros com predomínio de feomelanina (dúvida de média prioridade; sem fonte primária aberta). [BAIXA] leito ungueal, locais sem pelos, contração da ferida.
+- Registro: Fixação com 2 questões (aviso antigo, não alterado).

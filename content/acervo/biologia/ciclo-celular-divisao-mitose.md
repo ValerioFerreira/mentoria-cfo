@@ -33,12 +33,12 @@ flowchart TD
     G1 --> S["Fase S: Replicação Semiconservativa do DNA e Duplicação do Centrossomo"]
     S --> G2["Fase G2: Checagem do DNA e Síntese de Tubulina"]
     G2 --> M["Fase M: Mitose (Divisão Nuclear) e Citocinese (Divisão Citoplasmática)"]
-    G1 -.->|Ponto de Restrição: Saída do Ciclo| G0["Fase G0: Quiescência Metabólica (ex.: Neurônios e Miócitos)"]
+    G1 -.->|Ponto de Restrição: Saída do Ciclo| G0["Fase G0: Quiescência temporária ou permanente (ex. permanente: neurônios e miócitos)"]
 ```
 
 A interfase é dividida em três fases coordenadas:
 
-- **Fase G1 (Gap 1 ou primeiro intervalo)**: período que se segue imediatamente à divisão celular anterior. A célula recém-formada absorve nutrientes, cresce em volume citoplasmático, duplica organelas membranosas e realiza intensa transcrição de RNA e síntese protéica. Determinadas células altamente diferenciadas (como os neurônios adultos e as fibras musculares esqueléticas) saem do ciclo e entram em **G0**, estado de quiescência permanente no qual desempenham suas funções sem se dividir.
+- **Fase G1 (Gap 1 ou primeiro intervalo)**: período que se segue imediatamente à divisão celular anterior. A célula recém-formada absorve nutrientes, cresce em volume citoplasmático, duplica organelas membranosas e realiza intensa transcrição de RNA e síntese protéica. Determinadas células altamente diferenciadas (como os neurônios adultos e as fibras musculares esqueléticas) saem do ciclo e entram em **G0**, estado de quiescência em que desempenham suas funções sem se dividir. Para elas o G0 é permanente; outras células entram em G0 só temporariamente (por falta de nutrientes ou de sinais de crescimento, por exemplo) e podem voltar ao ciclo quando as condições mudam.
 - **Fase S (Síntese)**: momento crucial no qual ocorre a **replicação semiconservativa do DNA**. A quantidade de material genético dobra (passando de 2C para 4C na notação de conteúdo de DNA), embora o número de cromossomos permaneça constante (46 cromossomos na espécie humana). Cada cromossomo passa a ser constituído por duas cópias idênticas denominadas **cromátides-irmãs**, mantidas unidas no centrômero por anéis de proteínas coesinas. Concomitantemente, ocorre a duplicação do centrossomo celular.
 - **Fase G2 (Gap 2 ou segundo intervalo)**: intervalo final da interfase. A célula sintetiza proteínas estruturais necessárias para a movimentação cromossômica (com destaque para a tubulina do fuso mitótico), armazena energia em ATP e confere a integridade do DNA recém-duplicado antes de autorizar o ingresso na divisão nuclear.
 

@@ -104,7 +104,7 @@ Dentre os principais troncos venosos destacam-se:
 - **Veia Cava Superior:** reúne o fluxo da cabeça, pescoço e membros superiores via veias jugulares e subclávias.
 - **Veia Cava Inferior:** drena membros inferiores, órgãos pélvicos e abdominais para o átrio direito.
 - **Veias Pulmonares:** quatro vasos que trazem sangue oxigenado dos pulmões ao átrio esquerdo.
-- **Veias Safenas:** trajetos superficiais nos membros inferiores que deságuam na veia femoral.
+- **Veias Safenas:** trajetos superficiais nos membros inferiores; a safena magna deságua na veia femoral e a safena parva, na veia poplítea.
 - **Veia Porta-Hepática:** conduz sangue do tubo digestório ao fígado.
 
 > [!bizu] O Sistema Porta-Hepático

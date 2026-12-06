@@ -63,9 +63,9 @@ As características morfológicas do cabelo integram as funções vitais dos ser
 ```mermaid Tipologia e Formato da Haste Capilar
 flowchart TD
     T["Formato do Fio de Cabelo"]
-    T --> L["Cabelo Liso (Lisotríquio)<br>Folículo circular / haste cilíndrica"]
-    T --> O["Cabelo Ondulado (Cinotríquio)<br>Folículo oval / haste elíptica"]
-    T --> C["Cabelo Crespo (Ulótrio)<br>Folículo elíptico curvado / haste achatada"]
+    T --> L["Cabelo Liso (Leiótrico)<br>Folículo circular / haste cilíndrica"]
+    T --> O["Cabelo Ondulado (Cimótrico)<br>Folículo oval / haste elíptica"]
+    T --> C["Cabelo Crespo (Ulótrico)<br>Folículo elíptico curvado / haste achatada"]
 ```
 
 > [!esquema] Pigmentação Capilar e Envelhecimento

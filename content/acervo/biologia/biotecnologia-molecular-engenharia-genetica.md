@@ -27,7 +27,7 @@ A Biotecnologia Molecular e a Engenharia Genética constituem a fronteira das ci
 
 Após a extração de ácidos nucleicos, é fundamental quantificar a massa molecular obtida. Também se deve inspecionar o grau de pureza da preparação. A presença de impurezas celulares ou solventes residuais compromete a ação das DNA polimerases em etapas posteriores.
 
-A **espectrofotometria UV** baseia-se na absorção de luz pelas bases nitrogenadas aromáticas. O pico máximo de absorção ocorre no comprimento de onda de 260 nanômetros (A260). A concentração do ácido nucleico é calculada pela **Lei de Lambert-Beer**. Essa lei estabelece a proporcionalidade entre absorbância óptica, coeficiente de absorção e espessura da cubeta.
+A **espectrofotometria UV** baseia-se na absorção de luz pelas bases nitrogenadas aromáticas. O pico máximo de absorção ocorre no comprimento de onda de 260 nanômetros (A260). A concentração do ácido nucleico é calculada pela **Lei de Lambert-Beer**. Essa lei diz que a absorbância é proporcional ao produto do coeficiente de absorção, da concentração e da espessura da cubeta: A = ε · c · l.
 
 A pureza do DNA extraído é avaliada pela razão espectrofotométrica entre 260 nm e 280 nm (A260/A280). As proteínas celulares contêm resíduos aromáticos que absorvem fortemente em 280 nm. Amostras de DNA de fita dupla puras apresentam razão A260/A280 entre 1,8 e 2,0. Razões abaixo de 1,7 revelam contaminação proteica ou fenólica. Razões acima de 2,0 sugerem a presença indesejada de RNA residual.
 

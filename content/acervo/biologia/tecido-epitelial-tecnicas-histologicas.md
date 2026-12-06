@@ -193,7 +193,7 @@ Possuem uma única camada de células repousando sobre a membrana basal:
 Compostos por duas ou mais camadas sobrepostas de células. O nome do epitélio reflete a forma geométrica das células situadas na **camada mais superficial**:
 - **Pavimentoso estratificado queratinizado:** as camadas superficiais perdem os núcleos e enchem-se de queratina insolúvel, formando uma barreira impermeável e seca contra desidratação e abrasão. Exemplo exclusivo: **epiderme da pele**;
 - **Pavimentoso estratificado não queratinizado:** conserva células vivas e núcleos até a superfície, mantendo-se lubrificado por secreções glandulares. Exemplos: mucosa bucal, faringe, esôfago, vagina e canal anal;
-- **Cúbico e colunar estratificados:** raros no organismo humano, encontrados apenas em ductos excretores de maior calibre de glândulas sudoríparas e salivares.
+- **Cúbico e colunar estratificados:** raros no organismo humano. O cúbico estratificado aparece em ductos de glândulas sudoríparas, salivares e mamárias; o colunar estratificado, na uretra e em ductos de algumas glândulas.
 
 ### Epitélios especiais: pseudoestratificado e de transição
 
@@ -233,7 +233,7 @@ flowchart TD
 
 ### Classificação quanto ao destino do produto de secreção
 
-1. **Glândulas exócrinas:** mantêm conexão direta com o epitélio originário por meio de **ductos excretores**. Conduzem seus produtos para uma superfície corporal externa (glândulas sudoríparas e sebáceas) ou para o interior de cavidades viscerais ocas (glândulas salivares, gástricas e mamárias). Estruturalmente, dividem-se em **parênquima** (porção epitelial funcional produtora da secreção) e **estroma** (tecido conjuntivo de sustentação que conduz vasos e nervos);
+1. **Glândulas exócrinas:** mantêm conexão direta com o epitélio originário por meio de **ductos excretores**. Conduzem seus produtos para uma superfície corporal externa (glândulas sudoríparas, sebáceas e mamárias, cujos ductos se abrem no mamilo) ou para o interior de cavidades viscerais ocas (glândulas salivares e gástricas). Estruturalmente, dividem-se em **parênquima** (porção epitelial funcional produtora da secreção) e **estroma** (tecido conjuntivo de sustentação que conduz vasos e nervos);
 2. **Glândulas endócrinas:** perdem completamente a ligação com o epitélio de origem e não possuem ductos. Seus produtos, denominados **hormônios**, são lançados diretamente no espaço intersticial e absorvidos pela rede capilar sanguínea, alcançando órgãos-alvo distantes. Subdividem-se morfologicamente em:
    - **Cordonais:** as células organizam-se em cordões anastomosados circundados por capilares sanguíneos sinusoides (adeno-hipófise, paratireoides, suprarrenais e ilhotas pancreáticas);
    - **Foliculares ou vesiculares:** as células formam esferas ocas (folículos) preenchidas por coloide gelatinoso que armazena precursores hormonais antes da liberação sanguínea (glândula tireoide);

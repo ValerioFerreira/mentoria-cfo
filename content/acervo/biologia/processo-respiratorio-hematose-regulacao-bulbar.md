@@ -115,7 +115,7 @@ A liberação de oxigênio nos tecidos é favorecida pelo **efeito Bohr**. Tecid
 A curva de dissociação da oxiemoglobina tem formato sigmoide (em forma de S). Essa geometria reflete a cooperatividade da ligação do oxigênio. Quando a primeira molécula de O₂ se liga ao ferro, as outras três subunidades aumentam sua afinidade. Mesmo se a PO₂ alveolar cair de 100 para 60 mmHg (como em elevadas altitudes), a saturação da hemoglobina mantém-se em cerca de 90%. Esse platô de segurança resguarda o aporte de oxigênio ao encéfalo e miocárdio em ambientes rarefeitos.
 
 > [!pegadinha] Intoxicação por Monóxido de Carbono
-> O monóxido de carbono (CO) liga-se aos mesmos sítios de ferro da hemoglobina. Ele forma a **carboxiemoglobina (HbCO)**. A afinidade da hemoglobina pelo CO é cerca de 200 vezes maior que pelo oxigênio. Essa ligação é praticamente irreversível. Ela bloqueia os sítios de O₂ e causa asfixia química grave. Esse risco é frequente em incêndios e queima de combustíveis.
+> O monóxido de carbono (CO) liga-se aos mesmos sítios de ferro da hemoglobina. Ele forma a **carboxiemoglobina (HbCO)**. A afinidade da hemoglobina pelo CO é cerca de 200 vezes maior que pelo oxigênio. A ligação é forte, mas reversível: o CO sai lentamente da hemoglobina (meia-vida de cerca de 4,5 h em ar ambiente e de cerca de 1,5 h com oxigênio a 100%, por isso a vítima recebe oxigênio). Enquanto isso, ele bloqueia os sítios de O₂ e causa asfixia química grave. Esse risco é frequente em incêndios e queima de combustíveis.
 
 ## O Transporte de Gás Carbônico no Sangue
 

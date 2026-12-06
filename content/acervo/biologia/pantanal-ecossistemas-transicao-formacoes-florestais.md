@@ -19,13 +19,13 @@ O território brasileiro encerra formações ecológicas singulares. Dentre essa
 > [!objetivos]
 > - Caracterizar o Pantanal quanto à bacia do Alto Paraguai e seu pulso de inundação.
 > - Compreender o Pantanal como mosaico de biomas e avaliar sua fauna e conservação.
-> - Analisar os ecossistemas de transição: manguezais, marismas, Cocais e Araucárias.
+> - Analisar os ecossistemas de transição (manguezais, marismas e Cocais) e a Mata das Araucárias.
 > - Dominar a definição de floresta e a estratificação vertical de copas e sub-bosque.
 > - Diferenciar as florestas ombrófilas das florestas estacionais brasileiras.
 
 ## O Bioma Pantanal: A Maior Planície Inundável (8.6 Pantanal)
 
-O Pantanal ocupa cerca de 150 mil quilômetros quadrados no Brasil. Abrange parcelas de Mato Grosso e Mato Grosso do Sul (1,7% do território nacional). É o bioma de menor extensão territorial do país. Apesar disso, constitui a maior área úmida continental contínua de água doce do planeta. O bioma prolonga-se pelo norte do Paraguai e leste da Bolívia. Nesses países vizinhos, a região recebe o nome de Chaco.
+O Pantanal ocupa cerca de 150 mil quilômetros quadrados no Brasil. Abrange parcelas de Mato Grosso e Mato Grosso do Sul (1,7% do território nacional). É o bioma de menor extensão territorial do país. Apesar disso, constitui a maior área úmida continental contínua de água doce do planeta. O bioma prolonga-se pelo norte do Paraguai e leste da Bolívia. Nesses países também se chama Pantanal (cerca de 80% dele fica no Brasil). A oeste e ao sul, faz contato com o Chaco, savana estépica de outro domínio que penetra o sul do Pantanal brasileiro.
 
 ```mermaid Dinâmica do Pulso de Inundação Pantaneiro
 flowchart LR
@@ -81,14 +81,14 @@ O Pantanal convive com novas pressões ambientais:
 
 ## Ecossistemas de Transição e Zonas Costeiras (8.7 Ecossistemas de transição)
 
-Zonas de contato entre ecossistemas distintos denominam-se **ecótonos**. No Brasil, esses ambientes abrigam grande biodiversidade:
+Zonas de contato entre ecossistemas distintos denominam-se **ecótonos**. No Brasil, esses ambientes abrigam grande biodiversidade; a Mata das Araucárias entra no quadro como formação regional, não como ecótono:
 
 ```mermaid Principais Ecossistemas de Transição
 flowchart TD
     A["Ecótonos e Transições Nacionais"] --> B["Manguezais (Litoral do AP até SC)"]
     A --> C["Marismas (Litoral sul: SC e RS)"]
     A --> D["Mata dos Cocais (Transição Meio-Norte)"]
-    A --> E["Mata das Araucárias (Planaltos do Sul)"]
+    A --> E["Mata das Araucárias (formação da Mata Atlântica no Sul)"]
 ```
 
 ### Manguezais: Berçários da Vida Marinha
@@ -111,7 +111,7 @@ A vegetação desenvolveu adaptações notáveis para enfrentar esse cenário:
 Os manguezais atuam como berçários biológicos marinhos fundamentais. As raízes emaranhadas fornecem refúgio contra predadores. Alimentam larvas e filhotes de peixes, siris e caranguejos-uçá (*Ucides cordatus*).
 
 > [!bizu] Proteção Legal do Manguezal
-> O Código Florestal (Lei Federal nº 12.651/2012) protege integralmente os manguezais. Eles são classificados como Áreas de Preservação Permanente (APP) em toda a sua área.
+> O Código Florestal (Lei Federal nº 12.651/2012) protege os manguezais. Eles são Áreas de Preservação Permanente (APP) em toda a sua extensão (art. 4º, VII). Exceção do art. 8º, § 2º: onde a função ecológica do manguezal já esteja comprometida, a supressão pode ser autorizada, excepcionalmente, para regularização fundiária de interesse social em área urbana consolidada de baixa renda.
 
 ### Marismas: Pântanos Salgados do Sul
 
@@ -129,7 +129,7 @@ Destacam-se palmeiras de grande porte:
 
 ### Mata das Araucárias: A Floresta Subtropical
 
-A Mata das Araucárias (Floresta Ombrófila Mista) ocupa os planaltos do Paraná, Santa Catarina e Rio Grande do Sul. O clima é subtropical úmido, com geadas no inverno e chuvas regulares o ano todo.
+A Mata das Araucárias (Floresta Ombrófila Mista) ocupa os planaltos do Paraná, Santa Catarina e Rio Grande do Sul. Não é ecótono: a Lei nº 11.428/2006 a inclui entre as formações florestais do bioma Mata Atlântica. O clima é subtropical úmido, com geadas no inverno e chuvas regulares o ano todo.
 
 A conífera nativa pinheiro-do-paraná (*Araucaria angustifolia*) domina a cobertura com copas em taça. Suas sementes nuas são os nutritivos **pinhões**. A **gralha-azul** (*Cyanocorax caeruleus*) enterra pinhões na terra, permitindo que as sementes germinem. A exploração predatória de madeira no século passado reduziu a floresta a menos de 3% da cobertura original.
 
@@ -219,7 +219,7 @@ As **florestas estacionais** enfrentam alternância anual entre estação chuvos
 ```mermaid Síntese do Pantanal, Transições e Florestas
 flowchart TD
     A["Pantanal, Ecótonos e Florestas"] --> B["Pantanal: Planície Inundável do Alto Paraguai"]
-    A --> C["Ecótonos: Manguezais, Marismas, Cocais e Araucárias"]
+    A --> C["Ecótonos: Manguezais, Marismas e Cocais; Araucárias na Mata Atlântica"]
     A --> D["Classificação Florestal: Ombrófilas e Estacionais"]
     B --> E["Pulso de Cheias: Alta Biomassa, Tuiuiú e Fogo"]
     C --> F["Berçários Litorâneos: Solos Anóxicos e Pneumatóforos"]

@@ -154,7 +154,7 @@ O enrolamento assimétrico da hélice delimita dois sulcos: o sulco maior e o su
 
 ## Topologia, Desnaturação e Renaturação do DNA
 
-As duas fitas de DNA podem ser separadas sem clivar as ligações covalentes fosfodiéster por meio da desnaturação térmica. O aquecimento ou soluções alcalinas rompem as pontes de hidrogênio e desfazem o empilhamento. A dissociação acarreta aumento na absorbância ultravioleta a 260 nm (efeito hipercromômico), pois fitas simples absorvem mais radiação.
+As duas fitas de DNA podem ser separadas sem clivar as ligações covalentes fosfodiéster por meio da desnaturação térmica. O aquecimento ou soluções alcalinas rompem as pontes de hidrogênio e desfazem o empilhamento. A dissociação acarreta aumento na absorbância ultravioleta a 260 nm (efeito hipercrômico, ou hipercromicidade), pois fitas simples absorvem mais radiação.
 
 A estabilidade da molécula é sintetizada pela temperatura de fusão (Tm), que corresponde ao limiar térmico no qual 50% das fitas encontram-se desnaturadas. Como pares G-C contêm três pontes de hidrogênio e fortes interações de empilhamento, amostras ricas em G-C possuem valores mais altos de Tm. Sob resfriamento gradativo ocorre renaturação (anelamento), princípio basilar da hibridação molecular e da PCR.
 

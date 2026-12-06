@@ -73,7 +73,7 @@ flowchart LR
   - Fileira Proximal: **Escafoide**, **Semilunar**, **Piramidal** e **Pisiforme** (sesamoide anterior sobre o piramidal). O escafoide e o semilunar articulam-se com o rádio no punho.
   - Fileira Distal: **Trapézio**, **Trapezoide**, **Capitato** (o maior carpal) e **Hamato** (com hâmulo saliente).
 - **Metacarpo (Palma):** cinco ossos metacarpais numerados de I a V do polegar ao mínimo. Suas cabeças distais formam os nós dos dedos ao fechar o punho.
-- **Falanges (Dedos):** catorze falanges no total. Os dedos de II a V contêm três falanges cada (proximal, média e distal). O **polegar (dedo I)** possui apenas duas falanges (proximal e distal), viabilizando o movimento de oponência para preensão de pinça.
+- **Falanges (Dedos):** catorze falanges no total. Os dedos de II a V contêm três falanges cada (proximal, média e distal). O **polegar (dedo I)** possui apenas duas falanges (proximal e distal). A oponência, que permite a pinça de precisão, não vem das falanges: é produzida pela primeira articulação carpometacarpal, em sela, entre o trapézio e o primeiro metacarpal.
 
 > [!atencao] Fratura do Escafoide e Risco de Necrose
 > O osso escafoide é o carpal mais comumente fraturado em quedas com apoio da mão estendida. Como seu suprimento sanguíneo arterial penetra pelo polo distal em fluxo retrógrado, fraturas na porção média podem interromper a nutrição do polo proximal, originando necrose avascular e sequelas funcionais graves.
@@ -94,7 +94,7 @@ flowchart TD
     EAS --> CE["Cintura Escapular<br>Clavícula esternal e escápula com cavidade glenoide"]
     EAS --> BR["Braço e Antebraço<br>Úmero, rádio rotatório lateral e ulna com olécrano"]
     EAS --> MA["Punho e Mão<br>Oito carpais, cinco metacarpais e catorze falanges"]
-    EAS --> OP["Pinça de Precisão<br>Polegar com duas falanges e movimento de oposição"]
+    EAS --> OP["Pinça de Precisão<br>Oposição do polegar pela articulação carpometacarpal em sela"]
 ```
 
 ### Para fixar

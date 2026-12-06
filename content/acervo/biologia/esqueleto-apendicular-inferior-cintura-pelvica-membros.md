@@ -24,7 +24,7 @@ O esqueleto apendicular inferior compreende a cintura pélvica e os membros infe
 
 ## A Cintura Pélvica e o Dimorfismo Sexual
 
-A cintura pélvica fixa os membros inferiores ao esqueleto axial. Ela transfere o peso do tronco para o solo. Também protege a bexiga urinária, órgãos reprodutores e o reto. A bacia é formada por dois **ossos do quadril** unidos anteriormente pela **sínfise púbica**. Posteriormente, unem-se ao sacro pelas articulações sacroilíacas.
+A cintura pélvica fixa os membros inferiores ao esqueleto axial. Ela transfere o peso do tronco para o solo. Também protege a bexiga urinária, órgãos reprodutores e o reto. Cada lado da cintura é um **osso do quadril**; os dois se unem anteriormente pela **sínfise púbica** e, posteriormente, ao sacro pelas articulações sacroilíacas. A bacia (pelve óssea) é o conjunto dos dois ossos do quadril, do sacro e do cóccix.
 
 Cada osso do quadril resulta da fusão de três ossos embrionários:
 - **Ílio:** componente superior em forma de leque. Sua borda forma a **crista ilíaca**. Termina anteriormente na espinha ilíaca ântero-superior.
@@ -76,7 +76,7 @@ O esqueleto da perna compreende dois ossos paralelos interligados por membrana i
 - **Tíbia:** osso medial robusto da perna. Suporta todo o peso transmitido pelo fêmur. Seus côndilos superiores articulam-se com os meniscos do joelho. Na diáfise exibe a tuberosidade anterior e a crista tibial subcutânea. Distalmente projeta o **maléolo medial**, saliência interna do tornozelo.
 - **Fíbula:** osso lateral delgado. Não suporta carga axial direta do corpo. Serve para fixação de tendões musculares e forma o **maléolo lateral**, estabilizando o tornozelo externamente.
 
-No tornozelo, o maléolo medial da tíbia e o maléolo lateral da fíbula formam a pinça maleolar. Esse encaixe abraça a tróclea do tálus. Essa articulação viabiliza a flexão dorsal e plantar do pé. Entorses com torção forçada geram fraturas bimaleolares frequentes.
+No tornozelo, o maléolo medial da tíbia e o maléolo lateral da fíbula formam a pinça maleolar. Esse encaixe abraça a tróclea do tálus. Essa articulação viabiliza a flexão dorsal e plantar do pé. O tornozelo é a articulação mais lesada do corpo, quase sempre por entorse em inversão (lesão de ligamentos); nas torções mais violentas, a força pode fraturar um ou os dois maléolos (fratura bimaleolar).
 
 ```mermaid Arquitetura Esquelética do Pé
 flowchart LR

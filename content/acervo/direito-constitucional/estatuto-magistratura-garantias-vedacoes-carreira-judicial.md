@@ -35,8 +35,8 @@ flowchart LR
 
 O ingresso na carreira da magistratura ocorre no cargo de juiz substituto. O art. 93, I, da Carta Magna determina a realização de concurso público de provas e títulos, com a participação obrigatória da Ordem dos Advogados do Brasil em todas as suas fases. O candidato deve ser bacharel em direito e comprovar, no momento da inscrição definitiva, no mínimo três anos de atividade jurídica privativa ou regular. Essa exigência temporal visa resguardar a maturidade profissional e o conhecimento prático daqueles que irão ingressar na prestação da jurisdição.
 
-> [!jurisprudencia] STF, Ação Direta de Inconstitucionalidade 3.460: Momento da Atividade Jurídica
-> O Supremo Tribunal Federal consolidou o entendimento vinculante de que o preenchimento do requisito de três anos de atividade jurídica deve ser demonstrado na data da inscrição definitiva no concurso público, e não no momento da posse ou da inscrição preliminar. A atividade jurídica abrange o efetivo exercício da advocacia, de cargos privativos de bacharel em direito ou de funções públicas que demandem uso preponderante de conhecimento jurídico.
+> [!jurisprudencia] STF, RE 655.265 (repercussão geral, 2016): Momento da Atividade Jurídica
+> Para a magistratura, o Supremo Tribunal Federal fixou que o requisito de três anos de atividade jurídica (art. 93, I) deve ser demonstrado na data da inscrição definitiva no concurso público, e não no momento da posse ou da inscrição preliminar. Para o Ministério Público, a mesma orientação já tinha sido adotada na ADI 3.460. A atividade jurídica abrange o efetivo exercício da advocacia, de cargos privativos de bacharel em direito ou de funções públicas que demandem uso preponderante de conhecimento jurídico.
 
 ### Independência Judicial: Dimensões Interna e Externa
 
@@ -96,7 +96,7 @@ A inamovibilidade não é absoluta. A Constituição Federal autoriza a moviment
 
 A garantia da irredutibilidade impede que os vencimentos ou subsídios dos magistrados sejam diminuídos por ato discricionário dos poderes políticos. A irredutibilidade protege o valor nominal da remuneração contra cortes direcionados ou retaliações legislativas. Contudo, ela não impede a incidência das regras constitucionais tributárias de caráter geral, como o Imposto sobre a Renda da Pessoa Física (IRPF) e a contribuição previdenciária oficial.
 
-Da mesma forma, a irredutibilidade submete-se expressamente ao teto remuneratório constitucional fixado pelo art. 37, XI, da Carta da República. O limite remuneratório máximo no Poder Judiciário corresponde ao subsídio mensal recebido em espécie pelos Ministros do Supremo Tribunal Federal. Valores percebidos a título de parcelas de natureza estritamente indenizatória previstas em lei não entram no cômputo desse teto remuneratório.
+Da mesma forma, a irredutibilidade submete-se expressamente ao teto remuneratório constitucional fixado pelo art. 37, XI, da Carta da República. O limite remuneratório máximo no Poder Judiciário corresponde ao subsídio mensal recebido em espécie pelos Ministros do Supremo Tribunal Federal. Dentro dele, o art. 93, V, escalona a carreira: os Ministros dos Tribunais Superiores recebem 95% do subsídio do STF, e o subsídio dos demais magistrados não pode passar de 95% do subsídio dos Ministros dos Tribunais Superiores. Valores percebidos a título de parcelas de natureza estritamente indenizatória previstas em lei não entram no cômputo desse teto remuneratório.
 
 | Garantia Constitucional | Regra Geral de Aplicação | Hipótese Excepcional de Flexibilização | Órgão ou Instrumento Competente |
 |---|---|---|---|
@@ -127,7 +127,7 @@ flowchart TD
 
 A vedação ao exercício de outro cargo ou função comporta uma única exceção constitucional: o magistrado pode acumular seu cargo jurisdicional com **uma única função de magistério** (ensino universitário ou técnico), desde que haja estrita compatibilidade de horários e não ocorra prejuízo à prestação jurisdicional. Qualquer outra acumulação com cargos técnicos, científicos ou comissionados é nula de pleno direito.
 
-A proibição de dedicação à atividade político-partidária é rigorosa. O juiz não pode manter filiação a partido político, não pode disputar pleitos eletivos enquanto estiver na ativa nem pode manifestar apoio público ou preferência eleitoral por candidatos. Para concorrer a mandato eletivo, o magistrado togado que ingressou na carreira antes da EC 45/2004 deve se afastar, e os que ingressaram após devem obrigatoriamente exonerar-se do cargo público.
+A proibição de dedicação à atividade político-partidária é rigorosa. O juiz não pode manter filiação a partido político, não pode disputar pleitos eletivos enquanto estiver na ativa nem pode manifestar apoio público ou preferência eleitoral por candidatos. Como a filiação partidária é condição de elegibilidade (art. 14, § 3º, V) e a vedação do art. 95, parágrafo único, III, não tem exceção por data de ingresso, o magistrado que quiser concorrer a mandato eletivo precisa antes deixar o cargo.
 
 > [!pegadinha] A Quarentena de Saída nas provas
 > As bancas costumam afirmar que o juiz aposentado fica impedido de advogar em qualquer lugar do território nacional por três anos. Isso é **falso**. A quarentena de saída do art. 95, parágrafo único, V, proíbe o exercício da advocacia apenas **no juízo ou tribunal do qual o magistrado se afastou** por aposentadoria ou exoneração, durante o período de três anos. Ele pode advogar livremente perante outros órgãos judiciais, varas distintas de outras comarcas ou tribunais diversos daquele em que atuava.
@@ -150,11 +150,11 @@ A promoção dos juízes de primeiro grau opera de entrância para entrância, o
 2. **Promoção por Merecimento:**
    - Exige que o magistrado togado conte com pelo menos **dois anos de exercício na respectiva entrância** e figure na **primeira quinta parte da lista de antiguidade** daquela entrância (exceto na ausência de candidatos qualificados que manifestem interesse pela vaga aberta).
    - A promoção por merecimento torna-se **compulsória e obrigatória** para o juiz que figurar por **três vezes consecutivas** ou **cinco vezes alternadas** em listas de merecimento organizadas pelo tribunal.
-   - O merecimento é aferido por critérios objetivos estabelecidos pelo Conselho Nacional de Justiça: desempenho funcional, presteza e segurança na prestação jurisdicional, produtividade quantitativa e frequência com aproveitamento em cursos oficiais de aperfeiçoamento.
+   - O merecimento é aferido conforme o desempenho e por critérios objetivos de produtividade e de presteza na jurisdição, além da frequência e do aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento (art. 93, II, "c", redação da EC 45/2004).
 
 ```mermaid Dinâmica da Promoção por Merecimento
 flowchart TD
-    Req["Requisitos do Art. 93, II: 2 anos na entrância + 1ª quinta parte"] --> Aval["Avaliação Objetiva de Merecimento (Desempenho, Presteza e Cursos)"]
+    Req["Requisitos do Art. 93, II: 2 anos na entrância + 1ª quinta parte"] --> Aval["Avaliação Objetiva de Merecimento (Desempenho, Produtividade, Presteza e Cursos)"]
     Aval --> Lista["Formação de Lista Tríplice pelo Tribunal"]
     Lista --> Voto["Votação Colegiada"]
     
@@ -193,7 +193,7 @@ A regra da residência admite dispensa excepcional: o magistrado pode residir fo
 > - Recusa de promoção por antiguidade: **2/3** dos membros do Tribunal (art. 93, II, d).
 > - Remoção ou disponibilidade compulsória por interesse público: **maioria absoluta** do Tribunal ou do CNJ (art. 93, VIII, redação da EC 103/2019).
 > - Sessões de julgamento administrativo: públicas e com decisões fundamentadas (art. 93, IX e X).
-> - Não vitaliciamento durante o estágio probatório bienal: **maioria absoluta** do Tribunal (art. 95, I).
+> - Não vitaliciamento durante o estágio probatório bienal: **deliberação do Tribunal** a que o juiz estiver vinculado (art. 95, I, que não fixa quórum).
 
 ## Mapa da seção
 

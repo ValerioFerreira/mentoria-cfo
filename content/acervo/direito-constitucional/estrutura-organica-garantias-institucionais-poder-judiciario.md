@@ -123,7 +123,7 @@ A doutrina constitucional especializada classifica os órgãos judiciais sob mú
 
 2. **Quanto ao âmbito federativo:**
    - **Justiça Federal:** abrange todos os ramos da Justiça Especializada (Trabalhista, Eleitoral e Militar da União) e a Justiça Federal comum. O custeio financeiro e o regime jurídico dessas carreiras vinculam-se diretamente à esfera da União.
-   - **Justiça Estadual:** abrange os Tribunais de Justiça e os Juízes de Direito das comarcas estaduais, além da Justiça Militar Estadual (estruturada em Tribunais de Justiça Militar ou Câmaras Militares nos Estados onde o efetivo militar ultrapassa os patamares constitucionais). A Justiça do Distrito Federal e Territórios, embora preste jurisdição local, é organizada e mantida financeiramente pela União por força do art. 21, XIII, da Carta da República.
+   - **Justiça Estadual:** abrange os Tribunais de Justiça e os Juízes de Direito das comarcas estaduais, além da Justiça Militar Estadual (em segundo grau, a cargo do Tribunal de Justiça Militar onde o efetivo passa de vinte mil integrantes e, nos demais Estados, do próprio Tribunal de Justiça, conforme o art. 125, § 3º). A Justiça do Distrito Federal e Territórios, embora preste jurisdição local, é organizada e mantida financeiramente pela União por força do art. 21, XIII, da Carta da República.
 
 > [!pegadinha] Órgãos que Não Integram o Poder Judiciário
 > Atenção recorrente nas bancas de concursos: os Tribunais de Contas da União, dos Estados e dos Municípios **não integram o Poder Judiciário**. Eles atuam como órgãos técnicos independentes que auxiliam o Poder Legislativo no controle externo. Do mesmo modo, o Ministério Público, a Defensoria Pública, a Ordem dos Advogados do Brasil e o Conselho Nacional do Ministério Público (CNMP) constituem funções essenciais à justiça ou conselhos de controle ministerial, jamais figurando como instâncias judiciais do art. 92.
@@ -137,7 +137,7 @@ Para cumprir sua missão institucional sem subordinação fática perante os gov
 
 A autonomia orgânico-administrativa confere aos tribunais o autogoverno funcional. Nos termos do art. 96, I, da Constituição, compete privativamente aos tribunais eleger seus órgãos diretivos (Presidente, Vice-Presidente e Corregedor-Geral), elaborar seus próprios regimentos internos respeitando as diretrizes adjetivas e as prerrogativas de ampla defesa dos litigantes, e organizar seus serviços auxiliares e secretarias cartorárias. Compete-lhes igualmente prover os cargos de juiz de carreira e os cargos de seus servidores por concurso público, conceder licenças, férias e aposentadorias a seus membros, bem como exercer atos de polícia no recinto de suas dependências físicas.
 
-> [!jurisprudencia] STF, ADI 2.321: Iniciativa Reservada para Leis de Organização Judiciária
+> [!esquema] Iniciativa Reservada para Leis de Organização Judiciária (CF, art. 96, II)
 > A deflagração de projetos de lei referentes à organização e divisão judiciárias, à criação e extinção de varas, tribunais ou cargos na magistratura, e à fixação dos vencimentos de seus membros e servidores pertence à iniciativa privativa exclusiva do Poder Judiciário (CF, art. 96, II). Projeto de lei deflagrado por membro do parlamento ou pelo Chefe do Executivo versando sobre tais matérias padece de inconstitucionalidade formal insanável por usurpação de iniciativa legislativa privativa.
 
 Por outro lado, a autonomia financeira do Judiciário assegura a elaboração de suas próprias propostas orçamentárias em harmonia com as diretrizes aprovadas na lei orçamentária prévia. Essa prerrogativa é disciplinada de forma exaustiva pelo art. 99 da Carta Magna:
@@ -145,7 +145,7 @@ Por outro lado, a autonomia financeira do Judiciário assegura a elaboração de
 > [!esquema] Autonomia Orçamentária dos Tribunais (CF/88, art. 99)
 > - **Iniciativa orçamentária:** Os tribunais elaboram suas propostas em harmonia com a LDO.
 > - **Encaminhamento conjunto:** O STF e os Tribunais Superiores enviam suas propostas por seus Presidentes ao Poder Executivo. Os Tribunais de Justiça estaduais submetem suas propostas por seus respectivos Presidentes aos Governadores de Estado.
-> - **Ajuste compulsório pelo Executivo (art. 99, § 4º):** Se os tribunais não encaminharem a proposta no prazo da LDO, o Executivo considerará os valores do orçamento vigente, ajustados aos limites legais. Se a proposta for enviada em desacordo com os limites da LDO, o Executivo promoverá os ajustes necessários para consolidar a Proposta de Lei Orçamentária Anual.
+> - **Ajuste compulsório pelo Executivo (art. 99, §§ 3º e 4º):** Se os tribunais não encaminharem a proposta no prazo da LDO, o Executivo considerará os valores do orçamento vigente, ajustados aos limites legais (§ 3º). Se a proposta for enviada em desacordo com os limites da LDO, o Executivo promoverá os ajustes necessários (§ 4º) para consolidar a Proposta de Lei Orçamentária Anual.
 > - **Duodécimos obrigatórios (art. 168):** Os recursos orçamentários do Judiciário devem ser entregues até o dia 20 de cada mês, em duodécimos, sob pena de crime de responsabilidade do Chefe do Executivo.
 
 ```mermaid Fluxo Constitucional da Proposta Orçamentária do Judiciário
@@ -160,14 +160,14 @@ sequenceDiagram
     alt Proposta dentro dos limites da LDO
         Exec->>Leg: Consolida no Projeto de Lei Orçamentária Anual sem alterações
     else Proposta fora dos limites ou intempestiva
-        Exec->>Exec: Ajusta valores para conformação estrita à LDO (§ 4º)
+        Exec->>Exec: Ajusta valores aos limites da LDO (§ 3º se intempestiva; § 4º se fora dos limites)
         Exec->>Leg: Envia a proposta ajustada ao Legislativo
     end
     Leg->>Exec: Aprova e converte em Lei Orçamentária Anual (LOA)
     Exec->>TJ: Repasse financeiro mensal (duodécimos até dia 20 - art. 168)
 ```
 
-O art. 99, § 5º, da Constituição veda expressamente a realização de despesas ou a assunção de obrigações que extrapolem os créditos orçamentários autorizados pela lei anual, salvo se previamente autorizadas pela via de créditos suplementares ou especiais votados pelo Legislativo. Essa sistemática harmoniza a indispensável independência dos juízes com o princípio federativo da higidez orçamentária e com os limites impostos pela Lei de Responsabilidade Fiscal.
+O art. 99, § 5º, da Constituição proíbe, durante a execução do orçamento, gastar ou assumir obrigações além dos limites fixados na LDO, a menos que haja autorização prévia por créditos suplementares ou especiais. Essa sistemática harmoniza a indispensável independência dos juízes com o princípio federativo da higidez orçamentária e com os limites impostos pela Lei de Responsabilidade Fiscal.
 
 ## Mapa da seção
 

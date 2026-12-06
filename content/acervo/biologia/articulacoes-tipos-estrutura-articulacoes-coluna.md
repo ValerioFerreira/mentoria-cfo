@@ -51,7 +51,7 @@ Os ossos são unidos por cartilagem. Há dois tipos. As **sincondroses**, ou art
 
 ## Articulação sinovial
 
-A articulação sinovial é a mais móvel e a mais complexa. Nas extremidades dos ossos longos, uma **cápsula fibrosa**, rica em colágeno, envolve a junta. Por dentro dela está a **membrana sinovial**, de tecido conjuntivo frouxo com fina camada de células epiteliais, que forma uma cavidade preenchida por **líquido sinovial**. As superfícies dos ossos são recobertas por **cartilagem articular**, uma cartilagem hialina rica em água e sem pericôndrio, que impede o contato direto entre osso e osso.
+A articulação sinovial é a mais móvel e a mais complexa. Nas extremidades dos ossos longos, uma **cápsula fibrosa**, rica em colágeno, envolve a junta. Por dentro dela está a **membrana sinovial**, feita só de tecido conjuntivo (não tem epitélio; sua camada interna de células produz o ácido hialurônico do líquido), que forma uma cavidade preenchida por **líquido sinovial**. As superfícies dos ossos são recobertas por **cartilagem articular**, uma cartilagem hialina rica em água e sem pericôndrio, que impede o contato direto entre osso e osso.
 
 O líquido sinovial lembra uma clara de ovo espessa e existe em pequeno volume. Resulta da filtração do plasma sanguíneo e contém proteínas e ácido hialurônico. Ele **lubrifica** a articulação e **nutre** a cartilagem, que não recebe vasos nem nervos, e retira os resíduos do metabolismo quando a junta se move.
 

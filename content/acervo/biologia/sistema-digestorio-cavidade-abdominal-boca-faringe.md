@@ -34,7 +34,7 @@ O sistema é formado pelo **tubo digestório**, que vai da boca ao ânus, e pela
 | Absorção | Passagem dos nutrientes para o sangue e a linfa | Intestino delgado |
 | Eliminação | Saída das fezes | Intestino grosso e ânus |
 
-A parede do tubo tem camadas semelhantes em quase toda a extensão: mucosa (interna), submucosa, camada muscular e serosa. A musculatura é lisa e produz o **peristaltismo**, onda de contrações que empurra o conteúdo adiante. Em alguns trechos, **esfíncteres** controlam a passagem.
+A parede do tubo tem camadas semelhantes em quase toda a extensão: mucosa (interna), submucosa, camada muscular e serosa. Do terço inferior do esôfago ao reto, a musculatura é lisa e produz o **peristaltismo**, onda de contrações que empurra o conteúdo adiante. Na boca, na faringe, no terço superior do esôfago e no esfíncter externo do ânus ela é esquelética (o terço médio do esôfago é misto). Em alguns trechos, **esfíncteres** controlam a passagem.
 
 ## A cavidade abdominal
 

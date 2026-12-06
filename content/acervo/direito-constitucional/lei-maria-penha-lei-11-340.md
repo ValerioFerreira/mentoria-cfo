@@ -12,13 +12,13 @@ fontes: ["BRASIL. Lei nº 11.340, de 7 de agosto de 2006. Lei Maria da Penha. Di
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "direito-constitucional/c03/s01", "partes": "todas"}]
-blocos: [{"titulo": "Como a banca cobra a Lei Maria da Penha", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Finalidade e Direitos Fundamentais (arts. 1º a 4º)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "O que é \"Violência Doméstica e Familiar\" (arts. 5º e 6º)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "As Cinco Formas de Violência (art. 7º)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Assistência e Atendimento Policial (arts. 8º a 12-D)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Procedimentos Processuais e Juizados Especializados (arts. 13 a 17-A)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Medidas Protetivas de Urgência (arts. 18 a 24-A)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Disposições Transitórias e Finais (arts. 33 a 46)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Jurisprudência Consolidada dos Tribunais Superiores", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Resumo para Revisar", "trecho": "direito-constitucional/c03/s01"}]
+blocos: [{"titulo": "Como a banca cobra a Lei Maria da Penha", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Finalidade e Direitos Fundamentais (arts. 1º a 4º)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "O que é \"Violência Doméstica e Familiar\" (arts. 5º e 6º)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "As Formas de Violência (art. 7º)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Assistência e Atendimento Policial (arts. 8º a 12-D)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Procedimentos Processuais e Juizados Especializados (arts. 13 a 17-A)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Medidas Protetivas de Urgência (arts. 18 a 24-A)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Disposições Transitórias e Finais (arts. 33 a 46)", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Jurisprudência Consolidada dos Tribunais Superiores", "trecho": "direito-constitucional/c03/s01"}, {"titulo": "Resumo para Revisar", "trecho": "direito-constitucional/c03/s01"}]
 ---
 A Lei Maria da Penha (Lei Federal nº 11.340/2006) é o principal instrumento legislativo de enfrentamento à violência doméstica e familiar contra a mulher no Brasil. Em cumprimento ao artigo 226, parágrafo 8º, da Constituição Federal e a tratados internacionais de direitos humanos ratificados pelo Estado brasileiro, a norma estabelece mecanismos multidisciplinares de prevenção, assistência jurídica, acolhimento psicossocial, medidas protetivas de urgência e rigor procedimental penal para coibir a opressão de gênero.
 
 > [!objetivos]
 > - Compreender a finalidade protetiva da lei e os âmbitos de incidência da violência doméstica.
-> - Caracterizar as cinco formas de violência doméstica tipificadas no artigo 7º.
+> - Caracterizar as seis formas de violência doméstica tipificadas no artigo 7º.
 > - Dominar os procedimentos policiais de urgência e as hipóteses de afastamento cautelar do agressor.
 > - Analisar a concessão e a execução das medidas protetivas de urgência e o crime de descumprimento.
 > - Conhecer as súmulas e julgados paradigmáticos do STF e do STJ aplicáveis à matéria.
@@ -74,10 +74,10 @@ O parágrafo único do artigo 5º destaca que as relações pessoais enunciadas 
 > [!pegadinha] Desnecessidade de Coabitação e Motivação de Gênero
 > Para a incidência da Lei Maria da Penha:
 > 1. **Não se exige coabitação** sob o mesmo teto (Súmula 600 do STJ). Agressões entre namorados ou ex-namorados enquadram-se na lei se houver relação íntima de afeto.
-> 2. A violência deve ser **baseada no gênero**, envolvendo dominação, subjugação ou vulnerabilidade da mulher na dinâmica relacional.
+> 2. O art. 5º fala em violência **baseada no gênero**, mas o art. 40-A (Lei nº 14.550/2023) manda aplicar a lei a todas as situações do art. 5º **independentemente da causa ou da motivação** dos atos e da condição do ofensor ou da ofendida: não é preciso provar dominação ou vulnerabilidade.
 > 3. O artigo 6º estabelece expressamente que a violência doméstica contra a mulher constitui **uma das formas de violação dos direitos humanos**.
 
-## As Cinco Formas de Violência (art. 7º)
+## As Formas de Violência (art. 7º)
 
 O artigo 7º apresenta um rol exemplificativo das formas pelas quais a violência doméstica se manifesta. As bancas de concurso exigem a identificação precisa de cada conduta:
 
@@ -88,16 +88,21 @@ O artigo 7º apresenta um rol exemplificativo das formas pelas quais a violênci
 | **Sexual** (inciso III) | Constrangimento a presenciar, manter ou participar de relação não desejada | Estupro conjugal, impedimento de contracepção e imposição de aborto ou prostituição |
 | **Patrimonial** (inciso IV) | Retenção, subtração ou destruição parcial ou total de bens e documentos | Reter cartão bancário, quebrar celular, rasgar certidões e queimar instrumentos de trabalho |
 | **Moral** (inciso V) | Conduta que configure calúnia, difamação ou injúria contra a honra | Atribuir falsamente crime, imputar fato desonroso ou proferir xingamentos degradantes |
+| **Vicária** (inciso VI) | Violência contra descendente, ascendente, dependente, enteado, parente, pessoa sob guarda ou responsabilidade da mulher ou de sua rede de apoio, com o fim de atingi-la | Agredir o filho ou ameaçar a mãe da mulher para fazê-la sofrer |
 
-```mermaid As Cinco Formas de Violência Doméstica
+```mermaid As Seis Formas de Violência Doméstica
 flowchart LR
     F["Física: Dano corporal"]
     P["Psicológica: Controle emocional"]
     S["Sexual: Restrição reprodutiva"]
     PA["Patrimonial: Destruição de bens"]
     M["Moral: Crimes contra a honra"]
-    F --- P --- S --- PA --- M
+    V["Vicária: Atinge a mulher por meio de terceiros"]
+    F --- P --- S --- PA --- M --- V
 ```
+
+> [!atencao] Violência vicária
+> O inciso VI do art. 7º foi incluído pela Lei nº 15.384, de 9/4/2026. Até então a lei listava cinco formas de violência (física, psicológica, sexual, patrimonial e moral).
 
 ## Assistência e Atendimento Policial (arts. 8º a 12-D)
 
@@ -125,11 +130,14 @@ O artigo 11 estabelece os deveres operacionais da autoridade policial no atendim
 A autoridade policial deve colher a representação, instaurar o inquérito e remeter ao juiz o pedido de medidas protetivas de urgência no prazo improrrogável de **quarenta e oito horas** (art. 12, inciso III).
 
 > [!lei] Afastamento Cautelar do Agressor pelo Policial (art. 12-C)
-> Verificada a existência de risco atual ou iminente à vida ou à integridade física da mulher ou de seus dependentes, o agressor será imediatamente afastado do lar:
+> Verificada a existência de risco atual ou iminente à vida ou à integridade física, sexual, psicológica, moral ou patrimonial da mulher ou de seus dependentes, o agressor será imediatamente afastado do lar:
 > I — Pela **autoridade judicial**;
 > II — Pelo **delegado de polícia**, quando o Município não for sede de comarca;
 > III — Pelo **policial**, quando o Município não for sede de comarca e não houver delegado disponível no momento da denúncia.
 > Nas hipóteses dos incisos II e III, o juiz será formalmente comunicado no prazo de até **vinte e quatro horas**, decidindo em igual prazo sobre a manutenção ou revogação da medida.
+
+> [!atencao] Redação nova do art. 12-C
+> A Lei nº 15.411, de 20/5/2026, ampliou o caput para o risco à integridade sexual, moral ou patrimonial. Antes dela, o texto falava só em risco à vida ou à integridade física ou psicológica.
 
 ## Procedimentos Processuais e Juizados Especializados (arts. 13 a 17-A)
 
@@ -148,7 +156,7 @@ flowchart TD
 > [!atencao] Notificação da Ofendida e Vedações Processuais
 > O artigo 16 estabelece que a renúncia à representação somente será admitida perante o juiz, em audiência especialmente designada para tal finalidade, antes do recebimento da denúncia e com prévia oitiva do Ministério Público.
 > Além disso:
-> - O artigo 17 proíbe expressamente a cominação de penas de prestação pecuniária isolada, como a entrega de **cestas básicas**, e o pagamento de multa substitutiva.
+> - O artigo 17 veda penas de **cesta básica** ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.
 > - O artigo 41 veda de forma absoluta a aplicação da Lei dos Juizados Especiais (Lei nº 9.099/1995) aos crimes praticados com violência doméstica contra a mulher.
 > - O artigo 21 determina que a ofendida seja comunicada de todos os atos processuais relativos ao agressor, especialmente o ingresso e a saída da prisão, sendo expressamente proibido encarregá-la da intimação do agressor.
 
@@ -202,7 +210,7 @@ A eficácia prática da Lei Maria da Penha é acompanhada por enunciados consoli
 | **ADI 4.424 e ADC 19** | **STF** | Constitucionalidade integral da lei; ação penal por lesão corporal é pública incondicionada |
 | **Súmula 536** | **STJ** | Inaplicabilidade da suspensão condicional do processo e da transação penal |
 | **Súmula 542** | **STJ** | Ação penal por lesão corporal resultante de violência doméstica é pública incondicionada |
-| **Súmula 588** | **STJ** | Inviabilidade de substituição de pena privativa de liberdade por restritivas de direitos |
+| **Súmula 588** | **STJ** | Crime ou contravenção contra a mulher com violência ou grave ameaça no ambiente doméstico impede a substituição da pena privativa de liberdade por restritiva de direitos |
 | **Súmula 589** | **STJ** | Inaplicabilidade do princípio da insignificância em violência doméstica contra a mulher |
 | **Súmula 600** | **STJ** | Configuração de violência doméstica e familiar não exige coabitação sob o mesmo teto |
 
@@ -222,10 +230,10 @@ Para assegurar revisão precisa da Lei Maria da Penha antes do certame, memorize
 | Ponto Central | Comando Normativo da Lei nº 11.340/2006 | Impacto em Provas |
 |---|---|---|
 | **Fundamento Constitucional** | Artigo 226, § 8º, da CF/88 e tratados de Belém do Pará | Mandamento expresso de proteção contra violência familiar |
-| **Formas de Violência** | Física, psicológica, sexual, patrimonial e moral | Rol exemplificativo do artigo 7º |
+| **Formas de Violência** | Física, psicológica, sexual, patrimonial, moral e vicária | Rol exemplificativo do artigo 7º |
 | **Coabitação** | Desnecessária conforme a Súmula 600 do STJ | Incide em namoros presentes ou findos |
 | **Remessa Policial** | Remessa ao juiz em até 48 horas | Juiz tem 48 horas para deliberar |
-| **Afastamento do Lar** | Juiz, delegado (sem comarca) ou policial (sem delegado) | Garantia de integridade física no artigo 12-C |
+| **Afastamento do Lar** | Juiz, delegado (sem comarca) ou policial (sem delegado) | Risco à vida ou à integridade física, sexual, psicológica, moral ou patrimonial (art. 12-C) |
 | **Crime do Artigo 24-A** | Reclusão de 2 a 5 anos e multa | Fiança privativa da autoridade judicial |
 | **Ação Penal por Lesão** | Pública incondicionada (Súmula 542 do STJ) | Não cabe renúncia ou retratação na delegacia |
 | **Vedações Penais** | Vedada cesta básica e suspensão condicional do processo | Afasta a aplicação da Lei nº 9.099/1995 |
@@ -235,7 +243,7 @@ Para assegurar revisão precisa da Lei Maria da Penha antes do certame, memorize
 ```mermaid Síntese Geral da Lei Maria da Penha
 flowchart TD
     LMP["Lei Federal nº 11.340/2006 (Lei Maria da Penha)"]
-    LMP --> FORMAS["5 Formas de Violência: Física, Psicológica, Sexual, Patrimonial e Moral"]
+    LMP --> FORMAS["6 Formas de Violência: Física, Psicológica, Sexual, Patrimonial, Moral e Vicária"]
     LMP --> AMBITOS["3 Âmbitos: Unidade Doméstica, Família e Relação Íntima (sem coabitação)"]
     LMP --> POL["Atuação Policial: Remessa em 48h e Afastamento Imediato do Agressor (art. 12-C)"]
     LMP --> PROT["Medidas Protetivas: Juiz decide em 48h | Proibição de contato e porte de arma"]
@@ -248,7 +256,7 @@ flowchart TD
 - A Lei Maria da Penha fundamenta-se no artigo 226, parágrafo oitavo, da Constituição e na Convenção de Belém do Pará.
 - A violência doméstica configura-se em ações baseadas no gênero ocorridas no ambiente doméstico, familiar ou relação íntima.
 - A configuração da violência independe de coabitação sob o mesmo teto, aplicando-se plenamente a namoros findos.
-- O artigo 7º consagra cinco formas de violência: física, psicológica, sexual, patrimonial e moral.
+- O artigo 7º consagra seis formas de violência: física, psicológica, sexual, patrimonial, moral e vicária (inciso VI, Lei nº 15.384/2026).
 - A autoridade policial dispõe de quarenta e oito horas para remeter o expediente com o pedido de medidas protetivas ao juiz.
 - Em municípios sem comarca, o delegado ou o policial de plantão pode afastar cautelarmente o agressor do lar.
 - O magistrado tem o prazo legal de quarenta e oito horas para deliberar sobre as medidas protetivas de urgência.

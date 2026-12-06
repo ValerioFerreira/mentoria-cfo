@@ -52,7 +52,7 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | direito-constitucional__c02 | 12 (fase A) | 06/12 02:32 | concluído: 26 corrigidos, 1 parcial, 1 dúvida; 4 Fixações com 2 questões |
 | direito-constitucional__c03 | 12 | 06/12 02:40 | em andamento |
 | biologia__c05 | 12 | 06/12 02:32 | concluído: 18 corrigidos (pólio só VIP, NT 64/2026) |
-| biologia__c06 | 19 (final) | 06/12 02:45 | em andamento |
+| biologia__c06 | 19 (final) | 06/12 02:45 | concluído: 27 corrigidos; tec_1902633 e tec_1429640 retiradas. **Biologia 64/64 tratada** |
 | direito-administrativo__c01 | 10 (fase A) | 05/12 | concluído: 16 corrigidos, 2 dúvidas (RMS 28.243; Decreto 12.807/2025) |
 | direito-administrativo__c02 | 13 (11 fase A) | 05/12 | concluído: 22 corrigidos, 1 parcial, 1 falso, 5 dúvidas |
 | direito-administrativo__c03 | 10 | 05/12 | concluído: 46 corrigidos, 2 parciais, 4 dúvidas (lei lida da cópia oficial em pipeline/.cache/leis-oficiais) |

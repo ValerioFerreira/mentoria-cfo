@@ -24,7 +24,7 @@ Quatro articulações sinoviais concentram quase todas as perguntas de anatomia 
 
 ## Ombro
 
-A **articulação do ombro**, ou glenoumeral, junta a cabeça do **úmero** à cavidade glenoide da **escápula**. É a articulação que permite o maior grau de movimento do corpo, e por isso é triaxial. A cápsula é ampliada por um anel de fibrocartilagem, o **labrum glenoidal**, que aumenta o espaço onde o úmero se movimenta. A estabilidade vem sobretudo dos músculos: os tendões dos músculos supraespinhal, infraespinhal, redondo menor e subescapular formam o **manguito rotador**, que envolve a cabeça do úmero e a mantém no lugar.
+A **articulação do ombro**, ou glenoumeral, junta a cabeça do **úmero** à cavidade glenoide da **escápula**. É a articulação que permite o maior grau de movimento do corpo, e por isso é triaxial. A cavidade glenoide é rasa e um anel de fibrocartilagem em sua borda, o **labrum glenoidal**, a aprofunda um pouco, melhorando o encaixe da cabeça do úmero. A estabilidade vem sobretudo dos músculos: os tendões dos músculos supraespinhal, infraespinhal, redondo menor e subescapular formam o **manguito rotador**, que envolve a cabeça do úmero e a mantém no lugar.
 
 Entre os ligamentos do complexo do ombro estão o acromioclavicular e o coracoclavicular, que unem a clavícula à escápula, o coracoacromial e o glenoumeral. O tendão da cabeça longa do bíceps passa pela articulação e a reforça.
 
@@ -48,7 +48,7 @@ Os ligamentos cruzados ficam dentro da cápsula e se originam nas regiões inter
 
 ## Quadril
 
-No **quadril**, a cabeça do **fêmur** se encaixa no **acetábulo**, a cavidade do osso do quadril. O **labrum acetabular**, uma borda de fibrocartilagem, aumenta a profundidade do acetábulo e mantém o líquido sinovial dentro da cápsula, que é bastante extensa. Pelo menos cinco ligamentos reforçam a articulação e recebem o nome dos ossos que ligam: **pubofemoral**, **isquiofemoral**, **iliofemoral**, **ligamento da cabeça do fêmur** e **transverso do acetábulo**. Como o acetábulo é profundo, o quadril é mais estável e menos móvel do que o ombro, embora também seja triaxial e dependa da musculatura vizinha.
+No **quadril**, a cabeça do **fêmur** se encaixa no **acetábulo**, a cavidade do osso do quadril. O **labrum acetabular**, uma borda de fibrocartilagem, aumenta a profundidade do acetábulo e mantém o líquido sinovial dentro da cápsula, que é bastante extensa. Pelo menos cinco ligamentos estão na articulação: os três da cápsula recebem o nome dos ossos que ligam (**pubofemoral**, **isquiofemoral** e **iliofemoral**); o **ligamento da cabeça do fêmur**, dentro da articulação, fica em geral frouxo e conduz uma artéria para a cabeça do fêmur; o **transverso do acetábulo** fecha a borda inferior do acetábulo. Como o acetábulo é profundo, o quadril é mais estável e menos móvel do que o ombro, embora também seja triaxial e dependa da musculatura vizinha.
 
 ## Cotovelo
 

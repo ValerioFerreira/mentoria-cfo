@@ -132,7 +132,7 @@ flowchart LR
     BAR["Barbeiro defeca tripomastigotas na pele"] --> COC["Ato de coçar inocula parasitas na lesão"]
     COC --> SANG["Tripomastigotas atingem sangue e tecidos"]
     SANG --> AMA["Formas amastigotas proliferam no miocárdio"]
-    AMA --> CRO["Fase crônica: cardiomegalia e megas"]
+    AMA --> CRO["Fase crônica: em parte dos casos, cardiomegalia e megas"]
 ```
 *Figura 4: Mecanismo de transmissão fecal do Trypanosoma cruzi e evolução.*
 
@@ -151,7 +151,7 @@ O ciclo apresenta duas formas no corpo humano:
 
 *Tabela 2: Resumo das principais protozooses humanas.*
 
-Na fase crônica da doença de Chagas, a destruição progressiva de fibras miocárdicas e gânglios nervosos provoca cardiomegalia severa com insuficiência cardíaca, megaesôfago e megacólon. A prevenção inclui melhoria habitacional de alvenaria e inseticidas.
+Na fase crônica da doença de Chagas, a maioria dos infectados não tem sintomas. Em parte deles, a destruição progressiva de fibras miocárdicas e gânglios nervosos provoca cardiomegalia com insuficiência cardíaca (até um terço dos infectados crônicos) ou megaesôfago e megacólon (cerca de 1 em cada 10). A prevenção inclui melhoria habitacional de alvenaria e inseticidas.
 
 > [!bizu] Distinções Críticas para a Prova
 > 1. O barbeiro não inocula o *T. cruzi* pela saliva; ele defeca enquanto se alimenta de sangue.

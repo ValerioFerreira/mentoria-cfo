@@ -42,7 +42,7 @@ flowchart LR
 
 Para que um cidadão seja validamente indicado e investido no cargo de Ministro do Supremo Tribunal Federal, a Constituição Federal exige o atendimento cumulativo a quatro requisitos fundamentais:
 
-1. **Nacionalidade Brasileira Nata:** nos termos do art. 12, § 3º, IV, da Lei Maior, a investidura na magistratura suprema exige nacionalidade originária. Essa exigência justifica-se pelo fato de o Presidente do STF figurar na linha sucessória eventual da Chefia do Executivo da União (art. 80 da CF/88), além de a corte julgar pedidos de extradição e conflitos soberanos entre Estados estrangeiros.
+1. **Nacionalidade Brasileira Nata:** nos termos do art. 12, § 3º, IV, da Lei Maior, a investidura na magistratura suprema exige nacionalidade originária. Essa exigência justifica-se pelo fato de o Presidente do STF figurar na linha sucessória eventual da Chefia do Executivo da União (art. 80 da CF/88), além de a corte julgar pedidos de extradição e as causas em que Estado estrangeiro ou organismo internacional litiga contra a União, um Estado, o Distrito Federal ou um Território (art. 102, I, e).
 2. **Faixa Etária Qualificada:** o candidato deve situar-se na faixa etária compreendida entre trinta e cinco e setenta anos no instante da formalização da investidura. O limite máximo de idade foi ampliado de 65 para 70 anos por força da **Emenda Constitucional nº 122/2022**, harmonizando as regras de ingresso aos parâmetros modernos de longevidade profissional.
 3. **Notável Saber Jurídico e Reputação Ilibada:** o indicado deve ostentar profundo conhecimento do direito, reconhecido pela comunidade jurídica, e conduta ética e moral intocável no meio social. Não se exige diploma de bacharel em direito de modo explícito no texto literal, embora historicamente todos os indicados sejam juristas consagrados.
 4. **Pleno Exercício dos Direitos Políticos:** pressupõe alistamento eleitoral regular e ausência de condenações por improbidade ou infrações penais que suspendam a cidadania ativa e passiva.
@@ -108,12 +108,15 @@ O art. 102, I, alíneas *b* e *c*, estabelece as autoridades públicas submetida
    - Ministros do TCU e diplomatas de primeiro escalão chefiando embaixadas permanentes.
 
 > [!jurisprudencia] STF, Questão de Ordem na Ação Penal 937 e Nova Orientação de Prerrogativa
-> A competência penal do STF para julgar parlamentares federais e autoridades de cúpula restringe-se aos crimes cometidos **no cargo e em razão das funções institucionais**. A Suprema Corte pacificou que, uma vez formalmente encerrada a fase de instrução processual com a intimação para apresentação de alegações finais, a competência do STF prorroga-se em definitivo, não sendo mais deslocada para a primeira instância caso o réu renuncie ou perca o mandato parlamentar posteriormente.
+> A competência penal do STF para julgar parlamentares federais e autoridades de cúpula restringe-se aos crimes cometidos **no cargo e em razão das funções institucionais**. Em março de 2025 (HC 232.627 e Inq 4.787), o Plenário passou a entender que a prerrogativa **se mantém mesmo após a saída do cargo** (renúncia, fim ou perda do mandato), ainda que a investigação ou a ação comece depois, desde que o crime tenha sido cometido no cargo e em razão dele.
+
+> [!atencao] Regra anterior (AP 937, 2018 a 2025)
+> Até março de 2025, valia a regra da AP 937: com a saída do cargo o processo descia à primeira instância, salvo se a instrução já estivesse encerrada (publicado o despacho de intimação para alegações finais).
 
 | Autoridade Pública | Crimes Comuns | Crimes de Responsabilidade |
 |---|---|---|
 | **Presidente e Vice-Presidente** | STF (art. 102, I, b) | Senado Federal (art. 52, I) |
-| **Deputados Federais e Senadores** | STF (art. 102, I, b) | Casa respectiva (Decoro) ou STF |
+| **Deputados Federais e Senadores** | STF (art. 102, I, b) | Não respondem por crime de responsabilidade; a perda do mandato por quebra de decoro é decidida pela Casa (art. 55, II e § 2º) |
 | **Ministros do STF** | STF (art. 102, I, b) | Senado Federal (art. 52, II) |
 | **Procurador-Geral da República** | STF (art. 102, I, b) | Senado Federal (art. 52, II) |
 | **Ministros de Estado** | STF (art. 102, I, c) | STF (ou Senado se conexo com Presidente) |
@@ -219,13 +222,13 @@ A jurisprudência sumulada do Supremo Tribunal Federal apresenta temas centrais 
 3. **Súmula Vinculante 13 (Vedação ao Nepotismo):** proíbe a nomeação de parentes consanguíneos ou afins até o terceiro grau para cargos de direção, chefia e assessoramento comissionados em todos os Poderes.
 4. **Súmula Vinculante 14 (Acesso a Inquéritos Policiais):** assegura ao advogado legalmente constituído amplo acesso aos elementos de prova já documentados em procedimento investigatório penal sigiloso conduzido por órgão de polícia judiciária.
 5. **Súmula Vinculante 37 (Isonomia e Vencimentos):** estabelece que não cabe ao Poder Judiciário, que não possui função legislativa, conceder aumento de vencimentos a servidores sob o fundamento da isonomia.
-6. **Súmula 330 do STF (Jurisdição em Mandado de Segurança Local):** confirma que o mandado de segurança contra ato de autoridade municipal ou estadual deve ser submetido às instâncias ordinárias do tribunal competente da respectiva localidade federativa.
+6. **Súmula 330 do STF (Mandado de Segurança contra Tribunal de Justiça):** o STF não é competente para conhecer de mandado de segurança contra atos dos tribunais de justiça dos Estados.
 
 > [!exemplo] Exemplo de Aplicação Prática da Súmula Vinculante 11 na Atividade Policial
 > Uma guarnição de radiopatrulha efetua a prisão em flagrante de um indivíduo suspeito de roubo qualificado que não esboçou qualquer resistência física, obedeceu prontamente às ordens verbais e manteve-se calmo. Se os policiais militares empregarem algemas metálicas sem fundamentar por escrito a existência de risco concreto de fuga ou perigo iminente a terceiros, incidirão em descumprimento da Súmula Vinculante 11, ensejando eventual nulidade da prisão ou do ato processual subsequente, além de responsabilidade administrativa e civil do agente público.
 
-> [!jurisprudencia] STF, Rcl 4.374: Descumprimento de Súmula Vinculante e Reclamação
-> Do ato administrativo ou da decisão judicial que contrariar a súmula aplicável ou que indevidamente a aplicar, caberá reclamação direta perante o Supremo Tribunal Federal (art. 103-A, § 3º). Julgada procedente a reclamação, a Suprema Corte anulará o ato administrativo ilegal ou cassará a decisão judicial impugnada, determinando que outra seja proferida com observância do precedente vinculante. Tratando-se de reclamação contra ato da administração pública, exige-se o esgotamento prévio das vias administrativas recursais.
+> [!lei] Reclamação por Descumprimento de Súmula Vinculante (art. 103-A, § 3º)
+> Do ato administrativo ou da decisão judicial que contrariar a súmula aplicável ou que indevidamente a aplicar, caberá reclamação direta perante o Supremo Tribunal Federal (art. 103-A, § 3º). Julgada procedente a reclamação, a Suprema Corte anulará o ato administrativo ilegal ou cassará a decisão judicial impugnada, determinando que outra seja proferida com observância do precedente vinculante. Tratando-se de reclamação contra ato da administração pública, exige-se o esgotamento prévio das vias administrativas recursais (Lei nº 11.417/2006, art. 7º, § 1º).
 
 ## Mapa da seção
 

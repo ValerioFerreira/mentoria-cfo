@@ -57,7 +57,7 @@ Distribuída a petição inicial, o Ministro Relator realiza o juízo prévio de
 - Estando a petição inicial em termos, o relator requisita informações aos órgãos ou autoridades responsáveis pela edição do ato impugnado (Congresso Nacional e Presidência da República para leis federais; Assembleia Legislativa e Governadoria para leis estaduais). As informações devem ser prestadas no prazo legal improrrogável de trinta dias (artigo 6º da Lei nº 9.868/1999).
 
 > [!pegadinha]
-> O prazo para a prestação de informações pelos órgãos prolatores da lei na ADI é de trinta dias, e não de dez ou quinze dias. As bancas examinadoras costumam alterar esse prazo temporal para confundir o candidato.
+> No rito comum, o prazo para a prestação de informações pelos órgãos prolatores da lei é de trinta dias (art. 6º, parágrafo único). Mas, havendo pedido de cautelar e sendo a matéria relevante, o relator pode adotar o rito abreviado do art. 12: informações em dez dias e manifestações do AGU e do PGR em cinco dias cada, com julgamento direto do mérito.
 
 ## Terceiros e o Amicus Curiae no Processo Objetivo
 
@@ -67,7 +67,7 @@ Todavia, para assegurar a pluralização do debate constitucional e democratizar
 
 > [!lei] Lei nº 9.868/1999, art. 7º, § 2º
 > Art. 7º Não se admitirá intervenção de terceiros no processo de ação direta de inconstitucionalidade.
-> § 2º O relator, considerando a relevância da matéria e a representatividade dos postulantes, poderá, por despacho irrecorrível, admitir, manifestação de outros órgãos ou entidades.
+> § 2º O relator, considerando a relevância da matéria e a representatividade dos postulantes, poderá, por despacho irrecorrível, admitir, observado o prazo fixado no parágrafo anterior, a manifestação de outros órgãos ou entidades.
 
 ```mermaid Requisitos e Atuação do Amicus Curiae
 flowchart TD
@@ -146,7 +146,7 @@ A concessão de medida cautelar em sede de ação direta de inconstitucionalidad
 - A sessão plenária só pode deliberar validamente se estiver presente a maioria qualificada de pelo menos oito Ministros (artigo 10 da Lei nº 9.868/1999).
 - Em situações de extrema urgência e durante os períodos de recesso forense, o Presidente do Tribunal pode deferir monocraticamente a liminar, submetendo-a imediatamente a referendo do Plenário na reabertura dos trabalhos.
 
-O relator pode ouvir previamente as autoridades prolatoras do ato no prazo especial de cinco dias antes de submeter a cautelar ao Plenário. Havendo urgência excepcionalíssima, o Tribunal pode dispensar essa oitiva e conceder a cautelar *inaudita altera parte*.
+Como regra, a cautelar só é concedida após a audiência dos órgãos ou autoridades dos quais emanou a lei, que se pronunciam no prazo de cinco dias (art. 10, caput); se julgar indispensável, o relator ouve também o AGU e o PGR, em três dias (art. 10, § 1º). Só em caso de excepcional urgência o Tribunal pode deferir a cautelar sem essa audiência (art. 10, § 3º).
 
 ### Efeitos temporais e materiais da medida cautelar
 
@@ -187,7 +187,7 @@ A declaração final de inconstitucionalidade proferida pelo STF produz quatro e
 
 ### Efeito retroativo (ex tunc)
 
-O direito constitucional brasileiro adota, como regra geral, a teoria norte-americana da nulidade da lei inconstitucional. O ato normativo que contraria a Constituição padece de vício congênito insanável, nascendo natimorto. A decisão judicial possui natureza declaratória de nulidade absoluta. Seus efeitos operam retroativamente à data de edição da lei (*ex tunc*), desconstituindo todos os efeitos materiais pretéritos produzidos durante sua aparente vigência.
+O direito constitucional brasileiro adota, como regra geral, a teoria norte-americana da nulidade da lei inconstitucional. O ato normativo que contraria a Constituição padece de vício congênito insanável, nascendo natimorto. A decisão judicial possui natureza declaratória de nulidade absoluta. Seus efeitos operam retroativamente à data de edição da lei (*ex tunc*), alcançando, em regra, os efeitos produzidos durante sua aparente vigência. A declaração, porém, não desfaz automaticamente as decisões judiciais anteriores já transitadas em julgado: para elas é preciso ação rescisória, no prazo legal (RE 730.462, repercussão geral, 2015).
 
 ### Eficácia erga omnes
 
