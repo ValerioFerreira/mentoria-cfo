@@ -286,13 +286,13 @@ Os verbos defectivos não possuem o paradigma completo. Faltam-lhes formas espec
 
 Muitos defectivos da 3ª conjugação não possuem a **1ª pessoa do singular do presente do indicativo**. Como o presente do subjuntivo e o imperativo negativo derivam dela, esses verbos **não têm presente do subjuntivo nem imperativo negativo**:
 
-- Verbos desse grupo: *abolir*, *banir*, *colorir*, *demolir*, *explodir*, *ruir*, *brandir*, *delir*, *exaurir*, *puir*, *fulgir*, *aturdir*, *extorquir*.
+- Verbos desse grupo: *abolir*, *banir*, *colorir*, *demolir*, *explodir*, *ruir*, *brandir*, *delir*, *exaurir*, *puir*, *fulgir*, *aturdir*, *extorquir*. A lista não é unânime: parte das obras recentes já conjuga *explodir* e *exaurir* por inteiro (*que a bomba exploda* é corrente), e *ruir*, *puir* e *fulgir* têm uso quase restrito à 3ª pessoa (*o muro ruiu*, *as estrelas fulgem*). Na dúvida, considere a lacuna da 1ª pessoa do presente como regra tradicional.
 - De *abolir*, existem apenas: *tu aboles*, *ele abole*, *nós abolimos*, *vós abolis*, *eles abolem*. Não existe *"eu abolo"*.
 - Consequentemente, não existem formas como *"que ele abola"*. Usa-se uma paráfrase verbal (*desejo que o juiz determine a abolição...*).
 
 ### Os casos especiais de precaver e reaver
 
-Dois defectivos aparecem com frequência em certames:
+Dois defectivos aparecem com frequência em questões:
 
 1. **Precaver**: no presente do indicativo, só possui a 1ª e 2ª pessoas do plural: **nós precavemos** e **vós precaveis**. Não existem as formas de singular nem a 3ª do plural (*"eu precavenho"*, *"ele precavê"* não existem). Não há presente do subjuntivo (*"que eu me precaveja"* é erro). Nos outros tempos, é regular: *ele precavia*, *ele precaveu*, *se ele precavesse*.
 2. **Reaver**: deriva de *haver*, mas só existe nas formas em que *haver* traz a letra **v**:

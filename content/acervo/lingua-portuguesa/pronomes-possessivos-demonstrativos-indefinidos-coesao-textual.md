@@ -80,7 +80,7 @@ Determinados vocábulos mudam de classe gramatical e de significado conforme sur
 
 ### Muito diante de substantivo
 
-Outro erro frequente consiste em classificar *muito* como advérbio diante de nomes abstratos. Na oração *O delegado agiu com muito cuidado diante da calamidade*, a palavra *muito* determina o substantivo *cuidado*. Logo, trata-se de pronome indefinido adjetivo, e não de advérbio. O advérbio jamais se subordina a substantivos.
+Outro erro frequente consiste em classificar *muito* como advérbio diante de nomes abstratos. Na oração *O delegado agiu com muito cuidado diante da calamidade*, a palavra *muito* determina o substantivo *cuidado*. Logo, trata-se de pronome indefinido adjetivo, e não de advérbio. O teste é a flexão: *com muitos cuidados*. O advérbio é invariável e, em regra, não determina substantivos.
 
 ## Pronomes possessivos e valores expressivos
 
@@ -103,7 +103,7 @@ Em textos clássicos e provas formais, os pronomes pessoais oblíquos átonos (*
 - *A notícia incendiou-lhe a fantasia de glória.* (= incendiou a sua fantasia).
 - *O cão mordeu-lhe a perna.* (= mordeu a perna dele).
 
-Sintaticamente, o pronome oblíquo com valor possessivo desempenha a função de **adjunto adnominal** da palavra determinada, e não de objeto indireto.
+Sintaticamente, a análise mais difundida dá ao pronome oblíquo com valor possessivo a função de **adjunto adnominal** da palavra determinada, e não de objeto indireto. A classificação não é unânime: parte dos gramáticos o trata como dativo de posse, um complemento ligado ao verbo. Na dúvida, a questão costuma pedir só o valor possessivo.
 
 > [!atencao] Ambiguidade no emprego do pronome de 3ª pessoa
 > O emprego de *seu* e *sua* pode gerar duplicidade de sentido no período: *O chefe disse ao coordenador que utilizaria seu veículo*. O veículo pertence ao chefe ou ao coordenador? Para afastar a ambiguidade na redação oficial, substitui-se o possessivo por expressões preposicionadas precisas: *o veículo dele* ou *o veículo deste*.
@@ -155,8 +155,8 @@ Além das formas tradicionais, outros vocábulos desempenham papel demonstrativo
 1. **O, a, os, as**: atuam como demonstrativos quando equivalem a *aquele*, *aquela* ou *aquilo*. Surgem frequentemente antes da preposição *de* ou do pronome relativo *que*:
    - *Comprei as camisas novas e **as** de algodão.* (= aquelas de algodão; também em *camisas de algodão e as de linho*).
    - *Sei **o** que você planejou para a operação.* (= aquilo que).
-   - *Era preciso agir na crise, e a instituição decidiu fazê-**lo**.* (o pronome *lo* atua como demonstrativo neutro, equivalendo a *fazer isso*).
-2. **Mesmo e próprio**: expressam reforço de identidade pessoal quando pospostos a substantivos ou pronomes (*O gerente mesmo assinou a ordem*; *Eu mesma cozinho minha refeição*; *Os servidores próprios organizaram o alojamento*).
+   - *Era preciso agir na crise, e a instituição decidiu fazê-**lo**.* (na análise tradicional, o pronome *lo* atua como demonstrativo neutro, equivalendo a *fazer isso*; há quem o analise apenas como pronome oblíquo, objeto direto, que retoma a ideia anterior).
+2. **Mesmo e próprio**: expressam reforço de identidade pessoal quando pospostos a substantivos ou pronomes (*O gerente mesmo assinou a ordem*; *Eu mesma cozinho minha refeição*; *Elas próprias organizaram o alojamento*).
 3. **Tal e semelhante**: funcionam como demonstrativos quando equivalem a *esse*, *essa* ou *isso* (*Não diga tais besteiras*; *Não cometa semelhantes equívocos*; *Tal decisão causou estranheza*).
 
 ## Mecanismos de coesão textual: anáfora, catáfora e dêixis

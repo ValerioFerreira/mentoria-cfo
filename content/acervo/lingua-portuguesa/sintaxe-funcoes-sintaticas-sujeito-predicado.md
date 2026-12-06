@@ -172,7 +172,7 @@ O segundo é o verbo na terceira pessoa do singular acompanhado da partícula **
 - Vive-se bem em Recife. (intransitivo)
 - Era-se mais rigoroso antigamente. (de ligação)
 
-O terceiro é o **infinitivo impessoal**, geralmente com verbo no singular e sem sujeito expresso, em enunciados de sentido geral. "É preciso estudar com método." "Convém chegar cedo."
+O terceiro, registrado por parte das gramáticas, é o **infinitivo impessoal**, sem sujeito expresso, em enunciados de sentido geral. "É preciso estudar com método." "Convém chegar cedo." Atenção ao nível da análise: o sujeito de *é* (ou de *convém*) é a oração infinitiva, um **sujeito oracional**, como em "É custoso manter a disciplina"; o que fica indeterminado é o sujeito do próprio infinitivo, isto é, quem estuda ou quem chega.
 
 > [!atencao] PIS × partícula apassivadora
 > Com o *se*, a decisão depende da transitividade. Verbo transitivo direto ou transitivo direto e indireto: o *se* é **apassivador**, e o que parecia objeto é o sujeito paciente. "Venderam-se as bicicletas" = as bicicletas foram vendidas (sujeito *as bicicletas*, verbo no plural). Verbo intransitivo, transitivo indireto ou de ligação: o *se* é **indeterminador**, e o sujeito não existe na frase (verbo sempre na 3ª pessoa do singular).
@@ -270,7 +270,7 @@ A tabela traz dezessete frases curtas com o sujeito já identificado. Cubra a co
 Nenhuma das frases acima tem sujeito indeterminado, e isso não é acaso. A indeterminação exige uma marca formal: terceira pessoa do plural sem antecedente, *se* com verbo de predicação incompleta ou infinitivo de sentido geral. Sem a marca, o sujeito é determinado, mesmo que a frase seja curta.
 
 > [!pegadinha] Sujeito oracional não leva verbo no plural
-> A banca escreve "É custoso manter a disciplina" e oferece como correta a leitura de que o sujeito é *a disciplina*. Não é: *a disciplina* é objeto direto de *manter*, e o sujeito é a oração inteira. Por isso o verbo *é* não vai para o plural.
+> Uma questão pode trazer "É custoso manter a disciplina" e oferecer como correta a leitura de que o sujeito é *a disciplina*. Não é: *a disciplina* é objeto direto de *manter*, e o sujeito é a oração inteira. Por isso o verbo *é* não vai para o plural.
 
 ## Mapa da seção
 

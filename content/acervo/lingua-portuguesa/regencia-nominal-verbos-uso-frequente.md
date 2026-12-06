@@ -52,7 +52,7 @@ O verbo “caber” pode significar competir ou ser de direito: “Cabe à coord
 
 “Servir” pode ser usado sem objeto, em “O servidor está aqui para servir”; diretamente ou com “a” para indicar a quem se presta serviço (“servir o país” ou “servir ao país”); com dois complementos (“serviu água aos visitantes”); e com “de” para indicar função ou papel (“A experiência serviu de alerta”). Quando significa vestir ou ficar bem, podem ocorrer construções como “A camisa serve nele” ou “A camisa não lhe serve”, conforme o sentido e a variedade.
 
-“Informar”, “avisar”, “notificar”, “comunicar” e verbos semelhantes admitem duas organizações, normalmente com um objeto direto e um indireto. Pode-se informar uma pessoa de algo: “Informamos os candidatos da mudança”; ou informar algo a alguém: “Informamos a mudança aos candidatos”. O primeiro complemento é direto; o segundo é introduzido por preposição. Evite atribuir preposição aos dois complementos na mesma estrutura: “informar ao setor sobre a mudança” pode surgir no uso, mas a prova pode preferir a construção com uma das duas organizações regulares, sem duplicação de preposições.
+“Informar”, “avisar”, “notificar”, “comunicar” e verbos semelhantes admitem duas organizações, normalmente com um objeto direto e um indireto. Pode-se informar uma pessoa de algo: “Informamos os candidatos da mudança”; ou informar algo a alguém: “Informamos a mudança aos candidatos”. O primeiro complemento é direto; o segundo é introduzido por preposição. Não dê preposição aos dois complementos na mesma estrutura: “informar ao setor sobre a mudança” é frequente na fala, mas a norma-padrão não abona a construção; use uma das duas organizações regulares (“informar o setor sobre a mudança” ou “informar a mudança ao setor”).
 
 “Perguntar” também permite organizar a pessoa e o assunto de duas formas: “Perguntei a escala ao colega” (perguntei-lhe a escala) ou “Perguntei ao colega sobre a escala” (perguntei-lhe sobre a escala). Nas duas, a pessoa é objeto indireto; o assunto vem direto ou com “sobre”. A pessoa como objeto direto (“Perguntei o colega”, “perguntei-o”) é uso antigo e deve ser evitada no texto formal. Em revisão, vale reescrever para clareza: “Perguntei ao colega qual era a escala”.
 
@@ -63,7 +63,7 @@ A tabela compara as duas organizações regulares dos verbos de comunicação, c
 | Informar | informou o servidor do novo turno | informou o novo turno ao servidor |
 | Avisar | avisou os moradores do risco | avisou o risco aos moradores |
 | Notificar | notificou o condutor da multa | notificou a multa ao condutor |
-| Certificar | certificou a banca do erro | certificou o erro à banca |
+| Certificar | certificou a comissão do erro | certificou o erro à comissão |
 
 > [!atencao]
 > Verbos com estrutura semelhante não são necessariamente sinônimos sintáticos. “Atribuir o mérito ao grupo” requer um objeto direto e um destinatário introduzido por “a”. “Informar o grupo sobre o mérito” organiza os complementos de modo diferente. Analise a função de cada termo antes de decidir a preposição.

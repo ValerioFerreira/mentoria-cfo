@@ -47,7 +47,7 @@ flowchart TD
 | **quem** | Invariável | Refere-se exclusivamente a pessoas ou entes personificados; exige preposição (*a pessoa de quem falei*) |
 | **o qual, a qual (e plurais)** | Variável | Substitui *que* para desfazer ambiguidade ou acompanhar preposições polissilábicas e locuções (*sobre o qual*) |
 | **cujo, cuja, cujos, cujas** | Variável | Expressa posse entre dois substantivos; concorda com o consequente; proíbe artigo subsequente |
-| **onde** | Invariável | Refere-se estritamente a lugar físico; equivale a *em que* ou *no qual* (*o escritório onde trabalho*) |
+| **onde** | Invariável | Refere-se a lugar (para tempo, use *em que*); equivale a *em que* ou *no qual* (*o escritório onde trabalho*) |
 | **aonde** | Invariável | Usado com verbos que exigem a preposição *a*, indicando movimento para algum lugar (*a cidade aonde iremos*) |
 | **donde** | Invariável | Equivale a *de onde*, indicando procedência ou origem (*o posto donde partiu o socorro*) |
 | **como** | Invariável | Refere-se a antecedentes que expressam modo, jeito ou maneira (*o modo como agiram*) |
@@ -78,15 +78,15 @@ Analise os exemplos:
 
 ### O emprego do relativo cujo
 
-O pronome relativo *cujo* possui regras estritas que geram alto índice de erros em concursos públicos:
+O pronome relativo *cujo* possui regras estritas que geram alto índice de erros:
 
 1. Deve estar posicionado **obrigatoriamente entre dois substantivos**: o primeiro é o possuidor e o segundo é a coisa possuída (*o oficial cujo relatório foi elogiado* → o relatório do oficial).
 2. **Concorda em gênero e número com o substantivo consequente** (a coisa possuída), e não com o antecedente (*o oficial cujas ações foram elogiadas*).
 3. **Proíbe taxativamente o emprego de artigo** antes ou depois de sua estrutura. Construções como *cujo o*, *cuja a*, *cujos os* ou *cujas as* configuram erro grave.
 4. Admite preposição anteposta se o termo posterior exigir regência preposicionada (*O gerente a cujas ordens obedecemos*).
-5. Não pode ser substituído diretamente por *que*, *o qual* ou *onde* sem alteração profunda da estrutura sintática. Não se aceita *cuja metade* isolado no texto sem estabelecer vínculo direto entre possuidor e possuído.
+5. Não pode ser substituído diretamente por *que*, *o qual* ou *onde* sem alteração profunda da estrutura sintática.
 
-Na literatura clássica de Machado de Assis, em *Quincas Borba*, um médico supôs achar um grãozinho de sandice nas ideias do filósofo amigo de Rubião. Ao unir os termos, dizemos: *o filósofo a cujas pernas a doença impunha limites*. O relativo *cujo* vincula os dois substantivos sem qualquer artigo intermediário. Da mesma forma, não se aceita a expressão *cuja metade* isolada no texto após um desastre, devendo-se redigir *a metade das quais*.
+Quando o verbo da oração adjetiva pede preposição, ela vem antes de *cujo*. No capítulo IV de *Quincas Borba*, de Machado de Assis, conta-se que um médico supôs achar um grãozinho de sandice nas ideias do filósofo amigo de Rubião. Ao unir os termos, dizemos: *o filósofo em cujas ideias um médico supôs achar um grãozinho de sandice* (achar algo **em**). O relativo vincula os dois substantivos sem artigo intermediário. Com partitivos a construção é regular: *os prédios, cuja metade desabou, serão demolidos* (= a metade dos prédios), equivalente a *os prédios, a metade dos quais desabou*.
 
 > [!bizu] O teste dos três passos para validar o pronome cujo
 > 1. O pronome está entre dois substantivos?
@@ -96,9 +96,9 @@ Na literatura clássica de Machado de Assis, em *Quincas Borba*, um médico sup�
 
 ### O pronome onde e suas variantes
 
-O relativo *onde* indica exclusivamente **lugar físico, espacial ou delimitado geograficamente** (*o hospital onde a vítima foi atendida*; *a academia pública onde treinamos*). Não se admite *onde* para retomar noções temporais, conceituais ou psicológicas:
+O relativo *onde* indica **lugar** (*o hospital onde a vítima foi atendida*; *a academia pública onde treinamos*). Lembre: para tempo, *onde* é erro; para noções abstratas, a linguagem formal recomenda *em que*. Parte dos gramáticos admite *onde* com lugar figurado (*o livro onde li a notícia*), e há variações entre as gramáticas nesse ponto:
 - *Na época onde o diretor comandava...* (Incorreto; use *na época em que* ou *na qual*).
-- *Uma situação onde todos discordam...* (Incorreto; use *uma situação em que*).
+- *Uma situação onde todos discordam...* (Evite no texto formal; use *uma situação em que*).
 
 Diferencie com precisão:
 - **Onde**: indica permanência ou estado em um lugar (*O escritório onde estou sediado*).
@@ -122,11 +122,11 @@ Os pronomes pessoais dividem-se em retos, oblíquos átonos e oblíquos tônicos
 
 1. **Pronomes retos**: desempenham tipicamente a função de **sujeito** da oração (*Ele redigiu a portaria*; *Nós patrulhamos a avenida*).
 2. **Pronomes oblíquos átonos**: exercem a função de **complemento verbal**. A distribuição dos pronomes de 3ª pessoa segue uma regra inflexível:
-   - **o, a, os, as**: desempenham unicamente a função de **objeto direto** (verbos transitivos diretos, sem preposição): *O gerente convocou o técnico e **o** instruiu*; *Avistamos a viatura e **a** seguimos*.
-   - **lhe, lhes**: desempenham unicamente a função de **objeto indireto** (verbos transitivos indiretos que regem a preposição *a*): *Entreguei-**lhe** os relatórios* (= entreguei a ele); *Obedecemos-**lhe** prontamente* (= a ele).
+   - **o, a, os, as**: desempenham, como complemento, a função de **objeto direto** (verbos transitivos diretos, sem preposição): *O gerente convocou o técnico e **o** instruiu*; *Avistamos a viatura e **a** seguimos*.
+   - **lhe, lhes**: desempenham, como complemento, a função de **objeto indireto** (verbos transitivos indiretos que regem a preposição *a*): *Entreguei-**lhe** os relatórios* (= entreguei a ele); *Obedecemos-**lhe** prontamente* (= a ele).
    - **me, te, se, nos, vos**: podem atuar como objeto direto ou indireto, dependendo da transitividade do verbo (*Você me chamou* → objeto direto; *Você me agradou* = agradou a mim, objeto indireto).
 
-O pronome oblíquo *lhe* também pode assumir valor possessivo junto ao substantivo: *O tempo vai roubando-lhe a energia e a força de ferro*, em que *lhe* equivale a *sua energia*, atuando como adjunto adnominal. Da mesma forma, em *Informei-o de que a academia onde realizamos o treino possui solidez*, o pronome *o* funciona como objeto direto.
+O pronome oblíquo *lhe* também pode assumir valor possessivo junto ao substantivo: *O tempo vai roubando-lhe a energia e a força de ferro*, em que *lhe* equivale a *sua energia* e, na análise mais difundida, é adjunto adnominal (há quem o trate como dativo de posse). Da mesma forma, em *Informei-o de que a academia onde realizamos o treino possui solidez*, o pronome *o* funciona como objeto direto.
 
 > [!atencao] Pronome reto como complemento verbal
 > A gramática normativa condena o emprego de pronomes retos na posição de objeto direto (*Vi ele no escritório*; *Chame nós para o serviço*). O padrão culto exige: *Vi-o no escritório*; *Chame-nos para o serviço*. O uso do pronome reto como objeto só é tolerado doutrinariamente quando vier acompanhado de palavras limitadoras ou numerais: *Encontrei todos eles*; *Convocamos eles dois*.
@@ -264,7 +264,7 @@ flowchart TD
   MAPA --> R4[Tratamento e Redação Oficial]
   R1 --> R1A[Que: universal e anafórico]
   R1 --> R1B[Cujo: posse entre dois nomes, sem artigo]
-  R1 --> R1C[Onde: exclusivamente lugar físico]
+  R1 --> R1C[Onde: lugar; tempo usa em que]
   R2 --> R2A[Retos: sujeito da oração]
   R2 --> R2B[O, a: objeto direto]
   R2 --> R2C[Lhe: objeto indireto]
@@ -277,7 +277,7 @@ flowchart TD
 | Elemento gramatical | Diretriz decisiva para a prova | Exemplo correto no padrão culto |
 | --- | --- | --- |
 | Relativo cujo | Liga dois substantivos, sem artigo antes ou depois | *A viatura cujas peças foram trocadas.* |
-| Relativo onde | Exclusivo para lugar espacial; tempo usa *em que* | *O posto onde os servidores atuam.* |
+| Relativo onde | Para lugar; tempo usa *em que* | *O posto onde os servidores atuam.* |
 | Objeto direto o, a | Substitui substantivo sem preposição regencial | *Convoquei o chefe e o instruí.* |
 | Objeto indireto lhe | Substitui termo regido pela preposição *a* | *Entreguei o relatório ao diretor.* → *Entreguei-lhe.* |
 | Ênclise em -r, -s, -z | Perde a consoante e recebe *l-* (*lo, la*) | *Fazer o resgate* → *Fazê-lo.* |
@@ -288,7 +288,7 @@ flowchart TD
 - Os pronomes relativos introduzem orações subordinadas adjetivas e resgatam um termo antecedente.
 - A preposição que precede o pronome relativo é exigida pela regência do verbo ou nome da oração subordinada.
 - O relativo *cujo* expressa posse entre dois substantivos, concorda com a coisa possuída e não aceita artigo.
-- O pronome *onde* refere-se unicamente a lugar físico; para tempo ou circunstâncias abstratas, emprega-se *em que*.
+- O pronome *onde* refere-se a lugar; para tempo emprega-se *em que*, e para noções abstratas o texto formal também prefere *em que*.
 - Os pronomes pessoais retos funcionam como sujeito; *o, a, os, as* atuam como objeto direto; *lhe, lhes* como objeto indireto.
 - Após preposições acidentais como *exceto* e *salvo*, empregam-se pronomes pessoais retos (*todos saíram, exceto eu*).
 - Verbos terminados em -r, -s, -z perdem a consoante e recebem os pronomes *lo, la, los, las* com devida acentuação gráfica.

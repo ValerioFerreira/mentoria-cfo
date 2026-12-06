@@ -43,7 +43,7 @@ Como quem fala é o serviço público, e não a pessoa do servidor, o texto não
 
 Os atributos nascem do art. 37, caput, da Constituição, que submete a administração pública de qualquer Poder e esfera aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência. Se a publicidade, a impessoalidade e a eficiência norteiam a administração, também norteiam os atos e as comunicações que ela produz.
 
-Cada atributo se liga a um dos valores constitucionais.
+O Manual cita expressamente só a publicidade, a impessoalidade e a eficiência. O quadro abaixo é uma associação didática (a linha de legalidade e moralidade não está no Manual) e ajuda a lembrar por que cada atributo existe.
 
 | Princípio do art. 37 | Atributos que o realizam |
 | --- | --- |
@@ -174,7 +174,7 @@ As questões sobre atributos seguem alguns padrões que convém reconhecer.
 - **Inversão de um adjetivo.** "A concisão exige eliminar trechos substanciais" é falsa; ela elimina o supérfluo. "A clareza admite o uso de jargão" é falsa; o jargão a prejudica.
 - **Falsa oposição.** "A formalidade impede a simplicidade" ou "a impessoalidade torna o texto rude" opõem coisas que o Manual concilia. Simples e formal convivem; objetivo e delicado também.
 - **Exagero.** "Sempre" e "nunca" costumam acompanhar alternativas erradas, como "a primeira pessoa nunca pode ser usada" ou "siglas nunca devem aparecer".
-- **Fonte do atributo.** O Manual deriva os atributos dos princípios constitucionais da administração. Alternativas que ligam clareza à moralidade ou impessoalidade à legalidade, sem sentido, são pegadinhas de associação.
+- **Fonte do atributo.** O Manual deriva os atributos dos princípios constitucionais da administração, citando a publicidade, a impessoalidade e a eficiência. Alternativas que ligam clareza à moralidade ou impessoalidade à legalidade costumam ser pegadinhas de associação.
 - **Meio eletrônico.** A formalidade e a padronização valem também para e-mail e documentos digitais; dizer que se aplicam apenas ao papel é erro.
 
 > [!atencao] Concisão: virtude, não atributo isolado

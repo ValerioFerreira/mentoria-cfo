@@ -8,7 +8,7 @@ edital: ["cfoa:12", "pcpe:6.4", "pcpe:7.1", "pcpe:7.2", "pcpe:7.3", "pcpe:7.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATB-13"
-fontes: ["Manual de Redação da Presidência da República, 3ª edição, 2018 — https://www.gov.br/planalto/pt-br/acesso-a-informacao/publicacoes/manual-de-redacao — consultado em 2026-10-30", "Medida Provisória 2.200-2/2001 (ICP-Brasil) — https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm — consultado em 2026-10-30"]
+fontes: ["Manual de Redação da Presidência da República, 3ª edição, 2018 — https://www.gov.br/planalto/pt-br/acesso-a-informacao/publicacoes/manual-de-redacao — consultado em 2026-10-30", "Medida Provisória 2.200-2/2001 (ICP-Brasil) — https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm — consultado em 2026-10-30", "Lei 14.063/2020 (assinaturas eletrônicas) — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm — consultado em 2026-12-06"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a13/s04", "partes": "todas"}]
@@ -35,6 +35,8 @@ Dependendo do contexto, "e-mail" significa:
 ### Valor documental
 
 Pela Medida Provisória 2.200-2/2001, o e-mail só tem **valor documental**, isto é, só é aceito como documento original, se houver **certificação digital** que ateste a identidade do remetente nos parâmetros da ICP-Brasil (integridade, autenticidade e validade jurídica). O destinatário pode aceitar como válido o e-mail sem certificação ou com certificação de fora da ICP-Brasil. Se houver questionamento, porém, o ato deve ser repetido em documento físico assinado ou em meio eletrônico reconhecido pela ICP-Brasil. Salvo lei específica, o ente público não pode impor a aceitação de documento eletrônico fora desses parâmetros.
+
+O Manual é de 2018. Depois dele, a Lei 14.063/2020 passou a regular as assinaturas eletrônicas nas interações com entes públicos: há a **simples** (identifica o signatário), a **avançada** (certificado não emitido pela ICP-Brasil ou outro meio que garanta autoria e integridade) e a **qualificada** (certificado digital da ICP-Brasil). Cada ente fixa o nível mínimo que exige, e a qualificada é aceita em qualquer interação (arts. 4º e 5º).
 
 > [!atencao] Aceitar é diferente de ter valor documental
 > Um e-mail comum pode ser aceito pelo destinatário, mas só o e-mail com certificação da ICP-Brasil tem valor documental garantido. Alternativas que digam que todo e-mail institucional tem, automaticamente, valor de documento original estão erradas.

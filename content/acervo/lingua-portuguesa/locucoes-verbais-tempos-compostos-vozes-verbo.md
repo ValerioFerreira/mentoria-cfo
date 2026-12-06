@@ -158,7 +158,7 @@ Observe a aplicação prática dessa transposição em diferentes contextos de p
   - *Voz passiva*: *A voz de Wagner foi ouvida pela sentinela.*
 
 > [!pegadinha] Agente da passiva com a preposição "de"
-> Embora a preposição *por* seja a regra geral, o agente da passiva pode ser introduzido pela preposição *de* em construções tradicionais: *A viatura estava cercada **de policiais*** (= por policiais); *A praça foi tomada **de manifestantes***. A banca costuma indagar se esse termo é adjunto adverbial; a resposta correta é agente da passiva.
+> Embora a preposição *por* seja a regra geral, o agente da passiva pode ser introduzido pela preposição *de* em construções tradicionais: *A viatura estava cercada **de policiais*** (= por policiais); *A praça foi tomada **de manifestantes***. Quando se pergunta se esse termo é adjunto adverbial, a resposta esperada é agente da passiva (as gramáticas normativas registram o agente com "de" em construções como *amado de todos*). Com *estar* + particípio, porém, há gramáticos que leem o particípio como adjetivo e o termo como complemento nominal; com *ser* (*foi tomada de manifestantes*), a leitura de agente da passiva não se discute.
 
 A tabela abaixo sintetiza as equivalências temporais na transposição.
 

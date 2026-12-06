@@ -74,10 +74,10 @@ O predicado verbo-nominal combina duas informações: a ação e o estado. Em "o
 - Avisem o plantão, **senhores**, assim que o radar apitar.
 - **Óscar**, confira as embarcações antes da saída.
 
-O vocativo pode vir no começo, no meio ou no fim da frase. A vírgula é obrigatória, e a banca cobra a sua ausência como erro de pontuação. compare "o gerente, a equipe está formada" (vocativo, chamamento) com "o gerente da equipe está formado" (sujeito com adjunto adnominal).
+O vocativo pode vir no começo, no meio ou no fim da frase. A vírgula é obrigatória, e a falta dela é erro de pontuação. Compare "Gerente, a equipe está pronta" (vocativo: fala-se com o gerente) com "O gerente da equipe está pronto" (sujeito com adjunto adnominal).
 
 > [!exemplo] Quando a vírgula muda a função
-> "O supervisor, o técnico chamou." Com a vírgula, *o supervisor* é vocativo e *o técnico* é sujeito. Sem a vírgula, "o supervisor o técnico chamou" tem *o supervisor* como sujeito e *o técnico* como objeto direto. A mesma sequência de palavras, duas análises.
+> "Carlos, o diretor chegou." Aqui *Carlos* é vocativo (fala-se com Carlos) e *o diretor* é o sujeito de *chegou*. Em "Carlos, o diretor, chegou.", *o diretor* vem entre vírgulas e é aposto de *Carlos*, que passa a ser o sujeito: quem chegou foi Carlos, que é o diretor. As mesmas palavras, duas análises, decididas pela pontuação.
 
 ## Aposto
 

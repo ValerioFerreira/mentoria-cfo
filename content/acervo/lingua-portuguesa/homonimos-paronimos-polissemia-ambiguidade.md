@@ -89,10 +89,10 @@ O critério prático para diferenciar polissemia de homonímia é este:
 - **Polissemia**: há **uma** palavra, com dois ou mais sentidos **relacionados**.
 - **Homonímia**: há **duas** palavras diferentes que coincidem na forma (grafia ou pronúncia), com origens etimológicas distintas e sentidos **sem relação**, podendo pertencer à mesma classe gramatical ou a classes diferentes.
 
-A fronteira é discutida até entre linguistas, por isso a prova costuma cobrar só o conceito: "palavra com mais de um sentido" é polissemia; "palavras diferentes com a mesma grafia ou pronúncia" é homonímia.
+A fronteira é discutida até entre linguistas, por isso as questões costumam cobrar só o conceito: "palavra com mais de um sentido" é polissemia; "palavras diferentes com a mesma grafia ou pronúncia" é homonímia.
 
 > [!exemplo] Polissemia ou homonímia?
-> *Banco* de praça e *banco* onde se guarda dinheiro: sentidos sem relação, tratados em geral como homonímia. *Pé* do corpo, *pé* da mesa e *pé* da montanha: sentidos ligados pela ideia de base, logo polissemia.
+> *Manga* (fruta) e *manga* (da camisa): palavras de origens diferentes e sentidos sem relação, logo homonímia. *Pé* do corpo, *pé* da mesa e *pé* da montanha: sentidos ligados pela ideia de base, logo polissemia. Caso de fronteira: *banco* de praça e *banco* financeiro parecem sem relação, mas têm a mesma origem (o banco, a mesa do antigo cambista), e os dicionários os registram num só verbete; por isso uns autores falam em polissemia e outros em homonímia.
 
 ## Ambiguidade
 

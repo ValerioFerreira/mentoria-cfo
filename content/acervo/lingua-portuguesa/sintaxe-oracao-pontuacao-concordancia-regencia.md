@@ -68,12 +68,14 @@ Podem ser retirados da oração sem prejudicar sua estrutura sintática nuclear,
 1. **Adjunto Adnominal**: determina, qualifica ou especifica um substantivo (*A bela e moderna viatura preta chegou*).
 2. **Adjunto Adverbial**: exprime circunstância que modifica o verbo, adjetivo ou advérbio (*A equipe treinou intensamente ontem em Recife*).
 3. **Aposto**: termo substantivo que explica, resume, enumera ou especifica outro substantivo (*Recife, a capital pernambucana, sedia o evento*).
-4. **Vocativo**: termo independente que atua como chamamento, interpelação ou apelo ao interlocutor (*Atenção, combatentes, permaneçam alertas!*). O vocativo é obrigatoriamente isolado por vírgula.
+
+Fora desses grupos fica o **vocativo**, que a Nomenclatura Gramatical Brasileira trata como termo independente (não é acessório nem integrante, porque não se liga ao sujeito nem ao predicado). Ele atua como chamamento, interpelação ou apelo ao interlocutor (*Atenção, combatentes, permaneçam alertas!*) e é obrigatoriamente isolado por vírgula.
 
 ```mermaid Termos Integrantes versus Acessorios
 flowchart LR
     TI["Termos Integrantes:<br>Objeto Direto, Objeto Indireto,<br>Complemento Nominal, Agente Passiva"]
-    TA["Termos Acessorios:<br>Adjunto Adnominal, Adjunto Adverbial,<br>Aposto, Vocativo (chamamento)"]
+    TA["Termos Acessorios:<br>Adjunto Adnominal, Adjunto Adverbial,<br>Aposto"]
+    TV["Termo independente:<br>Vocativo (chamamento)"]
 ```
 
 | Termo Sintático | Relação Sintática | Presença de Preposição | Exemplo Contextualizado |

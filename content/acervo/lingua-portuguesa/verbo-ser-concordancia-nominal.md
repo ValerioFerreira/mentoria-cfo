@@ -24,11 +24,11 @@ O verbo “ser” admite concordâncias especiais porque liga um sujeito a uma c
 
 ## Concordância do verbo ser
 
-O verbo “ser” pode ligar o sujeito a um predicativo, termo que identifica ou caracteriza esse sujeito: “A chefe **é** engenheira”; “As salas **são** amplas”. Quando sujeito e predicativo diferem em número, em geral o verbo concorda com o sujeito: “A principal dificuldade **são** os atrasos” admite concordância com o predicativo, sobretudo quando este está no plural e nomeia o que o sujeito representa; “Os atrasos **são** a principal dificuldade” tem concordância direta com sujeito plural. Nas construções de identificação com pessoa, costuma prevalecer a pessoa ou pronome sujeito: “Eu **sou** a responsável”.
+O verbo “ser” pode ligar o sujeito a um predicativo, termo que identifica ou caracteriza esse sujeito: “A chefe **é** engenheira”; “As salas **são** amplas”. Quando sujeito e predicativo são substantivos de números diferentes, o verbo tende a concordar com o que está no plural, seja ele o sujeito ou o predicativo: “A principal dificuldade **são** os atrasos” (forma preferida; “é” também ocorre, concordando com o sujeito); “Os atrasos **são** a principal dificuldade”. Quando um dos termos é pronome pessoal ou nome de pessoa, prevalece a pessoa: “Eu **sou** a responsável”.
 
 Com sujeito representado por “tudo”, “nada”, “isso”, “aquilo” ou por nome de coisa, o verbo pode concordar com o sujeito ou com o predicativo, sendo frequente a concordância com o predicativo plural: “Nem tudo **são** problemas”; “A prioridade **são** os atendimentos urgentes”. Se o sujeito nomeia pessoa, a concordância tende a seguir esse sujeito: “As coordenadoras **são** a referência da equipe”. A escolha deve manter a relação de identificação, sem tratar a regra como absoluta fora da estrutura.
 
-Com “que” ou “quem” interrogativo, é comum concordar com o predicativo: “Que **são** estas marcas?”; “Quem **foram** os responsáveis?”. Para horas, distância e datas, o verbo concorda com a expressão numérica ou com o predicativo: “**São** nove horas”; “Da base ao portão **são** dois quilômetros”. Em quantidade ou medida avaliada como suficiente, necessário, muito ou pouco, o verbo fica no singular: “Cem minutos **é suficiente**”; “Dois quilos **é pouco**”. Nas datas, são aceitas “Hoje **é** 5 de maio” e “Hoje **são** 5 de maio”.
+Com “que” ou “quem” interrogativo, é comum concordar com o predicativo: “Que **são** estas marcas?”; “Quem **foram** os responsáveis?”. Para horas, distância e datas, o verbo concorda com a expressão numérica ou com o predicativo: “**São** nove horas”; “Da base ao portão **são** dois quilômetros”. Em quantidade ou medida avaliada como suficiente, necessário, muito ou pouco, o verbo fica no singular: “Cem minutos **é suficiente**”; “Dois quilos **é pouco**”. Nas datas, são aceitas “Hoje **é** 5 de maio” (subentende-se “dia”) e “Hoje **são** 5 de maio”; com o ordinal “primeiro”, só o singular: “Hoje **é** primeiro de maio”.
 
 | Contexto com ser | Forma característica | Exemplo |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Com “que” ou “quem” interrogativo, é comum concordar com o predicativo:
 | Que/quem interrogativo | Concorda com o predicativo identificador | Quem foram as testemunhas? |
 | Hora e distância | Concorda com a expressão numérica | São oito horas; são três quilômetros. |
 | Avaliação de quantidade | Singular | Dez minutos é suficiente. |
-| Data | Singular ou plural | Hoje é/são 5 de maio. |
+| Data | Singular ou plural; com “primeiro”, só singular | Hoje é/são 5 de maio. Hoje é primeiro de maio. |
 
 A expressão expletiva “é que” é invariável: “As equipes **é que** organizam o atendimento”. Se “ser” aparece separado do “que” e não compõe essa expressão, deve concordar: “**São** as equipes que organizam o atendimento”. A substituição por “justamente” pode ajudar: “As equipes justamente organizam...” conserva a função enfática, ao passo que o “ser” em “são as equipes que...” participa da estrutura de concordância.
 
@@ -97,9 +97,9 @@ Alguns substantivos podem atuar como qualificadores e normalmente permanecem inv
 
 ## Outras concordâncias nominais
 
-Expressões como “é bom”, “é necessário”, “é proibido” e “é permitido” permanecem no masculino singular quando o substantivo aparece sem determinante: “É proibido **entrada** de veículos” (uso geral, embora a redação mais clara seja “É proibido entrar”); se há artigo ou pronome, o adjetivo concorda: “É proibida **a** entrada”; “É necessária **esta** autorização”. Já “anexo”, “incluso”, “obrigado”, “mesmo”, “próprio” e “quite” seguem outra regra: são adjetivos e concordam sempre com o nome a que se referem, com ou sem determinante: “seguem anexas as folhas”, “estamos quites”. Já as locuções “em anexo” e “em apenso” são invariáveis: “os documentos seguem em anexo”.
+Expressões como “é bom”, “é necessário”, “é proibido” e “é permitido” permanecem no masculino singular quando o substantivo aparece sem determinante: “É proibido **entrada** de veículos” (correto pela regra, embora a redação mais clara seja “É proibido entrar”); se há artigo ou pronome, o adjetivo concorda: “É proibida **a** entrada”; “É necessária **esta** autorização”. Já “anexo”, “incluso”, “obrigado”, “mesmo”, “próprio” e “quite” seguem outra regra: são adjetivos e concordam sempre com o nome a que se referem, com ou sem determinante: “seguem anexas as folhas”, “estamos quites”. Já as locuções “em anexo” e “em apenso” são invariáveis: “os documentos seguem em anexo”.
 
-Em “tal... qual”, “tal” concorda com o termo anterior, e “qual” com o seguinte: “A equipe é **tal qual** a anterior”; “As equipes são **tais quais** as anteriores”; “A equipe é **tal quais** as anteriores”. A concordância é cruzada e pode parecer estranha à primeira vista. “Meio-dia e meia” é outra combinação que a banca explora: o numeral “meia” concorda com “hora” implícita, ao passo que “meio” em “meio cansadas” funciona como advérbio invariável.
+Em “tal... qual”, “tal” concorda com o termo anterior, e “qual” com o seguinte: “A equipe é **tal qual** a anterior”; “As equipes são **tais quais** as anteriores”; “A equipe é **tal quais** as anteriores”. A concordância é cruzada e pode parecer estranha à primeira vista. “Meio-dia e meia” é outra combinação que costuma gerar dúvida: o numeral “meia” concorda com “hora” implícita, ao passo que “meio” em “meio cansadas” funciona como advérbio invariável.
 
 Vale revisar a referência do adjetivo em frases com nomes concretos. “A vereadora arranjou cravos vermelhos para o vaso” faz “vermelhos” concordar com “cravos”; “A vereadora arranjou rosas vermelhas” acompanha “rosas”. Se ela comprou os dois tipos, pode escrever “cravos e rosas vermelhos” para abranger o conjunto ou “cravos e rosas vermelhas” pela atração do nome mais próximo. “Vandercleverson estava alegre” liga o predicativo ao sujeito masculino; “A criança estava alegre” mantém o feminino do nome, ainda que se refira a menino.
 
@@ -141,7 +141,7 @@ Em um item numerado como “07”, a forma do verbo ainda depende do sujeito: �
 ### Para fixar
 - Com ser, pessoa tende a controlar a concordância; “tudo/isso” pode concordar com sujeito ou predicativo.
 - Ser com horas, distâncias e “quem/que” interrogativos costuma concordar com o predicativo.
-- Quantidade avaliada com “muito”, “pouco” ou “suficiente” pede singular; datas admitem singular ou plural.
+- Quantidade avaliada com “muito”, “pouco” ou “suficiente” pede singular; datas admitem singular ou plural, salvo “primeiro”, que pede singular.
 - A locução enfática “é que” é invariável; “são os documentos que...” tem ser flexionado.
 - Adjetivo depois de dois nomes pode concordar com o mais próximo ou com todos; antes, geralmente com o mais próximo.
 - Particípio com ter/haver é invariável; na passiva com ser, concorda com o sujeito.

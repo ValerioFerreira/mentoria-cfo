@@ -151,3 +151,80 @@
 - CORRIGIDO [DUVIDA MEDIA] vírgula antes de "e" adversativo dada como facultativa; "inclusive" e "até" com isolamento obrigatório — prova: Cunha & Cintra, Nova gramática, cap. "Pontuação" (vírgula antes de "e" com valor adversativo: uso registrado, não unânime como obrigatório) e Bechara, Moderna gramática, cap. "Advérbio" (palavras de inclusão anteposto ao termo realçado, sem pausa: "Até a gerente participou") — a linha da tabela passa a "Recomendada (algumas gramáticas a dão como obrigatória)"; "inclusive/até" só se isolam quando intercalados como comentário (lista e tabela). Neutralizada "frequente em concursos".
 - CORRIGIDO [FIXACAO] tec_1442652: comentário e nota A diziam que a vírgula depois da adverbial anteposta é "obrigatória" — atenuados para "pede/recomenda" (a oração é longa e anteposta); gabarito A mantido (é a única com o valor temporal certo).
 - mentoria_mcn_lingua-portuguesa_100_58e642 (E) conferida: comentário e notas certos (conjunção intercalada entre vírgulas é regra pacífica).
+
+## `lingua-portuguesa/homonimos-paronimos-polissemia-ambiguidade`
+- CORRIGIDO [DUVIDA MEDIA] "banco" de praça × "banco" financeiro dado como homonímia — prova: https://www.dicio.com.br/banco/ (um só verbete para assento e instituição financeira; origem comum no banco/mesa do cambista) — o exemplo de homonímia passa a "manga" (fruta × da camisa, origens distintas, já na tabela da seção) e "banco" vira caso de fronteira, com a frase de que uns autores falam em polissemia e outros em homonímia. Neutralizada "a prova costuma cobrar" (→ "as questões costumam cobrar").
+- tec_2129242 (B) e tec_2971852 (C) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 3 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/locucoes-verbais-tempos-compostos-vozes-verbo`
+- CORRIGIDO [DUVIDA MEDIA] "cercada de" e "tomada de" como agente da passiva sem ressalva — prova: Bechara, Moderna gramática, cap. "Termos da oração" (agente da passiva com "por" e, em construções tradicionais, "de": "amado de todos") e Cunha & Cintra, Nova gramática, cap. "Verbo" (voz passiva) — o agente com "de" está certo com "ser"; com "estar" + particípio há quem leia adjetivo + complemento nominal: divergência registrada em uma frase no quadro. Neutralizada "A banca costuma indagar".
+- tec_3840829 (D) e tec_3841123 (E) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 4 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/mail-institucional-carta-despacho-ata-declaracao`
+- CORRIGIDO [DUVIDA MEDIA] valor documental do e-mail só pela MP 2.200-2, sem a Lei 14.063/2020 — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm (art. 4º: assinatura simples, avançada e qualificada; art. 5º: cada ente fixa o nível mínimo, a qualificada é aceita em qualquer interação) — o texto do Manual (2018) fica, e entra um parágrafo dizendo que a lei posterior regula as assinaturas eletrônicas com entes públicos, com os três níveis; a lei entrou nas fontes.
+- mentoria_lingua-portuguesa_024_8b4796 (C) e mentoria_mcn_lingua-portuguesa_136_6494de (B) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 3 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/nocoes-redacao-oficial-atributos`
+- CORRIGIDO [DUVIDA MEDIA] quadro liga cada atributo a um princípio do art. 37 como se fosse do Manual — prova: Manual de Redação da Presidência da República, 3ª ed., 2018, cap. "Aspectos gerais da redação oficial" (https://www.gov.br/planalto/pt-br/acesso-a-informacao/publicacoes/manual-de-redacao: cita a publicidade, a impessoalidade e a eficiência como os princípios que norteiam a comunicação) — a frase antes do quadro passa a dizer que só esses três estão no Manual e que o quadro é associação didática (a linha de legalidade e moralidade não é do Manual); o item "Fonte do atributo" das armadilhas cita os três e troca "são pegadinhas" por "costumam ser".
+- tec_3799179 (A), tec_3912044 (C) e tec_3951819 (D) conferidas: comentários e notas certos.
+- O mesmo achado cita "cumpre-me informar" chamado de natural nesta seção: já não procede (o texto atual manda evitar "Cumpre-me informar que", conforme o Manual, item 5.1.6).
+
+## `lingua-portuguesa/predicativo-tipos-predicado-aposto-adjunto-adverbial`
+- CORRIGIDO [DUVIDA MEDIA] quadro "O supervisor, o técnico chamou" (vocativo com artigo; leitura sem vírgula como sujeito + objeto) artificial — prova: https://www.infoescola.com/portugues/vocativo/ e Cunha & Cintra, Nova gramática, cap. "Vocativo" (o vocativo chama o interlocutor e se isola por vírgula; o par clássico com o aposto) — o quadro passa ao par vocativo × aposto ("Carlos, o diretor chegou." × "Carlos, o diretor, chegou."); a comparação do parágrafo anterior trocou o vocativo com artigo por "Gerente, a equipe está pronta" × "O gerente da equipe está pronto" e ganhou maiúscula inicial. Neutralizada "a banca cobra a sua ausência".
+- tec_508116 (E) e tec_2783248 (E) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 3 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/pronomes-possessivos-demonstrativos-indefinidos-coesao-textual`
+- CORRIGIDO [DUVIDA MEDIA] quatro pontos contestáveis — prova: Cunha & Cintra, Nova gramática, cap. "Pronomes" (oblíquo com valor possessivo; "o" demonstrativo neutro = isso) e Bechara, Moderna gramática, cap. "Pronome" e "Termos da oração" (dativo de posse; advérbios que modificam nomes) — (1) "lhe" possessivo como adjunto adnominal: mantido como análise mais difundida, com uma frase sobre a análise como dativo de posse; (2) "fazê-lo" como demonstrativo: registrada a análise como simples oblíquo objeto direto; (3) "o advérbio jamais se subordina a substantivos" → teste da flexão ("com muitos cuidados") e "em regra"; (4) exemplo ambíguo "Os servidores próprios" → "Elas próprias organizaram o alojamento".
+- tec_3840819 (B) e tec_4047522 (A) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 3 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/pronomes-relativos-pessoais-tratamento`
+- CORRIGIDO [DUVIDA MEDIA] "lhe" unicamente objeto indireto contra o "lhe" possessivo da mesma seção — prova: Cunha & Cintra, Nova gramática, cap. "Pronomes" (oblíquo com valor possessivo) — "unicamente" → "como complemento" (também em "o, a, os, as"), e o "lhe" possessivo passa a "na análise mais difundida, adjunto adnominal (há quem o trate como dativo de posse)", como em pronomes-possessivos-demonstrativos-indefinidos-coesao-textual.
+- CORRIGIDO [DUVIDA MEDIA] "onde" só para lugar físico — prova: a mesma divergência já registrada em expressoes-problematicas-paronimos-homonimos (Cunha & Cintra, cap. "Pronomes"; Bechara, cap. "Advérbio", admite lugar figurado) — parágrafo, tabela, diagrama, quadro final e "Para fixar": "onde" para lugar; tempo com "em que" é obrigatório; noções abstratas: "em que" recomendado no texto formal, com a frase da divergência ("Uma situação onde" passa de "Incorreto" a "Evite no texto formal").
+- CORRIGIDO [DUVIDA MEDIA] "cuja metade" dado como inaceitável e "a metade das quais" como forma obrigatória — prova: Cunha & Cintra, cap. "Pronomes" (cujo concorda com o possuído e liga dois nomes; partitivo regular) — frases retiradas do item 5 e do parágrafo; entrou o exemplo correto "os prédios, cuja metade desabou" = "a metade dos quais desabou".
+- PARCIAL [DUVIDA MEDIA] atribuição a Quincas Borba — prova: https://www.fuvest.br/publicacoes/quincas_borba_fuvest_2025.pdf (cap. IV: o "grãozinho de sandice" que um médico supôs achar em Quincas Borba, amigo de Rubião) — a atribuição procede e fica, com o capítulo; o exemplo forçado "a cujas pernas a doença impunha limites" virou "o filósofo em cujas ideias um médico supôs achar um grãozinho de sandice". Neutralizada "em concursos públicos" no parágrafo do "cujo".
+- tec_3449643 (C) e tec_3451928 (D) conferidas: comentários e notas certos (a segunda é de valor de conectivos, fora do tema; não apontada).
+- Fixação com 2 questões (validador pede 4 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/pronomes-tratamento-vocativo-concordancia-estrutura-padrao`
+- CORRIGIDO [DUVIDA MEDIA] Decreto 9.758/2019, art. 4º (sem pronome nem nome no endereçamento a agente federal) não mencionado — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9758.htm (art. 4º e parágrafo único: só cargo/função e setor; pronome "senhor" e nome quando o cargo não basta ou a correspondência é dirigida a agente específico) — acrescentada uma frase no bloco do decreto. A segunda parte do achado ("cumpre-me informar" chamado de natural em nocoes-redacao-oficial-atributos) já não procede: as duas seções mandam evitar a fórmula, como o Manual.
+- CORRIGIDO [FIXACAO] mentoria_lingua-portuguesa_031_3eb039: o comentário atribuía ao Manual a orientação "pensar na concordância como se fosse com você", não encontrada nele — virou dica didática sem atribuição; "Um truque de prova" → "Um bom truque". Gabarito C mantido.
+- mentoria_lingua-portuguesa_033_6a8199 (E) conferida: comentário e notas certos. mentoria_lingua-portuguesa_040_f54736 (C): comentário certo; neutralizada "As bancas costumam alterar".
+
+## `lingua-portuguesa/regencia-nominal-verbos-uso-frequente`
+- CORRIGIDO [DUVIDA MEDIA] "informar ao setor sobre a mudança" dado como possível no uso enquanto a pegadinha o dá como erro — prova: Celso Pedro Luft, Dicionário prático de regência verbal, verbete "informar" (informar alguém de/sobre algo; informar algo a alguém; não abona preposição nos dois complementos) — o parágrafo passa a dizer que a construção é frequente na fala mas a norma-padrão não a abona, com as duas formas regulares; fica coerente com a pegadinha. Na tabela, "certificou a banca" → "certificou a comissão".
+- tec_4049517 (C) e tec_3661459 (C) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 4 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/sintaxe-funcoes-sintaticas-sujeito-predicado`
+- CORRIGIDO [DUVIDA MEDIA] infinitivo impessoal como indeterminação ("É preciso estudar") e como sujeito oracional ("É custoso manter") sem critério — prova: Cunha & Cintra, Nova gramática, cap. "Período composto" (oração subordinada substantiva subjetiva com infinitivo após "é preciso", "convém") e cap. "Integração dos termos" (sujeito indeterminado) — acrescentado o critério dos níveis: o sujeito de "é"/"convém" é a oração infinitiva (sujeito oracional); o indeterminado é o sujeito do próprio infinitivo; o infinitivo como recurso de indeterminação passa a "registrado por parte das gramáticas". Neutralizada "A banca escreve" na pegadinha.
+- tec_3259857 (D) e tec_1444206 (B) conferidas: comentários e notas certos; na segunda, "Provas como esta" → "Questões como esta".
+- Fixação com 2 questões (validador pede 5 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/sintaxe-oracao-pontuacao-concordancia-regencia`
+- CORRIGIDO [DUVIDA MEDIA] vocativo listado entre os termos acessórios e descrito como independente, contra as seções vizinhas — prova: Nomenclatura Gramatical Brasileira (1959), "Termos da oração": essenciais, integrantes, acessórios e, à parte, o vocativo (termo independente); Cunha & Cintra, Nova gramática, cap. "Vocativo" — o vocativo saiu da lista dos acessórios e ganhou parágrafo próprio como termo independente; no diagrama, nó separado "Termo independente".
+- CORRIGIDO [FIXACAO] mentoria_mcn_lingua-portuguesa_021_6aa974: comentário dava ao complemento nominal "nítido caráter passivo" em qualquer caso e falava em "enunciados de concurso" — passa a restringir o valor paciente ao substantivo abstrato de ação e a mostrar o critério com "o consumo de café" × "a decisão do juiz". Gabarito C mantido.
+- CORRIGIDO [FIXACAO] mentoria_mcn_lingua-portuguesa_019_e851ba: nota A dava "comparecer" como sentido de "assistir a" — "ver ou presenciar"; "atenção do candidato" neutralizada. Gabarito C mantido.
+- mentoria_mcn_lingua-portuguesa_020_522f71 (C) conferida: comentário e notas certos.
+
+## `lingua-portuguesa/substantivo-classificacoes-flexoes-papel-sintatico`
+- CORRIGIDO [DUVIDA MEDIA] três pontos: (1) "gerentes-em-chefe" sem registro conferido; (2) "decretos-leis" × "decretos-lei" justificado pela "jurisprudência das bancas"; (3) "a-noit-ecer" como exemplo de formação de substantivo — prova: Acordo Ortográfico de 1990, Base XV, 6º (compostos com elemento de ligação perdem o hífen, salvo exceções consagradas como "pé-de-meia") e Bechara, Moderna gramática portuguesa, cap. "Substantivo" (plural dos compostos em que o segundo elemento delimita o primeiro: tradição flexiona só o primeiro; o uso moderno flexiona os dois) — (1) troca por "pés-de-meia"; (2) a pegadinha passa a dar a forma tradicional e a moderna, com a frase da divergência, sem "jurisprudência das bancas"; a lista diz "gramáticas modernas e o uso" em vez de "bancas admitem"; (3) "anoitecer" fica como parassíntese de verbo que pode se substantivar ("o anoitecer"). Neutralizada "mais cobrados pelas bancas".
+- CORRIGIDO [FIXACAO] tec_3840862 (comando pede a grafia INCORRETA): "Incorreta." estava no gabarito A e "Correta." nas demais — notas reescritas ("Correta." só em A; as outras explicam por que o plural está certo); a nota D dizia que "norte" é palavra invariável — passa a "no adjetivo composto, só o último elemento varia". Gabarito A mantido.
+- tec_4006033 (E) e tec_3557329 (E) conferidas: comentários e notas certos.
+- Fixação com 3 questões (validador pede 4 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/verbo-ser-concordancia-nominal`
+- CORRIGIDO [DUVIDA MEDIA] "em geral com o sujeito" e o exemplo "A principal dificuldade são os atrasos" no mesmo período, em sentidos opostos — prova: Cunha & Cintra, Nova gramática, cap. "Concordância verbal" (verbo "ser": com sujeito e predicativo substantivos de números diferentes, concorda de regra com o que está no plural; prevalece a pessoa quando um dos termos é pronome pessoal ou nome de pessoa) — período reescrito com a regra do plural e o exemplo coerente.
+- CORRIGIDO [DUVIDA MEDIA] datas sem a exceção do ordinal ("primeiro de agosto") — prova: mesma obra e capítulo (datas: "é"/"são" com o cardinal; com "primeiro", singular) e a própria tec_4123722 da Fixação — exceção acrescentada no parágrafo, na tabela e no "Para fixar".
+- FALSO [DUVIDA MEDIA] "É proibido entrada" — prova: Cunha & Cintra, cap. "Concordância nominal" ("é necessário", "é proibido" invariáveis com o substantivo sem determinante) — a forma está certa; só o parêntese ambíguo "uso geral" virou "correto pela regra". Neutralizada "a banca explora".
+- tec_4023817 (C) e tec_4123722 (B) conferidas: comentários e notas certos.
+- Fixação com 2 questões (validador pede 3 a 10): abaixo do mínimo.
+
+## `lingua-portuguesa/verbos-irregulares-notaveis-defectivos-vicarios-pronominais`
+- CORRIGIDO [DUVIDA MEDIA] lista de defectivos com "explodir" e "exaurir" (conjugados por inteiro em obras recentes) e "ruir", "fulgir", "puir" (uso quase restrito à 3ª pessoa) sem distinção — prova: Cunha & Cintra, Nova gramática, cap. "Verbo" (verbos defectivos: o modelo "abolir" e a observação de que a classificação varia) e Houaiss, verbete "explodir" (registra o uso das formas da 1ª pessoa e do presente do subjuntivo) — divergência registrada numa frase após a lista, com a regra tradicional como critério na dúvida. Neutralizada "em certames".
+- tec_1384410 (A), mentoria_mcn_lingua-portuguesa_031_601137 (A) e mentoria_mcn_lingua-portuguesa_032_dee2d8 (C) conferidas: comentários e notas certos.
+- Fixação com 3 questões (validador pede 4 a 10): abaixo do mínimo.

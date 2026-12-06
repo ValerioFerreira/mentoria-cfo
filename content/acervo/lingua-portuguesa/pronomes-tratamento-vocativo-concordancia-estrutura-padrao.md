@@ -63,7 +63,7 @@ Estão abolidos nas comunicações oficiais o uso de **Digníssimo (DD)** e de *
 
 ## Decreto 9.758/2019
 
-O decreto trouxe uma regra própria para a comunicação com agentes públicos **federais**: o único pronome de tratamento é **"senhor"**, flexionado no feminino e no plural, qualquer que seja o nível hierárquico, o cargo, a função ou a ocasião. Ele veda, para esses agentes, as formas Vossa Excelência ou Excelentíssimo, Vossa Senhoria, Vossa Magnificência, doutor, ilustre ou ilustríssimo, digno ou digníssimo e respeitável, mesmo abreviadas.
+O decreto trouxe uma regra própria para a comunicação com agentes públicos **federais**: o único pronome de tratamento é **"senhor"**, flexionado no feminino e no plural, qualquer que seja o nível hierárquico, o cargo, a função ou a ocasião. Ele veda, para esses agentes, as formas Vossa Excelência ou Excelentíssimo, Vossa Senhoria, Vossa Magnificência, doutor, ilustre ou ilustríssimo, digno ou digníssimo e respeitável, mesmo abreviadas. No **endereçamento** a agente federal, a regra é ainda mais enxuta: não entram pronome de tratamento nem nome, só o cargo ou a função e o setor; o pronome ("senhor") e o nome só aparecem quando o cargo não basta para identificar o destinatário ou quando a correspondência é dirigida a um agente específico (art. 4º).
 
 O decreto **não se aplica** em dois casos: às comunicações com autoridades estrangeiras ou de organismos internacionais, e às comunicações entre agentes da administração federal e agentes de outros Poderes, do Tribunal de Contas, da Defensoria, do Ministério Público ou de outros entes federativos, quando a outra parte exigir tratamento especial por norma própria.
 

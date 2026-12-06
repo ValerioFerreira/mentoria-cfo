@@ -77,7 +77,7 @@ mindmap
 
 ### Processos de formação e derivação regressiva
 
-A formação de substantivos pode ocorrer por derivação sufixal (*brav-ura*, *socorr-ista*), prefixal (*in-certeza*, *re-começo*) ou parassintética (*a-noit-ecer*). Entre os processos mais cobrados pelas bancas destaca-se a **derivação regressiva** (ou deverbal), que dá origem a substantivos abstratos indicadores de ação mediante a redução da terminação verbal:
+A formação de substantivos pode ocorrer por derivação sufixal (*brav-ura*, *socorr-ista*), prefixal (*in-certeza*, *re-começo*) ou parassintética, processo mais comum em verbos (*a-noit-ecer*) que podem depois se substantivar (*o anoitecer*). Entre os processos mais cobrados destaca-se a **derivação regressiva** (ou deverbal), que dá origem a substantivos abstratos indicadores de ação mediante a redução da terminação verbal:
 
 - O verbo *resgatar* gera o substantivo *resgate*.
 - O verbo *atacar* gera o substantivo *ataque*.
@@ -191,15 +191,15 @@ Flexionam-se os dois termos quando o composto é formado por:
 ### Casos em que apenas o primeiro elemento varia
 
 Flexiona-se unicamente o primeiro elemento quando:
-- Substantivos unidos por preposição: *pés de moleque*, *mãos de obra*, *pores do sol*, *gerentes-em-chefe*.
-- Segundo substantivo delimitador (tipo ou finalidade). A tradição prescreve a flexão do primeiro, mas bancas admitem ambas:
+- Substantivos unidos por preposição: *pés de moleque*, *mãos de obra*, *pores do sol*, *pés-de-meia*.
+- Segundo substantivo delimitador (tipo ou finalidade). A tradição prescreve a flexão do primeiro, mas gramáticas modernas e o uso admitem também a flexão dos dois:
   - *viatura-resgate* vira *viaturas-resgate* (ou *viaturas-resgates*);
   - *pombo-correio* vira *pombos-correio* (ou *pombos-correios*);
   - *peixe-espada* vira *peixes-espada* (ou *peixes-espadas*);
   - *salário-família* vira *salários-família* (ou *salários-famílias*).
 
 > [!pegadinha] Duplo plural com segundo termo especificador
-> Em provas de concurso, é comum perguntar se a substituição de *decretos-lei* por *decretos-leis* ou de *cidades-dormitório* por *cidades-dormitórios* acarreta incorreção gramatical. A resposta é **não**: ambas as flexões são válidas segundo a moderna gramática e a jurisprudência das bancas.
+> É comum perguntar se a substituição de *decretos-lei* por *decretos-leis* ou de *cidades-dormitório* por *cidades-dormitórios* acarreta incorreção gramatical. A resposta mais aceita é **não**: a tradição prefere flexionar só o primeiro elemento, mas gramáticas modernas (Bechara, *Moderna gramática portuguesa*, cap. "Substantivo") registram também a flexão dos dois. É ponto de divergência: uma afirmação de que só uma das formas é correta merece desconfiança.
 
 ### Casos em que apenas o segundo elemento varia
 
