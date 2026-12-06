@@ -109,7 +109,7 @@ flowchart LR
 Vejamos as estruturas de Lewis para espécies clássicas da química geral:
 
 1. **Gás hidrogênio (H₂):** cada H possui 1 elétron na camada 1s. Compartilham o par único em ligação simples H–H, estabilizando o dueto eletrônico.
-2. **Gás cloro (Cl₂):** cada átomo de cloro possui 7 elétrons. Ao ligarmos os dois cloros, compartilham 1 par mútuo, restando 3 pares livres em cada um dos cloros: :Cl–Cl:.
+2. **Gás cloro (Cl₂):** cada átomo de cloro possui 7 elétrons. Ao ligarmos os dois cloros, compartilham 1 par mútuo, restando 3 pares livres em cada um dos cloros: Cl–Cl, com seis pontos (3 pares) ao redor de cada símbolo.
 3. **Água (H₂O):** o oxigênio central possui 6 elétrons na camada externa. Forma duas ligações simples com dois átomos de hidrogênio (H–O–H). Restam 2 pares isolados no oxigênio, totalizando 8 elétrons ao redor do núcleo central.
 4. **Amônia (NH₃):** o nitrogênio central possui 5 elétrons. Estabelece três ligações simples com três átomos de hidrogênio. Permanece 1 par livre no nitrogênio, assegurando o octeto estável.
 5. **Gás metano (CH₄):** o carbono central possui 4 elétrons de valência. Faz quatro ligações simples com quatro hidrogênios, sem pares livres remanescentes.
@@ -118,8 +118,8 @@ Vejamos as estruturas de Lewis para espécies clássicas da química geral:
 | Molécula | Átomo Central | Elétrons de Valência Totais | Ligações Formadas | Pares Livres no Centro | Estrutura de Lewis |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | H₂ | Não há | 2 | 1 simples | 0 | H–H |
-| Cl₂ | Não há | 14 | 1 simples | 3 em cada Cl | :Cl–Cl: |
-| O₂ | Não há | 12 | 1 dupla | 2 em cada O | :O=O: |
+| Cl₂ | Não há | 14 | 1 simples | 3 em cada Cl | Cl–Cl (3 pares livres em cada Cl) |
+| O₂ | Não há | 12 | 1 dupla | 2 em cada O | O=O (2 pares livres em cada O) |
 | N₂ | Não há | 10 | 1 tripla | 1 em cada N | :N≡N: |
 | H₂O | Oxigênio | 8 | 2 simples | 2 pares | H–O–H |
 | NH₃ | Nitrogênio | 8 | 3 simples | 1 par | NH₃ com 1 par no N |
@@ -134,7 +134,7 @@ Para desenhar espécies poliatômicas com exatidão, aplicamos um procedimento s
 
 O átomo central é o elemento de menor eletronegatividade presente na fórmula química, exceto o hidrogênio. O hidrogênio nunca ocupa o centro porque só admite uma única ligação simples.
 
-Em empates de eletronegatividade ou em oxiácidos oxigenados (como SO₃ ou SO₄²⁻), escolhe-se o elemento com maior número de camadas eletrônicas. Ele possui maior raio atômico e capacidade de expandir o octeto.
+Em empates de eletronegatividade ou em espécies oxigenadas (como o óxido SO₃ ou o ânion SO₄²⁻), escolhe-se o elemento com maior número de camadas eletrônicas. Ele possui maior raio atômico e capacidade de expandir o octeto.
 
 ### Contagem dos elétrons de valência
 
@@ -158,7 +158,7 @@ Se ainda sobrarem elétrons após estabilizar os átomos terminais, alocamos tod
 
 ### Formação de ligações múltiplas
 
-Se o centro continuar com menos de 8 elétrons e for um elemento do 2º período, convertem-se pares isolados dos vizinhos em novas ligações duplas ou triplas, garantindo a estabilidade exigida.
+Se o centro continuar com menos de 8 elétrons, convertem-se pares isolados dos vizinhos em novas ligações duplas ou triplas, garantindo a estabilidade exigida.
 
 ```mermaid Fluxo de Construção de Lewis
 flowchart TD
@@ -254,7 +254,7 @@ Algumas moléculas possuem quantidade ímpar de elétrons de valência, tornando
 
 Elementos do 3º período em diante possuem orbitais d vazios de baixa energia que acomodam mais de 8 elétrons na camada periférica:
 
-- **Pentafluoreto de fósforo (PCl₅ ou PF₅):** o fósforo central abriga 10 elétrons em 5 ligações simples.
+- **Pentacloreto de fósforo (PCl₅) e pentafluoreto de fósforo (PF₅):** o fósforo central abriga 10 elétrons em 5 ligações simples.
 - **Hexafluoreto de enxofre (SF₆):** o enxofre central abriga 12 elétrons em 6 ligações simples, formando um gás inerte isolante elétrico de alta densidade.
 - **Tetrafluoreto de xenônio (XeF₄):** o xenônio acomoda 12 elétrons na camada externa, combinando 4 pares ligantes e 2 pares isolados.
 
@@ -263,7 +263,7 @@ Elementos do 3º período em diante possuem orbitais d vazios de baixa energia q
 | Contração | Estabilização com 4 elétrons | BeCl₂ | 4 |
 | Contração | Estabilização com 6 elétrons | BF₃ | 6 |
 | Ímpar | Radical livre com elétron desemparelhado | NO | 7 |
-| Ímpar | Poluente de queima incompleta | NO₂ | 7 |
+| Ímpar | Poluente de combustão a alta temperatura | NO₂ | 7 |
 | Expansão | Uso de orbitais d vazios | PCl₅ | 10 |
 | Expansão | Isolante elétrico gasoso | SF₆ | 12 |
 
@@ -287,6 +287,8 @@ As substâncias moleculares mantêm-se coesas por forças intermoleculares mais 
 | Condutividade no estado líquido | Isolantes elétricos | Ótimos condutores de eletricidade |
 | Condutividade em solução aquosa | Não conduzem (exceto ácidos que se ionizam) | Conduzem amplamente por dissociação |
 | Forças estruturais | Ligações intramoleculares fortes e interações intermoleculares fracas | Atração eletrostática iônica em todo o cristal |
+
+A coluna da esquerda vale para as substâncias **moleculares**. Os sólidos covalentes de rede (diamante, grafite, quartzo SiO₂) não formam moléculas discretas: os átomos ficam presos por ligações covalentes em todo o cristal, por isso fundem a temperaturas muito altas, e o grafite ainda conduz eletricidade no estado sólido.
 
 Esse quadro comparativo responde às principais pegadinhas de provas de concursos, permitindo ao candidato reconhecer instantaneamente o tipo de ligação a partir dos dados macroscópicos de uma amostra desconhecida.
 

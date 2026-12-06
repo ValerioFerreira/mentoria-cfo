@@ -244,7 +244,7 @@ CR(3, 5) = C(3 - 1 + 5, 5) = C(7, 5) = C(7, 2) = (7 · 6) / 2 = 21 soluções.
 > [!pegadinha] Soluções Não Negativas versus Soluções Estritamente Positivas
 > Muita atenção ao vocabulário do enunciado da banca examinadora:
 > - **"Soluções inteiras e não negativas":** Permite o número zero (0, 1, 2, ...). Use C(n - 1 + p, p).
-> - **"Soluções inteiras positivas":** Exclui o número zero (1, 2, 3, ...). Subtraia primeiro 1 de cada variável antes de aplicar a fórmula: C(p - 1, n - 1).
+> - **"Soluções inteiras positivas":** Exclui o número zero (1, 2, 3, ...). Use diretamente C(p - 1, n - 1). Ou, de forma equivalente, subtraia 1 de cada variável e aplique a fórmula anterior com p - n no lugar de p: C(p - 1, p - n). Nunca faça as duas coisas (em x + y + z = 8: C(7, 2) = 21, e não C(4, 2) = 6).
 
 ### Problemas com Cotas Mínimas Diferenciadas
 

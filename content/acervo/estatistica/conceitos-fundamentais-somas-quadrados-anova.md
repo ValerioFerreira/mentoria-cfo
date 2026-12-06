@@ -66,7 +66,7 @@ Nesta formulação:
 > Os valores de μ e dos parâmetros de efeito de cada tratamento são parâmetros fixos populacionais a estimar. Em contrapartida, a componente do erro residual representa uma variável aleatória não observável diretamente, com média nula e variância constante em todos os níveis. No estudo comparativo de turnos de serviço (como manhã, tarde e noite), o administrador público avalia se os turnos apresentam efeitos médios diferenciados.
 
 > [!pegadinha]
-> Cuidado com questões de prova que tentam induzir o candidato ao erro afirmando que tendenciosidade ou autocorrelação constituem pressupostos da ANOVA. A tendenciosidade e a autocorrelação são, na verdade, violações graves da independência das observações. Se os dados tiverem correlação serial ou vício sistemático, o modelo linear perde completamente a sua validade.
+> Cuidado com questões de prova que tentam induzir o candidato ao erro afirmando que tendenciosidade ou autocorrelação constituem pressupostos da ANOVA. A autocorrelação é, na verdade, violação da independência das observações; a tendenciosidade (vício sistemático na coleta) compromete a aleatoriedade da amostra e, com ela, a validade das conclusões. Se os dados tiverem correlação serial ou vício sistemático, o modelo linear perde completamente a sua validade.
 
 ## Formulação das Hipóteses Estatísticas
 
@@ -98,7 +98,7 @@ Como teste paramétrico clássico, a validade inferencial da ANOVA repousa em tr
 
 | Pressuposto Obrigatório | Condição Estatística | Ferramenta de Avaliação Comum |
 |---|---|---|
-| Independência | Covariância nula entre resíduos. | Gráfico de dispersão e Durbin-Watson. |
+| Independência | Erros independentes entre si (na prática, checa-se a ausência de autocorrelação, que é condição necessária, não suficiente). | Gráfico de dispersão e Durbin-Watson. |
 | Normalidade | Distribuição Gaussiana dos erros. | Teste de Shapiro-Wilk ou Kolmogorov-Smirnov. |
 | Homoscedasticidade | Variâncias constantes nos grupos. | Teste de Levene ou teste de Bartlett. |
 
@@ -109,7 +109,7 @@ Tamanho amostral mínimo de 30 observações não é pressuposto da ANOVA. Conce
 
 ## A Alternativa Não Paramétrica: Teste de Kruskal-Wallis
 
-Quando as premissas de normalidade ou de homogeneidade de variâncias são violadas, a aplicação da ANOVA torna-se inadequada. Em tais circunstâncias, o estatístico recorre ao teste de Kruskal-Wallis, também conhecido como ANOVA por postos.
+Quando a premissa de normalidade é violada (sobretudo em amostras pequenas ou dados ordinais), a aplicação da ANOVA torna-se inadequada. Em tais circunstâncias, o estatístico recorre ao teste de Kruskal-Wallis, também conhecido como ANOVA por postos.
 
 O teste de Kruskal-Wallis é uma técnica não paramétrica para comparar três ou mais grupos independentes. Ele dispensa suposições rigorosas sobre a distribuição de probabilidades original da população. O teste exige apenas que as variáveis sejam passíveis de ordenação hierárquica, operando em escala no mínimo ordinal.
 
@@ -135,7 +135,7 @@ Sob a hipótese nula de igualdade de distribuições, a estatística H segue uma
 |---|---|---|
 | Natureza Metodológica | Teste Paramétrico. | Teste Não Paramétrico. |
 | Exigência de Normalidade | Obrigatória para os erros. | Dispensada. |
-| Exigência de Homoscedasticidade | Obrigatória em todas as populações. | Dispensada. |
+| Exigência de Homoscedasticidade | Obrigatória em todas as populações. | Não exige normalidade, mas supõe distribuições de mesma forma e dispersão para comparar posição (medianas). |
 | Métrica Comparada | Médias aritméticas das amostras. | Postos médios das observações. |
 | Distribuição da Estatística | Distribuição F de Snedecor. | Distribuição Qui-Quadrado (g − 1 graus). |
 
@@ -199,7 +199,7 @@ SQErro = SQTotal − SQTrat
 > A soma dos quadrados de tratamento é calculada utilizando os totais de cada grupo ao quadrado divididos pelo número de repetições n de cada grupo. Jamais se esqueça de subtrair a constante de correção C ao final. O cálculo de SQErro pode ser feito diretamente pela simples subtração: SQTotal − SQTrat.
 
 > [!esquema]
-> A versão não paramétrica do teste de Kruskal-Wallis é uma extensão do teste de Mann-Whitney para múltiplos grupos. Se as amostras tiverem distribuições assimétricas ou variâncias heterogêneas, essa versão ordinal garante inferência válida sem supor normalidade gaussiana. Alternativas de prova que afirmem a necessidade de variâncias idênticas para Kruskal-Wallis são manifestamente incorretas.
+> A versão não paramétrica do teste de Kruskal-Wallis é uma extensão do teste de Mann-Whitney para múltiplos grupos. Ela dispensa a normalidade e tolera distribuições assimétricas, mas não é imune a variâncias muito diferentes: para que a rejeição de H0 signifique diferença de posição (medianas), supõe-se que as distribuições dos grupos tenham a mesma forma e a mesma dispersão, diferindo só por deslocamento.
 
 ## Exercício Prático Resolvido
 
@@ -263,7 +263,7 @@ flowchart TD
 | **Identidade Fundamental** | `SQTotal = SQTrat + SQErro` | Propriedade aditiva exata das somas de quadrados |
 | **SQ do Tratamento** | `n · Σ(x̄i − x̿)²` | Dispersão entre médias dos grupos ponderada pelas repetições |
 | **SQ do Erro** | `ΣΣ(xij − x̄i)²` | Variação residual interna dentro dos próprios tratamentos |
-| **Teste Não Paramétrico** | `Kruskal-Wallis` | Alternativa por postos quando falham normalidade ou homoscedasticidade |
+| **Teste Não Paramétrico** | `Kruskal-Wallis` | Alternativa por postos quando falha a normalidade (supõe distribuições de mesma forma) |
 
 ### Para fixar
 

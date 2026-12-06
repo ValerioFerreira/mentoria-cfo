@@ -99,3 +99,21 @@
 - CORRIGIDO [MEDIA] recíproca "só para binárias" — prova: https://www.probabilitycourse.com/chapter5/5_3_2_bivariate_normal_dist.php — quadro, tabela e "Para fixar" incluem a normal bivariada.
 - FALSO [BAIXA] faixas de intensidade da correlação e leitura da covariância — convenção didática; sem mudança.
 - Aviso antigo: fixação com 2 questões.
+
+## `estatistica/regressao-linear-multipla-formulacao-matricial`
+- CORRIGIDO [ALTA] posto completo definido só contra "função linear exata de outra variável" — prova: https://arxiv.org/pdf/1910.14590 (definição de posto: nenhuma coluna é combinação linear das demais) — "combinação linear exata de uma ou várias, incluindo a constante; X tem posto k + 1 e X'X é invertível".
+- CORRIGIDO [MEDIA] erros com covariância nula declarados independentes — prova: https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class07-prep-b.pdf — "não correlacionados"; com erros normais coincidem.
+- Aviso antigo: fixação com 2 questões.
+
+## `estatistica/probabilidade-geometrica-normas-amostragem`
+- CORRIGIDO [ALTA] sinal "?" atribuído ao IBGE e "-0" omitido — prova: https://biblioteca.ibge.gov.br/visualizacao/livros/liv23907.pdf (Normas de apresentação tabular, 1993, p. 18, item 4.8.1: -, .., ..., x, 0/0,0/0,00, -0/-0,0/-0,00) — linha da interrogação retirada; linha do -0 incluída.
+- CORRIGIDO [BAIXA] chamadas "para células específicas" — prova: mesmo PDF, item 4.9 ("inscrita em qualquer um de seus espaços") e 4.9.1 — tabela reescrita.
+- DUVIDA [BAIXA] distinção tabela × quadro ao lado do IBGE — as normas de 1993 não definem "quadro"; não mexido (a distinção é convenção usual de outras normas).
+- Aviso antigo: fixação com 3 questões.
+
+## `estatistica/combinacoes-simples-completas-equacoes-lineares`
+- CORRIGIDO [ALTA] pegadinha mandava subtrair 1 de cada variável e ainda aplicar C(p − 1, n − 1) — prova: https://dlmf.nist.gov/26.11 + conta (x + y + z = 8: contagem direta 21 = C(7, 2); dupla correção daria C(4, 2) = 6) — agora: use C(p − 1, n − 1) diretamente ou a substituição, nunca as duas.
+
+## `estatistica/conceitos-fundamentais-somas-quadrados-anova`
+- CORRIGIDO [ALTA] Kruskal-Wallis dado como válido com variâncias heterogêneas — prova: https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/kruskwal.htm — texto, tabela, pegadinha e resumo: dispensa normalidade, mas supõe distribuições de mesma forma e dispersão para comparar posição.
+- CORRIGIDO [MEDIA, era DUVIDA] tendenciosidade como violação da independência e independência definida como covariância nula (contradiz a própria seção) — prova: coerência interna + https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class07-prep-b.pdf — autocorrelação viola independência; tendenciosidade afeta a aleatoriedade; tabela: ausência de autocorrelação é necessária, não suficiente.

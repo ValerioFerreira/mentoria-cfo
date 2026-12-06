@@ -149,7 +149,7 @@ Tendência geral na tabela: A afinidade eletrônica cresce de baixo para cima na
 Exceções fundamentais para exames:
 1. *Flúor e Cloro:* O cloro possui afinidade eletrônica ligeiramente maior (-349 kJ/mol) que o flúor (-328 kJ/mol). O átomo de flúor é tão diminuto que a densidade de carga em seu subnível 2p é extrema. Essa concentração causa repulsão sobre o elétron entrante. O cloro tem orbitais 3p mais amplos e acomoda a carga adicional com menor repulsão.
 2. *Nitrogênio:* Possui afinidade praticamente nula ou endotérmica em razão do subnível 2p³ semiocupado simétrico.
-3. *Gases Nobres:* Apresentam afinidade negativa. O elétron suplementar precisaria iniciar uma camada quântica de maior energia.
+3. *Gases Nobres:* Não liberam energia ao receber um elétron: na convenção desta tabela (valor negativo = energia liberada), a afinidade deles seria positiva (endotérmica) e não se forma ânion estável. O elétron suplementar precisaria iniciar uma camada quântica de maior energia.
 
 A eletronegatividade mede a capacidade de um átomo de atrair pares de elétrons em uma ligação covalente. Trata-se de uma escala relativa adimensional formulada por Linus Pauling.
 
@@ -189,7 +189,7 @@ flowchart TD
     A --> F["Gases nobres não exibem caráter metálico"]
 ```
 
-Os metais alcalinos césio e frâncio apresentam a maior eletropositividade conhecida. No contexto dos servidores, metais com grande caráter metálico, como sódio e magnésio, exigem cautela operacional máxima. Ao entrarem em contato com água, eles reduzem a molécula d'água violentamente, gerando gás hidrogênio que entra em ignição instantânea.
+Os metais alcalinos césio e frâncio apresentam a maior eletropositividade conhecida. No contexto dos servidores, metais com grande caráter metálico, como sódio e magnésio, exigem cautela operacional máxima. O sódio reduz a água violentamente, gerando gás hidrogênio que pode se inflamar. O magnésio reage pouco com água fria, mas, quando está em chamas, reage com oxigênio, nitrogênio e água de forma exotérmica, o que torna o fogo muito difícil de apagar.
 
 | Propriedade química | Sentido na tabela | Relação com o raio | Destaque máximo |
 | :--- | :--- | :--- | :--- |
@@ -207,7 +207,7 @@ O ponto de fusão (PF) marca a transição da fase sólida para a líquida. O po
 flowchart TD
     A["Pontos de Fusão e Ebulição"] --> B["Nos Períodos: Crescem das pontas para o centro"]
     B --> C["Picos nos metais de transição do Bloco d e no carbono"]
-    A --> D["Famílias da Esquerda (1 e 2): Crescem de Baixo para Cima"]
+    A --> D["Grupo 1: Crescem de Baixo para Cima (no Grupo 2, irregular)"]
     D --> E["Raio menor no topo intensifica a coesão da ligação metálica"]
     A --> F["Famílias da Direita (15 a 18): Crescem de Cima para Baixo"]
     F --> G["Maior polarizabilidade eletrônica reforça forças de London"]
@@ -216,13 +216,13 @@ flowchart TD
 Comportamento nas famílias e nos períodos:
 1. *Nos Períodos:* As temperaturas de fusão e ebulição aumentam das extremidades em direção ao centro da tabela periódica. Os maiores valores pertencem aos elementos da região central do bloco d e ao carbono (PF > 3.550 °C). O tungstênio (₇₄W) apresenta a maior temperatura de fusão entre todos os metais (3.422 °C), sendo insubstituível em lâmpadas incandescentes e blindagens térmicas industriais.
 2. *Nas Famílias:*
-   - *Famílias da esquerda (Grupos 1 e 2):* Os valores crescem de baixo para cima. O lítio funde a 180,5 °C, enquanto o césio funde a 28,4 °C. Nos átomos menores do topo da coluna, os núcleos positivos estão mais próximos dos elétrons livres da rede, tornando a ligação metálica mais resistente.
+   - *Famílias da esquerda (Grupos 1 e 2):* No Grupo 1, os valores crescem de baixo para cima. O lítio funde a 180,5 °C, enquanto o césio funde a 28,4 °C. Nos átomos menores do topo da coluna, os núcleos positivos estão mais próximos dos elétrons livres da rede, tornando a ligação metálica mais resistente. No Grupo 2, o berílio do topo tem o maior valor, mas a sequência é irregular: o magnésio funde a 650 °C e o cálcio, logo abaixo, a 842 °C.
    - *Famílias da direita (Halogênios e Gases Nobres):* Os valores crescem de cima para baixo. Essas substâncias são moleculares apolares e interagem por forças de London. Átomos mais pesados na base da coluna possuem mais elétrons e nuvens facilmente polarizáveis. Isso intensifica as atrações intermoleculares e eleva o ponto de ebulição.
 
 | Família ou região | Sentido de crescimento | Elemento no topo | Ponto de fusão / ebulição | Elemento na base | Ponto de fusão / ebulição |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Grupo 1 (Alcalinos) | De baixo para cima | Lítio (Li) | PF = 180,5 °C | Césio (Cs) | PF = 28,4 °C (funde ao calor corporal) |
-| Grupo 2 (Alcalinoterrosos) | De baixo para cima | Berílio (Be) | PF = 1.287 °C | Bário (Ba) | PF = 727 °C |
+| Grupo 2 (Alcalinoterrosos) | Irregular (Mg 650 °C < Ca 842 °C); topo maior que a base | Berílio (Be) | PF = 1.287 °C | Bário (Ba) | PF = 727 °C |
 | Grupo 17 (Halogênios) | De cima para baixo | Flúor (F₂) | PE = -188 °C (Gás) | Iodo (I₂) | PE = 184 °C (Sólido cristalino) |
 | Grupo 18 (Gases Nobres) | De cima para baixo | Hélio (He) | PE = -269 °C | Radônio (Rn) | PE = -62 °C |
 | Centro da tabela | Máximos absolutos | Cromo (Cr) | PF = 1.907 °C | Tungstênio (W) | PF = 3.422 °C |
@@ -313,7 +313,8 @@ flowchart TD
     A["Propriedades Periódicas"] --> B["Crescem para Cima e para a Direita: EI, Afinidade e Eletronegatividade"]
     A --> C["Crescem para Baixo e para a Esquerda: Raio Atômico e Eletropositividade"]
     A --> D["Crescem para Baixo e para o Centro: Densidade Absoluta"]
-    A --> E["Crescem para as Pontas e Centro: Pontos de Fusão e Volume Atômico"]
+    A --> E["Crescem para o Centro nos Períodos: Pontos de Fusão"]
+    A --> F["Crescem para Baixo e para as Pontas: Volume Atômico"]
 ```
 
 ### Para fixar

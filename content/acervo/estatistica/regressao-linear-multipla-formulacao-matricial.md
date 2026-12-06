@@ -80,9 +80,9 @@ Os parâmetros estimados pelo método de Mínimos Quadrados Ordinários (MQO) po
 
 1. **Média Nula dos Erros**: `E(εi) = 0` para qualquer observação da amostra.
 2. **Homocedasticidade**: `Var(εi) = σ²` constante para todas as observações.
-3. **Não Autocorrelação Residual**: `Cov(εi, εj) = 0` para `i ≠ j`. Os erros de observações distintas são estocasticamente independentes.
+3. **Não Autocorrelação Residual**: `Cov(εi, εj) = 0` para `i ≠ j`. Os erros de observações distintas são não correlacionados (covariância nula não basta, em geral, para independência; com erros normais, as duas coisas coincidem).
 4. **Normalidade dos Erros**: `εi ~ Normal(0, σ²)`, necessária para os testes de hipóteses t e F.
-5. **Posto Completo (Ausência de Multicolinearidade Perfeita)**: Nenhuma variável explicativa pode ser uma função linear exata de outra variável explicativa do modelo.
+5. **Posto Completo (Ausência de Multicolinearidade Perfeita)**: Nenhuma variável explicativa pode ser combinação linear exata de outras variáveis explicativas do modelo (de uma ou de várias, incluindo a constante); assim, a matriz X tem posto k + 1 e X'X é invertível.
 
 > [!atencao]
 > A **multicolinearidade** consiste na correlação linear expressiva entre duas ou mais variáveis explicativas.

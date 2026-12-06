@@ -98,7 +98,7 @@ A prova usa as normas de apresentação tabular do IBGE (3ª edição, 1993). Um
 | Corpo | Conjunto de linhas e colunas com os dados |
 | Casa (ou célula) | Cruzamento de linha e coluna; nunca fica em branco |
 | Fonte | Obrigatória, no rodapé, indica quem forneceu os dados |
-| Notas e chamadas | Notas valem para toda a tabela; chamadas, para células específicas |
+| Notas e chamadas | A nota geral vale para toda a tabela; a chamada (algarismo entre parênteses, colchetes ou expoente) pode ficar em qualquer espaço da tabela e remete o elemento a uma nota específica |
 
 As regras de construção que mais caem são: a tabela é **fechada em cima e embaixo** por traços horizontais e **aberta nas laterais**; os traços verticais entre as colunas do corpo são facultativos; o cabeçalho se separa do corpo por traço horizontal; se a tabela ocupa mais de uma página, indica-se "Continua" e, ao final, "Conclusão"; e a unidade de medida deve constar no cabeçalho ou na coluna indicadora.
 
@@ -112,8 +112,8 @@ As regras de construção que mais caem são: a tabela é **fechada em cima e em
 | Traço | Dado igual a zero que não resulta de arredondamento |
 | Três pontos | Dado numérico não disponível |
 | Dois pontos | Não se aplica dado numérico |
-| Interrogação | Dúvida quanto à exatidão do dado |
 | 0, 0,0 ou 0,00 | Zero resultante de arredondamento de valor positivo |
+| -0, -0,0 ou -0,00 | Zero resultante de arredondamento de valor negativo |
 | x | Dado omitido para evitar a individualização da informação |
 
 > [!pegadinha]
