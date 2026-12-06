@@ -176,10 +176,10 @@ Para uma corda homogênea com densidade linear μ, a potência média transporta
 
 P_média = (1/2) · μ · v · ω² · A²
 
-onde v representa a velocidade de propagação longitudinal da onda no fio.
+onde v representa a velocidade de propagação da onda (transversal) ao longo do fio.
 
 > [!atencao]
-> Duplicar a frequência de uma onda quadruplica a potência média necessária para sustentá-la. Esse princípio explica por que sons agudos e radiações eletromagnéticas de frequência alta demandam mais energia das fontes geradoras.
+> Na mesma corda e com a mesma amplitude, duplicar a frequência quadruplica a potência média necessária para sustentar a onda. A relação P ∝ f² vale para ondas mecânicas desse tipo; não se aplica à onda eletromagnética clássica, cuja intensidade depende da amplitude dos campos e não da frequência.
 
 ## Ondas Estacionárias em Cordas (Ondas estacionárias)
 

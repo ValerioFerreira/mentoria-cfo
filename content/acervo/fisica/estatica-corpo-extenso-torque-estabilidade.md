@@ -174,7 +174,7 @@ Ao ser deslocado ligeiramente, o centro de gravidade mantém-se sempre à mesma 
 > O boneco joão-bobo nunca tomba porque sua base arredondada contém uma massa de chumbo pesada no fundo. Isso posiciona o centro de gravidade muito abaixo do centro geométrico. Ao inclinar o brinquedo, o ponto de apoio desloca-se lateralmente mais rápido que o CG, gerando um torque restaurador automático.
 
 > [!bizu] Barra com Fio no Ponto Médio
-> Em uma barra homogênea articulada à parede com um tirante horizontal preso ao seu ponto médio e sustentando uma carga m na ponta, a reação vertical da parede depende exclusivamente do peso do bloco suspenso e independe da massa da barra, pois a tração no ponto médio suporta integralmente o peso próprio da barra.
+> Em uma barra homogênea horizontal, articulada à parede e presa por um fio vertical no seu ponto médio, com uma carga de peso mg na ponta, os torques em torno do ponto médio mostram que a reação vertical da articulação tem módulo mg (apontando para baixo) e independe do peso P da barra; o fio sustenta T = P + 2mg. Se o tirante for horizontal, ele não sustenta peso nenhum: a articulação suporta V = P + mg.
 
 ## Mapa da seção
 

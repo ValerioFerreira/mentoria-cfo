@@ -112,7 +112,7 @@ O art. 225 pune a privação ilícita da liberdade de locomoção física do ser
 > III - se a privação de liberdade dura mais de quinze dias.
 > IV – se o crime é praticado com fins libidinosos.
 
-A Lei nº 14.688/2023 reestruturou o § 1º, estabelecendo limites punitivos autônomos de reclusão de dois a cinco anos e incluindo a proteção de companheiros, pessoas com deficiência, idosos, internações fraudulentas, duração superior a quinze dias e a finalidade libidinosa.
+A Lei nº 14.688/2023 reestruturou o § 1º: trocou o antigo aumento de metade por pena própria de reclusão de dois a cinco anos, ampliou o inciso I (companheira, maior de 60 anos, menor de 18 anos e pessoa com deficiência) e incluiu o inciso IV (finalidade libidinosa). A internação em casa de saúde ou hospital (II) e a privação por mais de quinze dias (III) já constavam do texto original.
 
 Os §§ 2º e 3º consagram qualificadoras preterdolosas pelo resultado derivado de maus-tratos ou das condições desumanas do cativeiro:
 - Sofrimento físico ou moral grave (§ 2º): reclusão de dois a oito anos;

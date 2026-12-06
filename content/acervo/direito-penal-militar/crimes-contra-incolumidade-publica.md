@@ -39,7 +39,7 @@ Note o elemento espacial: o incêndio precisa ocorrer em lugar sujeito à admini
 
 ### Perigo, dano e resultado mais grave
 
-O art. 269 pune causar explosão, arremessar ou colocar bomba ou explosivo, ou praticar ato idôneo a produzi-la. Há previsões distintas para substâncias de alto potencial, energia nuclear e resultado de morte, além da modalidade culposa nos termos legais. A tentativa é possível quando o agente inicia a execução e não consuma por circunstância alheia à sua vontade; o tipo não exige que alguém efetivamente se lesione.
+O art. 269 pune quem provoca, ou tenta provocar, uma explosão em área sob administração militar, criando perigo para a vida, o corpo ou os bens de terceiros. Como a tentativa já está no próprio tipo, quem tenta provocar a explosão responde pelo crime consumado, sem a redução da tentativa. Há previsões distintas para dinamite ou substância análoga, para energia nuclear e para agravação nas hipóteses do art. 268, além da modalidade culposa; o tipo não exige que alguém efetivamente se lesione.
 
 Outros artigos descrevem condutas que criam perigo específico. Usar gás tóxico ou asfixiante (art. 270), causar inundação (art. 272), perigo de inundação (art. 273), causar desabamento ou desmoronamento (art. 274) e retirar equipamento de salvamento (art. 275) exigem exame dos elementos de cada dispositivo. Quando a lei prevê aumento ou qualificação por lesão grave ou morte, é necessário que o resultado decorra da conduta, sem prejuízo da análise do elemento subjetivo exigido.
 

@@ -45,7 +45,7 @@ A ressonância ocorre quando um sistema oscilatório é estimulado por uma forç
 
 Nessa condição física, a transferência de energia da fonte externa para o sistema receptor torna-se extremamente eficiente. A amplitude de vibração do corpo cresce continuamente a cada novo ciclo de oscilação.
 
-Se a energia acumulada superar a resistência mecânica dos materiais, o sistema pode sofrer colapso estrutural. O famoso colapso da ponte pênsil de Tacoma Narrows em 1940 ocorreu quando vórtices periódicos de vento atingiram uma das frequências naturais da estrutura suspensa. Em operações de salvamento de servidores, o trânsito de equipes em pontes deve ser feito sem marcha cadenciada para evitar ressonância acidental.
+Se a energia acumulada superar a resistência mecânica dos materiais, o sistema pode sofrer colapso estrutural. O colapso da ponte pênsil de Tacoma Narrows em 1940 costuma ser citado como exemplo de ressonância, mas a explicação aceita hoje é outra: o vento iniciou uma torção do tabuleiro que passou a se alimentar do próprio movimento (*flutter* torcional), uma instabilidade aerodinâmica, e não a simples coincidência entre a frequência do vento e uma frequência natural da ponte. Em operações de salvamento de servidores, o trânsito de equipes em pontes deve ser feito sem marcha cadenciada para evitar ressonância acidental.
 
 > [!exemplo]
 > Um cantor lírico que sustenta uma nota aguda muito estável e potente com a frequência natural de uma taça de cristal fino provoca ressonância acústica no vidro. A amplitude das vibrações moleculares aumenta rapidamente até romper a estrutura quebradiça do cristal.

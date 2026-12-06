@@ -71,3 +71,18 @@ Fonte primária usada em todas as seções: CPM compilado do Planalto (https://w
 ## `direito-penal-militar/aplicacao-lei-penal-militar-crimes-militares`
 - CORRIGIDO [MEDIA] ressalva dos efeitos civis atribuída à redação da Lei 14.688/2023 do art. 2º — prova: CPM art. 2º (texto original "salvo quanto aos efeitos de natureza civil", riscado; redação nova: cessam "a execução e os efeitos penais") — frase diz que a ressalva expressa saiu e que os efeitos civis ficam porque a lei só fala em efeitos penais.
 - Validador: 0 erros; aviso antigo (Fixação).
+
+## `direito-penal-militar/crimes-contra-incolumidade-publica`
+- CORRIGIDO [MEDIA] art. 269 descrito como "arremessar ou colocar bomba" e com tentativa possível — prova: CPM art. 269 (causar ou tentar causar explosão em lugar sujeito à administração militar; §§ 1º a 4º: dinamite, agravação pelo art. 268, energia nuclear, culpa) — parágrafo reescrito: crime de atentado (tentar já consuma), sem o "resultado de morte" que o artigo não traz.
+- Validador: 0 erros; avisos antigos (coincidências de texto legal; itens de edital).
+
+## `direito-penal-militar/crimes-contra-liberdade`
+- CORRIGIDO [MEDIA] Lei 14.688/2023 dita autora da internação em casa de saúde e dos mais de quinze dias no § 1º do art. 225 — prova: CPM art. 225, § 1º (incisos II e III sem nota de alteração; I com nova redação; IV incluído) — frase separa o que a lei mudou do que já existia.
+- Validador: 0 erros, 0 avisos.
+
+## `direito-penal-militar/penas-acessorias-efeitos-condenacao-cpm`
+- CORRIGIDO [MEDIA] rol do art. 100 descrito como "arts. 242 a 251" e art. 161 como "desrespeito grave" — prova: CPM art. 100 (arts. 161, 235, 240, 242, 243, 244, 245, 251, 252, 303, 304, 311 e 312) e rubricas dos arts. 161 (desrespeito a símbolo nacional), 244, 245 e 252 (abuso de pessoa) — frase corrigida; a caixa de lei já estava certa.
+- Validador: 0 erros; aviso antigo (menção à instituição).
+
+## Resumo do lote `direito-penal-militar__c01`
+- 17 seções; 26 achados conferidos (ERRO e DUVIDA ALTA): 23 CORRIGIDO, 1 PARCIAL, 0 FALSO, 2 DUVIDA (súmulas do STM: site do tribunal fora do ar ou URL inexistente). Nenhuma questão retirada. As DUVIDA de prioridade MEDIA/BAIXA não foram tratadas, conforme o briefing.

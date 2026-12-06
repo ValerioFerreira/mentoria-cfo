@@ -81,7 +81,7 @@ flowchart TD
         G3["Gráfico U x i: Reta estritamente decrescente"]
     end
     subgraph Receptor["Receptor Real: U = ε' + r' · i"]
-        RC1["Motor parado (i = 0): U = ε'"]
+        RC1["Motor travado (ε' = 0): i = U / r' (corrente máxima)"]
         RC2["Tensão nos terminais: U > ε'"]
         RC3["Gráfico U x i: Reta estritamente crescente"]
     end

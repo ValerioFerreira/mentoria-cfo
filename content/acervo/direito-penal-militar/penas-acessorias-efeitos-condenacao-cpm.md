@@ -75,7 +75,7 @@ Os arts. 100 e 101 do CPM enumeram delitos específicos cuja prática acarreta a
 > [!lei] CPM, art. 100
 > **Art. 100.** Fica sujeito à declaração de indignidade para o oficialato o militar condenado, qualquer que seja a pena, nos crimes de traição, espionagem ou cobardia, ou em qualquer dos definidos nos arts. 161, 235, 240, 242 a 245, 251, 252, 303, 304, 311 e 312.
 
-O rol do art. 100 contempla condutas atentatórias à honra e à moralidade militar, abrangendo crimes de desrespeito grave (art. 161), atos libidinosos em recinto militar (art. 235), infrações patrimoniais como furto, roubo, extorsão e estelionato (arts. 240, 242 a 251), peculato e apropriação indevida (arts. 303 e 304) e falsidade documental (arts. 311 e 312).
+O rol do art. 100 contempla condutas atentatórias à honra e à moralidade militar, abrangendo o desrespeito a símbolo nacional (art. 161), atos libidinosos em recinto militar (art. 235), infrações patrimoniais como furto, roubo, extorsão, chantagem, estelionato e abuso de pessoa (arts. 240, 242 a 245, 251 e 252), peculato e apropriação indevida (arts. 303 e 304) e falsidade documental (arts. 311 e 312).
 
 Consoante assentado pela doutrina majoritária e pela jurisprudência do Superior Tribunal Militar, essas hipóteses legais não dispensam o processo constitucional autônomo perante o tribunal de segunda instância. Elas operam como balizadores da representação acusatória ministerial, devendo a Corte Militar avaliar as circunstâncias concretas para decidir se a dignidade do posto restou irremediavelmente comprometida.
 
