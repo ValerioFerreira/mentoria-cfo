@@ -59,3 +59,6 @@ Além do parecer: costura concluída; objetivo preenchido; quadros repetidos e c
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: impessoalidade x sujeito oculto e indeterminado, verbos meteorológicos (e uso figurado com concordância), haber existencial em todos os tempos e com auxiliar no singular (puede haber, va a haber), hay x ahí, hacer de clima e tempo decorrido, ser nas horas, estar, se impessoal x passiva reflexa, necessidade impessoal (hay que, se debe, es necesario) conferidos com o DPD; exemplos corretos. Parecer antigo atendido. Corrigido: tabela dizia que a passiva reflexa 'não se usa' com pessoa → 'só pessoa indeterminada, sem a: Se buscan voluntarios' x impessoal com pessoa determinada ('Se busca a los desaparecidos'). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+2 achados conferidos: 0 corrigidos, 0 retiradas, 1 adiado, 1 falso, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

@@ -36,3 +36,6 @@ Erros corrigidos: "-ambre sempre masculino" (hambre é feminino); "la missão"; 
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: identificação pelo artigo e el antes de a tônico, feminino (-o/-a, consoante + a, -esa/-isa/-ina/-triz, poeta/poetisa, presidenta), heterônimos (yerno/nuera, caballo/yegua), tendências por terminação com exceções (-l, -n, -r, -ambre com hambre feminino, -d, -z), grupos semânticos (dias, cores, rios, árvores x frutas), -ma grego, femininos em -o, comuns de dois gêneros, epicenos, ambíguos (mar, azúcar) e os que mudam de sentido (capital, cometa, cura, orden, frente, corte, margen, parte, barba) conferidos com DLE/DPD; exemplos corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 9 questões resolvidas, gabaritos conferem. Sem correções.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 0 corrigidos, 1 retirada, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

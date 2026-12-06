@@ -37,3 +37,6 @@ Limite: os exemplos de posição do adjetivo (pobre, viejo) coincidem com pares 
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: concordância, posição e mudança de sentido (pobre, viejo, grande, nuevo, simple, único), apócope (buen, mal, primer, tercer, un, algún, ningún, gran, cualquier, cien/ciento, mi/tu/su, muy, tan, san x Santo Do-/To-), comparativos (más/menos que, más de + número, tan/tanto como, igual de), superlativos (relativo, analítico, -ísimo/-érrimo com ajustes de grafia) e orgânicos conferidos com o DPD/DLE; exemplos corretos. Parecer antigo atendido (pares pobre/viejo mantidos: são exemplos canônicos da gramática, não cópia). Corrigido: 'el recruta' (português) → 'el recluta'; tradução de 'el único hijo que vino' ('o filho singular que compareceu') → 'só um dos filhos compareceu'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 0 corrigidos, 1 retirada, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

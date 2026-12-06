@@ -133,7 +133,7 @@ flowchart LR
 > Quando posicionados imediatamente antes de um substantivo masculino singular, *alguno* e *ninguno* sofrem apócope e **ganham acento gráfico tilde obrigatório**:
 > - *alguno* → ***algún*** (*algún candidato*, *algún día*).
 > - *ninguno* → ***ningún*** (*ningún obstáculo*, *ningún policía*).
-> Diante de substantivos femininos, a apócope não ocorre (*alguna camisa*, *ninguna dificultad*).
+> Diante de substantivos femininos, a apócope não ocorre (*alguna camisa*, *ninguna dificultad*). Exceção: diante de feminino singular iniciado por *a-* ou *ha-* tônico, a RAE prefere a forma apocopada (*algún arma*, *ningún aula*), sem condenar a forma plena (*alguna arma*).
 
 ## Mapa da seção
 

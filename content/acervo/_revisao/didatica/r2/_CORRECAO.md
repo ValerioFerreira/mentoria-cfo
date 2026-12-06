@@ -99,7 +99,9 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | direito-administrativo__f2-03 | 15 (final) | 06/12 13h20 | concluído: 6 corrigidos, 1 parcial, 2 falsos, 6 já feitos na 1ª fila (ARE 803.568; Informativo 1225 nas sanções do art. 12). **Direito Administrativo sem pendência na 2ª fila** |
 | informatica__f2-02 | 7 (final) + navegadores | 06/12 13h50 | concluído: 12 corrigidos, 2 retiradas (tec_2775537 duas respostas; tec_607295 gabarito falso, PAE), 5 adiados (cobertura); 4 seções com comentários de outra questão refeitas; tec_3014242 incluída em windows-administracao-seguranca (exportada da produção, APPROVED). **Informática sem pendência na 2ª fila**; 3 seções seguem com 2 questões (decisão do dono) |
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
-| lingua-espanhola__f2-01 | 15 | 06/12 14h | em andamento |
+| lingua-espanhola__f2-01 | 15 | 06/12 14h | concluído: 9 corrigidos, 5 retiradas, 4 adiados, 7 falsos. tec_4005280 e tec_4005284 retiradas porque o enunciado da tec_4005279 (ditongação) foi colado na frente delas na extração (conferido no banco de produção). Fixações de marcadores-temporais (2) e numerais-ordinais-outros (1) abaixo do mínimo |
+| lingua-espanhola__f2-02 | 14 (final) | 06/12 14h30 | em andamento |
+| lingua-portuguesa__f2-01 | 15 | 06/12 14h15 | em andamento |
 
 ## Estado em 06/12/2026, 12h30 (retomada)
 - Primeira fila: **403/403 seções tratadas** (todos os ERRO de todas as prioridades). Dúvidas pendentes jurídicas e de
@@ -117,6 +119,7 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 - Questões a retirar: `content/questoes/retiradas-duvida.json` (509). Aplicar na produção só com OK do dono e backup < 24 h.
 
 ### Decisões do dono pendentes
+- **Extração do caderno TEC 40052xx (espanhol):** tec_4005280 e tec_4005284 trazem, no início do enunciado, o enunciado da tec_4005279 (defeito do extrator). No acervo só essas três aparecem; convém auditar o caderno inteiro no banco (`pipeline/questoes/auditoria.py`) antes de reimportar.
 1. Estabilidade em PE: Estatuto (10 anos, sem revogação) × Lei 14.751/2023 (3 anos) — qual ensinar como vigente.
 2. Portaria SDS 395/2015: talvez revogada (boletim SDS de 27/02/2016); sem fonte oficial.
 3. Filiação do militar agregado: Res. TSE 23.609/2019, art. 9º-A, § 6º (Res. 23.729/2024) parece dispensar filiação; TSE recusa conexão.

@@ -39,3 +39,6 @@ Além do parecer: costura concluída; objetivo preenchido; texto ampliado com pa
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: paradigma do presente do subjuntivo, irregulares (sea, vaya, haya, sepa, esté, dé), demais tempos (-ra/-se a partir do perfeito, futuro arcaico), gatilhos (creer x no creer, quizás, si sem presente do subjuntivo), imperativo afirmativo e negativo por pessoa, oito irregulares de tú, ênclise/próclise, levantémonos/sentaos/idos, le→se, e os dois itens resolvidos (gabaritos C e A conferem) conferidos; formas corretas. Parecer antigo atendido. Corrigido: na tabela em português 'hubiera o hubiese saltado' → 'hubiera ou hubiese saltado'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 8 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 0 corrigidos, 0 retiradas, 0 adiados, 1 falso, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

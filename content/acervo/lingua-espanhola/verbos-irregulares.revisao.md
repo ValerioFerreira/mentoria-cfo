@@ -59,3 +59,6 @@ Além do parecer: costura concluída; objetivo preenchido; removida a coincidên
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: irregularidade de radical/desinência, comum x própria x grafia, padrões (e→ie, o→ue, e→i em -ir, jugar, adquirir, -zc-, +g, +y) com o subjuntivo dos verbos em -ir, presente dos verbos de irregularidade própria (ser, estar, ir, haber, saber, dar, ver, caber, decir, oír, hacer), imperfeitos irregulares, pretéritos fortes (-eron após j; monossílabos sem acento), compostos (mantuvo, mantén), futuros/condicionais, imperativos de tú, gerúndios e particípios conferidos com o apêndice do DPD; formas corretas. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 5 questões resolvidas, gabaritos conferem; corrigida a nota E da tec_4005350 ('empezéis é forma de subjuntivo' → empezéis não existe; o subjuntivo é empecéis). Observação: a alternativa-gabarito dessa questão grafa 'perdeis' sem acento (erro do original, apontado no comentário).
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 0 corrigidos, 0 retiradas, 0 adiados, 1 falso, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.
