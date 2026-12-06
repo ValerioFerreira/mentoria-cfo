@@ -84,14 +84,14 @@ Em língua espanhola, a coexistência de dois pretéritos perfeitos no modo indi
 
 A oposição entre essas duas formas verbais assenta-se na conexão psicológica e temporal com o momento presente:
 
-1. **Pretérito Perfecto Composto (*he cantado*)**: expressa uma ação concluída no passado, mas situada dentro de uma unidade de tempo que **ainda não terminou** para o falante, mantendo vínculo com o presente. Os marcadores canônicos que exigem o pretérito perfeito composto são:
+1. **Pretérito Perfecto Composto (*he cantado*)**: expressa uma ação concluída no passado, mas situada dentro de uma unidade de tempo que **ainda não terminou** para o falante, mantendo vínculo com o presente. Na norma peninsular padrão, os marcadores canônicos que pedem o pretérito perfeito composto são:
    - *hoy* (hoje)
    - *esta mañana* (esta manhã)
    - *esta semana* (esta semana)
    - *este mes* / *este año* (este mês / este ano)
    - *últimamente* (ultimamente)
    - *alguna vez* / *nunca* (em experiências de vida)
-   - Exemplo: *Este mes el hospital ha recibido dos camiones nuevos*. Como o mês corrente ainda não terminou, a forma composta *ha recibido* é obrigatória.
+   - Exemplo: *Este mes el hospital ha recibido dos camiones nuevos*. Como o mês corrente ainda não terminou, a norma padrão usa a forma composta *ha recibido*.
 2. **Pretérito Indefinido Simples (*canté*)**: relata uma ação pontual e consumada em um período de tempo **completamente encerrado**, sem ligação com a atualidade. Os marcadores típicos do pretérito indefinido compreendem:
    - *ayer* (ontem)
    - *anoche* (ontem à noite)
@@ -119,7 +119,7 @@ Outros tempos verbais do indicativo possuem marcadores associados:
 - **Futuro Composto (*habré cantado*)**: antecipa uma ação que estará concluída antes de um momento futuro determinado (*Para las ocho ya habré terminado la guardia*).
 
 > [!pegadinha]
-> No português do Brasil, é comum dizer "esta semana eu estudei muito", empregando o pretérito perfeito simples. Em espanhol normativo, essa construção constitui desvio gramatical severo! Se o marcador for *esta semana*, a norma culta exige imperativamente o pretérito perfeito composto: *Esta semana he estudiado mucho*.
+> No português do Brasil, é comum dizer "esta semana eu estudei muito", empregando o pretérito perfeito simples. No espanhol padrão da Espanha, o marcador *esta semana* pede o pretérito perfeito composto: *Esta semana he estudiado mucho*. Em boa parte da América e em algumas regiões da Espanha, porém, *Esta semana estudié mucho* também é uso culto e corrente: não é erro, é variação regional.
 
 ## A Tríade Essencial: Desde, Hace e Desde Hace
 
@@ -186,7 +186,7 @@ flowchart TD
 > [!exemplo]
 > Dentre as particularidades de prova, destacamos que a língua espanhola não admite o acento indicativo de crase diante da indicação de horas (*a las ocho* e nunca à craseado). Analise os seguintes enunciados cotidianos e suas correlações verbais:
 > - *Comemos en aquel restaurante típico el mes pasado*: pretérito indefinido delimitado pelo tempo passado.
-> - *Vendemos nuestra propiedad en Londres hace trinta años*: tempo transcorrido no passado fechado.
+> - *Vendemos nuestra propiedad en Londres hace treinta años*: tempo transcorrido no passado fechado.
 > - *En aquella época las temperaturas del invierno bajaban drásticamente*: pretérito imperfeito descritivo.
 > - *Decidió viajar al exterior para enseñar idiomas a los jóvenes*: oração final associada ao verbo de movimento.
 > - *El dicho popular afirma que nadie es profeta en su tierra*: oração no presente atemporal.
@@ -212,7 +212,7 @@ flowchart LR
 - A preposição *a* marca as horas exatas (*a las ocho*); e a preposição *en* acompanha meses e anos.
 - As correlações *de... a...* e *desde... hasta...* estabelecem os limites extremos de um intervalo temporal.
 - O advérbio *anoche* expressa especificamente a noite anterior (ontem à noite).
-- O pretérito perfeito composto é exigido por marcadores de tempo aberto que incluem o presente (*hoy*, *esta semana*).
+- Na norma peninsular, marcadores de tempo aberto que incluem o presente (*hoy*, *esta semana*) pedem o pretérito perfeito composto; em boa parte da América o simples também aparece.
 - O pretérito indefinido simples é exigido por marcadores de tempo totalmente concluído (*ayer*, *anoche*, *el año pasado*).
 - A preposição *desde* exige como complemento uma data fixa, ano ou marco pontual (*desde 2021*).
 - A locução *desde que* articula-se com uma oração subordinada que indica o início do processo (*desde que ingresé*).

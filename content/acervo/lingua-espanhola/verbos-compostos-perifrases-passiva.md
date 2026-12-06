@@ -116,7 +116,7 @@ Com pronomes, a posição varia: o pronome pode vir antes do auxiliar ou depois 
 | iminência | estar a punto de + infinitivo | Está a punto de caer. |
 
 > [!exemplo] Do plano ao fim
-> *Vamos a montar el puesto, empezamos a las seis, seguimos trabajando toda la tarde y terminamos de limpiar de noche.* Cada perífrase marca uma fase.
+> *Vamos a montar el puesto, empezamos a atender a las seis, seguimos trabajando toda la tarde y terminamos de limpiar de noche.* Cada perífrase marca uma fase.
 
 A perífrase de **particípio** com *tener* ou *llevar* destaca o resultado e concorda com o objeto: *Tenemos hechas las reservas*; *Llevo estudiados cuatro temas*.
 

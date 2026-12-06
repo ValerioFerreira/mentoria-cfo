@@ -39,3 +39,6 @@ Além do parecer: costura concluída; objetivo preenchido; incluídos auxiliares
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: tempos compostos com haber (particípio invariável, posição do advérbio e do pronome), auxiliares haber/ser/estar, traduções, perífrases de obrigação (tener que, deber x deber de conforme o DPD, haber de, hay que impessoal), de fase (ir a, ponerse a, seguir/llevar + gerúndio, acabar de, dejar de, acabar por, volver a, soler, estar a punto de), perífrase de particípio, passiva com ser e estar, passiva reflexa e se impessoal com a pessoal, haber existencial no singular e dois itens resolvidos (gabaritos B e A conferem) conferidos; exemplos corretos. Parecer antigo atendido. Corrigido: exemplo do mais-que-perfeito do subjuntivo 'Si hubiera sabido, venía' (coloquial) → 'Si hubiera sabido, habría venido'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 7 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 corrigido, 0 falsos, 0 dúvidas. Ver r2/_correcoes/lingua-espanhola.md.

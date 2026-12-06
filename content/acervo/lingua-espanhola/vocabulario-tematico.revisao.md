@@ -36,3 +36,6 @@ Outras correções: abertura, objetivos, Mapa e Para fixar reescritos para a se�
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: todas as linhas das tabelas de estabelecimentos, transportes, família (inclusive família política e recomposta), cores, profissões (com variantes regionais), dias/meses/estações (masculinos, minúscula, plural de lunes x sábados), frutas e verduras com variantes, utensílios, viagem, banheiro, corpo e vestuário conferidas com o DLE; traduções corretas. Parecer antigo atendido. Corrigido: 'tetera = chaleira' → 'bule de chá'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria — 2026-12-06
+1 achado conferido: 1 parcial (corrigida a parte procedente), 0 falsos, 0 dúvidas. Ver r2/_correcoes/lingua-espanhola.md.

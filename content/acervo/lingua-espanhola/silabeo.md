@@ -119,7 +119,7 @@ A letra H é desprovida de valor fonético em espanhol (consoante muda). Quando 
 - *clor-hi-dra-to* (o r permanece com a primeira sílaba. O h na posterior)
 
 > [!bizu]
-> A presença da letra H intercalada entre duas vogais não impede a formação de ditongos nem afeta a tonicidade natural da palavra: *a-hi-ja-do*, *prohi-bi-do*, *rehu-sar*. Nesses casos, o H desloca-se acompanhando a vogal ou encontro correspondente.
+> A presença da letra H intercalada entre duas vogais não impede a formação de ditongos nem afeta a tonicidade natural da palavra: *ahi-ja-do*, *prohi-bi-do*, *rehu-sar*. Nesses casos, o H desloca-se acompanhando a vogal ou encontro correspondente.
 
 ## Silabeo: Ditongos, Tritongos e Hiatos
 

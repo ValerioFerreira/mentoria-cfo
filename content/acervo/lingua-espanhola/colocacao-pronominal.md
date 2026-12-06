@@ -68,7 +68,8 @@ O pronome clítico solda-se obrigatoriamente **ao final do verbo**, formando uma
 Ao anexar um ou dois pronomes ao final de uma forma verbal, a contagem de sílabas desloca a sílaba tônica para a antepenúltima posição (palavra esdrúxula) ou posição anterior (sobresdrúxula). Todas as palavras esdrúxulas e sobresdrúxulas levam acento gráfico tilde em espanhol:
 - *da* (monossílabo) → *dame* (grave sem tilde) → ***dámelo*** (esdrúxula com tilde).
 - *comprando* (grave sem tilde) → ***comprándolo*** (esdrúxula com tilde).
-- *comunicar* (oxítona sem tilde) → ***comunicárselo*** (sobresdrúxula com tilde).
+- *comunicar* (oxítona sem tilde) → ***comunicárselo*** (esdrúxula com tilde: co-mu-ni-**cár**-se-lo).
+- *diciendo* (grave sem tilde) → ***diciéndoselo*** (sobresdrúxula com tilde: di-**cién**-do-se-lo).
 
 > [!bizu]
 > Ponto de atenção em locuções verbais:

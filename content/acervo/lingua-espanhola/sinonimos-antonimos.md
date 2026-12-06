@@ -95,7 +95,7 @@ A sinonímia de conotação ocorre quando os termos adquirem valores subjetivos 
 |---|---|---|---|
 | Total | Permutação irrestrita | *marido* / *esposo* | Rara na língua natural |
 | Parcial | Depende da acepção polissêmica | *alterado* (*nervoso* ou *modificado*) | Substitutos não se equivalem entre si |
-| Conceitual | Identidade de conceito denotativo | *dentista* / *odontólogo* | Termos técnicos e equivalentes diretos |
+| Conceitual | Identidade de conceito denotativo | *asno* / *borrico* | Mesmo significado básico, com diferença de registro ou uso |
 | Referencial | Inclusão de hiperônimo | *limonada* / *bebida* | O hiperônimo é mais amplo que o termo |
 | Contextual | Exclusiva da oração | *trabajo pesado* (*duro*) | O contexto dita o equivalente |
 | Conotação | Sentido figurado e afetivo | *monstruo* (*gênio*, perito) | Requer leitura do tom do texto |
@@ -134,7 +134,7 @@ flowchart LR
 - Sinonímia vincula palavras de mesma classe com sentidos próximos ou idênticos.
 - A sinonímia total permite a troca em qualquer ambiente sem alterar a mensagem (*esposo/marido*).
 - A sinonímia parcial depende da acepção selecionada na oração (*alterado* como nervoso ou modificado).
-- A sinonímia conceitual expressa identidade direta de conceito (*odontólogo/dentista*).
+- A sinonímia conceitual expressa identidade direta de conceito (*asno/borrico*, *iniciar/comenzar*).
 - A sinonímia referencial decorre de inclusão em mesmo domínio com extensões desiguais (*limonada/bebida*).
 - A sinonímia contextual restringe a substituição a uma frase específica (*trabajo pesado/árduo*).
 - A sinonímia de conotação baseia-se em metáforas e sentidos figurados (*monstruo/gênio*).

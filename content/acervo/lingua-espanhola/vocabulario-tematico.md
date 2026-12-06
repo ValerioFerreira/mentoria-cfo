@@ -97,7 +97,7 @@ Nas profissões, várias não se parecem com o português.
 | *criada*, *empleada* | empregada doméstica | *zapatero* | sapateiro |
 | *limpiabotas*, *lustrabotas* | engraxate | *costurera* | costureira |
 
-Outras se reconhecem facilmente: *administrador*, *arquitecto*, *artesano*, *bancario*, *bibliotecario*, *bombero*, *cantante*, *chófer* (ou *chofer*), *dentista*, *director*, *electricista*, *ingeniero*, *jardinero*, *juez*, *mecánico*, *médico*, *pediatra*, *pintor*, *profesor*, *salvavidas* (guarda-vidas), *secretaria*, *vendedor* e *policía*. *El guardia* é o guarda.
+Outras se reconhecem facilmente: *administrador*, *arquitecto*, *artesano*, *bancario*, *bibliotecario*, *bombero*, *cantante*, *chófer* (ou *chofer*), *dentista*, *director*, *electricista*, *ingeniero*, *jardinero*, *juez*, *mecánico*, *médico*, *pediatra*, *pintor*, *profesor*, *secretaria*, *socorrista* (guarda-vidas; na América também *guardavidas*), *vendedor* e *policía*. *El guardia* é o guarda.
 
 > [!pegadinha]
 > *Fontanero* é mais usado na Espanha, e *plomero*, em países americanos. Os dois significam encanador. Não traduza *basurero* sempre como gari: a palavra também nomeia o lixo ou a lixeira em alguns países.
