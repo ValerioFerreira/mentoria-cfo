@@ -211,7 +211,7 @@ O Acordo Ortográfico pacificou o uso de minúsculas em termos anteriormente con
 
 ## Siglas e abreviações
 
-As siglas e abreviações seguem normas gramaticais de concisão e uniformidade.
+As siglas e abreviações seguem convenções de concisão e uniformidade. O Acordo Ortográfico não regula a grafia das siglas: as regras abaixo são as dos manuais de redação oficiais (por exemplo, o Manual de Comunicação do Senado Federal), que podem variar em detalhes. Siglas consagradas mantêm a forma registrada (*UnB*, *CNPq*).
 
 ### Regras das siglas
 

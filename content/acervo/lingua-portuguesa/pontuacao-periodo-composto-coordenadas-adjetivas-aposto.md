@@ -30,7 +30,7 @@ A posição natural de uma conjunção coordenativa situa-se no início da oraç
 - A equipe treinou com afinco, *porém* não obteve a vaga.
 - O prazo oficial expirou, *portanto* o sistema não aceita novos inscritos.
 
-Contudo, quando a conjunção coordenativa surge **deslocada** para o interior da oração ou posposta ao verbo, a norma culta impõe seu **isolamento obrigatório por vírgulas**. Se a conjunção iniciar uma oração após ponto e vírgula, ela deve vir isolada por vírgula em relação aos termos contíguos.
+Contudo, quando a conjunção coordenativa surge **deslocada** para o interior da oração ou posposta ao verbo, a norma culta impõe seu **isolamento obrigatório por vírgulas**. Se a conjunção iniciar uma oração após ponto e vírgula, a vírgula depois dela é facultativa e recomendada ("; portanto, o prazo foi mantido" ou "; portanto o prazo foi mantido"); os manuais divergem quanto a exigi-la, e ela só se torna obrigatória se vier um termo intercalado logo após o conectivo.
 
 ```mermaid Posicionamento de conjunções e pontuação
 flowchart TD
@@ -62,7 +62,7 @@ Também se separam por vírgula as **orações aditivas reduzidas de gerúndio**
 
 ## O emprego da vírgula antes da conjunção aditiva "e"
 
-O uso da vírgula antes da conjunção coordenativa aditiva "e" é frequente em concursos. A regra geral prescreve que o conectivo "e" liga orações ou termos com o mesmo sujeito sem vírgula. Entretanto, a norma culta prevê hipóteses em que a pontuação é obrigatória, facultativa ou desaconselhável.
+O uso da vírgula antes da conjunção coordenativa aditiva "e" gera muitas dúvidas. A regra geral prescreve que o conectivo "e" liga orações ou termos com o mesmo sujeito sem vírgula. Entretanto, a norma culta prevê hipóteses em que a pontuação é obrigatória, facultativa ou desaconselhável.
 
 A tabela a seguir sistematiza as regras essenciais para o emprego da vírgula diante do conectivo aditivo.
 
@@ -71,7 +71,7 @@ A tabela a seguir sistematiza as regras essenciais para o emprego da vírgula di
 | Polissíndeto aditivo | Obrigatória | Repetição intencional da conjunção para ênfase expressiva. | O cidadão reclama, e reclama, e reclama da burocracia estatal. |
 | Ambiguidade potencial | Obrigatória | Impedir falsa associação de sujeito com objeto direto. | O guarda deteve o suspeito, e o pedestre chamou a viatura. |
 | Sujeitos diferentes | Facultativa (recomendável) | Marcar a transição entre agentes oracionais distintos. | A chefe liderou o socorro, e a equipe encontrou os feridos. |
-| Valor adversativo (oposição) | Facultativa (recomendável) | O conectivo "e" possui valor equivalente a "mas" ou "porém". | O servidor treinou muito, e não atingiu a pontuação mínima. |
+| Valor adversativo (oposição) | Recomendada (algumas gramáticas a dão como obrigatória) | O conectivo "e" possui valor equivalente a "mas" ou "porém". | O servidor treinou muito, e não atingiu a pontuação mínima. |
 | Mesmo sujeito simples | Desaconselhável | Evitar ruptura indevida entre o sujeito e o segundo verbo. | O oficial redigiu a portaria e assinou o despacho final. |
 
 Quando duas orações coordenadas aditivas possuem **sujeitos gramaticais distintos**, o emprego da vírgula antes de "e" é **facultativo**. A tradição gramatical considera esse uso altamente recomendável para conferir clareza à leitura:
@@ -100,7 +100,7 @@ As principais expressões desse grupo compreendem:
 - **Explicativas e exemplificativas**: *isto é*, *ou seja*, *a saber*, *por exemplo*, *com efeito*, *por assim dizer*.
 - **Retificativas**: *ou melhor*, *ou antes*, *aliás*, *digo*.
 - **Palavras denotativas de situação ou remate**: *afinal*, *enfim*, *ora*, *agora*, *então*.
-- **Palavras denotativas de inclusão**: *inclusive*, *até*.
+- **Palavras denotativas de inclusão**: *inclusive*, *até*. Estas só se isolam quando entram como comentário intercalado; colocadas antes do termo que realçam, dispensam vírgula (*Até a gerente participou*; *Inclusive a chefe assinou*).
 
 A tabela seguinte ilustra o uso normativo dessas expressões no texto formal.
 
@@ -109,7 +109,7 @@ A tabela seguinte ilustra o uso normativo dessas expressões no texto formal.
 | Retificação | ou melhor, aliás, ou antes | Isolamento obrigatório por vírgulas | A perícia sairá na sexta-feira, ou melhor, na quinta-feira à tarde. |
 | Explicação | isto é, ou seja, a saber | Isolamento obrigatório por vírgulas | A instituição adotou medidas firmes, isto é, reforçou o plantão. |
 | Exemplificação | por exemplo, a citar | Isolamento obrigatório por vírgulas | Vários atletas experientes disputaram a prova, por exemplo, o técnico Mendes. |
-| Inclusão enfática | inclusive, até | Isolamento obrigatório por vírgulas | A nova norma prevê penalidades, instituindo, inclusive, sanções duras. |
+| Inclusão enfática | inclusive, até | Vírgulas quando intercaladas como comentário; sem vírgula antes do termo realçado | A nova norma prevê penalidades, instituindo, inclusive, sanções duras. |
 | Situação e transição | afinal, ora, enfim | Isolamento por vírgula no início ou meio | Afinal, quem poderá responder pelo dano causado ao patrimônio? |
 
 As expressões explicativas e acessórias podem ser delimitadas por parênteses ou travessões duplos. Essa pontuação evidencia seu caráter acessório:

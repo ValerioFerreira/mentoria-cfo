@@ -102,10 +102,10 @@ Antes de nome próprio feminino, o artigo pode variar por região ou familiarida
 
 A sequência “até a” pode ser interpretada como a preposição “até” seguida de artigo, ou “até” seguida da preposição “a” e do artigo, produzindo “até à”. Em casos de movimento com destino, ambas as grafias são aceitas em uso normativo: “Fui até a/à entrada”. Se “até” significa também, não se forma a locução: “Inclusive a chefe assinou”. O contexto separa as duas estruturas.
 
-A ausência de crase pode alterar o grau de determinação. “Entregou a mensagem a diretora” tende a apresentar “diretora” sem artigo, enquanto “entregou a mensagem à diretora” identifica uma diretora determinada. A crase não é facultativa por regra geral; ela somente pode ser omitida se a construção também dispensar o artigo e o sentido resultante continuar adequado. Não transforme toda crase diante de substantivo feminino singular em opção estilística.
+A ausência de crase pode alterar o grau de determinação. Com substantivo feminino singular de pessoa ou coisa contável, o artigo definido é praticamente sempre esperado, e a frase sem acento soa como erro: escreve-se “entregou a mensagem à diretora”. O sentido genérico, sem artigo, aparece com o plural (“entregou a mensagem a diretoras de várias escolas”) ou com o indefinido (“a uma diretora”). A crase não é facultativa por regra geral; ela somente pode ser omitida se a construção também dispensar o artigo e o sentido resultante continuar adequado. Não transforme toda crase diante de substantivo feminino singular em opção estilística.
 
 > [!exemplo]
-> “O gerente fez referência a candidata” pode tratar de qualquer candidata, sem artigo, embora a frase precise de contexto. “Fez referência à candidata” identifica uma pessoa específica. A mudança do acento acompanha a mudança no artigo e na leitura do referente.
+> “O gerente fez referência a candidatas” trata de candidatas quaisquer, sem artigo. “Fez referência às candidatas” identifica um grupo específico. A mudança do acento acompanha a mudança no artigo e na leitura do referente.
 
 A locução “a distância” pode variar segundo a determinação. Em uso genérico, escreve-se “observar a distância”; quando a distância vem especificada, usa-se “à distância de cinquenta metros”. Já “à mão”, “à vista” e “à prestação” podem aparecer como locuções com acento, mas expressões como “a mão levantada” podem ter “a” como artigo e não locução. Examine o papel sintático, não memorize apenas a sequência de letras.
 
@@ -118,12 +118,12 @@ O par “a vista” e “à vista” também ilustra mudança de construção. �
 > [!exemplo]
 > O relatório pode registrar “O técnico fez a inspeção a distância”, se o sentido for observar sem aproximação e a expressão estiver usada sem especificação; “A observação foi realizada à distância de quarenta metros” marca medida determinada. O contexto decide se existe artigo ou uma locução com valor especificado.
 
-A crase em enumerações precisa respeitar a estrutura compartilhada pelos itens. “A coordenação deu prioridade à prevenção, à resposta e à recuperação” repete preposição e artigo em cada complemento. “Deu prioridade à prevenção, resposta e recuperação” pode manter uma única preposição antes da série, com os substantivos em coordenação, conforme o estilo. Já “à prevenção, a resposta e recuperação” mistura estruturas sem uma razão sintática clara. As bancas frequentemente apresentam alternativas de reescrita e pergunta se a correção foi preservada; o paralelismo ajuda a detectar omissão de preposição ou artigo.
+A crase em enumerações precisa respeitar a estrutura compartilhada pelos itens. “A coordenação deu prioridade à prevenção, à resposta e à recuperação” repete preposição e artigo em cada complemento. “Deu prioridade à prevenção, resposta e recuperação” pode manter uma única preposição antes da série, com os substantivos em coordenação, conforme o estilo. Já “à prevenção, a resposta e recuperação” mistura estruturas sem uma razão sintática clara. Questões de reescrita costumam perguntar se a correção foi preservada; o paralelismo ajuda a detectar omissão de preposição ou artigo.
 
 | Construção | Análise | Forma recomendada |
 | --- | --- | --- |
 | referência a relatório | nome exige “a”; masculino sem artigo feminino | referência ao relatório |
-| referência a norma | feminino genérico sem artigo | referência a norma |
+| referência a normas | feminino plural genérico, sem artigo | referência a normas internas |
 | referência à norma | preposição + artigo feminino determinado | referência à norma vigente |
 | referência àquela norma | preposição + demonstrativo | referência àquela norma |
 | norma a que me referi | preposição antes do relativo “que” | a que, sem acento |
@@ -141,7 +141,7 @@ Os demonstrativos iniciados por “a” podem formar crase com uma preposição 
 
 Substantivo sem artigo pode ter interpretação geral: “A comissão presta atenção a reclamações” significa que considera reclamações em geral; “presta atenção às reclamações protocoladas ontem” aponta um conjunto definido. O artigo pode ser omitido ou expresso por escolha de determinação, mas essa escolha pode modificar o sentido. Não se deve dizer que a crase é facultativa se as duas versões significam coisas diferentes.
 
-A mesma leitura aparece com “entidade”, “partido” e “usurpação”. “A doação foi destinada a entidade filantrópica” pode referir-se a uma entidade qualquer; “foi destinada à entidade filantrópica do bairro” especifica uma instituição. “A comparação se fez a roubo” pode tratar de modo geral, enquanto “comparou o ato ao roubo descrito” tem artigo masculino. O paralelismo entre os termos coordenados pode orientar a presença de artigos, mas a intenção comunicativa e a sintaxe prevalecem.
+A mesma leitura aparece com “entidade”, “partido” e “usurpação”. “A doação foi destinada a entidades filantrópicas” refere-se a entidades quaisquer; “foi destinada à entidade filantrópica do bairro” especifica uma instituição. “A comparação se fez a roubo” pode tratar de modo geral, enquanto “comparou o ato ao roubo descrito” tem artigo masculino. O paralelismo entre os termos coordenados pode orientar a presença de artigos, mas a intenção comunicativa e a sintaxe prevalecem.
 
 > [!atencao]
 > Nem toda palavra acompanhada de adjetivo é específica. “A uma candidata experiente” continua com artigo indefinido; “a candidata experiente” pode ser definida pelo contexto. A crase depende do artigo efetivamente presente, não de uma impressão vaga de que o substantivo foi qualificado.

@@ -13,3 +13,6 @@ Para o revisor (não mexi, não foi apontado): a abertura diz "O conhecimento de
 ## Parecer do revisor — 2026-11-26 — APROVADO (seção)
 
 Correção revisada em 26/11/2026: pedidos do parecer atendidos e validador sem erros. O revisor cortou restos sem sentido do material antigo, tirou menções a banca e edital e trocou "(Adaptada)" por "(Inédita)" nas questões, que não repetem a fonte.
+
+# Correção pós-auditoria, segunda fila — 06/12/2026
+1 achado conferido e 2 questões da Fixação: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-portuguesa.md.

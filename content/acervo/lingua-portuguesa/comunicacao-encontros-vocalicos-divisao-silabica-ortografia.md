@@ -230,7 +230,7 @@ A opção A erra porque *glória* traz ditongo crescente; a C traz ditongo, dito
 Observe o emprego dos termos sublinhados nas sentenças abaixo:
 I. O motorista do caminhão foi multado porque **infringiu** as regras de trânsito.
 II. O juiz decidiu **infligir** uma severa penalidade ao acusado.
-III. O perito realizou um trabalho minucioso para **descriminar** a conduta atípica do cidadão.
+III. A nova lei veio **descriminar** uma conduta que antes era tratada como crime.
 Está correto o que se afirma em:
 A) I, apenas.
 B) I e II, apenas.
@@ -244,7 +244,7 @@ E) III, apenas.
 Todas as frases empregam os termos parônimos com perfeição semântica:
 I. *Infringir* significa desobedecer, transgredir ou violar uma regra ou norma;
 II. *Infligir* significa aplicar uma pena, castigo ou sanção punitiva;
-III. *Descriminar* significa descriminalizar, afastar a tipicidade criminosa de um ato. Portanto, as três proposições estão inteiramente corretas, validando a opção D.
+III. *Descriminar* significa descriminalizar, tirar de um ato o caráter de crime, que é o que a lei nova fez (*discriminar*, com i, seria distinguir ou separar, sentido que não cabe aqui). Portanto, as três proposições estão inteiramente corretas, validando a opção D.
 
 ---
 

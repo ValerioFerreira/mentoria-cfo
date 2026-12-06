@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a11/s02", "partes": "todas"}]
 blocos: [{"titulo": "Descrição: fotografar com palavras", "trecho": "lingua-portuguesa/a11/s02"}, {"titulo": "Injunção: dizer o que fazer", "trecho": "lingua-portuguesa/a11/s02"}, {"titulo": "Dissertação: expor ou argumentar", "trecho": "lingua-portuguesa/a11/s02"}, {"titulo": "A estrutura argumentativa", "trecho": "lingua-portuguesa/a11/s02"}, {"titulo": "Fórmulas de introdução", "trecho": "lingua-portuguesa/a11/s02"}, {"titulo": "Como distinguir os cinco tipos em poucos segundos", "trecho": "lingua-portuguesa/a11/s02"}]
 ---
-Depois da narração, vêm os três tipos que completam a classificação: a descrição, a injunção e a dissertação. A prova costuma apresentar um trecho curto e pedir que o candidato diga qual tipo predomina, ou então que ele reconheça a estrutura de um texto argumentativo. Quem domina as marcas de cada tipo acerta esse tipo de questão em segundos, sem precisar interpretar o texto inteiro. Esta seção mostra como cada um se constrói, o que o distingue dos vizinhos e como o texto dissertativo se divide em introdução, desenvolvimento e conclusão.
+Depois da narração, vêm os três tipos que completam a classificação: a descrição, a injunção e a dissertação. As questões costumam apresentar um trecho curto e pedir que o leitor diga qual tipo predomina, ou então que ele reconheça a estrutura de um texto argumentativo. Quem domina as marcas de cada tipo acerta esse tipo de questão em segundos, sem precisar interpretar o texto inteiro. Esta seção mostra como cada um se constrói, o que o distingue dos vizinhos e como o texto dissertativo se divide em introdução, desenvolvimento e conclusão.
 
 > [!objetivos]
 > - Reconhecer a descrição e separar a objetiva da subjetiva.
@@ -121,7 +121,7 @@ O texto argumentativo defende uma **tese**, isto é, uma opinião a respeito de 
 | Objetivo | explicar | convencer |
 | Posição do autor | neutra | declarada |
 | Estrutura | definição, exemplo, dados | tese, argumentos, conclusão |
-| Conectivos típicos | ou seja, isto é, por exemplo | porém, portanto, pois, embora |
+| Conectivos típicos | ou seja, isto é, por exemplo, pois (causa) | porém, portanto, embora, afinal |
 | Exemplo de gênero | verbete, reportagem | editorial, artigo de opinião |
 
 > [!pegadinha] Opinião disfarçada de informação
@@ -191,7 +191,7 @@ Há ainda a **comparação**, a **alusão a uma obra** (filme, livro, música) e
 
 A conclusão não repete o texto palavra por palavra: ela **confirma** a tese com firmeza e mostra o que decorre dela. Entre os fechamentos mais comuns estão a retomada da ideia central, a proposta de solução, o alerta e a pergunta retórica que deixa o leitor pensando. Quando a conclusão traz um fato novo, sem ligação com o desenvolvimento, o texto perde coesão, e a banca chama isso de "ruptura" ou "quebra de progressão".
 
-Uma observação útil: textos de divulgação podem trazer **interferências discursivas**, isto é, trechos em que o autor se dirige ao leitor ("repita o gesto", "note que") ou convida a pensar. Elas não mudam o tipo; servem para manter a atenção e, quando o autor tenta seduzir o leitor com humor ou com vocabulário muito expressivo, indicam uma intenção persuasiva mais próxima da argumentação.
+Uma observação útil: textos de divulgação podem trazer **marcas de interlocução**, isto é, trechos em que o autor se dirige ao leitor ("repita o gesto", "note que") ou convida a pensar. Em geral elas não mudam o tipo predominante; servem para manter a atenção. Se, porém, o texto passa a defender uma posição e a tentar convencer o leitor, confira se a argumentação não se tornou o tipo predominante.
 
 > [!atencao] Pura informação também pode orientar
 > Um aviso como "o acesso é restrito a pessoas autorizadas" parece informar, mas na prática **ordena** (só entre quem tem autorização). Ao ler enunciados curtos, pergunte sempre qual é a finalidade do texto e não apenas qual é a forma da frase.
@@ -211,7 +211,7 @@ Lembre que o gabarito leva em conta o tipo **predominante**, e que o gênero pod
 Veja a aplicação em dois trechos curtos.
 
 - "Retire a trava, aponte o bocal para a base do fogo e acione o gatilho em movimento de varredura." As formas "retire", "aponte" e "acione" são imperativos que conduzem uma sequência de passos: **injunção**.
-- "O extintor de pó químico é indicado para fogos de classes B e C, pois interrompe a reação em cadeia da combustão." O trecho define e justifica sem pedir que o leitor concorde com nada além do fato: **dissertação expositiva**.
+- "O extintor de pó químico é indicado para fogos de classes B e C, pois interrompe a reação em cadeia da combustão." O trecho define e explica a causa (o "pois" aqui é explicativo, não argumentativo) sem pedir que o leitor concorde com nada além do fato: **dissertação expositiva**.
 
 Se, no mesmo texto, o autor concluísse "por isso, todo posto de trabalho deveria ter ao menos dois extintores", surgiria uma recomendação sustentada por razões, e o trecho passaria a **argumentativo**. A fronteira entre expor e argumentar é a **tomada de posição**.
 

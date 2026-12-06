@@ -118,7 +118,7 @@ A tabela a seguir estabelece a comparação direta:
 | Vendem | Interior (*en*) e fim (*-em*) | Dígrafo nasal + Ditongo nasal | /vẽ-dẽj̃/ | 6 letras e 5 fonemas |
 
 > [!pegadinha] Término verbal em -am
-> As bancas costumam afirmar que a terminação verbal *-am* em *trabalham* constitui dígrafo vocálico nasal. Isso é falso. O grupo *-am* em final de palavra atua como ditongo nasal decrescente fonético (/ãw̃/), conservando a contagem de dois fonemas para duas letras. A palavra *falam* tem 5 letras e 5 fonemas.
+> Há questões que tratam a terminação verbal *-am* em *trabalham* como dígrafo vocálico nasal. A análise mais aceita é outra: o grupo *-am* em final de palavra representa o ditongo nasal decrescente /ãw̃/, com dois fonemas para duas letras, e a palavra *falam* tem 5 letras e 5 fonemas. Algumas gramáticas escolares, porém, contam o *m* final como simples sinal de nasalidade; por isso, leia o enunciado para ver qual análise ele adota.
 
 ## Fundamentos e classificação da acentuação gráfica
 
@@ -146,7 +146,7 @@ flowchart TD
 ```
 
 > [!bizu] Contagem regressiva da tonicidade
-> Para nunca errar em prova, identifique a sílaba tônica de trás para frente: última (oxítona), penúltima (paroxítona), antepenúltima (proparoxítona). Em português, não existem palavras cuja tonicidade recaia antes da antepenúltima sílaba.
+> Para nunca errar em prova, identifique a sílaba tônica de trás para frente: última (oxítona), penúltima (paroxítona), antepenúltima (proparoxítona). Em português, nenhuma palavra isolada tem a tônica antes da antepenúltima sílaba. Isso pode acontecer só no grupo formado por verbo e pronome átono em ênclise (*fazíamos-lhe*, *dávamos-lhe*), mas a classificação e o acento continuam sendo os do verbo (*fazíamos*, proparoxítona).
 
 ## Regras gerais: monossílabos tônicos e oxítonas
 

@@ -103,7 +103,8 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | lingua-espanhola__f2-02 | 14 (final) | 06/12 14h30 | concluído: 16 corrigidos, 1 parcial, 3 falsos, 1 retirada (tec_3627147: nenhuma alternativa completa a 3ª lacuna), 1 adiado. Estudo de caso com empresa real (fatos não confirmados) trocado por empresa fictícia. **Espanhol sem pendência na 2ª fila**; acentuacao, frase-oracao-paragrafo e tipologia-coesao com 2 questões |
 | direito-penal-militar__f2-01 | 15 | 06/12 15h30 | em andamento |
 | lingua-portuguesa__f2-01 | 15 | 06/12 14h15 | concluído: 26 corrigidos, 3 parciais, 2 falsos, 2 retiradas (tec_1429064 vírgula facultativa dada como obrigatória; tec_702578 duas leituras); divergências entre gramáticas avisadas no texto. Fixações de fundamentos-virgula e periodo-composto com 1 questão, funcoes-que-se-como com 2 |
-| lingua-portuguesa__f2-02 | 15 | 06/12 15h | em andamento |
+| lingua-portuguesa__f2-02 | 15 | 06/12 15h | concluído: 15 corrigidos, 1 parcial; "um dos que" com plural como regra; vírgula após conectivo depois de ponto e vírgula facultativa; notas refeitas em 6 questões. concordancia-pronomes-oracoes, conjuncoes-coordenativas-efeitos e formas-abreviadas com 2 questões |
+| lingua-portuguesa__f2-03 | 14 (final) | 06/12 17h | em andamento |
 
 ## Estado em 06/12/2026, 12h30 (retomada)
 - Primeira fila: **403/403 seções tratadas** (todos os ERRO de todas as prioridades). Dúvidas pendentes jurídicas e de

@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a01/s05", "partes": "todas"}]
 blocos: [{"titulo": "O emprego dos quatro porquês", "trecho": "lingua-portuguesa/a01/s05"}, {"titulo": "Onde versus aonde", "trecho": "lingua-portuguesa/a01/s05"}, {"titulo": "A fim versus afim, trás versus traz", "trecho": "lingua-portuguesa/a01/s05"}, {"titulo": "Ao invés de versus em vez de, de encontro a versus ao encontro de", "trecho": "lingua-portuguesa/a01/s05"}, {"titulo": "Senão versus se não, de mais versus demais", "trecho": "lingua-portuguesa/a01/s05"}, {"titulo": "Baixo, abaixo, debaixo e suas variantes", "trecho": "lingua-portuguesa/a01/s05"}, {"titulo": "Parônimos e homônimos de alta incidência", "trecho": "lingua-portuguesa/a01/s05"}]
 ---
-O domínio da ortografia oficial envolve também as expressões problemáticas. Nas provas de concurso, esses termos aparecem em itens de compreensão e interpretação de texto. Os enunciados selecionam trechos de variados gêneros textuais e tipologias textuais para avaliar o candidato. Dúvidas sobre os quatro porquês, a oposição entre onde e aonde, e o uso de de encontro a e ao encontro de são frequentes. O mesmo ocorre com parônimos como eminente e iminente, ou consertar e concertar. Para acertar as questões, o estudante deve aplicar critérios objetivos de substituição. Nesta seção, estudaremos de forma prática cada uma dessas expressões e seus pares correlatos.
+O domínio da ortografia oficial envolve também as expressões problemáticas. Esses termos aparecem com frequência em questões de compreensão e interpretação de texto, em trechos de variados gêneros e tipos textuais. Dúvidas sobre os quatro porquês, a oposição entre onde e aonde, e o uso de de encontro a e ao encontro de são frequentes. O mesmo ocorre com parônimos como eminente e iminente, ou consertar e concertar. Para acertar as questões, o estudante deve aplicar critérios objetivos de substituição. Nesta seção, estudaremos de forma prática cada uma dessas expressões e seus pares correlatos.
 
 > [!objetivos]
 > - Distinguir e aplicar com exatidão os quatro tipos de porquê.
@@ -81,7 +81,7 @@ A distinção entre *onde* e *aonde* baseia-se na regência verbal e na noção 
 - **Aonde**: expressa movimento, direção ou destino em deslocamento. Resulta da junção da preposição *a* (exigida por verbos como *ir a*, *chegar a*, *dirigir-se a*) com o advérbio *onde*.
   Exemplo: *Aonde o socorrista se dirigiu após o toque de alarme?*
 
-Na norma culta, *onde* e *aonde* aplicam-se unicamente a **espaços físicos concretos**. Não devem ser usados para se referir a tempo, conceitos, textos ou reuniões. Nesses casos, prefira *em que*, *no qual* ou *na qual*.
+Na linguagem formal, recomenda-se reservar *onde* e *aonde* para **lugares**. Para tempo, conceitos, textos ou reuniões, prefira *em que*, *no qual* ou *na qual*. O ponto não é unânime: manuais de redação oficial e muitos gramáticos condenam esse emprego, mas outros autores registram *onde* com antecedente que funciona como lugar figurado (*a situação onde nos encontramos*). Em texto formal, a escolha segura é *em que*.
 
 A tabela abaixo resume essa distinção:
 
@@ -91,7 +91,7 @@ A tabela abaixo resume essa distinção:
 | Aonde | Preposição A | Movimento, destino | Aonde as viaturas seguirão em socorro? |
 
 > [!atencao] Onde aplicado a conceitos abstratos
-> É incorreto escrever: "Na reunião onde foi aprovada a escala". Reunião é evento, não espaço físico. O correto é grafar: "Na reunião **em que** (ou **na qual**) foi aprovada a escala".
+> Em texto formal, evite: "Na reunião onde foi aprovada a escala". Reunião é evento, não lugar. A forma recomendada é: "Na reunião **em que** (ou **na qual**) foi aprovada a escala".
 
 ## A fim versus afim, trás versus traz
 
@@ -172,7 +172,7 @@ A distinção entre as formas unidas e separadas fundamenta-se na gramática fun
 As expressões formadas com a palavra *baixo* suscitam frequentes dúvidas na escrita formal. A distinção depende da classificação morfológica e do papel sintático na oração.
 
 Quando grafadas em palavra única, as formas **abaixo**, **debaixo** e **embaixo** atuam tipicamente como advérbios de lugar. Elas expressam posição inferior ou subordinação espacial, surgindo frequentemente associadas à preposição *de*:
-- *Abaixo*: expressa situação em nível inferior ou posterior (*O rio corre vale abaixo*; *A temperatura permaneceu abaixo do limite previsto*).
+- *Abaixo*: expressa situação em nível inferior ou, num texto, o que vem depois (*O rio corre vale abaixo*; *conforme o quadro abaixo*; *A temperatura permaneceu abaixo do limite previsto*).
 - *Debaixo* e *Embaixo*: expressam localização direta sob uma superfície ou objeto (*O relatório estava debaixo dos processos*; *O servidor abrigou-se embaixo da viatura*).
 
 Por outro lado, quando ocorrem em palavras separadas, temos a junção de uma preposição independente com o adjetivo ou substantivo *baixo*:
@@ -266,7 +266,7 @@ A tabela abaixo resume as regras para rápida memorização:
 - *Por quê* surge imediatamente antes de ponto de final de período ou pausa forte.
 - *Porque* atua como conjunção explicativa ou causal (pois, já que).
 - *Porquê* é substantivo sinônimo de motivo, vindo acompanhado de termo determinante.
-- *Onde* indica permanência em espaço físico; *aonde* indica destino e deslocamento.
+- *Onde* indica permanência num lugar; *aonde* indica destino e deslocamento.
 - *A fim de* expressa finalidade; *afim* é adjetivo que significa semelhante ou correlato.
 - *Traz* é conjugação do verbo trazer; *trás* é advérbio de lugar referente à retaguarda.
 - *Ao invés de* exige antônimos; *em vez de* expressa substituição em qualquer contexto.

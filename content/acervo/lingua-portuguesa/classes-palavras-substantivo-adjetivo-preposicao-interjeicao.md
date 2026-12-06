@@ -63,7 +63,7 @@ Classificação dos substantivos:
 - **Concreto versus Abstrato**: o concreto designa seres de existência própria no mundo real ou imaginário (*mesa, viatura, fantasma*); o abstrato depende de outro ser para existir, designando qualidades, sentimentos, sensações e ações (*beleza, coragem, espanto, dividendos, viagem*).
 - **Simples versus Composto**: o simples possui apenas um único radical (*flor, chuva, pé*); o composto é formado por dois ou mais radicais (*couve-flor, guarda-chuva, pontapé*).
 - **Primitivo versus Derivado**: o primitivo não provém de outra palavra do idioma (*livro, pedra, nobre*); o derivado é construído a partir de radical preexistente (*livraria, pedregulho, nobreza*).
-- **Coletivo**: substantivo comum que, no singular, designa um conjunto estruturado de seres da mesma espécie (*setor, equipe, cardume, arquipélago*).
+- **Coletivo**: substantivo comum que, no singular, designa um conjunto estruturado de seres da mesma espécie (*equipe, cardume, enxame, arquipélago*).
 
 O **adjetivo** atua como modificador direto do substantivo, atribuindo-lhe características, propriedades, estados ou relações:
 - Em sintagmas como *candidatos aprovados*, *homem corajoso*, *cidade linda* ou *nobres protetores*, o adjetivo concorda compulsoriamente em gênero e número com o substantivo núcleo.
@@ -190,7 +190,7 @@ A próclise é obrigatória sempre que houver, antes do verbo, uma palavra atrat
 - Conjunções subordinativas (*que, quando, se, como, embora, porque*): *Quando me chamaram, compareci*.
 - Pronomes relativos (*que, quem, cujo, onde*): *A lei que nos protege é clara*.
 - Pronomes indefinidos e interrogativos (*alguém, tudo, quem, qual*): *Alguém me procurou?*.
-- Advérbios sem pausa de vírgula (*aqui, lá, sempre, talvez, curiosamente*): *Aqui se trabalha muito; Curiosamente se calou*.
+- Advérbios sem pausa de vírgula (*aqui, lá, sempre, talvez, já, ainda*): *Aqui se trabalha muito; Já se calou*. Esse caso é o menos rígido da lista: algumas gramáticas (Cunha & Cintra, por exemplo) falam em próclise preferida, e não obrigatória; havendo vírgula depois do advérbio, volta a ênclise (*Aqui, trabalha-se muito*).
 - Frases exclamativas, optativas ou interrogativas diretas: *Deus te abençoe!; Quem te falou isso?*.
 - Em orações com a preposição *em* seguida de gerúndio: *Em se tratando de segurança, sejamos firmes*.
 

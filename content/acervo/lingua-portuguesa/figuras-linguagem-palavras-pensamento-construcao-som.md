@@ -58,14 +58,14 @@ Os tropos mudam o significado de uma palavra dentro da frase.
 | Abstrato pelo concreto | "A juventude foi à praça." |
 | Instrumento pelo usuário | "Ele é um bom garfo." |
 
-**Sinédoque** é um tipo de metonímia baseado na **quantidade**: a parte pelo todo, o singular pelo plural, o gênero pela espécie. "Não havia um **teto** para abrigá-los" usa *teto* no lugar de *casa*. "O **brasileiro** é solidário" usa o singular pelo plural. "Uma frota de cem **velas**" usa a parte (as velas) pelo todo (os navios).
+**Sinédoque** é considerada por muitos autores um tipo de metonímia, baseado na **quantidade**: a parte pelo todo, o singular pelo plural, o gênero pela espécie. "Não havia um **teto** para abrigá-los" usa *teto* no lugar de *casa*. "O **brasileiro** é solidário" usa o singular pelo plural. "Uma frota de cem **velas**" usa a parte (as velas) pelo todo (os navios).
 
 **Antonomásia** é a perífrase aplicada a um nome próprio: o nome é trocado por uma expressão que identifica a pessoa ou o lugar por uma característica marcante. *O Rei do Futebol* é Pelé; *a Cidade Maravilhosa* é o Rio de Janeiro; *o Velho Chico* é o Rio São Francisco.
 
 **Sinestesia** mistura sensações de órgãos diferentes em uma só expressão. *Voz doce* junta audição e paladar; *cheiro azedo* junta olfato e paladar; *cor quente* junta visão e tato.
 
 > [!pegadinha] Metonímia ou sinédoque?
-> Metonímia é relação de proximidade (autor/obra, marca/produto, lugar/povo). Sinédoque é parte/todo e singular/plural. A banca costuma dar uma frase de parte pelo todo ("duzentas cabeças de gado") e oferecer metonímia como alternativa. Como a sinédoque é um tipo de metonímia, leia o comando: se há as duas opções, a mais específica é a correta.
+> Metonímia é relação de proximidade (autor/obra, marca/produto, lugar/povo). Sinédoque é parte/todo e singular/plural. A classificação varia entre autores: a tradição separa as duas figuras, muitos gramáticos tratam a sinédoque como um caso de metonímia e alguns nem usam o nome sinédoque. Diante de uma frase de parte pelo todo ("duzentas cabeças de gado"), leia as alternativas: se só aparece metonímia, ela está certa; se aparecem as duas, a resposta esperada costuma ser a mais específica, sinédoque.
 
 ## Figuras de pensamento
 

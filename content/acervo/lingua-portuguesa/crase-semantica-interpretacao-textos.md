@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a00/s05", "partes": "todas"}]
 blocos: [{"titulo": "O Fenômeno da Crase: A Fusão Prepositiva", "trecho": "lingua-portuguesa/a00/s05"}, {"titulo": "Casos Obrigatórios de Crase", "trecho": "lingua-portuguesa/a00/s05"}, {"titulo": "Casos Proibidos de Crase e as Locuções Masculinas", "trecho": "lingua-portuguesa/a00/s05"}, {"titulo": "Casos Facultativos de Crase", "trecho": "lingua-portuguesa/a00/s05"}, {"titulo": "Semântica: Denotação versus Conotação e Relações de Sentido", "trecho": "lingua-portuguesa/a00/s05"}, {"titulo": "Compreensão e Interpretação de Textos: Métodos e Inferências", "trecho": "lingua-portuguesa/a00/s05"}, {"titulo": "Exercícios Práticos e Questões Comentadas", "trecho": "lingua-portuguesa/a00/s05"}]
 ---
-O domínio da **crase**, da **semântica** e das técnicas de **compreensão e interpretação de textos** representa o ápice da prova de Língua Portuguesa em concursos públicos. Nas avaliações da banca examinadora, as questões de interpretação textual respondem habitualmente por parcela expressiva da pontuação da disciplina, exigindo do candidato competência para decodificar sentidos implícitos, distinguir conotação de denotação e aplicar com segurança o acento grave indicativo de crase.
+O domínio da **crase**, da **semântica** e das técnicas de **compreensão e interpretação de textos** reúne três competências centrais da leitura e da escrita em Língua Portuguesa. As questões de interpretação textual costumam ter peso expressivo nas avaliações da disciplina e exigem do leitor competência para decodificar sentidos implícitos, distinguir conotação de denotação e aplicar com segurança o acento grave indicativo de crase.
 
 Nesta seção de nivelamento, estudaremos o fenômeno morfossintático da crase, seus casos obrigatórios, proibidos e facultativos, as locuções formadas com palavra masculina, as relações semânticas de polissemia, sinonímia e antonímia, e as diretrizes operacionais para responder perguntas de compreensão e interpretação de gêneros textuais variados em provas e simulados.
 
@@ -67,7 +67,7 @@ A aplicação do acento grave é obrigatória nos casos a seguir. O item 1 é a 
    - Aplica-se a clássica regra mnemônica: *Vou a, volto da, crase no a; Vou a, volto de, crase pra quê?*.
    - Exemplos: *Vou à Bahia (volto da Bahia -> tem crase)*; *Vou a Roma ou vou a Ipanema (volto de Roma, volto de Ipanema -> sem crase)*; *Vou à Ipanema de Tom Jobim (Ipanema qualificada -> tem crase)*.
 5. **Regência do verbo visar (aplicação do item 1)**:
-   - O verbo **visar**, quando empregado no sentido de almejar ou ter em vista um objetivo, é transitivo indireto e rege a preposição *a*. Portanto, a construção *visando à aprovação* ou *visar à posse* exige crase diante de substantivo feminino determinado (*Visando à vitória no concurso*). No sentido de mirar ou apor visto, o verbo visar dispensa preposição (*O fiscal visou o passaporte*).
+   - O verbo **visar**, quando empregado no sentido de almejar ou ter em vista um objetivo, é transitivo indireto e rege a preposição *a*. Portanto, a construção *visando à aprovação* ou *visar à posse* exige crase diante de substantivo feminino determinado (*Visando à aprovação no processo seletivo*). No sentido de mirar ou apor visto, o verbo visar dispensa preposição (*O fiscal visou o passaporte*).
 6. **Expressão subentendida "à moda de" ou "à maneira de"**:
    - Ocorre crase mesmo antes de palavras masculinas quando a expressão estiver elíptica (*Fez um gol à Pelé = à moda de Pelé*; *Usava sapatos à Luís XV*).
 
@@ -80,13 +80,13 @@ flowchart TD
 ```
 
 > [!bizu]
-> **Locução adverbial com instrumento**: em expressões de instrumento como *escrever a máquina, ferir a faca, bater a máquina*, a gramática normativa tradicional orienta não usar crase por se tratar de instrumento, reservando o acento grave apenas diante de risco de ambiguidade (*matar à fome vs matar a fome*).
+> **Locução adverbial com instrumento**: há divergência. Parte da gramática tradicional dispensa o acento nas locuções de instrumento (*escrever a máquina, ferir a faca*), porque não haveria artigo; outros manuais, como o do Senado Federal, usam o acento por clareza (*à faca, à mão, à máquina*). As duas grafias aparecem em textos cuidados; o acento é indispensável quando evita ambiguidade (*matar à fome* = fazer morrer de fome × *matar a fome* = saciar-se).
 
 ---
 
 ## Casos Proibidos de Crase e as Locuções Masculinas
 
-Tão importante quanto saber onde colocar o acento grave é saber identificar com rapidez onde ele é terminantemente vedado. As bancas estruturam suas pegadinhas explorando as hipóteses de proibição absoluta:
+Tão importante quanto saber onde colocar o acento grave é saber identificar com rapidez onde ele é terminantemente vedado. As questões costumam explorar as hipóteses de proibição absoluta:
 
 1. **Antes de palavras masculinas**: o termo masculino admite apenas o artigo *o* ou *os*, inviabilizando a fusão com o artigo feminino *a*. Exemplos: *andar a pé, pagar a prazo, andar a cavalo, viajar a negócio, escrever a lápis, pagamento a dinheiro*.
 2. **Antes de verbos no infinitivo**: verbos não admitem artigo (*Começou a chover; Pôs-se a chorar; Disposto a lutar*).
@@ -126,7 +126,7 @@ Existem três casos clássicos de crase facultativa na língua culta:
 
 1. **Antes de pronomes possessivos femininos no singular** (*minha, tua, sua, nossa, vossa*):
    - O uso do artigo antes desses pronomes é facultativo no português do Brasil (*Enviei a mensagem à minha chefe* ou *Enviei a mensagem a minha chefe*).
-   - Atenção: se o pronome estiver no plural (*minhas, tuas, suas*), a regra muda! Com preposição *a* singular e termo plural (*a minhas amigas*), não há crase; se houver *às*, a crase é obrigatória (*às minhas amigas*).
+   - No plural (*minhas, tuas, suas*), a escolha continua livre, mas a forma precisa ser coerente: *a minhas amigas* (só a preposição, sem artigo) ou *às minhas amigas* (preposição + artigo plural). O que não existe é *à minhas amigas*.
 2. **Antes de nomes próprios femininos de pessoas**:
    - Diante de nomes de pessoas conhecidas, o artigo feminino indica intimidade facultativa (*Entreguei o documento à Mariana* ou *Entreguei o documento a Mariana*).
    - Atenção: se o nome feminino for qualificado ou indicar figura histórica distante, a regra segue o padrão do determinante (*Fiz referência à Mariana de nossas memórias*).
@@ -146,7 +146,7 @@ Existem três casos clássicos de crase facultativa na língua culta:
 
 ## Semântica: Denotação versus Conotação e Relações de Sentido
 
-A **semântica** estuda o significado das palavras, expressões e enunciados no contexto comunicativo. Para interpretar textos de concursos com segurança, é indispensável dominar as camadas de significação que uma palavra pode assumir:
+A **semântica** estuda o significado das palavras, expressões e enunciados no contexto comunicativo. Para interpretar textos com segurança, é indispensável dominar as camadas de significação que uma palavra pode assumir:
 
 ### Denotação versus Conotação
 - **Sentido Denotativo (Literal / Próprio)**: é o significado referencial básico e objetivo da palavra, aquele dicionarizado e desprovido de conotações emocionais. É a linguagem da ciência, das leis, das normas operacionais e dos relatórios periciais:
@@ -174,23 +174,23 @@ flowchart LR
 
 ## Compreensão e Interpretação de Textos: Métodos e Inferências
 
-A **compreensão textual** difere sutilmente da **interpretação textual**, embora ambas caminhem entrelaçadas na resolução de questões da banca examinadora:
+A **compreensão textual** difere sutilmente da **interpretação textual**, embora ambas caminhem entrelaçadas na resolução de questões:
 
 - **Compreensão de Texto**: refere-se à decodificação das informações explícitas presentes no corpo do texto. O candidato submete sua análise àquilo que está rigorosamente escrito na superfície do documento. Uma leitura atenta e imparcial facilita a localização de dados objetivos. Os comandos de compreensão utilizam expressões como: *Segundo o texto..., De acordo com o autor..., O texto afirma expressamente que...*.
 - **Interpretação de Texto**: envolve a realização de **inferências lógicas**, deduções válidas e conclusões fundamentadas a partir das pistas deixadas pelo autor. A resposta não está literalmente escrita, mas pode ser deduzida logicamente a partir do texto. Exercícios de reescritura e paráfrase exigem que o candidato identifique formulações alternativas que mantenham intacto o sentido da mensagem original. Uma argumentação robusta ampara-se nas evidências textuais, ao passo que uma hipótese frágil sucumbe diante de contradições literais. Os comandos típicos anunciam: *Depreende-se do texto que..., Infere-se do trecho..., O texto permite concluir que...*.
 
 ### Os Três Erros Clássicos de Leitura
-Ao responder perguntas de compreensão e interpretação, o candidato deve vigiar para não incorrer nas armadilhas mais comuns elaboradas pelas bancas:
+Ao responder perguntas de compreensão e interpretação, o candidato deve vigiar para não incorrer nas armadilhas mais comuns das alternativas:
 1. **Extrapolação**: o candidato introduz ideias e conhecimentos de mundo próprios que não possuem qualquer respaldo nas afirmações ou premissas do texto lido.
 2. **Redução**: a alternativa destaca apenas um aspecto secundário ou parcial do tema, ignorando a totalidade do raciocínio exposto pelo autor.
-3. **Contradição**: a proposição veicula afirmação diametralmente oposta ao que o texto expressa, frequentemente utilizando termos categóricos como *sempre, nunca, exclusivamente, totalmente*. As bancas usam esses advérbios categóricos para invalidar alternativas aparentemente atraentes.
+3. **Contradição**: a proposição veicula afirmação diametralmente oposta ao que o texto expressa, frequentemente utilizando termos categóricos como *sempre, nunca, exclusivamente, totalmente*. Esses advérbios categóricos costumam invalidar alternativas aparentemente atraentes.
 
 ```mermaid Metodo de Resolucao de Compreensao e Interpretacao
 flowchart TD
     LEIT["Leitura Analitica do Texto"] --> COMP["Compreensao:<br>Dados explicitos (segundo o autor, o texto afirma)"]
     LEIT --> INTE["Interpretacao:<br>Inferencias logicas validas (depreende-se, conclui-se)"]
     
-    INTE -.-> PERIGOS["Erros Frequentes da Banca: Extrapolacao, Reducao, Contradicao"]
+    INTE -.-> PERIGOS["Armadilhas Frequentes: Extrapolacao, Reducao, Contradicao"]
     style PERIGOS fill:#fee,stroke:#f00
 ```
 

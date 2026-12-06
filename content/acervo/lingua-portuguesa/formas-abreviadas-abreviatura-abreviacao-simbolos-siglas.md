@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "lingua-portuguesa/a13/s06", "partes": "todas"}]
 blocos: [{"titulo": "Abreviatura e abreviação", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Quando e como usar abreviaturas", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Siglas e acrônimos", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Adjetivos pátrios reduzidos", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Armadilhas frequentes", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Treino comentado", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Abreviar sem perder a clareza", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Reescrita de frases com formas abreviadas", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Abreviaturas de postos e graduações", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Princípios gerais das abreviaturas", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Exercícios de aplicação", "trecho": "lingua-portuguesa/a13/s06"}, {"titulo": "Revisão final do capítulo", "trecho": "lingua-portuguesa/a13/s06"}]
 ---
-Escrever bem em documento oficial é também saber encurtar sem prejudicar o sentido. Esta seção trata dos recursos de encurtamento: a abreviatura, a abreviação, os símbolos de unidades, a hora, as siglas e os acrônimos, os pronomes de tratamento abreviados e as formas reduzidas de adjetivos pátrios. As bancas cobram esses assuntos tanto em redação oficial quanto em morfologia. O melhor caminho é separar os conceitos, ver a regra de cada um e treinar os contrastes.
+Escrever bem em documento oficial é também saber encurtar sem prejudicar o sentido. Esta seção trata dos recursos de encurtamento: a abreviatura, a abreviação, os símbolos de unidades, a hora, as siglas e os acrônimos, os pronomes de tratamento abreviados e as formas reduzidas de adjetivos pátrios. Esses assuntos aparecem tanto em redação oficial quanto em morfologia. O melhor caminho é separar os conceitos, ver a regra de cada um e treinar os contrastes.
 
 > [!objetivos]
 > - Distinguir abreviatura de abreviação e reconhecer a abreviação em sentido amplo.
@@ -63,7 +63,7 @@ Os símbolos (medidas, unidades, elementos químicos) **não são abreviaturas**
 
 ### Horas
 
-O Manual da Presidência não traz regra própria para as horas. As questões seguem o padrão dos manuais de comunicação, como o do Senado: use **h**, **min** e **s**, **sem espaço** entre número e símbolo e **sem plural**.
+O Manual da Presidência não traz regra própria para as horas. As questões seguem o padrão dos manuais de comunicação, como o do Senado: use **h**, **min** e **s**, **sem espaço** entre número e símbolo e **sem plural**. Essa é uma convenção editorial para o horário: a norma do Sistema Internacional de Unidades (Inmetro) põe espaço entre o número e qualquer símbolo, inclusive *h* (*10 h 30 min*), forma usada em textos técnicos. As duas aparecem; o que nunca se admite é ponto, plural ou dois-pontos no símbolo.
 
 | Preferível | Evite |
 | --- | --- |
@@ -75,7 +75,7 @@ O Manual da Presidência não traz regra própria para as horas. As questões se
 O símbolo se repete nos intervalos. Já o tempo decorrido e o horário incerto vão por extenso: "O debate durou três horas"; "Ele chegou por volta das 9 horas".
 
 > [!pegadinha] Espaço antes de km, mas não antes de h
-> "25 km" tem espaço, e "2h" não tem. Questões típicas misturam as duas regras. Em "Eram 2h:15mins." há três erros: os dois-pontos, o plural de min e a junção inadequada.
+> Pelos manuais de comunicação, "25 km" tem espaço, e o horário "2h" não tem (o padrão técnico do SI também admite "2 h"). Questões típicas misturam as duas regras. Em "Eram 2h:15mins." há três erros: os dois-pontos, o plural de min e a junção inadequada.
 
 ### Formas de tratamento abreviadas
 
@@ -103,7 +103,7 @@ O plural de abreviaturas oficiais normalmente não repete letra, e a ABNT não a
 | Até três letras | Todas maiúsculas | TRF, STF, ONU, ONG |
 | Mais de três letras, soletradas | Todas maiúsculas | BNDES, INSS, CPMI |
 | Mais de três letras, lidas como palavra | Só a inicial maiúscula | Secom, Detran, Petrobras, Embrapa, Unesco |
-| Formação mista (parte soletrada e parte lida) | Soletrada em maiúsculas, lida em minúsculas | ICMBio, Dnit, CTNBio |
+| Formação mista (parte soletrada e parte lida) | Soletrada em maiúsculas, lida em minúsculas | ICMBio, CTNBio, Dnit (o próprio órgão e muitos documentos oficiais escrevem DNIT) |
 
 Outras regras:
 

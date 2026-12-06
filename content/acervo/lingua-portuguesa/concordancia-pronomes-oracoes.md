@@ -28,7 +28,7 @@ Em frases como “O efeito das chuvas que interromperam o serviço”, a oraçã
 
 Compare: “O conjunto de medidas que **foram anunciadas** será aplicado amanhã” e “O conjunto de medidas que **foi anunciado** será aplicado amanhã”. Na primeira, “que” retoma “medidas”; na segunda, retoma “conjunto”. Ambas as leituras são possíveis se o contexto admitir. A concordância no singular não é simples atração pelo núcleo mais próximo: é uma análise em que o antecedente de “que” é singular. Para não mudar o sentido, pergunte qual entidade foi anunciada.
 
-Com expressões como “um dos”, “uma das”, “um daqueles” e “a maioria dos”, a oração relativa pode referir-se ao termo plural do complemento ou à expressão singular que organiza o grupo. “Ela foi uma das servidoras que **participaram** da operação” destaca as servidoras; “Ela foi uma das servidoras que **participou** da operação” pode destacar uma integrante dentro do grupo, conforme a construção e o sentido pretendido. A prova frequentemente verifica a possibilidade de reescrita sem alteração de sentido; não aceite a forma alternativa se ela mudar o referente.
+Com expressões como “um dos”, “uma das” e “um daqueles”, a regra geral é o verbo da oração relativa no **plural**, porque “que” retoma o termo plural do complemento: “Ela foi uma das servidoras que **participaram** da operação” (ela fez parte do grupo das que participaram). Parte dos gramáticos admite também o singular quando se quer destacar o indivíduo dentro do grupo: “Ela foi uma das servidoras que **participou** da operação”. Na dúvida, o plural nunca erra. Com “a maioria dos”, a escolha é mais livre: singular com “maioria” ou plural com o complemento. Ao avaliar uma reescrita, não aceite a forma alternativa se ela mudar o referente.
 
 Quando a retomada é clara, a concordância não é livre. Em “A equipe selecionou os relatórios que **apresentam** inconsistências”, o antecedente de “que” é “relatórios”, por isso o plural. Em “A equipe selecionou os relatórios que **apresenta** inconsistências”, há erro de concordância: o relativo continua retomando “relatórios”, termo imediatamente anterior, e o verbo no singular não concorda com ele. Evite a ideia mecânica de que o verbo sempre concorda com o substantivo mais próximo.
 
@@ -90,7 +90,7 @@ Se o verbo principal é pessoal: o auxiliar concorda com o sujeito: “**Devem e
 
 Além de “haver” existencial, há usos em que “haver” tem sujeito e concorda: “Eles **hão** de retornar” (auxiliar de valor modal); “Os fiscais **haviam** encerrado o turno” (auxiliar de tempo composto). O teste é o sentido e a estrutura. Haver impessoal pode ser substituído por “existir”, mas “existir” é pessoal e concorda com o sujeito: “Havia vagas” = “Existiam vagas”; “havia” continua invariável por sua própria regra. Em tempos compostos, “haver” acompanha o sujeito: “Os fiscais haviam retornado”.
 
-O verbo “tratar-se”, na construção impessoal “trata-se de”, fica na terceira pessoa do singular: “**Trata-se de** duas solicitações urgentes”. O complemento introduzido por “de” não é sujeito. Essa construção é diferente de “os técnicos tratam-se com respeito”, em que há sujeito plural e o pronome integra o verbo pronominal “tratar-se” no sentido de tratar uns aos outros. Leia a oração toda para não generalizar a regra de uma expressão fixa a qualquer ocorrência do verbo.
+O verbo “tratar-se”, na construção impessoal “trata-se de”, fica na terceira pessoa do singular: “**Trata-se de** duas solicitações urgentes”. O complemento introduzido por “de” não é sujeito. Essa construção é diferente de “os técnicos tratam-se com respeito”, em que há sujeito plural e o pronome “se” tem valor recíproco (os técnicos tratam uns aos outros com respeito); o verbo concorda normalmente com o sujeito. Leia a oração toda para não generalizar a regra de uma expressão fixa a qualquer ocorrência do verbo.
 
 ## Concordância aplicada à revisão de períodos
 
@@ -126,7 +126,7 @@ flowchart TD
 
 Em exercícios sobre relativos, frases com antecedente singular e plural podem aparecer lado a lado. “A infelicidade que atormenta o morador parece profunda” tem “infelicidade” como antecedente; “as conquistas que os atletas alcançaram serão celebradas” tem “conquistas”. “A equipe que me convidou chegou cedo” faz o relativo retomar “equipe”. Em “os moradores que almejam melhorias”, “que” retoma o nome plural. O mesmo raciocínio funciona com sujeitos de ação (“ouviam”, “lerão”) e com estados, desde que a relação de sentido seja possível.
 
-Uma sequência longa pode combinar verbos no futuro e no passado: “Seremos nós aqueles que herdaremos o relatório”; “Eles serão os candidatos que saberão a resposta”; “A equipe elaborou uma lista que será enviada aos administradores”. O relativo pode retomar “nós”, “candidatos” ou “lista” conforme a estrutura. Flexione o verbo da oração principal de forma independente: “seremos”, “serão”, “elaborou”. Não aplique a regra do antecedente de um relativo a todos os verbos da frase.
+Uma sequência longa pode combinar verbos no futuro e no passado: “Seremos nós aqueles que herdarão o relatório” (com o antecedente “aqueles”, a terceira pessoa é a regular; “herdaremos” concorda com “nós”, por silepse); “Eles serão os candidatos que saberão a resposta”; “A equipe elaborou uma lista que será enviada aos administradores”. O relativo pode retomar “aqueles”, “candidatos” ou “lista” conforme a estrutura. Flexione o verbo da oração principal de forma independente: “seremos”, “serão”, “elaborou”. Não aplique a regra do antecedente de um relativo a todos os verbos da frase.
 
 Em textos narrativos, o tempo verbal também não se confunde com a concordância. “As turbas que ouviam o anúncio permaneceram no pátio”; “O aviso que lerei amanhã explica os requisitos”; “O resultado que herdaram foi contestado”. Palavras como “tormentoso”, “sombrio” e “descontentes” podem ser adjetivos ou predicativos, mas devem ser vinculadas ao substantivo correspondente. Adjetivo não controla a flexão de um verbo de outra oração.
 
@@ -139,7 +139,7 @@ Considere também as estruturas “A leitura desses avisos inviabiliza a saída�
 
 Palavras como “vetor” e “gigantes” podem aparecer em qualquer contexto: “O vetor que representa as forças foi desenhado”; “Os gigantes que aparecem na lenda foram descritos”. O singular de “foi desenhado” concorda com “vetor”; o plural de “foram descritos” retoma “gigantes”. O termo “superficialidade” é um substantivo abstrato singular: “A superficialidade da análise foi criticada”. A flexão depende de função e antecedente, não do tema do texto.
 
-O pronome “aqueles” é plural e pode funcionar como antecedente: “Aqueles que aceitaram a tarefa serão chamados”; “Aqueles que a banca selecionou foram chamados”. Uma expressão como “sessenta participantes” também cria núcleo plural, ao passo que “a maioria dos sessenta participantes” pode permitir concordância com o partitivo ou com o determinante. Em linguagem formal, evite tratar “a maioria” como plural por regra fixa ou como singular obrigatório em todos os contextos.
+O pronome “aqueles” é plural e pode funcionar como antecedente: “Aqueles que aceitaram a tarefa serão chamados”; “Aqueles que a comissão selecionou foram chamados”. Uma expressão como “sessenta participantes” também cria núcleo plural, ao passo que “a maioria dos sessenta participantes” pode permitir concordância com o partitivo ou com o determinante. Em linguagem formal, evite tratar “a maioria” como plural por regra fixa ou como singular obrigatório em todos os contextos.
 
 Os termos “reféns” e “aprisionar” podem surgir em frases com voz passiva: “Os reféns foram libertados”; “Os agentes tentaram impedir que os civis fossem aprisionados”. Em “tentaram impedir”, o sujeito plural controla o auxiliar; em “fossem aprisionados”, o sujeito paciente plural controla a locução passiva. A oração subordinada não transfere seu sujeito para a principal. Em “É possível inovar sem alterar a norma”, a oração infinitiva pode funcionar como sujeito singular: “isso é possível”.
 
@@ -164,7 +164,7 @@ Em “Haverá exposição na galeria” e “Haverá várias exposições”, ha
 | Que relativo | Antecedente que o pronome retoma |
 | Quem | Singular como padrão; concordância com antecedente pessoal também possível |
 | Sujeito em forma de oração | Singular na oração principal |
-| Passiva sintética | Sujeito paciente concorda com o verbo |
+| Passiva sintética | Verbo concorda com o sujeito paciente |
 | Sujeito indeterminado com se | Verbo na terceira pessoa do singular |
 | Locução com verbo impessoal | Auxiliar permanece no singular |
 
