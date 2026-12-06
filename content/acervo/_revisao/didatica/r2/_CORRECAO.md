@@ -100,7 +100,8 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | informatica__f2-02 | 7 (final) + navegadores | 06/12 13h50 | concluído: 12 corrigidos, 2 retiradas (tec_2775537 duas respostas; tec_607295 gabarito falso, PAE), 5 adiados (cobertura); 4 seções com comentários de outra questão refeitas; tec_3014242 incluída em windows-administracao-seguranca (exportada da produção, APPROVED). **Informática sem pendência na 2ª fila**; 3 seções seguem com 2 questões (decisão do dono) |
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
 | lingua-espanhola__f2-01 | 15 | 06/12 14h | concluído: 9 corrigidos, 5 retiradas, 4 adiados, 7 falsos. tec_4005280 e tec_4005284 retiradas porque o enunciado da tec_4005279 (ditongação) foi colado na frente delas na extração (conferido no banco de produção). Fixações de marcadores-temporais (2) e numerais-ordinais-outros (1) abaixo do mínimo |
-| lingua-espanhola__f2-02 | 14 (final) | 06/12 14h30 | em andamento |
+| lingua-espanhola__f2-02 | 14 (final) | 06/12 14h30 | concluído: 16 corrigidos, 1 parcial, 3 falsos, 1 retirada (tec_3627147: nenhuma alternativa completa a 3ª lacuna), 1 adiado. Estudo de caso com empresa real (fatos não confirmados) trocado por empresa fictícia. **Espanhol sem pendência na 2ª fila**; acentuacao, frase-oracao-paragrafo e tipologia-coesao com 2 questões |
+| direito-penal-militar__f2-01 | 15 | 06/12 15h30 | em andamento |
 | lingua-portuguesa__f2-01 | 15 | 06/12 14h15 | concluído: 26 corrigidos, 3 parciais, 2 falsos, 2 retiradas (tec_1429064 vírgula facultativa dada como obrigatória; tec_702578 duas leituras); divergências entre gramáticas avisadas no texto. Fixações de fundamentos-virgula e periodo-composto com 1 questão, funcoes-que-se-como com 2 |
 | lingua-portuguesa__f2-02 | 15 | 06/12 15h | em andamento |
 
@@ -120,6 +121,7 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 - Questões a retirar: `content/questoes/retiradas-duvida.json` (509). Aplicar na produção só com OK do dono e backup < 24 h.
 
 ### Decisões do dono pendentes
+- **Espanhol, frase-oracao-paragrafo:** o estudo de caso atribuía a uma empresa real (Lazpiur) fatos que a fonte não confirma; foi trocado por empresa fictícia ("Metales del Valle"). Confirmar ou indicar outro texto real.
 - **Extração do caderno TEC 40052xx (espanhol):** tec_4005280 e tec_4005284 trazem, no início do enunciado, o enunciado da tec_4005279 (defeito do extrator). No acervo só essas três aparecem; convém auditar o caderno inteiro no banco (`pipeline/questoes/auditoria.py`) antes de reimportar.
 1. Estabilidade em PE: Estatuto (10 anos, sem revogação) × Lei 14.751/2023 (3 anos) — qual ensinar como vigente.
 2. Portaria SDS 395/2015: talvez revogada (boletim SDS de 27/02/2016); sem fonte oficial.

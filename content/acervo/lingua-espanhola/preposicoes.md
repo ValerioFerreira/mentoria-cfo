@@ -31,7 +31,7 @@ A gramática da Real Academia Española e das Academias da Língua Espanhola con
     a, ante, bajo, cabe, con, contra, de, desde, durante, en, entre,
     hacia, hasta, mediante, para, por, según, sin, so, sobre, tras, versus, vía
 
-São **23 formas**. Muitos livros em português chamam esse grupo básico de preposições essenciais. Quatro delas entraram na lista com a gramática acadêmica mais recente: *durante*, *mediante*, *versus* e *vía*. As duas primeiras eram, na origem, formas verbais que concordavam com o substantivo; hoje são invariáveis. *Cabe* e *so* continuam na lista, embora quase não apareçam na língua comum.
+São **23 formas**. Muitos livros em português chamam esse grupo básico de preposições essenciais. Quatro delas entraram na lista com a gramática acadêmica mais recente: *durante*, *mediante*, *versus* e *vía*. As duas primeiras eram, na origem, formas verbais que concordavam com o substantivo; hoje são invariáveis. *Cabe* e *so* continuam na lista, embora quase não apareçam na língua comum. Por isso, algumas gramáticas e manuais escolares as deixam de fora e contam 21 ou 22 preposições; a lista de 23 é a da gramática acadêmica.
 
 Há três regras gerais que valem para todas elas:
 

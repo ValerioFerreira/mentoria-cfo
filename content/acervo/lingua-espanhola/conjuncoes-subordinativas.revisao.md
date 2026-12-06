@@ -39,3 +39,6 @@ Além do parecer: incluídas locuções ausentes, o quadro de porque/por qué/po
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: classes de subordinativas, causais (como inicial x porque), consecutivas (de ahí que + subjuntivo), finais (para que + subjuntivo x para + infinitivo, correlação de tempos), temporais (cuando + presente de subjuntivo para o futuro, antes de que, mientras), concessivas (aunque com indicativo x subjuntivo, a pesar de/pese a), condicionais com si (três padrões) e locuções com subjuntivo, comparativas, completivas, porque/por qué/porqué/por que e exercício resolvido (gabarito A confere) conferidos; exemplos corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 9 questões resolvidas; 8 conferem. Retirada da Fixação a tec_2919631 (pese a): o gabarito do banco (A, 'locución verbal'/aunque) contraria a gramática (pese a é locução preposicional = a pesar de, alternativa D) e o comentário marcava A como correta argumentando a favor de D; registrada em descartes para decisão do dono.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+2 achados conferidos: 1 corrigido, 1 retirada, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

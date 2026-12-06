@@ -39,3 +39,6 @@ Além do parecer: incluídas DESDE, DURANTE, EN, ENTRE, VERSUS e VÍA, que falta
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral das 23 preposições do inventário acadêmico (a pessoal, ante x antes de, bajo x debajo de, cabe preposição x verbo, conmigo/contigo/consigo, de e dequeísmo/queísmo, desde hace, durante, en com transporte, entre com pronome reto, hacia x hasta, mediante, por x para e estar para/por, so, según, sin, sobre, tras, versus, vía), locuções prepositivas (delante de mí x delante mío) e dois exercícios resolvidos (gabaritos B e C conferem) conferidos com a NGLE/DPD; exemplos corretos. Parecer antigo atendido. Corrigido: 'Nadie entra dentro de la zona acordonada' (pleonasmo 'entrar dentro', desaconselhado pelo DPD) → 'Nadie puede quedarse dentro de la zona acordonada'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 8 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

@@ -59,3 +59,6 @@ Além do parecer: costura concluída; objetivo preenchido; parte "Gustar e outra
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: posição do pronome (próclise/ênclise, acento gráfico), vámonos/sentémonos/sentaos/idos, ordem e se no lugar de le (cómpraselo), conjugação, tipos (reflexivo, recíproco, essencial, mudança de sentido: irse, dormirse, llevarse, parecerse, quedarse), verbos de mudança (ponerse, volverse, hacerse, convertirse en, quedarse), gustar e similares, acordarse de/recordar/olvidarse, valores de se conferidos; exemplos corretos. Parecer antigo atendido. Corrigido no Para fixar: 'No imperativo afirmativo, no infinitivo e no gerúndio, o pronome pode vir depois' (no imperativo afirmativo é obrigatório) → 'No imperativo afirmativo, o pronome vem depois do verbo; no infinitivo e no gerúndio, vem depois ou antes do auxiliar'. Sem COSTURA; mapa coerente. Fixação: 4 questões (3 do banco e 1 inédita) resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+2 achados conferidos: 0 corrigidos, 0 retiradas, 1 adiado, 1 falso, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

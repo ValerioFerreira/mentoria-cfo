@@ -36,3 +36,6 @@ Outras correções: saiu a afirmação de que confundir el/él "anula a questão
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: determinados e indeterminados, el x él (tilde diacrítica), al/del, unos + numeral, neutro lo (adjetivo, particípio, lo + adv/adj + que, lo de, lo que), lo artigo x lo pronome, particularidades (sem artigo antes de possessivo, países com artigo integrante e opcional conforme o DPD, nomes de pessoas, títulos e vocativo, otro/medio, todo, partes do corpo) e exercício resolvido (gabarito B confere) conferidos; exemplos corretos. Parecer antigo atendido. Corrigido: 'refuerzos logísticos imediatos' (português) → 'inmediatos'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

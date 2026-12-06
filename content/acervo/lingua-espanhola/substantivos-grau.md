@@ -40,7 +40,7 @@ Em espanhol, o grau é feito por **sufixos** (*sufijos apreciativos*). Eles pode
 | **-o / -a** (bi ou polissílaba) | Troca a vogal final por **-ito/-ita** | libro → librito · casa → casita · ventana → ventanita |
 | **Consoante** (exceto **n** e **r**) | Acrescenta **-ito** | papel → papelito · reloj → relojito · árbol → arbolito |
 | **-n / -r** (polissílabas) | Acrescenta **-cito** | camión → camion**cito** · corazón → corazon**cito** · mujer → mujer**cita** · amor → amor**cito** |
-| **-e** (polissílabas) | Acrescenta **-cito** | coche → coche**cito** · madre → madre**cita** · calle → calle**cita** |
+| **-e** (dissílabas) | Acrescenta **-cito** | coche → coche**cito** · madre → madre**cita** · calle → calle**cita** (com três sílabas ou mais, em geral **-ito**: compadre → compadr**ito**, comadre → comadr**ita**) |
 | **Monossílabas** | Acrescenta **-ecito** | pan → pan**ecito** · flor → flor**ecita** · sol → sol**ecito** · pez → pec**ecito** (o **z** vira **c**: *pececito*) |
 | **Dissílabas com ditongo ie/ue na 1ª sílaba** | Tradicional: **-ecito** | viento → vient**ecito** · puerta → puert**ecita** · pueblo → pueblecito (na América também é comum **-ito**: *puertita*, *tiendita*) |
 
@@ -104,7 +104,7 @@ O sufixo **-ísimo/-ísima** (= "muito") forma o superlativo absoluto: grande �
 ### Para fixar
 
 - Terminada em *-o* ou *-a*: troca a vogal por *-ito/-ita*.
-- Polissílaba em *-n*, *-r* ou *-e*: acrescenta *-cito*.
+- Palavra de duas ou mais sílabas em *-n* ou *-r*, ou de duas sílabas em *-e*: acrescenta *-cito*.
 - Monossílaba: acrescenta *-ecito* (*pan* → *panecito*).
 - Grafias mudam para manter o som: *poquito*, *amiguito*, *lapicito*.
 - O diminutivo mantém o gênero: *la manita*.

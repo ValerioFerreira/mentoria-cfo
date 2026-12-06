@@ -34,7 +34,7 @@ Os adjetivos agrupam-se em duas grandes categorias funcionais:
 
 A distinção entre *calidad* e *cualidad* assume relevância crítica na língua espanhola. O vocábulo *calidad* refere-se à propriedade de um objeto, ao valor ou à excelência de algo. Dizemos, por exemplo: *este casco es de buena calidad*.
 
-Por outro lado, o vocábulo *cualidad* designa o atributo moral ou distintivo de um ser humano. Usamos a expressão: *la joven tiene cualidades de líder*.
+Por outro lado, o vocábulo *cualidad* designa cada característica, natural ou adquirida, que distingue uma pessoa, um ser vivo ou uma coisa. Usamos a expressão: *la joven tiene cualidades de líder*, mas também *las cualidades del acero*. Os dois termos às vezes se cruzam nos dicionários; a distinção acima é a do uso mais frequente.
 
 ```mermaid Categorização funcional dos adjetivos em espanhol
 flowchart TD
@@ -240,7 +240,7 @@ flowchart LR
 
 ### Para fixar
 
-- O vocábulo *calidad* designa o valor intrínseco de algo, enquanto *cualidad* refere-se a virtudes e traços de personalidade.
+- O vocábulo *calidad* designa o valor intrínseco de algo, enquanto *cualidad* é cada característica que distingue uma pessoa, um ser vivo ou uma coisa.
 - *Mi*, *tu* e *su* vêm antes do nome; *mío*, *tuyo* e *suyo*, depois.
 - *Cada* não varia; *sendos* quer dizer um para cada.
 - Interrogativos e exclamativos levam acento: *qué*, *cuánto*.

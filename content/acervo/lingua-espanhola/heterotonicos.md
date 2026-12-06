@@ -70,7 +70,7 @@ Quando a palavra recebe acento gráfico em uma das línguas, a divergência pros
 > Cuidado com a falsa heterotonia! Dizer que o vocábulo *célebre* é heterotônico constitui erro recorrente em provas de concurso. A palavra *célebre* possui grafia idêntica e a sílaba tônica ocupa exatamente a antepenúltima posição (proparoxítona/esdrújula) tanto no espanhol quanto no português (*cé-le-bre*). Para ser heterotônica, a posição do acento tônico deve ser **obrigatoriamente distinta** entre os dois idiomas.
 
 > [!bizu]
-> Quando a palavra espanhola tem tilde e a portuguesa não, ou o contrário, a tônica quase sempre mudou de lugar: *teléfono* × telefone, *océano* × oceano. Sem acento nas duas, confira a regra: *alguien* é grave porque termina em *n* e não tem tilde.
+> Tilde numa língua e não na outra é só alerta: a tônica pode mudar (*teléfono* × telefone) ou não (*menú* × menu, *camión* × caminhão). Pronuncie e compare. Sem acento nas duas, confira a regra: *alguien* é grave porque termina em *n* e não tem tilde.
 
 ## Mapa da seção
 

@@ -131,7 +131,7 @@ Na comida, a mesma coisa pode ter nomes diferentes conforme o país. A tabela mo
 | abacate | *aguacate*, *palta* |
 | abacaxi | *piña*, *ananás* |
 | banana | *plátano*, *banana* |
-| mamão | *papaya*, *mamón* |
+| mamão | *papaya* (na Argentina, no Paraguai e no Uruguai, também *mamón*; em outros países, *mamón* tem sentidos ofensivos) |
 | morango | *fresa*, *frutilla* |
 | pêssego | *melocotón*, *durazno* |
 | melancia | *sandía* |

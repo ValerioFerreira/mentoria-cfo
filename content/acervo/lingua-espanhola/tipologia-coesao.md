@@ -65,7 +65,7 @@ Marcas da dissertação em espanhol:
 - Linguagem culta, objetiva e impessoal. Emprego frequente da voz passiva pronominal (*se considera, se observa, se debate*).
 - Presença marcante de operadores argumentativos e conectores lógicos de causa, consequência, conclusão e oposição.
 
-### A Injunção Instrucional (El Texto Instructivo o Inyuntivo)
+### A Injunção Instrucional (El Texto Instructivo o Prescriptivo)
 
 O texto injuntivo tem como propósito orientar, prescrever ou ditar comandos ao leitor. Ele ensina o destinatário a agir ou impõe normas coercitivas de comportamento.
 

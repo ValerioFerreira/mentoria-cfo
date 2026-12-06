@@ -95,3 +95,23 @@ Nota (06/12/2026, lote f2-01): rae.es e dle.rae.es recusam acesso automático (H
 ## `lingua-espanhola/preposicoes`
 - CORRIGIDO [DUVIDA MEDIA] lista de 23 preposições com cabe e so; outras fontes listam menos — prova: https://www.uoc.edu/es/servicios/lengua-estilo/criterios/gramatica/preposiciones (lista geral de 23, com cabe e so) e trechos da busca sobre a Nueva gramática (2009: entram durante, mediante, versus e vía; fontes escolares tiram cabe por desuso) — divergência legítima: uma frase avisa que algumas gramáticas e manuais deixam cabe e so de fora (21 ou 22) e que a lista de 23 é a acadêmica. A questão 022 fica: em qualquer lista, só a E não traz conjunção (pero, sino, cuando, aunque nas demais).
 - Fixação: as 8 questões conferidas no _pdf.json; comentários e notas certos (tec_520197 traz "arcillo" no enunciado do banco, sem prejuízo para a resposta).
+
+## `lingua-espanhola/silabeo`
+- CORRIGIDO [DUVIDA MEDIA] grupo TL dado como inseparável (A-tlán-ti-co), mas a divisão at-le-ta × a-tle-ta varia — prova: Ortografía de la lengua española (2010), divisão silábica do grupo tl entre as novidades (https://www.edu.xunta.gal/centros/cpicovaterrena/system/files/Principales%20novedades%20de%20la%20Ortograf%C3%ADa%20de%20la%20RAE.pdf; rae.es recusou acesso automático; regra das duas divisões conforme a Ortografía e o DPD, sem o texto literal aberto nesta execução) — acrescentada a exceção: tl junto no México, nas Canárias e em boa parte da América, separado na maior parte da Espanha; as duas divisões são admitidas.
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_lingua-espanhola_195_bc8a68 e 196_2e4bae (conferência de todas as questões): "compõe" por "compõem", "sílabas métricas" (termo de versificação) e "monosilábica" — prova: enunciado no _pdf.json — correções pontuais; respostas e notas certas. A 191 conferida e certa.
+
+## `lingua-espanhola/sinonimos-antonimos`
+- FALSO [DUVIDA MEDIA] sinonímia referencial exemplificada com limonada/bebida e mesa/mueble, que seria hiperonímia — prova: https://es.wikipedia.org/wiki/Sinonimia_(sem%C3%A1ntica) (classificação escolar em conceitual, referencial, contextual e de conotação; referencial = "remiten al mismo referente pero no significan lo mismo", com os exemplos limonada/bebida e mesa/mueble) — a seção segue essa classificação e já diz que as extensões são desiguais (inclusão); o exemplo Cervantes/autor do Quijote da outra fonte é o mesmo conceito (mesmo referente, sentidos diferentes).
+- Fixação: as 3 questões conferidas no _pdf.json; comentários e notas certos.
+
+## `lingua-espanhola/substantivos-grau`
+- CORRIGIDO [DUVIDA MEDIA] linha "-e (polissílabas) acrescenta -cito" só com dissílabos; com mais de duas sílabas usa-se -ito — prova: https://www.udep.edu.pe/castellanoactual/esa-ce-de-los-diminutivos/ (terminadas em -e: bissílabas padrecito, madrecita; com mais de duas sílabas compadrito, comadrita) — linha da tabela passou a "dissílabas", com a observação compadre → compadrito; item do "Para fixar" ajustado.
+- Fixação: as 6 questões conferidas no _pdf.json; comentários e notas certos.
+
+## `lingua-espanhola/tipologia-coesao`
+- CORRIGIDO [DUVIDA MEDIA] subtítulo "El Texto Instructivo o Inyuntivo": inyuntivo é decalque do português; em espanhol o tipo é texto prescriptivo (instructivo e normativo) — prova: https://www.lifeder.com/texto-prescriptivo/ (indicada pelo achado; texto prescriptivo abrange instructivos e normativos) e ausência de inyuntivo como termo de tipologia nas fontes acadêmicas consultadas (DLE recusa acesso automático) — subtítulo passou a "El Texto Instructivo o Prescriptivo"; os termos em português (injunção, injuntivo) ficam.
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_lingua-espanhola_179_a2d8cb e 180_aa7e8d (conferência de todas as questões): comentários sem acentos gráficos e prolixos — prova: enunciado no _pdf.json — comentários reescritos e notas no formato "Correta:/Errada:". A Fixação segue com 2 questões (abaixo do mínimo de 3).
+
+## `lingua-espanhola/vocabulario-tematico`
+- CORRIGIDO [DUVIDA MEDIA] mamão dado como papaya ou mamón sem marca regional — prova: https://es.wiktionary.org/wiki/mam%C3%B3n (mamón = papayo na Argentina, no Paraguai e no Uruguai; sentidos ofensivos ou vulgares no México, no Chile, em Honduras e na Colômbia) — linha da tabela passou a papaya, com mamón marcado como regional e o aviso dos sentidos ofensivos. (O aviso de tamanho da seção já existia.)
+- Fixação: as 10 questões conferidas no _pdf.json; comentários e notas certos.

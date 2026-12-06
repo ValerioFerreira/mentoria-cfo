@@ -133,6 +133,9 @@ O artigo neutro pode anteceder advérbios para intensificar o modo ou a proporç
 
 - *Ustedes no imaginan lo rápido que actuaron los socorristas.* (Não imaginam quão rápido atuaram os socorristas).
 - *Es impresionante lo bien que planificaron el cordón de seguridad.* (É impressionante o quanto planejaram bem o isolamento).
+- *No te imaginas lo buenas que estaban las frutas.* (Você não imagina quão boas estavam as frutas).
+
+Com adjetivo, a palavra entre *lo* e *que* concorda em gênero e número com o substantivo a que se refere, e não com *lo*: *lo buenas que estaban las frutas*, *lo cansados que llegaron los alumnos*. Só fica no masculino singular quando o referente é masculino singular (*lo valiente que fue el capitán*).
 
 ### Emprego com a preposição DE
 

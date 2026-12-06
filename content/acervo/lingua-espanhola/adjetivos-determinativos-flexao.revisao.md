@@ -36,3 +36,6 @@ Outras correções: possessivos antes e depois do nome (nuestro não é forma ap
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: qualificativos x determinativos, calidad x cualidad, demonstrativos, possessivos átonos e tônicos (tu x tú), numerais, indefinidos (cada, sendos, cualquier/cualquiera, cierto, tal), interrogativos/exclamativos, feminino (-o/-a, -or/-án/-ín/-ón, gentílicos, uniformes, comparativos em -or), plural (-s, -es, -z/-ces, -í/-ú, gentílicos em -és) e concordância com núcleos coordenados conferidos com o DPD; exemplos corretos. Parecer antigo atendido (exemplo do material-base substituído). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 10 questões resolvidas, gabaritos conferem. Sem correções.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-espanhola.md.

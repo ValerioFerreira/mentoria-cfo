@@ -170,12 +170,12 @@ Depois de verbos de desejo, ordem, dúvida ou emoção, o verbo costuma ir ao su
 | Forma | Classe | Exemplo |
 | --- | --- | --- |
 | porque | conjunção causal (ou final) | No vino porque estaba enfermo. |
-| por qué | preposição + interrogativo | ¿Por qué no vino? |
+| por qué | preposição + interrogativo | ¿Por qué no vino? / No sé por qué no vino. |
 | porqué | substantivo (o motivo) | No explicó el porqué. |
 | por que | preposição + relativo ou conjunção | La razón por que lo hizo es otra. |
 
 > [!bizu] Quatro formas
-> Pergunta leva **duas palavras com acento** (*¿por qué?*). Resposta é **uma palavra sem acento** (*porque*). Se vier artigo antes, é substantivo: **el porqué**.
+> Pergunta, direta ou indireta, leva **duas palavras com acento** (*¿Por qué no vino?*, *No sé por qué no vino*). Resposta é **uma palavra sem acento** (*porque*). Se vier artigo antes, é substantivo: **el porqué**.
 
 ## Exercício Resolvido
 
@@ -219,4 +219,4 @@ Em lacunas de subordinadas, identifique primeiro a relação (causa, finalidade,
 - Depois de *si* condicional não se usa presente de subjuntivo nem futuro.
 - *A menos que* e *con tal de que* exigem subjuntivo.
 - Antes de número, a comparação usa *más de*.
-- *Porque* responde, *por qué* pergunta e *el porqué* é o motivo.
+- *Porque* responde, *por qué* pergunta (também na pergunta indireta: *No sé por qué*) e *el porqué* é o motivo.

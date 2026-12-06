@@ -90,7 +90,7 @@ Para fixação consolidada, os principais falsos cognatos dividem-se em núcleos
 
 | Vocábulo Espanhol | Significado Real no Espanhol | Falso Amigo em Português | Termo Equivalente em Espanhol |
 |---|---|---|---|
-| *trampa* | Armadilha, golpe ardiloso | Trampolim de salto | *trampolín* |
+| *trampa* | Armadilha, golpe ardiloso | Lembra *trampolim* ou a gíria *trampo* (trabalho), sem relação de sentido | *trampolín* / *trabajo* |
 | *sobremesa* | Conversa amigável após o almoço | Doce ou sobremesa de refeição | *postre* |
 | *seta* | Cogumelo comestível da floresta | Flecha de trânsito ou seta indicativa | *flecha* |
 | *hinchada* | Torcida entusiasmada de estádio | Parte do corpo inflamada ou inchada | *hinchada* / *inflamada* |
@@ -103,8 +103,8 @@ Para fixação consolidada, os principais falsos cognatos dividem-se em núcleos
 | *firma* | Assinatura formal de documento | Empresa comercial ou firma jurídica | *empresa* / *compañía* |
 | *mala* | Mulher má, perversa ou nociva | Mala de viagem para roupas | *maleta* / *valija* |
 | *albornoz* | Roupão felpudo de banho | Peça de vestuário comum | *bata* / *albornoz* |
-| *chulo* | Bonito, elegante ou simpático | Linguagem vulgar e chula | *grosero* / *vulgar* |
-| *temperar* | Regular temperatura ou aderezar | Temperar alimento na culinária | *aderezar* / *condimentar* |
+| *chulo* | Insolente, fanfarrão; na fala coloquial da Espanha e do México, também bonito, vistoso | Linguagem vulgar e chula | *grosero* / *vulgar* |
+| *temperar* | Moderar, suavizar (sinônimo de *templar*) | Temperar alimento na culinária | *aderezar* / *condimentar* |
 
 ## Falsos Cognatos e o Fenômeno da Paronímia Interlinguística
 
@@ -154,7 +154,7 @@ Os verbos concentram divergências que afetam a descrição de ordens e ocorrên
 - *brincar*: significa pular, saltar sobre obstáculos (*el niño brincaba en el parque*). A ação lúdica de brincar traduz-se pelo verbo *jugar*.
 - *aceitar*: significa untar com azeite ou lubrificar com óleo. O ato de concordar e aceitar propostas expressa-se por *aceptar*.
 - *guitarra*: designa o violão acústico clássico de madeira. A guitarra elétrica é identificada como *guitarra eléctrica*.
-- *cigarro*: significa charuto de fumo espesso. O cigarro comum com filtro de papel é denominado *cigarrillo*.
+- *cigarro*: designa o charuto (também chamado *puro*) e, no uso corrente, também o cigarro comum, que tem ainda o nome *cigarrillo*. Para não haver dúvida, *puro* é o charuto e *cigarrillo* é o cigarro de papel.
 - *edificio*: construção vertical urbana, o prédio residencial ou comercial. O termo *predio* remete a terreno rústico ou imóvel de campo.
 - *polvo*: poeira em suspensão ou substância em pó, enquanto o molusco marinho com tentáculos é o *pulpo*.
 
@@ -162,7 +162,7 @@ No cotidiano, termos de vestuário e alimentação divergem expressivamente:
 
 - *carpeta*: pasta para papéis, documentos e processos administrativos.
 - *aceite*: óleo alimentar de cozinha ou lubrificante industrial.
-- *pastel*: bolo doce de aniversário. O salgado frito do Brasil não possui equivalente direto, chamando-se *empanada frita*.
+- *pastel*: massa assada recheada, doce ou salgada; em boa parte da América, também o bolo (*pastel de cumpleaños*), que na Espanha se chama *tarta*. O pastel frito do Brasil não tem equivalente direto e se aproxima da *empanada frita*.
 - *vaso*: copo de vidro para água ou bebidas. O vaso de flores decorativo é denominado *florero* ou *maceta*.
 - *taza*: xícara para café ou chá. A taça de vinho com pé é denominada *copa*.
 - *cubiertos*: talheres de refeição (garfos, facas e colheres).

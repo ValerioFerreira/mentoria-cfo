@@ -109,6 +109,7 @@ Os grupos formados por uma consoante oclusiva ou fricativa (B, C, D, F, G, P, T)
 
 - Grupos com R: **BR**, **CR**, **DR**, **FR**, **GR**, **PR**, **TR** (*a-bru-mar*, *re-cri-mi-nar*, *cua-dra*, *co-fre*, *re-gre-so*, *ca-pri-no*, *re-tra-so*).
 - Grupos com L: **BL**, **CL**, **FL**, **GL**, **PL**, **TL** (*a-blan-dar*, *a-cla-mar*, *a-flo-rar*, *a-glu-ti-nar*, *ré-pli-ca*, *A-tlán-ti-co*).
+- Exceção: o grupo **TL** no interior da palavra varia com a pronúncia. No México, nas Canárias e em boa parte da América ele fica junto (*a-tle-ta*); na maior parte da Espanha, separa-se (*at-le-ta*). A ortografia acadêmica admite as duas divisões.
 
 ### Silabeo: Letra H mais uma Consoante
 

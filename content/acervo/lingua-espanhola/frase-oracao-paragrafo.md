@@ -151,22 +151,22 @@ Conforme a quantidade de núcleos verbais, o período divide-se em:
 
 ## Estudo de Caso de Prova: Análise Textual e Vocabulário Contextualizado
 
-Para ilustrar como as bancas de concurso extraem questões a partir de textos reais, observe o seguinte fragmento adaptado de provas de vestibulares e concursos públicos hispânicos sobre o desenvolvimento industrial europeu:
+Para ilustrar a análise de períodos e parágrafos num texto, observe o seguinte fragmento, escrito para este estudo sobre o desenvolvimento industrial europeu (a empresa é fictícia):
 
-> *«La empresa industrial fundada en 1914 por José Lazpiur en la comarca de Gipuzkoa nació inicialmente para producir clavos para zapatos de cuero. Durante décadas, aquel modesto taller artesanal se mantuvo estrechamente ligado a las demandas de la industria del calzado. Sin embargo, a partir de la década de 1970, la compañía experimentó un extraordinario auge productivo al asociarse al modelo de cooperativismo industrial vasco. Al integrarse como socio estratégico de grandes grupos de manufactura avanzada y expandir sus lazos comerciales hacia Lisboa y otros mercados europeos, la firma incrementó su competitividad global mediante maquinaria de alta precisión en la localidad vecina de Bergara. La crisis económica obligó a la firma a reinventarse con valentía, superando los embates políticos del nacionalismo regional y de cualquier simpatizante partidario, con lo cual recuperó su liderazgo sin depender de subsidios de centavos ni de favores estatales».*
+> *«La empresa Metales del Valle, fundada en 1914 en una pequeña localidad del norte de España, nació inicialmente para producir clavos para zapatos de cuero. Durante décadas, aquel modesto taller artesanal se mantuvo estrechamente ligado a las demandas de la industria del calzado. Sin embargo, a partir de la década de 1970, la compañía experimentó un fuerte crecimiento al asociarse con otras empresas de la región. Al integrarse como socio estratégico de grandes grupos de fabricación y expandir sus lazos comerciales hacia Lisboa y otros mercados europeos, la firma incrementó su competitividad mediante maquinaria de alta precisión. La crisis económica obligó a la firma a reinventarse, con lo cual recuperó su liderazgo sin depender de ayudas estatales».*
 
 Examinando a estrutura textual do fragmento com base nos conceitos estudados:
 
-- O fragmento é composto por um único parágrafo que desenvolve o percurso da empresa Lazpiur desde sua fundação em 1914.
-- O primeiro período é composto por subordinação, informando o fundador José Lazpiur e o propósito inicial de produzir cravos (*clavos para zapatos*) em Gipuzkoa.
-- O conector adversativo *sin embargo* marca uma inflexão temporal: nos anos 1970, surge o auge ligado ao cooperativismo.
+- O fragmento é composto por um único parágrafo que desenvolve o percurso da empresa Metales del Valle desde sua fundação em 1914.
+- O primeiro período é composto por subordinação, informando o ano de fundação, o lugar e o propósito inicial de produzir cravos (*clavos para zapatos*).
+- O conector adversativo *sin embargo* marca uma inflexão temporal: nos anos 1970, surge o crescimento ligado à associação com outras empresas.
 - Cada oração desenvolve a tese da competitividade industrial, com a atuação da empresa como sócio (*socio*) de novos mercados até Lisboa.
 
-```mermaid Analise estrutural de periodos no texto da empresa Lazpiur
+```mermaid Analise estrutural de periodos no texto da empresa ficticia
 flowchart TD
-    Origem["1914: Fundação por José Lazpiur em Gipuzkoa (Clavos para Zapatos)"] --> Tradicao["Décadas Seguintes: Mercado Tradicional de Calçados"]
+    Origem["1914: Fundação no Norte da Espanha (Clavos para Zapatos)"] --> Tradicao["Décadas Seguintes: Mercado Tradicional de Calçados"]
     Tradicao --> Conector["Conector 'Sin embargo': Transição Histórica"]
-    Conector --> Auge["Década de 1970: Auge Industrial e Cooperativismo"]
+    Conector --> Auge["Década de 1970: Crescimento e Associação com Outras Empresas"]
     Auge --> Mercado["Expansão Competitiva para Lisboa e Europa"]
 ```
 
