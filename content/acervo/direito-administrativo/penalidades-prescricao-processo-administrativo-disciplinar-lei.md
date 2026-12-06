@@ -105,9 +105,6 @@ Aplica-se nos 13 casos:
 > II - em 2 (dois) anos, quanto à suspensão;
 > III - em 180 (cento e oitenta) dias, quanto à advertência.
 
-> [!bizu] Cinco, dois e 180
-> Memorize o trio 5, 2 e 180 e associe: penas que acabam com o vínculo prescrevem em cinco anos; suspensão, em dois; advertência, em 180 dias.
-
 ## Processo administrativo disciplinar
 
 ### Disposições gerais (arts. 143 a 146)

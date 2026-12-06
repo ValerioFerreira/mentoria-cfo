@@ -160,7 +160,7 @@ sequenceDiagram
     alt Proposta dentro dos limites da LDO
         Exec->>Leg: Consolida no Projeto de Lei Orçamentária Anual sem alterações
     else Proposta fora dos limites ou intempestiva
-        Exec->>Exec: Ajusta valores aos limites da LDO (§ 3º se intempestiva; § 4º se fora dos limites)
+        Exec->>Exec: Ajusta valores aos limites da LDO (§ 3º se intempestiva, § 4º se fora dos limites)
         Exec->>Leg: Envia a proposta ajustada ao Legislativo
     end
     Leg->>Exec: Aprova e converte em Lei Orçamentária Anual (LOA)
