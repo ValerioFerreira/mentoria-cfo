@@ -72,7 +72,7 @@ Repare no mecanismo da consecutiva: o *que* precisa de um termo de intensidade n
 Na causal, a lista de conectivos é maior e inclui *haja vista*, que equivale a *devido a*. Há também a velha confusão entre causa e explicação. A causa responde por que algo aconteceu e costuma vir antes do efeito no mundo real. A explicação apenas justifica um pedido, uma ordem ou uma afirmação. Em "Estude, que a prova é difícil", o *que* explica a recomendação e não descreve a origem de um fato. Em "Passei porque estudei", há causa. A distinção é sutil e raramente é o foco da questão, mas aparece quando o enunciado pede a reescrita do período.
 
 > [!atencao] A vírgula muda a relação
-> "Os recibos passaram a circular porque eram mais seguros de portar" é causa. "Os recibos passaram a circular, porque eram mais seguros de portar" continua sendo causa, mas a vírgula destaca a explicação. Já "Ele não veio, porque estava doente" e "Ele não veio porque estava doente" só se distinguem pelo contexto: na primeira leitura, a doença é a explicação apresentada; na segunda, a causa do fato. Não invente regra rígida onde a norma não tem uma.
+> "Os recibos passaram a circular porque eram mais seguros de portar" é causa. "Os recibos passaram a circular, porque eram mais seguros de portar" admite duas análises: para muitos gramáticos, a vírgula faz da segunda oração uma coordenada explicativa (justifica a afirmação); para outros, ela continua subordinada causal, apenas destacada. A divergência é antiga, e as questões costumam aceitar a leitura que o contexto sustenta. Já "Ele não veio, porque estava doente" e "Ele não veio porque estava doente" só se distinguem pelo contexto: na primeira leitura, a doença é a explicação apresentada; na segunda, a causa do fato. Não invente regra rígida onde a norma não tem uma.
 
 ## Condição, tempo e concessão
 
@@ -93,11 +93,11 @@ A **concessiva** apresenta um fato que criaria a expectativa contrária e, ainda
 
 O par *não obstante* confunde muita gente porque aparece nas duas listas. Como conjunção concessiva, vem com subjuntivo: "não obstante tenha medo, nunca deixo de tentar". Como conjunção adversativa, vem com indicativo e liga orações independentes: "estudei pouco, não obstante fui aprovado". O verbo, portanto, é o critério de desempate.
 
-Outro cruzamento clássico é entre concessão e condição na estrutura *sem que*. "Sem que estude, não há como passar" é condição negativa: equivale a "se não estudar". "Sem se preparar, passou no concurso" é concessão: o fato esperado seria a reprovação. De novo, o contexto decide, e a pergunta de teste é a expectativa quebrada.
+Outro cruzamento clássico é entre concessão e condição na estrutura *sem que*. "Sem que estude, não há como passar" é condição negativa: equivale a "se não estudar". "Sem se preparar, passou no concurso" é concessão: o fato esperado seria a reprovação. De novo, o contexto decide, e a pergunta de teste é a expectativa quebrada. O *sem que* desenvolvido também pode ser concessivo ("sem que estudasse, foi aprovado" = embora não estudasse) e, para os gramáticos que reconhecem a modal, indicar modo (ver adiante): são três leituras do mesmo conectivo, e só o sentido as separa.
 
 ## Finalidade, proporção, comparação, conformidade e modo
 
-A **final** indica propósito e é introduzida por *para que*, *a fim de que*, *de sorte que*, *de modo que* e pelo *que* com valor de *para que*. A estrutura mais comum na prova é *para* mais infinitivo, que já é uma reduzida: "estudo para passar". Cuidado com o falso amigo *porque* de finalidade: em "fiz o que pude porque você passasse logo", o subjuntivo denuncia o valor final, equivalente a *para que você passasse*.
+A **final** indica propósito e é introduzida por *para que*, *a fim de que*, *de sorte que*, *de modo que* e pelo *que* com valor de *para que*. *De sorte que* e *de modo que* aparecem também na consecutiva; o critério é o modo verbal e o sentido: com indicativo, relatam um efeito que de fato ocorreu (consecutiva: "choveu muito, de modo que a estrada fechou"); com subjuntivo, indicam o propósito (final: "falou devagar, de modo que todos entendessem"). A estrutura mais comum na prova é *para* mais infinitivo, que já é uma reduzida: "estudo para passar". Cuidado com o falso amigo *porque* de finalidade: em "fiz o que pude porque você passasse logo", o subjuntivo denuncia o valor final, equivalente a *para que você passasse*.
 
 A **proporcional** liga dois fatos que crescem ou diminuem juntos. Conectivos: *à proporção que*, *à medida que*, *ao passo que* e as correlações *quanto mais... mais*, *quanto menos... menos*. Essas correlações são pares, e a banca gosta de quebrar o par, trocando um dos termos.
 
@@ -105,7 +105,7 @@ A **comparativa** compara dois termos e também trabalha com correlações: *tan
 
 A **conformativa** diz que um fato ocorreu de acordo com outro. Conectivos: *conforme*, *consoante*, *segundo*, *como*. É a leitura de *como* em "a prova correu como tínhamos treinado".
 
-A **modal**, como já foi dito, não está na lista oficial. Ela aparece como adjunto adverbial de modo em forma de oração: desenvolvida com *sem que* ("os convidados saíram sem que ninguém percebesse" equivale a "saíram discretamente") ou reduzida de gerúndio, que costuma exprimir ação simultânea: "aprendeu lendo os clássicos", "rosnava mostrando os dentes".
+A **modal**, como já foi dito, não está na lista oficial (a Nomenclatura Gramatical Brasileira), embora gramáticos como Bechara a reconheçam. Ela aparece como adjunto adverbial de modo em forma de oração: desenvolvida com *sem que* ("os convidados saíram sem que ninguém percebesse" equivale a "saíram discretamente") ou reduzida de gerúndio, que costuma exprimir ação simultânea: "aprendeu lendo os clássicos", "rosnava mostrando os dentes".
 
 ```mermaid Como classificar a adverbial
 flowchart TD

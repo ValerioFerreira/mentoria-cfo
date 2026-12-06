@@ -97,7 +97,7 @@ A justaposição não muda a função: a oração continua exercendo papel de ap
 
 ### Substantivas reduzidas
 
-A subordinada substantiva pode vir **reduzida**, com o verbo no infinitivo, no gerúndio ou no particípio, sem conectivo. "É necessário estudar" equivale a "é necessário que se estude". "O gerente pediu para sair" equivale a "pediu que saísse".
+A subordinada substantiva pode vir **reduzida**, sem conectivo e, em regra, com o verbo no **infinitivo**; o gerúndio e o particípio formam as reduzidas adjetivas e adverbiais. "É necessário estudar" equivale a "é necessário que se estude". "O gerente pediu para sair" equivale a "pediu que saísse".
 
 Para classificar a reduzida, desenvolva a oração mentalmente, com *que* ou *se* e o verbo conjugado. A função aparece na versão desenvolvida, e a classificação é a mesma.
 
@@ -180,7 +180,7 @@ Compare as duas versões: "o grupo misto de servidores e policiais chegou cedo, 
 | Substantiva | exerce função de nome | *que*, *se* ou justaposição |
 | Adjetiva restritiva | limita o antecedente | sem vírgula |
 | Adjetiva explicativa | comenta o antecedente | entre vírgulas |
-| Reduzida | verbo em forma nominal | infinitivo, gerúndio, particípio |
+| Reduzida | verbo em forma nominal | substantiva: infinitivo; adjetiva: gerúndio, particípio ou infinitivo com preposição |
 
 ### Para fixar
 

@@ -101,7 +101,8 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
 | lingua-espanhola__f2-01 | 15 | 06/12 14h | concluído: 9 corrigidos, 5 retiradas, 4 adiados, 7 falsos. tec_4005280 e tec_4005284 retiradas porque o enunciado da tec_4005279 (ditongação) foi colado na frente delas na extração (conferido no banco de produção). Fixações de marcadores-temporais (2) e numerais-ordinais-outros (1) abaixo do mínimo |
 | lingua-espanhola__f2-02 | 14 (final) | 06/12 14h30 | em andamento |
-| lingua-portuguesa__f2-01 | 15 | 06/12 14h15 | em andamento |
+| lingua-portuguesa__f2-01 | 15 | 06/12 14h15 | concluído: 26 corrigidos, 3 parciais, 2 falsos, 2 retiradas (tec_1429064 vírgula facultativa dada como obrigatória; tec_702578 duas leituras); divergências entre gramáticas avisadas no texto. Fixações de fundamentos-virgula e periodo-composto com 1 questão, funcoes-que-se-como com 2 |
+| lingua-portuguesa__f2-02 | 15 | 06/12 15h | em andamento |
 
 ## Estado em 06/12/2026, 12h30 (retomada)
 - Primeira fila: **403/403 seções tratadas** (todos os ERRO de todas as prioridades). Dúvidas pendentes jurídicas e de

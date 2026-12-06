@@ -93,7 +93,7 @@ Há, porém, casos em que algum termo aparece **intercalado** entre os elementos
 >
 > A segunda vírgula fecha a oração intercalada. Sem ela, resta uma única vírgula separando indevidamente o sujeito "Os servidores" do verbo "atravessaram".
 
-Existe também uma divergência entre gramáticos a respeito de períodos em que o sujeito é uma oração relativa sem antecedente com o mesmo verbo repetido, como em "Quem compra, compra algo" ou em provérbios como "Quem tem boca, vai a Roma". Alguns gramáticos admitem a vírgula quando se quer marcar pausa maior antes da segunda parte, por verem ali duas orações (a iniciada pelo pronome "quem" e a principal); outros a tratam como facultativa. Na visão tradicional cobrada na quase totalidade das provas de concurso, contudo, prevalece a regra geral: **não se usa vírgula entre sujeito e verbo**, mesmo que o sujeito seja oracional ("Quem estuda com constância alcança a vaga"). Outros casos especiais — como destacar por vírgula um predicativo deslocado ("O aluno, atento, revisou a matéria") ou antecipar um objeto oracional ("Que haverá mudança no edital, todos já sabem") — ocorrem por ênfase estilística, mas não anulam a regra fundamental da ordem direta.
+Existe também uma divergência entre gramáticos a respeito de períodos em que o sujeito é uma oração relativa sem antecedente, sobretudo quando o mesmo verbo se repete, como em "Quem compra, compra algo", e em provérbios como "Quem tem boca, vai a Roma" (aqui sem verbo repetido; a vírgula aparece com frequência na escrita do provérbio). Alguns gramáticos admitem a vírgula quando se quer marcar pausa maior antes da segunda parte, por verem ali duas orações (a iniciada pelo pronome "quem" e a principal); outros a tratam como facultativa. Na visão tradicional, adotada pela maioria das gramáticas normativas, contudo, prevalece a regra geral: **não se usa vírgula entre sujeito e verbo**, mesmo que o sujeito seja oracional ("Quem estuda com constância alcança a vaga"). Outros casos especiais — como destacar por vírgula um predicativo deslocado ("O aluno, atento, revisou a matéria") ou antecipar um objeto oracional ("Que haverá mudança no edital, todos já sabem") — ocorrem por ênfase estilística, mas não anulam a regra fundamental da ordem direta.
 
 ## Como a vírgula muda o sentido
 
@@ -115,8 +115,8 @@ O terceiro caso diz respeito ao deslocamento da vírgula em frases com advérbio
 
 - Não, espere por mim! (O falante pede que a outra pessoa aguarde e vá junto com ele.)
 - Não espere por mim! (O falante orienta a outra pessoa a seguir em frente sem esperar.)
-- Vamos perder nada, foi resolvido. (Sentido positivo: nenhuma perda ocorrerá, pois o problema já teve solução.)
-- Vamos perder, nada foi resolvido. (Sentido negativo: haverá perda, porque nenhuma solução foi alcançada.)
+- Não vamos perder nada, já foi resolvido. (Sentido positivo: nenhuma perda ocorrerá, pois o problema já teve solução.)
+- Não, vamos perder: nada foi resolvido. (Sentido negativo: o "não" responde a alguém, e haverá perda, porque nenhuma solução foi alcançada.)
 - Quando visito a família, durante o feriado prolongado, costumo descansar no interior. (Com o termo entre vírgulas ou mudando a posição de uma delas, altera-se o verbo modificado pela circunstância de tempo: se a visita ocorre no feriado ou se o descanso ocorre no feriado.)
 - Disseram que escrever, para eles, aconteceu naturalmente. (Isolada por vírgulas, a expressão "para eles" indica opinião ou referência: na visão deles, o ato de escrever fluiu com naturalidade. Se as duas vírgulas forem suprimidas — "Disseram que escrever para eles aconteceu naturalmente" —, a expressão "para eles" passa a funcionar como complemento de "escrever", mudando o sentido original.)
 
@@ -190,7 +190,7 @@ Uma das funções da vírgula mais recorrentes em provas é separar **elementos 
 Duas regras comandam a série enumerativa padrão:
 
 1. **Lista taxativa (fechada) com "e"**: antes do último item da enumeração, o emprego da conjunção "e" (ou "ou" / "nem") indica que a lista terminou, sem vírgula antes do conectivo. Exemplo: "Foram convocados três grandes jogadores para a partida: Lucas, Rafael e Mateus" (a lista se encerra nesses três nomes).
-2. **Lista exemplificativa (aberta) sem "e"**: quando se usa vírgula em vez da conjunção antes do último termo, sugere-se que a enumeração permanece aberta e que outros elementos poderiam ser acrescentados. Exemplo: "O torneio reuniu grandes jogadores: Lucas, Rafael, Mateus" (há outros atletas além dos citados).
+2. **Série sem "e" (assíndeto)**: quando se usa vírgula em vez da conjunção antes do último termo, a enumeração **pode** sugerir que permanece aberta e que outros elementos poderiam ser acrescentados. Exemplo: "O torneio reuniu grandes jogadores: Lucas, Rafael, Mateus" (pode haver outros atletas além dos citados). Isso é efeito de estilo, não regra gramatical: a ausência do "e" também serve só ao ritmo ou ao acúmulo, e quem decide a leitura é o contexto.
 
 Quando o conectivo é repetido intencionalmente antes de cada elemento para produzir ênfase — figura de sintaxe chamada **polissíndeto** —, a vírgula passa a ser usada antes de cada conjunção: "O investigador apurou desvios, e fraudes, e conluios, e toda sorte de irregularidades". Com a conjunção aditiva negativa "nem" repetida, também se emprega vírgula: "Não aceitou acordo, nem apresentou defesa, nem compareceu à audiência".
 
@@ -206,7 +206,7 @@ A tabela organiza as formas de enumeração e repetição.
 | Padrão | Pontuação | Efeito de sentido |
 | --- | --- | --- |
 | Série comum (taxativa) | A, B e C. | O "e" encerra a lista fechada; sem vírgula antes dele. |
-| Série sem conectivo (exemplificativa) | A, B, C. | Sugere lista aberta ou ritmo enumerativo contínuo. |
+| Série sem conectivo (exemplificativa) | A, B, C. | Pode sugerir lista aberta ou ritmo enumerativo contínuo (efeito de estilo; depende do contexto). |
 | Polissíndeto | A, e B, e C. | Ênfase expressiva: vírgula antes de cada "e". |
 | "Nem" repetido | Nem A, nem B, nem C. | Vírgula antes de cada ocorrência de "nem". |
 | Repetição de palavra ou anáfora | nadou, nadou, nadou | Ideia de intensidade, duração ou reforço rítmico. |

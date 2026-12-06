@@ -103,7 +103,7 @@ Abaixo estão listadas as circunstâncias adverbiais mais frequentes em provas:
 | Meio | de carro, por terra, via rádio, por helicóptero | *A mensagem foi transmitida via rádio.* |
 
 > [!atencao] A polissemia dos advérbios no contexto
-> O valor semântico de um advérbio não é fixo. A palavra *mais* indica intensidade em *Ele correu mais rápido*. Por outro lado, indica tempo em *Nunca mais pretendo faltar ao serviço*. O vocábulo *já* expressa tempo em *Já cheguei*, mas indica conformação discursiva em *Já que você pediu, vou atender*. Avalie sempre o contexto antes de classificar a circunstância.
+> O valor semântico de um advérbio não é fixo. A palavra *mais* indica intensidade em *Ele correu mais rápido*. Por outro lado, indica tempo em *Nunca mais pretendo faltar ao serviço*. O vocábulo *já* expressa tempo em *Já cheguei*; em *Já que você pediu, vou atender*, ele deixa de ser advérbio isolado e integra a locução conjuntiva causal *já que* (= *uma vez que*). Avalie sempre o contexto antes de classificar a circunstância.
 
 ### Formação de advérbios em -mente
 
@@ -125,7 +125,7 @@ Na linguagem expressiva contemporânea, é comum o emprego de formas adjetivas m
 Analise os exemplos:
 - *A cerveja desce redondo.* (equivale a *redondamente*).
 - *Eles beberam o suco direto da garrafa.* (locução com valor adverbial).
-- *Os manifestantes falaram alto durante o ato.* (equivale a *altamente* ou *em voz alta*).
+- *Os manifestantes falaram alto durante o ato.* (equivale a *em voz alta*; *altamente* com esse sentido existe, mas é de pouco uso, e hoje quer dizer quase sempre "em alto grau").
 - *O produto custou caro aos cofres públicos.* (equivale a *a preço elevado*).
 - *Eles jogaram limpo durante a competição.* (equivale a *limpamente*).
 
@@ -139,9 +139,9 @@ O teste definitivo para confirmar a natureza adverbial desses termos é verifica
 
 ## Palavras e expressões denotativas
 
-A Nomenclatura Gramatical Brasileira (NGB) não enquadra as palavras denotativas em nenhuma das dez classes tradicionais. Embora guardem semelhança formal com os advérbios por serem invariáveis, elas não modificam verbos, adjetivos ou outros advérbios. Elas atuam como marcadores discursivos, introduzindo noções semânticas de relevo.
+A Nomenclatura Gramatical Brasileira (NGB) não enquadra as palavras denotativas em nenhuma das dez classes tradicionais. Embora guardem semelhança formal com os advérbios por serem invariáveis, elas não modificam verbos, adjetivos ou outros advérbios. Elas atuam como marcadores discursivos, introduzindo noções semânticas de relevo. Os gramáticos divergem sobre esse grupo: parte deles mantém algumas dessas palavras entre os advérbios (fala-se em "advérbio de exclusão" ou "de inclusão"), e outros preferem a classificação à parte; nas questões, o rótulo costuma importar menos que o valor (inclusão, exclusão, realce etc.).
 
-As bancas examinadoras cobram essas palavras associando-as ao seu valor contextual:
+As questões cobram essas palavras associando-as ao seu valor contextual:
 
 | Sentido denotativo | Vocábulos típicos | Exemplo no padrão culto |
 | --- | --- | --- |

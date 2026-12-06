@@ -103,7 +103,7 @@ O **ponto e vírgula** (;) representa uma pausa de intensidade intermediária: �
 O ponto e vírgula cumpre três funções normativas basilares na língua escrita culta:
 
 1. **Separar orações coordenadas de certa extensão que já possuem vírgulas internas**: quando uma oração coordenada já contém termos deslocados, apostos ou orações adverbiais entre vírgulas, utiliza-se o ponto e vírgula para delimitar o término de um bloco oracional autônomo e o início de outro.
-2. **Separar itens em séries enumerativas e textos normativos**: é o sinal padronizado pela técnica legislativa para encerrar incisos, alíneas e parágrafos de diplomas legais (como no art. 7º da Constituição Federal de 1988), bem como em listas técnicas complexas.
+2. **Separar itens em séries enumerativas e textos normativos**: é o sinal padronizado pela técnica legislativa para encerrar incisos e alíneas de diplomas legais (como no art. 7º da Constituição Federal de 1988), bem como em listas técnicas complexas; o último item da série e os parágrafos terminam em ponto final.
 3. **Anteceder conjunções adversativas e conclusivas em períodos coordenados**: substitui a vírgula antes de conectivos como "porém", "contudo", "todavia", "portanto", "por isso", conferindo maior peso pausativo ao contraste ou à dedução.
 
 ```mermaid Aplicações normativas do ponto e vírgula
@@ -118,7 +118,7 @@ Veja a aplicação antes de conectivos:
 - O réu foi condenado penalmente pelo colegiado; *portanto* perdeu o cargo e as prerrogativas funcionais.
 - O plano operacional continha falhas evidentes; *contudo* a dedicação da equipe garantiu o salvamento.
 
-Após o ponto e vírgula, a oração seguinte inicia-se com letra minúscula (salvo se a primeira palavra for substantivo próprio). Se a conjunção vier logo após o ponto e vírgula, o uso de vírgula imediatamente posterior ao conectivo é facultativo: "foi condenado; portanto(,) perdeu o cargo".
+Após o ponto e vírgula, a oração seguinte inicia-se com letra minúscula (salvo se a primeira palavra for substantivo próprio). Se a conjunção vier logo após o ponto e vírgula, o uso de vírgula imediatamente posterior ao conectivo é facultativo: "foi condenado; portanto(,) perdeu o cargo". Os manuais divergem nesse ponto: há quem prefira a vírgula depois do conectivo e há quem a dispense, porque o ponto e vírgula já marca a pausa; o que não se admite é suprimir a pontuação antes dele.
 
 O ponto e vírgula também organiza **subgrupos e pares** dentro de uma enumeração abrangente:
 - O oficial recebia diárias para custeio de viagens; os supervisores, indenizações regulares de transporte.
@@ -182,11 +182,11 @@ Os principais empregos das reticências na língua padrão são:
    - Eu pretendia... na verdade... enfim, prefiro não comentar sobre o ocorrido.
 3. **Prolongamento expressivo do som ou da ideia**: sugere persistência temporal ou eco de sentimentos no texto literário:
    - E a chuva continuava caindo sobre as ruínas...
-4. **Indicação de supressão textual (entre parênteses ou colchetes)**: na citação acadêmica ou documental, as reticências encapsuladas `(...)` indicam a omissão intencional de trechos do texto original que não interessam à argumentação:
+4. **Indicação de supressão textual (entre colchetes ou parênteses)**: na citação acadêmica ou documental, as reticências encapsuladas `[...]` (ou `(...)`, fora do padrão ABNT) indicam a omissão intencional de trechos do texto original que não interessam à argumentação:
    - "A segurança pública, dever do Estado (...), é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio."
 
 > [!atencao] Reticências e supressão de texto citado
-> Em redações e análises documentais, o emprego de reticências soltas sem parênteses no meio de uma citação literal pode sugerir hesitação do autor citado. Para indicar tecnicamente que uma frase ou parágrafo foi suprimido, a norma da ABNT exige que as reticências venham entre parênteses `(...)` ou entre colchetes `[...]`.
+> Em redações e análises documentais, o emprego de reticências soltas sem parênteses no meio de uma citação literal pode sugerir hesitação do autor citado. Para indicar tecnicamente que uma frase ou parágrafo foi suprimido, a norma da ABNT sobre citações (NBR 10520) usa reticências entre colchetes `[...]`; a forma entre parênteses `(...)` aparece na imprensa e em outros manuais, mas não é a da ABNT.
 
 Após as reticências, a palavra seguinte inicia-se com letra minúscula se a frase der continuidade ao período suspenso. Se as reticências encerrarem uma oração completa, a frase seguinte iniciará com letra maiúscula.
 

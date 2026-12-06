@@ -82,7 +82,7 @@ flowchart LR
   A --> D[Parênteses: tom acessório e secundário]
 ```
 
-O emprego do travessão duplo para isolar apostos e orações interferentes é amplamente intercambiável com o par de vírgulas. Em uma frase como "O antigo regimento interno — documento redigido no século passado, que deixou aos gerentes instruções detalhadas sobre a rotina dos escritórios para tornar o serviço padronizado — permanece no acervo histórico", o aposto extenso pode ser isolado tanto por travessões duplos quanto por vírgulas, sem prejuízo sintático.
+O emprego do travessão duplo para isolar apostos e orações interferentes é amplamente intercambiável com o par de vírgulas. Em uma frase como "O antigo regimento interno — documento redigido no século passado, que deixou aos gerentes instruções detalhadas sobre a rotina dos escritórios para tornar o serviço padronizado — permanece no acervo histórico", o aposto extenso poderia, em tese, ser isolado também por vírgulas, sem erro gramatical. Como ele já tem uma vírgula interna ("passado, que deixou"), porém, os travessões são a escolha mais clara: com vírgulas, o leitor teria dificuldade para ver onde o aposto termina.
 
 A tabela a seguir confronta o comportamento do travessão em relação ao par de vírgulas e aos parênteses.
 
@@ -122,7 +122,7 @@ Quanto à pontuação externa, os parênteses não anulam a pontuação ordinár
 
 O **ponto final** (.) indica a conclusão de um período sintático estruturado sob a forma declarativa. Ele representa a pausa mais extensa da entoação gramatical, assinalando que a unidade de sentido oracional foi plenamente formulada.
 
-A contagem do número de períodos de um texto é realizada primordialmente pela contagem dos pontos terminais (ponto final, de interrogação e de exclamação). O ponto final divide-se formalmente em duas modalidades funcionais:
+A contagem do número de períodos de um texto é realizada primordialmente pela contagem dos pontos terminais (ponto final, de interrogação e de exclamação). Quanto à posição no texto, distinguem-se o ponto simples e o ponto-parágrafo, descritos abaixo; algumas gramáticas (Cunha & Cintra, por exemplo) acrescentam o **ponto-final** propriamente dito, o que encerra o texto inteiro:
 
 1. **Ponto simples (ou continuativo)**: encerra uma oração ou período composto, prosseguindo-se o texto na mesma linha com inicial maiúscula. Conecta raciocínios articulados dentro do mesmo parágrafo temático:
    - A disciplina assegura a eficácia das equipes. Sem planejamento logístico, contudo, as operações fracassam.
@@ -158,13 +158,14 @@ A divisão das frases orienta-se por duas vertentes analíticas: sob a ótica da
 
 ### Classificação quanto à organização morfossintática
 
-1. **Frase nominal (inarticulada)**: não possui verbo em sua composição. Estrutura-se em torno de um substantivo ou nome, apoiando-se fortemente na situação discursiva e no contexto imediato:
+1. **Frase nominal**: não possui verbo em sua composição. Estrutura-se em torno de um substantivo ou nome, apoiando-se fortemente na situação discursiva e no contexto imediato:
    - "Fogo!"
    - "Silêncio no auditório!"
    - "Socorro!"
    - "Perigo de morte na rodovia."
    - "Que calor intenso!"
-2. **Frase verbal (articulada ou oração)**: estrutura-se em torno de um verbo ou de uma locução verbal. Apresenta elaboração sintática completa, bipartindo-se normalmente em sujeito e predicado:
+   A nomenclatura varia: alguns autores chamam essas frases de *inarticuladas*, outros reservam esse nome às de uma só palavra ou interjeição ("Socorro!", "Ai!").
+2. **Frase verbal (oração)**: estrutura-se em torno de um verbo ou de uma locução verbal. Apresenta elaboração sintática completa, bipartindo-se normalmente em sujeito e predicado:
    - O grupo desfilou pela avenida central do Recife.
    - As viaturas estão prontas para o atendimento emergencial.
 
@@ -177,7 +178,7 @@ A atitude do emissor perante o conteúdo transmitido define os cinco tipos funda
    - **Negativa**: contém advérbio ou expressão negativa ("O suspeito não apresentou resistência à prisão").
 2. **Frase interrogativa**: manifesta um questionamento do falante, dividindo-se em:
    - **Interrogativa direta**: formula pergunta explícita, apresenta entoação ascendente e termina com ponto de interrogação ("Onde o incêndio teve início?").
-   - **Interrogativa indireta**: encaixa a indagação em período composto após verbos de questionamento (saber, indagar, perguntar). Possui entoação descendente e termina em **ponto final** ("Desejo saber onde o incêndio teve início").
+   - **Interrogativa indireta**: encaixa a indagação em período composto após verbos de questionamento (saber, indagar, perguntar). Possui entoação descendente e termina em **ponto final** ("Desejo saber onde o incêndio teve início"). Pela forma, é uma frase declarativa que contém uma pergunta (a pergunta vira oração subordinada); muitas gramáticas a tratam assim, e só pelo conteúdo ela entra entre as interrogativas.
 3. **Frase imperativa**: exprime ordem, mandamento, conselho, proibição ou súplica. Emprega verbo no modo imperativo e encerra-se com ponto final ou ponto de exclamação ("Evacuem o edifício imediatamente!"; "Mantenham a calma.").
 4. **Frase exclamativa**: traduz fortes emoções, surpresa, espanto ou admiração. Apresenta entoação descendente com pico enfático e termina graficamente em ponto de exclamação ("Como foi rápida a chegada do socorro!"; "Que coragem admirável!").
 5. **Frase optativa**: exprime um desejo sincero, uma bênção ou aspiração. Utiliza comumente o verbo no modo subjuntivo e termina com ponto de exclamação ou ponto final ("Bons ventos o conduzam em sua nova missão!"; "Que tudo ocorra em paz!").

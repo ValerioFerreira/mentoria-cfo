@@ -73,10 +73,10 @@ Nenhum dos dois testes funciona com objeto indireto. "O candidato precisa de cal
 Há casos em que a preposição aparece, mas ela não é exigida pelo verbo. O objeto continua direto, porque o verbo é transitivo direto. É o **objeto direto preposicionado**. Os casos mais comuns são estes.
 
 - **Pronome oblíquo tônico**: "A mim ninguém enganou." O pronome *mim* exige a preposição, e o objeto segue direto.
-- **Nome próprio ou pessoa determinada**, por clareza: "O setor consultou ao gerente antes da decisão."
+- **O nome de Deus e pronomes como *todos*, *ninguém* e *quem***: "Ele ama a Deus"; "O novo chefe ofendeu a todos"; "A quem você convidou?"
 - **Expressão de quantidade ou parte**: "O coordenador bebeu do café e saiu."
 - **Verbos de sentimento**: "O servidor amava a sua instituição" aceita "amava à instituição" em registro literário.
-- **Para evitar ambiguidade**: "O técnico cumprimentou ao diretor, e não ao gerente."
+- **Para evitar ambiguidade**, sobretudo na ordem inversa: "Ao diretor cumprimentou o técnico." Sem a preposição ("O diretor cumprimentou o técnico"), a leitura seria a de que o diretor cumprimentou.
 
 O uso da preposição pode mudar o sentido, e é aí que a banca cobra interpretação. "O caçador feriu o cão" indica que o cão foi atingido. Já "o caçador feriu ao cão" é construção rejeitada pela norma, mas "o caçador atirou ao cão" indica direção do disparo. A preposição muda a relação, e o aluno precisa testar o sentido antes de nomear a função. Não confunda isso com a preposição exigida pela regência: em "assisti ao filme" (sentido de ver), o *a* não é enfeite nem eufonia, porque *assistir* nesse sentido é transitivo indireto, e *ao filme* é objeto indireto.
 
@@ -131,7 +131,7 @@ Três marcas ajudam a reconhecer:
 3. A preposição é exigida pelo nome: *favorável a*, *dependente de*, *atento a*.
 
 > [!exemplo] Complemento nominal com valor de alvo
-> Na denúncia, o promotor descreveu "a corrupção de agentes públicos". O termo *de agentes públicos* completa o substantivo abstrato *corrupção* e indica quem é corrompido. É complemento nominal. Se a frase fosse "a atuação de agentes públicos", o termo indicaria quem age, e a análise seria outra.
+> Na denúncia, o promotor pediu "a apuração dos desvios". O termo *dos desvios* completa o substantivo abstrato *apuração* e indica o que é apurado (alvo). É complemento nominal. Se a frase fosse "a atuação dos agentes públicos", o termo indicaria quem age, e a análise seria outra. Cuidado com nomes que admitem as duas leituras: em "a corrupção de agentes públicos", os agentes podem ser os corrompidos (complemento nominal) ou os que praticam a corrupção (adjunto adnominal), e só o contexto decide.
 
 ## Adjunto adnominal
 

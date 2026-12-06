@@ -112,7 +112,7 @@ Para garantir rigor gramatical na norma culta, aplica-se a seguinte diretriz cl�
 > - **S**ER / **E**STAR pedem a forma **I**rregular (*curta*).
 > - Frase de apoio: *"Ele **tinha pagado** a conta, mas ela já **estava paga**."*
 
-Gramáticos atuais aceitam também *ganho*, *gasto* e *pago* com *ter* e *haver* (*tinha pago*). Se a questão cobrar a regra, siga a tradicional acima.
+A regra é uma tendência, não uma proibição absoluta. Gramáticos atuais aceitam também *ganho*, *gasto* e *pago* com *ter* e *haver* (*tinha pago*), que hoje são até preferidos, e admitem as duas formas com *aceitar*, *eleger* e *salvar* (*tinha aceitado* ou *tinha aceito*; *havia elegido* ou *havia eleito*). Se a questão cobrar a regra, siga a tradicional acima.
 
 O quadro comparativo a seguir reúne os principais verbos com particípio duplo mais cobrados em concursos.
 
@@ -183,7 +183,7 @@ flowchart LR
 > - *O temporal passou rapidamente sobre a cidade.* → **Intransitivo** (indica ação que transcorreu; *rapidamente* e *sobre a cidade* são adjuntos adverbiais).
 > - *O projeto não passou de uma tentativa fracassada.* → **Transitivo Indireto** (rege a preposição *de*; *de uma tentativa* é objeto indireto).
 > - *O servidor passou a mensagem ao supervisor.* → **Transitivo Direto e Indireto** (*a mensagem* = OD; *ao supervisor* = OI).
-> - *O candidato passou no concurso público.* → **Intransitivo** na regência consagrada, com *no concurso* atuando como adjunto adverbial de lugar/circunstância.
+> - *O candidato passou no concurso público.* → Classificação com divergência: muitos gramáticos analisam *passar* (= ser aprovado) como **intransitivo**, com *no concurso* como adjunto adverbial; dicionários de regência registram *passar em* nesse sentido como **transitivo indireto**, com *no concurso* como objeto indireto.
 
 ## Classificação especial dos verbos: impessoais e unipessoais
 

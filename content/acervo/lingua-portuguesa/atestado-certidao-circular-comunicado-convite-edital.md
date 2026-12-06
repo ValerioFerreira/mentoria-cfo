@@ -26,7 +26,7 @@ Esta seção é um dicionário de expedientes. Cada um tem um conceito curto, um
 
 **Atestado** é o documento firmado por servidor, em razão do cargo ou da função, que declara um fato existente que **não consta** de livros, papéis ou documentos da Administração. Certifica, afirma ou assegura algo que interessa a outra pessoa. Estrutura: timbre da instituição, a palavra ATESTADO em maiúsculas e centralizada, texto em **parágrafo único** que indica a quem se refere e o assunto, e local e data por extenso.
 
-**Certidão** é o documento que a Administração entrega ao interessado para comprovar que um ato ou registro **existe** em processo, livro ou papel guardado nas repartições. Pode ser de inteiro teor, quando transcreve integralmente (também chamada traslado), ou resumida, desde que fiel ao original. A certidão autenticada tem o mesmo valor probatório do original, e seu fornecimento é garantido pela Constituição (art. 5º, XXXIV, b). Estrutura: timbre, CERTIDÃO centralizada, preâmbulo (alusão ao fato que determinou a expedição e ao livro de onde é extraída), texto corrido sem parágrafos, alíneas, rasuras ou emendas, fecho com a identificação de quem lavrou e de quem conferiu, local e data, e visto da autoridade que autorizou.
+**Certidão** é o documento que a Administração entrega ao interessado para comprovar que um ato ou registro **existe** em processo, livro ou papel guardado nas repartições. Pode ser de inteiro teor, quando transcreve integralmente (também chamada traslado), ou resumida, desde que fiel ao original. A certidão autenticada tem o mesmo valor probatório do original, e seu fornecimento é garantido pela Constituição: o art. 5º, XXXIV, b, assegura a todos, independentemente do pagamento de taxas, a obtenção de certidões em repartições públicas para defesa de direitos e esclarecimento de situações de interesse pessoal. Estrutura: timbre, CERTIDÃO centralizada, preâmbulo (alusão ao fato que determinou a expedição e ao livro de onde é extraída), texto corrido sem parágrafos, alíneas, rasuras ou emendas, fecho com a identificação de quem lavrou e de quem conferiu, local e data, e visto da autoridade que autorizou.
 
 | Critério | Atestado | Certidão | Declaração |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Esta seção é um dicionário de expedientes. Cada um tem um conceito curto, um
 
 ## Circular, comunicado, convite e convocação
 
-**Circular** é a correspondência interna enviada de uma vez a muitos destinatários, usada para repassar rotinas, orientações e procedimentos, explicar normas ou divulgar uma informação. Pode ter a forma de ofício-circular, memorando-circular ou carta-circular. Não serve para regulamentar atos oficiais como norma ou determinação de serviço, e sua emissão cabe a unidades de hierarquia igual ou superior à divisão ou equivalente. O número é crescente e anual, específico para a circular.
+**Circular** é a correspondência enviada de uma vez a muitos destinatários, usada para repassar rotinas, orientações e procedimentos, explicar normas ou divulgar uma informação. Na maioria das vezes circula dentro do próprio órgão (memorando-circular), mas, na forma de ofício-circular ou carta-circular, pode ir também a destinatários externos. Não serve para regulamentar atos oficiais como norma ou determinação de serviço, e sua emissão cabe a unidades de hierarquia igual ou superior à divisão ou equivalente. O número é crescente e anual, específico para a circular.
 
 **Comunicado** é um aviso ou recado oficial para passar uma informação, como a divulgação de eventos e reuniões. Tem circulação **interna** (formato parecido com o do memorando) ou **externa** (formato parecido com o do edital). Estrutura: nome dos organizadores, objetivo, local e data, e assinatura.
 
@@ -49,7 +49,7 @@ Esta seção é um dicionário de expedientes. Cada um tem um conceito curto, um
 
 | Expediente | Palavra-chave | Diferencial |
 | --- | --- | --- |
-| Circular | Vários destinatários internos | Rotinas e orientações; numeração própria |
+| Circular | Vários destinatários, em geral internos | Rotinas e orientações; numeração própria |
 | Comunicado | Recado oficial | Pode ser interno ou externo |
 | Convite | Chamar ao evento | Gentileza; nome do convidado |
 | Convocação | Chamar à reunião | Obrigação de comparecer; local, data e finalidade |
@@ -110,8 +110,8 @@ Algumas confusões se repetem. **Atestado e declaração** parecem iguais: ambos
 ### Para fixar
 
 1. Atestado declara fato que não consta dos registros; certidão reproduz fato registrado e, autenticada, vale como o original.
-2. A certidão é gratuita para o interessado nos termos do art. 5º, XXXIV, b, da Constituição e tem texto corrido, sem parágrafos nem rasuras.
-3. A circular é interna, enviada a vários destinatários, e tem numeração própria; não regulamenta atos oficiais.
+2. A certidão para defesa de direitos e esclarecimento de situações de interesse pessoal é obtida sem pagamento de taxas (art. 5º, XXXIV, b, da Constituição) e tem texto corrido, sem parágrafos nem rasuras.
+3. A circular vai a vários destinatários, em geral internos (ofício-circular e carta-circular podem ir a destinatários externos), e tem numeração própria; não regulamenta atos oficiais.
 4. O comunicado é recado oficial, com circulação interna ou externa.
 5. O convite chama ao evento; a convocação chama à reunião.
 6. O edital abre concursos e licitações e convoca servidores; os veículos de divulgação obrigatórios são os da lei de cada caso (na licitação: Portal Nacional de Contratações Públicas, extrato no Diário Oficial e em jornal de grande circulação).

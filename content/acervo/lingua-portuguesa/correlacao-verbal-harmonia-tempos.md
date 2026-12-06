@@ -50,9 +50,9 @@ Quando o verbo da oração principal está no pretérito do indicativo (*afirmou
 
 A maioria dos itens de concurso sobre correlação verbal concentra-se em três estruturas paradigmáticas. Dominar essas fórmulas permite resolver questões com rapidez.
 
-### Par clássico 1: hipótese contrafactual no passado
+### Par clássico 1: hipótese irreal ou improvável
 
-Expressa uma condição hipotética ou irreal situada no passado. Sua consequência projeta-se no futuro do pretérito:
+Expressa uma condição hipotética, irreal ou pouco provável no presente ou no futuro (o imperfeito do subjuntivo tem forma de passado, mas aqui não situa o fato no passado). Sua consequência vai para o futuro do pretérito. Para a hipótese irreal no passado, usa-se a forma composta, mais abaixo:
 
 - **Estrutura**: Pretérito imperfeito do subjuntivo (**-sse**) + Futuro do pretérito do indicativo (**-ria**).
 - **Fórmula de memória**: *"Se eu pudesse, faria"*.
@@ -78,7 +78,7 @@ Ocorre com conjunções como *caso*, *ainda que*, *por mais que*:
 
 ```mermaid Pares clássicos de correlação verbal
 flowchart TD
-    P1["Hipótese Irreal (Passado)"] --> C1["Imperfeito Subjuntivo (-sse) + Futuro do Pretérito (-ria)<br>Se eu pudesse, ajudaria"]
+    P1["Hipótese Irreal ou Improvável"] --> C1["Imperfeito Subjuntivo (-sse) + Futuro do Pretérito (-ria)<br>Se eu pudesse, ajudaria"]
     P2["Eventualidade Futura"] --> C2["Futuro Subjuntivo (-r) + Futuro do Presente (-rá)<br>Se eu puder, ajudarei"]
     P3["Condição Atual com 'Caso'"] --> C3["Presente Subjuntivo + Futuro do Presente<br>Caso eu possa, ajudarei"]
 ```
@@ -87,7 +87,7 @@ A tabela abaixo resume essas correlações fundamentais.
 
 | Par de correlação | Tempo da oração subordinada | Tempo da oração principal | Frase-modelo de fixação | Efeito semântico produzido |
 | --- | --- | --- | --- | --- |
-| Par 1 (Irreal / Passado) | Pretérito imperfeito subjuntivo (*-sse*) | Futuro do pretérito indicativo (*-ria*) | *Se a equipe recebesse apoio, venceria.* | Hipótese improvável ou irrealizada |
+| Par 1 (Irreal ou improvável) | Pretérito imperfeito subjuntivo (*-sse*) | Futuro do pretérito indicativo (*-ria*) | *Se a equipe recebesse apoio, venceria.* | Hipótese improvável ou irrealizada |
 | Par 1 Composto | Mais-que-perfeito subjuntivo (*tivesse*) | Futuro do pretérito composto (*teria*) | *Se tivesse chovido, teria apagado o fogo.* | Ação contrafactual no passado |
 | Par 2 (Factível / Futuro) | Futuro do subjuntivo (*-r*) | Futuro do presente indicativo (*-rá*) | *Se a equipe receber apoio, vencerá.* | Hipótese realizável e provável |
 | Par 3 (Desejo / Presente) | Presente do subjuntivo (*-e/-a*) | Futuro do presente ou Presente ind. | *Caso o apoio venha, venceremos.* | Possibilidade aberta no presente |
@@ -163,7 +163,7 @@ A locução *"vir a"* ilustra essa submissão:
 Dois fenômenos merecem destaque especial na correlação modal:
 
 1. **O conectivo "como" causal com imperfeito do subjuntivo**: no padrão formal, a oração causal anteposta com *como* aceita o pretérito imperfeito do subjuntivo com sentido de indicativo. Exemplo: *Como **chovesse** intensamente na serra, a viatura reduziu a velocidade*. Nessa construção, *como chovesse* equivale a *como chovia* ou *já que chovia*. Trata-se de uso culto legítimo.
-2. **O advérbio "talvez" e a atração do subjuntivo**: o advérbio *talvez* expressa incerteza e exige o modo subjuntivo. Exemplo: *Talvez a equipe **consiga** resgatar os animais ilesos*; *Talvez os servidores **precisassem** de reforço especializado*. Empregar o indicativo após *talvez* é considerado erro em concursos públicos.
+2. **O advérbio "talvez" e a atração do subjuntivo**: o advérbio *talvez* expressa incerteza e, **anteposto ao verbo**, pede o modo subjuntivo. Exemplo: *Talvez a equipe **consiga** resgatar os animais ilesos*; *Talvez os servidores **precisassem** de reforço especializado*. Na norma-padrão, *talvez* antes do verbo com indicativo é tratado como desvio. Quando o advérbio vem **depois** do verbo, o indicativo é normal: *A equipe **chegará**, talvez, ao meio-dia*.
 
 > [!atencao] Equivalência entre locuções e tempos verbais
 > Lembre-se das substituições perfeitamente legítimas que mantêm a correlação:
@@ -198,7 +198,7 @@ A tabela abaixo resume as regras centrais para consulta rápida.
 | Eventualidade futura | *-r* (subj.) + *-rá* | Ação futura provável e factível | Usar infinitivo no lugar do futuro do subjuntivo |
 | Condição com "caso" | Presente subj. + Futuro presente | Possibilidade imediata ou futura | Empregar indicativo após a conjunção *caso* |
 | Causal formal com "como" | *Como* + imperfeito subj. | Causa no passado (*como chovesse*) | Achar que o subjuntivo denota dúvida |
-| Atração por "talvez" | *Talvez* + subjuntivo | Dúvida ou probabilidade subjetiva | Usar o modo indicativo após o advérbio *talvez* |
+| Atração por "talvez" | *Talvez* + subjuntivo | Dúvida ou probabilidade subjetiva | Usar o indicativo com *talvez* antes do verbo |
 
 ### Para fixar
 
@@ -211,4 +211,4 @@ A tabela abaixo resume as regras centrais para consulta rápida.
 - Duas formas no pretérito imperfeito do indicativo marcam ações contínuas e simultâneas no passado.
 - O pretérito imperfeito combinado com o pretérito perfeito indica ação durativa interrompida por fato pontual.
 - O conectivo *como* causal aceita imperfeito do subjuntivo no registro formal (*como chovesse* = porque chovia).
-- O advérbio de dúvida *talvez* atrai obrigatoriamente a flexão no modo subjuntivo (*talvez cheguemos a tempo*).
+- O advérbio de dúvida *talvez*, anteposto ao verbo, pede o subjuntivo (*talvez cheguemos a tempo*); posposto, admite o indicativo (*chegaremos, talvez, a tempo*).

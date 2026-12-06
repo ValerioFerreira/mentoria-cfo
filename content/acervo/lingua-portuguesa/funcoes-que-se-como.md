@@ -175,6 +175,8 @@ Como **conjunção comparativa**, compara dois termos: "ele corre como um atleta
 
 Como **conjunção causal**, aparece no início do período e equivale a *porque*: "como chovia, cancelei a viagem". Como **conjunção temporal**, equivale a *quando*, em usos mais raros: "como chegou, todos se calaram". Como **conjunção integrante**, introduz oração substantiva, às vezes com sentido interrogativo indireto: "não sei como ele conseguiu".
 
+Há ainda o *como* que **introduz exemplos** e equivale a *por exemplo*: "o uso do celular ao volante traz riscos, como distração e atraso nas reações". O que vem depois dele detalha, por amostra, um termo anterior, sem comparar nada. Muitas gramáticas classificam esse uso entre as palavras denotativas (de explicação ou exemplificação); o teste é trocar por *por exemplo* sem perda de sentido.
+
 | Frase | Valor do como | Teste |
 | --- | --- | --- |
 | Trabalha como servidor. | preposição acidental (função) | equivale a *no papel de* |
@@ -183,6 +185,7 @@ Como **conjunção causal**, aparece no início do período e equivale a *porque
 | Como estava doente, faltou. | conjunção causal | equivale a *porque* |
 | Não sei como ele passou. | conjunção integrante | a oração vira ISTO |
 | Como é bonita a praia! | advérbio de intensidade | reforça o adjetivo |
+| Há riscos, como a distração. | introdutor de exemplos | equivale a *por exemplo* |
 
 > [!atencao] O como do cargo e o como da comparação
 > "Ele falou como médico" é ambíguo: pode significar que falou no exercício da função (preposição acidental) ou que falou à maneira de um médico (comparação). Esse tipo de ambiguidade é justamente o que a prova explora, e a leitura correta vem do contexto, não da palavra. Se a frase aceita a paráfrase "no papel de", a classificação é a de preposição.
@@ -224,7 +227,7 @@ Esse roteiro tem uma virtude prática: ele não depende de decorar listas. Em um
 
 Um exemplo de armadilha. "A empresa informou que os clientes se cadastraram." Se a reescrita propuser "a empresa informou os clientes que se cadastraram", o sentido muda: a primeira versão informa um fato; a segunda diz que a empresa informou algo a alguém. O *que* deixa de ser integrante e passa a ser relativo, e a transitividade do verbo muda de rumo.
 
-Outro exemplo. "Não se sabe como o incêndio começou." O *se* é partícula apassivadora associada a verbo transitivo direto; a oração subordinada "como o incêndio começou" funciona como sujeito paciente da estrutura ("isto não é sabido"), mantendo o verbo no singular por ser sujeito oracional. Reescrever como "não se sabem como o incêndio começou" quebra a concordância.
+Outro exemplo. "Não se sabe como o incêndio começou." O *se* é partícula apassivadora associada a verbo transitivo direto; a oração subordinada "como o incêndio começou" funciona como sujeito paciente da estrutura ("isto não é sabido"), mantendo o verbo no singular por ser sujeito oracional. Essa é a análise da gramática normativa escolar; alguns gramáticos e linguistas (Said Ali, por exemplo) veem nesse *se* um sujeito indeterminado, e a divergência é antiga. Em qualquer das leituras, o verbo fica no singular. Reescrever como "não se sabem como o incêndio começou" quebra a concordância.
 
 > [!bizu] Três perguntas que resolvem quase tudo
 > O verbo pede preposição? A oração vira ISTO? A palavra pode sair? Com essas três respostas você classifica a maioria dos *que* e dos *se* de prova, sem decorar lista de conjunções.

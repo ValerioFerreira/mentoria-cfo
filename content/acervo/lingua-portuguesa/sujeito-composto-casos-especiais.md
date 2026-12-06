@@ -118,7 +118,7 @@ Se o enunciado pede para preservar o sentido, confira se a nova flexão troca o 
 
 Na identificação de erros, procure também concordância entre nome e adjetivo, locução verbal e particípio. “As unidades ficaram menores” concorda no feminino plural; “a unidade ficou menor” no singular. Em “O diretor e os técnicos estavam preparados”, sujeito e predicativo são plurais. A palavra “preparado” não concordaria com “diretor” sozinho se a característica se aplica aos dois. Faça uma revisão de cada relação, sem presumir que um erro em uma parte determina erro nas demais.
 
-O plural de “ter” é “têm”, com circunflexo; o plural de “vir” é “vêm”. O plural de “ver” é “veem”, sem acento. Essas grafias aparecem dentro de orações relativas: “as equipes que vêm”, “os agentes que têm”, “os servidores que veem”. A escolha gráfica depende do sujeito da oração relativa. Em “um dos agentes que têm experiência”, o pronome relativo retoma “agentes”, por isso “têm”; em “o agente que tem experiência”, retoma “agente”, singular.
+O plural de “ter” é “têm”, com circunflexo; o plural de “vir” é “vêm”. O plural de “ver” é “veem”, sem acento. Essas grafias aparecem dentro de orações relativas: “as equipes que vêm”, “os agentes que têm”, “os servidores que veem”. A escolha gráfica depende do sujeito da oração relativa. Em “um dos agentes que têm experiência”, o pronome relativo retoma “agentes”, por isso “têm”. O plural é a regra geral (o Manual de Comunicação do Senado manda o plural em “um dos que”); alguns gramáticos admitem o singular quando se quer destacar o indivíduo dentro do grupo, mas o plural nunca é erro. Já em “o agente que tem experiência”, retoma “agente”, singular.
 
 ```mermaid Análise do sujeito composto
 flowchart TD
