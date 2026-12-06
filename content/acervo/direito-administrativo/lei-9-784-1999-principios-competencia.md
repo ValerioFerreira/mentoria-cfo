@@ -56,7 +56,7 @@ O art. 2º estabelece que a Administração obedecerá aos princípios da **lega
 
 
 ### Delegação (art. 12)
-- A autoridade administrativa tem a faculdade de transferir parcela de suas atribuições para outro órgão ou agente (**mesmo inexistindo subordinação hierárquica** entre eles), desde que inexista proibição em lei e conveniências técnicas, econômicas, sociais ou jurídicas justifiquem a medida.
+- A autoridade administrativa tem a faculdade de transferir parcela de suas atribuições para outro órgão ou agente (**mesmo inexistindo subordinação hierárquica** entre eles), desde que inexista proibição em lei e circunstâncias de índole técnica, social, econômica, jurídica ou territorial justifiquem a medida.
 - O ato de delegação é **revogável a qualquer tempo** pela autoridade delegante (art. 14, § 2º).
 - As decisões adotadas por delegação consideram-se praticadas pelo **órgão delegado** (art. 14, § 3º e Súmula 510 do STF).
 
@@ -86,7 +86,7 @@ A explicitação prévia dos fatos e das razões jurídicas determinantes é imp
 4. Dispense ou declare a inexigibilidade de processo licitatório;
 5. Decida recursos administrativos;
 6. Decorra de reexame de ofício;
-7. Deixe de aplicar jurisprudência firmada ou disserte em desacordo com laudos/pareceres oficiais;
+7. Deixe de aplicar jurisprudência firmada ou discrepe de pareceres, laudos, propostas e relatórios oficiais;
 8. Veicule revogação, anulação, suspensão ou convalidação de ato administrativo.
 
 > [!atencao] Motivação aliunde ou por referência (art. 50, § 1º)

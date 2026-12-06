@@ -47,7 +47,7 @@ O prazo mínimo de divulgação do edital é de **35 dias úteis**, o mesmo prev
 
 ### Concurso para elaboração de projeto
 
-Entre os trabalhos técnicos que se pode licitar por concurso está a elaboração de projetos, como o projeto arquitetônico de uma vila planejada. Quando o objeto é um projeto, o vencedor deve **ceder à Administração todos os direitos patrimoniais** sobre ele e autorizar a sua execução, segundo a conveniência e a oportunidade das autoridades competentes (art. 30, parágrafo único). A consequência prática é que o autor, depois de receber o prêmio ou a remuneração, não pode reclamar direitos autorais nem pagamento adicional além do combinado no concurso.
+Entre os trabalhos técnicos que se pode licitar por concurso está a elaboração de projetos, como o projeto arquitetônico de uma vila planejada. Quando o objeto é um projeto, o vencedor deve **ceder à Administração todos os direitos patrimoniais** sobre ele e autorizar a sua execução, segundo a conveniência e a oportunidade das autoridades competentes (art. 30, parágrafo único). A consequência prática é que o autor, depois de receber o prêmio ou a remuneração, não pode reclamar direitos patrimoniais nem pagamento adicional além do combinado no concurso. Os direitos morais, como o de ter o nome ligado à obra, continuam com ele, porque são inalienáveis e irrenunciáveis (Lei 9.610/1998, art. 27).
 
 > [!lei] Lei 14.133/2021, art. 30, parágrafo único
 > Parágrafo único. Nos concursos destinados à elaboração de projeto, o vencedor deverá ceder à Administração Pública, nos termos do art. 93 desta Lei, todos os direitos patrimoniais relativos ao projeto e autorizar sua execução conforme juízo de conveniência e oportunidade das autoridades competentes.

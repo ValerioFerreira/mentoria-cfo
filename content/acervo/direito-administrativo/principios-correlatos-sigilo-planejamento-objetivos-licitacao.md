@@ -51,7 +51,7 @@ Imagine que uma empresa registre sua oferta no sistema até a data limite. Se a 
 A violação desse segredo é tão grave que virou crime: o art. 337-J do Código Penal pune com detenção de dois a três anos, e multa, quem devassa o sigilo de proposta em licitação ou dá a terceiro a oportunidade de fazê-lo.
 
 > [!bizu] Propostas e abertura
-> O sigilo das propostas é **temporário**: dura até a abertura. Depois, tudo é público. Alternativa que diga que a licitação é pública "em todas as fases", inclusive quanto ao conteúdo das propostas antes da abertura, está errada.
+> O sigilo das propostas é **temporário**: dura até a abertura. Depois, o conteúdo delas se torna público, mas continuam valendo o sigilo imprescindível à segurança da sociedade e do Estado (art. 13) e o orçamento sigiloso justificado (art. 24). Alternativa que diga que a licitação é pública "em todas as fases", inclusive quanto ao conteúdo das propostas antes da abertura, está errada.
 
 ### Sigilo do orçamento estimado
 

@@ -127,7 +127,7 @@ Analise com máximo cuidado esses dispositivos:
 
 Como regra geral, **ajustes verbais firmados com o Poder Público são nulos e não produzem efeitos**. A única ressalva prevista no **art. 95, § 2º**, contempla as **despesas miúdas de pronto pagamento** (pequenas aquisições ou serviços imediatos) cujo montante não ultrapasse **10 mil reais no valor original da lei** (corrigido para **R$ 13.098,41** pelo Decreto 12.807/2025).
 
-Trata-se das despesas miúdas e urgentes realizadas sob o regime de **suprimento de fundos (adiantamento)** — por exemplo, quando uma ambulância do serviço de urgência fura o pneu durante uma missão no interior e o militar paga o borracheiro local com o cartão de pagamento corporativo, prestando contas posteriormente sem passar pelo rito prévio de licitação, empenho ordinário e termo contratual escrito.
+Trata-se das despesas miúdas e urgentes realizadas sob o regime de **suprimento de fundos (adiantamento)** — por exemplo, quando uma ambulância do serviço de urgência fura o pneu durante uma missão no interior e o militar paga o borracheiro local com o cartão de pagamento corporativo, prestando contas posteriormente, sem licitação nem termo contratual escrito. O empenho não desaparece: ele é feito antes, na concessão do próprio adiantamento ao servidor (Lei 4.320/1964, art. 68).
 
 > [!atencao] Cuidado com palavras absolutas sobre a forma escrita!
 > Se uma questão afirmar que *"os contratos administrativos e seus aditamentos terão **sempre** forma escrita, não se admitindo em nenhuma hipótese ajuste verbal com o Poder Público"*, o item estará **errado**! Embora a forma escrita seja a regra geral do art. 91, o art. 95, § 2º, excepciona expressamente as pequenas compras e serviços de pronto pagamento até o limite legal.

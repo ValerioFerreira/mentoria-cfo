@@ -53,7 +53,7 @@ Quando uma contratação, se feita por licitação, puder ameaçar a segurança 
 
 ### Guerra, estado de defesa e outras situações
 
-O inciso VII autoriza a dispensa quando o País enfrenta **guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem**. A lista cresceu em relação à lei antiga, que só previa guerra e grave perturbação da ordem. Hoje incluem-se três medidas extremas do Estado, todas decretadas pelo Presidente da República e dependentes de aprovação ou autorização do Congresso Nacional (Constituição, arts. 84, IX, X e XIX, e 49, II e IV).
+O inciso VII autoriza a dispensa quando o País enfrenta **guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem**. A lista cresceu em relação à lei antiga, que só previa guerra e grave perturbação da ordem. Hoje incluem-se três medidas extremas do Estado, todas decretadas pelo Presidente da República (Constituição, art. 84, IX e X). O estado de defesa e o estado de sítio dependem de aprovação ou autorização do Congresso Nacional (art. 49, IV); o decreto de intervenção federal, em regra, é submetido à apreciação do Congresso, que fica dispensada nos casos do art. 36, § 3º.
 
 A grave perturbação da ordem é diferente: não é declarada, decorre de um fato, como conflitos civis. Estado de defesa e estado de sítio são justamente instrumentos para evitar ou restabelecer a ordem.
 

@@ -58,7 +58,7 @@ O art. 28 lista: **pregão, concorrência, concurso, leilão e diálogo competit
 
 Essa vedação dirige-se ao administrador e ao legislador de normas específicas. Um agente de contratação não pode inventar uma modalidade nem misturar duas existentes, e um estado não pode criar a sua, porque as normas gerais de licitação são competência privativa da União (Constituição, art. 22, XXVII). Em prova, porém, a frase genérica "é vedada a criação ou combinação de modalidades" deve ser marcada como correta, por ser literal.
 
-Há duas observações para quem quer evitar surpresas. A primeira: a Lei das Agências (Lei 9.472/1997) prevê uma modalidade chamada **consulta**, de uso restrito às agências reguladoras federais. A segunda: a Lei Complementar 182/2021, o marco legal das startups, criou uma modalidade especial para contratar o teste de soluções inovadoras. Só considere essa modalidade se o edital do seu concurso cobrar a LC 182; do contrário, trabalhe somente com as cinco da Lei 14.133.
+Há duas observações para quem quer evitar surpresas. A primeira: a Lei Geral de Telecomunicações (Lei 9.472/1997, arts. 54 a 58) criou para a Anatel uma modalidade chamada **consulta**, que o art. 37 da Lei 9.986/2000 estendeu às demais agências reguladoras federais. A segunda: a Lei Complementar 182/2021, o marco legal das startups, criou uma modalidade especial para contratar o teste de soluções inovadoras. Só considere essa modalidade se o edital do seu concurso cobrar a LC 182; do contrário, trabalhe somente com as cinco da Lei 14.133.
 
 > [!pegadinha] Procedimentos auxiliares não são modalidades
 > Credenciamento, sistema de registro de preços, registro cadastral, pré-qualificação e procedimento de manifestação de interesse **auxiliam** a contratação, mas não são modalidades. Se a alternativa os listar entre as modalidades do art. 28, está errada.
@@ -69,11 +69,13 @@ O pregão e a concorrência seguem o **rito comum** do art. 17, detalhado mais a
 
 ```mermaid Como se escolhe a modalidade
 flowchart TD
-    A["Qual é o objeto?"] --> B{"Pode ser definido por especificações usuais de mercado?"}
-    B -->|Sim| C["Pregão"]
-    B -->|Não| D{"Obra, serviço especial de engenharia ou bem especial?"}
+    A["Qual é o objeto?"] --> B{"Alienação de bens?"}
+    B -->|Sim| L["Leilão"]
+    B -->|Não| D{"Obra, serviço especial de engenharia ou bem ou serviço especial?"}
     D -->|Sim| E["Concorrência"]
-    D -->|Não| F["Concurso, leilão ou diálogo competitivo, conforme o objeto"]
+    D -->|Não| G{"Bem ou serviço comum, definível por especificações usuais de mercado?"}
+    G -->|Sim| C["Pregão"]
+    G -->|Não| F["Concurso ou diálogo competitivo, conforme o objeto"]
 ```
 
 ## Pregão

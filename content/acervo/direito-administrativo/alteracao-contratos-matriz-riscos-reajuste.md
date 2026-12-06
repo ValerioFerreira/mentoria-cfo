@@ -171,7 +171,7 @@ A lei trabalha com o **reajuste em sentido amplo**, que se divide em dois mecani
 
 O contrato fixa um **índice de correção monetária** e, a cada aniversário, o valor é atualizado por ele. O índice deve refletir o custo real de produção, e a lei aceita índices específicos ou setoriais, mais fiéis ao mercado do insumo do que um índice geral (art. 6º, LVIII). Em termos simples, é a atualização do valor do contrato pelos **efeitos da inflação**.
 
-Regras do reajuste (art. 92, § 3º):
+Regras do reajuste (art. 25, § 7º, e art. 92, § 3º):
 
 - **independentemente do prazo** de duração, o edital deve prever o índice de reajustamento;
 - a **data-base** é a do **orçamento estimado**, e não a da proposta;
@@ -188,7 +188,7 @@ Exemplo: o piso salarial dos auxiliares de limpeza sobe por convenção coletiva
 
 ### Regras comuns para serviços contínuos
 
-Nos serviços contínuos, tanto o reajuste quanto a repactuação exigem **intervalo mínimo de um ano**: no reajuste em sentido estrito, o interregno conta-se da data do orçamento estimado (art. 92, § 3º); na repactuação, conta-se da data da proposta ou da última repactuação (art. 135, § 3º). A escolha entre eles não é livre: se há dedicação exclusiva ou predominância de mão de obra, é repactuação; se não há, reajuste em sentido estrito.
+Nos serviços contínuos, tanto o reajuste quanto a repactuação exigem **intervalo mínimo de um ano** (art. 25, § 8º, e art. 92, § 4º): no reajuste em sentido estrito, o interregno conta-se da data-base do orçamento estimado (art. 92, § 3º); na repactuação, conta-se da data da proposta ou da última repactuação (art. 135, § 3º). A escolha entre eles não é livre: se há dedicação exclusiva ou predominância de mão de obra, é repactuação; se não há, reajuste em sentido estrito.
 
 | Mecanismo | Quando se aplica | Base | Prazo mínimo |
 | --- | --- | --- | --- |

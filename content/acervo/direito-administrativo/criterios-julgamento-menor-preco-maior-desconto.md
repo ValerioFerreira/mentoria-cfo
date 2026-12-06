@@ -70,7 +70,7 @@ Ao apurar o menor dispêndio, a Administração pode considerar, além do preço
 
 ### Modalidades compatíveis
 
-O menor preço e o maior desconto combinam com **pregão** e **concorrência**. O pregão só admite esses dois critérios. A concorrência admite esses e outros. Eles não servem ao concurso (que exige melhor técnica ou conteúdo artístico), ao leilão (que usa maior lance) nem ao diálogo competitivo (cuja fase competitiva utiliza critérios objetivos expressamente definidos no edital, nos termos do art. 32, § 1º, VIII).
+O menor preço e o maior desconto combinam com **pregão** e **concorrência**. O pregão só admite esses dois critérios. A concorrência admite esses e outros. Eles não servem ao concurso (que exige melhor técnica ou conteúdo artístico) nem ao leilão (que usa maior lance). No diálogo competitivo, a lei não fixa o critério: o edital da fase competitiva define os critérios objetivos de seleção da proposta mais vantajosa (art. 32, § 1º, VIII).
 
 ```mermaid Como se chega ao menor dispêndio
 flowchart TD
@@ -156,7 +156,7 @@ flowchart LR
 
 ### Nota técnica e modalidade
 
-O desempenho anterior do licitante em contratos com a Administração deve ser considerado na pontuação técnica; essas informações constam do registro cadastral. A lei prevê o critério de técnica e preço apenas para a **concorrência**.
+O desempenho anterior do licitante em contratos com a Administração deve ser considerado na pontuação técnica; essas informações constam do registro cadastral. Entre as modalidades cujo critério a lei enumera, a técnica e preço aparece só na **concorrência** (art. 6º, XXXVIII); no diálogo competitivo, valem os critérios objetivos que o edital da fase competitiva fixar (art. 32, § 1º, VIII).
 
 > [!atencao] 70% é limite para a técnica
 > O teto de 70% vale para a **técnica**, não para o preço. Alternativas que digam que o preço não pode passar de 30% ou que o peso do preço tem limite máximo estão erradas.
@@ -183,7 +183,7 @@ As provas exploram principalmente: a diferença entre critério e modalidade; o 
 | Melhor técnica ou conteúdo artístico | Só proposta técnica; prêmio fixado pelo edital | Admitir proposta de preço |
 | Técnica e preço | Média ponderada; uso excepcional e justificado | Tratá-lo como critério ordinário |
 | Limite de ponderação | Máximo de 70% para a técnica | Aplicá-lo ao preço |
-| Modalidades | Pregão só com menor preço e maior desconto; técnica e preço só em concorrência | Admitir técnica e preço no pregão |
+| Modalidades | Pregão só com menor preço e maior desconto; técnica e preço na concorrência, nunca no pregão | Admitir técnica e preço no pregão |
 
 ### Para fixar
 

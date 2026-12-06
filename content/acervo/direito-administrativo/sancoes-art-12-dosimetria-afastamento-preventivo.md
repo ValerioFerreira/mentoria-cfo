@@ -95,7 +95,7 @@ A proibição de contratar, e de receber benefícios ou incentivos fiscais ou cr
 
 ## Atos de menor ofensa
 
-Quando o ato ofende pouco os bens jurídicos protegidos, a punição se restringe à **multa**; ainda assim, se houver dano, ele é reparado, e os valores obtidos indevidamente são perdidos (art. 12, § 5º). Na prática, é a válvula que impede punições desproporcionais a irregularidades de pequena repercussão, como um uso eventual e de baixo valor de um bem público. O texto cita apenas a multa, mas ela convive com a devolução do prejuízo e com o confisco do que o agente obteve de forma ilícita.
+Quando o ato ofende pouco os bens jurídicos protegidos, a punição se restringe à **multa**; ainda assim, se houver dano, ele é reparado, e os valores obtidos indevidamente são perdidos (art. 12, § 5º). Na prática, é a válvula que impede punições desproporcionais a irregularidades de pequena repercussão, como um uso eventual e de baixo valor de um bem público. O próprio parágrafo ressalva que a multa não afasta o ressarcimento do dano nem a perda dos valores obtidos, quando for o caso.
 
 ## Execução das sanções: trânsito em julgado
 

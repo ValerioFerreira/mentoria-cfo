@@ -70,7 +70,7 @@ Contratação direta não é contratação sem processo. O que não existe é a 
 | Justificativa do preço | Mostrar que o valor é compatível com o mercado |
 | Autorização da autoridade competente | Aprovar a contratação |
 
-Para uma compra de baixo valor, por exemplo, o processo é bem mais simples do que numa licitação, mas existe: um pedido do setor interessado, uma cotação para justificar o preço, o parecer do jurídico, a indicação de onde sairá o dinheiro e a autorização do dirigente. Tanto o ato de autorização quanto o extrato do contrato dele resultante têm de ser publicados em página oficial e continuar acessíveis a qualquer pessoa (art. 72, parágrafo único).
+Para uma compra de baixo valor, por exemplo, o processo é bem mais simples do que numa licitação, mas existe: um pedido do setor interessado, uma cotação para justificar o preço, o parecer do jurídico, a indicação de onde sairá o dinheiro e a autorização do dirigente. O ato que autoriza a contratação direta ou o extrato do contrato dele resultante tem de ser divulgado em sítio eletrônico oficial e continuar acessível a qualquer pessoa (art. 72, parágrafo único).
 
 ### Responsabilidade por contratação direta indevida
 
@@ -220,7 +220,7 @@ Os casos a seguir mostram como se raciocina diante de uma situação concreta. E
 
 **Caso 4: o show da festa da cidade.** A prefeitura contrata uma banda famosa por meio de uma agência que apresentou carta de exclusividade "para o evento de aniversário da cidade". A exclusividade restrita a um evento não vale. Para haver inexigibilidade, é necessário contratar diretamente com a banda ou com empresário de exclusividade permanente e contínua. Do contrário, a contratação é indevida e pode gerar responsabilização.
 
-**Caso 5: o terreno ao lado.** Uma escola estadual precisa ampliar suas instalações e escolhe um terreno vizinho. Para dispensar a licitação com base na singularidade do imóvel, o gestor deve juntar avaliação prévia, certificar que não há imóvel público disponível e justificar a vantagem. Se falta algum desses documentos, o processo está irregular.
+**Caso 5: o terreno ao lado.** Uma escola estadual precisa ampliar suas instalações e escolhe um terreno vizinho. Para contratar sem licitação por inexigibilidade, com base na singularidade do imóvel (art. 74, V), o gestor deve juntar avaliação prévia, certificar que não há imóvel público disponível e justificar a vantagem. Se falta algum desses documentos, o processo está irregular.
 
 Esses casos mostram o padrão de raciocínio das bancas: o enunciado descreve uma situação próxima da hipótese legal, mas retira ou acrescenta um detalhe (marca, publicidade, exclusividade de evento, ausência de certificação) que muda a resposta.
 

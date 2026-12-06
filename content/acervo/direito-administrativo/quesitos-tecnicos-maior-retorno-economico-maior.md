@@ -66,7 +66,7 @@ flowchart TD
 Já viu alguém contratar um fotógrafo famoso, pagar o preço de quem é renomado e ver um assistente aparecer no dia do evento? A lei evita essa situação. Quando a pontuação decorre da **capacitação técnico-profissional**, a execução do contrato exigirá a **participação direta e pessoal** do profissional que gerou a pontuação (art. 38). Se uma empresa ganhou pontos por contar com um engenheiro especialista, é esse engenheiro que deve executar o serviço, e não um substituto.
 
 > [!lei] Lei 14.133/2021, art. 38
-> "No julgamento por melhor técnica ou por técnica e preço, a pontuação decorrente da capacitação técnico-profissional exigirá que a execução do respectivo contrato tenha participação direta e pessoal do profissional correspondente."
+> "No julgamento por melhor técnica ou por técnica e preço, a obtenção de pontuação devido à capacitação técnico-profissional exigirá que a execução do respectivo contrato tenha participação direta e pessoal do profissional correspondente."
 
 ### Por que a lei exige tanto da avaliação técnica
 

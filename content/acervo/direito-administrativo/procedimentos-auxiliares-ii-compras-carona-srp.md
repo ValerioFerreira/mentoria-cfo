@@ -153,7 +153,7 @@ Examine na tabela a seguir o funcionamento prático de cada uma dessas quatro ex
 
 > [!bizu] Dica rápida sobre o art. 41, I, "c": marca única x fornecedor exclusivo
 > Não confunda as duas situações na prova:
-> - Se apenas **uma marca** atende à Administração e **apenas uma empresa no país inteiro** vende aquela marca (fornecedor exclusivo), não há como competir → **inexigibilidade de licitação** (art. 74, I, vedada a preferência de marca no *caput*, salvo quando decorrente de padronização ou exclusividade real).
+> - Se apenas **uma marca** atende à Administração e **apenas uma empresa no país inteiro** vende aquela marca (fornecedor exclusivo), não há como competir → **inexigibilidade de licitação** (art. 74, I; a exclusividade é provada por atestado, contrato, declaração do fabricante ou outro documento idôneo, vedada a preferência por marca específica, conforme o art. 74, § 1º).
 > - Se apenas **uma marca ou modelo** atende tecnicamente à necessidade do órgão, mas **dezenas de lojas e distribuidores diferentes** comercializam aquela mesma marca no mercado, há plena competição entre os revendedores → faz-se **licitação normal indicando excepcionalmente a marca**, com base no art. 41, I, "c"!
 
 ## Mapa da seção

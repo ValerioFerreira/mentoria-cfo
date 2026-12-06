@@ -33,7 +33,7 @@ O dever de probidade nasce do princípio da **moralidade administrativa**, que a
 | Art. 15, V | A improbidade é uma das hipóteses em que os direitos políticos podem ser suspensos (a cassação é vedada) |
 | Art. 14, § 9º | A proteção da probidade administrativa orienta a criação de casos de inelegibilidade por lei complementar |
 | Art. 85, V | Atentar contra a probidade na administração é crime de responsabilidade do Presidente da República |
-| ADCT, art. 97, § 10 | O chefe do Executivo que não libera, no prazo, os recursos para pagar precatórios responde por improbidade e por responsabilidade fiscal |
+| ADCT, art. 97, § 10 (regime especial de precatórios da EC 62/2009) | Previa que o chefe do Executivo que não liberasse, no prazo, os recursos para pagar precatórios responderia por improbidade e por responsabilidade fiscal. O STF declarou o art. 97 inconstitucional (ADIs 4.357 e 4.425) e, por modulação, manteve o regime só por cinco exercícios a partir de 2016, isto é, até o fim de 2020: hoje é referência histórica |
 
 > [!lei] CF, art. 37, § 4º
 > § 4º Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.

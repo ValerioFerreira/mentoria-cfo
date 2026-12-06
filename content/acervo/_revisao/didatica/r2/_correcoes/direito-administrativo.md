@@ -228,3 +228,48 @@
 ## `direito-administrativo/processo-estadual-intimacao-instrucao-decisao-recursos`
 - CORRIGIDO [ALTA] manifestação após a instrução sem o mínimo de cinco dias — prova: https://legis.alepe.pe.gov.br/?lo117812000= (art. 44: "não inferior a cinco dias e máximo de dez") — texto, tabela de prazos e Para fixar 5 (decisão: "dilatáveis em até trinta", art. 49 c/c art. 24, parágrafo único).
 - CORRIGIDO [MEDIA] Fixação mentoria_mcn_direito-administrativo_529_1f9cd8 usava a recusa de provas do art. 38, § 2º federal — prova: mesmo link (art. 38 sem parágrafos; art. 30 só veda provas ilícitas) — nota D refeita; gabarito E mantido.
+
+## `direito-administrativo/modalidades-licitacao-visao-geral-pregao-concorrencia`
+- CORRIGIDO [MEDIA] Lei 9.472/1997 chamada de "Lei das Agências", sem a extensão da consulta — prova: https://www.planalto.gov.br/ccivil_03/leis/l9986.htm (art. 37: "modalidades de consulta e pregão"; Planalto aberto pelo Firecrawl, texto do artigo conferido também em reprodução) — passa a dizer Lei Geral de Telecomunicações, criada para a Anatel e estendida às demais agências pelo art. 37 da Lei 9.986/2000.
+- CORRIGIDO [MEDIA] diagrama de escolha mandava ao pregão qualquer objeto descritível, inclusive obra e alienação — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (Planalto recusou conexão direta; arts. 6º, XL e XLI, e 29, parágrafo único) — diagrama refeito: alienação → leilão; obra, serviço especial de engenharia ou bem/serviço especial → concorrência; só depois bem/serviço comum → pregão.
+
+## `direito-administrativo/contratacao-direta-formalidades-inexigibilidade-licitacao`
+- CORRIGIDO [MEDIA] caso do terreno vizinho falava em "dispensar a licitação" numa hipótese de inexigibilidade — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (art. 74, V, e § 5º; Planalto recusou conexão) — Caso 5 passa a dizer "contratar sem licitação por inexigibilidade ... (art. 74, V)".
+- CORRIGIDO [BAIXA] ato de autorização "e" extrato publicados — prova: mesma cópia (art. 72, parágrafo único: "O ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado") — frase passa a "o ato ... ou o extrato ... tem de ser divulgado em sítio eletrônico oficial".
+
+## `direito-administrativo/lei-9-784-1999-principios-competencia`
+- CORRIGIDO [MEDIA] razões da delegação sem a índole territorial — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l9784.clean.txt (art. 12: "índole técnica, social, econômica, jurídica ou territorial"; Planalto recusou conexão) — lista completada.
+- CORRIGIDO [BAIXA] motivação com "disserte" no lugar de "discrepem" — prova: mesma cópia (art. 50, VII) — item 7 passa a "discrepe de pareceres, laudos, propostas e relatórios oficiais".
+
+## `direito-administrativo/agentes-publicos-agente-contratacao-comissao-contratacao`
+- CORRIGIDO [MEDIA] "nas demais modalidades" o condutor seria sempre o agente de contratação — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (arts. 31 e 32, § 1º, XI; Planalto recusou conexão) — frase ganha as ressalvas da comissão no diálogo competitivo e do leiloeiro oficial ou servidor designado no leilão.
+
+## `direito-administrativo/alteracao-contratos-matriz-riscos-reajuste`
+- CORRIGIDO [MEDIA] interregno de um ano atribuído ao art. 92, § 3º — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (art. 92, § 3º = índice e data-base; § 4º e art. 25, § 8º = interregno mínimo de 1 ano; Planalto recusou conexão) — frase passa a citar art. 25, § 8º, e art. 92, § 4º, para o interregno, mantendo o § 3º para a data-base; "Regras do reajuste" passa a citar art. 25, § 7º, e art. 92, § 3º.
+
+## `direito-administrativo/caracteristicas-subcontratacao-instrumento-forma-publicidade-pncp`
+- CORRIGIDO [MEDIA] exemplo do suprimento de fundos sugeria despesa sem empenho prévio — prova: https://www.planalto.gov.br/ccivil_03/leis/l4320.htm (art. 68: entrega de numerário a servidor "sempre precedida de empenho na dotação própria"; trecho do Planalto obtido pela busca, conexão direta recusada) — frase passa a dizer que não há licitação nem termo escrito e que o empenho é feito antes, na concessão do adiantamento.
+
+## `direito-administrativo/criterios-julgamento-menor-preco-maior-desconto`
+- CORRIGIDO [MEDIA] excluía menor preço/maior desconto do diálogo competitivo e reservava técnica e preço à concorrência — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (art. 32, § 1º, VIII: edital da fase competitiva com "os critérios objetivos a serem utilizados"; art. 6º, XXXVIII; Planalto recusou conexão) — texto passa a dizer que no diálogo o edital fixa os critérios objetivos; a frase da técnica e preço e a linha do Mapa da seção foram ajustadas.
+
+## `direito-administrativo/modalidades-licitacao-concurso-leilao-dialogo-competitivo`
+- CORRIGIDO [MEDIA] autor do projeto premiado "não pode reclamar direitos autorais" — prova: https://www.planalto.gov.br/ccivil_03/leis/l9610.htm (art. 27: "Os direitos morais do autor são inalienáveis e irrenunciáveis"; trecho do Planalto obtido pela busca, conexão direta recusada) e art. 30, parágrafo único, da Lei 14.133 (cópia local oficial) — frase passa a "direitos patrimoniais" e acrescenta que os morais continuam com o autor.
+
+## `direito-administrativo/procedimentos-auxiliares-ii-compras-carona-srp`
+- CORRIGIDO [MEDIA] vedação de preferência por marca situada no caput do art. 74, I, com ressalva inexistente — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (art. 74, § 1º, "... vedada a preferência por marca específica", sem exceção; Planalto recusou conexão) — dica rápida passa a citar o § 1º e os meios de prova da exclusividade, sem a ressalva.
+
+## `direito-administrativo/quesitos-tecnicos-maior-retorno-economico-maior`
+- CORRIGIDO [MEDIA] quadro [!lei] do art. 38 com redação diferente da oficial — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (art. 38: "a obtenção de pontuação devido à capacitação técnico-profissional exigirá..."; Planalto recusou conexão) — citação restaurada literalmente.
+
+## `direito-administrativo/sancoes-art-12-dosimetria-afastamento-preventivo`
+- CORRIGIDO [MEDIA] dizia que o art. 12, § 5º, "cita apenas a multa" — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l8429.clean.txt (§ 5º: "sem prejuízo do ressarcimento do dano e da perda dos valores obtidos"; Planalto recusou conexão) — frase final passa a dizer que o próprio parágrafo traz a ressalva.
+
+## `direito-administrativo/dispensa-emergencia-provocada-situacoes-graves-funcao`
+- CORRIGIDO [BAIXA] estado de defesa, sítio e intervenção federal apresentados como todos dependentes do Congresso — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/cf.clean.txt (arts. 36, § 3º, 49, IV, e 84, IX e X; Planalto recusou conexão) — frase separa defesa e sítio (aprovação/autorização do Congresso) da intervenção (apreciação em regra, dispensada nos casos do art. 36, § 3º).
+
+## `direito-administrativo/improbidade-administrativa-base-constitucional-conceito-sujeito`
+- CORRIGIDO [BAIXA] ADCT, art. 97, § 10, apresentado como vigente — prova: https://www.stf.jus.br/arquivo/cms/noticiaNoticiaStf/anexo/ADI4357QO.pdf e https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADI&numProcesso=4425 (art. 97 do ADCT declarado inconstitucional; QO de 25/03/2015 manteve o regime especial e as sanções do § 10 por 5 exercícios a partir de 01/01/2016) — linha da tabela passa a "Previa..." e explica a inconstitucionalidade e a modulação até o fim de 2020.
+
+## `direito-administrativo/principios-correlatos-sigilo-planejamento-objetivos-licitacao`
+- CORRIGIDO [BAIXA] bizu dizia que, depois da abertura, "tudo é público" — prova: cópia local oficial pipeline/.cache/leis-oficiais/leis/l14133.clean.txt (art. 13, ressalva do sigilo imprescindível à segurança da sociedade e do Estado; art. 24, orçamento sigiloso; Planalto recusou conexão) — bizu passa a dizer que o conteúdo das propostas se torna público, mantidas as duas ressalvas.

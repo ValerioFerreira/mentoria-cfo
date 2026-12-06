@@ -60,7 +60,7 @@ O agente de contratação conta com a **equipe de apoio**, que o auxilia. Mesmo 
 | Equipe de apoio | Auxilia o agente | Responde pelos seus próprios atos e pela indução a erro |
 | Pregoeiro | Agente de contratação do pregão | Mesma do agente |
 
-Na modalidade **pregão**, o agente que conduz o certame recebe o nome de **pregoeiro** (art. 8º, § 5º). Nas demais modalidades, o nome é agente de contratação.
+Na modalidade **pregão**, o agente que conduz o certame recebe o nome de **pregoeiro** (art. 8º, § 5º). Nas demais modalidades, a regra é o agente de contratação, com duas ressalvas: o diálogo competitivo é conduzido por comissão de contratação (art. 32, § 1º, XI) e o leilão pode ser cometido a leiloeiro oficial ou a servidor designado (art. 31).
 
 > [!pegadinha] Equipe de apoio não assume a responsabilidade do agente
 > Dizer que a existência de equipe de apoio dilui a responsabilidade do agente é erro. Ele continua respondendo individualmente. A exceção é a indução a erro pela própria equipe.
