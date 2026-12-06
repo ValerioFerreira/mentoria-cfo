@@ -41,23 +41,16 @@
       }
     },
     {
-      "id": "tec_607295",
-      "gabarito": "A",
-      "comentario": "Com 32 bits de endereço, o processador distingue 2 elevado a 32 posições, o que corresponde a 4.294.967.296 bytes, cerca de 4 GB. Esse é o limite tradicional de memória associado aos sistemas de 32 bits. As demais limitações apontadas não decorrem do tamanho da palavra, pois há processadores de 32 bits com vários núcleos e portas USB.",
-      "alternativas": {
-        "A": "Correta: o espaço de endereçamento tradicional vai até cerca de 4 GB.",
-        "B": "Errada: existem processadores de 32 bits com mais de um núcleo.",
-        "C": "Errada: o tamanho dos discos não fica preso a 40 GB.",
-        "D": "Errada: o suporte a USB não depende da largura da palavra.",
-        "E": "Errada: a velocidade da rede sem fio não é determinada pelos 32 bits."
-      }
-    },
-    {
       "id": "tec_2191314",
       "gabarito": "C",
       "comentario": "O item está certo. CISC significa computador com conjunto complexo de instruções, em geral numeroso e com formatos de tamanhos variados. RISC é o computador com conjunto reduzido, formado por instruções mais simples, de execução geralmente rápida. A quantidade de instruções reconhecidas é, portanto, a diferença mais direta indicada pelos próprios nomes, sem que isso signifique maior velocidade do CISC."
     }
   ],
   "ineditas": [],
-  "descartes": []
+  "descartes": [
+    {
+      "id": "tec_607295",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026). O gabarito trata o limite de 4 GB de RAM como inerente a todos os processadores de 32 bits, mas processadores x86 de 32 bits com PAE acessam mais de 4 GB de memória física (Microsoft Learn, Extensão de Endereço Físico)."
+    }
+  ]
 }

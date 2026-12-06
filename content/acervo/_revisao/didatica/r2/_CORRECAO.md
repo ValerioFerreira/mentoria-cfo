@@ -97,8 +97,9 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | direito-administrativo__f2-02 | 18 | 06/12 13h | concluído: 11 corrigidos, 14 adiados (cobertura), 2 falsos; Conselho de Disciplina pelo Decreto PE 28.841/2006; comentários das sanções da 14.133 reescritos |
 | informatica__f2-01 | 18 | 06/12 13h | concluído: 44 corrigidos (16 seções com comentários e notas de OUTRA questão, refeitos do enunciado), 2 falsos, 6 adiados (cobertura) |
 | direito-administrativo__f2-03 | 15 (final) | 06/12 13h20 | concluído: 6 corrigidos, 1 parcial, 2 falsos, 6 já feitos na 1ª fila (ARE 803.568; Informativo 1225 nas sanções do art. 12). **Direito Administrativo sem pendência na 2ª fila** |
-| informatica__f2-02 | 7 (final) + navegadores | 06/12 13h50 | em andamento (confere toda questão: comentários de outra questão) |
+| informatica__f2-02 | 7 (final) + navegadores | 06/12 13h50 | concluído: 12 corrigidos, 2 retiradas (tec_2775537 duas respostas; tec_607295 gabarito falso, PAE), 5 adiados (cobertura); 4 seções com comentários de outra questão refeitas; tec_3014242 incluída em windows-administracao-seguranca (exportada da produção, APPROVED). **Informática sem pendência na 2ª fila**; 3 seções seguem com 2 questões (decisão do dono) |
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
+| lingua-espanhola__f2-01 | 15 | 06/12 14h | em andamento |
 
 ## Estado em 06/12/2026, 12h30 (retomada)
 - Primeira fila: **403/403 seções tratadas** (todos os ERRO de todas as prioridades). Dúvidas pendentes jurídicas e de

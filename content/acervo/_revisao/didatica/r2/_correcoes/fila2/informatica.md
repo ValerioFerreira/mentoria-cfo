@@ -77,6 +77,7 @@
 ## `informatica/navegadores`
 - CORRIGIDO [FIXACAO ALTA] tec_2702964: comentário sobre Active Directory/RBAC e notas sobre CMD — prova: enunciado no _pdf.json; preenchimento automático do Chrome (senhas, pagamentos, endereços, contato) — refeitos (gabarito D).
 - CORRIGIDO [FIXACAO ALTA] tec_2017777: comentário sobre Extranet — prova: https://support.google.com/chrome/answer/157179?hl=pt-br (Ctrl + L, Alt + D ou F6: barra de endereço) — refeitos (gabarito E).
+- (retomada) Conferidas as questões cujo comentário começava com "Resolução comentada" (só tec_3136050): comentário genérico e notas sobre CMD/hardware — prova: enunciado no _pdf.json — refeitos (extensões do Firefox, gabarito C).
 
 ## `informatica/phishing-engenharia-social`
 - CORRIGIDO [FIXACAO ALTA] tec_3020292: comentário sobre criptografia, citando "banca", sem acentos — prova: enunciado no _pdf.json — refeitos (confirmar com a TI por canal próprio, gabarito E).
@@ -87,3 +88,36 @@
 - CORRIGIDO [FIXACAO ALTA] tec_4162286: comentário sobre Intranet — prova: enunciado no _pdf.json — refeitos (URL, gabarito B).
 - CORRIGIDO [FIXACAO ALTA] tec_2016284: comentário sobre Deep/Dark Web — prova: enunciado no _pdf.json — refeitos (Cco, gabarito A).
 - CORRIGIDO [FIXACAO ALTA] tec_1163924: comentário sobre TCP × UDP — prova: enunciado no _pdf.json — refeitos (Thunderbird e eM Client, gabarito A).
+
+## `informatica/ransomware-keylogger-outros`
+- CORRIGIDO [FIXACAO ALTA] tec_3535697: comentário sobre bot, sem acentos e citando "banca" — prova: enunciado no _pdf.json + a própria seção (adware) — refeitos (verificação completa com antivírus, gabarito B).
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_informatica_137_41ee95: comentário sobre botnet/C2 — prova: enunciado no _pdf.json + a própria seção (keylogger × screenlogger) — refeitos (gabarito B).
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_informatica_269_c91fdb: comentário sobre rootkit — prova: enunciado no _pdf.json + a própria seção (sniffer, adware, bomba lógica) — refeitos (gabarito A).
+- ADIADO [FIXACAO ALTA] cobertura — seção com só 3 questões.
+
+## `informatica/url-http-ftp-voip`
+- CORRIGIDO [FIXACAO ALTA] tec_1385932: comentário sobre HTTPS/X.509 e notas genéricas — prova: enunciado no _pdf.json — refeitos (download × upload, gabarito E).
+- CORRIGIDO [FIXACAO ALTA] tec_3199443: comentário sobre modelo OSI e notas genéricas — prova: enunciado no _pdf.json — refeitos (TCP/IP como conjunto de protocolos, gabarito C).
+- ADIADO [FIXACAO ALTA] cobertura — seção com só 2 questões.
+
+## `informatica/web-deep-dark-iot-acesso`
+- CORRIGIDO [FIXACAO ALTA] mentoria_mcn_informatica_105_efbe91: comentário sobre IPv4/IPv6 e portas, notas genéricas — prova: enunciado no _pdf.json — refeitos (fases da Web, gabarito E).
+- CORRIGIDO [FIXACAO ALTA] tec_784686: comentário certo (provedor de acesso), mas notas C/E genéricas sobre Deep/Dark Web — prova: enunciado no _pdf.json — notas refeitas.
+- ADIADO [FIXACAO ALTA] cobertura — seção com só 2 questões.
+
+## `informatica/windows-administracao-seguranca`
+- RETIRADA [FIXACAO ALTA] tec_2775537: duas respostas — além da Área Restrita (D), a alternativa E (Linux virtualizado sem software de terceiros) também é verdadeira — prova: https://learn.microsoft.com/pt-br/virtualization/hyper-v-on-windows/about/ (Hyper-V incluído no Windows, convidados Linux) + WSL.
+- Conferidas as demais (tec_3840977, tec_733501): comentário e notas tratam da questão e do gabarito. Para a seção não cair abaixo de 3 questões (erro do validador), entrou tec_3014242 (virtualização, gabarito B), do conjunto exportado do banco para esta seção, com comentário e notas autorais; ela não está no _pdf.json de 06/12: reexportar (material-questoes.ts --acervo-pdf) antes de remontar o PDF.
+
+## `informatica/windows-prompt-comando`
+- ADIADO [FIXACAO ALTA] cobertura — as 3 questões só cobram mkdir/md, taskkill, cls e taskmgr; nenhuma cobra rede, redirecionamento ou curingas.
+- Conferidas todas (tec_3259684, tec_509897, tec_2619609): comentário e notas tratam da questão e marcam "Correta" só no gabarito; nada a mudar.
+
+## `informatica/worm-bot-trojan-spyware-rootkit`
+- CORRIGIDO [FIXACAO ALTA] tec_2578907: comentário e notas sobre phishing, sem acentos, citando "banca" — prova: enunciado no _pdf.json + a própria seção (cavalo de troia) — refeitos (gabarito B).
+- CORRIGIDO [FIXACAO ALTA] tec_1663662: comentário e notas sobre phishing — prova: https://cartilha.cert.br/guardiao/fasciculo-codigos-maliciosos-egc.pdf (keylogger, screenlogger, adware e stalkerware como tipos de spyware) — refeitos (adware, gabarito B).
+- ADIADO [FIXACAO ALTA] cobertura — seção com só 2 questões.
+
+## `informatica/processador`
+- RETIRADA [DUVIDA MEDIA] tec_607295: o gabarito trata o limite de 4 GB como inerente a todo processador de 32 bits, o que é falso com PAE — prova: https://learn.microsoft.com/pt-br/windows/win32/memory/physical-address-extension (x86 de 32 bits com PAE acessa até 64 ou 128 GB). O texto da seção já diz "usual"/"cerca de 4 GB": sem mudança.
+- Conferidas as demais (tec_3014246, tec_2647487, tec_1717445, tec_2191314): comentário e notas tratam da questão e do gabarito; nada a mudar.

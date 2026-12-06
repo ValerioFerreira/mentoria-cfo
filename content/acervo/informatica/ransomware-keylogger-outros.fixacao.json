@@ -19,14 +19,14 @@
       "textoBase": null,
       "enunciado": "Um técnico da Empresa de Saneamento de Mato Grosso do Sul (Sanesul) utiliza um computador para registrar dados de inspeções de redes de água e esgoto. Recentemente, ele percebeu que o computador está lento e exibe pop-ups com anúncios indesejados. Assinale a alternativa que apresenta a ação mais adequada que o técnico deve realizar para resolver esse problema.",
       "alternativas": {
-        "A": "Incorreta porque o bot nao atua exclusivamente como ferramenta de desfragmentacao de disco.",
-        "B": "Correta porque a banca define bot como codigo malicioso que concede controle remoto ao agressor.",
-        "C": "Incorreta porque programas de edicao de planilhas de calculo nao sao bots maliciosos.",
-        "D": "Incorreta porque a comunicacao com o atacante impede que seja classificado como software inerte.",
-        "E": "Incorreta porque a administracao remota nao consentida desqualifica a hipotese de utilitario legitimo."
+        "A": "Errada: o programa que gera os anúncios pode estar fora do navegador e continuaria instalado.",
+        "B": "Correta: a verificação completa com antivírus identifica e remove o adware ou malware causador.",
+        "C": "Errada: formatar é medida extrema e desnecessária antes de tentar a remoção pelo antivírus.",
+        "D": "Errada: os pop-ups indicam programa indesejado ativo, que já está deixando o sistema lento.",
+        "E": "Errada: desconectar não remove o programa; os anúncios e a lentidão voltariam ao reconectar."
       },
       "gabarito": "B",
-      "comentario": "Gabarito: B. A alternativa B correlaciona acertadamente as definicoes tecnicas cobradas pela banca. Um bot e um programa que dispoe de mecanismos de comunicacao com o invasor, permitindo que o computador comprometido seja controlado remotamente sem a autorizacao ou a percepcao do usuario legitimo, integrando redes zumbis estruturadas para o envio massivo de ataques.",
+      "comentario": "Lentidão acompanhada de janelas pop-up com anúncios que o usuário não pediu é o quadro típico de adware ou de outro programa indesejado instalado no computador. A primeira providência adequada é executar uma verificação completa com o antivírus (ou antimalware) instalado e atualizado, que localiza e remove o código responsável sem destruir os dados de trabalho. Trocar de navegador não alcança o programa malicioso, que pode estar fora dele; formatar é medida extrema, reservada para quando a limpeza falha; ignorar os anúncios deixa o problema ativo; e apenas desconectar da internet não remove nada do disco.",
       "trecho": "informatica/a03/s04"
     },
     {
@@ -41,14 +41,14 @@
       "textoBase": null,
       "enunciado": "Softwares espiões utilizam técnicas especializadas de captura de dados para registrar informações confidenciais diretamente no momento de sua inserção na máquina. Acerca das diferenças entre Keyloggers e Screenloggers, assinale a opção correta.",
       "alternativas": {
-        "A": "Incorreta porque computadores zumbis nao realizam auditorias legitimas de conformidade de rede.",
-        "B": "Correta porque descreve a sincronizacao de ordens do servidor C2 comandando os computadores infectados.",
-        "C": "Incorreta porque maquinas integradas a botnets executam instrucoes hostis sem o consentimento do dono.",
-        "D": "Incorreta porque a estrutura de comando e controle impede que atuem de maneira totalmente desconexa.",
-        "E": "Incorreta porque o volume de requisicoes massivas gerado por botnets visa esgotar alvos externos."
+        "A": "Errada: inverte as funções; quem captura imagens da tela é o screenlogger, e nenhum grava voz.",
+        "B": "Correta: keylogger captura teclas; screenlogger captura imagens da área próxima aos cliques.",
+        "C": "Errada: o screenlogger é malware espião, não mecanismo de proteção de compras.",
+        "D": "Errada: o keylogger atua justamente sobre o que é digitado em teclados comuns.",
+        "E": "Errada: ambos são programas maliciosos de captura de dados, não utilitários de restauração."
       },
       "gabarito": "B",
-      "comentario": "Gabarito: B. A alternativa B apresenta a arquitetura funcional de uma botnet. O atacante (botmaster) dissemina comandos centrais por meio de servidores de Comando e Controle (C2), orquestrando simultaneamente milhares de estacoes de trabalho infectadas para disparar fluxos esmagadores de requisicoes em ataques distribuidos de negacao de servico contra alvos estrategicos de infraestrutura.",
+      "comentario": "Keylogger e screenlogger são espiões que capturam dados no momento em que o usuário os informa. O keylogger registra as teclas pressionadas no teclado físico, o que expõe senhas e números digitados. Para fugir dele, bancos passaram a usar teclados virtuais, clicados com o mouse; a resposta dos criminosos foi o screenlogger, que fotografa a tela, ou a região em torno do ponteiro, a cada clique. Os dois são programas maliciosos, não ferramentas de proteção nem de recuperação de arquivos, e nenhum deles grava voz ou depende de tipo de conexão.",
       "trecho": "informatica/a03/s04"
     },
     {
@@ -63,14 +63,14 @@
       "textoBase": null,
       "enunciado": "Acerca de keylogger, screenlogger, adware, sniffer e bomba lógica, assinale a opção correta.",
       "alternativas": {
-        "A": "Correta porque define os rootkits pela capacidade de camuflar codigos maliciosos em niveis profundos do SO.",
-        "B": "Incorreta porque o rootkit nao busca atrair a atencao do usuario com avisos sonoros estridentes.",
-        "C": "Incorreta porque a funcao do rootkit nao e formatar fisicamente os setores do disco rigido.",
-        "D": "Incorreta porque os rootkits manipulam chamadas de sistema para permanecerem invisiveis a varreduras.",
-        "E": "Incorreta porque tais codigos nao funcionam como extensoes graficas inocuas para telas de descanso."
+        "A": "Correta: o sniffer inspeciona os pacotes da rede e pode revelar dados sem criptografia.",
+        "B": "Errada: o screenlogger captura imagens da tela; quem registra teclas é o keylogger.",
+        "C": "Errada: capturar imagens da tela para burlar o teclado virtual é próprio do screenlogger.",
+        "D": "Errada: o adware exibe anúncios; não instala proteção contra eles.",
+        "E": "Errada: a bomba lógica é disparada por condição ou data definida pelo autor."
       },
       "gabarito": "A",
-      "comentario": "Gabarito: A. A alternativa A expoe o papel critico dos rootkits nos ataques avancados. Os rootkits sao conjuntos sofisticados de ferramentas que atuam nos aneis mais privilegiados do sistema operacional (como o espaco de kernel), ocultando a presenca de codigos hostis e mascarando processos na lista de tarefas, de modo a impedir sua deteccao por softwares de auditoria convencionais.",
+      "comentario": "O sniffer (farejador) captura e analisa os pacotes que passam pela rede; o que trafega sem criptografia, como senhas em protocolos antigos, pode ser lido por ele. As demais alternativas trocam as definições. O screenlogger captura imagens da tela ou da região do clique, e não teclas; quem registra teclas é o keylogger, que não fotografa a tela e por isso é contornado pelo teclado virtual. O adware exibe propaganda, não bloqueia anúncios. A bomba lógica permanece inativa até que ocorra uma condição definida pelo autor, como uma data, um evento ou a remoção de um registro.",
       "trecho": "informatica/a03/s04"
     }
   ]
