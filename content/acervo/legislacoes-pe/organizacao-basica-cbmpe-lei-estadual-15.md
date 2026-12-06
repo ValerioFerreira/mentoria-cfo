@@ -84,7 +84,7 @@ Conforme o art. 8º da lei, os órgãos de direção compreendem três níveis h
 
 ### Direção geral: Comando Geral
 
-A direção geral é exercida pelo **Comando Geral**, composto pelo Comandante Geral, pelo Subcomandante Geral e pelo Conselho de Políticas Estratégicas (CPE), conforme o art. 9º.
+A direção geral é exercida pelo **Comando Geral**, composto pelo Comandante Geral, pelo Subcomandante Geral e pelo Conselho de Políticas e Estratégias (CPE), conforme o art. 9º.
 
 O **Comandante Geral** (art. 10) é o responsável máximo pelo comando, administração e emprego operacional da corporação. É nomeado pelo Governador do Estado entre os oficiais da ativa do **último posto do Quadro de Combatentes (QOC)**. A lei prescreve expressamente que, se a escolha do Governador não recair sobre o coronel mais antigo, o nomeado adquire **precedência funcional e hierárquica** sobre todos os demais coronéis da corporação enquanto permanecer no cargo.
 

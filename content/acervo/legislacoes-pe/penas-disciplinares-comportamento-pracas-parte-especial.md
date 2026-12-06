@@ -45,7 +45,7 @@ O preso tem direito à imediata comunicação do local de custódia à família 
 
 As **medidas administrativas** (art. 28, § 1º e art. 38) compreendem: cancelamento de matrícula em curso; afastamento de cargo ou função; movimentação de OME; suspensão de folga para serviço compulsório; e desconto de dias faltados com suspensão do tempo de serviço. Podem ser aplicadas de forma **alternativa** (em faltas leves de militar não reincidente específico no mínimo em comportamento Bom) ou **cumulativa** (em faltas médias ou graves de reincidente específico em comportamento Insuficiente ou Mau).
 
-Em Pernambuco, o Decreto nº 50.014/2020 regulamentou essas penas para afastar o encarceramento físico, mantendo todos os efeitos administrativos e de registro das sanções de detenção e prisão.
+Em Pernambuco, o Decreto nº 50.014/2020 regulamentou essas penas para afastar o encarceramento físico, mantendo todos os efeitos administrativos e de registro das sanções de detenção e prisão. O decreto se apoiou na Lei Federal nº 13.967/2019, que o STF declarou inconstitucional na ADI 6595 (maio de 2022); o decreto estadual, porém, não foi revogado nem alterado e segue em vigor no texto oficial.
 
 A tabela abaixo sintetiza o rol de penalidades disciplinares do art. 28:
 
@@ -93,9 +93,9 @@ Ao ingressar na corporação, a praça é classificada no comportamento **Bom** 
 
 - **Excepcional**: 6 anos de efetivo serviço sem qualquer punição disciplinar.
 - **Ótimo**: 4 anos de efetivo serviço com até 1 pena de detenção.
-- **Bom**: 2 anos de efetivo serviço com até 1 prisão ou até 2 penalidades menores.
-- **Insuficiente**: 2 anos de efetivo serviço com até 2 prisões ou até 4 penalidades menores.
-- **Mau**: 1 ano de efetivo serviço com mais de 2 prisões ou até 4 penalidades menores.
+- **Bom**: 2 anos de efetivo serviço com 1 prisão ou 2 penalidades menores.
+- **Insuficiente**: 2 anos de efetivo serviço com até 2 prisões ou 4 penalidades menores.
+- **Mau**: 1 ano de efetivo serviço com mais de 2 prisões ou 4 penalidades menores (o período mais curto é o que distingue do Insuficiente).
 
 A tabela a seguir consolida a escala legal de comportamento das praças:
 
@@ -104,8 +104,8 @@ A tabela a seguir consolida a escala legal de comportamento das praças:
 | Excepcional | 6 anos ininterruptos | Nenhuma punição disciplinar |
 | Ótimo | 4 anos ininterruptos | Até 1 detenção |
 | Bom (nível inicial de inclusão) | 2 anos ininterruptos | 1 prisão ou até 2 sanções menores |
-| Insuficiente | 2 anos ininterruptos | Até 2 prisões ou até 4 sanções menores |
-| Mau | 1 ano ininterrupto | Mais de 2 prisões ou até 4 sanções menores |
+| Insuficiente | 2 anos ininterruptos | Até 2 prisões ou 4 sanções menores |
+| Mau | 1 ano ininterrupto | Mais de 2 prisões ou 4 sanções menores, em apenas 1 ano |
 
 A reclassificação opera automaticamente pela passagem dos prazos legais (art. 47). O tempo começa a contar no dia em que se encerra o cumprimento da pena (art. 48).
 

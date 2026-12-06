@@ -30,7 +30,7 @@ A função militar carrega uma parcela do poder estatal (art. 2º). Por essa raz
 
 A exigência ética não se limita aos momentos de escala. Ela vigora de modo permanente, em serviço ou fora dele (art. 2º). Suas ações devem fortalecer a hierarquia e valorizar o conceito social das corporações militares.
 
-No exercício de suas funções, o militar segue princípios essenciais (art. 3º). Ele observa legalidade, impessoalidade, moralidade, publicidade e eficiência. Também respeita finalidade, motivação, razoabilidade, proporcionalidade e interesse público.
+O regulamento se orienta pelo fiel cumprimento da lei, das ordens das autoridades constituídas e dos princípios de direitos humanos (art. 1º). Como agente público, o militar observa ainda os princípios da administração pública (CF, art. 37): legalidade, impessoalidade, moralidade, publicidade e eficiência. Também respeita finalidade, motivação, razoabilidade, proporcionalidade e interesse público.
 
 ### Os quatro pilares conceituais do artigo 4º
 
@@ -119,7 +119,7 @@ Os parágrafos 1º a 11 do artigo 7º trazem mandamentos que as bancas adoram tr
 1. **Jornada e prontidão (§§ 1º e 2º):** a dedicação integral ao serviço militar (inciso X) obriga o militar a cumprir escalas, patrulhas, exercícios e serviços extraordinários. Ele permanece sujeito a sobreaviso, prontidão e marcha.
 2. **Proibição de comércio e segurança privada (§ 3º):** o militar da ativa não pode exercer segurança privada nem administrar empresas comerciais ou industriais.
 3. **Exceção para sócio quotista e gestão patrimonial (§§ 3º e 4º):** o militar da ativa pode ser acionista em sociedade anônima ou quotista em sociedade limitada. Ele não pode exercer função de gerência ou direção. O militar pode gerir seus próprios bens e imóveis particulares.
-4. **Manifestações políticas dos militares da ativa (§§ 5º e 9º):** são vedadas aos militares da ativa manifestações coletivas ou individuais sobre atos de chefes, reivindicações salariais ou temas sigilosos. É proibido participar fardado de eventos político-partidários, salvo em escala oficial de serviço.
+4. **Manifestações políticas dos militares da ativa (§§ 5º e 9º):** são vedadas aos militares da ativa manifestações individuais ou coletivas sobre atos de superiores, de caráter reivindicatório, de cunho político-partidário ou sobre assuntos militares sigilosos. É proibido participar fardado de eventos político-partidários, salvo em escala oficial de serviço.
 5. **Participação política de inativos (§§ 6º e 7º):** o militar inativo ou agregado para disputar eleição pode atuar em partidos e manifestar opiniões civis. Ele só não pode tratar de assuntos militares sigilosos. Essa liberdade não se aplica ao inativo convocado ou mobilizado para o serviço ativo.
 6. **Vedação de desvio de função para órgãos civis (§ 8º):** é proibido ceder militares para atuar em órgãos civis sem autorização legal ou regulamentar expressa, sob pena de responsabilidade da chefia.
 7. **Acúmulo de cargos (§ 10):** é vedado acumular cargos públicos, salvo nas hipóteses autorizadas pela Constituição Federal (CF, art. 42, § 3º, e art. 37, XVI, que permite acumulação na área de saúde ou magistério).

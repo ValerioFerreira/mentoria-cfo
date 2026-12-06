@@ -1,7 +1,7 @@
 ---
 id: "legislacoes-pe/lei-acesso-informacao-administracao-publica"
 titulo: "Lei de Acesso à Informação na Administração Pública"
-objetivo: "Reconhecer as condutas ilícitas funcionais e a equiparação das infrações à transgressão militar média ou grave."
+objetivo: "Reconhecer as condutas ilícitas funcionais e o seu enquadramento disciplinar, como transgressão militar média ou grave nas Forças Armadas."
 materias: ["legislacoes-pe"]
 base: [{"complemento": "leg-lei-12527-lai.md", "parte": "1. Abrangência, Diretrizes e Conceitos Fundamentais (Arts. 1º a 5º)"}, {"complemento": "leg-lei-12527-lai.md", "parte": "2. Transparência Ativa vs. Transparência Passiva e Procedimento de Acesso (Arts. 6º a 20)"}, {"complemento": "leg-lei-12527-lai.md", "parte": "3. Restrições de Acesso: Classificação da Informação Sigilosa e Informações Pessoais (Arts. 21 a 31)"}, {"complemento": "leg-lei-12527-lai.md", "parte": "4. Responsabilidades dos Agentes Públicos Militares e Civis e dos Particulares (Arts. 32 a 34)"}]
 edital: ["cfoa:7"]
@@ -20,7 +20,7 @@ O direito à informação pública é garantia basilar do Estado Democrático de
 > - Identificar a abrangência subjetiva e as diretrizes fundamentais da Lei Federal nº 12.527/2011.
 > - Compreender os conceitos de transparência ativa e passiva, seus prazos e a vedação de exigir motivação.
 > - Diferenciar os graus de sigilo da informação e as regras de proteção às informações de caráter pessoal.
-> - Reconhecer as condutas ilícitas funcionais e a equiparação das infrações à transgressão militar média ou grave.
+> - Reconhecer as condutas ilícitas funcionais e o seu enquadramento disciplinar, como transgressão militar média ou grave nas Forças Armadas.
 
 ## Abrangência, diretrizes e conceitos fundamentais
 
@@ -129,13 +129,13 @@ O artigo 24 da LAI divide a informação sigilosa em três escalões temporais r
 - **Secreta:** prazo máximo de restrição de quinze anos;
 - **Reservada:** prazo máximo de restrição de cinco anos.
 
-A regra geral do artigo 24, parágrafo 4º, fixa que, decorrido o prazo legal de classificação ou cumprido o evento previsto, a informação torna-se compulsoriamente de acesso público automático. O grau **ultrassecreto** é o único que admite prorrogação temporal por uma única vez e por igual período (art. 35, § 1º, inciso III). Essa prorrogação excepcional só pode ser determinada privativamente pela Comissão Mista de Reavaliação de Informações (CMRI), no âmbito federal. Os graus secreto e reservado são improrrogáveis.
+A regra geral do artigo 24, parágrafo 4º, fixa que, decorrido o prazo legal de classificação ou cumprido o evento previsto, a informação torna-se compulsoriamente de acesso público automático. O grau **ultrassecreto** é o único que admite prorrogação, uma única vez e por prazo determinado, observado o limite de 25 anos do art. 24, § 1º (art. 35, § 1º, III, e § 2º). Essa prorrogação excepcional só pode ser determinada privativamente pela Comissão Mista de Reavaliação de Informações (CMRI), no âmbito federal. Os graus secreto e reservado são improrrogáveis.
 
 A tabela a seguir consolida as diferenças fundamentais entre os três graus de sigilo previstos no artigo 24 da LAI.
 
 | Grau de sigilo | Prazo máximo de restrição | Prorrogação de prazo admitida | Termo inicial da contagem | Autoridades com competência para classificar |
 | --- | --- | --- | --- | --- |
-| Ultrassecreta | Até 25 anos | Prorrogável uma única vez por igual período, privativamente pela CMRI. | Data de produção do documento. | Presidente e Vice da República, Ministros de Estado, Comandantes das Forças e Chefes de Missões Diplomáticas. |
+| Ultrassecreta | Até 25 anos | Prorrogável uma única vez, por prazo determinado (limite de 25 anos), pela CMRI. | Data de produção do documento. | Presidente e Vice da República, Ministros de Estado, Comandantes das Forças e Chefes de Missões Diplomáticas. |
 | Secreta | Até 15 anos | Não admite prorrogação de prazo em hipótese alguma. | Data de produção do documento. | Autoridades do grau ultrassecreto, mais dirigentes máximos de autarquias, fundações e estatais. |
 | Reservada | Até 5 anos | Não admite prorrogação de prazo em hipótese alguma. | Data de produção do documento. | Autoridades dos graus anteriores, mais ocupantes de funções de direção, chefia e comando equivalentes a DAS 101.5. |
 
@@ -169,7 +169,7 @@ O artigo 32 da LAI arrola condutas consideradas ilícitas que ensejam a apuraç�
 
 ### Enquadramento disciplinar militar e penalidades civis
 
-O artigo 32, parágrafo 1º, inciso I, da LAI estabelece o enquadramento disciplinar específico aplicável às forças militares:
+O artigo 32, parágrafo 1º, inciso I, da LAI estabelece o enquadramento disciplinar aplicável às **Forças Armadas**; para os militares estaduais, o enquadramento segue o regulamento disciplinar do próprio Estado:
 
 > [!lei] Lei Federal nº 12.527/2011, art. 32, § 1º, inciso I
 > Atendido o princípio do contraditório, da ampla defesa e do devido processo legal, as condutas descritas no caput serão consideradas: para fins dos regulamentos disciplinares das Forças Armadas, transgressões militares médias ou graves, segundo os critérios neles estabelecidos, desde que não tipificadas em lei como crime ou contravenção penal.
@@ -206,8 +206,8 @@ A tabela a seguir consolida as diretrizes, procedimentos, prazos e penalidades i
 - O prazo para resposta do pedido de informação é imediato ou de até vinte dias, prorrogável motivadamente por dez dias.
 - Contra indeferimento cabe recurso no prazo de dez dias, devendo a autoridade superior pronunciar-se em cinco dias.
 - Os prazos máximos de sigilo estatal são: ultrassecreta (25 anos), secreta (15 anos) e reservada (5 anos).
-- Somente a classificação ultrassecreta comporta prorrogação de prazo por igual período pela Comissão Mista.
+- Somente a classificação ultrassecreta comporta prorrogação de prazo, uma única vez e por prazo determinado, pela Comissão Mista.
 - Documentos relativos a condutas violadoras de direitos humanos não podem sofrer qualquer restrição de sigilo.
 - Informações sobre a intimidade pessoal contam com restrição máxima de até cem anos sem depender de classificação de sigilo.
-- As condutas ilícitas violadoras da LAI são tipificadas como transgressões disciplinares militares médias ou graves.
+- Nas Forças Armadas, as condutas ilícitas violadoras da LAI são transgressões militares médias ou graves; nos Estados, vale o regulamento disciplinar local.
 - O Estado responde de modo objetivo por danos oriundos da divulgação desautorizada de dados sob sua guarda.

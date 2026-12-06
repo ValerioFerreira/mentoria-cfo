@@ -68,11 +68,12 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 | direito-penal-militar__c01 | 17 (toda a matéria) | 06/12 08:20 | concluído: 23 corrigidos, 1 parcial, 2 dúvidas (súmulas do STM fora do ar) |
 | lingua-portuguesa__c03 | 12 | 06/12 retomada | concluído: 25 corrigidos, 3 parciais, 1 falso; tec_2177375 retirada (duas respostas); ~18 por análise sem fonte aberta; "a banca a tratou" tirado de comentário (neutralidade) |
 | lingua-portuguesa__c04 | 16 (final) | 06/12 retomada | concluído: 16 corrigidos (2 pelo Manual da Presidência; 14 por análise, sem fonte aberta). **Português sem pendência** |
-| direito-constitucional__c05 | 6 (final) | 06/12 retomada | em andamento |
+| direito-constitucional__c05 | 6 (final) | 06/12 retomada | concluído: 7 corrigidos (CE-PE art. 97, V; BPC "igual ou inferior"; art. 49, V e lei delegada). **Direito Constitucional sem pendência** |
 | direito-administrativo__c05 | 14 (final) | 06/12 retomada | concluído: 16 corrigidos (lei lida da cópia oficial local; Planalto recusou). **Direito Administrativo sem pendência** |
 | quimica__c03 | 10 (final) | 06/12 retomada | concluído: 10 corrigidos (O₂ em pH 7, Geiger-Marsden, média isotópica, AgF, sílica, poliuretana). **Química sem pendência** |
 | lingua-espanhola__c01 | 8 (final) | 06/12 retomada | concluído: 8 corrigidos, 1 parcial, 1 falso; "esta semana estudié" = variação (Nueva gramática §23.7–23.8, por fonte secundária). **Espanhol sem pendência** |
-| legislacoes-pe__c01 | 8 (toda a matéria) | 06/12 retomada | em andamento |
+| legislacoes-pe__c01 | 8 (toda a matéria) | 06/12 retomada | concluído: 12 corrigidos, 3 parciais, 1 dúvida. **Dono decide**: estabilidade (Estatuto PE 10 anos × Lei 14.751 3 anos); Portaria SDS 395/2015 talvez revogada (sem fonte oficial). Firecrawl sem créditos ao final |
+| pendencias-juridicas | dúvidas de DPM, DC e DA | 06/12 retomada | em andamento |
 | lingua-portuguesa__c02 | 12 | 06/12 08:40 | interrompido pelo limite: 9 seções feitas (8 registradas + 1 registrada na retomada), 3 voltaram à fila |
 | direito-administrativo__c01 | 10 (fase A) | 05/12 | concluído: 16 corrigidos, 2 dúvidas (RMS 28.243; Decreto 12.807/2025) |
 | direito-administrativo__c02 | 13 (11 fase A) | 05/12 | concluído: 22 corrigidos, 1 parcial, 1 falso, 5 dúvidas |

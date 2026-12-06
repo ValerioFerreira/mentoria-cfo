@@ -27,7 +27,7 @@ A Lei Federal nº 14.751, promulgada em 12 de dezembro de 2023, institui a Lei O
 
 A competência para editar normas gerais sobre as Polícias Militares e Corpos de Bombeiros Militares pertence privativamente à União, conforme estabelece o art. 22, inciso XXI, da Constituição Federal. Durante mais de cinco décadas, essas diretrizes gerais permaneceram vinculadas ao antigo Decreto-Lei nº 667/1969, editado durante o regime militar. A promulgação da Lei Federal nº 14.751/2023 preencheu essa lacuna republicana, modernizando os conceitos e conferindo tratamento orgânico e padronizado a todas as corporações estaduais.
 
-A Lei nº 14.751/2023 entrou em vigor na data de sua publicação oficial no Diário Oficial da União (13 de dezembro de 2023). Seu texto alterou o art. 42 da Lei nº 13.675/2018 (Lei do Sistema Único de Segurança Pública - Susp) e revogou expressamente dezenas de dispositivos defasados do Decreto-Lei nº 667/1969 (arts. 1º, 2º, partes do art. 3º, arts. 4º a 17, 21 a 23 e 25 a 28).
+A Lei nº 14.751/2023 entrou em vigor na data de sua publicação oficial no Diário Oficial da União (13 de dezembro de 2023). Pelo seu art. 42, alterou a Lei nº 13.675/2018 (Lei do Susp: art. 4º, IX, e novo art. 4º-A) e revogou expressamente dezenas de dispositivos defasados do Decreto-Lei nº 667/1969 (arts. 1º, 2º, partes do art. 3º, arts. 4º a 17, 21 a 23 e 25 a 28).
 
 A estrutura da lei compõe-se de **44 artigos organizados em 8 capítulos**, conforme detalhado na tabela a seguir.
 
@@ -255,7 +255,7 @@ Entre as principais garantias destacam-se:
 8. **Assistência jurídica integral e gratuita**, patrocinada pelo Estado, quando o militar for investigado ou processado por atos decorrentes do cumprimento do dever funcional;
 9. **Seguro de vida e de acidentes** ou indenização legal em caso de invalidez ou morte em serviço ou em razão dele (promulgado após derrubada de veto);
 10. **Assistência médica, odontológica, psicológica e social** integral ao militar e seus dependentes;
-11. **Vitaliedade do posto e patente do oficial**, cuja perda somente pode ocorrer se ele for julgado indigno do oficialato ou incompatível com ele em decisão emanada do **Tribunal de Justiça Militar ou do Tribunal de Justiça Estadual** em tempo de paz (CF, art. 125, § 4º);
+11. **Vitaliciedade do posto e patente do oficial**, cuja perda somente pode ocorrer se ele for julgado indigno do oficialato ou incompatível com ele em decisão emanada do **Tribunal de Justiça Militar ou do Tribunal de Justiça Estadual** em tempo de paz (CF, art. 125, § 4º);
 12. **Julgamento de crimes militares perante a Justiça Militar estadual**;
 13. **Estabilidade no serviço ativo assegurada após 3 anos de efetivo serviço** militar;
 14. **Permanência mínima de 1 ano na unidade de lotação**, ressalvada transferência fundamentada a pedido ou no interesse público;
@@ -267,7 +267,7 @@ Entre as principais garantias destacam-se:
 20. **Direito de manifestação de pensamento** garantido aos militares inativos, nos termos da Lei Federal nº 7.524/1986.
 
 > [!atencao] Estabilidade em 3 anos versus 10 anos do Estatuto de PE
-> O art. 18, inciso XXVI, da Lei Federal nº 14.751/2023 assegura estabilidade aos militares estaduais após **3 anos de efetivo serviço**. O Estatuto dos Militares de Pernambuco (Lei Estadual nº 6.783/1974, art. 49), elaborado sob a ordem constitucional anterior, ainda menciona a estabilidade da praça com 10 anos. A norma geral federal posterior de eficácia nacional prevalece no ordenamento, mas em questões de concurso verifique se o comando da questão pede a resposta "conforme a Lei 14.751/2023" (3 anos) ou "segundo o Estatuto de PE" (10 anos).
+> O art. 18, inciso XXVI, da Lei Federal nº 14.751/2023 assegura estabilidade aos militares de carreira após **3 anos de efetivo serviço**. O Estatuto dos Militares de Pernambuco (Lei Estadual nº 6.783/1974, art. 49, IV, a), no texto atualizado, continua prevendo a estabilidade da praça com **10 anos** de efetivo serviço: o dispositivo estadual não foi revogado nem declarado inconstitucional. Responda conforme a norma que a questão indicar: "segundo a Lei 14.751/2023" (3 anos) ou "segundo o Estatuto de PE" (10 anos).
 
 O parágrafo único do art. 18 traz uma salvaguarda nuclear: salvo nas hipóteses de **prisões disciplinares militares**, os militares das corporações estaduais somente podem ser presos por **ordem escrita da autoridade judiciária competente ou em flagrante delito**. No flagrante, a autoridade que efetuou a prisão comunica o fato imediatamente ao chefe do órgão de direção superior da instituição, isto é, ao Comandante-Geral.
 
@@ -331,13 +331,13 @@ O Capítulo VIII encerra a Lei Federal nº 14.751/2023 disciplinando prerrogativ
 
 ### O Comandante-Geral e o plano de comando no artigo 29
 
-O art. 29 estabelece que o Comandante-Geral é nomeado pelo Governador entre os **oficiais da ativa do último posto do QOEM**. A legislação recomenda que a escolha recaia preferencialmente sobre oficial com o Curso Superior de Comando e Estado-Maior (CCEM).
+O art. 29 estabelece que o Comandante-Geral é nomeado pelo Governador entre os **oficiais da ativa do último posto do QOEM**. A escolha **deverá recair** em oficial que tenha o CCEM (§ 1º).
 
 A lei introduziu um mecanismo inovador de governança pública: o Comandante-Geral deve elaborar e apresentar, no prazo improrrogável de **até 60 dias após sua posse**, o **Plano de Comando** da corporação. Esse plano deve fixar metas de redução criminal ou de resposta operacional, diretrizes de gestão de recursos humanos e materiais, modernização tecnológica e prestação de contas com participação social (§ 2º).
 
-Ademais, o Comandante-Geral possui a obrigação legal de divulgar anualmente um **relatório público circunstanciado** contendo os atendimentos prestados, representações disciplinares apuradas, dados de **letalidade e vitimização de policiais/bombeiros** e **letalidade e vitimização de civis**, além da execução orçamentária (§ 3º).
+Ademais, o Comandante-Geral possui a obrigação legal de divulgar anualmente um **relatório público circunstanciado** contendo os atendimentos prestados, representações disciplinares apuradas, dados de **letalidade e vitimização de policiais/bombeiros** e **letalidade e vitimização de civis**, além do orçamento previsto e executado (§ 5º).
 
-Enquanto permanecer no exercício do cargo de comando, o Coronel nomeado Comandante-Geral tem asseguradas as **prerrogativas protocolares de General de Brigada** do Exército Brasileiro para efeito de precedência e continência militar (§ 4º).
+Enquanto permanecer no exercício do cargo de comando, o Coronel nomeado Comandante-Geral tem asseguradas as **prerrogativas protocolares de General de Brigada** do Exército Brasileiro para fins de precedência e sinais de respeito (§ 6º, promulgado após a derrubada do veto).
 
 ### Padrão visual, símbolos e datas festivas nos artigos 33 a 35
 

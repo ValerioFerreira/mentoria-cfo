@@ -78,7 +78,7 @@ O ato decisório disciplinar deve ser precedido de percuciente análise individu
 
 No julgamento disciplinar, a autoridade afere a incidência de causas de justificação, atenuantes e agravantes (Lei Estadual nº 11.817/2000, art. 22):
 
-As **causas de justificação** eliminam a ilicitude administrativa da conduta. Constatada a justificativa legal, a transgressão deixa de ser punida e a decisão absolutória é publicada em boletim funcional (art. 23). Constituem justificativas:
+As **causas de justificação** eliminam a ilicitude administrativa da conduta. Constatada a justificativa legal, a transgressão deixa de ser punida e a causa de justificação é publicada em boletim, em substituição à pena que seria aplicada (art. 32, § 1º). Constituem justificativas (art. 23):
 
 1. Ação meritória realizada no interesse do serviço público ou da preservação da ordem;
 2. Legítima defesa própria ou de terceiros, estado de necessidade, exercício regular de direito e estrito cumprimento do dever legal;
@@ -158,7 +158,7 @@ flowchart TD
   C --> D[Defesa escrita e juntada de provas: 5 dias úteis]
   D --> E[Decisão e dosimetria da autoridade: 5 dias úteis]
   E --> F{Houve aplicação de sanção disciplinar?}
-  F -- Não: Justificação --> G[Publicação absolutória em Boletim]
+  F -- Não: Justificação --> G[Publicação da justificação em Boletim: art. 32, § 1º]
   F -- Sim: Punição --> H[Reconsideração de Ato: 2 dias úteis]
   H --> I{Mantida a penalidade?}
   I -- Sim --> J[Queixa ao superior imediato: 5 dias úteis]

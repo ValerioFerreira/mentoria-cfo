@@ -135,7 +135,7 @@ Profissionais resguardados por segredo funcional (médicos, religiosos, advogado
 > [!pegadinha] Interrogatório por último e perguntas filtradas
 > O interrogatório do sindicado é o **último ato** da instrução probatória. Além disso, nas oitivas, o defensor **não pergunta diretamente** à testemunha: as perguntas devem ser formuladas **por intermédio do encarregado** (art. 16).
 
-Testemunhas de outras localidades podem ser ouvidas por videoconferência ou precatória (art. 22). Havendo divergência essencial, promove-se acareação pelo rito do art. 300, § 3º, do CPPM (art. 26).
+Testemunhas de outras localidades podem ser ouvidas por videoconferência ou precatória (art. 22). Havendo dúvida ou divergência relevante entre depoentes, promove-se acareação (art. 26); o termo da acareação segue as formalidades do art. 300, § 3º, do CPPM (art. 27, § 1º).
 
 > [!exemplo]
 > O Cabo Tiago responde a sindicância por extravio de material. Na audiência, o encarregado ouve o fiscal administrativo e testemunhas arroladas. O defensor dirige suas perguntas ao encarregado, que as repassa aos depoentes. Concluída a colheita, o encarregado realiza o interrogatório formal do sindicado.

@@ -119,7 +119,7 @@ flowchart TD
   B -- Não --> C[Autoridade policial civil não pode prender sem ordem judicial]
   B -- Sim --> D[Autoridade policial civil lavra o auto de flagrante]
   D --> E[Entrega imediata à autoridade militar estadual mais próxima: Artigo 69]
-  E --> F[Custódia em unidade com comandante de patente superior à do preso: Artigo 72]
+  E --> F[Custódia em unidade cujo comandante tenha precedência hierárquica sobre o preso: art. 68, parágrafo único, c]
 ```
 
 É proibido alojar o militar estadual em celas com presos civis comuns.
@@ -191,7 +191,7 @@ O rompimento do vínculo com o serviço ativo ocorre por **desligamento** ou exc
 A **reserva remunerada** dá-se a pedido ou de ofício:
 - **A pedido**: para quem ingressou a partir de 2022 (LC nº 460/2021), exige-se **35 anos de serviço**, sendo no mínimo **30 anos** de atividade militar em Pernambuco (art. 89).
 - **De ofício por idade**: atinge oficiais aos **67 anos** e praças aos **63 anos** (art. 90).
-- **Reforma**: é **sempre de ofício** (art. 93). Aplica-se compulsoriamente aos **70 anos** ou por incapacidade definitiva. Por invalidez decorrente do serviço, os proventos baseiam-se no soldo do **posto imediato** (art. 98).
+- **Reforma**: é **sempre de ofício** (art. 93). Aplica-se compulsoriamente aos **70 anos** ou por incapacidade definitiva (art. 94, I e II). Por invalidez decorrente do serviço, os proventos baseiam-se no soldo do **posto imediato** (art. 98).
 
 ### Formas específicas de exclusão: oficiais versus praças
 
