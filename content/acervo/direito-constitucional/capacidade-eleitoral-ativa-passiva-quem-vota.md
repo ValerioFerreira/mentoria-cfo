@@ -51,6 +51,8 @@ flowchart LR
 > [!atencao] Plebiscito e referendo são convocados por decreto legislativo
 > A convocação cabe ao Congresso Nacional, por decreto legislativo, e a consulta é feita pela Justiça Eleitoral. Não há convocação por decreto do Executivo nem por resolução do tribunal eleitoral. Em prova, o verbo "convocar" tem sujeito certo: o Congresso.
 
+Há ainda as **consultas populares locais** (art. 14, §§ 12 e 13, incluídos pela EC 111/2021): questões locais aprovadas pela Câmara Municipal e enviadas à Justiça Eleitoral até 90 dias antes da eleição são votadas junto com as eleições municipais. As manifestações a favor e contra ocorrem durante a campanha, sem propaganda gratuita no rádio e na televisão.
+
 O voto é **direto**, isto é, o eleitor escolhe o candidato sem intermediários; é **secreto**, para proteger a liberdade de escolha; e tem **valor igual** para todos, o que veda o voto plural ou censitário. Essas três características aparecem em assertivas de múltipla escolha com a troca de uma delas.
 
 ## Capacidade eleitoral ativa
@@ -102,10 +104,10 @@ A **idade mínima** é o item mais explorado. A tabela abaixo organiza por idade
 
 A elegibilidade é um dos direitos e garantias fundamentais de participação, e o art. 14 integra o catálogo que o art. 5º, § 1º, manda aplicar imediatamente. Repare em duas assimetrias que a banca explora. O **Senador** exige 35 anos, a mesma idade do Presidente, embora o mandato seja de oito anos e o cargo represente o estado. O **juiz de paz** exige 21 anos, e não 18, porque está no grupo dos cargos de 21. E o Vereador é o único cargo de 18 anos.
 
-A idade é aferida na **data da posse**, e não no registro da candidatura. Quem completa a idade exigida até a posse pode concorrer. Esse detalhe resolve questões que apresentam candidato com idade faltando poucos dias.
+A data de aferição da idade depende do cargo (Lei 9.504/1997, art. 11, § 2º, na redação da Lei 15.230/2025): na **posse**, para o Executivo; na **data-limite do pedido de registro**, para Vereador; na **posse presumida** (até 90 dias contados da eleição da Mesa Diretora), para as demais Casas Legislativas. Esse detalhe resolve questões que apresentam candidato com idade faltando poucos dias.
 
-> [!atencao] Idade conta na posse
-> A verificação da idade mínima ocorre no momento da posse, conforme a jurisprudência eleitoral. Candidato que tem 34 anos no registro e completa 35 antes da posse do cargo de Senador está apto.
+> [!atencao] A data da idade depende do cargo
+> Senador que completa 35 anos até a posse presumida pode concorrer; já o candidato a Vereador precisa ter 18 anos na data-limite do registro. Antes da Lei 15.230/2025 (em vigor desde 3/10/2025), a regra era a posse para todos os cargos, salvo o Vereador de 18 anos, aferido na data-limite do registro.
 
 O **domicílio eleitoral** precisa estar na circunscrição do cargo. Não se exige residência, e sim vínculo eleitoral com o território. Já a **filiação partidária** é condição de elegibilidade, e o Brasil não admite candidatura avulsa: quem não é filiado a partido não pode concorrer.
 
@@ -159,7 +161,7 @@ Duas inelegibilidades, porém, estão no próprio art. 14 e convém fixar desde 
 | Facultativo | 16 e 17, maior de 70, analfabeto | Tratar facultativo como proibido |
 | Proibição | Estrangeiro e conscrito | Conscrito depois do serviço |
 | Condições | Nacionalidade, alistamento, capacidade, idade, domicílio, filiação | Candidatura avulsa |
-| Idades | 35, 30, 21 e 18 anos | Idade aferida na posse |
+| Idades | 35, 30, 21 e 18 anos | Achar que a idade é sempre aferida na posse |
 | Militar | Menos de 10 anos: afasta; mais de 10: agrega | Agregação sem eleição |
 | Inelegíveis | Inalistáveis e analfabetos | Analfabeto vota e não é votado |
 
@@ -172,6 +174,6 @@ Duas inelegibilidades, porém, estão no próprio art. 14 e convém fixar desde 
 - Estrangeiro e conscrito em serviço militar obrigatório não podem se alistar.
 - Condições de elegibilidade: nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento, domicílio eleitoral, filiação partidária e idade mínima.
 - Idades: 35 para Presidente, Vice e Senador; 30 para Governador e Vice; 21 para Deputado, Prefeito, Vice-Prefeito e juiz de paz; 18 para Vereador.
-- A idade mínima é verificada na data da posse, não no registro da candidatura.
+- Idade mínima: posse (Executivo), data-limite do registro (Vereador) e posse presumida (demais Casas Legislativas).
 - O militar com menos de dez anos de serviço se afasta; com mais de dez, é agregado e vai à inatividade se eleito.
 - Inalistáveis e analfabetos são inelegíveis; o analfabeto, porém, vota se quiser.

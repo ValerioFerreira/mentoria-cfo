@@ -187,7 +187,7 @@ Aqui está o ponto mais fino: nem toda norma eleitoral é norma de **processo** 
 
 A regra do art. 16 alcança leis e também as **emendas constitucionais** (STF, ADI 3685). Uma emenda que altere o processo eleitoral submete-se plenamente à anualidade eleitoral, pois o Supremo fixou que a anterioridade do art. 16 é uma garantia individual do cidadão-eleitor e cláusula pétrea (art. 60, § 4º, IV).
 
-> [!pegadinha] Anualidade vale para lei, não para emenda
+> [!pegadinha] Anualidade vale para lei e para emenda
 > A banca escreve que "a emenda constitucional que altera o processo eleitoral só vale um ano depois". Correto. Embora o art. 16 mencione 'lei', o STF decidiu na ADI 3685 que a anterioridade eleitoral é garantia fundamental (cláusula pétrea) e vincula plenamente o poder constituinte reformador.
 
 > [!atencao] Inaplicável não é inválida
@@ -219,7 +219,7 @@ O cabimento da AIME é restrito a esses três vícios: abuso do poder econômico
 | Ficha Limpa | Condenação colegiada, 8 anos | Exigir trânsito em julgado |
 | Perda | Naturalização cancelada, recusa de obrigação | Cassação vedada |
 | Suspensão | Condenação transitada, improbidade | Suspensão e inelegibilidade têm prazos distintos |
-| Anterioridade | Lei não vale para eleição em até 1 ano | Aplicar a emenda constitucional |
+| Anterioridade | Lei ou emenda não vale para eleição em até 1 ano | Achar que a emenda constitucional escapa (ADI 3685) |
 
 ### Para fixar
 
@@ -232,4 +232,4 @@ O cabimento da AIME é restrito a esses três vícios: abuso do poder econômico
 - A Lei da Ficha Limpa exige condenação por órgão colegiado e gera inelegibilidade de oito anos, contados, em regra, da condenação, e não do cumprimento da pena (LC 219/2025).
 - Art. 15: cancelamento da naturalização, incapacidade civil absoluta, condenação transitada, recusa de obrigação a todos imposta e improbidade.
 - A improbidade exige dolo desde a Lei 14.230/2021; a suspensão por condenação dura enquanto durarem os efeitos da pena.
-- A lei que altera o processo eleitoral não se aplica à eleição realizada em até um ano de sua vigência, e essa trava não alcança a emenda constitucional, que segue apenas as cláusulas pétreas.
+- A lei que altera o processo eleitoral não se aplica à eleição realizada em até um ano de sua vigência, e essa trava alcança também a emenda constitucional (STF, ADI 3685).

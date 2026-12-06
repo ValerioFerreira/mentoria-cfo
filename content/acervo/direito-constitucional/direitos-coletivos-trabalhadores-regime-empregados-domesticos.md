@@ -70,7 +70,7 @@ A **contribuição confederativa** é fixada pela assembleia geral e descontada 
 > [!jurisprudencia] STF, Súmula 666
 > A contribuição confederativa de que trata o art. 8º, IV, da Constituição só é exigível dos filiados ao sindicato respectivo.
 
-A **contribuição sindical** era o antigo imposto sindical, equivalente a um dia de salário por ano. Com a reforma trabalhista de 2017, o desconto passou a depender de autorização expressa e individual do empregado. O Supremo confirmou a mudança na ADI 5.794, e hoje não se admite cobrança automática. A **mensalidade** é a contribuição associativa comum, definida no estatuto, e só alcança filiados.
+A **contribuição sindical** era o antigo imposto sindical, equivalente a um dia de salário por ano. Com a reforma trabalhista de 2017, o desconto passou a depender de autorização expressa e individual do empregado. O Supremo confirmou a mudança na ADI 5.794, e hoje não se admite cobrança automática. A **mensalidade** é a contribuição associativa comum, definida no estatuto, e só alcança filiados. Já a **contribuição assistencial**, fixada em acordo ou convenção coletiva, pode ser cobrada de toda a categoria, inclusive de não sindicalizados, desde que assegurado o direito de oposição (STF, Tema 935).
 
 > [!pegadinha] Confederação e sindicato não se confundem
 > A contribuição confederativa não é obrigatória para o trabalhador não filiado, ainda que tenha sido aprovada em assembleia. A banca costuma dizer que "a assembleia pode impor a contribuição a toda a categoria"; isso valia no regime anterior e hoje é inconstitucional.
@@ -169,7 +169,7 @@ O art. 11 trata da representação **na empresa**. Acima de duzentos empregados,
 
 ## Empregados domésticos
 
-Até 2013, o trabalhador doméstico tinha apenas uma fração dos direitos do art. 7º. A **Emenda Constitucional 72/2013** deu nova redação ao parágrafo único e ampliou o catálogo, e a **Lei Complementar 150/2015** regulamentou a matéria. O resultado é um regime próprio, com 22 direitos assegurados, alguns de aplicação imediata e outros condicionados.
+Até 2013, o trabalhador doméstico tinha apenas uma fração dos direitos do art. 7º. A **Emenda Constitucional 72/2013** deu nova redação ao parágrafo único e ampliou o catálogo, e a **Lei Complementar 150/2015** regulamentou a matéria. O resultado é um regime próprio, com 25 incisos do art. 7º assegurados (18 de aplicação direta e 7 dependentes de lei), alguns de aplicação imediata e outros condicionados. O antigo parágrafo único é hoje o § 1º do art. 7º, por força da EC 141/2026.
 
 O parágrafo único lista os incisos aplicáveis. A divisão é o que a prova cobra, e ela tem uma lógica: os direitos ligados a salário, jornada, férias e proteção da família foram assegurados direto; os que dependem de estrutura (FGTS, seguro-desemprego, seguro-acidente, creche) ficaram condicionados à lei e à simplificação tributária.
 
@@ -177,7 +177,7 @@ A comparação com o trabalhador urbano e rural ajuda a fixar o alcance da emend
 
 | Grupo | Como funciona | Direitos incluídos |
 | --- | --- | --- |
-| Aplicação direta | Valem desde a emenda, sem depender de regulamentação | Salário mínimo, irredutibilidade, 13º, jornada normal, repouso, hora extra, férias com terço, licença-gestante, aviso prévio, aposentadoria e proteção contra discriminação |
+| Aplicação direta | Valem desde a emenda, sem depender de regulamentação | Salário mínimo, irredutibilidade, 13º, jornada normal, repouso, hora extra, férias com terço, licença-gestante, aviso prévio, aposentadoria, redução de riscos, reconhecimento das convenções e acordos coletivos (XXVI), proibição de discriminação e de trabalho do menor |
 | Dependem de lei | Exigem regulamentação e simplificação tributária | Proteção contra dispensa arbitrária, seguro-desemprego, FGTS, adicional noturno, salário-família, creche e seguro-acidente |
 
 A LC 150/2015 deu corpo ao segundo grupo. O FGTS do doméstico é recolhido em conta específica, com alíquota reduzida e depósito compensatório para a dispensa sem justa causa. O seguro-desemprego é de um salário mínimo, em até três parcelas, para quem trabalhou pelo menos quinze meses nos últimos dois anos. O adicional noturno segue o percentual legal, e o intervalo para repouso e alimentação é de uma a duas horas.
@@ -203,7 +203,7 @@ Três direitos do art. 7º ficaram de fora do regime doméstico e costumam apare
 > [!atencao] O que mudou e o que não mudou
 > A EC 72/2013 igualou o doméstico ao trabalhador urbano em vários pontos, mas não em todos. Continuam fora a insalubridade, a participação nos lucros e a estabilidade do dirigente sindical nos moldes do art. 8º. O regime é próprio, e a lista do parágrafo único é fechada.
 
-Um detalhe de organização ajuda: o doméstico não pode ser transferido para outro empregador, não tem jornada em turno ininterrupto de revezamento e não participa de negociação coletiva por categoria econômica. O sindicato dos domésticos existe para representação, mas a negociação típica se dá com cada família.
+Um detalhe de organização ajuda: o doméstico não pode ser transferido para outro empregador, não tem assegurada a jornada em turno ininterrupto de revezamento, mas tem reconhecidas as convenções e os acordos coletivos de trabalho (art. 7º, XXVI).
 
 ## Mapa da seção
 

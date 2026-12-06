@@ -85,13 +85,18 @@ O art. 39, § 3º, da Constituição assegura aos ocupantes de cargo público ga
 - Gratificação natalina calculada com base na remuneração integral de dezembro.
 - Retribuição financeira adicional para o trabalho realizado em horário noturno.
 - Salário-família em favor dos dependentes do servidor de baixa renda.
-- Limite de jornada normal fixado em 8 horas diárias e 44 horas por semana.
-- Descanso semanal remunerado, preferencialmente aos domingos.
+- Jornada normal de até 8 horas diárias e 40 semanais (EC 141/2026), com transição: 42 horas a partir de 16/12/2026 e 40 horas a partir de 16/12/2027.
+- Repouso semanal remunerado de dois dias, um deles preferencialmente aos domingos (EC 141/2026, exigível a partir de 16/12/2026).
 - Adicional de horas extras de pelo menos 50% sobre a hora regular.
 - Férias remuneradas anuais acrescidas de um terço do valor mensal.
 - Licença de maternidade remunerada de no mínimo 120 dias para a servidora.
 - Licença remunerada para o pai por ocasião do nascimento do filho.
+- Proteção do mercado de trabalho da mulher (inciso XX).
 - Normas de segurança e saúde no trabalho para reduzir riscos operacionais.
+- Vedação de salários, funções ou critérios de admissão diferentes por motivo de sexo, idade, cor ou estado civil (inciso XXX).
+
+> [!atencao] Jornada e repouso mudaram em 2026
+> Até a EC 141/2026 (publicada em 16/10/2026), o art. 7º previa 44 horas semanais e um dia de repouso, preferencialmente aos domingos; as 44 horas valem até 15/12/2026. Confira a data de corte do seu edital.
 
 O STF consolidou no **Tema 900** que nenhum servidor pode receber remuneração total menor que o salário mínimo. Essa garantia incide inclusive sobre jornadas semanais inferiores à jornada padrão.
 

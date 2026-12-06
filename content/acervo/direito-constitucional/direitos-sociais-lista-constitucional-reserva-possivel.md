@@ -31,7 +31,7 @@ Essa origem histórica explica o vocabulário. Os direitos de primeira dimensão
 
 ### A lista do art. 6º
 
-O art. 6º é um rol **aberto na prática e fechado no texto**: a Constituição lista os direitos, e novas prestações entram por emenda. É o caso da moradia, incluída pela Emenda Constitucional 26/2000, e do transporte, incluído pela Emenda Constitucional 90/2015. Guarde essas duas, porque são as alterações mais cobradas em prova.
+O art. 6º é um rol **aberto na prática e fechado no texto**: a Constituição lista os direitos, e novas prestações entram por emenda. É o caso da moradia (EC 26/2000), da alimentação (EC 64/2010) e do transporte (EC 90/2015). Guarde essas três. A EC 114/2021 acrescentou ainda o parágrafo único: renda básica familiar para o brasileiro em vulnerabilidade social, em programa permanente de transferência de renda.
 
 A lista atual tem onze itens. Vale guardar o texto, porque a banca cobra a falta de um deles.
 
@@ -47,7 +47,7 @@ sobre a natureza do direito.
 | --- | --- | --- |
 | Educação | Serviço público universal | Dever do Estado e da família (art. 205) |
 | Saúde | Serviço de acesso universal e igualitário | Dever do Estado (art. 196) |
-| Alimentação | Política de segurança alimentar | Incluída no rol de 1988 |
+| Alimentação | Política de segurança alimentar | Incluída pela EC 64/2010 |
 | Trabalho | Proteção da relação de emprego | Detalhado no art. 7º |
 | Moradia | Habitação e regularização fundiária | Incluída pela EC 26/2000 |
 | Transporte | Mobilidade urbana e coletiva | Incluída pela EC 90/2015 |
@@ -59,8 +59,8 @@ sobre a natureza do direito.
 
 A lista termina com a expressão "na forma desta Constituição". Ela parece detalhe, mas não é: significa que o direito social existe como **direito constitucional** e que o seu modo de entrega é definido pelos artigos seguintes. O direito à saúde é universal, e o artigo 199 admite a participação da iniciativa privada em caráter complementar. O direito à previdência é contributivo, e o artigo 201 fixa os requisitos. Quem lê a lista sem os artigos de regência erra as questões de detalhe.
 
-> [!atencao] Moradia e transporte entraram por emenda
-> O art. 6º original de 1988 não tinha moradia nem transporte. Moradia veio pela EC 26/2000; transporte, pela EC 90/2015. Se a questão afirmar que a moradia já estava no texto original, está errada. Se afirmar que o transporte é direito social, está certa.
+> [!atencao] Moradia, alimentação e transporte entraram por emenda
+> O art. 6º original de 1988 não tinha moradia, alimentação nem transporte. Moradia veio pela EC 26/2000; alimentação, pela EC 64/2010; transporte, pela EC 90/2015. Se a questão afirmar que a moradia já estava no texto original, está errada. Se afirmar que o transporte é direito social, está certa.
 
 ### Direitos sociais e direitos fundamentais
 
@@ -195,7 +195,7 @@ A distinção entre o que é exigível de imediato e o que depende de implementa
 
 | Tema | Regra que decide a questão | Onde está |
 | --- | --- | --- |
-| Lista de direitos sociais | Onze itens; moradia (EC 26/2000) e transporte (EC 90/2015) | Art. 6º |
+| Lista de direitos sociais | Onze itens; moradia (EC 26/2000), alimentação (EC 64/2010) e transporte (EC 90/2015) | Art. 6º |
 | Aplicação imediata | Direitos sociais são direitos fundamentais | Art. 5º, § 1º |
 | Saúde | Para todos, sem contribuição | Arts. 196 a 200 |
 | Previdência | Contributiva e de filiação obrigatória | Arts. 201 e 202 |
@@ -207,7 +207,7 @@ A distinção entre o que é exigível de imediato e o que depende de implementa
 ### Para fixar
 
 - O art. 6º lista onze direitos sociais e termina com "na forma desta Constituição", que remete aos artigos de detalhe.
-- Moradia entrou pela EC 26/2000; transporte, pela EC 90/2015.
+- Moradia entrou pela EC 26/2000; alimentação, pela EC 64/2010; transporte, pela EC 90/2015.
 - Direitos sociais são direitos fundamentais e têm aplicação imediata (art. 5º, § 1º).
 - Saúde é universal e não contributiva; previdência é contributiva; assistência é não contributiva e para quem necessitar.
 - A seguridade social reúne saúde, previdência e assistência, com objetivos do art. 194, parágrafo único.

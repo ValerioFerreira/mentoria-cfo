@@ -77,9 +77,9 @@ Ao penetrar na matriz mitocondrial, cada piruvato passa por uma etapa preparató
 - O piruvato (3C) perde um átomo de carbono sob a forma de **dióxido de carbono (CO₂)**. Elétrons liberados reduzem mais um NAD⁺ a NADH.
 - O fragmento restante de dois carbonos combina-se com a **coenzima A (CoA)**, formando a molécula de **Acetil-CoA**. Como a glicose originou dois piruvatos, essa etapa produz 2 Acetil-CoA, 2 CO₂ e 2 NADH.
 
-O **Ciclo de Krebs** (também denominado ciclo do ácido cítrico) processa-se inteiramente na **matriz mitocondrial**:
+O **Ciclo de Krebs** (também denominado ciclo do ácido cítrico) processa-se na **matriz mitocondrial**:
 1. O grupo acetila (2C) do Acetil-CoA transfere-se para o oxaloacetato (com 4 carbonos), sintetizando o **citrato (com 6 carbonos)**. A coenzima A é liberada para novo ciclo.
-2. Em uma sequência de oito reações catalisadas por enzimas solúveis, o citrato é oxidado e descarboxilado. Dois átomos de carbono são expelidos sob a forma de duas moléculas de CO₂.
+2. Em uma sequência de oito reações catalisadas por enzimas (quase todas solúveis na matriz; a succinato desidrogenase fica presa à membrana interna), o citrato é oxidado e descarboxilado. Dois átomos de carbono são expelidos sob a forma de duas moléculas de CO₂.
 3. A energia liberada transfere elétrons para coenzimas transportadoras. Para cada Acetil-CoA que entra no ciclo, formam-se **3 NADH** e **1 FADH₂**.
 4. Ocorre ainda a síntese direta de **uma molécula de GTP** (bioequivalente ao ATP) por fosforilação ao nível do substrato.
 5. Ao término da via, o oxaloacetato é regenerado, permitindo reiniciar o ciclo com outra unidade de Acetil-CoA.
@@ -131,7 +131,7 @@ flowchart TD
 
 Na fermentação lática, as duas moléculas de piruvato recebem diretamente os elétrons e hidrogênios do NADH, convertendo-se em **duas moléculas de lactato (ácido lático)** com três carbonos cada.
 - Não há liberação de gás carbônico (CO₂).
-- **Importância fisiológica no músculo humano**: durante exercícios extenuantes ou salvamentos intensos, o suprimento de oxigênio torna-se insuficiente nos músculos esqueléticos. Os miócitos realizam fermentação lática temporária para gerar ATP rápido. O acúmulo de lactato dissocia-se em íons H⁺, acidificando o meio intracelular e provocando a **fadiga muscular aguda**. No repouso posterior, o lactato vai para o fígado pelo sangue e é reconvertido em glicose no **Ciclo de Cori**.
+- **Importância fisiológica no músculo humano**: durante exercícios extenuantes ou salvamentos intensos, o suprimento de oxigênio torna-se insuficiente nos músculos esqueléticos. Os miócitos realizam fermentação lática temporária para gerar ATP rápido. Esse esforço coincide com a **fadiga muscular aguda**, mas a ideia antiga de que o ácido lático acumulado causa a fadiga e a dor muscular é hoje contestada pela pesquisa; o lactato é removido do músculo pelo sangue. No repouso posterior, o lactato vai para o fígado pelo sangue e é reconvertido em glicose no **Ciclo de Cori**.
 - **Aplicações na biotecnologia de alimentos**: bactérias láticas (como *Lactobacillus*) fermentam a lactose do leite, produzindo ácido lático que coagula as proteínas lácteas, permitindo a fabricação de iogurtes e queijos.
 
 ### Fermentação alcoólica

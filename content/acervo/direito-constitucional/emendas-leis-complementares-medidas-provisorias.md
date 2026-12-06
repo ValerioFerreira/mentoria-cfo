@@ -160,7 +160,7 @@ A MP não pode tratar de certos assuntos (art. 62, § 1º):
 - matéria reservada à lei complementar;
 - tema já disciplinado em projeto de lei aprovado pelo Congresso e pendente de sanção ou veto.
 
-Há ainda uma vedação do art. 246: não se pode usar MP para regulamentar artigo da Constituição alterado por emenda promulgada a partir de 1995.
+Há ainda uma vedação do art. 246: não se pode usar MP para regulamentar artigo da Constituição cuja redação tenha sido alterada por emenda promulgada entre 1º de janeiro de 1995 e 11 de setembro de 2001 (data da EC 32), inclusive.
 
 > [!bizu] Matérias vedadas
 > Agrupe em quatro blocos: **direitos políticos e eleições** (nacionalidade, cidadania, partidos, eleitoral); **direito penal e processos** (penal, processual penal e processual civil); **organização e dinheiro** (Judiciário, MP, orçamento, bloqueio de poupança); e **conflitos de espécie** (lei complementar e projeto já aprovado e pendente de sanção).
@@ -171,7 +171,7 @@ O prazo de vigência da MP é de **60 dias**, prorrogável **uma vez** por igual
 
 1. A **comissão mista** de deputados e senadores examina a MP e emite parecer.
 2. A votação **começa pela Câmara**.
-3. Se a MP não for apreciada em **45 dias**, entra em **regime de urgência** em cada Casa: ficam sobrestadas, ou "trancadas", as demais deliberações legislativas da Casa em que ela estiver, até que seja votada.
+3. Se a MP não for apreciada em **45 dias**, entra em **regime de urgência** em cada Casa: ficam sobrestadas, ou "trancadas", as demais deliberações legislativas da Casa em que ela estiver, até que seja votada. O STF (MS 27.931, 2017) restringiu o sobrestamento aos projetos sobre matérias que possam ser tratadas por MP: PEC, lei complementar, resolução e decreto legislativo continuam tramitando.
 4. Se o Congresso rejeitar a MP ou deixar passar o prazo, ela **perde a eficácia desde a edição**, e o Congresso deve disciplinar por decreto legislativo as relações jurídicas surgidas. Se o decreto não for editado em 60 dias, as relações constituídas durante a vigência da MP permanecem regidas por ela (art. 62, § 11).
 5. Se o Congresso alterar o texto, aprova um **projeto de lei de conversão**, que vai à sanção. A MP continua integralmente em vigor até a sanção ou o veto do projeto (art. 62, § 12).
 

@@ -178,3 +178,8 @@
 - CORRIGIDO [ALTA] Súber como sinônimo de periderme — prova: https://openstax.org/books/biology-2e/pages/30-2-stems (link da auditoria, não reaberto; periderme = súber + felogênio + feloderme, definição padrão) — linha da tabela corrigida.
 - CORRIGIDO [BAIXA] Pesquisa "não depende de autorização prévia" sem as exceções — prova: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13123.htm (art. 13: autorização prévia, a critério da União, em área de segurança nacional e em águas jurisdicionais/plataforma/ZEE) — "em regra" + exceções do art. 13.
 - Aviso antigo do validador (1496 palavras, acima da faixa) já existia antes (acréscimo de ~35 palavras).
+
+## `biologia/bioenergetica-celular-respiracao-fermentacao-fotossintese`
+- CORRIGIDO [ALTA] Lactato/H⁺ como causa da fadiga aguda — prova: https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen ("more recent research disputes this hypothesis") — frase reescrita: fadiga coincide com o esforço; a tese de que o ácido lático a causa é contestada.
+- CORRIGIDO [BAIXA] Todas as enzimas do Krebs solúveis na matriz — prova: https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle (succinato desidrogenase na membrana interna) — ressalva na etapa 2 e "inteiramente" retirado.
+- Fixação com 2 questões (aviso antigo, não alterado).

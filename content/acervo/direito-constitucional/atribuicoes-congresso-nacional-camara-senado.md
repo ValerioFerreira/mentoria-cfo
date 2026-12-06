@@ -120,14 +120,14 @@ O texto constitucional enumera ainda outras atribuições sem sanção:
 O art. 50 disciplina os mecanismos diretos de fiscalização exercidos pela Câmara dos Deputados, pelo Senado Federal e por suas respectivas comissões parlamentares:
 
 > [!lei] Art. 50, caput e § 2º, da Constituição Federal de 1988
-> A Câmara dos Deputados e o Senado Federal, ou qualquer de suas Comissões, poderão convocar Ministro de Estado ou quaisquer titulares de órgãos diretamente subordinados à Presidência da República para prestarem, pessoalmente, informações sobre assunto previamente determinado, importando crime de responsabilidade a ausência sem justificação adequada.
+> A Câmara dos Deputados e o Senado Federal, ou qualquer de suas Comissões, poderão convocar Ministro de Estado, quaisquer titulares de órgãos diretamente subordinados à Presidência da República ou o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços para prestarem, pessoalmente, informações sobre assunto previamente determinado, importando crime de responsabilidade a ausência sem justificação adequada.
 > [...]
 > § 2º As Mesas da Câmara dos Deputados e do Senado Federal poderão encaminhar pedidos escritos de informações a Ministros de Estado ou a qualquer das pessoas referidas no caput deste artigo, importando em crime de responsabilidade a recusa, ou o não atendimento, no prazo de trinta dias, bem como a prestação de informações falsas.
 
 A Emenda Constitucional nº 132/2023 inseriu expressamente a autoridade máxima encarregada da gestão colegiada do IBS no rol de autoridades sujeitas à convocação e pedidos formais de informação parlamentar.
 
 > [!atencao]
-> Impossibilidade de convocar o Chefe do Executivo: a prerrogativa parlamentar de convocação restringe-se a Ministros de Estado e titulares de órgãos subordinados à Presidência. Nem o Plenário nem as comissões da Câmara ou do Senado possuem competência para convocar o próprio Presidente da República ou Governadores para depor obrigatoriamente perante o Legislativo, sob pena de violação à independência e harmonia dos Poderes da República.
+> Impossibilidade de convocar o Chefe do Executivo: a prerrogativa parlamentar de convocação restringe-se a Ministros de Estado, titulares de órgãos diretamente subordinados à Presidência e ao Presidente do Comitê Gestor do IBS (EC 132/2023). Nem o Plenário nem as comissões da Câmara ou do Senado possuem competência para convocar o próprio Presidente da República ou Governadores para depor obrigatoriamente perante o Legislativo, sob pena de violação à independência e harmonia dos Poderes da República.
 
 ## Atribuições privativas da Câmara dos Deputados (art. 51)
 

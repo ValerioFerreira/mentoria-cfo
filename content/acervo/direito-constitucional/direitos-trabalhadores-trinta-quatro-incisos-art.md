@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "direito-constitucional/a04/s02", "partes": "todas"}]
 blocos: [{"titulo": "Quem é o destinatário do art. 7º", "trecho": "direito-constitucional/a04/s02"}, {"titulo": "O mapa dos trinta e quatro incisos", "trecho": "direito-constitucional/a04/s02"}, {"titulo": "Normas de eficácia plena e normas que dependem de lei", "trecho": "direito-constitucional/a04/s02"}, {"titulo": "O militar e o art. 7º", "trecho": "direito-constitucional/a04/s02"}, {"titulo": "O que a banca cobra", "trecho": "direito-constitucional/a04/s02"}]
 ---
-O art. 7º é o artigo mais longo da Constituição em matéria de direitos individuais do trabalhador: são trinta e quatro incisos, mais o parágrafo único que trata dos domésticos. Nenhuma prova cobra os trinta e quatro; a banca escolhe uns dez e cobra o detalhe. Esta seção organiza o artigo por blocos temáticos, para que você saiba onde procurar cada regra, e destaca os números que decidem questão: 44 horas, 8 horas, 50%, um terço, 120 dias, 5 anos, 16 anos. Os direitos coletivos (arts. 8º a 11) e o regime dos domésticos têm seção própria.
+O art. 7º é o artigo mais longo da Constituição em matéria de direitos individuais do trabalhador: são trinta e quatro incisos, mais o § 1º (antigo parágrafo único, renumerado pela EC 141/2026), que trata dos domésticos. Nenhuma prova cobra os trinta e quatro; a banca escolhe uns dez e cobra o detalhe. Esta seção organiza o artigo por blocos temáticos, para que você saiba onde procurar cada regra, e destaca os números que decidem questão: 44 horas, 8 horas, 50%, um terço, 120 dias, 5 anos, 16 anos. Os direitos coletivos (arts. 8º a 11) e o regime dos domésticos têm seção própria.
 
 > [!objetivos]
 > - Situar o art. 7º no capítulo dos direitos sociais e identificar seu destinatário.
@@ -105,11 +105,11 @@ A tabela reúne os números e as vedações do bloco.
 
 ### Jornada e descanso
 
-O inciso XIII fixa a jornada normal em **oito horas por dia e quarenta e quatro na semana**, e permite duas alterações: compensação de horários e redução da jornada, ambas mediante **acordo ou convenção coletiva**. A compensação é o banco de horas; a redução é a jornada menor, que pode vir de norma coletiva ou de lei. Repare que a Constituição não proíbe jornada maior: ela fixa o padrão normal e deixa o excedente para a hora extra.
+O inciso XIII, com a EC 141/2026, fixa a jornada normal em **oito horas por dia e quarenta na semana** (transição: 44 horas até 15/12/2026, 42 a partir de 16/12/2026 e 40 a partir de 16/12/2027), e permite duas alterações: compensação de horários e redução da jornada, ambas mediante **acordo ou convenção coletiva**. A compensação é o banco de horas; a redução é a jornada menor, que pode vir de norma coletiva ou de lei. Repare que a Constituição não proíbe jornada maior: ela fixa o padrão normal e deixa o excedente para a hora extra.
 
 O inciso XIV trata dos **turnos ininterruptos de revezamento**, com jornada de **seis horas**, salvo negociação coletiva. A ressalva "salvo negociação coletiva" já constava do texto original de 1988 e é muito cobrada: a prorrogação em turno ininterrupto depende de norma coletiva, não de decisão do empregador.
 
-O **repouso semanal remunerado** (inciso XV) deve cair de preferência no domingo, sem obrigação absoluta. O comércio abre aos domingos e compensa a folga em outro dia, e a Constituição admite esse arranjo.
+O **repouso semanal remunerado** (inciso XV) passa a ser de **dois dias**, um deles de preferência no domingo, sem obrigação absoluta (EC 141/2026, a partir de 16/12/2026; antes, era um dia). O comércio abre aos domingos e compensa a folga em outro dia, e a Constituição admite esse arranjo.
 
 A **hora extra** (inciso XVI) é remunerada com acréscimo de, no mínimo, **cinquenta por cento** sobre o valor normal. "No mínimo" significa que norma coletiva pode fixar percentual maior, nunca menor.
 
@@ -120,7 +120,7 @@ As **férias** (inciso XVII) são anuais e pagas com acréscimo de pelo menos **
 
 ### Família, maternidade e infância
 
-A **licença à gestante** (inciso XVIII) dura **120 dias**, com manutenção do emprego e da remuneração. A licença-paternidade (inciso XIX) tem prazo definido em lei e, enquanto a lei não vem, o ADCT fixa **cinco dias**. Programas de empresa cidadã ampliam a licença, mas a regra constitucional é essa.
+A **licença à gestante** (inciso XVIII) dura **120 dias**, com manutenção do emprego e da remuneração. A licença-paternidade (inciso XIX) tem prazo definido em lei: a Lei 15.371/2026, em vigor em 1º/1/2027, fixa **10 dias** em 2027, **15** em 2028 e **20** em 2029 (estes condicionados à meta fiscal). Até 31/12/2026 valem os **cinco dias** do ADCT. Programas de empresa cidadã ampliam a licença.
 
 O inciso XX protege o **mercado de trabalho da mulher** por incentivos específicos. Ele é frequentemente lido em conjunto com o inciso XXX, que proíbe diferença de salário, de função e de critério de admissão por motivo de **sexo, cor, idade** ou **estado civil**. A Lei 14.611/2023 deu efetividade a essa proibição, com relatórios de transparência salarial e multas para desigualdade injustificada.
 
@@ -129,12 +129,12 @@ O inciso XXV garante **creche e pré-escola gratuitas** para filhos e dependente
 | Direito | Número | Observação |
 | --- | --- | --- |
 | Licença-gestante | 120 dias | Sem prejuízo de emprego e salário |
-| Licença-paternidade | 5 dias (ADCT) | Até lei regulamentar |
+| Licença-paternidade | 10 dias em 2027; 15 em 2028; 20 em 2029 | Lei 15.371/2026 (5 dias do ADCT até 2026) |
 | Creche e pré-escola | Até 5 anos | Redação da EC 53/2006 |
 | Proteção do mercado da mulher | Incentivos | Art. 7º, XX |
 
-> [!atencao] Cinco dias não é regra legal, é regra transitória
-> Enquanto não houver lei regulamentando a licença-paternidade, aplica-se o ADCT, art. 10, § 1º: cinco dias. A banca costuma dizer que a Constituição fixa "cinco dias" no inciso XIX; o inciso manda seguir a lei, e o prazo vem do ato das disposições transitórias.
+> [!atencao] Os cinco dias eram regra transitória
+> O inciso XIX manda seguir a lei. Até 31/12/2026 vale o ADCT, art. 10, § 1º (cinco dias); a partir de 1º/1/2027, a Lei 15.371/2026 (10 dias em 2027). Confira a data de corte do seu edital.
 
 ### Estabilidade, despedida e aviso prévio
 
@@ -188,15 +188,15 @@ A tabela reúne os casos que a doutrina aponta como dependentes de regulamentaç
 O adicional de **insalubridade e periculosidade** tem regulamentação na Consolidação das Leis do Trabalho; a **penosidade** é a parte que aguarda lei. É por isso que provas dizem que o adicional de penosidade "depende de regulamentação" e que os demais "são autoaplicáveis".
 
 > [!esquema] Três camadas do art. 7º
-> - **Números que não mudam**: 8 horas, 44 semanais, 50% de adicional, um terço de férias, 120 dias de licença, 30 dias de aviso, 5 e 2 anos de prescrição, 14, 16 e 18 anos de idade.
+> - **Números que não mudam**: 8 horas, 40 semanais (com transição), 50% de adicional, um terço de férias, 120 dias de licença, 30 dias de aviso, 5 e 2 anos de prescrição, 14, 16 e 18 anos de idade.
 > - **Vedações**: vinculação do mínimo, redução de salário fora de norma coletiva, discriminação por sexo, idade, cor, estado civil ou deficiência.
 > - **Dependem de lei**: proteção contra despedida arbitrária, penosidade, automação e incentivos à mulher.
 
 ## O militar e o art. 7º
 
-Para o militar, a resposta é direta: o art. 7º não se aplica ao militar. O vínculo não é de emprego, é de **natureza estatutária e hierárquica**, disciplinado pela Constituição e pelo estatuto da corporação. Não há contrato de trabalho, não há FGTS, não há seguro-desemprego e não há negociação coletiva.
+Para o militar, só se aplicam do art. 7º os incisos VIII, XII, XVII, XVIII, XIX e XXV (CF, art. 142, § 3º, VIII, estendido aos militares estaduais pelo art. 42, § 1º): 13º salário, salário-família, férias com um terço, licença-gestante, licença-paternidade e creche. Os demais incisos não alcançam o militar. O vínculo não é de emprego, é de **natureza estatutária e hierárquica**, disciplinado pela Constituição e pelo estatuto da corporação. Não há contrato de trabalho, não há FGTS, não há seguro-desemprego e não há negociação coletiva.
 
-A Constituição reforça essa exclusão em dois pontos. O art. 142, § 3º, IV, proíbe ao militar a **sindicalização e a greve**. O art. 42 cuida dos militares dos estados e do Distrito Federal e remete à lei estadual o regime, com as regras de inatividade e de remuneração. O estatuto federal dos militares (Lei 6.880/1980) serve de modelo, mas cada estado edita o seu.
+A Constituição reforça a exclusão dos demais incisos em dois pontos. O art. 142, § 3º, IV, proíbe ao militar a **sindicalização e a greve**. O art. 42 cuida dos militares dos estados e do Distrito Federal e remete à lei estadual o regime, com as regras de inatividade e de remuneração. O estatuto federal dos militares (Lei 6.880/1980) serve de modelo, mas cada estado edita o seu.
 
 Na prática, a consequência é que vantagens como adicional de insalubridade, adicional noturno ou hora extra não entram pela porta do art. 7º. Elas dependem de previsão no estatuto ou em lei específica, e muitas vezes têm nome e cálculo próprios, como o adicional de tempo de serviço e as gratificações por atividade. A banca explora isso ao afirmar que o militar estadual tem direito ao adicional de insalubridade "por força do art. 7º, XXIII": o fundamento está errado, ainda que a vantagem exista na lei estadual.
 
@@ -208,13 +208,13 @@ Na prática, a consequência é que vantagens como adicional de insalubridade, a
 
 ## O que a banca cobra
 
-O padrão é sempre o mesmo: um número certo trocado por outro, ou uma exceção transformada em regra. As trocas mais comuns são 44 por 40 horas, 50% por 100% no adicional de hora extra, um terço por metade nas férias, cinco por seis anos na prescrição, 18 por 16 anos no trabalho noturno e 120 por 180 dias na licença-gestante.
+O padrão é sempre o mesmo: um número certo trocado por outro, ou uma exceção transformada em regra. As trocas mais comuns são as horas semanais (44, 42 ou 40, conforme a data da transição), 50% por 100% no adicional de hora extra, um terço por metade nas férias, cinco por seis anos na prescrição, 18 por 16 anos no trabalho noturno e 120 por 180 dias na licença-gestante.
 
-Há também as trocas de **natureza**. A PLR vira salário; o seguro-acidente vira substituto da indenização; a licença-paternidade vira regra constitucional de cinco dias em vez de norma transitória; a despedida arbitrária vira dependente de lei ordinária.
+Há também as trocas de **natureza**. A PLR vira salário; o seguro-acidente vira substituto da indenização; a licença-paternidade vira regra constitucional de prazo fixo, quando o inciso remete à lei; a despedida arbitrária vira dependente de lei ordinária.
 
 | Número | Regra correta |
 | --- | --- |
-| 8 e 44 | Jornada diária e semanal |
+| 8 e 40 | Jornada diária e semanal (EC 141/2026, com transição) |
 | 6 | Turno ininterrupto de revezamento |
 | 50% | Adicional mínimo de hora extra |
 | 1/3 | Acréscimo de férias |
@@ -224,15 +224,15 @@ Há também as trocas de **natureza**. A PLR vira salário; o seguro-acidente vi
 | 14, 16 e 18 | Aprendiz, trabalho comum e trabalho noturno ou insalubre |
 
 > [!pegadinha] "No mínimo" é parte da regra
-> O adicional de hora extra é "no mínimo 50%" e a jornada é "não superior a 8 e 44". As expressões permitem melhoria por norma coletiva. Questão que afirma "a Constituição fixa exatamente 50%" perde o "no mínimo" e erra.
+> O adicional de hora extra é "no mínimo 50%" e a jornada é "não superior a 8 e 40". As expressões permitem melhoria por norma coletiva. Questão que afirma "a Constituição fixa exatamente 50%" perde o "no mínimo" e erra.
 
 ## Mapa da seção
 
 | Bloco | Incisos | Regra central | Pegadinha frequente |
 | --- | --- | --- | --- |
 | Salário | IV a XII | Mínimo por lei, irredutibilidade, PLR fora do salário | PLR como salário; retenção sem dolo |
-| Jornada | XIII a XVII | 8/44, 6 em turno, 50%, férias + 1/3 | Turno prorrogado sem norma coletiva |
-| Família | XVIII a XX, XXV | 120 dias, 5 dias, creche até 5 anos | Licença-paternidade como regra do inciso |
+| Jornada | XIII a XVII | 8/40 (com transição), 6 em turno, 50%, férias + 1/3 | Turno prorrogado sem norma coletiva |
+| Família | XVIII a XX, XXV | 120 dias, paternidade pela Lei 15.371/2026, creche até 5 anos | Licença-paternidade como regra do inciso |
 | Despedida | I a III, XXI | Lei complementar, FGTS, aviso proporcional | Lei ordinária; aviso fixo |
 | Saúde | XXII, XXIII, XXVIII | Redução de riscos, adicionais, seguro cumulativo | Seguro que exclui indenização |
 | Igualdade | XXX a XXXIII | Sexo, idade, cor, deficiência, manual/técnico | Idades do trabalho do menor |
@@ -246,8 +246,8 @@ Há também as trocas de **natureza**. A PLR vira salário; o seguro-acidente vi
 - Salário mínimo é fixado em lei, unificado, e é vedada sua vinculação para qualquer fim.
 - Salário só se reduz por convenção ou acordo coletivo.
 - A PLR é desvinculada da remuneração; a retenção de salário só é crime se dolosa.
-- Jornada normal: 8 horas diárias e 44 semanais; turno ininterrupto: 6 horas, salvo norma coletiva.
+- Jornada normal: 8 horas diárias e 40 semanais (EC 141/2026; 42 a partir de 16/12/2026 e 40 a partir de 16/12/2027); turno ininterrupto: 6 horas, salvo norma coletiva.
 - Hora extra tem adicional mínimo de 50%; férias têm acréscimo de pelo menos um terço.
-- Licença-gestante de 120 dias; licença-paternidade de 5 dias vem do ADCT; creche até 5 anos.
+- Licença-gestante de 120 dias; licença-paternidade de 10 dias em 2027 (Lei 15.371/2026; 5 dias do ADCT até 2026); creche até 5 anos.
 - Despedida arbitrária depende de lei complementar; aviso prévio é proporcional, mínimo de 30 dias.
 - Créditos trabalhistas prescrevem em 5 anos, com limite de 2 anos após a extinção do contrato.

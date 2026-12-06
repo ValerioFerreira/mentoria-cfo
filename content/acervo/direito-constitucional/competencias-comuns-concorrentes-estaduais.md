@@ -79,6 +79,7 @@ O art. 24, inciso I, elenca os ramos do direito sujeitos à legislação concorr
 - **E**conômico.
 
 Além desses ramos basilares, o art. 24 contempla matérias cruciais para a sociedade:
+- Juntas comerciais (inciso III);
 - Custas dos serviços forenses (inciso IV);
 - Produção e consumo (inciso V);
 - Tutela ambiental, recursos florestais, caça, pesca, fauna e conservação do solo (inciso VI);
@@ -91,7 +92,7 @@ Além desses ramos basilares, o art. 24 contempla matérias cruciais para a soci
 - Assistência jurídica integral e Defensoria Pública (inciso XIII);
 - Amparo e promoção social de indivíduos com deficiência (inciso XIV);
 - Salvaguarda dos direitos da criança e do jovem (inciso XV);
-- Tarifas e preços públicos estaduais (inciso XVI).
+- Organização, garantias, direitos e deveres das polícias civis (inciso XVI).
 
 ```mermaid Ramos jurídicos privativos versus concorrentes
 flowchart LR
