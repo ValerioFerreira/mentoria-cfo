@@ -186,7 +186,7 @@ O **Teste F** de Snedecor verifica se duas variâncias populacionais independent
 
 F_calculado = s₁² / s₂².
 
-Por convenção no **Teste F**, posiciona-se a maior variância amostral no numerador para que o valor de F_calculado seja sempre maior ou igual a 1. Essa razão segue distribuição F com n₁ - 1 graus de liberdade no numerador e n₂ - 1 graus no denominador. Se a razão for significativamente maior que 1, o **Teste F** rejeita a hipótese de igualdade de variâncias.
+Sob igualdade das variâncias populacionais (e populações normais), essa razão segue distribuição F com n₁ - 1 graus de liberdade no numerador e n₂ - 1 no denominador. Por convenção prática, coloca-se a maior variância amostral no numerador, para que F_calculado seja maior ou igual a 1; os graus de liberdade acompanham a amostra: o do numerador é sempre o da amostra que ficou em cima. Nesse caso, no teste bilateral de nível alfa, compara-se F_calculado com o quantil superior de área alfa / 2 (e não alfa). Se a razão superar esse valor crítico, o **Teste F** rejeita a hipótese de igualdade de variâncias.
 
 Além disso, o **Teste F** é o instrumento central da Análise de Variância (ANOVA). Na ANOVA, o **Teste F** compara a variabilidade entre tratamentos com a variabilidade dentro dos tratamentos para testar a igualdade de três ou mais médias populacionais simultaneamente.
 

@@ -84,7 +84,7 @@ A tabela a seguir descreve os principais campos da Barra de Status do Impress e 
 
 O LibreOffice Impress preserva a tradicional **Barra de Menus** superior para acionamento de comandos operacionais:
 - **Menu Arquivo:** criação de novos documentos, abertura de apresentações existentes, salvamento (`Ctrl + S`), exportação direta em formato PDF e propriedades globais.
-- **Menu Exibir:** alternância de modos de visualização, ativação da Barra Lateral e acesso ao caminho *Mestre > Slide Mestre*.
+- **Menu Exibir:** alternância de modos de visualização, ativação da Barra Lateral e acesso ao comando *Slide mestre*.
 - **Menu Inserir:** adição de tabelas, imagens externas, formas geométricas, arquivos de mídia e hiperlinks (`Ctrl + K`).
 - **Menu Formatar:** ajustes tipográficos, espaçamento entre linhas, recuos de parágrafo e alinhamento de objetos visuais.
 - **Menu Ferramentas:** verificação ortográfica e gramatical (`F7`), gerenciamento de macros e opções personalizadas do usuário.
@@ -92,7 +92,7 @@ O LibreOffice Impress preserva a tradicional **Barra de Menus** superior para ac
 - **Menu Ajuda:** fornece manuais oficiais de operação, guias de usuário, atalhos de consulta rápida (`F1`) e informações de versão da suíte.
 
 ### A governança do Slide Mestre
-Acessado pelo caminho **Exibir > Mestre > Slide Mestre**, o Slide Mestre define a matriz estrutural básica de toda a apresentação. Elementos inseridos no slide mestre (como brasões, logomarcas, tipografias e rodapés) propagam-se compulsoriamente a todos os slides dependentes.
+Acessado pelo caminho **Exibir > Slide mestre**, o Slide Mestre define a matriz estrutural básica de toda a apresentação. Elementos inseridos no slide mestre (como brasões, logomarcas, tipografias e rodapés) propagam-se compulsoriamente a todos os slides dependentes.
 
 Diferentemente de ferramentas mais rígidas, o LibreOffice Impress admite a utilização de **múltiplos slides mestres** em um mesmo arquivo. Isso permite que seções distintas da apresentação adotem identidades visuais próprias com total independência.
 

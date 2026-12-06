@@ -135,13 +135,13 @@ O procedimento para identificação da moda depende da estrutura analítica da f
 | :--- | :--- | :--- |
 | Função estritamente decrescente | f'(x) < 0 em todo o intervalo | A moda coincide com o extremo inferior do suporte |
 | Função estritamente crescente | f'(x) > 0 em todo o intervalo | A moda coincide com o extremo superior do suporte |
-| Parábola com concavidade para baixo | Coeficiente quadrático negativo | Vértice da parábola ou média aritmética das raízes reais |
+| Parábola com concavidade para baixo | Coeficiente quadrático negativo | Vértice da parábola (média das raízes reais), se estiver dentro do suporte |
 | Parábola com concavidade para cima | Coeficiente quadrático positivo | Testar os dois extremos do intervalo e escolher o maior f(x) |
 | Curvas suaves diferenciáveis | Apresenta pontos de inflexão | Derivar, igualar a zero, f'(x) = 0, e conferir f''(x) < 0 |
 
 *Tabela 2: Métodos de localização da moda conforme a geometria da função densidade.*
 
-Para funções diferenciáveis gerais em intervalos abertos, a localização de candidatos a pontos de máximo envolve o cálculo da derivada primeira de f(x). Igualando a derivada a zero, f'(x) = 0, obtêm-se os pontos críticos da função. Para certificar-se de que o ponto crítico localizado trata-se de um ponto de máximo relativo e não de mínimo, aplica-se o teste da derivada segunda: se f''(x) < 0 no ponto crítico, a concavidade é voltada para baixo e o ponto representa um máximo local.
+Para funções diferenciáveis gerais em intervalos abertos, a localização de candidatos a pontos de máximo envolve o cálculo da derivada primeira de f(x). Igualando a derivada a zero, f'(x) = 0, obtêm-se os pontos críticos da função. Para certificar-se de que o ponto crítico localizado trata-se de um ponto de máximo relativo e não de mínimo, aplica-se o teste da derivada segunda: se f''(x) < 0 no ponto crítico, a concavidade é voltada para baixo e o ponto representa um máximo local. Como a moda é o máximo **global**, o último passo é comparar f nos pontos críticos que estão dentro do suporte com f nos extremos do suporte: a moda é o x que der o maior valor. O vértice da parábola, por exemplo, só é a moda se estiver dentro do suporte; se cair fora, a moda fica no extremo mais alto.
 
 > [!resolvido] Determinação de F.D.A., Mediana e Moda
 > Uma variável aleatória contínua X tem função densidade dada por:

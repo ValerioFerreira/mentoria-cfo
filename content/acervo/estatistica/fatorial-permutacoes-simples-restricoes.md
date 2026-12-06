@@ -54,7 +54,7 @@ Para valores pequenos, a memorização dos resultados acelera a resolução de q
 
 ### Abertura Recursiva e Simplificação de Frações Fatoriais
 
-O fatorial cresce de forma exponencial. Contudo, podemos reescrever qualquer fatorial interrompendo a multiplicação no termo desejado:
+O fatorial cresce muito depressa, mais rápido até que qualquer exponencial (como 2ⁿ ou 10ⁿ) a partir de certo n. Contudo, podemos reescrever qualquer fatorial interrompendo a multiplicação no termo desejado:
 - 7! = 7 · 6! = 7 · 6 · 5!
 - 10! = 10 · 9 · 8 · 7!
 - n! = n · (n - 1)! = n · (n - 1) · (n - 2)!

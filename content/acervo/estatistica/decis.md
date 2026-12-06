@@ -37,7 +37,7 @@ flowchart TD
     D["Divisão Decimal por Decis (D1 a D9)"]
     D --> D1["D1: Separa os 10% menores (P10)"]
     D --> D2["D2: Separa os 20% menores (P20)"]
-    D --> D5["D5: Separa os 50% centrais = Mediana = Q2 = P50"]
+    D --> D5["D5: Separa a metade inferior da superior = Mediana = Q2 = P50"]
     D --> D8["D8: Separa os 80% menores (P80)"]
     D --> D9["D9: Separa os 90% menores (P90)"]
 ```
@@ -148,7 +148,7 @@ flowchart TD
 flowchart TD
     D["Os Nove Decis (D1 a D9)"]
     D --> P["Partição Decimal<br>Dez partes de 10% com nove cortes"]
-    D --> EQ["Equivalência Central<br>D5 = Mediana = Q2 = P50 (50% dos dados)"]
+    D --> EQ["Equivalência Central<br>D5 = Mediana = Q2 = P50 (50% abaixo, 50% acima)"]
     D --> BR["Dados Brutos e sem Classes<br>Uso da posição k·n/10 no rol e na coluna fac"]
     D --> CL["Dados em Classes<br>Dk = linf + [ (k·n/10 - facant) / fi ] · h"]
 ```

@@ -195,3 +195,41 @@
 ## `estatistica/conceitos-fundamentais-funcao-densidade-probabilidade`
 - CORRIGIDO [MEDIA] P(X = c) = 0 justificado pela não enumerabilidade — prova: https://openstax.org/books/introductory-statistics-2e/pages/5-1-continuous-probability-functions (linha vertical tem largura zero) — justificativa trocada por área de largura zero.
 - CORRIGIDO [BAIXA] primitiva de 1/x sem módulo — prova: regra do cálculo (d/dx ln(abs(x)) = 1/x) — célula da tabela: ln(abs(x)), ou ln(x) quando x > 0.
+
+## `estatistica/comparacao-medias-teste-t-amostras-pareadas`
+- CORRIGIDO [MEDIA] H1 em mu1/mu2 dada como equivalente à diferença contra Delta_0 ≠ 0 — prova: álgebra (mu1 > mu2 só equivale a mu1 − mu2 > Delta_0 se Delta_0 = 0) — esclarecido que as formas com mu1, mu2 valem para Delta_0 = 0; descrições da rejeição passaram a falar em afastamento de Delta_0.
+- CORRIGIDO [BAIXA, era DUVIDA] arredondar k ao inteiro mais próximo "conservador"; t exato 11,62 — prova: conta (6/√(24/9)/√10 = 11,619; k menor ⇒ t crítico maior) — conservador só o truncamento; t = 11,62 com nota sobre 11,63.
+
+## `estatistica/decis`
+- CORRIGIDO [MEDIA] diagrama: D5 "separa os 50% centrais" — prova: https://openstax.org/books/introductory-statistics-2e/pages/2-3-measures-of-the-location-of-the-data (mediana divide os dados em metades; os 50% centrais ficam entre Q1 e Q3) — nó do diagrama e nó do Mapa da seção corrigidos.
+
+## `estatistica/desvio-padrao`
+- CORRIGIDO [MEDIA] regra empírica de 68% aplicada às estaturas assimétricas — prova: conta (média 166, σ ≈ 4,90; classes 162, 166 e 170 somam 32/40 = 80%) e https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data (regra só para dados em forma de sino) — frase passou a dizer que a regra não se aplica, com o percentual real.
+
+## `estatistica/distribuicao-binomial-negativa`
+- CORRIGIDO [MEDIA] "Para fixar": Binomial em toda amostra de tamanho fixo — prova: https://openstax.org/books/introductory-statistics-2e/pages/4-5-hypergeometric-distribution (sem reposição em população finita → Hipergeométrica) — item passou a citar as duas, como já faziam o bizu e o Mapa.
+
+## `estatistica/distribuicoes-amostrais-qui-quadrado-t-student`
+- CORRIGIDO [MEDIA] teste F: maior variância em cima sem trocar os graus de liberdade e nível alfa em vez de alfa/2 no bilateral — prova: https://www.itl.nist.gov/div898/handbook/eda/section3/eda359.htm (F = s1²/s2², gl N1−1 e N2−1; bilateral usa alfa/2) — parágrafo reescrito: gl acompanham a amostra do numerador; comparar com o quantil superior alfa/2.
+- CORRIGIDO [MEDIA, era DUVIDA] tec_1014348: figura com U dividindo por σ sem índice e V idêntica a L — prova: figura da questão aberta (q-img 780a47ed…) — questão retirada pelo axioma.
+- CORRIGIDO [ALTA] comentários das duas questões eram de outras questões — prova: enunciados no cache _pdf.json; conta (qui-quadrado(5): 5 e 10; gama α = 2, taxa 5: 0,4 e 0,08; soma 5,4 e 10,08 = B) — comentário e notas de tec_3037364 reescritos.
+- Questão retirada: tec_1014348 — enunciado ambíguo (figura). Seção ficou com 1 questão (menos de 3).
+
+## `estatistica/evento-complementar-axiomas`
+- CORRIGIDO [MEDIA] "Para fixar" atribui só à aditividade P(∅) = 0 e 0 ≤ P(A) ≤ 1 — prova: dedução (a tabela da própria seção usa P(A) ≥ 0 e P(A) = 1 − P(A')) — item passou a citar os axiomas envolvidos em cada propriedade.
+
+## `estatistica/funcao-distribuicao-acumulada-mediana-moda`
+- CORRIGIDO [MEDIA] método da moda para no máximo local e toma o vértice sem testar suporte e extremos — prova: método do intervalo fechado (OpenStax Calculus 1, seção 4.3: comparar pontos críticos e extremos) — acrescentado o passo de comparação com os extremos; linha da tabela exige vértice dentro do suporte. Exemplo resolvido (Mo = 0,5) conferido.
+
+## `estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas`
+- CORRIGIDO [MEDIA] fórmula de testes independentes aplicada aos pares ("mais de 26%" com 4 grupos) — prova: conta (1 − 0,95^6 = 0,265; simulação com 20 000 repetições, 4 grupos de 10: 0,204) e https://onlinestatbook.com/2/tests_of_means/pairwise.html (inflação do erro tipo I) — fórmula apresentada como aproximação sob independência; taxa real perto de 20%.
+
+## `estatistica/media-ponderada-media-dados-agrupados`
+- CORRIGIDO [MEDIA] "a disciplina de maior carga teve a melhor nota" (tem 8; a melhor é 9) — prova: conta (ponderada 930/120 = 7,75; simples 23/3 ≈ 7,67) — justificativa: a nota 8 da maior carga está acima da média simples.
+
+## `estatistica/moda-pearson-moda-czuber`
+- CORRIGIDO [MEDIA] média = mediana = moda para toda simétrica — prova: https://openstax.org/books/introductory-statistics-2e/pages/2-6-skewness-and-the-mean-median-and-mode (simétrica bimodal: modas diferentes da média e da mediana) — duas tabelas e o "Para fixar" passaram a dizer "unimodal".
+- CORRIGIDO [BAIXA, era DUVIDA] ordem média/mediana/moda dada como certa — prova: mesma página (exceções em dados discretos) e https://jse.amstat.org/v13n2/vonhippel.html (não aberto; citado pelo auditor) — uma frase: regra para unimodais de assimetria moderada, com exceções.
+
+## `estatistica/fatorial-permutacoes-simples-restricoes`
+- CORRIGIDO [BAIXA] fatorial "cresce de forma exponencial" — prova: conta (aⁿ/n! → 0 para todo a > 0; ex.: 25! ≈ 1,55·10²⁵ > 10²⁵) e https://dlmf.nist.gov/5.11 (Stirling) — agora "mais rápido que qualquer exponencial a partir de certo n".

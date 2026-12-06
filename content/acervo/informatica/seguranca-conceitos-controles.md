@@ -8,7 +8,7 @@ edital: ["geral:3.1", "geral:3.2", "pcpe:3.4"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-57"
-fontes: ["ISO/IEC 27001: Tecnologia da Informação - Técnicas de Segurança - Sistemas de Gestão da Segurança da Informação. ABNT, 2013.", "Decreto Federal nº 9.637, de 26 de dezembro de 2018 - Política Nacional de Segurança da Informação (PNSI)."]
+fontes: ["ISO/IEC 27001: Tecnologia da Informação - Técnicas de Segurança - Sistemas de Gestão da Segurança da Informação. ABNT, 2013.", "Decreto Federal nº 12.572, de 4 de agosto de 2025 - Política Nacional de Segurança da Informação (PNSI)."]
 notas: "informatica/a02/s01: O tópico EGURANÇA DA NFORMAÇÃO da fonte original decorre de truncamento tipográfico de OCR na palavra Segurança da Informação, plenamente coberta no capítulo."
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a02/s01", "partes": "todas"}]
@@ -17,7 +17,7 @@ blocos: [{"titulo": "O Escopo Institucional da Segurança da Informação", "tre
 A segurança da informação compreende a preservação das propriedades nucleares de disponibilidade, integridade, confidencialidade e autenticidade dos dados institucionais contra acessos indevidos, interceptações ilícitas e desastres operacionais. No serviço público, a salvaguarda de prontuários, ordens de operações e redes táticas exige defesas físicas, lógicas e administrativas integradas contra ataques cibernéticos modernos.
 
 > [!objetivos]
-> - Compreender a definição normativa da segurança da informação segundo a família ISO/IEC 27000 e o Decreto nº 9.637.
+> - Compreender a definição normativa da segurança da informação segundo a família ISO/IEC 27000 e o Decreto nº 12.572/2025.
 > - Diferenciar controles físicos, lógicos e administrativos no ambiente corporativo.
 > - Classificar os controles defensivos quanto à função em preventivos, detectivos e corretivos.
 > - Dominar a cadeia conceitual formada por ativos, ameaças, vulnerabilidades, riscos e incidentes.
@@ -25,7 +25,7 @@ A segurança da informação compreende a preservação das propriedades nuclear
 
 ## O Escopo Institucional da Segurança da Informação
 
-A disciplina de Segurança da Informação, grafada em materiais de referência histórica e registros de digitalização como EGURANÇA DA NFORMAÇÃO, vai muito além da simples proteção de arquivos digitais em discos rígidos locais. Ela atua como um sistema integrado de governança corporativa. Sua meta primordial consiste em resguardar qualquer patrimônio informativo que possua valor estratégico para a instituição pública e órgãos públicos.
+A disciplina de Segurança da Informação vai muito além da simples proteção de arquivos digitais em discos rígidos locais. Ela atua como um sistema integrado de governança corporativa. Sua meta primordial consiste em resguardar qualquer patrimônio informativo que possua valor estratégico para a instituição pública e órgãos públicos.
 
 Essa salvaguarda metodológica engloba diferentes formas de suporte material e imaterial:
 
@@ -34,11 +34,14 @@ Essa salvaguarda metodológica engloba diferentes formas de suporte material e i
 - Canais de comunicação de voz por rádio transceptor VHF e troncalizados.
 - O conhecimento intelectual, a experiência tática e a memória técnica de servidores públicos.
 
-No âmbito da administração pública federal e estadual, o Decreto nº 9.637 institui formalmente a Política Nacional de Segurança da Informação (PNSI). O diploma normativo estabelece que a segurança da informação abrange a segurança cibernética em redes abertas, a defesa cibernética das infraestruturas críticas, a segurança física de instalações operacionais e a proteção perene de dados organizacionais. O compromisso contínuo reside em assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade dos dados.
+No âmbito da administração pública federal, o Decreto nº 12.572/2025 institui a Política Nacional de Segurança da Informação (PNSI) e revoga o Decreto nº 9.637/2018. Segundo o art. 2º, a segurança da informação abrange a segurança dos dados, dos ativos de informação e dos processos organizacionais, do ambiente físico e eletrônico que os contém e do pessoal envolvido no ciclo de vida da informação. O compromisso contínuo reside em assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade dos dados.
+
+> [!atencao]
+> Até 4 de agosto de 2025, a PNSI era regida pelo Decreto nº 9.637/2018, que falava em segurança cibernética, defesa cibernética, segurança física e proteção de dados organizacionais. Editais anteriores a essa data podem citar o decreto antigo.
 
 ```mermaid Pilares normativos e abrangência da segurança da informação
 flowchart TD
-    SI["Segurança da Informação\n(Família ISO 27000 e Decreto 9.637)"] --> SUP["Suportes Protegidos:\nBancos digitais, documentos em papel,\nredes de rádio e conhecimento humano"]
+    SI["Segurança da Informação\n(Família ISO 27000 e Decreto 12.572/2025)"] --> SUP["Suportes Protegidos:\nBancos digitais, documentos em papel,\nredes de rádio e conhecimento humano"]
     SI --> ATRIB["Atributos Centrais:\nConfidencialidade, Integridade,\nDisponibilidade e Autenticidade"]
     SI --> CONT["Arquitetura de Defesa:\nControles Físicos, Lógicos e Administrativos"]
 ```
@@ -155,7 +158,7 @@ flowchart TD
 ### Para fixar
 
 - Segurança da informação protege ativos físicos, eletrônicos e intelectuais contra acessos indevidos e interrupções ilícitas.
-- O Decreto nº 9.637 institui a PNSI, abrangendo segurança cibernética, defesa cibernética e proteção física de dados.
+- O Decreto nº 12.572/2025 institui a PNSI (e revogou o 9.637/2018), abrangendo dados, ativos e processos, ambiente físico e eletrônico e pessoas.
 - Controles físicos são obstáculos materiais como portas trancadas, cancelas, catracas, extintores e circuitos de CFTV.
 - Controles lógicos operam por software ou hardware com senhas, firewalls, listas de acesso, antivírus e criptografia.
 - O enquadramento em controle físico ou lógico depende exclusivamente do recurso que está sendo protegido na ocorrência.

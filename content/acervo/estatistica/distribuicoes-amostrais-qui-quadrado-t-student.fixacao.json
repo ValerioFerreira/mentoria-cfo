@@ -10,28 +10,21 @@
     {
       "id": "tec_3037364",
       "gabarito": "B",
-      "comentario": "Seja X uma variável com distribuição qui-quadrado com k graus de liberdade e Y uma variável com distribuição qui-quadrado com m graus de liberdade, independentes entre si. A razão F = (X / k) / (Y / m) segue, por definição teórica clássica, a distribuição F de Snedecor com k graus de liberdade no numerador e m graus de liberdade no denominador.",
+      "comentario": "A qui-quadrado com v graus de liberdade tem média v e variância 2v: para v = 5, E(X) = 5 e Var(X) = 10. A gama com forma α e taxa β tem média α/β e variância α/β²: para α = 2 e β = 5, E(Y) = 2/5 = 0,4 e Var(Y) = 2/25 = 0,08. A qui-quadrado é um caso da gama, e por isso as duas fórmulas se conferem. Como X e Y são independentes, as médias e as variâncias se somam: E(W) = 5 + 0,4 = 5,4 e Var(W) = 10 + 0,08 = 10,08.",
       "alternativas": {
-        "A": "Incorreta ao inverter a ordem dos graus de liberdade atribuindo m ao numerador da razão F.",
-        "B": "Correta ao reconhecer que a razão padronizada de qui-quadrados segue a distribuição F(k, m).",
-        "C": "Incorreta ao rotular a razão como distribuição t de Student que exige normal no numerador.",
-        "D": "Incorreta por sugerir que a operação gera uma nova variável com distribuição qui-quadrado somada.",
-        "E": "Incorreta ao apontar o modelo de Cauchy que decorre da razão direta de duas normais padrão."
+        "A": "Errada: 5,00 é só a média da qui-quadrado, e 0,40 é a média da gama, não a variância da soma.",
+        "B": "Correta: E(W) = 5 + 0,4 = 5,4 e Var(W) = 10 + 0,08 = 10,08, somando médias e variâncias de variáveis independentes.",
+        "C": "Errada: 0,4 é só a média da gama; a soma precisa incluir a média 5 da qui-quadrado.",
+        "D": "Errada: nenhuma das duas variáveis tem média zero, pois ambas assumem apenas valores positivos.",
+        "E": "Errada: os valores não correspondem a nenhuma combinação das médias e variâncias das duas distribuições."
       },
       "trecho": "estatistica/a10/s07"
-    },
+    }
+  ],
+  "descartes": [
     {
       "id": "tec_1014348",
-      "gabarito": "C",
-      "comentario": "Sendo X1, X2 até Xk variáveis aleatórias normais padrão N(0, 1) independentes entre si, a soma dos seus quadrados Q = X1² + X2² + ... + Xk² segue por definição analítica a distribuição qui-quadrado com k graus de liberdade. A sua esperança matemática é igual a k e a sua variância teórica equivale a 2k, com densidade estritamente não negativa.",
-      "alternativas": {
-        "A": "Incorreta ao afirmar que a soma dos quadrados resulta em uma nova distribuição normal padrão.",
-        "B": "Incorreta por sugerir que a soma de quadrados segue distribuição t de Student com k graus.",
-        "C": "Correta ao identificar a distribuição qui-quadrado com k graus de liberdade e média igual a k.",
-        "D": "Incorreta ao classificar a variável como F de Snedecor desprovida de termo no denominador.",
-        "E": "Incorreta ao atribuir esperança nula e variância unitária para a soma de quadrados positivos."
-      },
-      "trecho": "estatistica/a10/s07"
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026). Na figura, U divide por σ sem índice (médias e variâncias por i no enunciado) e V e L têm a mesma fórmula, o que torna a 1ª e a 5ª afirmações ambíguas."
     }
   ]
 }

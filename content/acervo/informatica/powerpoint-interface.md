@@ -12,7 +12,7 @@ fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s02", "partes": "todas"}]
-blocos: [{"titulo": "Barra de Título e Barra de Ferramentas de Acesso Rápido (NTERFACE)", "trecho": "informatica/a10/s02"}, {"titulo": "A Faixa de Opções (Ribbon) e a regra imperativa da Guia Arquivo", "trecho": "informatica/a10/s02"}, {"titulo": "Painel de Slides, Painel de Anotações e Barra de Status", "trecho": "informatica/a10/s02"}]
+blocos: [{"titulo": "Barra de Título e Barra de Ferramentas de Acesso Rápido", "trecho": "informatica/a10/s02"}, {"titulo": "A Faixa de Opções (Ribbon) e a regra imperativa da Guia Arquivo", "trecho": "informatica/a10/s02"}, {"titulo": "Painel de Slides, Painel de Anotações e Barra de Status", "trecho": "informatica/a10/s02"}]
 ---
 A interface de trabalho do Microsoft PowerPoint organiza o fluxo produtivo por meio de componentes visuais integrados. Para os profissionais do serviço público, compreender essa área de trabalho é fundamental. O domínio prático permite localizar comandos com rapidez durante a elaboração de instruções e treinamentos.
 
@@ -25,7 +25,7 @@ Nas provas de concurso público, as bancas cobram as regras de personalização 
 > - Memorizar a restrição imperativa que recai sobre a Guia Arquivo.
 > - Distinguir as funções do Painel de Slides, do Painel de Anotações e da Barra de Status.
 
-## Barra de Título e Barra de Ferramentas de Acesso Rápido (NTERFACE)
+## Barra de Título e Barra de Ferramentas de Acesso Rápido
 
 A interface gráfica do PowerPoint acolhe o usuário com elementos bem delineados em suas bordas e áreas centrais.
 

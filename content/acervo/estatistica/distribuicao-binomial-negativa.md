@@ -172,4 +172,4 @@ flowchart TD
 - Para k = 1, a distribuição reduz-se à distribuição Geométrica.
 - A Binomial Negativa equivale à soma de k variáveis geométricas independentes.
 - Na contagem de fracassos, a média é E(Y) = (k · q) / p e a variância não muda.
-- Se a amostra tem tamanho fixo, use Binomial; se o critério é parar no k-ésimo sucesso, use Binomial Negativa.
+- Se a amostra tem tamanho fixo, use Binomial (com reposição ou população muito grande) ou Hipergeométrica (sem reposição em população finita); se o critério é parar no k-ésimo sucesso, use Binomial Negativa.

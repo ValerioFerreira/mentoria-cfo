@@ -12,7 +12,7 @@ fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s05", "partes": "todas"}]
-blocos: [{"titulo": "A Guia Apresentação de Slides e o Modo do Apresentador", "trecho": "informatica/a10/s05"}, {"titulo": "A Guia Revisão e a integridade do documento", "trecho": "informatica/a10/s05"}, {"titulo": "A Guia Exibir e os modos de visualização", "trecho": "informatica/a10/s05"}, {"titulo": "O Slide Mestre e conceitos avançados de padronização (ONCEITOS VANÇADOS)", "trecho": "informatica/a10/s05"}]
+blocos: [{"titulo": "A Guia Apresentação de Slides e o Modo do Apresentador", "trecho": "informatica/a10/s05"}, {"titulo": "A Guia Revisão e a integridade do documento", "trecho": "informatica/a10/s05"}, {"titulo": "A Guia Exibir e os modos de visualização", "trecho": "informatica/a10/s05"}, {"titulo": "O Slide Mestre e conceitos avançados de padronização", "trecho": "informatica/a10/s05"}]
 ---
 A condução segura de apresentações diante do público exige o domínio das ferramentas de execução, auditoria textual e estruturação mestre do Microsoft PowerPoint. Para o Oficial e os agentes de segurança pública, garantir a integridade dos slides e padronizar relatórios institucionais reflete a seriedade do trabalho operacional.
 
@@ -121,7 +121,7 @@ No grupo **Mostrar**, o usuário pode habilitar a Régua (`Shift + Alt + F9`), a
 > **Classificação de Slides para Gestão em Bloco**
 > Quando o operador precisa mover simultaneamente dez slides para o final da apresentação ou aplicar o mesmo tempo de transição a um grupo de telas, o modo mais eficiente é a **Classificação de Slides**. Nesse modo, os slides aparecem em matriz plana de miniaturas.
 
-## O Slide Mestre e conceitos avançados de padronização (ONCEITOS VANÇADOS)
+## O Slide Mestre e conceitos avançados de padronização
 
 O **Slide Mestre** é o elemento estrutural mais poderoso para a governança visual corporativa no PowerPoint. Acessado em **Guia Exibir > Modos de Exibição Mestres > Slide Mestre**, ele atua como a matriz genética da apresentação.
 

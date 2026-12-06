@@ -12,7 +12,7 @@ fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s01", "partes": "todas"}]
-blocos: [{"titulo": "Visão geral e fundamentos: Microsoft PowerPoint (ICROSOFT OWER)", "trecho": "informatica/a10/s01"}, {"titulo": "Padrão visual de referência e a proporção de tela widescreen", "trecho": "informatica/a10/s01"}, {"titulo": "Inovações funcionais do PowerPoint 2013 e recursos interativos", "trecho": "informatica/a10/s01"}, {"titulo": "Recursos do PowerPoint 2016 e aprimoramento de produtividade", "trecho": "informatica/a10/s01"}, {"titulo": "Novidades do PowerPoint 2019: dinâmica visual e navegação não linear", "trecho": "informatica/a10/s01"}, {"titulo": "O ecossistema em nuvem e a suíte Microsoft 365", "trecho": "informatica/a10/s01"}]
+blocos: [{"titulo": "Visão geral e fundamentos: Microsoft PowerPoint", "trecho": "informatica/a10/s01"}, {"titulo": "Padrão visual de referência e a proporção de tela widescreen", "trecho": "informatica/a10/s01"}, {"titulo": "Inovações funcionais do PowerPoint 2013 e recursos interativos", "trecho": "informatica/a10/s01"}, {"titulo": "Recursos do PowerPoint 2016 e aprimoramento de produtividade", "trecho": "informatica/a10/s01"}, {"titulo": "Novidades do PowerPoint 2019: dinâmica visual e navegação não linear", "trecho": "informatica/a10/s01"}, {"titulo": "O ecossistema em nuvem e a suíte Microsoft 365", "trecho": "informatica/a10/s01"}]
 ---
 O Microsoft PowerPoint destaca-se como o aplicativo de criação, formatação e exibição de apresentações visuais mais difundido no setor público e corporativo. Para os profissionais do serviço público, a ferramenta é indispensável no alinhamento de planos operacionais e na condução de reuniões de comando.
 
@@ -25,7 +25,7 @@ Nas provas de concurso público, as bancas examinadoras cobram a evolução hist
 > - Diferenciar o modelo de licenciamento perpétuo da assinatura contínua do Microsoft 365.
 > - Dominar os mecanismos de colaboração, coautoria simultânea e armazenamento em nuvem.
 
-## Visão geral e fundamentos: Microsoft PowerPoint (ICROSOFT OWER)
+## Visão geral e fundamentos: Microsoft PowerPoint
 
 O Microsoft PowerPoint é um software aplicativo especializado na estruturação de apresentações eletrônicas baseadas em sequências lógicas de telas denominadas slides. Ele integra a consagrada suíte de produtividade de escritório da Microsoft, ao lado de editores de texto como o Word e planilhas eletrônicas como o Excel.
 
@@ -72,7 +72,7 @@ A versão de 2013 trouxe avanços substanciais na diagramação de objetos e na 
 - **Mesclagem de Formas:** ferramentas booleanas completas para unir, combinar, fragmentar, interceptar e subtrair formas vetoriais no próprio slide. O desenhista cria figuras complexas sem recorrer a softwares gráficos externos.
 - **Ferramenta Conta-gotas:** recurso visual que permite capturar a cor exata de qualquer imagem ou elemento gráfico presente na tela. Com poucas gotas de tinta digital amostrada, o usuário aplica o tom idêntico ao preenchimento de formas ou textos.
 - **Suporte Multimídia Avançado:** inclusão de novos formatos de áudio e vídeo, como arquivos MP4 e MOV com codificação H.264 e áudio AAC. Foi introduzida a opção de reproduzir arquivos de áudio no plano de fundo durante toda a sequência de slides.
-- **Ferramenta Office Mix e Reuniões Online:** o suplemento gratuito Office Mix possibilitou gravar áudio e vídeo do apresentador sobre os slides. Ele permitiu inserir questionários interativos e carregar apresentações interativas na nuvem. Pelo PowerPoint 2013, o usuário também podia iniciar reuniões online instantâneas através de links diretos com o Lync.
+- **Ferramenta Office Mix e Reuniões Online:** o suplemento gratuito Office Mix possibilitou gravar áudio e vídeo do apresentador sobre os slides. Ele permitiu inserir questionários interativos e carregar apresentações interativas na nuvem. O suplemento foi descontinuado em 2018. Pelo PowerPoint 2013, o usuário também podia iniciar reuniões online instantâneas através de links diretos com o Lync.
 
 ```mermaid Recursos do PowerPoint 2013
 flowchart TD
@@ -172,7 +172,7 @@ Nesta seção inicial, examinamos as raízes históricas do Microsoft PowerPoint
 
 ```mermaid Síntese do Estudo Inicial do PowerPoint
 flowchart TD
-    A["Microsoft PowerPoint (ICROSOFT OWER)"] --> B["Histórico: Criado em 1987 para Mac e adquirido pela Microsoft"]
+    A["Microsoft PowerPoint"] --> B["Histórico: Criado em 1987 para Mac e adquirido pela Microsoft"]
     A --> C["Tela: Mudança do formato 4:3 para 16:9 no PowerPoint 2013"]
     A --> D["Versões: 2013 (Guias, Gotas, Áudio), 2016 (Diga-me) e 2019 (Transformar e Zoom)"]
     A --> E["Microsoft 365: SaaS por assinatura, nuvem OneDrive, Tinta Replay e OpenDocument"]

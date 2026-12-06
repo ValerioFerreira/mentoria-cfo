@@ -176,7 +176,7 @@ Os padrões mais frequentes são:
 - Em problemas de "pelo menos um", calcula-se o complementar "nenhum" e subtrai-se de 1.
 - A negação de "A ou B" é "não A e não B", e a de "A e B" é "não A ou não B".
 - Os três axiomas são: não negatividade, normalização (P(U) = 1) e aditividade para eventos excludentes.
-- Do axioma da aditividade decorre P(∅) = 0 e 0 ≤ P(A) ≤ 1.
+- Combinando os axiomas: da normalização com a aditividade decorre P(∅) = 0; da não negatividade, da normalização e da aditividade (via complementar) decorre 0 ≤ P(A) ≤ 1.
 - Se A está contido em B, a probabilidade de A é menor ou igual à de B.
 - Uma atribuição de valores é uma probabilidade se for não negativa e somar 1.
 - A definição clássica é caso particular da axiomática, para resultados equiprováveis.

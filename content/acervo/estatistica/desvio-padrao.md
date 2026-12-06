@@ -108,7 +108,7 @@ flowchart LR
 
 **Passageiros no aeroporto.** O movimento de cinco dias em um aeroporto, em milhares de passageiros, foi 367, 412, 395, 380 e 406. A soma é 1.960, e a média é 392. Os desvios são −25, +20, +3, −12 e +14 (a soma deles é nula, como esperado), e a soma dos quadrados é 625 + 400 + 9 + 144 + 196 = 1.374. A variância populacional é 1.374/5 = 274,8, e o desvio padrão populacional é √274,8 ≈ 16,58 mil passageiros. Na versão amostral, 1.374/4 = 343,5 e o desvio padrão é √343,5 ≈ 18,53 mil. Em outras palavras, o fluxo diário oscila em torno de 17 mil passageiros da média de 392 mil, em desvios típicos.
 
-**Estaturas em classes.** Nas estaturas de 40 alunos (pontos médios 154, 158, 162, 166, 170 e 174 e frequências 1, 1, 15, 9, 8 e 6), a variância populacional é 24, e o desvio padrão é √24 ≈ 4,90 cm. Com a média de 166 cm, a regra empírica sugere que cerca de 68% dos alunos estão entre 161 e 171 cm. A amostral tem variância de 960/39 ≈ 24,62 e desvio padrão de cerca de 4,96 cm.
+**Estaturas em classes.** Nas estaturas de 40 alunos (pontos médios 154, 158, 162, 166, 170 e 174 e frequências 1, 1, 15, 9, 8 e 6), a variância populacional é 24, e o desvio padrão é √24 ≈ 4,90 cm. A média é 166 cm, mas as frequências não formam um sino (concentram-se em 162 cm e caem de forma desigual), então a regra empírica não se aplica: entre 161 e 171 cm estão as classes de 162, 166 e 170 cm, com 32 dos 40 alunos (80%), e não cerca de 68%. A amostral tem variância de 960/39 ≈ 24,62 e desvio padrão de cerca de 4,96 cm.
 
 Em todos esses exemplos, os desvios são nulos apenas quando o valor coincide com a média, e o desvio padrão só é zero quando todos os valores são iguais.
 

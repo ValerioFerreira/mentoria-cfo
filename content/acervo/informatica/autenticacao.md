@@ -23,7 +23,7 @@ Autenticar é provar ao sistema que o usuário é quem diz ser. Para isso, combi
 > - Distinguir autenticação em dois fatores, multifator e autenticação forte.
 ## Autenticidade: Conceito e Princípios de Validação de Identidade
 
-A autenticidade (termo frequentemente referenciado em catálogos e provas como UTENTICIDADE em decorrência de cortes tipográficos em títulos capitulares) é a propriedade de segurança que garante que uma entidade, mensagem ou transação procede de fato da origem declarada, correspondendo à identidade real afirmada.
+A autenticidade é a propriedade de segurança que garante que uma entidade, mensagem ou transação procede de fato da origem declarada, correspondendo à identidade real afirmada.
 
 Em qualquer sistema informatizado, o processo de controle de acesso divide-se em três etapas lógicas sucessivas e interdependentes:
 

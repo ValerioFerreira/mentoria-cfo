@@ -71,11 +71,11 @@ A ordem entre média, mediana e moda revela a forma da distribuição.
 
 | Forma | Ordem das medidas | Cauda |
 | --- | --- | --- |
-| Simétrica | x̄ = Md = Mo | Igual dos dois lados |
+| Simétrica unimodal | x̄ = Md = Mo | Igual dos dois lados |
 | Assimetria positiva | x̄ > Md > Mo | Alongada à direita |
 | Assimetria negativa | x̄ < Md < Mo | Alongada à esquerda |
 
-A média é a medida mais puxada pela cauda, a moda é a menos puxada, e a mediana fica no meio. Na tabela das viaturas, x̄ (27,67) e Md (27,78) quase coincidem com a moda estimada (28), o que indica uma distribuição quase simétrica.
+A média é a medida mais puxada pela cauda, a moda é a menos puxada, e a mediana fica no meio. Essa ordem é a regra para distribuições unimodais de assimetria moderada, não uma lei sem exceções (há casos, sobretudo em dados discretos, em que ela falha). Numa distribuição simétrica com duas modas, média e mediana coincidem no centro, mas as modas ficam fora dele. Na tabela das viaturas, x̄ (27,67) e Md (27,78) quase coincidem com a moda estimada (28), o que indica uma distribuição quase simétrica.
 
 > [!bizu]
 > Para lembrar a ordem na assimetria positiva, pense em **M**édia maior, depois **M**ediana, depois **M**oda, do maior para o menor: a cauda direita puxa a média para cima. Na negativa, a ordem se inverte.
@@ -172,7 +172,7 @@ A tabela reúne os pontos centrais.
 | Δ | Diferença entre a frequência modal e a vizinha | É diferença, e não a frequência |
 | Assimetria positiva | x̄ > Md > Mo | Cauda à direita |
 | Assimetria negativa | x̄ < Md < Mo | Cauda à esquerda |
-| Simetria | x̄ = Md = Mo | As três coincidem |
+| Simetria (unimodal) | x̄ = Md = Mo | As três coincidem |
 
 ### Para fixar
 
@@ -180,6 +180,6 @@ A tabela reúne os pontos centrais.
 - A moda de Czuber é Mo = l + h·Δ1/(Δ1 + Δ2).
 - Δ1 é a frequência modal menos a da classe anterior; Δ2, menos a da classe posterior.
 - Na assimetria positiva, x̄ > Md > Mo; na negativa, x̄ < Md < Mo.
-- Em distribuição simétrica, média, mediana e moda coincidem.
+- Em distribuição simétrica unimodal, média, mediana e moda coincidem (na simétrica bimodal, só média e mediana).
 - Czuber usa as frequências vizinhas; Pearson usa a média e a mediana.
 - A moda bruta, de Pearson e de Czuber são estimativas, e nenhuma é exata.

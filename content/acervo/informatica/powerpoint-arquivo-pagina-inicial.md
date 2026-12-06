@@ -12,7 +12,7 @@ fontes: ["Microsoft. Suporte do PowerPoint (support.microsoft.com/powerpoint)."]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "informatica/a10/s03", "partes": "todas"}]
-blocos: [{"titulo": "A Faixa de Opções e o modo Backstage da Guia Arquivo (AIXA DE)", "trecho": "informatica/a10/s03"}, {"titulo": "Formatos e extensões de arquivos no PowerPoint", "trecho": "informatica/a10/s03"}, {"titulo": "A Guia Página Inicial e seus grupos funcionais", "trecho": "informatica/a10/s03"}]
+blocos: [{"titulo": "A Faixa de Opções e o modo Backstage da Guia Arquivo", "trecho": "informatica/a10/s03"}, {"titulo": "Formatos e extensões de arquivos no PowerPoint", "trecho": "informatica/a10/s03"}, {"titulo": "A Guia Página Inicial e seus grupos funcionais", "trecho": "informatica/a10/s03"}]
 ---
 A rotina de produção de apresentações no Microsoft PowerPoint divide-se entre gerenciar o documento como um todo e editar os elementos visuais contidos nos slides. Para o servidor público, dominar essa separação garante segurança no manuseio de arquivos e na aplicação de padrões corporativos.
 
@@ -25,7 +25,7 @@ Nas provas de concurso público, as bancas cobram intensamente a lista de atalho
 > - Analisar os grupos de ferramentas da Guia Página Inicial e seus atalhos.
 > - Identificar as funcionalidades da Área de Transferência, Slides, Fonte, Parágrafo, Desenho e Edição.
 
-## A Faixa de Opções e o modo Backstage da Guia Arquivo (AIXA DE)
+## A Faixa de Opções e o modo Backstage da Guia Arquivo
 
 Ao iniciar o PowerPoint, o usuário depara-se com uma tela inicial de boas-vindas. Nela constam as apresentações abertas recentemente e uma galeria ampla com modelos prontos. Se o operador optar por uma tela limpa, selecionará a opção Apresentação em Branco.
 

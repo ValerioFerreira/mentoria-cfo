@@ -216,7 +216,7 @@ Pela fórmula de atalho: (14² / 2) + (10² / 2) + (16² / 4) − (40² / 8) = 9
 
 A rejeição de H0 na ANOVA indica que pelo menos uma média diverge. Porém, a ANOVA não informa quais pares são distintos. Para sanar essa dúvida, usamos procedimentos de comparações múltiplas.
 
-A aplicação imprudente de múltiplos testes t aos pares eleva o erro do tipo I para 1 − (1 − α)^c, em que c representa o número total de combinações pareadas possíveis. Com 4 grupos, existem c = 6 pares. Se usássemos o teste t comum a 5%, a taxa de erro falso positivo saltaria para mais de 26%. Os procedimentos post-hoc controlam essa taxa de erro da família de comparações, mantendo o nível de significância global fixo em α.
+A aplicação imprudente de múltiplos testes t aos pares eleva o erro do tipo I. Se os c testes fossem independentes, a chance de ao menos um falso positivo seria 1 − (1 − α)^c, em que c é o número de pares. Com 4 grupos, há c = 6 pares, e a fórmula dá 1 − 0,95⁶ ≈ 26,5%. Como os pares compartilham grupos, os testes não são independentes, e a taxa real fica um pouco abaixo, perto de 20%: ainda o quádruplo dos 5% pretendidos. Os procedimentos post-hoc controlam essa taxa de erro da família de comparações, mantendo o nível de significância global fixo em α.
 
 | Procedimento | Finalidade Específica | Distribuição de Referência |
 |---|---|---|

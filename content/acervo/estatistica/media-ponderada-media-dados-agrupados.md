@@ -70,7 +70,7 @@ A tabela mostra o desempenho de um aluno em três disciplinas de um curso, com a
 | Legislação | 30 | 9 |
 | Contabilidade | 30 | 6 |
 
-A média ponderada é (60 · 8 + 30 · 9 + 30 · 6)/(60 + 30 + 30) = (480 + 270 + 180)/120 = 930/120 = **7,75**. A média simples das notas seria 7,67, valor um pouco menor, pois a disciplina de maior carga teve a melhor nota.
+A média ponderada é (60 · 8 + 30 · 9 + 30 · 6)/(60 + 30 + 30) = (480 + 270 + 180)/120 = 930/120 = **7,75**. A média simples das notas seria 7,67, valor um pouco menor, pois a disciplina de maior carga teve nota (8) acima da média simples, e o peso dobrado puxa o resultado para cima.
 
 > [!resolvido] Preço médio de combustível
 > **Enunciado.** Um posto vendeu 1 200 litros de um combustível a 5 reais o litro e, em outro período, 800 litros a 6 reais. Qual foi o preço médio por litro vendido?

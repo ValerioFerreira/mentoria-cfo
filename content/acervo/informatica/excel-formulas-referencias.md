@@ -382,8 +382,8 @@ A sintaxe varia segundo o estado operacional do arquivo de origem no momento da 
    - Sintaxe: `=[NomeDoArquivo.xlsx]NomeDaPlanilha!Coordenada`
    - Exemplo: `=[EfetivoGeral.xlsx]Operacional!C15`
 2. **Arquivo de Origem Fechado no Disco Rígido**: O Excel adiciona automaticamente a rota de diretório absoluta do arquivo. Toda a rota e o nome da planilha ficam abrigados sob aspas simples.
-   - Sintaxe: `='Unidade:/Pasta/[NomeDoArquivo.xlsx]NomeDaPlanilha'!Coordenada`
-   - Exemplo: `='C:/Comando/Relatorios/[EfetivoGeral.xlsx]Operacional'!C15`
+   - Sintaxe: `='Unidade:\Pasta\[NomeDoArquivo.xlsx]NomeDaPlanilha'!Coordenada`
+   - Exemplo: `='C:\Comando\Relatorios\[EfetivoGeral.xlsx]Operacional'!C15`
 
 > [!bizu]
 > Caso você renomeie ou mova o arquivo vinculado para outra pasta enquanto a pasta principal estiver fechada, o Excel exibirá aviso de quebra de vínculo na próxima inicialização. O aplicativo disponibiliza o painel Dados > Consultas e Conexões > Editar Links para reconectar as fontes extraviadas.
@@ -394,7 +394,7 @@ A sintaxe varia segundo o estado operacional do arquivo de origem no momento da 
 | Outra aba sem espaço no nome | `NomeDaAba!Coordenada` | `=Financeiro!B10` |
 | Outra aba com espaço no nome | `'Nome Composto'!Coordenada` | `='Controle de Frotas'!D4` |
 | Outro arquivo aberto no Excel | `=[Arquivo.xlsx]Aba!Coordenada` | `=[Reserva.xlsx]Armas!A1` |
-| Outro arquivo fechado no disco | `'C:/Caminho/[Arquivo.xlsx]Aba'!Coordenada` | `='D:/Bases/[Reserva.xlsx]Armas'!A1` |
+| Outro arquivo fechado no disco | `'C:\Caminho\[Arquivo.xlsx]Aba'!Coordenada` | `='D:\Bases\[Reserva.xlsx]Armas'!A1` |
 
 ## Mapa da seção
 

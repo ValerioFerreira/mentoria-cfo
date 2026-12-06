@@ -139,7 +139,8 @@ flowchart LR
     Cliente["Navegador Tor (Origem)"] -->|Camada 3 de Criptografia| NoEntrada["Nó de Entrada (Guarda)"]
     NoEntrada -->|Camada 2 de Criptografia| NoRelay["Nó Intermediário (Relay)"]
     NoRelay -->|Camada 1 de Criptografia| NoSaida["Nó de Saída"]
-    NoSaida -->|Tráfego Aberto ou Oculto| Servidor["Servidor de Destino (.onion)"]
+    NoSaida -->|Tráfego fora do Tor| Servidor["Site comum da internet"]
+    Cliente -->|6 relays, sem nó de saída| Onion["Serviço .onion, via ponto de encontro"]
 ```
 
 Na rotina das forças de segurança, o monitoramento técnico da Dark Web é relevante porque essa camada frequentemente abriga mercados ilegais (dark markets) de tráfico de armas, comercialização de drogas ilícitas, vazamento de credenciais de agentes públicos e fóruns de cibercriminosos. Todavia, a tecnologia de anonimização também é utilizada legalmente por jornalistas que atuam sob regimes autoritários violentos, ativistas de direitos humanos e investigadores em operações especiais sob autorização judicial.

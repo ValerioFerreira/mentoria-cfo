@@ -23,7 +23,7 @@ Um laudo enviado por meio eletrônico precisa provar duas coisas: quem o assinou
 > - Explicar o papel do hash na cadeia de custódia de provas digitais.
 ## Assinatura Digital e a Proteção Documental
 
-A assinatura digital (referenciada historicamente em manuais sob a expressão ssinatura Digital por supressão de capitular) é um mecanismo criptográfico que associa uma entidade a um documento digital. Essa tecnologia confere aos arquivos eletrônicos a mesma validade jurídica e probatória de uma assinatura de próprio punho em papel físico.
+A assinatura digital é um mecanismo criptográfico que associa uma entidade a um documento digital. Essa tecnologia confere aos arquivos eletrônicos a mesma validade jurídica e probatória de uma assinatura de próprio punho em papel físico.
 
 Em termos práticos, a assinatura manual sobre o papel apresenta vulnerabilidades notórias. Ela pode ser imitada por falsários habilidosos e o papel pode sofrer raspagens ou extravios físicos. Já a assinatura digital apoia-se em relações matemáticas intransponíveis, tornando qualquer alteração posterior no documento imediatamente detectável.
 

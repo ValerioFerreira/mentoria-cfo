@@ -103,7 +103,7 @@ Destaques da versão 2016 cobrados em concurso:
 O Excel 2019 consolidou para os compradores de licença perpétua diversas funções e recursos que haviam sido lançados anteriormente no modelo por assinatura. Todavia, a colaboração em tempo real permaneceu como exclusividade do plano por assinatura na época.
 
 Principais avanços incorporados no Excel 2019:
-- **Funções de Texto e Lógica Modernas**: Inclusão das funções TEXTJUNTAR (que une textos com delimitadores e ignora células vazias), CONCAT e SES (que simplifica testes condicionais múltiplos).
+- **Funções de Texto e Lógica Modernas**: Inclusão das funções UNIRTEXTO (que une textos com delimitadores e ignora células vazias), CONCAT e SES (que simplifica testes condicionais múltiplos).
 - **Funções Estatísticas Condicionais**: Introdução de MÁXIMOSES e MÍNIMOSES, que encontram os valores extremos condicionadas a múltiplos critérios sem recorrer a fórmulas matriciais complexas.
 - **Gráficos de Mapas Geográficos e Funil**: Possibilidade de gerar mapas 2D coloridos correlacionando dados a países, estados ou municípios reconhecidos automaticamente.
 - **Tinta Digital Personalizável**: Suporte expandido a canetas e telas sensíveis ao toque para desenhar anotações e converter esboços manuais em formas matemáticas.
@@ -118,7 +118,7 @@ Nas versões antigas, uma fórmula matricial exigia o atalho Ctrl + Shift + Ente
 |---|---|---|
 | **PROCX** | Busca de registros bidirecional | Substitui PROCV e PROCH sem limitação de direção |
 | **CORRESPX** | Localiza a posição relativa de um item | Mais rápido e com busca exata por padrão |
-| **FILTRAR** | Filtra intervalos dinamicamente | Retorna matriz de dados sem alterar a tabela original |
+| **FILTRO** | Filtra intervalos dinamicamente | Retorna matriz de dados sem alterar a tabela original |
 | **CLASSIFICAR** | Ordena dados automaticamente | Gera nova matriz ordenada por critérios definidos |
 | **ÚNICO** | Extrai valores sem duplicidade | Isola itens distintos sem usar ferramentas de remoção |
 | **SEQUÊNCIA** | Gera sequências de números | Cria séries numéricas em linhas e colunas instantaneamente |
@@ -149,7 +149,7 @@ O candidato a concurso público deve ter clareza total sobre as edições. O Exc
 ```mermaid Linha do tempo da evolução do Microsoft Excel
 flowchart TD
     V2013["Excel 2013: Nuvem, Preenchimento Relâmpago, Análise Rápida"] --> V2016["Excel 2016: Coautoria, Power Query Nativo, Treemap, Alt + G"]
-    V2016 --> V2019["Excel 2019: MÁXIMOSES, TEXTJUNTAR, Mapas 2D"]
+    V2016 --> V2019["Excel 2019: MÁXIMOSES, UNIRTEXTO, Mapas 2D"]
     V2019 --> V2021["Excel 2021: PROCX, Arrays Dinâmicos, Spilling, ÚNICO"]
     V2021 --> M365["Microsoft 365: Assinatura Contínua em Nuvem e IA"]
 ```
@@ -158,8 +158,8 @@ flowchart TD
 |---|---|---|
 | **Automação por Padrão** | Excel 2013 | Preenchimento Relâmpago (Flash Fill) e Análise Rápida |
 | **Colaboração e BI** | Excel 2016 | Coautoria em tempo real, Power Query nativo e Diga-me (Alt + G) |
-| **Funções Condicionais** | Excel 2019 | MÁXIMOSES, MÍNIMOSES, TEXTJUNTAR e mapas 2D |
-| **Matrizes Dinâmicas** | Excel 2021 | PROCX, FILTRAR, ÚNICO, SEQUÊNCIA e derramamento (*spill*) |
+| **Funções Condicionais** | Excel 2019 | MÁXIMOSES, MÍNIMOSES, UNIRTEXTO e mapas 2D |
+| **Matrizes Dinâmicas** | Excel 2021 | PROCX, FILTRO, ÚNICO, SEQUÊNCIA e derramamento (*spill*) |
 | **Ecossistema em Nuvem** | Microsoft 365 | Modelo de assinatura contínua, OneDrive integrado e segurança avançada |
 
 ### Para fixar
@@ -169,7 +169,7 @@ flowchart TD
 - O Microsoft 365 opera por assinatura mensal ou anual com atualizações contínuas de recursos na nuvem.
 - O Excel 2013 inaugurou o Preenchimento Relâmpago, a Análise Rápida e a segmentação de dados em tabelas comuns.
 - O Excel 2016 incorporou coautoria em tempo real, novos gráficos (treemap, cascata, histograma), Power Query nativo e a ferramenta Diga-me (Alt + G).
-- O Excel 2019 trouxe funções modernas como MÁXIMOSES, MÍNIMOSES, TEXTJUNTAR e gráficos de mapas 2D.
-- O Excel 2021 consagrou os arrays dinâmicos com spilling e introduziu as funções PROCX, CORRESPX, FILTRAR e ÚNICO.
+- O Excel 2019 trouxe funções modernas como MÁXIMOSES, MÍNIMOSES, UNIRTEXTO e gráficos de mapas 2D.
+- O Excel 2021 consagrou os arrays dinâmicos com spilling e introduziu as funções PROCX, CORRESPX, FILTRO e ÚNICO.
 - Se células vizinhas estiverem ocupadas impedindo o derramamento de uma matriz dinâmica, o Excel emite o erro `#DESPEJAR!`.
 - O nome Office 365 migrou oficialmente para a denominação Microsoft 365 em abril de 2020.

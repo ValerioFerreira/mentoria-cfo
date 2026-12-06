@@ -84,7 +84,7 @@ flowchart LR
 
 Uma conexão VPN implementa três pilares obrigatórios da segurança cibernética:
 
-1. **Confidencialidade**: Todos os pacotes de dados são cifrados antes de serem lançados na rede pública. Se um invasor capturar o tráfego na Internet, lerá apenas bytes inteligíveis.
+1. **Confidencialidade**: Todos os pacotes de dados são cifrados antes de serem lançados na rede pública. Se um invasor capturar o tráfego na Internet, lerá apenas bytes ininteligíveis.
 2. **Integridade de Dados**: Códigos de autenticação de mensagens garantem que os pacotes não sofram alteração fraudulenta ou corrupção física durante o tráfego nos enlaces públicos.
 3. **Autenticação Mútua de Pontas**: O cliente e o servidor comprovam suas identidades antes de liberar a transmissão dos dados, impedindo o ataque de intermediários não autorizados.
 
@@ -140,7 +140,7 @@ flowchart TD
 
 ### Protocolos Baseados em SSL/TLS
 
-As VPNs baseadas em SSL/TLS (como OpenVPN e WireGuard) operam na **camada de transporte e aplicação**. Elas oferecem tremenda facilidade operacional, pois utilizam as mesmas portas de navegação segura (como a **porta TCP 443**), conseguindo atravessar praticamente qualquer firewall comercial sem bloqueios de rede.
+As VPNs baseadas em SSL/TLS (como o OpenVPN; o WireGuard não entra nesse grupo, pois usa protocolo próprio baseado em Noise, somente sobre UDP) operam na **camada de transporte e aplicação**. Elas oferecem tremenda facilidade operacional, pois utilizam as mesmas portas de navegação segura (como a **porta TCP 443**), conseguindo atravessar praticamente qualquer firewall comercial sem bloqueios de rede.
 
 ### Protocolo L2TP (Layer 2 Tunneling Protocol)
 
