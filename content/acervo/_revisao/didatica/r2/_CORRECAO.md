@@ -46,7 +46,12 @@ Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Q
 |---|---|---|---|
 | biologia__c01 | 10 (4 de primeiros socorros) | 05/12 | concluído: 32 corrigidos, 1 parcial; engasgo (AHA 2025), regra dos nove, choque neurogênico |
 | biologia__c02 | 10 | 05/12 | concluído: 26 corrigidos, 1 dúvida; tec_701558 retirada (coração ficou com 2 questões) |
-| biologia__c03 | 12 | 05/12 | em andamento |
+| biologia__c03 | 12 | 05/12 | concluído: 37 corrigidos |
 | direito-administrativo__c01 | 10 (fase A) | 05/12 | concluído: 16 corrigidos, 2 dúvidas (RMS 28.243; Decreto 12.807/2025) |
 | direito-administrativo__c02 | 13 (11 fase A) | 05/12 | concluído: 22 corrigidos, 1 parcial, 1 falso, 5 dúvidas |
 | direito-administrativo__c03 | 10 | 05/12 | concluído: 46 corrigidos, 2 parciais, 4 dúvidas (lei lida da cópia oficial em pipeline/.cache/leis-oficiais) |
+
+## Notas
+- 05/12: corretores com poucas páginas reabertas em achados MEDIA/BAIXA (anotado em cada registro); 3 seções de Biologia
+  com Fixação de 2 questões (aviso antigo) e coração com 2 após retirada de tec_701558.
+- 05/12: Planalto recusou conexão num lote; a cópia oficial em pipeline/.cache/leis-oficiais serviu de fonte.

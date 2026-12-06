@@ -34,7 +34,7 @@ Esta seção fecha o volume com três temas que aparecem em separado no edital: 
 
 ### Lei 13.123/2015 (patrimônio genético e conhecimento tradicional associado)
 
-Regula o **acesso ao patrimônio genético brasileiro**, ao **conhecimento tradicional associado** e a **repartição de benefícios**. A pesquisa não depende de autorização prévia, mas exige **cadastro eletrônico no SisGen**; quando há acesso a conhecimento tradicional de origem identificável, é obrigatório o **consentimento prévio informado** da população indígena, comunidade tradicional ou agricultor tradicional. O **CGEN** (Conselho de Gestão do Patrimônio Genético) é o órgão colegiado responsável. **Biopirataria** é o acesso e a exploração de recursos genéticos ou saberes tradicionais sem observar essas regras.
+Regula o **acesso ao patrimônio genético brasileiro**, ao **conhecimento tradicional associado** e a **repartição de benefícios**. Em regra, a pesquisa não depende de autorização prévia, mas exige **cadastro eletrônico no SisGen** (a autorização prévia fica reservada a casos do art. 13, como o acesso em área indispensável à segurança nacional ou em águas jurisdicionais, plataforma continental e zona econômica exclusiva); quando há acesso a conhecimento tradicional de origem identificável, é obrigatório o **consentimento prévio informado** da população indígena, comunidade tradicional ou agricultor tradicional. O **CGEN** (Conselho de Gestão do Patrimônio Genético) é o órgão colegiado responsável. **Biopirataria** é o acesso e a exploração de recursos genéticos ou saberes tradicionais sem observar essas regras.
 
 > [!exemplo] Repartição de benefícios
 > Uma empresa de cosméticos aprende com uma comunidade ribeirinha que a casca de uma planta nativa cicatriza a pele e desenvolve um creme a partir dela. Pela lógica da lei, a empresa precisa registrar o acesso, ter o consentimento prévio informado da comunidade e repartir os benefícios do produto. Se usasse o saber da comunidade sem essas etapas, o caso seria de biopirataria.
@@ -93,7 +93,7 @@ Crescimento secundário é típico de **gimnospermas e eudicotiledôneas lenhosa
 | Grupo | Tecido | Características e função |
 |---|---|---|
 | **Revestimento** | **Epiderme** | Camada externa de células vivas, geralmente sem cloroplastos, com **cutícula** (cera) que reduz a perda de água; contém **estômatos** (trocas gasosas e transpiração; formados por duas **células-guarda**), **tricomas** (pelos) e, nas raízes, **pelos absorventes** |
-| | **Súber (periderme)** | Células **mortas**, com **suberina** na parede; impermeabiliza e protege caules e raízes mais velhos; é a cortiça |
+| | **Súber** (parte da periderme) | Células **mortas**, com **suberina** na parede; impermeabiliza e protege caules e raízes mais velhos; é a cortiça. A **periderme** reúne súber, felogênio e feloderme |
 | **Preenchimento (fundamental)** | **Parênquima** | Células vivas, de parede fina; vários tipos: **clorofiliano** (fotossíntese), **de reserva** (amido, água), **aquífero**, **aerênquima** (espaços de ar em plantas aquáticas) |
 | **Sustentação** | **Colênquima** | Células **vivas**, com paredes espessadas **irregularmente** de **celulose**; sustenta órgãos em crescimento (folhas, caules jovens) |
 | | **Esclerênquima** | Células **mortas** na maturidade, com parede espessada por **lignina**; sustentação rígida (**fibras** e **esclereídes**, como as "pedrinhas" da pera) |

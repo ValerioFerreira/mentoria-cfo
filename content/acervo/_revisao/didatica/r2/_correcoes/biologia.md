@@ -173,3 +173,8 @@
 - CORRIGIDO [MEDIA] Proprioceptores "sem passar pelo tálamo" — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing (link da auditoria, não reaberto; propriocepção consciente sobe pelo tálamo) — distinguidas a via ao cerebelo e a consciente pelo tálamo.
 - CORRIGIDO [BAIXA, dúvida tratada] Retorno ao repouso atribuído à bomba — agora: fechamento dos canais de K⁺; a bomba mantém as concentrações a longo prazo.
 - Aviso antigo do validador (item 2.5g "sistema nervoso" pouco presente) não foi criado por esta correção.
+
+## `biologia/biodiversidade-microplasticos-tecidos-vegetais`
+- CORRIGIDO [ALTA] Súber como sinônimo de periderme — prova: https://openstax.org/books/biology-2e/pages/30-2-stems (link da auditoria, não reaberto; periderme = súber + felogênio + feloderme, definição padrão) — linha da tabela corrigida.
+- CORRIGIDO [BAIXA] Pesquisa "não depende de autorização prévia" sem as exceções — prova: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13123.htm (art. 13: autorização prévia, a critério da União, em área de segurança nacional e em águas jurisdicionais/plataforma/ZEE) — "em regra" + exceções do art. 13.
+- Aviso antigo do validador (1496 palavras, acima da faixa) já existia antes (acréscimo de ~35 palavras).
