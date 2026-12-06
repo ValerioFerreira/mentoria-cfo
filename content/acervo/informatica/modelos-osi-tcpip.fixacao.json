@@ -11,12 +11,12 @@
       "id": "tec_1151382",
       "enunciado": "Preencha a lacuna e assinale a alternativa **correta.**\n\nO ______ é uma aplicação que funciona sobre o protocolo TCP e pode ser utilizada para copiar arquivos entre máquinas ligadas à Internet.",
       "gabarito": "B",
-      "comentario": "Resolução comentada: O sistema DNS (Domain Name System) atua na camada de aplicação para traduzir nomes de domínio mnemônicos em endereços IP numéricos compreensíveis pelos roteadores. O DNS organiza-se em árvore hierárquica (raiz, TLDs, domínios e subdomínios). Para consultas cotidianas rápidas, utiliza prioritariamente o protocolo UDP na porta 53, garantindo baixíssima latência na navegação. A alternativa indicada pelo gabarito traz a definição formal correta desse serviço.",
+      "comentario": "O FTP (File Transfer Protocol) é o protocolo de aplicação usado para transferir arquivos entre máquinas e funciona sobre o TCP, com uma conexão de controle (porta 21) e outra para os dados (porta 20 no modo ativo, ou porta combinada no modo passivo). As demais siglas têm outras funções: o NTP sincroniza relógios; o DHCP distribui automaticamente endereços IP e outras configurações de rede; e o FSP é um protocolo de arquivos pouco usado que roda sobre UDP, e não sobre TCP. Resposta: B.",
       "alternativas": {
-        "A": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "B": "Alternativa correta. Corresponde rigorosamente aos padrões da arquitetura TCP/IP e aos princípios de transporte de pacotes.",
-        "C": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "D": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP."
+        "A": "Incorreta. O NTP sincroniza o relógio dos computadores, e não copia arquivos.",
+        "B": "Correta. O FTP transfere arquivos entre máquinas da Internet e funciona sobre o TCP.",
+        "C": "Incorreta. O DHCP atribui automaticamente endereço IP e outras configurações de rede.",
+        "D": "Incorreta. O FSP é protocolo de arquivos que roda sobre UDP, e não sobre TCP."
       },
       "trecho": "informatica/a00/s03"
     },
@@ -24,13 +24,13 @@
       "id": "mentoria_mcn_informatica_110_80fb39",
       "enunciado": "A compreensão do funcionamento dos protocolos de comunicação em rede apoia-se em modelos estruturados em camadas que definem responsabilidades operacionais. Acerca do Modelo de Referência OSI/ISO de sete camadas, assinale a opção correta.",
       "gabarito": "D",
-      "comentario": "Resolução comentada: O protocolo DHCP automatiza a configuração dinâmica de computadores em redes locais TCP/IP. Ele opera segundo o modelo cliente-servidor por meio das quatro fases do processo DORA: Discover (descoberta), Offer (oferta), Request (solicitação) e Acknowledge (reconhecimento). O DHCP entrega IP temporário, máscara de rede, gateway e servidores DNS, operando sobre UDP nas portas 67 e 68. O gabarito reflete essa sequência estruturada.",
+      "comentario": "O modelo OSI tem sete camadas: física, enlace de dados, rede, transporte, sessão, apresentação e aplicação. A camada de transporte faz a comunicação fim a fim entre os processos de origem e destino, com segmentação, controle de fluxo e, no TCP, controle de erros e entrega confiável. As demais alternativas trocam as funções: o roteamento por endereço lógico é da camada de rede; sinais elétricos e conectores são da camada física; e o controle de acesso ao meio fica na camada de enlace, que continua existindo no modelo. Resposta: D.",
       "alternativas": {
-        "A": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "B": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "C": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "D": "Alternativa correta. Corresponde rigorosamente aos padrões da arquitetura TCP/IP e aos princípios de transporte de pacotes.",
-        "E": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP."
+        "A": "Incorreta. Roteamento por endereço IP é função da camada de rede, e não da física.",
+        "B": "Incorreta. Transmitir bits como sinais elétricos é função da camada física, e não da de aplicação.",
+        "C": "Incorreta. Conectores e modulação são da camada física; a de transporte cuida da entrega fim a fim.",
+        "D": "Correta. O OSI tem sete camadas, e a de transporte faz o controle de fluxo e a entrega fim a fim.",
+        "E": "Incorreta. A camada de enlace existe no OSI e é nela que fica o controle de acesso ao meio."
       },
       "trecho": "informatica/a00/s03"
     },
@@ -38,13 +38,13 @@
       "id": "mentoria_mcn_informatica_111_8b5d95",
       "enunciado": "Na pilha de protocolos TCP/IP, a camada de rede (ou camada de Internet) desempenha um papel fulcral na interconexão e tráfego de dados entre sistemas heterogêneos. Em relação às funções do protocolo IP (Internet Protocol), assinale a opção correta.",
       "gabarito": "B",
-      "comentario": "Resolução comentada: O protocolo FTP é dedicado à transferência de arquivos e distingue-se por utilizar duas conexões TCP distintas. A porta 21 estabelece o canal de controle permanente para comandos e autenticação. A porta 20 (no modo ativo) ou portas dinâmicas (no modo passivo PASV) viabilizam a transferência efetiva dos bytes de arquivos. No modo passivo, é o cliente quem inicia o canal de dados, contornando firewalls e NATs com eficiência.",
+      "comentario": "O IP é o protocolo da camada de rede (Internet) do TCP/IP. Ele dá a cada interface um endereço lógico e encaminha os pacotes, roteador a roteador, até o destino, inclusive entre redes distantes. O serviço é de melhor esforço: o IP não estabelece conexão, não confirma o recebimento e não garante a entrega nem a ordem; quem garante isso, quando necessário, é o TCP, na camada de transporte. O IPv4 permite fragmentar pacotes maiores que a MTU do enlace. Resposta: B.",
       "alternativas": {
-        "A": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "B": "Alternativa correta. Corresponde rigorosamente aos padrões da arquitetura TCP/IP e aos princípios de transporte de pacotes.",
-        "C": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "D": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP.",
-        "E": "Alternativa incorreta. Mistura atribuições das camadas do Modelo OSI ou inverte características entre os protocolos TCP e UDP."
+        "A": "Incorreta. O IP não cria conexão nem confirma pacotes; isso é feito pelo TCP.",
+        "B": "Correta. O IP faz o endereçamento lógico e o roteamento, em serviço de melhor esforço, sem garantia de entrega.",
+        "C": "Incorreta. O IP não cifra comunicações nem atua na camada de enlace; a criptografia fica com outros protocolos.",
+        "D": "Incorreta. O IPv4 permite fragmentar pacotes maiores que a MTU da rede intermediária.",
+        "E": "Incorreta. O IP existe para levar pacotes entre redes diferentes, inclusive pela Internet."
       },
       "trecho": "informatica/a00/s03"
     }

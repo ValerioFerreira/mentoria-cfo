@@ -19,14 +19,14 @@
       "textoBase": null,
       "enunciado": "Ataques cibernéticos contra serviços governamentais frequentemente não buscam a invasão de bases nem a violação de sigilo, mas a paralisia do atendimento aos cidadãos. Com relação aos ataques de Negação de Serviço (DoS e DDoS), assinale a opção correta.",
       "alternativas": {
-        "A": "Incorreta porque a analise heuristica nao depende da existencia previa de uma assinatura cadastrada.",
-        "B": "Incorreta porque a verificacao por assinatura nao consegue antecipar ameacas de dia zero sem padrao.",
-        "C": "Incorreta porque o antivirus nao bloqueia o funcionamento de todo e qualquer executavel do sistema.",
-        "D": "Correta porque contrasta com precisao a busca por padroes conhecidos e a deteccao por comportamento logico.",
-        "E": "Incorreta porque a analise comportamental em sandbox e complementar e nao anula a utilidade da heuristica."
+        "A": "Incorreta. Capturar senhas com keylogger é furto de credenciais por spyware, não negação de serviço.",
+        "B": "Incorreta. O DDoS é distribuído: parte de muitas máquinas conectadas à rede, não de um único computador desconectado.",
+        "C": "Incorreta. O DoS deixa o serviço indisponível enquanto dura; não tem por objetivo alterar a estrutura dos bancos de dados.",
+        "D": "Correta. O DoS e o DDoS esgotam recursos ou banda para tornar o serviço indisponível, sem foco no roubo de dados.",
+        "E": "Incorreta. A disponibilidade é justamente o atributo atingido pelo ataque de negação de serviço."
       },
       "gabarito": "D",
-      "comentario": "Gabarito: D. A alternativa D expoe com fidelidade os metodos de identificacao de ameacas pelos softwares antivirus contemporaneos. Enquanto a verificacao por assinaturas compara o padrao de bytes de arquivos com bancos de dados de codigos maliciosos conhecidos, a analise heuristica examina a estrutura logica e instrucoes suspeitas do software para antecipar e barrar variantes desconhecidas de programas invasores.",
+      "comentario": "Os ataques de negação de serviço (DoS) atingem a disponibilidade: o objetivo é esgotar os recursos do alvo (processamento, memória, conexões ou banda de rede) até que o serviço deixe de responder aos usuários legítimos. Na forma distribuída (DDoS), o tráfego parte de muitas máquinas ao mesmo tempo, em geral computadores comprometidos que integram uma botnet. O ataque não precisa invadir o sistema nem furtar dados; o dano é a indisponibilidade. Por isso a alternativa D é a correta.",
       "trecho": "informatica/a03/s05"
     },
     {
@@ -41,14 +41,14 @@
       "textoBase": null,
       "enunciado": "A tentativa de obtenção de credenciais de acesso legítimas para invasão de contas corporativas é realizada por meio de ferramentas automatizadas especializadas. Acerca do ataque de Força Bruta (brute force) e de suas formas de mitigação, assinale a opção correta.",
       "alternativas": {
-        "A": "Incorreta porque o firewall nao atua na eliminacao de virus instalados na memoria RAM do computador.",
-        "B": "Incorreta porque o firewall nao se encarrega de recuperar setores defeituosos de armazenamento.",
-        "C": "Incorreta porque a atualizacao automatica do sistema operacional e tarefa do servico do proprio SO.",
-        "D": "Correta porque sintetiza a filtragem perimetral de trafego com base em regras e portas de conexao.",
-        "E": "Incorreta porque o firewall nao descompacta e inspeciona semanticamente todo e qualquer anexo de email."
+        "A": "Incorreta. Interceptar tráfego para obter chaves é ataque de escuta (sniffing), não força bruta de credenciais.",
+        "B": "Incorreta. A força bruta é automatizada e muitas vezes usa dicionários de senhas comuns; indução psicológica é engenharia social.",
+        "C": "Incorreta. Senhas curtas e baseadas em datas de nascimento são as mais fáceis de descobrir por tentativa.",
+        "D": "Correta. A força bruta é tentativa exaustiva de senhas, contida por senhas complexas, bloqueio por erros e MFA.",
+        "E": "Incorreta. As tentativas ficam registradas no servidor e podem bloquear a conta, afetando a disponibilidade para o titular."
       },
       "gabarito": "D",
-      "comentario": "Gabarito: D. A alternativa D esclarece com precisao a funcao fundamental do firewall. O firewall atua como um mecanismo de controle de trafego que filtra pacotes de dados de entrada e saida com base em politicas de seguranca e regras predefinidas de portas e enderecos IP. O firewall nao substitui o antivirus na deteccao de arquivos infectados ja gravados no disco rigido.",
+      "comentario": "O ataque de força bruta testa, de forma automatizada e exaustiva, combinações de usuário e senha até acertar uma credencial válida; a variante de dicionário começa pelas senhas mais comuns. A defesa combina senhas longas e variadas (que multiplicam as combinações possíveis), bloqueio ou atraso após várias tentativas erradas e autenticação multifator, que exige um segundo fator mesmo quando a senha é descoberta. Um efeito colateral conhecido é o bloqueio da conta da vítima pelas tentativas repetidas. A alternativa D resume isso.",
       "trecho": "informatica/a03/s05"
     },
     {
@@ -63,14 +63,14 @@
       "textoBase": null,
       "enunciado": "Acerca dos ataques de negação de serviço, assinale a opção correta.",
       "alternativas": {
-        "A": "Incorreta porque o download de arquivos a partir de repositorios piratas compromete a maquina.",
-        "B": "Incorreta porque desativar as atualizacoes periodicas de seguranca deixa o sistema vulneravel a falhas.",
-        "C": "Correta porque recomenda o emprego de navegacao cifrada via HTTPS e a obtencao de arquivos em fontes seguras.",
-        "D": "Incorreta porque clicar em links recebidos de remetentes desconhecidos contraria as normas basicas.",
-        "E": "Incorreta porque o compartilhamento irrestrito de credenciais administrativas viola a seguranca corporativa."
+        "A": "Incorreta. O objetivo do DoS é tornar o serviço indisponível, e não capturar senhas.",
+        "B": "Incorreta. IP spoofing é falsificar o endereço IP de origem dos pacotes, e não quebrar criptografia.",
+        "C": "Correta. No DDoS, várias máquinas, em geral de uma botnet, sobrecarregam o alvo ao mesmo tempo.",
+        "D": "Incorreta. Força bruta é tentar senhas em sequência; enviar milhares de requisições para derrubar o servidor é DoS.",
+        "E": "Incorreta. A negação de serviço compromete a disponibilidade, e não a confidencialidade."
       },
       "gabarito": "C",
-      "comentario": "Gabarito: C. A alternativa C evidencia as boas praticas essenciais de navegacao e manutencao da estacao de trabalho. O usuario corporativo deve priorizar portais que utilizem protocolos criptograficos seguros (HTTPS), baixar arquivos exclusivamente de fontes oficiais e homologadas, alem de manter o sistema operacional e as ferramentas de defesa rigorosamente atualizados contra brechas exploraveis.",
+      "comentario": "A negação de serviço visa a disponibilidade. No DDoS, muitas máquinas, em geral computadores infectados e controlados à distância numa botnet, enviam requisições ao mesmo tempo até o serviço não conseguir atender os usuários legítimos. As outras alternativas confundem ataques: o DoS não tem por objetivo capturar senhas; IP spoofing é falsificar o endereço de origem dos pacotes; força bruta é tentar senhas em sequência; e o atributo atingido é a disponibilidade, não a confidencialidade. A resposta é C.",
       "trecho": "informatica/a03/s05"
     }
   ]

@@ -19,14 +19,14 @@
       "textoBase": null,
       "enunciado": "Um servidor da Defensoria Pública do Estado de Mato Grosso do Sul recebeu um e-mail, que aparentemente é do departamento de TI da Defensoria, pedindo para atualizar suas credenciais de login em um link fornecido, porém o e-mail parece um pouco suspeito. Nessa situação, qual das seguintes ações ele deve tomar para garantir sua segurança na internet?",
       "alternativas": {
-        "A": "Incorreta porque na criptografia assimetrica sao empregadas chaves distintas e nao uma chave unica.",
-        "B": "Incorreta porque a chave publica pode ser livremente divulgada sem comprometer a seguranca da privada.",
-        "C": "Incorreta porque o algoritmo RSA e um sistema assimetrico e o AES e um algoritmo simetrico.",
-        "D": "Incorreta porque a criptografia simetrica exige o compartilhamento seguro do mesmo segredo entre as partes.",
-        "E": "Correta porque sintetiza que a simetrica adota a mesma chave e a assimetrica opera com pares distintos."
+        "A": "Incorreta. Clicar no link e informar as credenciais é exatamente o que o golpista quer.",
+        "B": "Incorreta. Apagar evita o risco individual, mas a TI deixa de saber da tentativa e de alertar os demais.",
+        "C": "Incorreta. Encaminhar a amigos espalha a mensagem suspeita e não confirma nada.",
+        "D": "Incorreta. Responder ao próprio e-mail fala com o golpista e confirma que o endereço está ativo.",
+        "E": "Correta. Confirmar com a TI por canal próprio, sem usar o link, é a atitude segura."
       },
       "gabarito": "E",
-      "comentario": "Gabarito: E. A alternativa E sintetiza com exatidao os preceitos de criptografia simetrica e assimetrica avaliados pela banca. Na criptografia simetrica, uma mesma chave secreta e compartilhada para codificar e decifrar as mensagens. Na criptografia assimetrica, utiliza-se um par de chaves matematicamente correlacionadas: a chave publica (aberta) cifra a mensagem e a chave privada (secreta) decifra.",
+      "comentario": "O e-mail tem sinais de phishing: diz vir da própria instituição e pede que o usuário atualize credenciais por um link. A atitude segura é não clicar e confirmar a autenticidade por um canal independente, já conhecido, como o telefone ou o sistema de chamados do setor de TI, antes de fornecer qualquer informação. Assim o servidor se protege e a equipe de TI fica sabendo da tentativa de golpe, que pode atingir outros colegas. Resposta: E.",
       "trecho": "informatica/a03/s06"
     },
     {
@@ -41,14 +41,14 @@
       "textoBase": null,
       "enunciado": "A sofisticação dos ataques à integridade da resolução de nomes de domínio pode desviar internautas de rotas legítimas sem que falhas visíveis sejam notadas. Acerca do golpe denominado Pharming, assinale a opção correta.",
       "alternativas": {
-        "A": "Incorreta porque a assinatura digital e gerada mediante a chave privada do autor e nao com a publica.",
-        "B": "Incorreta porque o hash decifrado pelo receptor confirma que nao houve adulteracao posterior do texto.",
-        "C": "Incorreta porque a assinatura digital garante nao apenas o sigilo, mas principalmente autenticidade.",
-        "D": "Correta porque descreve a geracao do hash criptografico cifrado pela chave privada do signatario.",
-        "E": "Incorreta porque a chave publica do signatario e empregada na verificacao e nao na confeccao da assinatura."
+        "A": "Incorreta. O pharming não é envio de propostas comerciais legítimas; é redirecionamento fraudulento.",
+        "B": "Incorreta. O pharming não destrói equipamentos; ele altera a resolução de nomes.",
+        "C": "Incorreta. O pharming não bloqueia imagens; ele leva o usuário a um site falso.",
+        "D": "Correta. O pharming corrompe o DNS ou o arquivo hosts e redireciona a um site falso mesmo com a URL correta.",
+        "E": "Incorreta. O pharming é golpe, e não técnica de criptografia usada em carimbo do tempo."
       },
       "gabarito": "D",
-      "comentario": "Gabarito: D. A alternativa D demonstra com clareza o fluxo operacional da assinatura digital de documentos eletronicos. O signatario gera o resumo criptografico (hash) do arquivo original e o cifra utilizando exclusivamente a sua propria chave privada. Qualquer destinatario que possua a chave publica do emissor pode validar o hash decifrado, assegurando autenticidade, integridade e o nao repudio.",
+      "comentario": "O pharming é um golpe que corrompe a tradução de nomes em endereços IP, seja no servidor DNS, seja no arquivo hosts do computador da vítima. O usuário digita o endereço correto, mas é levado a um site falso que imita o verdadeiro, onde pode entregar senhas e dados. Por isso o pharming é mais difícil de perceber que o phishing comum, que depende de a vítima clicar num link. Resposta: D.",
       "trecho": "informatica/a03/s06"
     },
     {
@@ -63,14 +63,14 @@
       "textoBase": null,
       "enunciado": "Acerca de técnicas de phishing e golpes correlatos, assinale a opção correta.",
       "alternativas": {
-        "A": "Correta porque conceitua a funcao hash como calculo unidirecional de tamanho estritamente fixo.",
-        "B": "Incorreta porque o tamanho do hash gerado e sempre constante, independente da extensao do arquivo.",
-        "C": "Incorreta porque as funcoes hash sao unidirecionais, nao sendo viavel reverter o resumo ao arquivo original.",
-        "D": "Incorreta porque duas entradas distintas nao devem produzir o mesmo resultado em funcoes seguras.",
-        "E": "Incorreta porque algoritmos como SHA-256 operam sem necessidade de chaves secretas de cifragem."
+        "A": "Correta. O pharming adultera a resolução de nomes e redireciona a um site falso mesmo com o endereço correto.",
+        "B": "Incorreta. Baiting é usar uma isca, como mídia infectada ou oferta atraente, e não disparo em massa de anexos.",
+        "C": "Incorreta. Golpe por ligação telefônica é o vishing; smishing é o golpe por SMS.",
+        "D": "Incorreta. Golpe por SMS é o smishing; vishing é o golpe por voz.",
+        "E": "Incorreta. Whaling mira altos executivos e dirigentes, e não usuários de baixo escalão."
       },
       "gabarito": "A",
-      "comentario": "Gabarito: A. A alternativa A consolida as caracteristicas tecnicas das funcoes de dispersao criptografica (hash). Trata-se de algoritmos matematicos unidirecionais que transformam entradas de dados de qualquer tamanho em uma sequencia alfanumerica de tamanho fixo. O algoritmo e imune a inversao pratica e garante a verificacao rapida da integridade de pacotes e arquivos digitais.",
+      "comentario": "O pharming altera a resolução de nomes (servidor DNS ou arquivo hosts) e leva o usuário a um site falso mesmo quando ele digita o endereço correto: alternativa A. As demais trocam os nomes dos golpes. Baiting é a isca, como um pendrive deixado de propósito ou uma oferta tentadora. Smishing é o golpe por SMS, e vishing, o golpe por voz, em ligação telefônica; as alternativas C e D os invertem. Whaling é o ataque dirigido a altos dirigentes, e não a usuários comuns.",
       "trecho": "informatica/a03/s06"
     }
   ]

@@ -16,13 +16,13 @@
       "cargo": "Ass (IF MS)",
       "enunciado": "Com a posse dos novos servidores no IFMS, você recebeu um arquivo do Excel contendo a planilha “controle_servidores”, que armazena informações de todos os servidores da instituição. Para facilitar a atualização dos dados, foi adicionada ao mesmo arquivo uma nova planilha chamada “novos_servidores”, contendo os dados dos aprovados no último concurso. A planilha “novos_servidores” contém os seguintes dados organizados em colunas: Coluna A (“CPF”): contém os CPFs dos servidores. Coluna B (“Nome do Servidor”): contém os nomes correspondentes a cada CPF. A tabela de dados na planilha “novos_servidores” está no intervalo A2:B100. Durante a atualização da planilha “controle_servidores”, foi identificado que falta o nome do novo servidor correspondente ao CPF “123.123.123-12”, que já está digitado na célula D2.\n\nPara exibir corretamente o nome desse servidor em qualquer célula na planilha “controle_servidores”, qual das seguintes fórmulas da função PROCV deve ser utilizada?",
       "gabarito": "E",
-      "comentario": "A questão avalia a sintaxe básica de fórmulas e o comportamento de operadores aritméticos fundamentais no Microsoft Excel. Toda fórmula no aplicativo deve ser iniciada obrigatoriamente com o sinal de igual (`=`), que sinaliza ao mecanismo avaliador que a sequência deve ser calculada dinamicamente. Os operadores básicos de soma (`+`), subtração (`-`), multiplicação (`*`) e divisão (`/`) seguem a ordem matemática padrão de precedência, podendo ser combinados com parênteses delimitadores para priorizar termos.",
+      "comentario": "A função PROCV tem a forma =PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [procurar_intervalo]). O valor procurado é o CPF que está em D2, na própria planilha controle_servidores. A tabela fica na outra planilha, então a referência leva o nome dela e o ponto de exclamação: novos_servidores!A2:B100, com o CPF na primeira coluna. O nome está na 2ª coluna da tabela, então o índice é 2. Por fim, FALSO pede correspondência exata, que é o necessário para CPF. Fórmula: =PROCV(D2;novos_servidores!A2:B100;2;FALSO), alternativa E.",
       "alternativas": {
-        "A": "Incorreta. As fórmulas não exigem arroba (@) na inicialização, salvo em fórmulas matriciais implícitas modernas como operador de interseção.",
-        "B": "Correta. O sinal de igualdade (=) inicia a fórmula, e os operadores de cálculo obedecem à ordem clássica de resolução matemática.",
-        "C": "Incorreta. O operador de multiplicação no Excel é o asterisco (*), e não a letra x ou ponto gráfico de multiplicação.",
-        "D": "Incorreta. Afirma erroneamente que o sinal de dois-pontos opera multiplicação matemática direta entre células da planilha.",
-        "E": "Incorreta. Indica que a barra invertida (\\) seria o operador padrão de divisão na grade do editor de planilhas."
+        "A": "Incorreta. Procura A2 em vez do CPF de D2 e aponta para a planilha errada, com intervalo D2:B100 que não contém a tabela.",
+        "B": "Incorreta. O índice 1 devolveria o próprio CPF, não o nome, e VERDADEIRO pede correspondência aproximada.",
+        "C": "Incorreta. Usa VERDADEIRO, correspondência aproximada, que pode devolver o nome de outro servidor; para CPF deve ser FALSO.",
+        "D": "Incorreta. O intervalo B2:A100 é reorganizado como A2:B100 e o índice 1 devolveria o CPF, não o nome.",
+        "E": "Correta. Procura D2 na 1ª coluna de novos_servidores!A2:B100, devolve a 2ª coluna (nome) com correspondência exata."
       },
       "trecho": "informatica/a06/s05"
     },
@@ -35,13 +35,13 @@
       "cargo": "Ana MP (MPE RS)",
       "enunciado": "O responsável técnico do setor de manutenção do MPRS está usando o Microsoft Excel para calcular automaticamente a média de consumo elétrico mensal de 12 setores de uma instalação industrial. Os dados estão organizados na coluna B, da célula B2 até B13. Para obter a média corretamente, ele deve inserir, na célula B14, qual das seguintes fórmulas?",
       "gabarito": "B",
-      "comentario": "O item explora a precedência algébrica no cálculo de fórmulas do Excel. Em uma expressão como `=10 + 5 * 2`, o aplicativo prioriza a multiplicação sobre a adição, apurando primeiro `5 * 2 = 10` e somando em seguida com `10`, totalizando `20`. Para forçar a execução da soma em primeiro lugar, o operador deve empregar parênteses: `=(10 + 5) * 2`, o que resulta em `15 * 2 = 30`. O software não utiliza colchetes nem chaves para priorizar operações matemáticas internas.",
+      "comentario": "Para a média dos 12 valores de B2 a B13, a fórmula direta é =MÉDIA(B2:B13), que soma o intervalo e divide pela quantidade de números nele. As outras alternativas falham em algum detalhe: a barra invertida não é operador de divisão no Excel (o correto seria /); o intervalo B2:B14 inclui a própria célula da fórmula, o que gera referência circular, e B1:B12 deixa de fora B13 e inclui o cabeçalho. Já =B2+B13/12 divide só B13 por 12, porque a divisão tem precedência sobre a soma. Resposta: B.",
       "alternativas": {
-        "A": "Incorreta. O uso de colchetes no Excel reserva-se a referências de arquivos externos e tabelas estruturadas, gerando erro em operações aritméticas.",
-        "B": "Incorreta. As chaves são delimitadoras exclusivas de constantes matriciais no aplicativo, não servindo para priorização algébrica de contas.",
-        "C": "Correta. O uso de parênteses altera a ordem de precedência algébrica padrão, forçando a resolução preliminar das adições e subtrações.",
-        "D": "Incorreta. Pressionar a tecla Enter durante o cálculo não altera a ordem natural de execução matemática dos operadores da expressão.",
-        "E": "Incorreta. A função SE é uma estrutura de teste condicional lógico, não atuando como agrupador algébrico em fórmulas aritméticas puras."
+        "A": "Incorreta. A barra invertida não é operador de divisão no Excel; a divisão usa a barra comum (/).",
+        "B": "Correta. =MÉDIA(B2:B13) calcula a média aritmética dos 12 valores do intervalo.",
+        "C": "Incorreta. O intervalo B2:B14 inclui B14, a própria célula da fórmula, criando referência circular.",
+        "D": "Incorreta. B1:B12 começa no cabeçalho e deixa de fora o valor de B13.",
+        "E": "Incorreta. Pela precedência, só B13 é dividido por 12 e o resultado é somado a B2; não é média."
       },
       "trecho": "informatica/a06/s05"
     },
@@ -73,13 +73,13 @@
       "cargo": "Cont (IF CE)",
       "enunciado": "O contador do IFCE montou uma planilha para rateio de custos do órgão. Ele precisa copiar uma fórmula para várias linhas, mas quer fixar a referência da célula onde está o fator de ajuste (célula A1) para as demais. Qual alternativa descreve **corretamente** como o Excel trata as referências ao copiar fórmulas?",
       "gabarito": "A",
-      "comentario": "A questão examina o emprego de referências absolutas no Excel para cálculo de rateio de custos. Quando múltiplos itens em linhas diferentes devem ser multiplicados por uma alíquota única localizada em uma célula estática (por exemplo, a alíquota em B1), a fórmula na primeira linha deve travar a célula da alíquota com cifrão (`$B$1`), mantendo a célula do item como referência relativa (`A2`). Ao arrastar a fórmula para as linhas seguintes, a coordenada A2 varia para A3, A4, enquanto a referência à célula B1 permanece inalterada em `$B$1`.",
+      "comentario": "Ao copiar uma fórmula, o Excel ajusta as referências relativas (como A1) conforme o deslocamento: copiada uma linha para baixo, A1 vira A2. A referência absoluta, escrita com cifrão antes da coluna e da linha ($A$1), não muda na cópia; é o que o contador precisa para manter o fator de ajuste fixo. A referência mista ($A1 ou A$1) trava só uma parte e precisa do cifrão para isso. O formato da célula e a presença de funções não interferem nesse comportamento. Resposta: A.",
       "alternativas": {
-        "A": "Incorreta. Usar referências relativas puras para a alíquota faz com que a fórmula aponte para células em branco nas linhas abaixo.",
-        "B": "Correta. A referência absoluta com cifrão na coluna e na linha fixa rigidamente a célula da alíquota durante a reprodução da fórmula.",
-        "C": "Incorreta. A referência mista travando apenas a coluna permitiria que a linha variasse na vertical, desconfigurando o cálculo de rateio.",
-        "D": "Incorreta. O recurso de transposição não resolve a fixação posicional contínua de parâmetros em colunas de cálculo dinâmico.",
-        "E": "Incorreta. A inclusão de aspas simples destina-se a nomes de planilhas com espaços e não exerce função de travamento de coordenadas."
+        "A": "Correta. A referência relativa se ajusta na cópia e a absoluta, com $, permanece fixa.",
+        "B": "Incorreta. Inverte os conceitos: a relativa é a que muda e a absoluta, com $, é a que fica fixa.",
+        "C": "Incorreta. A referência mista trava só a coluna ou só a linha, e para isso usa o cifrão.",
+        "D": "Incorreta. A referência absoluta não muda na cópia, e o formato da célula não interfere nas referências.",
+        "E": "Incorreta. O cifrão funciona em qualquer fórmula, com ou sem função, como em =B2*$A$1."
       },
       "trecho": "informatica/a06/s06"
     },
@@ -92,13 +92,13 @@
       "cargo": "Ag Soc (FUNDASE RN)",
       "enunciado": "No Microsoft Excel 2016, versão em português do Brasil para Windows 10, qual função retorna o fatorial duplo de um número?",
       "gabarito": "D",
-      "comentario": "A questão aborda o atalho funcional para comutar referências no Microsoft Excel 2016. Durante a digitação ou edição de uma fórmula na barra de fórmulas, com o cursor sobre o endereço da célula, o pressionamento sucessivo da tecla F4 alterna ciclicamente a coordenada entre os modos relativo (`A1`), absoluto (`$A$1`), misto com linha travada (`A$1`) e misto com coluna travada (`$A1`). Esse atalho economiza tempo e previne erros tipográficos na digitação de cifrões.",
+      "comentario": "A função do Excel que retorna o fatorial duplo é FATDUPLO. O fatorial duplo multiplica os números de mesma paridade a partir do valor dado: para 7, 7 × 5 × 3 × 1 = 105; para 6, 6 × 4 × 2 = 48. Não confunda com FATORIAL, que multiplica todos os inteiros de 1 até o número (FATORIAL(5) = 120). FATDOU, FDECIMAL e FATORDUPLO são nomes que imitam o da função certa, mas não calculam o fatorial duplo no Excel. Resposta: D.",
       "alternativas": {
-        "A": "Incorreta. O atalho F2 ativa o modo de edição direta na célula selecionada, sem inserir ou comutar símbolos de cifrão.",
-        "B": "Correta. A tecla funcional F4 atua como comutador cíclico de fixação de referências entre formatos relativos, absolutos e mistos.",
-        "C": "Incorreta. A tecla F7 dispara a rotina de verificação ortográfica e gramatical do documento no pacote Microsoft Office.",
-        "D": "Incorreta. A tecla F9 força o recálculo manual de todas as fórmulas de todas as planilhas abertas no aplicativo.",
-        "E": "Incorreta. O atalho F12 aciona a caixa de diálogo Salvar Como para gravação de nova cópia do arquivo em disco."
+        "A": "Incorreta. FATORIAL retorna o fatorial simples (n × (n − 1) × … × 1), e não o duplo.",
+        "B": "Incorreta. FATDOU não é nome de função do Excel em português.",
+        "C": "Incorreta. FDECIMAL não é a função de fatorial duplo.",
+        "D": "Correta. FATDUPLO retorna o fatorial duplo de um número, como FATDUPLO(7) = 105.",
+        "E": "Incorreta. FATORDUPLO não é nome de função do Excel; o nome correto é FATDUPLO."
       },
       "trecho": "informatica/a06/s06"
     },
@@ -111,13 +111,13 @@
       "cargo": "Ag (ITEP RN)",
       "enunciado": "Referência absoluta é um importante recurso do Microsoft Excel. Considerando a versão 2010 e sua instalação padrão em Português do Brasil, qual das seguintes fórmulas apresenta uma utilização correta de referência absoluta no Microsoft Excel?",
       "gabarito": "E",
-      "comentario": "O item explora os conceitos de referência absoluta e referências externas no Microsoft Excel. Uma referência absoluta identifica a localização exata de uma célula por meio de cifrões que travam linha e coluna. Para referenciar dados situados em outra pasta de trabalho (outro arquivo do Excel), a sintaxe requer a colocação do nome do arquivo entre colchetes, seguido do nome da planilha e do ponto de exclamação antes da célula: `=[Arquivo.xlsx]Planilha!Célula`. O cifrão não exerce função de conexão entre arquivos.",
+      "comentario": "A referência absoluta é feita com cifrão antes da letra da coluna e antes do número da linha, como $A$1. Na alternativa E, =($A$1+A2)/$A$3 usa corretamente duas referências absolutas e uma relativa (A2). As demais erram a sintaxe: $A1$ põe o cifrão depois da linha, o que o Excel não aceita; não existe função ABSOLUTA; o cifrão não se aplica a uma expressão entre parênteses; e ABS calcula o valor absoluto de um número (ABS(−5) = 5), sem relação com referência absoluta. Resposta: E.",
       "alternativas": {
-        "A": "Incorreta. O símbolo comercial e comercial (&) é o operador de concatenação de textos e não atua na fixação de coordenadas matriciais.",
-        "B": "Correta. O cifrão ($) trava coordenadas para gerar referências absolutas, e o vínculo externo com outro arquivo emprega colchetes delimitadores.",
-        "C": "Incorreta. A exclamação isolada atua na separação entre o nome da aba e a célula, não definindo referências absolutas por si só.",
-        "D": "Incorreta. Parênteses delimitam parâmetros de funções e não realizam o congelamento posicional de linhas ou colunas na grade.",
-        "E": "Incorreta. As aspas duplas delimitam textos literais em fórmulas e não participam da construção de coordenadas absolutas de células."
+        "A": "Incorreta. Em $A1$ o cifrão final está fora de lugar; o cifrão vem antes da coluna e antes da linha.",
+        "B": "Incorreta. Não existe a função ABSOLUTA; a referência absoluta se faz com cifrão.",
+        "C": "Incorreta. O cifrão não envolve expressões entre parênteses; ele marca a coluna e a linha de cada referência.",
+        "D": "Incorreta. ABS devolve o valor absoluto (módulo) do número, e não cria referência absoluta.",
+        "E": "Correta. $A$1 e $A$3 são referências absolutas bem escritas, combinadas com A2 relativa."
       },
       "trecho": "informatica/a06/s06"
     }

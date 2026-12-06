@@ -23,26 +23,26 @@
     {
       "id": "mentoria_mcn_informatica_125_6f2d10",
       "gabarito": "C",
-      "comentario": "O algoritmo AES (Advanced Encryption Standard) é o padrão mundial simétrico adotado em substituição ao antigo DES. Ele opera sobre blocos padronizados de 128 bits e suporta chaves de 128, 192 e 256 bits. O AES apresenta altíssimo desempenho computacional e resistência inquestionável contra ataques analíticos, consolidando-se em comunicações governamentais seguras.",
+      "comentario": "A autenticação confere se o usuário é quem diz ser, a partir de três categorias de fatores. O que você sabe: algo memorizado, como senha, PIN ou resposta secreta. O que você tem: algo em posse do usuário, como token, cartão inteligente ou o celular que recebe o código. O que você é: uma característica do corpo, como impressão digital, face ou íris. A alternativa C traz as três categorias com exemplos corretos; as demais trocam os exemplos de categoria ou negam a diferença entre elas.",
       "alternativas": {
-        "A": "Incorreta porque o AES é uma cifra simétrica de blocos, e não um protocolo assimétrico de chaves.",
-        "B": "Incorreta pois o tamanho de bloco do AES é estritamente fixado em 128 bits para todas as chaves.",
-        "C": "Esta opção define corretamente o padrão AES como cifra simétrica de alto desempenho.",
-        "D": "Incorreta porque o AES não utiliza chaves assimétricas de fatoração prima como o RSA.",
-        "E": "Incorreta por classificar o AES como algoritmo obsoleto em vias de descontinuação."
+        "A": "Incorreta. Crachás com chip e cartões inteligentes são fatores de posse (o que você tem), não de conhecimento.",
+        "B": "Incorreta. Senhas memorizadas pertencem ao fator o que você sabe, não ao fator o que você tem.",
+        "C": "Correta. Senhas (o que você sabe), tokens (o que você tem) e biometria (o que você é) são os três fatores clássicos.",
+        "D": "Incorreta. O que você é corresponde a características biométricas, e não a um número de telefone.",
+        "E": "Incorreta. Os fatores têm naturezas distintas, e trocar biometria por senha numérica simples enfraquece a autenticação."
       },
       "trecho": "informatica/a02/s04"
     },
     {
       "id": "mentoria_mcn_informatica_126_442aae",
       "gabarito": "C",
-      "comentario": "A autenticação forte apoia-se na exigência simultânea de dois ou mais fatores de naturezas distintas. A doutrina classifica os métodos em: o que você sabe (conhecimento mental), o que você tem (posse material) e o que você é (inerência biométrica). A combinação de senha alfanumérica com leitura biométrica impede invasões decorrentes de vazamento prévio de credenciais.",
+      "comentario": "A autenticação multifator (MFA) exige dois ou mais fatores de categorias diferentes: o que você sabe (senha), o que você tem (token, celular) e o que você é (biometria). O ponto central é a diferença de categoria: duas senhas, ou a mesma senha digitada duas vezes, continuam sendo um só fator, o de conhecimento. Assim, quem descobre a senha ainda precisa do segundo fator para entrar. A MFA reforça a segurança, não a reduz, e não depende de características do equipamento, como o modelo do monitor. Resposta: C.",
       "alternativas": {
-        "A": "Incorreta porque utilizar duas senhas numéricas apenas duplica o mesmo fator de conhecimento.",
-        "B": "Incorreta pois uma pergunta secreta continua pertencendo à categoria de conhecimento mental.",
-        "C": "Esta proposição exemplifica com precisão a junção de conhecimento e inerência corporal.",
-        "D": "Incorreta porque a biometria isolada não constitui autenticação em múltiplos fatores.",
-        "E": "Incorreta por afirmar que tokens de hardware eliminam a utilidade do fator senha."
+        "A": "Incorreta. Digitar a mesma senha duas vezes é só confirmação do mesmo fator de conhecimento, não MFA.",
+        "B": "Incorreta. Duas senhas memorizadas pertencem à mesma categoria (o que você sabe); não há segundo fator.",
+        "C": "Correta. A MFA combina dois ou mais fatores de categorias distintas, como senha e código do token.",
+        "D": "Incorreta. A MFA usa senhas, códigos temporários, tokens ou biometria; o modelo do monitor não é fator de autenticação.",
+        "E": "Incorreta. A MFA aumenta a segurança das contas, porque a senha sozinha deixa de bastar."
       },
       "trecho": "informatica/a02/s04"
     }

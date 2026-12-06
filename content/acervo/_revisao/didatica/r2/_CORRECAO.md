@@ -94,8 +94,9 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | Lote | Seções | Início | Situação |
 |---|---|---|---|
 | direito-administrativo__f2-01 | 18 | 06/12 | concluído: 11 corrigidos, 3 retiradas, 11 adiados (cobertura), 2 falsos. Para o dono: multa civil na indisponibilidade (ADIs 7156/7236) pode estar desatualizada em prescricao-geral-intercorrente e improbidade-administrativa-base |
-| informatica__f2-01 | 18 | 06/12 13h | em andamento |
 | direito-administrativo__f2-02 | 18 | 06/12 13h | concluído: 11 corrigidos, 14 adiados (cobertura), 2 falsos; Conselho de Disciplina pelo Decreto PE 28.841/2006; comentários das sanções da 14.133 reescritos |
+| informatica__f2-01 | 18 | 06/12 13h | concluído: 44 corrigidos (16 seções com comentários e notas de OUTRA questão, refeitos do enunciado), 2 falsos, 6 adiados (cobertura) |
+| direito-administrativo__f2-03 | 15 (final) | 06/12 13h20 | em andamento |
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
 
 ## Estado em 06/12/2026, 12h30 (retomada)
@@ -124,3 +125,6 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 8. Multa civil na indisponibilidade (ADIs 7156/7236): conferir prescricao-geral-intercorrente e improbidade-administrativa-base.
 9. Confiabilidade: ~45 correções de Português por análise gramatical (sem fonte aberta); 3 de Inglês só com Wiktionary/Wikipedia;
    Súmulas 17 e 18 do STM só em fonte secundária; ADI 1021 não aberta.
+- 06/12: `pipeline/acervo_fixacao_notas.py` confere em todas as Fixações se a nota "Correta" está só no gabarito (salvo
+  "assinale a incorreta") e se o gabarito do arquivo bate com o banco de produção (_pdf.json): 0 ocorrências depois de
+  corrigir tec_2853314 (Estatuto da Juventude, notas C/D/E trocadas; conferido no art. 18 da Lei 12.852).

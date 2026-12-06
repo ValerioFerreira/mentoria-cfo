@@ -122,11 +122,11 @@ flowchart TD
 Na seção de páginas personalizadas, o operador digita os intervalos desejados empregando dois operadores sintáticos padronizados:
 
 - **Hífen (`-`)**: Significa intervalo sequencial contínuo (**"até"**). Por exemplo, `3-7` indica a impressão de todas as páginas da terceira até a sétima (páginas 3, 4, 5, 6 e 7).
-- **Vírgula (`,`) ou Ponto e Vírgula (`;`)**: Significa adição pontual de páginas (**"e"**). Por exemplo, `2, 5, 9` comanda a impressão isolada das páginas dois, cinco e nove.
+- **Vírgula (`,`)**: Significa adição pontual de páginas (**"e"**); é o separador indicado na ajuda oficial do Word. Por exemplo, `2, 5, 9` comanda a impressão isolada das páginas dois, cinco e nove.
 
 > [!exemplo]
 > **Exemplo Prático de Sintaxe em Concursos**:
-> Para imprimir as páginas 1 a 4, a página 8 e as páginas 11 a 15 de um boletim interno, a sintaxe formal correta a ser digitada na caixa Páginas é: **`1-4, 8, 11-15`** (ou `1-4; 8; 11-15`). A combinação encadeia intervalos contínuos com pontos isolados de forma simultânea.
+> Para imprimir as páginas 1 a 4, a página 8 e as páginas 11 a 15 de um boletim interno, a sintaxe formal correta a ser digitada na caixa Páginas é: **`1-4, 8, 11-15`**. A combinação encadeia intervalos contínuos com pontos isolados de forma simultânea.
 
 ## Recursos Adicionais: Compartilhar, Exportar e Opções
 

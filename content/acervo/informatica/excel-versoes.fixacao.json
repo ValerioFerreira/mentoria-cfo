@@ -35,13 +35,13 @@
       "cargo": "Tec (IF CE)",
       "enunciado": "Um técnico de laboratório de gastronomia precisa utilizar uma planilha eletrônica para registrar o consumo semanal de ingredientes utilizados nas aulas práticas. A planilha apresenta as seguintes colunas: Ingrediente; Quantidade utilizada (kg); Custo por kg (R$); e Custo total (R$). O técnico precisa calcular automaticamente o custo total de cada ingrediente. Assinale a alternativa que apresenta a fórmula mais adequada a ser utilizada na planilha.",
       "gabarito": "B",
-      "comentario": "A questão cobra a escolha adequada de ferramentas do Excel para automação de rotinas de controle de estoque. Para registrar e automatizar sequências de ações repetitivas, como atualização de inventário e emissão de alertas, o Excel dispõe de macros gravadas em código VBA. Macros consolidam cliques e comandos em um único gatilho acionável pelo usuário. Além disso, a formatação condicional permite destacar automaticamente células com estoque crítico por meio de cores de destaque, e a validação de dados restringe entradas incorretas. As opções com PowerPoint, Access ou fórmulas matemáticas isoladas não atendem ao escopo integrado demandado.",
+      "comentario": "O custo total de cada ingrediente é a quantidade usada multiplicada pelo preço por quilo: se foram 3 kg a R$ 12,00 o quilo, o custo é 3 × 12 = R$ 36,00. Na planilha, com a quantidade na coluna B e o custo por kg na coluna C, a fórmula da linha 2 seria =B2*C2, copiada para as linhas de baixo. Somar, dividir, subtrair ou tirar a média dessas grandezas não produz um valor em reais com sentido. Resposta: B.",
       "alternativas": {
-        "A": "Incorreta. A ferramenta Solver e tabelas dinâmicas servem para otimização e consolidação de dados, mas não constituem a ferramenta primordial de gravação de rotinas.",
-        "B": "Incorreta. O aplicativo PowerPoint destina-se a apresentações gráficas visuais de slides, não possuindo funções nativas para controle operacional de estoques.",
-        "C": "Correta. A criação e execução de macros em conjunto com validação e formatação condicional automatizam fluxos repetitivos com perfeita aderência ao problema.",
-        "D": "Incorreta. A migração para o Access trata de banco de dados relacional e não explora os recursos de automação interna do próprio editor de planilhas.",
-        "E": "Incorreta. Fórmulas de estatística descritiva apenas computam indicadores numéricos, sendo incapazes de disparar automação de rotinas operacionais completas."
+        "A": "Incorreta. Somar quilos com reais por quilo mistura grandezas diferentes e não dá o custo.",
+        "B": "Correta. Quantidade (kg) × custo por kg (R$/kg) = custo total em reais, por exemplo =B2*C2.",
+        "C": "Incorreta. A divisão da quantidade pelo preço não representa o custo total.",
+        "D": "Incorreta. Subtrair o preço da quantidade não tem significado de custo.",
+        "E": "Incorreta. A média entre quantidade e preço não é o custo total do ingrediente."
       },
       "trecho": "informatica/a06/s01"
     },

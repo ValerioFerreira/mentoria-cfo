@@ -11,13 +11,13 @@
       "id": "mentoria_mcn_informatica_007_b12168",
       "enunciado": "A interconexão entre as redes internas corporativas e o ecossistema externo demanda soluções arquiteturais que combinem acessibilidade e restrição de privilégios. Com relação ao conceito e às características de uma Extranet, assinale a opção correta.",
       "gabarito": "A",
-      "comentario": "Resolução comentada da questão autoral: O gabarito correto é a alternativa A. A Extranet é caracterizada como uma extensão privativa da Intranet projetada para permitir o acesso controlado de usuários externos autorizados, tais como parceiros, fornecedores e prestadores de serviço conveniados. Ela utiliza os mesmos protocolos da Internet sob autenticação rigorosa e políticas de privilégios mínimos, sem expor a integralidade dos bancos de dados internos da instituição de segurança pública.",
+      "comentario": "A extranet é a parte da rede privada de uma organização que se abre, de forma controlada, a usuários externos autorizados, como parceiros, fornecedores e clientes. Ela usa as mesmas tecnologias da Internet e costuma trafegar pela própria Internet, protegida por autenticação, controle de permissões e, muitas vezes, VPN. O acesso externo é restrito ao que cada parceiro precisa, sem privilégios de administrador. Por isso a resposta é A.",
       "alternativas": {
-        "A": "Alternativa correta. Trata com precisão a extensão corporativa via Extranet ou o tunelamento criptografado de redes VPN.",
-        "B": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec.",
-        "C": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec.",
-        "D": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec.",
-        "E": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec."
+        "A": "Correta. A extranet estende a intranet a parceiros, clientes ou fornecedores autorizados, com acesso restrito.",
+        "B": "Incorreta. A extranet exige identificação e autorização; aberta a qualquer pessoa é a Internet pública.",
+        "C": "Incorreta. A extranet costuma usar a própria Internet como meio, protegida por autenticação e criptografia.",
+        "D": "Incorreta. O usuário externo recebe só as permissões de que precisa, nunca privilégios administrativos irrestritos.",
+        "E": "Incorreta. A extranet existe justamente para integrar sistemas de organizações diferentes, como pedidos e faturamento."
       },
       "trecho": "informatica/a01/s02"
     },
@@ -25,13 +25,13 @@
       "id": "mentoria_mcn_informatica_008_3cf094",
       "enunciado": "Em um cenário corporativo moderno, diferentes perfis de usuários acessam recursos institucionais a partir de múltiplos ambientes físicos e lógicos. A respeito da distinção entre Intranet, Extranet e Portal Web Público, assinale a opção correta.",
       "gabarito": "B",
-      "comentario": "Resolução comentada: A Rede Privada Virtual (VPN) viabiliza o tráfego seguro de dados privativos sobre a infraestrutura pública da Internet. Por meio do tunelamento criptografado, o pacote original inteiro é cifrado e encapsulado em um novo datagrama com endereços públicos. O protocolo IPsec atua na camada de rede nos modos Transporte e Túnel, utilizando os cabeçalhos AH (autenticação) e ESP (cifragem e integridade). A opção correta consolida os pilares de confidencialidade e autenticidade da VPN.",
+      "comentario": "A diferença entre os ambientes está em quem acessa e com que autorização. A Internet, com seus portais públicos, é aberta a qualquer pessoa. A intranet é a rede privada da organização, usada pelo público interno. A extranet abre parte dessa rede a usuários externos autorizados, mediante credenciais. O parceiro comercial homologado que entra no sistema de faturamento com login próprio está, portanto, na extranet: alternativa B. Uma tela de login num portal aberto não transforma a navegação em intranet.",
       "alternativas": {
-        "A": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec.",
-        "B": "Alternativa correta. Trata com precisão a extensão corporativa via Extranet ou o tunelamento criptografado de redes VPN.",
-        "C": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec.",
-        "D": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec.",
-        "E": "Alternativa incorreta. Erra ao classificar o público da Extranet ou descreve de forma distorcida os modos do protocolo IPsec."
+        "A": "Incorreta. O acesso de qualquer cidadão a um portal aberto é navegação na Internet, e não na intranet.",
+        "B": "Correta. Parceiro externo autorizado, com credenciais, acessando sistema da empresa caracteriza a extranet.",
+        "C": "Incorreta. O colaborador na rede local da própria organização usa a intranet, e não a extranet.",
+        "D": "Incorreta. A tela de login em portal aberto não converte a navegação pública em intranet.",
+        "E": "Incorreta. Intranet e extranet têm públicos e permissões diferentes, delimitados por regras de acesso."
       },
       "trecho": "informatica/a01/s02"
     }
