@@ -147,7 +147,7 @@ Os direitos sobre a terra seguem estas regras.
 | § 2º | Destinam-se à posse permanente; só os índios aproveitam as riquezas do solo, dos rios e dos lagos dessas terras |
 | § 3º | Aproveitamento de recursos hídricos, pesquisa e lavra mineral exigem autorização do Congresso Nacional, ouvidas as comunidades afetadas, que participam dos resultados |
 | § 4º | Terras inalienáveis e indisponíveis; direitos imprescritíveis |
-| § 5º | Remoção vedada, salvo por catástrofe, epidemia ou soberania, com referendo ou deliberação do Congresso e retorno imediato quando cessar o risco |
+| § 5º | Remoção vedada, salvo: catástrofe ou epidemia, *ad referendum* do Congresso (remove antes, o Congresso referenda depois); interesse da soberania, após deliberação do Congresso; retorno imediato quando cessar o risco |
 | § 6º | Atos de ocupação, domínio e posse são nulos, ressalvado relevante interesse público da União por lei complementar; sem indenização, salvo benfeitorias de boa-fé |
 | § 7º | Não se aplica às terras indígenas o regime de garimpo dos §§ 3º e 4º do art. 174 |
 

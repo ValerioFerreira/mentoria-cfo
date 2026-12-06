@@ -56,7 +56,7 @@ A Administração tem o **dever de decidir explicitamente** sobre todas as solic
 
 ## Responsabilidades do contratado
 
-O art. 119 impõe ao contratado o dever de **reparar, corrigir, remover, reconstruir ou substituir**, às suas expensas, o objeto com vícios, defeitos ou incorreções decorrentes da execução ou dos materiais empregados. Imagine que, meses depois da entrega de um alojamento, as paredes começam a rachar. A correção é por conta da empresa. A lei antiga exigia dolo ou culpa; a nova não repete essa exigência, e o regime de responsabilidade do contratado é **objetivo**, com expressa menção às obras (art. 140, § 6º).
+O art. 119 impõe ao contratado o dever de **reparar, corrigir, remover, reconstruir ou substituir**, às suas expensas, o objeto com vícios, defeitos ou incorreções decorrentes da execução ou dos materiais empregados. Imagine que, meses depois da entrega de um alojamento, as paredes começam a rachar. A correção é por conta da empresa. Esse dever de reparar vícios já não dependia de culpa na lei antiga (art. 69 da Lei 8.666/1993). A exigência de **culpa ou dolo** estava no artigo sobre danos (art. 70 da Lei 8.666/1993), e o art. 120 da lei nova não a repete. A lei nova chama expressamente de **objetiva** a responsabilidade do projetista por falha de projeto e a do construtor pela solidez, segurança e funcionalidade da obra (art. 140, §§ 5º e 6º).
 
 O art. 120 trata dos prejuízos: o contratado responde pelos **danos que causar, diretamente, à Administração ou a terceiros** ao executar o contrato, e o acompanhamento feito pelo contratante **não exclui nem reduz** essa responsabilidade. A empresa não pode alegar que o fiscal viu o problema e nada disse. Se um caminhão da contratada derruba o muro de um vizinho durante a obra, a conta é dela.
 
@@ -252,7 +252,7 @@ A cobrança mais comum trata da responsabilidade por encargos: a alternativa afi
 | Execução | Fiel, com fiscal e preposto | Atribuir ao terceiro de apoio a função de fiscal |
 | Subcontratação | Limite autorizado, capacidade técnica comprovada | Esquecer as vedações por vínculo |
 | Dever de decidir | Um mês, prorrogável por igual período | Dizer que a Administração pode silenciar |
-| Vícios e danos | Responsabilidade objetiva; fiscalização não a afasta | Alegar que a fiscalização exonera |
+| Vícios e danos | Contratado repara vícios e responde por danos sem a exigência de culpa da lei antiga; fiscalização não a afasta | Alegar que a fiscalização exonera |
 | Encargos | Só o contratado responde | Fazer a Administração responder sempre |
 | Dedicação exclusiva | Solidária (previdenciários), subsidiária (trabalhistas), com falha de fiscalização | Inverter solidária e subsidiária |
 | Recebimento | Provisório pelo fiscal; definitivo por servidor ou comissão | Trocar as etapas |
@@ -265,7 +265,7 @@ A cobrança mais comum trata da responsabilidade por encargos: a alternativa afi
 1. O contrato deve ser executado fielmente, acompanhado por fiscal e com preposto do contratado no local.
 2. O terceiro contratado para auxiliar o fiscal não pode exercer atribuição exclusiva de fiscal.
 3. A Administração deve decidir explicitamente os pedidos relativos à execução, em um mês, prorrogável por igual período.
-4. O contratado repara, às suas expensas, vícios e defeitos, com responsabilidade objetiva, e a fiscalização não a reduz.
+4. O contratado repara, às suas expensas, vícios e defeitos, responde pelos danos que causar, e a fiscalização não reduz essa responsabilidade.
 5. Somente o contratado responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais.
 6. Nos serviços contínuos com dedicação exclusiva, a Administração responde solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas, havendo falha de fiscalização.
 7. A conta vinculada é impenhorável de modo absoluto.

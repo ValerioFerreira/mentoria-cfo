@@ -34,7 +34,7 @@ A missão primária é defesa nacional. A garantia da lei e da ordem (GLO) não 
 
 ## Regime dos militares
 
-Os integrantes das Forças Armadas são denominados militares e submetem-se a regime próprio. As patentes, conferidas pelo Presidente da República, asseguram prerrogativas e deveres correspondentes aos postos e são privativas de oficiais da ativa, da reserva ou reformados, conforme a Constituição. Os títulos, postos e uniformes são privativos dos militares e seu uso por civis depende de lei.
+Os integrantes das Forças Armadas são denominados militares e submetem-se a regime próprio. As patentes, conferidas pelo Presidente da República, asseguram prerrogativas e deveres correspondentes aos postos e são privativas de oficiais da ativa, da reserva ou reformados, conforme a Constituição. Os títulos e postos militares são privativos dos oficiais; o uso dos uniformes das Forças Armadas é privativo deles e dos demais membros (art. 142, § 3º, I).
 
 Ao militar são proibidas a sindicalização e a greve. O militar em serviço ativo não pode estar filiado a partido político. A vedação é de filiação partidária, e não uma declaração de incapacidade eleitoral absoluta. O militar candidato observa as regras constitucionais de afastamento ou agregação de acordo com o tempo de serviço e as condições do art. 14, § 8º.
 
@@ -42,12 +42,12 @@ A Constituição também restringe o habeas corpus em relação a punições dis
 
 ## Cargo civil e acumulação
 
-O militar da ativa que toma posse em cargo ou emprego público civil permanente é transferido para a reserva, nos termos da lei. Se o cargo ou emprego civil for temporário e não eletivo, fica agregado ao respectivo quadro e somente pode ser promovido por antiguidade; o tempo de serviço é contado apenas para essa promoção e transferência para a reserva, e, após dois anos de afastamento contínuo ou não, é transferido para a reserva.
+O militar da ativa que toma posse em cargo ou emprego público civil permanente é transferido para a reserva, nos termos da lei, ressalvada a acumulação de profissional de saúde do art. 37, XVI, c (EC 77/2014). Se o cargo ou emprego civil for temporário e não eletivo, com a mesma ressalva, fica agregado ao respectivo quadro e somente pode ser promovido por antiguidade; o tempo de serviço é contado apenas para essa promoção e transferência para a reserva, e, após dois anos de afastamento contínuo ou não, é transferido para a reserva.
 
 A acumulação remunerada é exceção, sempre com compatibilidade de horários e prevalência da atividade militar, mas o alcance muda conforme o militar. Nas Forças Armadas, só o profissional de saúde pode acumular (art. 37, XVI, c, por remissão do art. 142, § 3º, II, III e VIII). Para os militares estaduais, o art. 42, § 3º (EC 101/2019) manda aplicar o art. 37, XVI, inteiro: além da saúde, valem os dois cargos de magistério e o de magistério com outro de qualquer natureza (alínea b na redação da EC 138/2025).
 
 > [!esquema]
-> Cargo civil permanente → reserva.
+> Cargo civil permanente → reserva (salvo acumulação na saúde, art. 37, XVI, c).
 > Cargo civil temporário não eletivo → agregação; promoção apenas por antiguidade; após dois anos de afastamento, reserva.
 > Acumulação → Forças Armadas: só profissional de saúde; militar estadual: todas as hipóteses do art. 37, XVI; sempre com compatibilidade e prevalência da atividade militar.
 
@@ -95,7 +95,7 @@ O texto constitucional estende aos militares certos direitos sociais, como déci
 | --- | --- | --- |
 | Greve e sindicato | Proibidos aos militares | Regra alcança militares estaduais e federais |
 | Filiação partidária | Vedada ao militar ativo | Não confundir com inelegibilidade automática |
-| Cargo civil permanente | Reserva | Não permanece na ativa acumulando o posto militar |
+| Cargo civil permanente | Reserva | Exceção: acumulação de profissional de saúde (art. 37, XVI, c) |
 | Acumulação de cargos | Militar estadual: todas as hipóteses do art. 37, XVI; Forças Armadas: só saúde | Compatibilidade de horários e prevalência da atividade militar |
 
 > [!lei] CF, art. 142, caput
@@ -109,7 +109,7 @@ O texto constitucional estende aos militares certos direitos sociais, como déci
 | Missões | Defesa da Pátria; garantia dos poderes; GLO por iniciativa de Poder constitucional |
 | Comando | Autoridade suprema do Presidente da República |
 | Direitos coletivos | Sem sindicalização e greve; sem filiação partidária na ativa |
-| Cargo civil | Permanente leva à reserva; temporário não eletivo segue regime de agregação |
+| Cargo civil | Permanente leva à reserva, salvo acumulação na saúde; temporário não eletivo segue regime de agregação |
 | Acumulação | Militar estadual: todo o art. 37, XVI; Forças Armadas: só saúde; sempre com prevalência militar |
 | Serviço | Obrigatório nos termos legais; objeção de consciência permite serviço alternativo |
 
@@ -120,7 +120,7 @@ O texto constitucional estende aos militares certos direitos sociais, como déci
 - A atuação de GLO não substitui a segurança pública ordinária.
 - Militar ativo não pode ser filiado a partido político.
 - Aos militares são proibidas sindicalização e greve.
-- Posse em cargo civil permanente leva à reserva.
+- Posse em cargo civil permanente leva à reserva, salvo acumulação de profissional de saúde.
 - A perda do posto de oficial depende de julgamento específico.
 - O serviço militar é obrigatório nos termos da lei.
 - A objeção de consciência pode gerar serviço alternativo.

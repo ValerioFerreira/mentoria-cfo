@@ -29,20 +29,20 @@ O art. 131 atribui à Advocacia-Geral da União (AGU) a representação judicial
 
 A AGU é chefiada pelo Advogado-Geral da União, escolhido pelo Presidente da República entre pessoas com pelo menos 35 anos, reconhecida qualificação jurídica e reputação íntegra. O requisito não é ser membro de carreira, ao contrário da regra constitucional para o PGR. A lei complementar organiza a instituição e disciplina sua atuação.
 
-A execução da dívida ativa tributária da União cabe à Procuradoria-Geral da Fazenda Nacional (PGFN), na forma da lei. Dívida ativa é crédito público inscrito para cobrança. A Constituição diferencia a representação geral da União da atuação específica em matéria fiscal, embora ambas estejam no âmbito da AGU.
+Quem representa a União na execução da dívida ativa tributária é a Procuradoria-Geral da Fazenda Nacional (PGFN), na forma da lei. Dívida ativa é crédito público inscrito para cobrança. A Constituição diferencia a representação geral da União da atuação específica em matéria fiscal, embora ambas estejam no âmbito da AGU.
 
 > [!esquema]
 > - AGU: representa a União em juízo e fora dele; presta consultoria e assessoramento ao Executivo.
 > - AGU: chefia ocupada por Advogado-Geral nomeado pelo Presidente, atendidos os requisitos constitucionais.
-> - PGFN: executa a dívida ativa tributária da União conforme a lei.
+> - PGFN: representa a União na execução da dívida ativa tributária, conforme a lei.
 
 A AGU não exerce defesa pessoal do agente público por qualquer ato. A representação constitucional é da União; a defesa individual depende de previsão legal e de compatibilidade do ato com o exercício das funções públicas. Tampouco a AGU decide, por si, a política administrativa: sua função é jurídica.
 
 ## Procuradorias dos Estados e do Distrito Federal
 
-O art. 132 prevê que os Procuradores dos Estados e do Distrito Federal, organizados em carreira e ingressos por concurso público de provas e títulos, com participação da OAB em todas as fases, exercem a representação judicial e a consultoria jurídica das respectivas unidades federadas. A estabilidade reforçada das instituições depende de autonomia funcional de seus procuradores nos termos definidos pela Constituição e pela jurisprudência.
+O art. 132 prevê que os Procuradores dos Estados e do Distrito Federal, organizados em carreira e ingressos por concurso público de provas e títulos, com participação da OAB em todas as fases, exercem a representação judicial e a consultoria jurídica das respectivas unidades federadas. O parágrafo único do art. 132 dá a esses procuradores estabilidade depois de três anos de exercício, condicionada a avaliação de desempenho feita pelos órgãos próprios com base em relatório das corregedorias.
 
-A direção da carreira cabe a seus integrantes na forma da lei, com observância da escolha entre membros da carreira para o cargo de Procurador-Geral do Estado ou do Distrito Federal. A disciplina local deve respeitar o modelo constitucional. A Constituição não confere aos Municípios uma Procuradoria com regime idêntico ao art. 132; sua organização decorre da autonomia municipal, das leis locais e dos limites constitucionais.
+A Constituição Federal não fixa os requisitos do cargo de Procurador-Geral do Estado ou do Distrito Federal: cada ente decide, no exercício de sua autonomia, e pode exigir que a escolha recaia em membro da carreira (STF, ADI 5342). A disciplina local deve respeitar o modelo constitucional. A Constituição não confere aos Municípios uma Procuradoria com regime idêntico ao art. 132; sua organização decorre da autonomia municipal, das leis locais e dos limites constitucionais.
 
 A Procuradoria defende o Estado ou o Distrito Federal, e não o governante em caráter pessoal. Se uma ação discute a validade de contrato estadual, a Procuradoria atua pelo ente. A defesa particular do agente, se cabível, é questão diferente, regida por normas próprias.
 
@@ -172,7 +172,7 @@ flowchart TD
 
 ### Para fixar
 - A AGU representa a União judicial e extrajudicialmente.
-- A PGFN atua na execução da dívida ativa tributária da União.
+- A PGFN representa a União na execução da dívida ativa tributária.
 - O Advogado-Geral da União é nomeado pelo Presidente e não precisa integrar carreira.
 - Procuradores estaduais e do DF ingressam por concurso de provas e títulos.
 - O art. 133 reconhece a indispensabilidade e a inviolabilidade profissional nos limites da lei.

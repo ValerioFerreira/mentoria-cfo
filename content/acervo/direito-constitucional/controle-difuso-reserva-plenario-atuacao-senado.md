@@ -153,14 +153,14 @@ Como a decisão do controle difuso vale só entre as partes, o constituinte deu 
 
 ### Abstrativização e mutação constitucional
 
-Há uma discussão doutrinária sobre se o art. 52, X, teria sofrido **mutação constitucional**, de modo que a decisão do STF no controle difuso passaria a ter eficácia geral por si mesma, cabendo ao Senado apenas dar **publicidade** à decisão. Esse foi o tema da Reclamação 4.335, em que alguns ministros defenderam a mutação. A tese não prevaleceu como regra geral: o art. 52, X, continua em vigor. Mas o STF tem aproximado os efeitos do difuso aos do concentrado, em um fenômeno chamado **abstrativização** do controle difuso, em razão da repercussão geral e das teses fixadas em recursos extraordinários. Nas ADIs 3.406 e 3.470, que tratavam do amianto, o Tribunal reconheceu a inconstitucionalidade incidental de uma lei federal com efeito geral.
+Há uma discussão doutrinária sobre se o art. 52, X, teria sofrido **mutação constitucional**, de modo que a decisão do STF no controle difuso passaria a ter eficácia geral por si mesma, cabendo ao Senado apenas dar **publicidade** à decisão. Esse foi o tema da Reclamação 4.335, em que alguns ministros defenderam a mutação. O texto do art. 52, X, continua o mesmo, mas o STF tem aproximado os efeitos do difuso aos do concentrado, em um fenômeno chamado **abstrativização** do controle difuso, em razão da repercussão geral e das teses fixadas em recursos extraordinários. Nas ADIs 3.406 e 3.470 (2017, amianto), o Plenário declarou incidentalmente a inconstitucionalidade de uma lei federal **com efeito vinculante e contra todos**, e a maioria tratou o art. 52, X, como objeto de mutação: o STF comunica a decisão e cabe ao Senado apenas dar-lhe **publicidade**.
 
 > [!resolvido] Qual o efeito de cada decisão
 > **Enunciado.** Um juiz de primeira instância afasta uma lei municipal por inconstitucionalidade. Depois, o STF, em recurso extraordinário, declara a mesma lei inconstitucional, e a decisão transita em julgado. Quem pode estender o efeito da decisão a todos?
 >
-> **Raciocínio.** A decisão do juiz vale entre as partes. A do STF, em controle difuso, também. Para que a lei perca eficácia contra todos, é preciso uma providência adicional.
+> **Raciocínio.** A decisão do juiz vale entre as partes. Pela letra do art. 52, X, a do STF em controle difuso também, e a eficácia contra todos depende do Senado.
 >
-> **Conclusão.** O **Senado Federal**, por resolução, pode suspender a execução da lei municipal, com eficácia geral, mas não é obrigado a fazê-lo. O juiz de primeira instância não precisou observar a reserva de plenário.
+> **Conclusão.** Pelo texto constitucional, o **Senado Federal**, por resolução, pode suspender a execução da lei municipal, com eficácia geral, mas não é obrigado a fazê-lo. Atenção à jurisprudência: se o recurso tiver repercussão geral, a tese já se impõe aos demais casos, e desde as ADIs 3.406 e 3.470 o STF atribui à declaração incidental do Plenário efeito geral, cabendo ao Senado só dar publicidade. O juiz de primeira instância não precisou observar a reserva de plenário.
 
 ## Comparação com o controle concentrado
 

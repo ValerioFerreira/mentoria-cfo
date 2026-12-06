@@ -41,11 +41,11 @@ O decreto deve indicar a duração, as áreas abrangidas e as medidas coercitiva
 O prazo inicial é de até 30 dias, prorrogável uma vez por igual período se persistirem as razões. Logo, o limite ordinário é de 60 dias. A prorrogação exige novo ato presidencial e submissão ao controle previsto. A regra é diferente da duração do estado de sítio.
 
 > [!esquema]
-> Grave e iminente instabilidade institucional OU calamidade natural de grandes proporções → consulta aos Conselhos → decreto presidencial delimitado → controle do Congresso em até 24 horas.
+> Grave e iminente instabilidade institucional OU calamidade natural de grandes proporções → consulta aos Conselhos → decreto presidencial delimitado → remessa ao Congresso em 24 horas → apreciação em até 10 dias.
 
-Decretado o estado de defesa ou sua prorrogação, o Presidente submete o ato e a justificação ao Congresso em 24 horas. O Congresso decide por maioria absoluta. Se estiver em recesso, deve ser convocado extraordinariamente em cinco dias e apreciar a medida em até dez dias do recebimento. A sessão legislativa não pode ser encerrada enquanto durar o estado de defesa.
+Decretado o estado de defesa ou sua prorrogação, o Presidente submete o ato e a justificação ao Congresso em 24 horas. O Congresso decide por maioria absoluta e aprecia o decreto em até dez dias do recebimento; se estiver em recesso, é convocado extraordinariamente em cinco dias. O Congresso continua funcionando enquanto durar o estado de defesa.
 
-Na vigência da medida, a prisão por crime contra o Estado determinada pelo executor não pode superar dez dias, salvo autorização judicial. É vedada a incomunicabilidade do preso. O preso tem direito a conhecer a identidade dos responsáveis pela custódia e a comunicar-se com advogado e família conforme as regras aplicáveis.
+Na vigência da medida, a prisão por crime contra o Estado determinada pelo executor é comunicada imediatamente ao juiz, e a prisão ou detenção de qualquer pessoa não pode superar dez dias, salvo autorização judicial. É vedada a incomunicabilidade do preso. O preso tem direito a conhecer a identidade dos responsáveis pela custódia e a comunicar-se com advogado e família conforme as regras aplicáveis.
 
 ## Estado de sítio
 
@@ -63,7 +63,7 @@ As medidas coercitivas dependem da hipótese. Para comoção de repercussão nac
 | Ato presidencial | Decreta após ouvir os Conselhos | Solicita autorização prévia do Congresso |
 | Alcance típico | Locais restritos e determinados | Abrangência definida pelo decreto; pode ser nacional |
 | Duração | Até 30 dias + uma prorrogação por igual período | Até 30 dias prorrogáveis na hipótese interna; duração necessária em guerra/agressão |
-| Controle legislativo | Submissão em 24 horas | Autorização prévia por maioria absoluta |
+| Controle legislativo | Submissão em 24 horas; apreciação em até 10 dias | Autorização prévia por maioria absoluta |
 
 Em guerra ou agressão armada estrangeira, podem ser adotadas medidas necessárias à defesa do Estado. As medidas concretas devem ser indicadas no decreto e guardam relação com a situação que justificou o sítio; não se pode transportar automaticamente o rol do art. 139 para hipóteses diversas.
 
@@ -72,7 +72,7 @@ Em guerra ou agressão armada estrangeira, podem ser adotadas medidas necessári
 
 ## Controle, fiscalização e regras comuns
 
-O Congresso permanece em funcionamento durante os estados excepcionais. Uma comissão de cinco membros, eleita pela Mesa do Congresso, acompanha e fiscaliza a execução das medidas. Encerrada a medida, cessam seus efeitos, sem prejuízo da responsabilização pelos ilícitos praticados por executores ou agentes. A declaração não autoriza impunidade nem afasta o controle judicial de lesões a direitos.
+O Congresso permanece em funcionamento durante os estados excepcionais. Uma comissão de cinco membros do Congresso, designada pela Mesa, ouvidos os líderes partidários, acompanha e fiscaliza a execução das medidas. Encerrada a medida, cessam seus efeitos, sem prejuízo da responsabilização pelos ilícitos praticados por executores ou agentes. A declaração não autoriza impunidade nem afasta o controle judicial de lesões a direitos.
 
 A Constituição não pode ser emendada durante intervenção federal, estado de defesa ou estado de sítio. Essa restrição impede a alteração do texto constitucional enquanto a normalidade institucional estiver comprometida. O controle é, portanto, político, judicial e temporal.
 
@@ -90,7 +90,7 @@ flowchart TD
 A[Crise grave] --> B{Instrumento adequado?}
 B -->|Área localizada, instabilidade grave ou calamidade| C[Ouvir os dois Conselhos]
 C --> D[Presidente decreta estado de defesa]
-D --> E[Congresso aprecia em até 24 horas]
+D --> E[Remessa em 24 horas, apreciação em até 10 dias]
 B -->|Comoção nacional, ineficácia ou guerra/agressão| F[Ouvir os dois Conselhos]
 F --> G[Presidente solicita autorização ao Congresso]
 G --> H{Autorização por maioria absoluta?}
@@ -100,7 +100,7 @@ H -->|Não| J[Não pode decretar]
 
 A figura sintetiza a diferença procedimental, mas não substitui os pressupostos legais. A consulta dos Conselhos é obrigatória nos dois instrumentos. A autorização parlamentar prévia distingue o sítio; no estado de defesa, a análise parlamentar é posterior ao decreto, embora rápida.
 
-O Congresso Nacional não fica impedido de fiscalizar enquanto o regime está em vigor. Uma comissão de cinco parlamentares acompanha e fiscaliza a execução das medidas. O funcionamento do Congresso não é suspenso, e a sessão legislativa não pode ser encerrada durante o estado de defesa ou de sítio. A renovação de medida requer novo exame segundo os prazos próprios.
+O Congresso Nacional não fica impedido de fiscalizar enquanto o regime está em vigor. Uma comissão de cinco parlamentares acompanha e fiscaliza a execução das medidas. O funcionamento do Congresso não é suspenso: ele continua funcionando durante o estado de defesa ou de sítio (arts. 136, § 6º, e 138, § 3º). A renovação de medida requer novo exame segundo os prazos próprios.
 
 ## Medidas e direitos afetados
 
@@ -114,7 +114,7 @@ No estado de sítio por comoção nacional ou ineficácia do estado de defesa, o
 | Sítio por crise interna | Permanência, detenção, comunicações, reunião, busca, serviços e bens | Decreto deve indicar normas e garantias afetadas |
 | Sítio por guerra/agressão | Medidas necessárias à defesa | Relação com a situação bélica e controle político |
 
-A prisão no estado de defesa tem disciplina própria: prisão por crime contra o Estado, determinada pelo executor, não pode exceder dez dias sem autorização judicial, e é vedada incomunicabilidade. A Constituição não permite que a emergência elimine o acesso a advogado ou o controle judicial.
+A prisão no estado de defesa tem disciplina própria: a prisão por crime contra o Estado, determinada pelo executor, é comunicada imediatamente ao juiz; a prisão ou detenção de qualquer pessoa não pode exceder dez dias sem autorização judicial, e é vedada incomunicabilidade. A Constituição não permite que a emergência elimine o acesso a advogado ou o controle judicial.
 
 > [!lei] CF, art. 136, caput e § 2º
 > Art. 136. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em **locais restritos e determinados**, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza. (...)
@@ -127,7 +127,7 @@ O princípio da necessidade exige demonstrar por que medidas ordinárias não ba
 Encerrado o estado de defesa ou o estado de sítio, cessam imediatamente seus efeitos. Isso não apaga a responsabilidade por ilícitos cometidos por executores ou agentes. O Presidente deve apresentar mensagem ao Congresso com as providências adotadas, justificativas e relação de atingidos, nos termos constitucionais. A prestação de contas torna possível verificar se as medidas foram efetivamente necessárias.
 
 > [!bizu]
-> Pergunta de prova: o Congresso autoriza antes ou aprecia depois? Defesa: aprecia depois, em 24 horas. Sítio: autoriza antes. Depois, confira hipótese, área e prazo antes de escolher a medida.
+> Pergunta de prova: o Congresso autoriza antes ou aprecia depois? Defesa: aprecia depois (recebe o decreto em 24 horas e decide em até 10 dias). Sítio: autoriza antes. Depois, confira hipótese, área e prazo antes de escolher a medida.
 
 ## Duração e prorrogação sem confusão
 
@@ -146,7 +146,7 @@ O estado excepcional exige retorno à normalidade como objetivo. Por isso, prazo
 
 | Instrumento | Pressuposto-chave | Controle | Limite temporal principal |
 | --- | --- | --- | --- |
-| Defesa | Instabilidade grave localizada ou calamidade de grandes proporções | Congresso em até 24 horas; maioria absoluta | Até 30 dias, uma prorrogação por igual período |
+| Defesa | Instabilidade grave localizada ou calamidade de grandes proporções | Remessa em 24 horas; Congresso aprecia em até 10 dias, por maioria absoluta | Até 30 dias, uma prorrogação por igual período |
 | Sítio — crise interna | Comoção nacional ou ineficácia do estado de defesa | Autorização prévia por maioria absoluta | Até 30 dias por decreto, com prorrogações sucessivas |
 | Sítio — guerra/agressão | Guerra ou agressão armada estrangeira | Autorização prévia do Congresso | Enquanto necessária a resposta à situação |
 | Ambos | Excepcionalidade constitucional | Congresso, comissão fiscalizadora e controle judicial | Cessam efeitos ao término; agentes respondem por abusos |
@@ -155,7 +155,7 @@ O estado excepcional exige retorno à normalidade como objetivo. Por isso, prazo
 - O estado de defesa é decretado pelo Presidente após ouvir dois Conselhos.
 - A consulta aos Conselhos não vincula o Presidente.
 - O estado de defesa dura até 30 dias, prorrogável uma vez por igual período.
-- O Congresso aprecia o decreto de defesa em até 24 horas.
+- O decreto de defesa vai ao Congresso em 24 horas e é apreciado em até 10 dias.
 - No sítio, a autorização do Congresso é prévia e exige maioria absoluta.
 - A crise interna no estado de sítio permite decretos de até 30 dias, prorrogáveis sucessivamente.
 - Guerra ou agressão armada estrangeira não tem limite constitucional fixo de 30 dias.

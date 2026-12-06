@@ -64,8 +64,8 @@ Créditos alimentares têm preferência sobre os demais débitos, observada a pr
 
 Dentro dos créditos alimentares, titulares originários ou sucessores hereditários que tenham 60 anos de idade, sejam pessoas com doença grave ou pessoas com deficiência, definidos na forma da lei, têm preferência até o triplo do valor fixado para RPV. Admite-se fracionamento para essa finalidade; o restante segue a ordem cronológica. Na ordem geral do art. 107-A, § 8º, do ADCT, figuram primeiro obrigações de pequeno valor; depois a faixa especial alimentar; em seguida os demais alimentares, e por fim os demais precatórios, respeitados os termos constitucionais vigentes.
 
-> [!jurisprudencia] STF, ADI 4357
-> A preferência especial não quita automaticamente o precatório inteiro. Ela alcança, em regra, até o triplo do limite da RPV; o saldo segue a ordem aplicável ao restante do crédito.
+> [!lei] CF, art. 100, § 2º
+> A preferência especial não quita automaticamente o precatório inteiro. Ela alcança até o triplo do limite da RPV, com fracionamento para essa finalidade; o saldo segue a ordem cronológica de apresentação.
 
 ## Precatório de grande valor
 
@@ -90,7 +90,7 @@ A Constituição estabelece atualização dos valores até o pagamento. A EC 136
 
 Depois do trânsito em julgado e da liquidação necessária do valor, o juízo expede a requisição segundo as regras processuais. O Tribunal organiza a ordem cronológica, recebe dotações e controla os pagamentos. A entidade pública deve incluir no orçamento o valor dos precatórios alcançados pelo marco temporal constitucional. A omissão orçamentária pode ensejar sequestro nos limites do § 6º, e o Presidente do Tribunal tem responsabilidade se frustrar a liquidação regular.
 
-O controle não se confunde com execução comum sobre conta bancária pública. O sequestro é excepcional e voltado a garantir o cumprimento das hipóteses constitucionais. Em regimes especiais subnacionais, a EC 136/2025 prevê plano anual e percentuais mínimos de alocação segundo o estoque de precatórios em mora, calculados sobre a receita corrente líquida apurada no exercício anterior. As faixas vão de 1% a 5%, conforme o estoque seja inexistente ou ultrapasse patamares sucessivos de 15 pontos percentuais da receita. A redação detalha a progressão: 1% até estoque de 15%; 1,5% acima de 15% até 25%; 2% acima de 25% até 35%; 2,5% acima de 35% até 45%; 3% acima de 45% até 55%; 3,5% acima de 55% até 65%; 4% acima de 65% até 75%; 4,5% acima de 75% até 85%; e 5% acima de 85%.
+O controle não se confunde com execução comum sobre conta bancária pública. O sequestro é excepcional e voltado a garantir o cumprimento das hipóteses constitucionais. Em regimes especiais subnacionais, a EC 136/2025 prevê plano anual e limites percentuais de pagamento segundo o estoque de precatórios em mora, calculados sobre a receita corrente líquida apurada no exercício anterior. As faixas vão de 1% a 5%: a primeira vai até estoque de 15% da receita, e as seguintes sobem em degraus de 10 pontos percentuais. A redação detalha a progressão: 1% até estoque de 15%; 1,5% acima de 15% até 25%; 2% acima de 25% até 35%; 2,5% acima de 35% até 45%; 3% acima de 45% até 55%; 3,5% acima de 55% até 65%; 4% acima de 65% até 75%; 4,5% acima de 75% até 85%; e 5% acima de 85%.
 
 Se recursos não forem liberados tempestivamente, os limites podem ser suspensos e o Presidente do Tribunal de Justiça local determina sequestro até o valor devido; o chefe do Executivo responde conforme a legislação fiscal e de improbidade, e o ente fica impedido de receber transferências voluntárias enquanto perdurar a omissão. Entes podem pagar acima dos limites mediante dotação específica. Os valores aportados à conta judicial saem do estoque para apuração do saldo, sem juros ou acréscimos após a transferência.
 

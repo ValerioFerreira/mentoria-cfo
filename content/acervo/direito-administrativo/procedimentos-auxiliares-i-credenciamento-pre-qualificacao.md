@@ -107,7 +107,7 @@ Em certames complexos ou recorrentes, analisar do zero a habilitação técnica 
 
 A pré-qualificação desdobra-se em duas espécies conforme o seu objeto de avaliação (Lei 14.133/2021, art. 80, *caput*, I e II):
 1. **Pré-qualificação subjetiva (focada nos licitantes — inciso I)**: seleciona antecipadamente empresas ou profissionais que comprovem reunir as condições de habilitação exigidas para disputar futura licitação ou programa de obras e serviços;
-2. **Pré-qualificação objetiva (focada nos bens — inciso II)**: avalia e aprova antecipadamente mercadorias, equipamentos ou marcas que cumpram os padrões técnicos e de qualidade fixados pela Administração (inclusive mediante exigência de amostras ou prova de conceito — art. 41, II, e art. 80, § 1º, II).
+2. **Pré-qualificação objetiva (focada nos bens — inciso II)**: avalia e aprova antecipadamente mercadorias, equipamentos ou marcas que cumpram os padrões técnicos e de qualidade fixados pela Administração (pode ser exigida a comprovação de qualidade — art. 80, § 1º, II —, inclusive por amostra ou prova de conceito — art. 41, II).
 
 ```mermaid Funcionamento e prazos da Pré-Qualificação na Lei 14.133/2021 (art. 80)
 flowchart LR
@@ -130,7 +130,7 @@ Confira na tabela abaixo todas as regras numéricas e operacionais dos §§ 1º 
 
 > [!esquema] Síntese comparativa: Pré-Qualificação Subjetiva vs. Objetiva (art. 80)
 > - **Pré-qualificação subjetiva (art. 80, I)**: avalia antecipadamente a **habilitação de licitantes** (dispensados os documentos que já constem do registro cadastral — § 1º, I).
-> - **Pré-qualificação objetiva (art. 80, II)**: avalia antecipadamente a **qualidade técnica de bens** (admitida exigência de amostra ou prova de conceito — § 1º, II), integrando os aprovados ao catálogo da Administração (§ 5º).
+> - **Pré-qualificação objetiva (art. 80, II)**: avalia antecipadamente a **qualidade técnica de bens** (admitida a exigência de comprovação de qualidade — § 1º, II —, inclusive por amostra ou prova de conceito, art. 41, II), integrando os aprovados ao catálogo da Administração (§ 5º).
 > - **Regras comuns a ambas**: edital **permanentemente aberto** (§ 2º); exame pela comissão em até **10 dias úteis** (§ 4º); validade máxima de **1 ano**, respeitada a validade dos documentos (§ 8º); futura licitação **pode ser restrita** aos pré-qualificados (§ 10).
 
 ## Procedimento de Manifestação de Interesse (PMI)
@@ -164,7 +164,7 @@ Em vez de celebrar um contrato imediato com entrega integral, o SRP funciona com
 | **Como se origina o SRP?** | Por licitação nas modalidades **pregão** ou **concorrência**, ou ainda por **contratação direta** (dispensa e inexigibilidade para mais de um órgão/entidade — art. 6º, XLV, e art. 82, § 6º). |
 | **Quais os critérios de julgamento?** | Exclusivamente **menor preço** ou **maior desconto** sobre tabela praticada no mercado (art. 82, V). O menor preço **por grupo de itens** só cabe se comprovada a inviabilidade da adjudicação por item e demonstrada a vantagem técnica e econômica, exigindo-se pesquisa prévia na compra posterior de item isolado do grupo (art. 82, §§ 1º e 2º). |
 | **Obrigatoriedade de contratar? (art. 83)** | A ata gera **compromisso unilateral de fornecimento** para a empresa, mas **NÃO obriga a Administração a contratar**, podendo o órgão até realizar outra licitação específica desde que motivada. |
-| **Vigência da ata vs. do contrato (art. 84)** | A **ata de registro de preços** dura **1 (um) ano**, **prorrogável por igual período (mais 1 ano)**, se comprovado preço vantajoso. Já o **contrato** assinado a partir da ata segue os prazos normais dos contratos administrativos (art. 84, parágrafo único). |
+| **Vigência da ata vs. do contrato (art. 84)** | A **ata de registro de preços** dura **1 (um) ano**, **prorrogável por igual período (mais 1 ano)**, se comprovado preço vantajoso. Já o **contrato** decorrente da ata tem a vigência estabelecida conforme as disposições da própria ata (art. 84, parágrafo único). |
 | **Cabe SRP para obras de engenharia? (art. 85)** | **SIM!** Diferentemente da jurisprudência antiga da Lei 8.666/1993, a Lei 14.133/2021 autoriza expressamente contratar **obras e serviços de engenharia pelo SRP**, desde que cumpridos dois requisitos cumulativos: I) **projeto padronizado, sem complexidade técnica e operacional**; e II) **necessidade permanente ou frequente** da obra ou serviço. |
 
 ### Preços diferentes na ata e SRP sem quantitativo total (art. 82)

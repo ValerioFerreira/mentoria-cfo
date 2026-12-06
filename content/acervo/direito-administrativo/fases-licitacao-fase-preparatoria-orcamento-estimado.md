@@ -73,7 +73,7 @@ A fase preparatória é a fase do planejamento. Ela deve ser compatível com o p
 2. a definição do objeto por termo de referência, anteprojeto, projeto básico ou projeto executivo, conforme o caso;
 3. as condições de execução e de pagamento, as garantias e as condições de recebimento;
 4. o orçamento estimado, com as composições de preços;
-5. a elaboração do edital e da minuta de contrato, que é anexo obrigatório do edital;
+5. a elaboração do edital e da minuta de contrato, quando necessária, que é anexo obrigatório do edital;
 6. o regime de fornecimento ou execução, atento à economia de escala;
 7. a modalidade, o critério de julgamento e o modo de disputa, escolhidos para obter o resultado mais vantajoso, considerando o ciclo de vida do objeto;
 8. a motivação das exigências do edital, como a qualificação técnica, a qualificação econômico-financeira e as regras de consórcio;
@@ -120,7 +120,7 @@ O sobrepreço pode ser em um só item (quando o contrato é por preços unitári
 
 A adjudicação é o ato da autoridade que atribui ao vencedor o objeto da licitação. Pelo princípio da **adjudicação compulsória**, concluída a licitação, a Administração não pode entregar o objeto a outra pessoa que não o legítimo vencedor, nem abrir nova licitação para o mesmo objeto enquanto a adjudicação estiver válida.
 
-Mas há um limite: a adjudicação **não garante o contrato**. Ela gera para o vencedor a expectativa de ser contratado, e não um direito de assinar. A Administração pode deixar de contratar se houver motivo superveniente, como a **anulação** por ilegalidade ou a **revogação** por razões de interesse público. O que a Administração não pode é protelar a contratação sem justificativa.
+Mas há um limite: a adjudicação **não garante o contrato**. Ela gera para o vencedor a expectativa de ser contratado, e não um direito de assinar. A Administração pode deixar de contratar se o processo for **anulado** por ilegalidade ou **revogado** por razões de interesse público decorrentes de fato superveniente devidamente comprovado (art. 71, § 2º). O que a Administração não pode é protelar a contratação sem justificativa.
 
 > [!pegadinha] Adjudicação não é contrato
 > Afirmar que a adjudicação obriga a Administração a celebrar o contrato com o vencedor é erro. Ela só garante que, **se** houver contrato, será com o vencedor.
@@ -132,10 +132,10 @@ A licitação é um procedimento formal: seus atos seguem o rito da lei, são es
 Na prática, a lei traz as seguintes regras:
 
 - falhas meramente formais que não prejudiquem a análise da qualificação nem a compreensão da proposta **não** causam afastamento do licitante nem anulam o processo (art. 12, III). Exemplo: numerar uma página da proposta de modo errado, sem comprometer o entendimento;
-- só se desclassificam propostas com **vícios insanáveis** (art. 59, I);
+- vício na proposta só a desclassifica se for **insanável** (art. 59, I e V); as demais causas do art. 59 são objetivas: descumprir as especificações técnicas, preço inexequível ou acima do orçamento estimado e exequibilidade não demonstrada quando exigida;
 - a autoridade só declara a nulidade dos atos com vício insanável e pode aproveitar os que não forem afetados (art. 71, III e § 1º);
 - a autenticidade de cópia pode ser comprovada perante o agente da Administração, com o original ou com declaração de autenticidade de advogado (art. 12, IV);
-- o reconhecimento de firma só se exige em caso de dúvida (art. 12, V);
+- o reconhecimento de firma só se exige em caso de dúvida de autenticidade, salvo imposição legal (art. 12, V);
 - os atos são, de preferência, digitais (art. 12, VI).
 
 ## Mapa da seção
@@ -162,4 +162,4 @@ Na prática, a lei traz as seguintes regras:
 7. Sobrepreço é preço orçado ou contratado muito acima do mercado; superfaturamento é dano ao patrimônio na execução do contrato.
 8. A adjudicação compulsória impede entregar o objeto a terceiro, mas não obriga a celebrar o contrato.
 9. O formalismo moderado evita o afastamento de licitante por falhas formais sem prejuízo.
-10. Só se desclassificam propostas com vícios insanáveis, e só se anulam os atos com vício insanável.
+10. Vício formal na proposta só a desclassifica se for insanável (além das causas objetivas do art. 59), e só se anulam os atos com vício insanável.

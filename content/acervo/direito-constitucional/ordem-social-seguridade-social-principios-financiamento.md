@@ -125,7 +125,7 @@ A administração da seguridade tem **gestão quadripartite**, com participaçã
 > - II: **igualdade** entre campo e cidade
 > - III: **escolha** dos riscos e prioridade a quem precisa
 > - IV: **proteção** do valor dos benefícios
-> - V: **justiça** na divisão do custeio, só na previdência
+> - V: **justiça** na divisão do custeio de toda a seguridade
 > - VI: **várias fontes** de dinheiro, com rubricas separadas
 > - VII: **participação** de quatro setores na gestão
 
@@ -174,7 +174,7 @@ Os parágrafos reúnem regras que as bancas cobram quase em literalidade.
 
 **Sanção ao devedor (§ 3º).** A empresa que deve à seguridade fica **impedida de contratar com o Poder Público** e de receber dele **incentivos fiscais ou de crédito**, nos termos da lei.
 
-**Outras fontes (§ 4º).** A lei poderá instituir outras fontes para garantir a manutenção ou a expansão da seguridade, **obedecido o art. 154, I**. Esse inciso trata da competência residual da União, que exige **lei complementar**, e as novas fontes devem ser **não cumulativas**, além de não repetirem o fato gerador nem a base de cálculo de tributos que a Constituição já nomeou. Por isso, as contribuições **previstas** na Constituição são criadas por lei ordinária, e as **novas** exigem lei complementar.
+**Outras fontes (§ 4º).** A lei poderá instituir outras fontes para garantir a manutenção ou a expansão da seguridade, **obedecido o art. 154, I**. Esse inciso trata da competência residual da União, que exige **lei complementar**, e as novas fontes devem ser **não cumulativas**, além de não repetirem o fato gerador nem a base de cálculo de tributos que a Constituição já nomeou. Por isso, as contribuições **previstas** nos incisos I a IV do art. 195 são, em regra, criadas por lei ordinária, e as **novas** exigem lei complementar; a do inciso V (bens e serviços) também depende de lei complementar.
 
 **Preexistência do custeio (§ 5º).** Antes de criar, aumentar ou ampliar benefício ou serviço, é preciso já existir o dinheiro que o sustentará por inteiro.
 
@@ -183,7 +183,7 @@ Os parágrafos reúnem regras que as bancas cobram quase em literalidade.
 
 **Noventena (§ 6º).** As contribuições sociais só podem ser exigidas **90 dias** depois da publicação da lei que as instituiu ou modificou, e **não se aplica** a elas a anterioridade de exercício do art. 150, III, "b". Ou seja, elas obedecem à **anterioridade nonagesimal**, mas não precisam esperar o exercício financeiro seguinte.
 
-**Entidades beneficentes (§ 7º).** O texto fala em "isentas", mas tecnicamente se trata de **imunidade** das entidades beneficentes de assistência social que atendam às exigências legais. O STF exige que os requisitos dessa imunidade estejam em lei complementar.
+**Entidades beneficentes (§ 7º).** O texto fala em "isentas", mas tecnicamente se trata de **imunidade** das entidades beneficentes de assistência social que atendam às exigências legais. O STF (RE 566.622, Tema 32) exige lei complementar para definir o modo beneficente de atuação, em especial as contrapartidas; os aspectos de certificação, fiscalização e controle administrativo podem ser tratados em lei ordinária.
 
 **Segurado especial (§ 8º).** Trabalham em **regime de economia familiar, sem empregados permanentes**, o produtor, o parceiro, o meeiro e o arrendatário rurais, o pescador artesanal e seus cônjuges. Eles pagam à seguridade aplicando uma alíquota ao **resultado da venda da produção** e recebem os benefícios previstos em lei. Como não têm renda periódica, a contribuição precisa ser diferenciada. Entre os segurados do RGPS estão os empregados, os domésticos, os autônomos (contribuintes individuais), os avulsos, os facultativos e, por fim, os especiais.
 
@@ -191,7 +191,7 @@ Os parágrafos reúnem regras que as bancas cobram quase em literalidade.
 
 **Transferências ao SUS e à assistência (§ 10).** Caberá à lei fixar como a União repassa verbas do SUS e da assistência a Estados, Distrito Federal e Municípios, e como os Estados repassam aos Municípios, sempre com contrapartida de quem recebe.
 
-**Moratória e parcelamento (§ 11).** A Constituição proíbe moratória e parcelamento que passem de **60 meses**. Proíbe também a **remissão e a anistia**, salvo nos termos de lei complementar, quando se trata da contribuição patronal sobre a folha (inciso I, "a") e da contribuição do trabalhador (inciso II).
+**Moratória e parcelamento (§ 11).** A Constituição veda a moratória e o parcelamento em prazo superior a **60 meses** e, **na forma de lei complementar**, a **remissão e a anistia** da contribuição patronal sobre a folha (inciso I, "a") e da contribuição do trabalhador (inciso II).
 
 **Não cumulatividade (§ 12).** A lei escolhe os ramos da economia em que as contribuições sobre receita ou faturamento e sobre a importação funcionam de modo **não cumulativo**.
 
@@ -231,7 +231,7 @@ As provas de nível médio e superior usam a literalidade dos arts. 193 a 195, q
 | Objetivos | Sete, no art. 194, parágrafo único | Universalidade, não uniformidade, da cobertura |
 | Equidade no custeio | Vale para o custeio de toda a seguridade | Alíquotas diferenciadas das empresas (art. 195, § 9º) e progressivas do trabalhador (EC 103/2019) |
 | Financiamento | Orçamentos dos entes e contribuições sociais | A Constituição autoriza, a lei institui |
-| Novas fontes | Lei complementar (art. 154, I) | Fontes já previstas: lei ordinária |
+| Novas fontes | Lei complementar (art. 154, I) | Fontes dos incisos I a IV: lei ordinária; inciso V: lei complementar |
 | Contribuições sociais | Noventena, sem anterioridade de exercício | Não é a regra dos impostos |
 
 ### Para fixar

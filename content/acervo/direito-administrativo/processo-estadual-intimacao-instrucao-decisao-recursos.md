@@ -60,7 +60,7 @@ Se laudos técnicos obrigatórios não forem entregues no prazo, o órgão de in
 
 ### Manifestação, vista e relatório
 
-Encerrada a instrução, o interessado tem direito a manifestar-se em prazo máximo de **dez dias**, salvo outro prazo legal (art. 44). Em caso de risco iminente, a Administração pode adotar **providências acauteladoras** sem ouvir previamente o interessado, de forma motivada (art. 45). Os interessados têm direito à vista do processo e a certidões e cópias, com exceção das informações de terceiros que a lei protege por sigilo ou por respeito à privacidade, à honra e à imagem (art. 46).
+Encerrada a instrução, o interessado tem direito a manifestar-se em prazo **não inferior a cinco nem superior a dez dias**, salvo outro prazo legal (art. 44). Em caso de risco iminente, a Administração pode adotar **providências acauteladoras** sem ouvir previamente o interessado, de forma motivada (art. 45). Os interessados têm direito à vista do processo e a certidões e cópias, com exceção das informações de terceiros que a lei protege por sigilo ou por respeito à privacidade, à honra e à imagem (art. 46).
 
 Se o órgão de instrução não for o competente para decidir, elabora um **relatório** que resume o que foi pedido, o que ocorreu em cada fase e uma proposta de decisão bem justificada, e remete o processo a quem pode decidir (art. 47).
 
@@ -186,8 +186,8 @@ Reunir os números evita a troca na hora da prova.
 | Situação | Número |
 | --- | --- |
 | Parecer de órgão consultivo | 15 dias |
-| Manifestação após a instrução | Até 10 dias |
-| Decisão após a instrução | 30 dias, prorrogáveis por 30 |
+| Manifestação após a instrução | De 5 a 10 dias |
+| Decisão após a instrução | 30 dias, dilatáveis em até 30 |
 | Intimação para prova ou diligência | 3 dias úteis de antecedência |
 | Recurso (prazo para interpor) | 10 dias |
 | Reconsideração pela autoridade recorrida | 5 dias |
@@ -233,7 +233,7 @@ Reunir os números evita a troca na hora da prova.
 2. O desatendimento da intimação não importa reconhecimento dos fatos nem renúncia a direito.
 3. As provas obtidas por meio ilícito são inadmissíveis, e a consulta pública não torna o participante um interessado.
 4. O parecer deve sair em quinze dias; se for obrigatório e vinculante, o processo aguarda; se não vinculante, pode seguir.
-5. Após a instrução, o interessado tem até dez dias para se manifestar, e a decisão sai em trinta dias, prorrogáveis por trinta.
+5. Após a instrução, o interessado tem de cinco a dez dias para se manifestar, e a decisão sai em trinta dias, dilatáveis em até trinta.
 6. Devem ser motivados os atos que neguem direitos, imponham deveres, decidam recursos, concursos ou licitações e desfaçam atos anteriores.
 7. O recurso tem prazo de dez dias, em regra só efeito devolutivo, e dispensa caução (SV 21).
 8. O prazo de dez dias para recorrer é próprio; o de trinta para decidir é impróprio.

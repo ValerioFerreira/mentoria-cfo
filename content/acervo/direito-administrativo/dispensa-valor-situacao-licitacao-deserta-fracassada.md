@@ -18,7 +18,7 @@ Licitar custa tempo, dinheiro e trabalho. Quando o valor do objeto é muito pequ
 
 > [!objetivos]
 > - Indicar os limites de valor da dispensa e as regras para apurá-los.
-> - Explicar o dobro do limite, a exceção dos 8 mil reais e os procedimentos do art. 75, §§ 3º e 4º.
+> - Explicar o dobro do limite, a exceção da manutenção de veículos e os procedimentos do art. 75, §§ 3º e 4º.
 > - Distinguir licitação deserta e fracassada e aplicar os requisitos do inciso III.
 > - Aplicar os requisitos e as vedações da dispensa por emergência e a tese do STF sobre a recontratação.
 
@@ -26,26 +26,26 @@ Licitar custa tempo, dinheiro e trabalho. Quando o valor do objeto é muito pequ
 
 Realizar uma licitação tem custos: o tempo dos servidores, a publicação do edital, a análise das propostas. Se o objeto vale pouco, o custo do certame pode superar o benefício. Por isso o art. 75, I e II, dispensa a licitação para contratações de baixo valor:
 
-| Inciso | Objeto | Limite na lei |
+| Inciso | Objeto | Limite em 2026 (Decreto 12.807/2025) |
 | --- | --- | --- |
-| I | Obras, serviços de engenharia e serviços de manutenção de veículos automotores | Inferior a 100 mil reais |
-| II | Outros serviços e compras | Inferior a 50 mil reais |
+| I | Obras, serviços de engenharia e serviços de manutenção de veículos automotores | Inferior a 130.984,20 reais |
+| II | Outros serviços e compras | Inferior a 65.492,11 reais |
 
-Duas observações sobre a redação. Primeiro, a lei diz "inferior a", e não "até". Se a contratação vale exatamente 100 mil reais, não é possível dispensar. Na lei antiga a expressão era "até", e esse é um ponto em que as bancas gostam de trocar. Segundo, os serviços de manutenção de veículos foram incluídos na faixa mais alta, a de 100 mil. Aqui é preciso cuidado: o **conserto** de um veículo é serviço de manutenção e segue o limite de 100 mil; a **compra** de um veículo é compra e segue o limite de 50 mil.
+Duas observações sobre a redação. Primeiro, a lei diz "inferior a", e não "até". Se a contratação vale exatamente o limite (em 2026, 130.984,20 reais para obras), não é possível dispensar. Na lei antiga a expressão era "até", e esse é um ponto em que as bancas gostam de trocar. Segundo, os serviços de manutenção de veículos foram incluídos na faixa mais alta, a do inciso I. Aqui é preciso cuidado: o **conserto** de um veículo é serviço de manutenção e segue o limite do inciso I; a **compra** de um veículo é compra e segue o limite do inciso II.
 
 ### Valores atualizados por decreto
 
-O art. 182 manda o Poder Executivo federal atualizar os valores da lei todo dia 1º de janeiro, pelo IPCA-E ou por índice que o substitua, com divulgação no Portal Nacional de Contratações Públicas. Assim, a lei continua trazendo os valores originais, e o decreto traz os valores "reais". Algumas bancas cobram a literalidade da lei, e outras, o valor atualizado. A tabela a seguir reúne os dois, com base no Decreto 12.807/2025.
+O art. 182 manda o Poder Executivo federal atualizar os valores da lei todo dia 1º de janeiro, pelo IPCA-E ou por índice que o substitua, com divulgação no Portal Nacional de Contratações Públicas. Assim, a lei continua trazendo os valores originais de 2021, e o decreto traz os valores vigentes. Em 2026 valem os do Decreto 12.807/2025, que são os usados nos exemplos desta seção. A tabela reúne os dois.
 
-| Situação | Valor na lei | Valor atualizado (Decreto 12.807/2025) |
+| Situação | Valor no texto da lei (2021) | Valor vigente em 2026 (Decreto 12.807/2025) |
 | --- | --- | --- |
 | Dispensa para obras, engenharia e manutenção de veículos (art. 75, I) | 100 mil reais | 130.984,20 reais |
 | Dispensa para compras e outros serviços (art. 75, II) | 50 mil reais | 65.492,11 reais |
 | Manutenção de veículos sem somatório (art. 75, § 7º) | 8 mil reais | 10.478,74 reais |
 | Contrato verbal (art. 95, § 2º) | 10 mil reais | 13.098,41 reais |
 
-> [!atencao] Literal ou atualizado
-> Quando a questão não indicar nada, siga a literalidade da lei (100 mil e 50 mil). Se o enunciado mencionar o decreto de atualização ou pedir o valor vigente, use o valor atualizado. Se houver dúvida, leia as alternativas: normalmente apenas uma das duas versões aparece.
+> [!atencao] Valor vigente e texto da lei
+> Desde 1º de janeiro de 2026 os limites são 130.984,20 e 65.492,11 reais (Decreto 12.807/2025); o texto da lei ainda mostra os valores de 2021 (100 mil e 50 mil), que podem aparecer em questão que peça a literalidade. Se houver dúvida, leia as alternativas: normalmente apenas uma das versões aparece.
 
 ### Dobro para consórcios e agências executivas
 
@@ -53,8 +53,8 @@ Os limites são **duplicados** para compras, obras e serviços contratados por c
 
 | Contratante | Obras, engenharia, manutenção de veículos | Compras e outros serviços |
 | --- | --- | --- |
-| Regra geral | Inferior a 100 mil | Inferior a 50 mil |
-| Consórcio ou agência executiva | Inferior a 200 mil | Inferior a 100 mil |
+| Regra geral (2026) | Inferior a 130.984,20 | Inferior a 65.492,11 |
+| Consórcio ou agência executiva (2026) | Inferior a 261.968,40 | Inferior a 130.984,22 |
 
 ### Como se apura o valor
 
@@ -63,9 +63,9 @@ O gestor não pode olhar cada contratação isoladamente, porque isso permitiria
 1. o **somatório** do que a unidade gestora despendeu no **exercício financeiro** (que no Brasil coincide com o ano civil);
 2. o somatório das despesas com **objetos de mesma natureza**, isto é, contratações do mesmo ramo de atividade.
 
-Um exemplo. Em determinado ano, o órgão compra material de escritório em janeiro (5 mil reais), março (15 mil), junho (15 mil) e agosto (10 mil), totalizando 45 mil reais. Tudo pôde ser dispensado, pois o total ficou abaixo de 50 mil. Se em dezembro surgir uma nova compra de 10 mil reais do mesmo material, ela não poderá ser dispensada, porque o total do ano chegaria a 55 mil. Em janeiro do ano seguinte, o limite recomeça.
+Um exemplo, com o limite de 2026. O órgão compra material de escritório em janeiro (5 mil reais), março (20 mil), junho (20 mil) e agosto (15 mil), totalizando 60 mil reais. Tudo pôde ser dispensado, pois o total ficou abaixo de 65.492,11. Se em dezembro surgir uma nova compra de 10 mil reais do mesmo material, ela não poderá ser dispensada, porque o total do ano chegaria a 70 mil. Em janeiro do ano seguinte, o limite recomeça.
 
-Já a compra de 45 mil reais em material de expediente e de 40 mil em material de informática é possível, porque são objetos de natureza distinta, cada um com o seu limite de 50 mil reais no exercício. E quem quiser comprar cem computadores a 10 mil reais cada não escapa da licitação contratando um de cada vez: o somatório passaria em muito do limite.
+Já a compra de 45 mil reais em material de expediente e de 40 mil em material de informática é possível, porque são objetos de natureza distinta, cada um com o seu limite de 65.492,11 reais no exercício. E quem quiser comprar cem computadores a 10 mil reais cada não escapa da licitação contratando um de cada vez: o somatório passaria em muito do limite.
 
 ```mermaid Como se apura o limite de dispensa
 flowchart TD
@@ -79,9 +79,9 @@ flowchart TD
 > [!pegadinha] Apuração por unidade gestora, ano e natureza
 > O limite é apurado por **unidade gestora**, por **exercício financeiro** e por **natureza do objeto**. Alternativas que falem em limite por contrato isolado, por mês ou por órgão inteiro, ignorando a natureza, estão erradas.
 
-### A exceção dos 8 mil reais
+### A exceção da manutenção de veículos
 
-Há uma exceção à regra do somatório. Nas contratações de **até 8 mil reais** de serviços de manutenção de veículos automotores de propriedade do órgão, incluído o fornecimento de peças, a regra de somar o ano não se aplica (art. 75, § 7º). Cada contratação é analisada individualmente. A razão é prática: se uma viatura quebra no meio de uma operação no interior, a oficina mais próxima não terá contrato prévio, e o conserto precisa ser feito com quem estiver à mão, várias vezes ao longo do ano. É uma exceção estreita, e você só deve lembrar dela quando for o foco da questão.
+Há uma exceção à regra do somatório. Nas contratações de **até 10.478,74 reais** (valor de 2026; 8 mil no texto da lei) de serviços de manutenção de veículos automotores de propriedade do órgão, incluído o fornecimento de peças, a regra de somar o ano não se aplica (art. 75, § 7º). Cada contratação é analisada individualmente. A razão é prática: se uma viatura quebra no meio de uma operação no interior, a oficina mais próxima não terá contrato prévio, e o conserto precisa ser feito com quem estiver à mão, várias vezes ao longo do ano. É uma exceção estreita, e você só deve lembrar dela quando for o foco da questão.
 
 ### Procedimento mínimo
 
@@ -90,7 +90,7 @@ Dispensar a licitação não é abrir mão dos princípios. As contratações do
 > [!resolvido] Questão comentada: conserto de aparelho
 > Um hospital tem um aparelho de diagnóstico parado por defeito e o diretor determina o conserto por dispensa, ao custo de 20 mil reais. O aparelho novo custaria 500 mil. O fundamento da dispensa é o custo do conserto ser inferior a 10% do valor do aparelho novo?
 >
-> **Resolução.** Não. O fundamento correto é o valor da contratação (outros serviços, inferior a 50 mil reais, art. 75, II). Comparar o conserto com o preço do equipamento novo não é critério legal.
+> **Resolução.** Não. O fundamento correto é o valor da contratação (outros serviços, inferior a 65.492,11 reais em 2026, art. 75, II). Comparar o conserto com o preço do equipamento novo não é critério legal.
 
 ## Dispensa em função da situação
 
@@ -123,7 +123,7 @@ Um ponto delicado: a lei não menciona expressamente o caso em que a licitação
 | Interessados | Nenhum compareceu | Compareceram, mas nenhum permaneceu |
 | Resultado | Sessão sem participantes | Todos desclassificados ou inabilitados |
 | Casos expressos na lei | Ausência de interessados | Propostas inválidas ou com preços excessivos |
-| Consequência | Dispensa possível por até um ano, com as mesmas condições | Dispensa possível por até um ano, com as mesmas condições |
+| Consequência | Dispensa possível por até um ano, com as mesmas condições | Dispensa possível por até um ano, com as mesmas condições, nos casos expressos (inabilitação de todos: ver a ressalva acima) |
 
 Repare que a consequência é a mesma. O que muda é a causa, e as bancas gostam de pedir que o candidato diga se o caso descrito foi de licitação deserta ou fracassada antes de aplicar a regra.
 
@@ -157,16 +157,16 @@ No julgamento da ADI 6890, em setembro de 2024, o STF considerou **constituciona
 
 ## Como a banca cobra este assunto
 
-Os números dominam as provas: 100 mil e 50 mil reais; "inferior a" em vez de "até"; o dobro para consórcios e agências executivas; 8 mil reais na manutenção de veículos; três dias úteis de aviso; um ano para a licitação deserta e para a emergência. Também são cobrados os conceitos de deserta e fracassada, a necessidade de manter as condições do edital e a restrição da dispensa emergencial ao que é urgente. Fique atento ao enunciado que pede o valor atualizado por decreto: se não pedir, responda com o valor literal.
+Os números dominam as provas: 130.984,20 e 65.492,11 reais em 2026 (100 mil e 50 mil no texto da lei); "inferior a" em vez de "até"; o dobro para consórcios e agências executivas; 10.478,74 reais (8 mil no texto da lei) na manutenção de veículos; três dias úteis de aviso; um ano para a licitação deserta e para a emergência. Também são cobrados os conceitos de deserta e fracassada, a necessidade de manter as condições do edital e a restrição da dispensa emergencial ao que é urgente. Fique atento ao enunciado: se pedir a literalidade da lei, os valores são os de 2021; se pedir o valor vigente, os do decreto.
 
 ## Mapa da seção
 
 | Tema | Ideia central | Armadilha |
 | --- | --- | --- |
-| Dispensa por valor | Inferior a 100 mil (obras, engenharia, manutenção de veículos) e a 50 mil (compras e outros serviços) | Usar "até" |
+| Dispensa por valor | Em 2026, inferior a 130.984,20 (obras, engenharia, manutenção de veículos) e a 65.492,11 (compras e outros serviços) | Usar "até" |
 | Dobro | Consórcio público e agência executiva | Aplicar o dobro sem menção |
 | Apuração | Unidade gestora, exercício e mesma natureza | Considerar cada contrato isolado |
-| Manutenção de veículos | Até 8 mil sem somatório | Estender a qualquer serviço |
+| Manutenção de veículos | Até 10.478,74 (2026) sem somatório | Estender a qualquer serviço |
 | Procedimento | Aviso por 3 dias úteis e cartão de pagamento, preferencialmente | Tratar como obrigatório |
 | Licitação deserta | Sem interessados | Confundir com fracassada |
 | Licitação fracassada | Propostas inválidas ou preços excessivos | Esquecer o prazo de um ano |
@@ -175,11 +175,11 @@ Os números dominam as provas: 100 mil e 50 mil reais; "inferior a" em vez de "a
 
 ### Para fixar
 
-1. A licitação é dispensável para valores inferiores a 100 mil reais (obras, engenharia e manutenção de veículos) e a 50 mil reais (compras e outros serviços).
+1. Em 2026, a licitação é dispensável para valores inferiores a 130.984,20 reais (obras, engenharia e manutenção de veículos) e a 65.492,11 reais (compras e outros serviços); no texto da lei, 100 mil e 50 mil.
 2. A lei diz "inferior a", e não "até".
 3. Os valores são duplicados para consórcios públicos e agências executivas.
 4. O valor é apurado por unidade gestora, exercício financeiro e objetos de mesma natureza.
-5. Até 8 mil reais em manutenção de veículos do órgão, não se aplica o somatório anual.
+5. Até 10.478,74 reais (2026) em manutenção de veículos do órgão, não se aplica o somatório anual.
 6. A dispensa por valor é preferencialmente precedida de aviso por três dias úteis e paga por cartão.
 7. Licitação deserta é a sem interessados; fracassada, a com interessados, mas sem proposta válida ou com preços excessivos.
 8. A dispensa por licitação deserta ou fracassada exige licitação de menos de um ano e as mesmas condições do edital.

@@ -12,3 +12,6 @@ Recortada do capítulo aprovado, a seção ficou abaixo da regra: 8 elementos vi
 ## Parecer do revisor — 2026-11-26 — APROVADO (seção)
 
 Correção revisada em 26/11/2026: pedidos do parecer atendidos e validador sem erros. Acréscimos conferidos contra o texto aprovado.
+
+# Correção pós-auditoria — 2026-12-06
+5 achados conferidos: 4 corrigidos, 1 parcial, 0 falsos, 0 dúvidas. Ver r2/_correcoes/direito-constitucional.md.

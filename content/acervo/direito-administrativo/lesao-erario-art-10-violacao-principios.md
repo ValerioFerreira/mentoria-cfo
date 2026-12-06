@@ -126,7 +126,7 @@ Os incisos hoje em vigor são os seguintes:
 | VI | Deixar de prestar contas quando obrigado e com condições de fazê-lo, para ocultar irregularidades | O dever de prestar contas vale para quem gere recursos públicos |
 | VII | Revelar ou deixar chegar a terceiro, antes da divulgação oficial, o teor de medida política ou econômica capaz de afetar preços | Exemplo: vazamento de medida do Banco Central |
 | VIII | Descumprir normas de celebração, fiscalização e aprovação de contas de parcerias com entidades privadas | Versão sem dano das condutas dos incisos XVI a XX do art. 10 |
-| XI | Prover cargo em comissão, cargo de confiança ou função gratificada com cônjuge, companheiro ou parente (reta, colateral ou afinidade) até o 3º grau da autoridade que nomeia ou de servidor de direção, chefia ou assessoramento no mesmo órgão, inclusive por troca de nomeações | Segue a Súmula Vinculante 13 |
+| XI | Prover cargo em comissão, cargo de confiança ou função gratificada com cônjuge, companheiro ou parente (reta, colateral ou afinidade) até o 3º grau da autoridade que nomeia ou de servidor da mesma pessoa jurídica em cargo de direção, chefia ou assessoramento, inclusive por troca de nomeações | Segue a Súmula Vinculante 13 |
 | XII | Praticar publicidade custeada pelo erário que contrarie o art. 37, § 1º, da Constituição, promovendo enaltecimento do agente e personalização de atos, programas, obras, serviços ou campanhas | Promoção pessoal |
 
 Observe o inciso V: ele ampliou a lista de procedimentos protegidos (antes só o concurso público) para incluir o chamamento público e a licitação. A frustração precisa vir acompanhada do propósito de obter benefício. Observe também o inciso VI: a omissão de prestar contas só é improbidade quando há condições de prestá-las e a finalidade é ocultar irregularidades.
@@ -170,7 +170,7 @@ O inciso XII reflete o art. 37, § 1º, da Constituição: a publicidade oficial
 > Memorize que **I, II, IX e X** foram revogados. Então, assertivas que descrevam como improbidade do art. 11 (a) atos com fim proibido por lei, (b) retardar ato de ofício, (c) deixar de cumprir acessibilidade ou (d) transferir recurso sem contrato na área da saúde estão desatualizadas e erradas.
 
 > [!resolvido] Questão comentada: nomeação de parente
-> Um secretário nomeia a prima de um diretor da mesma secretaria para um cargo em comissão de assessoramento. Em troca, o diretor nomeia o sobrinho do secretário para outro cargo de confiança. Há improbidade?
+> Um secretário nomeia a irmã de um diretor da mesma secretaria para um cargo em comissão de assessoramento. Em troca, o diretor nomeia o sobrinho do secretário para outro cargo de confiança. Há improbidade?
 >
 > **Resolução.** Em tese, sim, pelo art. 11, XI, que alcança parentes até o terceiro grau de autoridade nomeante ou de servidor em cargo de direção, chefia ou assessoramento, e expressamente inclui o ajuste por designações recíprocas. Para a configuração, é preciso, porém, demonstrar o dolo com finalidade ilícita (art. 11, § 5º, e § 1º), pois a nomeação política, por si só, não basta.
 

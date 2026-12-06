@@ -167,3 +167,64 @@
 - CORRIGIDO [ALTA] opção de suspender as obrigações ligada a calamidade/guerra — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 137, § 3º, I e II; cópia oficial em pipeline/.cache/leis-oficiais) — texto e Para fixar 7: a opção vale nas hipóteses de suspensão e atraso, em vez da extinção, fora das exceções.
 - CORRIGIDO [ALTA] Fixação m_284_00f098 repetia o erro — prova: mesmo link — comentário refeito; gabarito C mantido.
 - PARCIAL [MEDIA] art. 139 restrito à culpa do contratado; art. 138 § 2º no interesse público — prova: mesmo link (arts. 138 e 139) — resolução diz agora "próprias da extinção por ato unilateral"; o § 2º não aparece aplicado ao interesse público no texto (parte falsa).
+
+## `direito-administrativo/sistemas-administrativos-intervencao-estatal-desapropriacao-compras`
+- CORRIGIDO [ALTA] autorização legislativa sempre exigida para desapropriar bem público — prova: https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm (art. 2º, § 2º-A, Lei 14.620/2023) — acrescentada a dispensa por acordo entre os entes.
+- CORRIGIDO [MEDIA] retrocessão fundada no art. 35 — prova: mesmo link (art. 35) e https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm (art. 519) — preferência pelo CC 519; art. 35 veda a reivindicação e resolve em perdas e danos.
+- CORRIGIDO [MEDIA] adesão municipal a ata municipal exigindo licitação eletrônica e PNCP — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 86, § 3º, II) — tabela: basta o SRP formalizado mediante licitação.
+- CORRIGIDO [BAIXA] alíneas b e c atribuídas ao art. 177, V — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (arts. 21, XXIII, e 177, V) — remissão às alíneas do art. 21, XXIII.
+- CORRIGIDO [BAIXA] "comprovada a viabilidade econômica" no art. 181, parágrafo único; art. 519 CC — prova: Lei 14.133 (art. 181) e CC (art. 519) — condição inexistente retirada; art. 519 confirmado.
+
+## `direito-administrativo/fases-licitacao-fase-preparatoria-orcamento-estimado`
+- CORRIGIDO [ALTA] "só se desclassificam propostas com vícios insanáveis" (texto e Para fixar 10) — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 59, I a V) — acrescentadas as causas objetivas do art. 59.
+- CORRIGIDO [MEDIA] anulação tratada como motivo superveniente — prova: mesmo link (art. 71, § 2º) — fato superveniente ligado só à revogação.
+- CORRIGIDO [BAIXA] minuta de contrato sem "quando necessária" — prova: mesmo link (art. 18, VI) — ressalva incluída.
+- CORRIGIDO [BAIXA] reconhecimento de firma sem "salvo imposição legal" — prova: mesmo link (art. 12, V) — ressalva incluída.
+
+## `direito-administrativo/contratos-administrativos-nocoes-gerais-legislacao-obras`
+- CORRIGIDO [ALTA] quadro de lei transcrevia errado o art. 6º, XII — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 6º, XII) — citação refeita ("formam um todo que inova o espaço físico da natureza ou acarreta...").
+- CORRIGIDO [MEDIA] art. 37, § 2º rotulado como "banca especial" — prova: mesmo link (art. 37, § 2º) — rótulo: serviços técnicos especializados intelectuais julgados por melhor técnica ou técnica e preço.
+
+## `direito-administrativo/independencia-instancias-procedimento-administrativo`
+- CORRIGIDO [ALTA] vinculação restrita a inexistência do fato e negativa de autoria — prova: https://noticias.stf.jus.br/postsnoticias/stf-decide-que-absolvicao-criminal-nao-encerra-acao-de-improbidade-de-forma-automatica/ — texto, tabelas e Para fixar incluem as excludentes de ilicitude (legítima defesa, estrito cumprimento, exercício regular) e o arquivamento/rejeição da denúncia por esses fundamentos, com trânsito em julgado.
+- CORRIGIDO [MEDIA] art. 21, § 5º restrito a penalidades pecuniárias de mesma natureza — prova: https://www.planalto.gov.br/ccivil_03/leis/l8429.htm (art. 21, § 5º) — texto e tabela: "sanções aplicadas em outras esferas".
+- DUVIDA [MEDIA] técnica do julgamento do § 4º (inconstitucionalidade × interpretação conforme) — a notícia do STF não diz; acórdão não publicado. Texto não mexido.
+
+## `direito-administrativo/lesao-erario-art-10-violacao-principios`
+- CORRIGIDO [ALTA] questão comentada tratava prima (4º grau) como alcançada pelo nepotismo — prova: https://www.planalto.gov.br/ccivil_03/leis/l8429.htm (art. 11, XI) — exemplo passa a usar a irmã (2º grau); a própria seção diz que o primo fica fora.
+- CORRIGIDO [MEDIA] tabela do inciso XI dizia "no mesmo órgão" — prova: mesmo link — "servidor da mesma pessoa jurídica".
+- DUVIDA [BAIXA] alíquota mínima de 2% do ISS e exceções da LC 116/2003 — LC não aberta nesta execução (limite de buscas); texto não mexido.
+
+## `direito-administrativo/procedimentos-auxiliares-i-credenciamento-pre-qualificacao`
+- CORRIGIDO [ALTA] contrato da ata "segue os prazos normais" — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 84, parágrafo único) — tabela e comentário da Fixação mentoria_direito-administrativo_057_3eb79c: vigência conforme as disposições da própria ata (gabarito C mantido).
+- CORRIGIDO [MEDIA] amostra e prova de conceito atribuídas ao art. 80, § 1º, II — prova: mesmo link (arts. 80, § 1º, II, e 41, II) — § 1º, II = comprovação de qualidade; amostra/prova de conceito pelo art. 41, II.
+
+## `direito-administrativo/acao-improbidade-administrativa-legitimidade-rito`
+- CORRIGIDO [ALTA] art. 17, § 20 descrito como faculdade na própria lei, sem a condição de norma local — prova: https://www.planalto.gov.br/ccivil_03/leis/l8429.htm (art. 17, § 20) e https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=493313&ori=1 — texto, caso, tabela e Para fixar: a lei obriga; o STF tornou facultativo e dependente de norma local.
+- CORRIGIDO [BAIXA] art. 17-B, § 7º com "injustificadamente" — prova: Lei 8.429 (art. 17-B, § 7º) — palavra retirada.
+- DUVIDA [BAIXA] fundamento da derrubada do art. 17-B, § 3º — notícia do STF aberta não trata do ponto; texto não mexido.
+
+## `direito-administrativo/clausulas-exorbitantes-fiscalizacao-garantias`
+- CORRIGIDO [ALTA] "só pode suspender ou extinguir após atraso superior a 2 meses", ignorando as demais causas do art. 137, § 2º — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 137, §§ 2º e 3º) — pegadinha, tabela e Para fixar restritos ao atraso de pagamento; tabela cita as outras causas.
+- Questão retirada: mentoria_mcn_direito-administrativo_124_af2e18 — alternativa-gabarito E ("só pode ... após atraso superior a dois meses") contrariada pelo art. 137, § 2º, I, II, III e V. Restam 6 questões.
+
+## `direito-administrativo/dispensa-valor-situacao-licitacao-deserta-fracassada`
+- CORRIGIDO [ALTA] exemplos, quadros e Para fixar com 100 mil/50 mil — prova: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12807.htm (Anexo: 130.984,20; 65.492,11; 10.478,74; 13.098,41, desde 1º/1/2026) — tabelas, dobro (261.968,40/130.984,22), exemplo do somatório refeito (60 mil + 10 mil = 70 mil > limite), questão comentada, "Como a banca cobra", mapa e Para fixar 1 e 5 com os valores de 2026; quadro de atenção diz os valores do texto de 2021.
+- CORRIGIDO [MEDIA] inabilitação de todos: texto diz que não está no inciso III, tabela a dava como dispensa possível — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (art. 75, III) — célula da tabela remete aos casos expressos e à ressalva.
+
+## `direito-administrativo/execucao-fiscalizacao-recebimento-objeto-pagamentos`
+- CORRIGIDO [ALTA] dolo ou culpa da lei antiga atribuídos aos vícios — prova: https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm (arts. 69 e 70) — o art. 69 não exigia culpa; a exigência estava no art. 70 (danos), que o art. 120 da lei nova não repete.
+- CORRIGIDO [ALTA] (dúvida da auditoria) responsabilidade objetiva generalizada aos arts. 119 e 120 com base no art. 140, § 6º — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (arts. 119, 120 e 140, §§ 5º e 6º) — "objetiva" fica só onde a lei diz (projetista e construtor da obra); mapa e Para fixar 4 ajustados.
+
+## `direito-administrativo/formalizacao-clausulas-necessarias-convocacao`
+- CORRIGIDO [ALTA] reserva de cargos ligada ao desempate do art. 60, § 1º, IV (mitigação climática) e aprendiz na declaração do art. 63, IV — prova: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (arts. 60, § 1º, e 63, IV) — desempate retirado; declaração da habilitação só para PcD e reabilitado.
+- CORRIGIDO [BAIXA] art. 90, § 6º estendido à primeira etapa — prova: mesmo link (art. 90, §§ 2º, 4º, 5º e 6º) — Para fixar: na 1ª etapa não há punição porque o § 5º só alcança o adjudicatário; o § 6º trata da 2ª.
+
+## `direito-administrativo/processo-administrativo-estadual-lei-11-781`
+- CORRIGIDO [ALTA] Fixação m_295_ede3b5: "a lei manda elaborar formulários" — prova: https://legis.alepe.pe.gov.br/?lo117812000= (art. 7º, "poderão") — nota D refeita; gabarito A mantido (D continua errada).
+- CORRIGIDO [MEDIA] dilação do art. 24 como teto total e decisão "prorrogável por igual período" — prova: mesmo link (art. 24, parágrafo único: "dilatado ... em até trinta dias"; art. 49 remete a ele) — texto, caso 3, tabelas, Para fixar 9 e 10 e comentário da Fixação mentoria_direito-administrativo_030_875bf5 (gabarito C mantido).
+- CORRIGIDO [ALTA] (pedido do coordenador) alterações da Lei 19.184/2026 ausentes — prova: mesmo link (art. 3º, IV, nova redação; arts. 3º-A e 3º-B incluídos) — inciso IV atualizado, parágrafo sobre intimação do advogado e honorários e quadro [!atencao] com a regra anterior. Nenhum dos arts. 7º, 24, 38, 44 e 49 foi alterado por ela.
+
+## `direito-administrativo/processo-estadual-intimacao-instrucao-decisao-recursos`
+- CORRIGIDO [ALTA] manifestação após a instrução sem o mínimo de cinco dias — prova: https://legis.alepe.pe.gov.br/?lo117812000= (art. 44: "não inferior a cinco dias e máximo de dez") — texto, tabela de prazos e Para fixar 5 (decisão: "dilatáveis em até trinta", art. 49 c/c art. 24, parágrafo único).
+- CORRIGIDO [MEDIA] Fixação mentoria_mcn_direito-administrativo_529_1f9cd8 usava a recusa de provas do art. 38, § 2º federal — prova: mesmo link (art. 38 sem parágrafos; art. 30 só veda provas ilícitas) — nota D refeita; gabarito E mantido.

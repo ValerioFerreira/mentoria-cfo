@@ -8,11 +8,11 @@ edital: ["geral:8.3", "pcpe:8"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-07"
-fontes: ["Constituição Federal de 1988, arts. 106 a 117 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "STJ, Súmula 206 — https://www.stj.jus.br — consultado em 2026-10-29"]
-notas: "direito-constitucional/a13/s07: A Súmula 206 do STJ foi conferida: compete à Justiça estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal."
+fontes: ["Constituição Federal de 1988, arts. 106 a 117 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "STJ, Súmulas 206, 208 e 209 — https://arquivocidadao.stj.jus.br/index.php/precsum-sum206;isad — Súmula 206 conferida em 2026-12-06"]
+notas: "direito-constitucional/a13/s07: Correção de 2026-12-06: a Súmula 206 do STJ trata de vara privativa e competência territorial; o tema dos prefeitos é das Súmulas 208 e 209."
 costura: "nenhuma"
 origem: [{"trecho": "direito-constitucional/a13/s07", "partes": "todas"}]
-blocos: [{"titulo": "Estrutura da Justiça Federal", "trecho": "direito-constitucional/a13/s07"}, {"titulo": "Competência dos juízes federais", "trecho": "direito-constitucional/a13/s07"}, {"titulo": "Prefeitos e a Súmula 206 do STJ", "trecho": "direito-constitucional/a13/s07"}, {"titulo": "Justiça do Trabalho", "trecho": "direito-constitucional/a13/s07"}]
+blocos: [{"titulo": "Estrutura da Justiça Federal", "trecho": "direito-constitucional/a13/s07"}, {"titulo": "Competência dos juízes federais", "trecho": "direito-constitucional/a13/s07"}, {"titulo": "Prefeitos e as Súmulas 208 e 209 do STJ", "trecho": "direito-constitucional/a13/s07"}, {"titulo": "Justiça do Trabalho", "trecho": "direito-constitucional/a13/s07"}]
 ---
 Esta seção apresenta a estrutura da Justiça Federal e da Justiça do Trabalho e delimita as competências mais frequentes em prova. A primeira julga causas atribuídas à União e a outras entidades federais, além de matérias específicas previstas na Constituição; a segunda resolve conflitos decorrentes das relações de trabalho em sentido constitucional. O STJ recebe recursos de ambas em situações determinadas. O ponto decisivo agora é identificar a matéria, as partes e as exceções antes de escolher o ramo judicial.
 
@@ -57,14 +57,14 @@ Outras matérias incluem disputas sobre direitos indígenas, causas relativas à
 > [!pegadinha]
 > A Constituição exclui expressamente as contravenções da competência criminal federal descrita no art. 109, IV. Também ressalva causas de falência, acidentes de trabalho e matérias sujeitas às Justiças Eleitoral e do Trabalho na regra do inciso I.
 
-## Prefeitos e a Súmula 206 do STJ
+## Prefeitos e as Súmulas 208 e 209 do STJ
 
-O foro para julgar prefeito por desvio ou aplicação irregular de verba depende da origem e do destino jurídico do recurso. A Súmula 208 do STJ orienta que compete à Justiça Federal processar e julgar prefeito por desvio de verba sujeita a prestação de contas perante órgão federal. Já a Súmula 209 atribui à Justiça estadual o julgamento quando a verba foi transferida e incorporada ao patrimônio municipal. A atenção pedida neste trecho é a Súmula 206: ela dispõe que a existência de vara federal na comarca não altera a competência da Justiça estadual para processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
+O foro para julgar prefeito por desvio ou aplicação irregular de verba depende da origem e do destino jurídico do recurso. A Súmula 208 do STJ orienta que compete à Justiça Federal processar e julgar prefeito por desvio de verba sujeita a prestação de contas perante órgão federal. Já a Súmula 209 atribui à Justiça estadual o julgamento quando a verba foi transferida e incorporada ao patrimônio municipal.
 
-O critério não é simplesmente “dinheiro originalmente federal”. Importa saber se a verba continuou sujeita à prestação de contas perante órgão federal ou se foi transferida de modo a integrar o patrimônio local. O enunciado da Súmula 206 trata da competência estadual apesar da presença de vara federal; não é regra sobre competência territorial dentro da Justiça Federal.
+O critério não é simplesmente “dinheiro originalmente federal”. Importa saber se a verba continuou sujeita à prestação de contas perante órgão federal ou se foi transferida de modo a integrar o patrimônio local.
 
-> [!jurisprudencia] STJ, Súmula 206
-> Súmula 206/STJ: a existência de vara federal na comarca não altera a competência da Justiça estadual para processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
+> [!atencao] Não confunda com a Súmula 206 do STJ
+> A Súmula 206 não trata de prefeitos: diz que a existência de vara privativa criada por lei estadual não altera a competência territorial que resulta das leis de processo.
 
 Exemplo: se um repasse federal foi incorporado ao patrimônio do município e a prestação de contas não permanece perante órgão federal, a competência tende a ser estadual conforme a súmula. Se há dever de prestar contas a órgão federal, a análise se dirige à competência federal, conforme a Súmula 208.
 
@@ -128,7 +128,7 @@ As decisões dos juízes federais são, em regra, revistas por TRF, dentro de su
 
 No âmbito trabalhista, os juízes do Trabalho exercem a jurisdição de primeiro grau; os TRTs revisam sentenças e exercem competências originárias previstas; o TST exerce a uniformização nacional da legislação laboral nos limites recursais. O TST não é uma instância de reexame irrestrito de fatos. A composição do Tribunal também é matéria literal: 27 ministros, nomeados pelo Presidente após aprovação da maioria absoluta do Senado.
 
-A Constituição dispõe que o TST funciona junto ao Conselho Superior da Justiça do Trabalho e à Escola institucional de capacitação e aperfeiçoamento da magistratura trabalhista. O Conselho Superior exerce coordenação administrativa, financeira, orçamentária e patrimonial dos órgãos trabalhistas regionais e de primeiro grau, e suas decisões têm efeito vinculante nos termos constitucionais. A Escola regulamenta cursos oficiais para ingresso e promoção na carreira. São funções administrativas e de formação, não competência para julgar recurso individual.
+A Constituição dispõe que funcionam junto ao TST o Conselho Superior da Justiça do Trabalho e a Escola institucional de capacitação e aperfeiçoamento da magistratura trabalhista. O Conselho Superior exerce coordenação administrativa, financeira, orçamentária e patrimonial dos órgãos trabalhistas regionais e de primeiro grau, e suas decisões têm efeito vinculante nos termos constitucionais. A Escola regulamenta cursos oficiais para ingresso e promoção na carreira. São funções administrativas e de formação, não competência para julgar recurso individual.
 
 > [!atencao]
 > Se o item afirma que o CNJ ou o Conselho Superior substitui os tribunais na função jurisdicional, a afirmação troca controle administrativo por julgamento de causas.
@@ -145,7 +145,7 @@ O modo correto de raciocinar não é decorar apenas o nome do ramo judicial. Um 
 | --- | --- | --- |
 | Justiça Federal | TRFs e juízes federais | Partes federais e matérias do art. 109, com ressalvas |
 | Justiça do Trabalho | TST, TRTs e juízes do Trabalho | Relações e matérias do art. 114 |
-| Súmula 206/STJ | Justiça estadual | Verba municipal incorporada ao patrimônio local, mesmo havendo vara federal |
+| Súmula 209/STJ | Justiça estadual | Verba transferida e incorporada ao patrimônio municipal |
 
 | Autoridade ou vínculo | Indicador principal | Ramo a examinar|
 |---|---|---|
@@ -159,7 +159,7 @@ O cuidado prático é verificar primeiro o pedido e a relação jurídica. Só d
 | Matéria | Pergunta | Resultado|
 |---|---|---|
 | Trabalho | O vínculo é estatutário? | Se sim, Justiça comum|
-| Verba municipal | Foi incorporada ao patrimônio local? | Pode incidir Súmula 206|
+| Verba municipal | Foi incorporada ao patrimônio local? | Pode incidir Súmula 209 |
 | Crime federal | Há competência expressa? | Aplicar art. 109, sem ampliar por analogia|
 | Região | Onde está a seção judiciária? | Define a organização territorial|
 
@@ -168,7 +168,7 @@ O cuidado prático é verificar primeiro o pedido e a relação jurídica. Só d
 - O TRF tem no mínimo sete juízes.
 - Empresa pública federal e sociedade de economia mista não recebem tratamento idêntico no art. 109, I.
 - Contravenções estão excluídas da competência do art. 109, IV.
-- A Súmula 206/STJ preserva a competência estadual para verba municipal incorporada.
+- A Súmula 209/STJ preserva a competência estadual para verba transferida e incorporada ao patrimônio municipal.
 - A Justiça do Trabalho é formada por TST, TRTs e juízes do Trabalho.
 - O TST tem 27 ministros.
 - Servidor estatutário contra Administração Pública não é caso da Justiça do Trabalho, conforme interpretação do STF.

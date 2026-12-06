@@ -72,7 +72,7 @@ Esta seção completa a leitura da CE-PE com os Municípios, a administração p
 
 O bloco repete, em linhas gerais, o Sistema Tributário e as Finanças Públicas da CF. Para a prova, guarde:
 
-- **Impostos estaduais (art. 112):** **ITCMD**, **ICMS**, **IPVA**, o **adicional de IR** (até 5% do imposto pago à União) e, desde a **EC 68/2025**, o imposto sobre bens e serviços de competência compartilhada (**IBS**). O **ICMS será extinto a partir de 2033** (ADCT, art. 66).
+- **Impostos estaduais (art. 112):** **ITCMD**, **ICMS**, **IPVA**, o **adicional de IR** (até 5% do imposto pago à União; o texto estadual o mantém, mas a CF não o prevê desde a EC 3/1993, que o retirou do art. 155, então ele não pode ser cobrado) e, desde a **EC 68/2025**, o imposto sobre bens e serviços de competência compartilhada (**IBS**). O **ICMS será extinto a partir de 2033** (ADCT, art. 66).
 - **Anistia e remissão** dependem de **lei** (art. 108); em matéria tributária ou previdenciária, o art. 107, § 5º exige **lei específica de iniciativa do Poder Executivo**.
 - **PPA, LDO e LOA** são de iniciativa do Executivo (art. 123). Prazos (art. 124, § 1º): LDO enviada até **1º de agosto** e devolvida até **31 de agosto**; PPA e LOA enviados até **5 de outubro** e devolvidos até **5 de dezembro**. A sessão legislativa não é interrompida sem aprovação da LDO.
 - **Emendas impositivas, art. 123-A:** **1,55% da receita corrente líquida** (EC 67/2025), com pelo menos **50%** para ações e serviços de saúde (§ 8º).
@@ -153,7 +153,7 @@ O quadro abaixo resume os blocos do capítulo e a pista de prova de cada um.
 ### Para fixar
 - A lei orgânica municipal exige dois turnos, intervalo mínimo de 10 dias e dois terços dos vereadores.
 - Todo Município é sede de comarca, e é vedado criar tribunal ou conselho de contas municipal.
-- A intervenção do Estado no Município é decretada pelo Governador e submetida à Assembleia em 24 horas.
+- A intervenção do Estado no Município é decretada pelo Governador; nos casos dos incisos I a III, é submetida à Assembleia em 24 horas, e no caso do inciso IV depende de solicitação do TJ.
 - O Distrito Estadual de Fernando de Noronha é dirigido por Administrador-Geral nomeado com aprovação da Assembleia.
 - O art. 97 reserva 5% das vagas a pessoas com deficiência e exige certidões em até 15 dias.
 - A estabilidade vem após 3 anos de efetivo exercício, com avaliação especial de desempenho.

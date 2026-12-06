@@ -72,7 +72,7 @@ A CE-PE espalha dispositivos de interesse direto do bombeiro militar por vários
 | **Art. 61, I, a** | O **Tribunal de Justiça** julga originariamente, nos crimes comuns e de responsabilidade, entre outros, o **Comandante-Geral da PM** e o **Comandante-Geral do CBM**, ressalvada a competência da Justiça da União | Comandante-Geral tem **foro no TJPE** |
 | **Art. 61, I, g** | Mandado de segurança e *habeas data* contra atos dos **Comandantes da PM e do CBM** e do **Conselho de Justiça Militar** também são do TJ | Idem |
 | **Art. 8º, § 6º** | Incorporação de **deputado**, ainda que militar, às Forças Armadas ou às **auxiliares** depende de prévia licença da Assembleia | "Auxiliares" = forças auxiliares do Exército (a PM e o CBM, segundo o art. 105) |
-| **Art. 97, V** | Não há limite de idade para concurso público, **ressalvada a legislação militar** | Limite de idade para ingresso é regra do militar |
+| **Art. 97, V** | Não há limite de idade para o **servidor estadual ou municipal em atividade** participar de concurso de provas e títulos, **ressalvada a legislação militar** | A regra protege o servidor em atividade; a legislação militar pode fixar limite |
 | **Art. 131, § 8º** | As vedações do art. 131, § 7º, inciso I (adicional por tempo de serviço) e inciso III (revogado pela EC 68/2025) aplicam-se ao **militar do Estado** | Ver nota abaixo |
 | **Art. 146, § 2º** | O Plano Diretor deve prever o **sistema de alerta e de defesa civil** | Ligação com a missão do CBM |
 | **Art. 242** | O **pessoal civil da PM** rege-se pelo regime jurídico único dos servidores do Estado, sem prejuízo de normas especiais | Civil lotado na PM ≠ militar |
@@ -127,6 +127,16 @@ A CE-PE espalha dispositivos de interesse direto do bombeiro militar por vários
 
 > [!atencao] Cuidado com o "tom" federal
 > a CE-PE *copia* a lógica do art. 53 da CF, mas com **numeração e redação próprias**. Se a questão pedir "segundo a Constituição do Estado", a resposta está nos quóruns acima: **2/3 para suspender imunidade em sítio**, **maioria absoluta para sustar o processo**.
+>
+> O texto do art. 8º, §§ 1º a 3º, ainda reproduz o art. 53 da CF anterior à **EC 35/2001**. Pelo art. 27, § 1º, da CF, valem para o deputado estadual as regras federais atuais (quadro abaixo): **não há mais licença prévia** para processá-lo.
+
+
+| Ponto | Texto da CE-PE (art. 8º) | Regra aplicada hoje (CF, art. 53, EC 35/2001) |
+| --- | --- | --- |
+| Processo criminal | Depende de licença da Assembleia | Sem licença prévia |
+| Sustação | Maioria absoluta, escrutínio secreto, por iniciativa da Mesa | Maioria dos membros, por iniciativa de partido, depois de recebida a denúncia |
+| Prescrição | Suspensa se a licença é negada ou não votada | Suspensa enquanto durar a sustação |
+| Prisão em flagrante | Voto secreto da maioria | Voto da maioria dos membros |
 
 
 **Vedações e perda de mandato (arts. 9º a 11).**
@@ -134,7 +144,7 @@ A CE-PE espalha dispositivos de interesse direto do bombeiro militar por vários
 - Desde a **expedição do diploma**, o deputado não pode firmar ou manter contrato com o poder público (salvo cláusulas uniformes) nem aceitar cargo remunerado em entes públicos; desde a **posse**, não pode ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato com o poder público, ocupar cargo demissível *ad nutum* nessas entidades, patrocinar causa de interesse delas ou ser titular de **mais de um cargo ou mandato eletivo** (art. 9º).
 - **Perde o mandato** o deputado que: infringir as proibições do art. 9º; tiver procedimento declarado **incompatível com o decoro parlamentar**; **faltar a um terço** das reuniões ordinárias da sessão legislativa (salvo licença ou missão autorizada); **perder ou tiver suspensos os direitos políticos**; o decretar a Justiça Eleitoral; ou sofrer **condenação criminal transitada em julgado** (art. 10).
 - A perda é decidida por **voto secreto e maioria de dois terços**, por provocação da **Mesa** ou de **partido** representado na Assembleia (art. 10, § 2º, EC 62/2023). Sempre se assegura **plena defesa** (§ 4º). Consideram-se incompatíveis com o decoro o **abuso das prerrogativas** e a percepção de **vantagens indevidas** (§ 1º).
-- **Não perde o mandato** o deputado investido nas funções de Ministro de Estado, Governador de Território ou Secretário (de Estado, do DF, de Território ou da Prefeitura da Capital), ou em missão diplomática temporária com licença, ou **licenciado** por doença ou para tratar de interesse particular (sem remuneração), **desde que o afastamento não ultrapasse 120 dias por sessão legislativa** (art. 11, II, redação da **EC 68/2025**). O **suplente** é convocado nas investiduras do art. 11 ou em licença superior a **120 dias** (§ 1º).
+- **Não perde o mandato** o deputado investido nas funções de Ministro de Estado, Governador de Território ou Secretário (de Estado, do DF, de Território ou da Prefeitura da Capital), ou em missão diplomática temporária com licença, ou **licenciado** por doença ou para tratar de interesse particular (sem remuneração); só neste último caso o afastamento **não pode ultrapassar 120 dias por sessão legislativa** (art. 11, II, redação da **EC 68/2025**). O **suplente** é convocado nas investiduras do art. 11 ou em licença superior a **120 dias** (§ 1º).
 
 **Subsídio (art. 12).** Fixado por **lei de iniciativa da Assembleia**, no **máximo 75%** do subsídio dos deputados federais. O deputado que faltar sem justificativa à reunião diária perde **1/30** do subsídio.
 
@@ -251,6 +261,9 @@ O processo legislativo compreende a elaboração de: **emendas à Constituição
 
 **Responsabilidade (arts. 38 e 39).** Os crimes de responsabilidade são os **definidos em lei federal**. Admitida a acusação por **dois terços** da Assembleia, o Governador é julgado pelo **Superior Tribunal de Justiça**, nas infrações penais comuns, ou por um **Tribunal Especial**, previsto em legislação federal, nos crimes de responsabilidade (redação da **EC 68/2025**). O afastamento ocorre quando o STJ **receber a denúncia** (infrações comuns) ou quando o Tribunal Especial **instaurar o processo** (responsabilidade); se o julgamento não terminar em **180 dias**, cessa o afastamento. O § 3º (proibição de prisão antes da sentença condenatória nas infrações comuns) foi **declarado inconstitucional pelo STF** (ADI 1028).
 
+> [!atencao]
+> Nas infrações penais comuns, o STF (ADI 5540, 2017, e ações seguintes) proibiu exigir licença da Assembleia para o STJ receber a denúncia contra o Governador e afastou a suspensão automática: cabe ao STJ decidir, fundamentadamente, sobre o afastamento. Os dois terços da Assembleia continuam valendo para os crimes de responsabilidade.
+
 > [!pegadinha] Quinze dias fora do Estado
 > O Governador e o Vice não podem se ausentar do Estado por mais de 15 dias sem licença da Assembleia, sob pena de perda do cargo. A banca costuma trocar 15 por 30 dias ou afirmar que a licença é do Tribunal de Justiça.
 
@@ -267,7 +280,7 @@ O processo legislativo compreende a elaboração de: **emendas à Constituição
 **Estatuto da magistratura (arts. 50 a 57).**
 
 - Carreira de **Juiz de Direito** e cargos isolados de **Juízes Auditores Militares** e de Direito Agrário. Promoção por **antiguidade e merecimento**; a recusa do mais antigo exige **dois terços** do Tribunal. É **obrigatória** a promoção do juiz que figure **três vezes consecutivas ou cinco alternadas** em listas de merecimento.
-- **Garantias (art. 52):** **vitaliciedade** (em primeiro grau, só após **2 anos** de exercício), **inamovibilidade** (exceção por interesse público, por **2/3** do TJ) e **irredutibilidade de subsídio**.
+- **Garantias (art. 52):** **vitaliciedade** (em primeiro grau, só após **2 anos** de exercício), **inamovibilidade** (exceção por interesse público, por **2/3** do TJ no texto estadual; o art. 93, VIII, da CF, na redação da EC 103/2019, exige **maioria absoluta** do tribunal ou do CNJ, e a CE-PE ressalva as regras da CF) e **irredutibilidade de subsídio**.
 - **Vedações (art. 55):** exercer outro cargo ou função (salvo **uma de magistério**), receber percentagens ou custas, dedicar-se à atividade **político-partidária**.
 - **Subsídio:** diferença de até **10%** entre as categorias; teto: o dos Ministros do STF (art. 56).
 - Julgamentos **públicos** e decisões **fundamentadas**, sob pena de nulidade (art. 57).
@@ -313,7 +326,7 @@ O processo legislativo compreende a elaboração de: **emendas à Constituição
 - É **vedada** ao MP a representação judicial e a consultoria jurídica de entidades públicas (IX).
 - **Autonomia funcional e administrativa**; proposta orçamentária nos limites da LDO.
 - **Procurador-Geral de Justiça (art. 70):** nomeado pelo **Governador** entre integrantes da carreira indicados em **lista tríplice**, mandato de **2 anos**, **uma recondução**; pode ser destituído antes do fim do mandato por **maioria absoluta da Assembleia**.
-- Garantias: vitaliciedade após **2 anos**; inamovibilidade (exceto por interesse público, por **2/3** do órgão colegiado); irredutibilidade de subsídio. Vedações: honorários, advocacia, sociedade comercial, outra função pública (salvo uma de magistério), atividade político-partidária.
+- Garantias: vitaliciedade após **2 anos**; inamovibilidade (exceto por interesse público, por **2/3** do órgão colegiado no texto estadual; o art. 128, § 5º, I, b, da CF, desde a EC 45/2004, exige **maioria absoluta**); irredutibilidade de subsídio. Vedações: honorários, advocacia, sociedade comercial, outra função pública (salvo uma de magistério), atividade político-partidária.
 
 
 > [!atencao] Ponto de ligação com a PM e o CBM

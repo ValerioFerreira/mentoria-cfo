@@ -181,3 +181,62 @@
 - CORRIGIDO [ALTA] atos de efeitos concretos excluídos — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo502.htm (ADI 4.048 MC, 2008) — exclusão restrita aos atos administrativos de efeitos concretos, com a ressalva das leis formais.
 - CORRIGIDO [MEDIA] ADPF como criada depois de 1988 — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local: art. 102, § 1º, "transformado em § 1º pela EC 3/1993", antes parágrafo único) — linha de 1988 com a ADPF no texto original e a ADC pela EC 3/1993.
 - Fixação com 3 questões (aviso antigo; abaixo do mínimo).
+
+## `direito-constitucional/forcas-armadas-regime-constitucional-militares`
+- CORRIGIDO [ALTA] títulos e postos dados a todos os militares e uso por civis "depende de lei" — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 142, § 3º, I) — títulos e postos privativos dos oficiais; uniformes deles e dos demais membros; sem a frase sobre civis.
+- CORRIGIDO [ALTA] cargo civil leva à reserva/agregação sem a ressalva do art. 37, XVI, c — prova: mesma página, art. 142, § 3º, II e III (EC 77/2014) — ressalva no texto, esquema, tabela, mapa e Para fixar.
+
+## `direito-constitucional/constituicao-pernambuco-municipios-administracao-ordem-social`
+- PARCIAL [ALTA] adicional de IR listado como imposto estadual — prova: https://legis.alepe.pe.gov.br/texto.aspx?id=4937&tipo=TEXTOATUALIZADO (art. 112, IV, ainda no texto, redação da EC 68/2025) e https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (art. 155, II antigo, revogado pela EC 3/1993) — a lista segue a CE-PE (correto como literalidade), mas ganhou a ressalva de que a CF não prevê mais o adicional e ele não pode ser cobrado.
+- CORRIGIDO [MEDIA] Para fixar mandava toda intervenção municipal à Assembleia em 24 h — prova: Alepe, art. 91, §§ 1º e 2º — 24 h só nos incisos I a III (e V, inconstitucional); inciso IV por solicitação do TJ.
+
+## `direito-constitucional/constituicao-pernambuco-poderes-controle-funcoes-essenciais`
+- CORRIGIDO [ALTA] licença da Assembleia para processar deputado ensinada como regra atual — prova: https://legis.alepe.pe.gov.br/texto.aspx?id=4937&tipo=TEXTOATUALIZADO (art. 8º, §§ 1º a 3º, com "Vide art. 53 da CF, EC 35/2001") e https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, arts. 27, § 1º, e 53) — texto estadual mantido como literalidade, com aviso e quadro CE-PE × regra aplicada hoje (sem licença; sustação pela maioria, por partido; prescrição suspensa pela sustação).
+- CORRIGIDO [MEDIA] teto de 120 dias aplicado também à licença por doença (achado repetido como "quadro-resumo"; a única ocorrência era o art. 11) — prova: Alepe, art. 11, II ("desde que, neste caso") — teto só para interesse particular.
+- CORRIGIDO [MEDIA] art. 97, V, como ausência geral de limite de idade — prova: Alepe, art. 97, V — limitado ao servidor estadual ou municipal em atividade, ressalvada a legislação militar.
+- PARCIAL [ALTA] julgamento do Governador sem ADI 5540; inamovibilidade por 2/3; convocação extraordinária — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo863.htm e CF compilada (arts. 93, VIII, EC 103/2019; 128, § 5º, I, b, EC 45/2004) — aviso da ADI 5540 (sem licença nos crimes comuns, afastamento decidido pelo STJ, não automático); inamovibilidade de juiz e de MP com a maioria absoluta da CF ao lado dos 2/3 do texto estadual. Convocação extraordinária: não achei divergência a corrigir no resumo (mantido).
+
+## `direito-constitucional/estado-defesa-estado-sitio`
+- CORRIGIDO [ALTA] Congresso "aprecia em 24 horas" o estado de defesa — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 136, §§ 4º a 6º) — remessa em 24 h e apreciação em 10 dias (em qualquer caso, não só no recesso) no texto, esquema, tabelas, diagrama, alerta de prova e Para fixar.
+- CORRIGIDO [MEDIA] comissão "eleita pela Mesa" — prova: mesma página, art. 140 — designada pela Mesa, ouvidos os líderes, entre membros do Congresso.
+- CORRIGIDO [MEDIA] limite de 10 dias só para prisão por crime contra o Estado — prova: art. 136, § 3º, I e III — comunicação imediata ao juiz na prisão por crime contra o Estado; limite de 10 dias para prisão ou detenção de qualquer pessoa.
+- CORRIGIDO [BAIXA] "a sessão legislativa não pode ser encerrada" — prova: arts. 136, § 6º, e 138, § 3º — trocado pelo texto da CF: o Congresso continua funcionando.
+
+## `direito-constitucional/ordem-social-seguridade-social-principios-financiamento`
+- CORRIGIDO [ALTA] esquema restringia a equidade no custeio à previdência — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 194, parágrafo único, V) — "custeio de toda a seguridade", como o resto da seção.
+- CORRIGIDO [MEDIA] contribuições previstas na CF "criadas por lei ordinária" — prova: mesma página, art. 195, V (EC 132/2023) — incisos I a IV por lei ordinária, inciso V e fontes novas por lei complementar (texto e Mapa).
+- CORRIGIDO [MEDIA] imunidade do § 7º sem a ressalva do RE 566.622 — prova: https://noticias.stf.jus.br/postsnoticias/plenario-conclui-julgamento-sobre-imunidade-tributaria-de-entidades-beneficentes/ — lei complementar para o modo beneficente e as contrapartidas; certificação, fiscalização e controle por lei ordinária.
+- CORRIGIDO [MEDIA] § 11 ("salvo nos termos de lei complementar") — prova: art. 195, § 11 (EC 103/2019) — redação alinhada ao texto: vedadas, na forma de lei complementar, a remissão e a anistia; mantido o alcance como está na CF.
+
+## `direito-constitucional/orgao-especial-quinto-constitucional-reserva-plenario`
+- CORRIGIDO [ALTA] turma recursal mandada suscitar incidente ao plenário — prova: https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=5575348 (ARE 868.457, Tema 805) — exemplo trocado por turma ou câmara do tribunal, com a ressalva de que a reserva não alcança as turmas recursais.
+- CORRIGIDO [MEDIA] Justiça de Paz limitada a casamentos, habilitação e conciliação — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 98, II) — acrescentadas "outras previstas na legislação", sem caráter jurisdicional.
+- CORRIGIDO [BAIXA] "advocacia privada" no quinto — prova: mesma página, art. 94 — "efetiva atividade profissional".
+- CORRIGIDO [BAIXA] Para fixar e Mapa sem o TST no quinto — prova: mesma página, art. 111-A, I — TST (e TRTs) incluídos.
+- CORRIGIDO [BAIXA] quadro da SV 10 com "interpretação conforme" e "afastamento tácito" — prova: https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1216 — quadro reescrito pelo enunciado oficial.
+- Fixação com 1 questão (aviso antigo; abaixo do mínimo).
+
+## `direito-constitucional/estatuto-juventude-lei-12-852-2013`
+- CORRIGIDO [MEDIA] integração internacional com "países africanos lusófonos" — prova: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm (cópia local, art. 3º, IX) — "preferencialmente no âmbito da América Latina e da África".
+- CORRIGIDO [ALTA] quadro [!lei] atribuía ao art. 32 restrição a ônibus convencionais e exclusão de aéreo/executivo — prova: mesma página, art. 32 — quadro reescrito pelo art. 32 (transporte coletivo interestadual, nos termos da legislação específica); recorte do serviço atribuído ao regulamento; tabelas sem "convencional".
+- CORRIGIDO [BAIXA] desconto das vagas excedentes como fixo — prova: art. 32, II — "no mínimo 50%" nas tabelas e no Para fixar.
+
+## `direito-constitucional/advocacia-publica-advocacia-defensoria-publica`
+- CORRIGIDO [ALTA] escolha do PGE entre membros da carreira como imposição da CF — prova: https://noticias.stf.jus.br/postsnoticias/stf-valida-norma-de-mg-que-determina-que-advogado-geral-seja-procurador-do-estado/ (ADI 5342) — a CF não fixa requisitos; cada ente decide e pode exigir membro da carreira.
+- CORRIGIDO [MEDIA] "estabilidade reforçada das instituições" — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 132, parágrafo único) — estabilidade dos procuradores após três anos, com avaliação de desempenho.
+- CORRIGIDO [BAIXA] PGFN "executa" a dívida ativa — prova: mesma página, art. 131, § 3º — PGFN representa a União na execução (texto, esquema e Para fixar).
+
+## `direito-constitucional/controle-difuso-reserva-plenario-atuacao-senado`
+- CORRIGIDO [ALTA] exercício resolvido contradiz o quadro sobre repercussão geral e omite o efeito geral das ADIs 3.406 e 3.470 — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo886.htm — parágrafo da abstrativização com o efeito vinculante e erga omnes da declaração incidental e a releitura do art. 52, X (Senado dá publicidade); exercício mantém a letra da CF e ganha a ressalva da repercussão geral e das ADIs.
+- DUVIDA [MEDIA] prazo de manifestação no incidente "fixado pelo relator" (CPC, art. 950, §§ 1º e 2º) — a página do Planalto não abriu (conexão recusada no download; leitura parcial sem o art. 950); texto mantido.
+- DUVIDA [MEDIA] reserva de plenário nas Turmas do STF e "quinta exceção" — não conferido nesta rodada (prioridade média); texto mantido.
+
+## `direito-constitucional/familia-crianca-adolescente-jovem-idoso-povos`
+- CORRIGIDO [ALTA] remoção de indígenas "com referendo ou deliberação" sem separar as hipóteses — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 231, § 5º) — catástrofe ou epidemia *ad referendum* do Congresso; soberania após deliberação prévia.
+- CORRIGIDO [MEDIA] comentário de tec_3179505 negava inimputabilidade a pessoa com doença mental — prova: https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm (cópia local, art. 26) — comentário diz que essa inimputabilidade vem do art. 26 do CP, não do art. 228 (gabarito e alternativas intactos).
+- DUVIDA [BAIXA] sobreposição de idades como razão de o art. 227 citar os três grupos — prioridade baixa, não tratado.
+
+## `direito-constitucional/justicas-federal-trabalho`
+- CORRIGIDO [ALTA] Súmula 206/STJ com enunciado inventado (prefeito e verba incorporada) — prova: https://arquivocidadao.stj.jus.br/index.php/precsum-sum206;isad?sf_culture=en (vara privativa criada por lei estadual não altera a competência territorial) — tema dos prefeitos atribuído às Súmulas 208 e 209 (já citadas no texto); quadro da 206 virou aviso "não confunda" com o enunciado real; título, blocos, tabelas, Para fixar, fontes e notas ajustados.
+- CORRIGIDO [MEDIA] "TST funciona junto ao CSJT e à Escola" — prova: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (cópia local, art. 111-A, § 2º) — Escola e CSJT funcionam junto ao TST.
+- DUVIDA [BAIXA] exemplo do celetista municipal (tec_4163314) — prioridade baixa, não tratado.

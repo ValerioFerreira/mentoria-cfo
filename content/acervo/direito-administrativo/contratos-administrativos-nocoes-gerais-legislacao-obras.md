@@ -33,7 +33,7 @@ Por isso, as bancas examinadoras podem cobrar a matéria de duas maneiras. Na ma
 | Hipótese legal na Lei 14.133/2021 | Dispositivo | Valor literal na Lei | Valor atualizado (Decreto 12.807/2025) |
 | --- | --- | --- | --- |
 | **Obras, serviços e fornecimentos de grande vulto** | Art. 6º, XXII | 200 milhões de reais | R$ 261.968.421,04 |
-| **Banca especial nos critérios de melhor técnica / técnica e preço** | Art. 37, § 2º | 300 mil reais | R$ 392.952,63 |
+| **Serviços técnicos especializados intelectuais julgados por melhor técnica ou técnica e preço** | Art. 37, § 2º | 300 mil reais | R$ 392.952,63 |
 | **Dispensa de documentos de habilitação em produto de P&D** | Art. 70, III | 300 mil reais | R$ 392.952,63 |
 | **Dispensa por valor: obras, serviços de engenharia e manutenção de veículos** | Art. 75, I | 100 mil reais | R$ 130.984,20 |
 | **Dispensa por valor: compras e outros serviços** | Art. 75, II | 50 mil reais | R$ 65.492,11 |
@@ -112,7 +112,7 @@ Já para os contratos regidos pela nova lei, o **art. 89 da Lei 14.133/2021** fi
 O **art. 6º da Lei 14.133/2021** traz definições técnicas precisas para diferenciar **obra**, **serviço** e **serviço de engenharia**. Essa distinção define quais modalidades licitatórias (pregão ou concorrência) e quais profissionais técnicos podem atuar na contratação:
 
 > [!lei] Lei 14.133/2021, art. 6º, XII e XXI
-> XII - obra: toda atividade estabelecida, por força de lei, como privativa das profissões de arquiteto e engenheiro que implica intervenção no meio ambiente por meio de um conjunto harmônico de ações que, agregadas, formam um novo espaço físico ou que acarretam alteração substancial das características originais de bem imóvel;
+> XII - obra: toda atividade estabelecida, por força de lei, como privativa das profissões de arquiteto e engenheiro que implica intervenção no meio ambiente por meio de um conjunto harmônico de ações que, agregadas, formam um todo que inova o espaço físico da natureza ou acarreta alteração substancial das características originais de bem imóvel;
 > XXI - serviço de engenharia: toda atividade ou conjunto de atividades destinadas a obter determinada utilidade, intelectual ou material, de interesse para a Administração e que, não enquadradas no conceito de obra a que se refere o inciso XII do caput deste artigo, são estabelecidas, por força de lei, como privativas das profissões de arquiteto, de engenheiro ou de técnicos especializados (...).
 
 ### Obra versus Serviço e Serviço de Engenharia

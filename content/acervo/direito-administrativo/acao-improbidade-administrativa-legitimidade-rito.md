@@ -117,7 +117,7 @@ O art. 17, § 17, complementa expressamente que **da decisão que converter a a�
 
 Servidores e gestores públicos frequentemente respondem a processos judiciais decorrentes de decisões tomadas com respaldo formal em estudos técnicos e pareceres exarados pela assessoria jurídica do respectivo órgão estatal. Em diversas situações, o administrador limita-se a acolher conclusões jurídicas especializadas da procuradoria, sem deter conhecimentos aprofundados sobre minúcias do direito administrativo.
 
-Visando resguardar a atuação regular do gestor de boa-fé, o art. 17, § 20, da LIA previu que o órgão de consultoria que subscreveu parecer prévio favorável à prática do ato administrativo poderá assumir a defesa judicial do agente público demandado. Todavia, ao apreciar as ADIs 7042 e 7043, o Supremo Tribunal Federal conferiu interpretação conforme à Constituição a essa previsão legal. O STF assentou categoricamente que a defesa técnica do administrador pela advocacia pública não tem natureza mandatória ou compulsória para a instituição. Trata-se de prerrogativa e faculdade institucional do órgão de advocacia estatal, ao qual compete avaliar, em cada caso concreto, se o servidor agiu em estrita fidelidade aos parâmetros do parecer e se a sua conduta não colide frontalmente com a proteção do erário e com os interesses republicanos primários do ente público.
+Visando resguardar a atuação regular do gestor de boa-fé, o art. 17, § 20, da LIA determinou que o órgão jurídico autor do parecer favorável à legalidade do ato **fica obrigado** a defender judicialmente o administrador até o trânsito em julgado. Todavia, ao apreciar as ADIs 7042 e 7043, o Supremo Tribunal Federal afastou essa obrigatoriedade: a Administração fica **autorizada, e não obrigada,** a representar judicialmente o agente, desde que **norma local** (lei específica do ente) preveja essa possibilidade. Onde houver essa previsão, cabe ao órgão de advocacia pública avaliar, em cada caso concreto, se o servidor agiu em estrita fidelidade aos parâmetros do parecer e se a sua conduta não colide frontalmente com a proteção do erário e com os interesses republicanos primários do ente público.
 
 ## Acordo de Não Persecução Civil (ANPC): artigo 17-B
 
@@ -143,7 +143,7 @@ A eficácia do ANPC subordina-se a formalidades procedimentais estritas (Lei nº
 
 Na dosagem e celebração do ANPC, as partes considerarão a personalidade do agente, a natureza, as circunstâncias, a gravidade e a repercussão social do ato, bem como as vantagens práticas da rápida resolução do caso para o interesse público (Lei nº 8.429/1992, art. 17-B, § 2º).
 
-Ademais, para coibir a má-fé, o art. 17-B, § 7º, prescreve que o investigado ou demandado que descumprir injustificadamente as cláusulas pactuadas no acordo **ficará impedido de celebrar novo ANPC pelo prazo de 5 (cinco) anos**, contado do conhecimento do efetivo descumprimento pelo Ministério Público.
+Ademais, para coibir a má-fé, o art. 17-B, § 7º, prescreve que o investigado ou demandado que descumprir as cláusulas pactuadas no acordo **ficará impedido de celebrar novo ANPC pelo prazo de 5 (cinco) anos**, contado do conhecimento do efetivo descumprimento pelo Ministério Público.
 
 ```mermaid Fluxo do acordo de não persecução civil
 flowchart TD
@@ -163,7 +163,7 @@ flowchart TD
 >
 > **Análise jurídica da controvérsia:**
 > 1. Conforme assentado pelo STF nas ADIs 7156 e 7236, o magistrado fica vinculado aos fatos narrados na petição inicial, sendo inconstitucional a proibição de enquadrar a conduta no tipo correto do art. 10 da LIA, assegurado o contraditório prévio.
-> 2. A advocacia pública municipal pode atuar na defesa de atos respaldados em parecer prévio, mas essa atuação não é obrigatória, configurando faculdade institucional (STF, ADIs 7042 e 7043).
+> 2. A advocacia pública municipal pode atuar na defesa de atos respaldados em parecer prévio, se lei local o autorizar, mas essa atuação não é obrigatória, apesar da letra do § 20 (STF, ADIs 7042 e 7043).
 > 3. A proposta de ANPC não depende de oitiva prévia do Tribunal de Contas, haja vista que o STF declarou inconstitucional o art. 17-B, § 3º, da LIA, bastando a oitiva do ente municipal lesado, a aprovação institucional e a homologação judicial indispensável.
 
 ## Mapa da seção
@@ -178,7 +178,7 @@ A tabela a seguir compila os temas estruturantes da ação de improbidade, rito 
 | **Remessa Necessária** | Inexistência de reexame obrigatório em caso de improcedência da demanda. | Art. 17, § 19, IV, e art. 17-C, § 3º |
 | **Vinculação aos Fatos** | Juiz adstrito aos fatos narrados, podendo reclassificar o tipo violado. | STF (ADIs 7156 e 7236) |
 | **Conversão em ACP** | Conversão em ação civil pública comum cabendo agravo de instrumento. | Art. 17, §§ 16 e 17 |
-| **Defesa por Procuradoria** | Faculdade da advocacia pública quando o ato fundar-se em parecer prévio. | Art. 17, § 20, e ADIs 7042/7043 |
+| **Defesa por Procuradoria** | A lei diz que a defesa é obrigatória; o STF tornou-a faculdade, dependente de norma local. | Art. 17, § 20, e ADIs 7042/7043 |
 | **ANPC: Resultados** | Integral recomposição do dano e reversão da vantagem ilícita obtida. | Art. 17-B, caput |
 | **ANPC: Procedimento** | Oitiva do ente lesado, homologação do juiz e aprovação do órgão do MP em 60 dias. | Art. 17-B, § 1º |
 | **ANPC: Sem Tribunal de Contas** | Inconstitucionalidade da manifestação obrigatória da Corte de Contas. | STF (ADIs 7156 e 7236) |
@@ -192,6 +192,6 @@ A tabela a seguir compila os temas estruturantes da ação de improbidade, rito 
 - A sentença que extinguir a ação sem julgamento de mérito ou julgar os pedidos improcedentes não se submete à remessa necessária.
 - O juiz vincula-se aos fatos alegados na petição inicial e não à capitulação legal apresentada pelo autor, consoante julgamento das ADIs 7156 e 7236.
 - É facultado ao magistrado converter a ação de improbidade em ação civil pública comum, cabendo agravo de instrumento dessa decisão (art. 17, §§ 16 e 17).
-- A advocacia pública não está compulsoriamente obrigada a defender o agente que agiu respaldado em parecer técnico, tratando-se de faculdade institucional (ADIs 7042 e 7043).
+- Apesar da letra do art. 17, § 20, a advocacia pública não está obrigada a defender o agente que agiu respaldado em parecer técnico: é faculdade, que depende de previsão em norma local (ADIs 7042 e 7043).
 - O ANPC pressupõe o ressarcimento integral do prejuízo e a reversão dos bens ilícitos, com oitiva do ente lesado e homologação judicial obrigatória.
 - A oitiva prévia do Tribunal de Contas no ANPC foi declarada inconstitucional pelo STF nas ADIs 7156 e 7236, e o descumprimento do acordo veda nova transação por cinco anos.

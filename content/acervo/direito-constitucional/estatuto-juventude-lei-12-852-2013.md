@@ -74,7 +74,7 @@ O artigo 3º impõe diretrizes gerais para o planejamento das políticas públic
 - Respeito integral às especificidades regionais, culturais e socioeconômicas da população jovem;
 - Garantia de acesso continuado a equipamentos públicos de cultura, esporte, lazer e mobilidade;
 - Fortalecimento da cooperação federativa entre União, Estados, Municípios e conselhos setoriais;
-- Promoção da integração internacional prioritária com a América Latina e países africanos lusófonos;
+- Promoção da integração internacional entre os jovens, preferencialmente no âmbito da América Latina e da África;
 - Tutela dos direitos fundamentais dos jovens de 18 a 29 anos privados de liberdade e dos egressos prisionais.
 
 A intersetorialidade exige que as políticas de segurança pública dialoguem com a assistência social e a educação. Dessa forma, combate-se a vulnerabilidade juvenil nas periferias urbanas e previne-se o ingresso de adolescentes na criminalidade.
@@ -110,11 +110,11 @@ Os artigos 23 e 32 trazem números muito cobrados em certames:
 | **Critério de Baixa Renda** | Renda familiar mensal de **até 2 salários mínimos** | Inscrição ativa no Cadastro Único (CadÚnico) |
 | **Limite Geral da Meia-Entrada** | Reserva de **até 40% do total de ingressos** | Controle do organizador em cada evento |
 | **Validade da Carteira de Estudante** | Válida até **31 de março do ano seguinte** | Padrão nacional emitido por entidades estudantis |
-| **Transporte Rodoviário Interestadual** | Reserva de **2 vagas gratuitas por veículo convencional** | Jovens de baixa renda inscritos no CadÚnico |
-| **Vagas Suplementares com Desconto** | Mais **2 vagas com desconto de 50%** | Concedidas após esgotadas as vagas gratuitas |
+| **Transporte Coletivo Interestadual** | Reserva de **2 vagas gratuitas por veículo** | Jovens de baixa renda inscritos no CadÚnico |
+| **Vagas Suplementares com Desconto** | Mais **2 vagas com desconto de, no mínimo, 50%** | Concedidas após esgotadas as vagas gratuitas |
 
 > [!lei] Regras da Meia-Entrada e Transporte Interestadual (arts. 23 e 32)
-> O transporte interestadual gratuito abrange ônibus convencionais entre Estados. Não se aplica a transporte aéreo ou a serviços executivos. Exige reserva prévia conforme regulamento federal.
+> No transporte coletivo interestadual, o art. 32 manda observar, nos termos da legislação específica, a reserva de duas vagas gratuitas por veículo para jovens de baixa renda e de mais duas com desconto de, no mínimo, 50%, usadas depois de esgotadas as gratuitas. A lei não fala em ônibus convencional: o recorte do tipo de serviço e a reserva prévia vêm do regulamento federal.
 
 ## Sistema Nacional de Juventude (Sinajuve)
 
@@ -157,7 +157,7 @@ Para fixação rápida da Lei Federal nº 12.852/2013 antes da prova, revise a t
 | **Princípios** | Oito princípios fundamentais | Emancipação cidadã não é emancipação civil |
 | **Direitos** | Onze núcleos estruturados | Sequência exata de cidadania a segurança pública |
 | **Meia-Entrada** | 50% de desconto limitado a 40% dos ingressos | Estudantes e jovens no CadÚnico com até 2 salários mínimos |
-| **Transporte Interestadual** | 2 vagas gratuitas mais 2 vagas com 50% | Exclusivo para ônibus convencionais entre Estados |
+| **Transporte Interestadual** | 2 vagas gratuitas mais 2 vagas com desconto mínimo de 50% | Jovens de baixa renda, no transporte coletivo interestadual |
 | **Distrito Federal** | Cumula atribuições estaduais e municipais | Regra expressa do artigo 44 |
 | **Conferências** | Periodicidade máxima de 4 anos | Unem poder público e juventude organizada |
 
@@ -181,7 +181,7 @@ flowchart TD
 - O Estatuto estrutura onze grupos de direitos fundamentais para a população jovem.
 - A meia-entrada assegura cinquenta por cento de desconto, limitada a quarenta por cento dos ingressos.
 - Jovens de baixa renda inscritos no CadÚnico com renda de até dois salários mínimos têm direito à meia-entrada.
-- O transporte interestadual convencional reserva duas vagas gratuitas e duas vagas com cinquenta por cento de desconto.
+- O transporte coletivo interestadual reserva duas vagas gratuitas e duas vagas com desconto de, no mínimo, cinquenta por cento.
 - O Sistema Nacional de Juventude (Sinajuve) organiza a atuação federativa compartilhada.
 - O Distrito Federal cumula as atribuições estaduais e municipais na gestão do Sinajuve.
 - Os conselhos de juventude são órgãos colegiados autônomos e não jurisdicionais focados em políticas públicas.

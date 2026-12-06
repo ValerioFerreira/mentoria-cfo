@@ -57,13 +57,13 @@ A absolvição criminal extingue a ação de improbidade ou impede a sua proposi
 
 ### A declaração de inconstitucionalidade do art. 21, § 4º (ADIs 7156 e 7236)
 
-A Lei nº 14.230/2021 havia inserido o § 4º no art. 21 da LIA para vincular a improbidade a qualquer absolvição criminal colegiada do art. 386 do CPP. Todavia, no julgamento das **ADIs 7156 e 7236** (concluído em 1º/7/2026), o STF declarou a **inconstitucionalidade do art. 21, § 4º**, reafirmando que a independência das esferas decorre do art. 37, § 4º, da CF/88 e que apenas a inexistência do fato ou a negativa de autoria (art. 21, § 3º) vincula a jurisdição cível.
+A Lei nº 14.230/2021 havia inserido o § 4º no art. 21 da LIA para vincular a improbidade a qualquer absolvição criminal colegiada do art. 386 do CPP. Todavia, no julgamento das **ADIs 7156 e 7236** (concluído em 1º/7/2026), o STF declarou a **inconstitucionalidade do art. 21, § 4º**, reafirmando que a independência das esferas decorre do art. 37, § 4º, da CF/88. Pelo entendimento do STF, só encerram a ação de improbidade a absolvição criminal transitada em julgado por **inexistência do fato**, por **negativa de autoria** ou por **excludente de ilicitude** (legítima defesa, estrito cumprimento do dever legal e exercício regular de direito), e também o arquivamento ou a rejeição da denúncia por esses fundamentos.
 
 A tabela a seguir sistematiza as repercussões da sentença criminal na esfera de improbidade:
 
 | Fundamento da Sentença Penal | Efeito na Ação de Improbidade Administrativa | Dispositivo Legal de Regência |
 |---|---|---|
-| **Negativa de Autoria ou Inexistência da Conduta** | **Vinculação Obrigatória:** extingue a ação de improbidade e afasta as sanções civis. | Art. 21, § 3º, da LIA e art. 386, I e IV, do CPP |
+| **Negativa de Autoria, Inexistência da Conduta ou Excludente de Ilicitude** | **Vinculação Obrigatória:** extingue a ação de improbidade e afasta as sanções civis. | Art. 21, § 3º, da LIA, art. 386, I, IV e VI, do CPP e STF (ADIs 7156 e 7236) |
 | **Falta ou Insuficiência de Provas (*in dubio pro reo*)** | **Não Vincula:** a ação de improbidade prossegue sob os padrões probatórios da jurisdição cível. | Art. 21, § 3º, da LIA e art. 386, VII, do CPP |
 | **Atipicidade Penal da Conduta** | **Não Vincula:** o fato pode não constituir crime, mas caracterizar ato ímprobo doloso. | Jurisprudência consolidada do STJ e STF |
 | **Extinção da Punibilidade (Prescrição Penal)** | **Não Vincula:** a prescrição penal não interfere no regime autônomo da LIA. | Art. 12 e art. 23 da LIA |
@@ -77,7 +77,7 @@ A Lei nº 14.230/2021 estabeleceu regras expressas para evitar o enriquecimento 
 
 A sistemática legal organiza-se em pilares essenciais:
 - **Dedução do ressarcimento (art. 12, § 6º):** abatem-se da condenação indenizatória quantias já pagas nas esferas penal, administrativa ou cível sobre o mesmo fato.
-- **Compensação de sanções (art. 21, § 5º):** penalidades pecuniárias de mesma natureza aplicadas em outras instâncias são compensadas com as multas da LIA.
+- **Compensação de sanções (art. 21, § 5º):** sanções eventualmente aplicadas em outras esferas devem ser compensadas com as sanções aplicadas com base na LIA.
 - **Vedação de bis in idem (art. 12, § 7º):** sanções a pessoas jurídicas pela LIA e pela Lei nº 12.846/2013 não podem incidir em duplicidade.
 - **Atos de controle (art. 21, § 1º):** pareceres de órgãos de controle que serviram de suporte à conduta do agente devem ser considerados pelo juiz.
 
@@ -156,10 +156,10 @@ A tabela sintetiza os eixos centrais do capítulo:
 | Tema Central | Regra Positivada | Fundamento na Lei nº 8.429/1992 |
 |---|---|---|
 | **Independência das Instâncias** | As esferas penal, civil, disciplinar e de improbidade são autônomas e cumuláveis. | Art. 12, caput |
-| **Vinculação da Decisão Penal** | A sentença penal por inexistência do fato ou negativa de autoria vincula a ação de improbidade. | Art. 21, § 3º |
+| **Vinculação da Decisão Penal** | A sentença penal por inexistência do fato ou negativa de autoria vincula a ação de improbidade; o STF incluiu as excludentes de ilicitude. | Art. 21, § 3º, e ADIs 7156 e 7236 |
 | **Inconstitucionalidade do § 4º** | O STF invalidou a vinculação por todos os incisos do art. 386 do CPP (ADIs 7156 e 7236). | STF (ADIs 7156 e 7236) |
 | **Dedução do Ressarcimento** | O ressarcimento deduz quantias já recuperadas nas instâncias penal, civil ou administrativa. | Art. 12, § 6º |
-| **Compensação de Sanções** | Sanções pecuniárias aplicadas em outras esferas devem ser compensadas com as da LIA. | Art. 21, § 5º |
+| **Compensação de Sanções** | Sanções aplicadas em outras esferas devem ser compensadas com as da LIA. | Art. 21, § 5º |
 | **Non bis in idem** | Aplicação harmônica e não cumulativa de sanções com a Lei nº 12.846/2013. | Art. 12, § 7º |
 | **Declaração de Bens** | Apresentação da declaração de imposto de renda da Receita Federal na posse, anualmente e no desligamento. | Art. 13, caput e § 2º |
 | **Punição por Recusa** | Sujeita o agente faltoso à penalidade disciplinar de demissão. | Art. 13, § 3º |
@@ -169,7 +169,7 @@ A tabela sintetiza os eixos centrais do capítulo:
 ### Para fixar
 
 - A responsabilização por improbidade possui natureza civil-política e opera de forma autônoma em relação às sanções penais e disciplinares.
-- A sentença penal absolutória vincula compulsoriamente a ação de improbidade quando fundada em negativa de autoria ou inexistência material do fato (art. 21, § 3º).
+- A sentença penal absolutória transitada em julgado vincula compulsoriamente a ação de improbidade quando fundada em negativa de autoria ou inexistência material do fato (art. 21, § 3º) e, pelo STF, também em excludente de ilicitude.
 - O STF declarou inconstitucional o art. 21, § 4º, nas ADIs 7156 e 7236, afastando a vinculação da improbidade em casos de absolvição penal por insuficiência de provas.
 - A reparação do dano em improbidade deduz os valores já ressarcidos nas esferas penal, civil e administrativa pelos mesmos fatos (art. 12, § 6º).
 - A entrega de declaração de imposto de renda à Receita Federal é condição para a posse e exercício, sendo atualizada anualmente e no desligamento do agente público (art. 13).

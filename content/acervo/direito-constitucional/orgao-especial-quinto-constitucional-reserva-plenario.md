@@ -73,7 +73,7 @@ Nos termos do art. 94 da Carta Magna, **um quinto (1/5) dos lugares** das cortes
 Para concorrer à vaga reservada pelo Quinto Constitucional, os postulantes devem cumprir requisitos severos:
 
 1. **Membros do Ministério Público:** devem contar com mais de **dez anos de carreira** na instituição ministerial estadual ou federal.
-2. **Advogados:** devem comprovar **notório saber jurídico**, **reputação ilibada** e mais de **dez anos de efetiva atividade profissional** na advocacia privada.
+2. **Advogados:** devem comprovar **notório saber jurídico**, **reputação ilibada** e mais de **dez anos de efetiva atividade profissional**.
 
 ```mermaid Rito Sucessivo do Quinto Constitucional
 sequenceDiagram
@@ -100,7 +100,7 @@ O controle incidental de constitucionalidade de leis e atos normativos desempenh
 > [!lei] CF/88, art. 97
 > **Art. 97.** Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
 
-A norma institui a chamada cláusula de reserva de plenário (*full bench*). Por força desse mandamento fundamental, nenhum órgão fracionário de tribunal (câmara, turma, seção ou divisão especializada) possui competência constitucional para proclamar a inconstitucionalidade de lei ou ato do poder público. Caso a turma recursal ou câmara cível entenda que a norma questionada no litígio é inconstitucional, ela deve suspender o julgamento do mérito e suscitar o incidente de inconstitucionalidade, submetendo a questão prejudicial ao Plenário do Tribunal ou ao Órgão Especial.
+A norma institui a chamada cláusula de reserva de plenário (*full bench*). Por força desse mandamento fundamental, nenhum órgão fracionário de tribunal (câmara, turma, seção ou divisão especializada) possui competência constitucional para proclamar a inconstitucionalidade de lei ou ato do poder público. Caso a turma ou câmara do tribunal entenda que a norma questionada no litígio é inconstitucional, ela deve suspender o julgamento do mérito e suscitar o incidente de inconstitucionalidade, submetendo a questão prejudicial ao Plenário do Tribunal ou ao Órgão Especial. A regra não alcança as turmas recursais dos juizados especiais, que não são órgãos de tribunal (STF, ARE 868.457, Tema 805 da repercussão geral).
 
 ```mermaid Rito do Incidente de Inconstitucionalidade
 flowchart TD
@@ -120,7 +120,7 @@ flowchart TD
 ```
 
 > [!jurisprudencia] STF, Súmula Vinculante 10: Alcance Prático da Reserva de Plenário
-> A jurisprudência vinculante da Suprema Corte estabelece que incorre em nulidade por infringência ao art. 97 da Constituição o pronunciamento de câmara ou turma que, mesmo sem decretar expressamente a invalidade da norma legal, afasta a sua incidência prática no caso concreto sob o argumento de interpretação conforme. O afastamento tácito da lei viola a soberania da maioria absoluta colegiada.
+> A súmula considera violada a reserva de plenário (art. 97) quando órgão fracionário de tribunal, sem declarar expressamente a inconstitucionalidade de lei ou ato normativo do Poder Público, afasta a incidência dele, no todo ou em parte. O afastamento disfarçado da lei equivale à declaração de inconstitucionalidade e exige a maioria absoluta do Plenário ou do Órgão Especial.
 
 Existem duas exceções fundamentais à necessidade de remessa ao Plenário consagradas na legislação processual civil: o órgão fracionário não precisa submeter o incidente caso o próprio Plenário do tribunal local já tenha declarado a inconstitucionalidade da norma em julgamento anterior, ou caso o plenário do Supremo Tribunal Federal já tenha firmado jurisprudência sobre o tema.
 
@@ -143,7 +143,7 @@ A União e os Estados federados mantêm juizados especiais integrados por magist
 
 ### Justiça de Paz
 
-A Justiça de Paz (art. 98, II) é exercida por cidadãos idôneos eleitos pelo voto direto, universal e secreto dos eleitores da comarca, para mandato de quatro anos, com remuneração fixada em lei. Suas atribuições limitam-se à celebração solene de casamentos civis, verificação dos processos de habilitação matrimonial e realização de conciliações prévias, não desempenhando atividade estritamente jurisdicional repressiva.
+A Justiça de Paz (art. 98, II) é exercida por cidadãos idôneos eleitos pelo voto direto, universal e secreto dos eleitores da comarca, para mandato de quatro anos, com remuneração fixada em lei. Na forma da lei, ela celebra casamentos, verifica, de ofício ou diante de impugnação, o processo de habilitação e exerce atribuições conciliatórias, sem caráter jurisdicional, além de outras atribuições previstas na legislação.
 
 ## Mapa da seção
 
@@ -153,7 +153,7 @@ flowchart TD
     
     D --> I["Ininterruptabilidade (Art. 93, XII)<br>Plantão permanente e sem férias coletivas"]
     D --> OE["Órgão Especial (Art. 93, XI)<br>Mais de 25 juízes: órgão de 11 a 25 membros paritário"]
-    D --> QC["Quinto Constitucional (Art. 94)<br>1/5 para MP e OAB nos TJs e TRFs em 3 etapas"]
+    D --> QC["Quinto Constitucional (Art. 94)<br>1/5 para MP e OAB nos TJs, TRFs, TRTs e TST em 3 etapas"]
     D --> RP["Reserva de Plenário (Art. 97)<br>Maioria absoluta para inconstitucionalidade"]
     D --> JE["Juizados Especiais e Paz (Art. 98)<br>Menor potencial ofensivo e casamentos"]
 ```
@@ -163,7 +163,7 @@ flowchart TD
 1. **Ininterruptabilidade jurisdicional**: vedação expressa de férias coletivas nos tribunais de segundo grau e juízos singulares, garantido plantão contínuo.
 2. **Plantão judiciário**: regime emergencial mantido em feriados e recessos para apreciar tutelas cautelares e pedidos de soltura urgentes.
 3. **Estrutura do Órgão Especial**: admissível em tribunais com mais de vinte e cinco membros, compondo-se de onze a vinte e cinco magistrados em divisão paritária de antiguidade e eleição.
-4. **Abrangência do Quinto**: reserva de 20% das vagas para o Ministério Público e a Advocacia restrita aos Tribunais de Justiça e Tribunais Regionais Federais e Trabalhistas.
+4. **Abrangência do Quinto**: reserva de 20% das vagas para o Ministério Público e a Advocacia nos Tribunais de Justiça, nos Tribunais Regionais Federais e do Trabalho e no TST.
 5. **Critérios do Quinto**: dez anos de carreira para promotores e procuradores; notório saber, idoneidade moral e dez anos de exercício para advogados.
 6. **Tramitação do Quinto**: lista sêxtupla da entidade de classe, redução a lista tríplice pelo tribunal e nomeação pelo Chefe do Executivo em até vinte dias.
 7. **Reserva de plenário**: exigência de maioria absoluta do Plenário ou Órgão Especial para declarar a inconstitucionalidade de lei por corte de justiça.

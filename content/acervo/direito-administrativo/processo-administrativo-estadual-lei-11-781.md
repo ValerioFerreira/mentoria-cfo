@@ -44,7 +44,7 @@ Além desses, a doutrina destaca princípios que decorrem das normas da lei ou d
 | Oficialidade | O processo pode ser aberto de ofício e a Administração deve impulsioná-lo até o fim; permite rever os próprios atos | Art. 2º, parágrafo único, XII; arts. 5º, 29 e 65 |
 | Gratuidade | Veda a cobrança de despesas processuais, salvo previsão em lei | Art. 2º, parágrafo único, XI |
 | Informalismo | Sem formas rígidas, salvo quando a lei exigir; mas o processo é escrito e documentado | Art. 2º, parágrafo único, VIII e IX |
-| Razoável duração | Decorre do art. 5º, LXXVIII, da Constituição; a decisão sai em até trinta dias após a instrução, prorrogáveis por igual período, com motivação | Art. 49 |
+| Razoável duração | Decorre do art. 5º, LXXVIII, da Constituição; a decisão sai em trinta dias após a instrução, dilatáveis em até trinta dias com justificativa fundamentada | Art. 49 e art. 24, parágrafo único |
 | Publicidade | Divulgação oficial dos atos, com sigilo só nas hipóteses constitucionais | Art. 2º, parágrafo único, V; art. 70 |
 | Verdade material | A Administração busca os fatos reais, mesmo com provas posteriores, e não se limita ao que as partes apresentam | Doutrina |
 
@@ -81,7 +81,12 @@ O art. 3º enumera, de modo exemplificativo, os direitos do administrado.
 1. Ser tratado com respeito pelas autoridades e servidores, que devem facilitar o exercício dos direitos e o cumprimento das obrigações.
 2. Ter ciência da tramitação, ter vista dos autos, obter cópias e conhecer as decisões proferidas.
 3. Formular alegações e apresentar documentos antes da decisão, que serão considerados pelo órgão competente.
-4. Fazer-se assistir, facultativamente, por advogado, salvo quando a lei tornar obrigatória a representação.
+4. Fazer-se assistir, facultativamente, por advogado, em processos administrativos de qualquer natureza, salvo quando a lei tornar obrigatória a representação.
+
+A Lei 19.184/2026 deu essa redação ao inciso IV e acrescentou dois artigos sobre o advogado: o que tiver poderes específicos pode pedir que as intimações saiam em seu nome e endereço, e então os prazos contam da ciência dele (art. 3º-A); e, nos processos em que se pedem valores para o cliente, inclusive tributários, o advogado que juntar antes o contrato de honorários pode pedir que os honorários contratuais lhe sejam pagos diretamente, descontados do valor devido ao cliente (art. 3º-B).
+
+> [!atencao] Mudança de 2026
+> Os arts. 3º-A e 3º-B e a expressão "em processos administrativos de qualquer natureza" no art. 3º, IV, vieram com a Lei 19.184/2026. Antes dela, a lei só previa a assistência facultativa por advogado, sem regras próprias de intimação nem de pagamento de honorários.
 
 > [!jurisprudencia] STF, Súmula Vinculante 5
 > A ausência de defesa técnica, feita por advogado, no processo disciplinar não viola a Constituição.
@@ -149,7 +154,7 @@ O art. 22 consagra o informalismo: os atos não dependem de forma determinada, s
 
 Os atos são praticados em **dias úteis**, no horário normal da repartição, mas concluem-se depois dele os que já começaram e cujo adiamento prejudique o processo ou cause dano (art. 23, parágrafo único). Realizam-se, preferencialmente, na sede do órgão, e podem ocorrer em outro local, se o interessado for cientificado (art. 25).
 
-Na falta de disposição específica, os atos do órgão e dos administrados são praticados em **cinco dias**, salvo força maior, e o prazo pode ser dilatado por até trinta dias mediante justificativa comprovada (art. 24).
+Na falta de disposição específica, os atos do órgão e dos administrados são praticados em **cinco dias**, salvo força maior, e o prazo pode ser dilatado em até trinta dias, mediante justificativa fundamentada da autoridade competente (art. 24, parágrafo único).
 
 ### Intimação
 
@@ -177,7 +182,7 @@ Os itens abaixo reproduzem, com situações novas, o tipo de raciocínio exigido
 
 **2. A Administração recusa um requerimento porque falta a assinatura.** A recusa imotivada é vedada. O servidor deve orientar o interessado a corrigir a falha. Dizer que o requerimento não pode ser recebido até a correção é erro.
 
-**3. Dilação de prazo.** Se a lei não fixa prazo específico para um ato, ele é de cinco dias, que podem ser dilatados até trinta, desde que haja justificativa comprovada. Não é correto dizer que o prazo de cinco dias é improrrogável nem que a dilação pode superar trinta dias.
+**3. Dilação de prazo.** Se a lei não fixa prazo específico para um ato, ele é de cinco dias, que podem ser dilatados em até trinta dias, com justificativa fundamentada da autoridade competente. Não é correto dizer que o prazo de cinco dias é improrrogável nem que a dilação pode passar de trinta dias.
 
 **4. Verdade material.** Se a Administração percebe que um fato relevante não foi provado pelas partes, ela deve buscar a prova por conta própria, e não se limitar ao que foi apresentado. Isso é verdade material, e não oficialidade, embora os dois princípios se aproximem na prática do impulso de ofício.
 
@@ -198,9 +203,9 @@ Os números do capítulo se misturam com facilidade. O quadro reúne os principa
 | Situação | Prazo |
 | --- | --- |
 | Manifestação do interessado depois da instrução | Mínimo de cinco e máximo de dez dias |
-| Atos dos administrados e do órgão, sem prazo específico | Cinco dias, dilatáveis até trinta |
+| Atos dos administrados e do órgão, sem prazo específico | Cinco dias, dilatáveis em até trinta dias |
 | Intimação com comparecimento | Antecedência mínima de três dias úteis |
-| Decisão após concluída a instrução | Até trinta dias, prorrogáveis por igual período, com motivação |
+| Decisão após concluída a instrução | Trinta dias, dilatáveis em até trinta dias com justificativa fundamentada (art. 49 com o art. 24, parágrafo único) |
 | Idade para a capacidade no processo | Maioridade de dezoito anos |
 
 > [!lei] Lei estadual 11.781/2000, art. 70
@@ -226,7 +231,7 @@ Um bom método é montar uma tabela própria com os números de cada lei e compa
 | Início | De ofício ou a pedido; pedido oral só em exceção | Proibir qualquer pedido oral |
 | Impedimento | Objetivo; dever de comunicar; falta grave se omitir | Tratar como subjetivo |
 | Suspeição | Subjetiva; recurso sem efeito suspensivo | Dar efeito suspensivo |
-| Prazos | Cinco dias, dilatáveis até trinta; intimação com três dias úteis | Trocar os números |
+| Prazos | Cinco dias, dilatáveis em até trinta dias; intimação com três dias úteis | Trocar os números |
 
 ### Para fixar
 
@@ -238,5 +243,5 @@ Um bom método é montar uma tabela própria com os números de cada lei e compa
 6. A assistência por advogado é facultativa, e a Súmula Vinculante 5 afasta a nulidade do PAD sem defesa técnica.
 7. O processo tem as fases de instauração, instrução, relatório, defesa e decisão, e o interessado se manifesta em cinco a dez dias após a instrução.
 8. O impedimento é objetivo, com dever de comunicar; a suspeição é subjetiva, e o recurso contra o indeferimento não tem efeito suspensivo.
-9. Na falta de regra específica, os atos são praticados em cinco dias, prorrogáveis até trinta; a intimação exige três dias úteis de antecedência.
-10. A decisão deve sair em até trinta dias após a instrução, prorrogáveis por igual período, com motivação expressa.
+9. Na falta de regra específica, os atos são praticados em cinco dias, dilatáveis em até trinta dias; a intimação exige três dias úteis de antecedência.
+10. A decisão deve sair em trinta dias após a instrução, dilatáveis em até trinta dias com justificativa fundamentada (art. 49 com o art. 24, parágrafo único).
