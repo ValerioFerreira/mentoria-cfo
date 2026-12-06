@@ -129,7 +129,7 @@ Os ramos distintos são dispostos verticalmente em ordem crescente em uma coluna
 > - **Ramo 4:** folhas 2, 2, 7 (valores: 42, 42, 47)
 > - **Ramo 5:** folha 5 (valor: 55)
 
-O diagrama acima traduz com fidelidade o rol composto pelas observações: 31, 34, 38, 42, 42, 47 e 55. A inspeção visual imediata do diagrama de ramos e folhas revela onde reside a maior concentração de dados (no ramo 4), a amplitude da série e permite localizar a mediana sem necessidade de realizar cálculos adicionais.
+O diagrama acima traduz com fidelidade o rol composto pelas observações: 31, 34, 38, 42, 42, 47 e 55. A inspeção visual imediata do diagrama de ramos e folhas revela onde reside a maior concentração de dados (ramos 3 e 4, com três valores cada), o valor repetido (42, a moda), a amplitude da série (55 − 31 = 24) e permite localizar a mediana (o 4º valor, 42) sem necessidade de realizar cálculos adicionais.
 
 ## Mapa da seção
 

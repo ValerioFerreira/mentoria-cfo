@@ -142,7 +142,6 @@ flowchart TD
 > Deseja-se calcular o septuagésimo sétimo percentil P77:
 > Passo 1: Cálculo rigoroso da posição:
 > pos = 77 · 54 / 100 = 4158 / 100 = 41,58.
-> Algumas apostilas antigas registravam equivocadamente 41,04 por engano de digitação, mas o produto aritmético exato é 41,58.
 > Passo 2: A quarta classe (144 a 152 cm) possui fac = 48 ≥ 41,58. Essa é a classe do percentil.
 > Passo 3: Parâmetros: linfpk = 144, facant = 38, fi = 10, h = 8.
 > Passo 4: Aplicando a fórmula:
@@ -150,7 +149,7 @@ flowchart TD
 > P77 = 144 + [(3,58 / 10)] · 8.
 > P77 = 144 + 0,358 · 8.
 > P77 = 144 + 2,864 = 146,864 cm.
-> Se a banca utilizar a posição digitada como 41,04, a conta resulta em 144 + ((41,04 - 38) / 10) · 8 = 144 + 2,432 = 146,43 cm. Quando os valores de frequência são ligeiramente diferentes, como em salas de espetáculos e teatros de capitais brasileiras, o cálculo de P77 pode atingir 148,66 cm. O candidato deve manter atenção aos números fornecidos no enunciado.
+> Cuidado para não trocar o índice: a posição 41,04 = 76 · 54 / 100 é a do P76, que daria 144 + ((41,04 − 38) / 10) · 8 = 144 + 2,432 ≈ 146,43 cm. Para o P77, a resposta é 146,864 cm.
 
 > [!pegadinha] Atenção às Convenções de Arredondamento
 > Bancas examinadoras costumam apresentar pequenas variações nas regras de arredondamento de posições fracionárias em dados brutos. Algumas arredondam para o inteiro mais próximo (por exemplo, 2,97 vira 3, e 9,13 vira 9), enquanto outras interpolam linearmente entre os dois termos vizinhos. Ao resolver a questão, confira as alternativas para identificar qual convenção matemática a banca adotou.

@@ -15,3 +15,63 @@
 - CORRIGIDO [MEDIA] mapa junta fusão e volume atômico "para as pontas e centro" — nós separados (fusão para o centro; volume para baixo e para as pontas).
 - CORRIGIDO [MEDIA] magnésio com ignição instantânea em água — prova: RSC magnésio (em chamas reage com O₂, N₂ e água) — sódio e magnésio tratados separadamente.
 - Aviso antigo: fixação com 3 questões.
+
+## `quimica/estrutura-atomica-isotopos`
+- CORRIGIDO [ALTA] cloro: conta dá 35,49 u e o texto diz que "arredonda" para 35,45 u — prova: https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism (34,96885 u e 36,96590 u; 75,76% e 24,24%; 35,453 u) — conta refeita; parágrafo explica que 35,45 u vem das massas exatas e abundâncias medidas.
+- CORRIGIDO [ALTA] notação ₂₄₁₂Mg quebrada — tabela passa a ²⁴₁₂Mg e ²⁴₁₂Mg²⁺.
+- CORRIGIDO [BAIXA] abundância do trítio com dois valores incompatíveis — prova: mesma página (Tabela 2.4: "trace", sem porcentagem) — lista e tabela dizem "traços".
+- Aviso antigo: fixação com 3 questões.
+
+## `quimica/tabela-periodica`
+- CORRIGIDO [ALTA] transurânicos "inteiramente artificiais e de meia-vida curta" — prova: https://periodic-table.rsc.org/element/94/plutonium (traços naturais; Pu-244 ≈ 8,12 × 10⁷ anos) — traços de Np/Pu e meia-vida variável; retirada a repetição "Defesa Civil e da Defesa Civil".
+- CORRIGIDO [ALTA] bloco p "representativos não metálicos" — nó do diagrama: alguns metais, semimetais, ametais e gases nobres (a própria seção põe metais na parte inferior esquerda do bloco p).
+- CORRIGIDO [BAIXA] "92 naturais do H ao U, exceto Tc e Pm" não fecha — H a U ocorrem na natureza (Tc e Pm em traços); 26 restantes obtidos por síntese, Np/Pu também em traços.
+- DUVIDA [ALTA] "a IUPAC recomenda abolir o termo semimetal" e redistribuição de Ge, Sb, Po, B, Si, As, Te — sem documento primário da IUPAC localizado dentro do limite de buscas; texto mantido. Precisa do dono (sugestão: retirar o quadro ou reescrevê-lo como convenção de livros didáticos).
+- CORRIGIDO [BAIXA] Mendeleyev invertendo argônio/potássio e Bartlett com compostos de criptônio — prova: https://periodic-table.rsc.org/element/18/argon (argônio descoberto em 1894) — inversão Ar/K atribuída a depois de 1894; Bartlett com o primeiro composto de xenônio, fluoretos de Kr obtidos por outros grupos.
+- Aviso antigo: fixação com 3 questões.
+
+## `quimica/distribuicao-eletronica`
+- CORRIGIDO [ALTA] "elétrons nunca saem do subnível interno", contradito pelo Fe³⁺ da própria seção — prova: https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations (sai primeiro o ns, depois o (n–1)d) — regra e "Para fixar" passam a "primeiro da valência; depois, se preciso, do subnível interno".
+- PARCIAL [ALTA] exemplos de magnetismo (Cu, Au diamagnéticos; Mg paramagnético) contradizem a definição pelo átomo — os exemplos estão certos para o metal (comportamento medido do sólido), mas a definição era só atômica — parágrafo novo: nos metais a classificação vale para o sólido, com elétrons deslocalizados; exemplos mantidos.
+- Aviso antigo: fixação com 3 questões.
+
+## `quimica/ligacao-metalica`
+- CORRIGIDO [ALTA] dureza definida como "facilidade de ser riscado" — prova: https://www.nps.gov/articles/mohs-hardness-scale.htm (resistência relativa ao risco) — "resistência que a superfície oferece a ser riscada".
+- CORRIGIDO [ALTA] fusão alta e densidade elevada generalizadas — prova: https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_(Moore_et_al.)/12:_Chemistry_of_the_Representative_Elements/12.02:_Group_IA_-_Alkali_Metals (Na 98 °C, K 64 °C, Cs 28 °C; Li 0,534, Na 0,97, K 0,86 g/cm³, flutuam na água) — "em geral", com a exceção dos alcalinos.
+- PARCIAL [BAIXA] insolubilidade absoluta, teor de carbono do aço, ouro 18 quilates com composição fixa — alcalinos reagem com a água (não dissolvem) e ouro 18 k com 25% de Ag/Cu em proporções variáveis; faixa de carbono do aço comum mantida (valores típicos).
+- Aviso antigo: nenhum.
+
+## `quimica/estados-fisicos-mudancas`
+- CORRIGIDO [ALTA] vaporização "ocorre no ponto de ebulição" e tabela fixa vaporização/condensação em 100 °C — prova: https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions (vaporização abaixo do PE; suor a 37 °C) — definição e tabela distinguem evaporação (qualquer temperatura) e ebulição (PE).
+- FALSO [MEDIA] "CO₂ sublima à temperatura ambiente" — prova: mesma página ("At room temperature and standard pressure, a piece of dry ice sublimes") — linha mantida.
+- CORRIGIDO [BAIXA] 100 L de gelo com 91,2 kg — conta refeita: 100 L × 0,917 kg/L ≈ 91,7 kg ("cerca de 92 quilos").
+- Aviso antigo: nenhum.
+
+## `quimica/modelo-de-bohr-subniveis`
+- CORRIGIDO [ALTA] energia do fóton emitido como E_final − E_inicial (negativa na emissão) — prova: https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model (|ΔE| = |E_f − E_i| = hν; E_f − E_i > 0 é absorção) — "E_fóton = E_inicial − E_final = h · f".
+- CORRIGIDO [MEDIA] diagrama: retorno sempre emite luz visível — prova: mesma página (transição n = 6 → 4 no infravermelho) — nó diz "visível, ultravioleta ou infravermelho".
+- CORRIGIDO [BAIXA] subnível s como "órbita circular" de Sommerfeld — prova: https://arxiv.org/pdf/0802.1366 (citada pela auditoria; órbita circular = maior momento angular) — mapeamento s/p/d/f → órbitas tirado do diagrama; frase explica que a circular é a de maior momento angular.
+- Aviso antigo: nenhum.
+- Aviso antigo: abertura com 156 palavras (já existia antes da correção).
+
+## `quimica/balanceamento-redox`
+- CORRIGIDO [ALTA] "trocas simples de íons não mudam Nox" (confunde com simples troca, que é redox) — prova: https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions (simples troca = redox; dupla troca/neutralização sem mudança de Nox) — "reações de dupla troca" + exemplo Zn + CuSO₄ como redox.
+- CORRIGIDO [MEDIA] método misto "resolve qualquer equação completa" — prova: https://chembuddy.com/balancing-stoichiometry-balancing-failure (método algébrico não balanceia permanganato + peróxido) — "a maioria, mas não todas", com o caso do H₂O₂ e a indicação de usar Nox ou semirreações.
+- Aviso antigo: cobertura da fonte 0,52.
+
+## `quimica/forcas-intermoleculares`
+- CORRIGIDO [ALTA] London restrita a apolares e gases nobres — prova: https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces (dispersão presente em todas as fases condensadas) — tabela e quadro-resumo: "todas as moléculas; única entre apolares".
+- CORRIGIDO [MEDIA] elétrons do grafite móveis "entre as camadas" — prova: https://www.chemguide.co.uk/atoms/structures/giantcov.html (livres dentro de cada folha) — "ao longo de cada camada".
+- PARCIAL [BAIXA] água encanada "fortemente condutora" — exagero: conduz por conter íons, mas é eletrólito diluído — "condutora de eletricidade, o suficiente para oferecer risco de choque".
+- Aviso antigo: fixação com 3 questões.
+
+## `quimica/geometria-polaridade`
+- CORRIGIDO [ALTA] H₂S com 104,5° como a água — prova: https://chem.libretexts.org/Courses/Ursinus_College/CHEM322:_Inorganic_Chemistry/02:_Molecular_Structure/2.02:_Lewis_Structures_and_Molecular_Shape/2.2.09:_Electronegativity_and_Atomic_Size_Effects (H₂O 104,5°; H₂S 92,1°) — texto e tabela: ~92° no H₂S, com o motivo (S maior e menos eletronegativo).
+- CORRIGIDO [MEDIA] PCl₃ com ~107° — prova: mesma página (NH₃ 106,6°; PCl₃ 100,3°) — texto e tabela: ~100° no PCl₃.
+- CORRIGIDO [BAIXA] O₃ agrupado com ~119° — valor usual ≈ 117° (116,8°; fonte primária não aberta nesta execução) — "menos de 120°: SO₂ ≈ 119°, O₃ ≈ 117°". "Para fixar" e diagrama não citavam H₂S/PCl₃/O₃.
+- Aviso antigo: nenhum.
+
+## `quimica/agua-tratamento`
+- CORRIGIDO [ALTA] pH "recomendado entre 6,0 e 9,0" atribuído à Portaria GM/MS 888/2021 — prova: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_07_05_2021.html (pH só nos arts. 30, 31 e 42 e nos Anexos 3, 4, 6, 13 e 15; 6,0–9,0 só nas tabelas de tempo de contato) — item diz que o pH é monitorado e que a faixa aparece só nas tabelas da desinfecção. Página consultada é o texto da portaria que altera o Anexo XX da Consolidação 5/2017 (não a compilação).
+- PARCIAL [BAIXA] oxigênio "abaixo de 14%" diverge dos 15% de outra seção — limiar depende do combustível; sem fonte primária aberta — número retirado ("a ponto de a chama não se manter").
+- Aviso antigo: 1268 palavras fora da faixa usual.

@@ -118,7 +118,7 @@ Existe uma estrita correspondência matemática entre a construção de interval
 
 Considere um intervalo de confiança com coeficiente de confiança igual a 1 menos alfa calculado para o parâmetro populacional a partir dos dados de uma amostra aleatória. Se o valor pontual postulado sob a hipótese nula H0 pertencer ao intervalo de confiança delimitado pelos extremos LINF e LSUP, a decisão estatística ao nível de significância alfa será a não rejeição de H0. O resultado amostral obtido é perfeitamente plausível com a hipótese de nulidade.
 
-Por outro lado, se o valor hipotético postulado situar-se fora dos limites numéricos do intervalo de confiança, rejeita-se terminantemente a hipótese nula ao nível de significância alfa. A probabilidade de obter aquela estimativa pontual caso a hipótese nula fosse verdadeira é inferior a alfa, configurando evidência empírica contundente a favor da hipótese alternativa.
+Por outro lado, se o valor hipotético postulado situar-se fora dos limites numéricos do intervalo de confiança, rejeita-se terminantemente a hipótese nula ao nível de significância alfa. Se a hipótese nula fosse verdadeira, a probabilidade de obter uma estimativa tão ou mais afastada do valor postulado quanto a observada (o p-valor do teste bilateral) seria inferior a alfa, configurando evidência empírica contundente a favor da hipótese alternativa.
 
 ```mermaid Tomada de decisão por intervalo de confiança
 flowchart TD

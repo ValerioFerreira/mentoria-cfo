@@ -107,8 +107,8 @@ A carga de um íon indica a diferença entre o número de prótons e o número d
 
 | Espécie química | Tipo de espécie | Carga líquida | Prótons (Z) | Nêutrons (N) | Elétrons (e⁻) | Número de massa (A) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ₂₄₁₂Mg | Átomo neutro | 0 | 12 | 12 | 12 | 24 |
-| ₂₄₁₂Mg²⁺ | Cátion bivalente | +2 | 12 | 12 | 10 (12 - 2) | 24 |
+| ²⁴₁₂Mg | Átomo neutro | 0 | 12 | 12 | 12 | 24 |
+| ²⁴₁₂Mg²⁺ | Cátion bivalente | +2 | 12 | 12 | 10 (12 - 2) | 24 |
 | ²⁷₁₃Al³⁺ | Cátion trivalente | +3 | 13 | 14 | 10 (13 - 3) | 27 |
 | ¹⁶₈O | Átomo neutro | 0 | 8 | 8 | 8 | 16 |
 | ¹⁶₈O²⁻ | Ânion bivalente | -2 | 8 | 8 | 10 (8 + 2) | 16 |
@@ -127,13 +127,13 @@ Por possuírem o mesmo número atômico Z, os isótopos pertencem rigorosamente 
 O hidrogênio é o único elemento cujos isótopos recebem nomes e símbolos próprios:
 1. *Prótio (ou hidrogênio comum, ¹₁H):* possui 1 próton, zero nêutron e 1 elétron (abundância natural de 99,985%).
 2. *Deutério (²₁H ou ²₁D):* possui 1 próton, 1 nêutron e 1 elétron (abundância de 0,015%). É utilizado na produção de água pesada (D₂O) como moderador em reatores nucleares.
-3. *Trítio (³₁H ou ³₁T):* possui 1 próton, 2 nêutrons e 1 elétron (abundância residual de 0,0000007%). É um isótopo radioativo emissor beta empregado em sinalizadores e miras ópticas noturnas.
+3. *Trítio (³₁H ou ³₁T):* possui 1 próton, 2 nêutrons e 1 elétron (ocorre na natureza apenas em traços). É um isótopo radioativo emissor beta empregado em sinalizadores e miras ópticas noturnas.
 
 | Isótopo do hidrogênio | Símbolo usual | Prótons (p) | Nêutrons (N) | Massa (A) | Abundância natural | Estabilidade nuclear |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Prótio | ¹H | 1 | 0 | 1 u | 99,985% | Estável |
 | Deutério | ²H (ou D) | 1 | 1 | 2 u | 0,015% | Estável |
-| Trítio | ³H (ou T) | 1 | 2 | 3 u | Vestigial (10⁻¹⁵ %) | Radioativo (meia-vida ~12,3 anos) |
+| Trítio | ³H (ou T) | 1 | 2 | 3 u | Traços | Radioativo (meia-vida ~12,3 anos) |
 
 Para todos os demais elementos químicos, os isótopos são designados pelo nome do elemento seguido de seu número de massa: carbono-12, carbono-13 e carbono-14; oxigênio-16, oxigênio-17 e oxigênio-18; cloro-35 e cloro-37.
 
@@ -143,7 +143,9 @@ A fórmula de cálculo é dada por:
 Massa Atômica Média = (A₁ · %₁ + A₂ · %₂ + ... + Aₙ · %ₙ) / 100.
 
 Considere o elemento cloro na natureza, formado por dois isótopos estáveis: cloro-35 (massa 35 u, abundância de 75,4%) e cloro-37 (massa 37 u, abundância de 24,6%). O cálculo de sua massa atômica média ponderada resulta em:
-Massa = (35 · 75,4 + 37 · 24,6) / 100 = (2.639 + 910,2) / 100 = 35,49 u (arredondado tabelarmente para 35,45 u).
+Massa = (35 · 75,4 + 37 · 24,6) / 100 = (2.639 + 910,2) / 100 = 35,49 u.
+
+O valor da tabela periódica (35,45 u) não vem de arredondar esse resultado: ele usa as massas exatas dos isótopos (34,969 u e 36,966 u) e as abundâncias medidas (75,76% e 24,24%): 34,969 · 0,7576 + 36,966 · 0,2424 ≈ 26,49 + 8,96 = 35,45 u. Com números de massa inteiros, o cálculo dá só uma aproximação.
 
 > [!bizu]
 > Guarde o mnemônico para não confundir os conceitos:

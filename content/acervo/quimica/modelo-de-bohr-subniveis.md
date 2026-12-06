@@ -41,12 +41,12 @@ Em 1913, Niels Bohr formulou uma nova teoria atômica aplicando a hipótese quâ
 2. Em cada órbita estacionária permitida, o elétron possui uma quantidade fixa e definida de energia (energia quantizada). Enquanto permanece nessa órbita, o elétron não emite nem absorve energia espontaneamente.
 3. As órbitas mais próximas do núcleo possuem menor energia potencial elétrica. À medida que o elétron se afasta do núcleo, a energia da órbita torna-se progressivamente maior.
 4. Quando o elétron recebe uma quantidade precisa de energia externa (térmica, elétrica ou luminosa), ele realiza um salto quântico para uma órbita mais externa e energética. Esse estado instável de maior energia é chamado de estado excitado.
-5. Ao retornar de uma órbita externa para uma órbita mais interna e estável (estado fundamental), o elétron descarrega o excesso de energia emitindo um único fóton de luz. A energia desse fóton é exatamente igual à diferença de energia entre os dois níveis (ΔE = E_final - E_inicial = h · f).
+5. Ao retornar de uma órbita externa para uma órbita mais interna e estável (estado fundamental), o elétron descarrega o excesso de energia emitindo um único fóton de luz. A energia desse fóton é exatamente igual à diferença de energia entre os dois níveis (E_fóton = E_inicial − E_final = h · f; como E_final é menor, o valor é positivo).
 
 ```mermaid Mecânica do salto quântico de Bohr
 flowchart LR
     A["Estado Fundamental: Elétron no nível N1"] -- "Absorve energia externa (ΔE)" --> B["Salto Quântico: Elétron no nível N2"]
-    B -- "Retorno espontâneo ao nível inferior" --> C["Emissão de fóton de luz visível: ΔE = h · f"]
+    B -- "Retorno espontâneo ao nível inferior" --> C["Emissão de fóton (visível, ultravioleta ou infravermelho): E = h · f"]
 ```
 
 | Etapa da transição eletrônica | Fenômeno energético envolvido | Consequência física no átomo |
@@ -113,14 +113,14 @@ A camada mais externa ocupada por elétrons em um átomo em seu estado fundament
 
 Apesar de seu brilhantismo, o modelo atômico de Bohr apresentava restrições severas. Ele funcionava com exatidão matemática apenas para átomos monoeletrônicos (como o hidrogênio ou cátions hidrogenoides He⁺ e Li²⁺). Quando os físicos utilizaram espectroscópios de alta resolução para examinar átomos polieletrônicos, constataram que cada linha espectral de Bohr era, na realidade, um feixe composto por várias linhas muito próximas entre si. Esse fenômeno de desdobramento recebeu o nome de estrutura fina das raias espectrais.
 
-Para justificar essa multiplicidade de raias, o físico alemão Arnold Sommerfeld aprimorou o modelo de Bohr em 1916. Sommerfeld propôs que as órbitas dos elétrons não eram exclusivamente circulares. No interior de um mesmo nível principal de energia n, existia uma órbita circular e n - 1 órbitas elípticas com diferentes graus de achatamento ou excentricidade.
+Para justificar essa multiplicidade de raias, o físico alemão Arnold Sommerfeld aprimorou o modelo de Bohr em 1916. Sommerfeld propôs que as órbitas dos elétrons não eram exclusivamente circulares. No interior de um mesmo nível principal de energia n, existia uma órbita circular e n - 1 órbitas elípticas com diferentes graus de achatamento ou excentricidade. A órbita circular é a de maior momento angular do nível; quanto menor o momento angular, mais alongada a elipse.
 
 ```mermaid Subdivisão de níveis em subníveis energéticos
 flowchart LR
-    A["Nível Quântico Principal n"] --> B["Subnível s (l = 0, órbita circular clássica)"]
-    A --> C["Subnível p (l = 1, primeira órbita elíptica)"]
-    A --> D["Subnível d (l = 2, segunda órbita elíptica)"]
-    A --> E["Subnível f (l = 3, terceira órbita elíptica)"]
+    A["Nível Quântico Principal n"] --> B["Subnível s (l = 0)"]
+    A --> C["Subnível p (l = 1)"]
+    A --> D["Subnível d (l = 2)"]
+    A --> E["Subnível f (l = 3)"]
 ```
 
 Essa formulação deu origem ao conceito de subníveis de energia, associados ao número quântico secundário ou azimutal (simbolizado por l). Para cada nível principal n, o número quântico l assume valores inteiros que variam de 0 até n - 1.

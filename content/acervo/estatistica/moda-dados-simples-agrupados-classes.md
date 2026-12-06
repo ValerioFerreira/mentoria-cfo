@@ -24,7 +24,7 @@ A moda é a medida de posição mais simples de entender: é o valor que mais ap
 
 ## O que é a moda
 
-A **moda** de um conjunto de dados é o valor de **maior frequência**, isto é, o que aparece mais vezes. Ela é a única medida de posição que se aplica também a dados **qualitativos**. É possível falar da "ocorrência mais frequente" de um escritório, que pode ser "incêndio em vegetação", mas não se calcula a média de tipos de ocorrência.
+A **moda** de um conjunto de dados é o valor de **maior frequência**, isto é, o que aparece mais vezes. Ela é a única medida de posição que se aplica a dados **qualitativos nominais** (categorias sem ordem); nos qualitativos **ordinais** (como "baixo, médio, alto"), a mediana também pode ser usada. É possível falar da "ocorrência mais frequente" de um escritório, que pode ser "incêndio em vegetação", mas não se calcula a média de tipos de ocorrência.
 
 Quanto ao número de modas, a classificação é:
 
@@ -159,7 +159,7 @@ A tabela reúne os pontos centrais.
 | --- | --- | --- |
 | Definição | Valor de maior frequência | Valor, e não a frequência |
 | Número de modas | Amodal, unimodal, bimodal, multimodal | Pode não existir |
-| Dados qualitativos | Categoria mais frequente | Só a moda se aplica |
+| Dados qualitativos | Categoria mais frequente | Nominais: só a moda se aplica; ordinais: também a mediana |
 | Dados agrupados sem classes | Valor com maior frequência na tabela | Não confundir com a frequência |
 | Dados em classes | Classe modal e moda bruta (ponto médio) | Classes de amplitudes iguais |
 | Extremos | A moda os ignora | Ao contrário da média |
@@ -168,7 +168,7 @@ A tabela reúne os pontos centrais.
 
 - A moda é o valor que mais se repete em um conjunto de dados.
 - Um conjunto pode ser amodal, unimodal, bimodal ou multimodal.
-- A moda é a única medida de posição que se aplica a dados qualitativos.
+- A moda é a única medida de posição que se aplica a dados qualitativos nominais; nos ordinais, a mediana também se aplica.
 - Em tabelas de valores, a moda é o valor de maior frequência, e não a frequência.
 - Em classes, identifica-se a classe modal; a moda bruta é o seu ponto médio.
 - A moda não é afetada por valores extremos.

@@ -54,3 +54,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura parcial (MÉDIA): tabelas, quadros e Para fixar. Conferidos: tabela dos estados, calores específicos e latentes da água, densidade máxima a 4 °C e iceberg, mudanças de fase, ebulição de acetona/etanol/água, altitude e panela de pressão, tabela de PF/PE (ferro, cobre, água, N2, metanol, etanol, octano, butano líquido a -4 °C, metano), resolvido das amostras A/B/C, curvas de misturas eutéticas e azeotrópicas (etanol-água 95,6% a 78,2 °C), gelo -> vapor 303 kJ, pontos notáveis da água e do CO2, leitura de caminho no diagrama, gás x vapor. Fixação: gabaritos conferidos com o banco. Sem correções.
+
+# Correção pós-auditoria — 2026-12-06
+3 achados conferidos: 2 corrigidos, 1 falso, 0 dúvidas. Ver r2/_correcoes/quimica.md.

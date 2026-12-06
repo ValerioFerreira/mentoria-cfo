@@ -124,7 +124,7 @@ flowchart LR
 
 | Tipo de Interação | Espécies Participantes | Origem da Atração | Intensidade Relativa | Exemplos Típicos |
 | :--- | :--- | :--- | :--- | :--- |
-| Dipolo induzido (London) | Moléculas apolares e gases nobres | Dipolos instantâneos transitórios por flutuação quântica | Fraca (2 a 10 kJ/mol) | O₂···O₂, N₂···N₂, CO₂···CO₂, CH₄···CH₄ |
+| Dipolo induzido (London) | Todas as moléculas; única força entre apolares e gases nobres | Dipolos instantâneos transitórios por flutuação quântica | Fraca (2 a 10 kJ/mol) | O₂···O₂, N₂···N₂, CO₂···CO₂, CH₄···CH₄ |
 | Dipolo permanente | Moléculas polares sem H-FON | Polos elétricos parciais permanentes (δ⁺ e δ⁻) | Moderada (5 a 25 kJ/mol) | HCl···HCl, HBr···HBr, SO₂···SO₂ |
 | Ligação de hidrogênio | H ligado a F, O ou N com par livre de F, O ou N | Dipolo extremo com próton desblindado e par livre | Forte (10 a 40 kJ/mol) | H₂O···H₂O, NH₃···NH₃, HF···HF |
 | Íon-dipolo | Íon com carga real e molécula polar | Atração eletrostática entre carga completa e polo parcial | Muito forte (40 a 600 kJ/mol) | Na⁺···H₂O, Cl⁻···H₂O |
@@ -266,7 +266,7 @@ Contudo, há duas exceções de alta relevância que caem com frequência em pro
 1. **Ionização de ácidos em água:** ácidos são substâncias moleculares covalentes (como HCl, HBr, HNO₃ e H₂SO₄). Em estado puro, são isolantes. Porém, ao serem dissolvidos em água, reagem quimicamente com o solvente sofrendo ionização:
    HCl + H₂O -> H₃O⁺ + Cl⁻
    A geração de cátions hidrônio e ânions em meio aquoso transforma a solução em condutor eletrolítico de alta eficiência.
-2. **Formas alotrópicas do carbono (grafite):** o diamante é formado por carbonos com orbitais sp³ em arranjo tetraédrico tridimensional rígido, sendo isolante elétrico perfeito. Já o grafite é constituído por anéis hexagonais planos nos quais cada carbono realiza três ligações sp² e retém um elétron no orbital p puro. Esses elétrons formam uma nuvem pi deslocalizada que se move livremente entre as camadas, conferindo ao grafite excelente condutividade elétrica no estado sólido.
+2. **Formas alotrópicas do carbono (grafite):** o diamante é formado por carbonos com orbitais sp³ em arranjo tetraédrico tridimensional rígido, sendo isolante elétrico perfeito. Já o grafite é constituído por anéis hexagonais planos nos quais cada carbono realiza três ligações sp² e retém um elétron no orbital p puro. Esses elétrons formam uma nuvem pi deslocalizada que se move livremente ao longo de cada camada, conferindo ao grafite excelente condutividade elétrica no estado sólido.
 
 > [!atencao]
 > **Diferença entre Dissociação Iônica e Ionização Covalente**
@@ -275,14 +275,14 @@ Contudo, há duas exceções de alta relevância que caem com frequência em pro
 
 > [!exemplo]
 > **Condutividade da Água em Combate a Incêndio**
-> A água destilada é má condutora elétrica. Todavia, a água encanada e a água de rios e reservatórios utilizada pelos caminhões de combate a incêndio contém cátions (Ca²⁺, Mg²⁺, Na⁺) e ânions (Cl⁻, SO₄²⁻) dissolvidos que a tornam fortemente condutora.
+> A água destilada é má condutora elétrica. Todavia, a água encanada e a água de rios e reservatórios utilizada pelos caminhões de combate a incêndio contém cátions (Ca²⁺, Mg²⁺, Na⁺) e ânions (Cl⁻, SO₄²⁻) dissolvidos que a tornam condutora de eletricidade, o suficiente para oferecer risco de choque.
 > Por esse motivo, as equipes de servidores nunca aplicam jato compacto de água sobre equipamentos elétricos energizados antes do corte da alimentação elétrica do prédio, evitando acidentes fatais por choque elétrico.
 
 ## Mapa da seção
 
 | Interação | Ocorre entre | Exemplo |
 | --- | --- | --- |
-| Dipolo induzido (London) | Moléculas apolares | CH₄, CO₂, O₂ |
+| Dipolo induzido (London) | Todas as moléculas (única nas apolares) | CH₄, CO₂, O₂ |
 | Dipolo permanente | Moléculas polares sem H-F, H-O ou H-N | HCl, SO₂ |
 | Ligação de hidrogênio | H ligado a F, O ou N | H₂O, NH₃, HF |
 | Íon-dipolo | Íon e molécula polar | Na⁺ em água |

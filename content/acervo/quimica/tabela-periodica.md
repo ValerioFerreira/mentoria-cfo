@@ -40,7 +40,7 @@ flowchart TD
 
 A genialidade de Mendeleyev destacou-se por dois fatores históricos marcantes:
 1. *Previsão de elementos desconhecidos:* Ao montar sua tabela, Mendeleyev deixou lacunas vazias onde as propriedades não se encaixavam. Ele previu com incrível exatidão a existência e as propriedades de elementos ainda não descobertos, denominando-os de eka-boro (escândio, descoberto em 1879), eka-alumínio (gálio, descoberto em 1875) e eka-silício (germânio, descoberto em 1886).
-2. *Inversão de posições:* Para manter juntos elementos de mesma reatividade, Mendeleyev inverteu a ordem de massa de alguns pares, como o telúrio (A = 127,6) posicionado antes do iodo (A = 126,9), e o argônio (A = 39,95) antes do potássio (A = 39,10).
+2. *Inversão de posições:* Para manter juntos elementos de mesma reatividade, Mendeleyev inverteu a ordem de massa de alguns pares, como o telúrio (A = 127,6) posicionado antes do iodo (A = 126,9). Inversão do mesmo tipo surgiu depois com o argônio (A = 39,95), descoberto em 1894 e colocado antes do potássio (A = 39,10).
 
 Em 1913, o físico britânico Henry Moseley solucionou em definitivo essas discrepâncias. Bombardeando alvos metálicos com raios catódicos, Moseley mediu a frequência dos raios X característicos emitidos por cada elemento. Ele provou que a verdadeira identidade de um elemento reside na carga positiva de seu núcleo: o número atômico Z.
 
@@ -56,7 +56,7 @@ Moseley enunciou a Lei Periódica Moderna: muitas propriedades físicas e quími
 
 ## Estrutura da tabela periódica moderna: períodos, grupos e blocos
 
-A Tabela Periódica Moderna reconhecida pela IUPAC abriga atualmente 118 elementos químicos formalmente catalogados e nomeados. Desses 118 elementos, 92 são elementos naturais encontrados na crosta terrestre e no cosmos (do hidrogênio, Z = 1, ao urânio, Z = 92, com exceções de elementos instáveis como tecnécio e promécio). Os 26 elementos restantes são artificiais (sintéticos), produzidos em reatores nucleares e aceleradores de partículas.
+A Tabela Periódica Moderna reconhecida pela IUPAC abriga atualmente 118 elementos químicos formalmente catalogados e nomeados. Os elementos do hidrogênio (Z = 1) ao urânio (Z = 92) ocorrem na natureza, embora o tecnécio e o promécio, instáveis, apareçam só em traços. Os 26 elementos restantes (Z = 93 a 118) foram obtidos por síntese em reatores nucleares e aceleradores de partículas; alguns deles, como netúnio e plutônio, também existem na natureza em quantidades ínfimas.
 
 A tabela é organizada espacialmente em uma grade retangular dividida em linhas horizontais e colunas verticais:
 
@@ -67,7 +67,7 @@ A tabela é organizada espacialmente em uma grade retangular dividida em linhas 
 flowchart LR
     A["Tabela Periódica"] --> B["Bloco s (Grupos 1 e 2): Metais reativos"]
     A --> C["Bloco d (Grupos 3 a 12): Metais de transição externa"]
-    A --> D["Bloco p (Grupos 13 a 18): Representativos não metálicos e gases"]
+    A --> D["Bloco p (Grupos 13 a 18): Representativos: alguns metais, semimetais, ametais e gases nobres"]
     A --> E["Bloco f (Abaixo da tabela): Lantanídeos e Actinídeos"]
 ```
 
@@ -106,7 +106,7 @@ flowchart TD
 2. *Grupo 2 (Família 2A) - Metais Alcalinoterrosos:* Berílio (Be), Magnésio (Mg), Cálcio (Ca), Estrôncio (Sr), Bário (Ba) e Rádio (Ra). Possuem configuração ns². São metais brilhantes e bons condutores, mais duros e densos que os metais alcalinos. Reagem com água (com menor violência que o grupo 1) formando bases e liberando hidrogênio. Formam cátions bivalentes (+2). O magnésio em chamas não pode ser combatido com água, pois quebra a molécula de água em hidrogênio inflamável.
 3. *Grupo 16 (Família 6A) - Calcogênios:* Oxigênio (O), Enxofre (S), Selênio (Se), Telúrio (Te) e Polônio (Po). O nome significa geradores de cobre e minérios. Possuem configuração ns² np⁴ (6 elétrons na valência). Têm tendência a receber 2 elétrons para formar ânions bivalentes (-2). O oxigênio é o comburente universal que sustenta a combustão em incêndios.
 4. *Grupo 17 (Família 7A) - Halogênios:* Flúor (F), Cloro (Cl), Bromo (Br), Iodo (I), Astato (At) e Tenesso (Ts). O nome significa formadores de sais. Possuem configuração ns² np⁵ (7 elétrons na valência). São os elementos mais eletronegativos da tabela, reagindo avidamente com metais para formar haletos (como NaCl). Formam ânions monovalentes (-1). O cloro gasoso é um agente asfixiante e tóxico industrial severo.
-5. *Grupo 18 (Família 8A ou Grupo Zero) - Gases Nobres:* Hélio (He), Neônio (Ne), Argônio (Ar), Criptônio (Kr), Xenônio (Xe), Radônio (Rn) e Oganessônio (Og). Possuem camada de valência completa com 8 elétrons (ns² np⁶), com exceção do hélio que se estabiliza com 2 elétrons (1s²). Apresentam baixíssima reatividade química. Por muito tempo foram chamados de gases inertes, mas em 1962 o químico Neil Bartlett provou que xenônio e criptônio podem formar compostos fluorados em laboratório.
+5. *Grupo 18 (Família 8A ou Grupo Zero) - Gases Nobres:* Hélio (He), Neônio (Ne), Argônio (Ar), Criptônio (Kr), Xenônio (Xe), Radônio (Rn) e Oganessônio (Og). Possuem camada de valência completa com 8 elétrons (ns² np⁶), com exceção do hélio que se estabiliza com 2 elétrons (1s²). Apresentam baixíssima reatividade química. Por muito tempo foram chamados de gases inertes, mas em 1962 o químico Neil Bartlett preparou o primeiro composto de xenônio; logo depois, outros grupos obtiveram fluoretos de xenônio e de criptônio.
 
 | Grupo IUPAC | Família clássica | Nome da família | Configuração de valência | Elétrons de valência | Carga iônica mais comum |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -220,7 +220,7 @@ Todos os 30 elementos de transição interna pertencem formalmente ao Grupo 3 (a
 | Lantanídeos (Terras Raras) | Subnível 4f | 6º Período | Grupo 3 | Z = 57 (La) a Z = 71 (Lu) | Ímãs de neodímio (Nd) de alta potência |
 | Actinídeos | Subnível 5f | 7º Período | Grupo 3 | Z = 89 (Ac) a Z = 103 (Lr) | Urânio (U) e Plutônio (Pu) em acidentes nucleares |
 
-Todos os actinídeos são radioativos e instáveis. Os elementos de número atômico superior ao urânio (Z > 92) são chamados de elementos transurânicos. Eles são inteiramente artificiais e possuem meia-vida curta, exigindo protocolos especializados de proteção radiológica da Defesa Civil e da Defesa Civil em ocorrências de transporte de radioisótopos.
+Todos os actinídeos são radioativos e instáveis. Os elementos de número atômico superior ao urânio (Z > 92) são chamados de elementos transurânicos. Praticamente todos são obtidos por síntese (netúnio e plutônio ocorrem só em traços na natureza) e todos são radioativos, mas a meia-vida varia muito: o plutônio-244 dura cerca de 81 milhões de anos, enquanto os mais pesados duram frações de segundo. Isso exige protocolos especializados de proteção radiológica em ocorrências de transporte de radioisótopos.
 
 > [!pegadinha]
 > Cuidado em questões de alternativas: afirmar que os lantanídeos e actinídeos não pertencem a nenhum grupo é um erro recorrente. Todos os elementos das séries dos lantanídeos e actinídeos pertencem rigorosamente ao Grupo 3 da tabela periódica.

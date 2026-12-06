@@ -99,7 +99,7 @@ Dessa análise surgem dois conceitos fundamentais para a prova:
 
 ## Distribuição eletrônica em cátions e ânions
 
-Na distribuição eletrônica de íons, aplica-se uma regra fundamental: os elétrons devem ser retirados sempre da camada de valência (a camada mais externa, de maior valor de n). Eles nunca devem ser retirados do subnível mais energético interno.
+Na distribuição eletrônica de íons, aplica-se uma regra fundamental: os elétrons devem ser retirados primeiro da camada de valência (a camada mais externa, de maior valor de n), e não do subnível mais energético interno. Só depois de esvaziada a camada de valência, se a carga exigir, saem elétrons do subnível interno (como o 3d no Fe³⁺).
 
 Para fazer a distribuição de um cátion corretamente, siga estes passos:
 1. Faça a distribuição eletrônica completa do átomo em seu estado neutro.
@@ -243,6 +243,8 @@ As substâncias dividem-se em três classes de magnetismo:
 2. *Diamagnetismo:* ocorre quando todos os elétrons estão emparelhados em orbitais cheios. Como os spins opostos se anulam mutuamente, a substância sofre uma leve repulsão na presença de ímãs. Exemplos: água (H₂O), cloreto de sódio (NaCl), cobre metálico (Cu), ouro (Au) e gases nobres.
 3. *Ferromagnetismo:* é uma propriedade especial de certos sólidos cristalinos onde os elétrons desemparelhados alinham-se em blocos chamados domínios magnéticos. Sob a ação de um ímã, esses domínios orientam-se fortemente, produzindo atração intensa e imantação permanente. Os únicos elementos puros ferromagnéticos à temperatura ambiente são ferro (Fe), cobalto (Co) e níquel (Ni).
 
+Nos metais, a classificação vale para o sólido, não para o átomo isolado. O átomo de magnésio (3s²) tem todos os elétrons emparelhados, mas o metal é fracamente paramagnético; os átomos de cobre e ouro têm um elétron s desemparelhado, mas os metais são diamagnéticos. Na ligação metálica, os elétrons de valência ficam deslocalizados pelo cristal inteiro, e é esse conjunto que responde ao ímã.
+
 ```mermaid Classes de magnetismo da matéria
 flowchart TD
     A["Comportamento Magnético"] --> B["Paramagnético: Elétrons desemparelhados (Fraca atração)"]
@@ -308,7 +310,7 @@ flowchart TD
 ### Para fixar
 - A distribuição de Pauling organiza subníveis por ordem crescente de energia: s² (2), p⁶ (6), d¹⁰ (10), f¹⁴ (14).
 - O subnível mais energético é o último preenchido por Pauling; a camada de valência é aquela de maior número quântico n.
-- Em cátions, os elétrons são retirados obrigatoriamente da camada de valência, e nunca do subnível energético interno.
+- Em cátions, os elétrons são retirados primeiro da camada de valência; só depois, se preciso, do subnível interno (Fe³⁺: [Ar] 3d⁵).
 - Cromo ([Ar] 4s¹ 3d⁵) e cobre ([Ar] 4s¹ 3d¹⁰) constituem exceções estabilizadas por subníveis d semipreenchidos ou completos.
 - O conjunto de quatro números quânticos (n, l, m_l, m_s) define unicamente o estado de cada elétron no átomo.
 - Princípio da Exclusão de Pauli: não existem dois elétrons com os mesmos quatro números quânticos no mesmo átomo; cada orbital comporta até 2 elétrons de spins opostos.

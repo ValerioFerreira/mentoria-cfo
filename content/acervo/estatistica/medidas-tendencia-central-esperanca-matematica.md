@@ -1,7 +1,7 @@
 ---
 id: "estatistica/medidas-tendencia-central-esperanca-matematica"
 titulo: "Medidas de Tendência Central e Esperança Matemática"
-objetivo: "Diferenciar a esperança da soma, válida sem restrições, da esperança do produto, restrita a variáveis independentes."
+objetivo: "Diferenciar a esperança da soma, válida sem restrições, da esperança do produto, garantida pela independência das variáveis."
 materias: ["estatistica"]
 base: [{"aula": "estatistica/a07", "paginas": "17-26"}]
 edital: []
@@ -21,7 +21,7 @@ As medidas de posição resumem a distribuição de uma variável aleatória em 
 > - Calcular o valor esperado em variáveis discretas finitas e identificar casos equiprováveis.
 > - Aplicar a esperança matemática na análise de riscos operacionais e decisões financeiras.
 > - Dominar as cinco propriedades operatórias lineares da esperança matemática.
-> - Diferenciar a esperança da soma, válida sem restrições, da esperança do produto, restrita a variáveis independentes.
+> - Diferenciar a esperança da soma, válida sem restrições, da esperança do produto, garantida pela independência das variáveis.
 
 ## O Conceito de Tendência Central (Medidas de Tendência Central)
 
@@ -169,7 +169,7 @@ flowchart TD
     A --> C["Soma de Constante: E(X ± k) = E(X) ± k"]
     A --> D["Multiplicação por Constante: E(k · X) = k · E(X)"]
     A --> E["Soma de Variáveis: E(X ± Y) = E(X) ± E(Y) (Sem Restrições)"]
-    A --> F["Produto de Variáveis: E(X · Y) = E(X) · E(Y) (Exige Independência)"]
+    A --> F["Produto de Variáveis: E(X · Y) = E(X) · E(Y) (Vale se Independentes; Equivale a Cov = 0)"]
 ```
 
 ### Propriedade 1: Esperança de uma Constante
@@ -220,8 +220,8 @@ Se duas variáveis aleatórias X e Y forem **estatisticamente independentes**, a
 
 E(X · Y) = E(X) · E(Y), se X e Y forem independentes.
 
-> [!atencao] A Independência é Requisito Obrigatório
-> Ao contrário da soma, a fatoração do produto exige estritamente a condição de **independência estatística**. Se X e Y forem dependentes, em geral E(X · Y) será diferente de E(X) · E(Y). Além disso, a recíproca não é automática: obter casualmente E(X · Y) = E(X) · E(Y) em um problema numérico não comprova que as variáveis sejam independentes.
+> [!atencao] Independência Garante, mas Não é a Única Via
+> Ao contrário da soma, a fatoração do produto não vale sempre: a **independência estatística** é condição suficiente. A condição exata é a covariância nula, porque Cov(X, Y) = E(X · Y) − E(X) · E(Y). Se X e Y forem dependentes, em geral E(X · Y) será diferente de E(X) · E(Y), mas há variáveis dependentes com covariância nula em que a igualdade vale. Além disso, a recíproca não é automática: obter casualmente E(X · Y) = E(X) · E(Y) em um problema numérico não comprova que as variáveis sejam independentes.
 
 ### Combinações Lineares Gerais
 
@@ -248,7 +248,7 @@ E(Y) = a + b · μ.
 | Produto por Constante | E(k · X) = k · E(X) | Sempre válida |
 | Soma de Variáveis | E(X + Y) = E(X) + E(Y) | Sempre válida (não exige independência) |
 | Diferença de Variáveis | E(X - Y) = E(X) - E(Y) | Sempre válida (não exige independência) |
-| Produto de Variáveis | E(X · Y) = E(X) · E(Y) | Exige independência estocástica entre X e Y |
+| Produto de Variáveis | E(X · Y) = E(X) · E(Y) | Vale se X e Y forem independentes; em geral, exatamente quando Cov(X, Y) = 0 |
 
 ## Mapa da seção
 
@@ -260,7 +260,7 @@ flowchart TD
     B --> E["Centro de massa da distribuição de probabilidade"]
     C --> F["Total esperado em n unidades: n · E(X)"]
     D --> G["Soma E(X ± Y) = E(X) ± E(Y) (Sem Restrições)"]
-    D --> H["Produto E(XY) = E(X) · E(Y) (Exige Independência)"]
+    D --> H["Produto E(XY) = E(X) · E(Y) (Se Independentes ou Cov = 0)"]
 ```
 
 ### Para fixar
@@ -273,4 +273,4 @@ flowchart TD
 - Somar uma constante desloca a média no mesmo valor: E(X ± k) = E(X) ± k.
 - Multiplicar por uma constante multiplica a média: E(k · X) = k · E(X).
 - A esperança da soma e da diferença vale para quaisquer variáveis, sem exigir independência: E(X ± Y) = E(X) ± E(Y).
-- A esperança do produto é igual ao produto das esperanças exclusivamente quando as variáveis são independentes.
+- A esperança do produto é igual ao produto das esperanças quando as variáveis são independentes; a condição exata é a covariância nula, que também ocorre em variáveis dependentes.

@@ -76,11 +76,11 @@ Esse resumo tem um custo: a média esconde a **distribuição**. Imagine uma peq
 
 ## Notação de somatório
 
-O **somatório** é uma forma curta de escrever uma soma de muitas parcelas. O símbolo é a letra grega maiúscula σ (Σ). Considere os tempos de resposta, em minutos, de cinco ocorrências: 6, 8, 5, 9 e 12. Chamamos esses valores de x₁, x₂, x₃, x₄ e x₅. A soma deles se escreve:
+O **somatório** é uma forma curta de escrever uma soma de muitas parcelas. O símbolo é a letra grega Σ (a forma maiúscula; a minúscula, σ, é outra coisa: o desvio padrão populacional). Considere os tempos de resposta, em minutos, de cinco ocorrências: 6, 8, 5, 9 e 12. Chamamos esses valores de x₁, x₂, x₃, x₄ e x₅. A soma deles se escreve:
 
     Σ xᵢ = x₁ + x₂ + x₃ + x₄ + x₅ = 6 + 8 + 5 + 9 + 12 = 40   (i variando de 1 a 5)
 
-A letra **i** é o **índice**: ela percorre as posições. Embaixo do σ está o valor inicial do índice, e em cima, o valor final. Na leitura dos concursos, o índice quase sempre vai de 1 até **n**, que é o número de observações.
+A letra **i** é o **índice**: ela percorre as posições. Embaixo do Σ está o valor inicial do índice, e em cima, o valor final. Na leitura dos concursos, o índice quase sempre vai de 1 até **n**, que é o número de observações.
 
 O somatório também pode começar em outra posição. Se a soma vai do segundo ao quarto termo, escreve-se com i = 2 embaixo e 4 em cima, e o resultado é x₂ + x₃ + x₄ = 8 + 5 + 9 = **22**. Quando a questão informa os limites, só entram na soma os termos desse intervalo.
 

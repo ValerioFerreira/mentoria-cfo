@@ -83,7 +83,7 @@ Em uma série temporal `Yt`, a autocorrelação de ordem k compara os valores no
 A autocorrelação varia de −1 a +1:
 - **Positiva (`rk > 0`)**: Valores altos sucedem valores altos. Indica **tendência persistente** ou inércia temporal.
 - **Negativa (`rk < 0`)**: Valores altos são seguidos por valores baixos. Apresenta padrão de **oscilação alternada**.
-- **Nula (`rk ≈ 0`)**: Observações sucessivas são independentes. Configura ruído branco sem memória temporal.
+- **Nula (`rk ≈ 0`)**: Observações sucessivas não têm associação **linear** entre si. Isso não prova independência (pode haver dependência não linear); na série normal (gaussiana), porém, correlação nula equivale a independência e a série é um ruído branco.
 
 Em uma série de chamados de emergência registrados por hora, por exemplo, os momentos de pico tendem a se repetir em posições próximas no tempo: horas diferentes, mas vizinhas, têm valores parecidos, e esse padrão aparece como autocorrelação positiva de ordem 1. Quando a série oscila em torno das médias de forma alternada, a autocorrelação de ordem 1 fica negativa.
 
@@ -91,7 +91,7 @@ Em uma série de chamados de emergência registrados por hora, por exemplo, os m
 |---|---|---|---|
 | **Positiva Forte** | Curva suave e persistente | Inércia ou sazonalidade climática | Subestima variância dos erros |
 | **Negativa Forte** | Dentes de serra alternados | Alternância periódica forçada | Superestima variância dos erros |
-| **Nula** | Flutuações puramente aleatórias | Eventos independentes | Atende às premissas de Gauss-Markov |
+| **Nula** | Flutuações sem padrão aparente | Ausência de associação linear (não necessariamente independência) | Atende à premissa de erros não correlacionados de Gauss-Markov |
 
 > [!atencao]
 > Na regressão linear, os resíduos devem ser mutuamente independentes. A presença de autocorrelação nos resíduos viola as premissas clássicas. Se tivéssemos correlação serial nos erros, os testes t e F perderiam validade estatística.

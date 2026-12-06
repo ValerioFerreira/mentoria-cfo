@@ -62,7 +62,7 @@ flowchart LR
 > [!pegadinha]
 > A distinção entre histograma e gráfico de colunas é muito cobrada em certames. Um gráfico com barras separadas por espaços representando categorias ou fundos de investimento não é histograma. No histograma, os retângulos são colados porque as bases dos retângulos cobrem intervalos contínuos de classe.
 
-Quando as classes têm larguras desiguais, a altura representa a **densidade de frequência (d = fi / h)**. A área de cada retângulo expressa a frequência real: Área = Base * Altura = h * (fi / h) = fi. Se uma classe de largura 1000 tem densidade 2x10⁻⁴ com 30 elementos, a frequência relativa é 0,2 (30/150). A linha que contorna o topo dos retângulos chama-se poligonal característica.
+Quando as classes têm larguras desiguais, a altura representa a **densidade de frequência (d = fi / h)**. A área de cada retângulo expressa a frequência real: Área = Base · Altura = h · (fi / h) = fi. Se uma classe de largura 1000 tem 30 elementos, sua densidade é d = 30/1000 = 0,03 por unidade, e a área do retângulo, 1000 · 0,03 = 30, devolve a frequência. Quando o histograma usa a frequência relativa, a altura é fr / h: com 150 observações no total, fr = 30/150 = 0,2 e a densidade relativa é 0,2/1000 = 2 · 10⁻⁴; nesse caso a área total do histograma vale 1. A linha que contorna o topo dos retângulos chama-se poligonal característica.
 
 | Elemento do Histograma | Significado Geométrico | Relação Matemática |
 | :--- | :--- | :--- |

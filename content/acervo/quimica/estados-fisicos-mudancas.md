@@ -147,7 +147,7 @@ flowchart LR
 Por causa dessa estrutura aberta, a mesma massa expande de 9% a 10% ao virar gelo:
 
 - Para conter 100 litros de água líquida a 4 °C, são necessários aproximadamente 100 quilos de massa.
-- Para conter os mesmos 100 litros com gelo a 0 °C, bastam cerca de 91,2 quilos de gelo.
+- Para conter os mesmos 100 litros com gelo a 0 °C, bastam cerca de 92 quilos de gelo (100 L × 0,917 kg/L ≈ 91,7 kg).
 
 Como o gelo tem densidade menor (cerca de 0,92 g/cm³) que a água líquida (1,00 g/cm³), ele flutua na água líquida. É por essa razão que pedras de gelo flutuam em um copo com água, suco ou drinques servidos em casa.
 
@@ -192,7 +192,7 @@ Veja o que caracteriza cada transição.
 
 - **Fusão:** passagem do estado sólido para o líquido com absorção de calor. Ocorre no ponto de fusão (PF). Para a água a 1 atm, PF = 0 °C.
 - **Solidificação:** passagem do líquido para o sólido com liberação de calor. Ocorre na mesma temperatura do ponto de fusão.
-- **Vaporização:** passagem do líquido para o gasoso com absorção de calor. Ocorre no ponto de ebulição (PE). Para a água a 1 atm, PE = 100 °C.
+- **Vaporização:** passagem do líquido para o gasoso com absorção de calor. Pode ocorrer em qualquer temperatura, pela superfície (evaporação, como o suor que seca na pele a 37 °C); a ebulição, que envolve todo o líquido, ocorre no ponto de ebulição (PE). Para a água a 1 atm, PE = 100 °C.
 - **Condensação ou liquefação:** passagem do gasoso para o líquido com liberação de calor. É comum falar em condensação para um vapor que volta a líquido e em liquefação quando um gás é transformado em líquido por frio ou pressão.
 - **Sublimação:** passagem direta do sólido para o gasoso sem fase líquida intermediária. Exemplos: gelo seco (CO₂ sólido), naftalina e iodo.
 - **Deposição ou ressublimação:** passagem direta do gasoso para o sólido com liberação de calor. Exemplo: formação de geada nas manhãs frias de inverno.
@@ -203,8 +203,8 @@ A tabela a seguir resume as seis transições.
 | :--- | :--- | :--- | :--- | :--- |
 | Fusão | Sólido | Líquido | Endotérmico (ganha calor) | 0 °C (PF) |
 | Solidificação | Líquido | Sólido | Exotérmico (perde calor) | 0 °C (PF) |
-| Vaporização | Líquido | Gás | Endotérmico (ganha calor) | 100 °C (PE) |
-| Condensação / Liquefação | Gás | Líquido | Exotérmico (perde calor) | 100 °C (PE) |
+| Vaporização | Líquido | Gás | Endotérmico (ganha calor) | Ebulição a 100 °C (PE); evaporação em qualquer temperatura |
+| Condensação / Liquefação | Gás | Líquido | Exotérmico (perde calor) | 100 °C no PE; o vapor também condensa abaixo dele |
 | Sublimação | Sólido | Gás | Endotérmico (ganha calor) | À temperatura ambiente no CO₂ |
 | Deposição / Ressublimação | Gás | Sólido | Exotérmico (perde calor) | Geada no inverno |
 

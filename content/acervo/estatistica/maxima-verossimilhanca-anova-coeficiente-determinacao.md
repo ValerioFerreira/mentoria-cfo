@@ -129,24 +129,26 @@ Quando se agregam variáveis explicativas a um modelo de regressão, o valor do 
 
 Para corrigir essa distorção e penalizar a inclusão de regressores espúrios, utiliza-se o **Coeficiente de Determinação Ajustado (R²aj)**, baseado nos quadrados médios ponderados pelos graus de liberdade:
 
-`R²aj = 1 - (QMR / QMT) = 1 - [ (SQR / (n - 2)) / (SQT / (n - 1)) ]`
+`R²aj = 1 - (QMR / QMT) = 1 - [ (SQR / (n - k - 1)) / (SQT / (n - 1)) ]`, em que k é o número de variáveis explicativas.
 
 Reescrevendo em função do R² convencional:
 
-`R²aj = 1 - [ (n - 1) / (n - 2) ] · (1 - R²)`
+`R²aj = 1 - [ (n - 1) / (n - k - 1) ] · (1 - R²)`
+
+Na regressão linear simples (k = 1), o denominador vira `n - 2`: `R²aj = 1 - [ (n - 1) / (n - 2) ] · (1 - R²)`.
 
 ### Características do R² Ajustado
 
-- Como `(n - 1) / (n - 2) > 1`, o R² ajustado é **estritamente menor ou igual ao R² convencional**: `R²aj ≤ R²`.
+- Como `(n - 1) / (n - k - 1) > 1`, o R² ajustado é **estritamente menor ou igual ao R² convencional**: `R²aj ≤ R²`.
 - O R²aj pode assumir valores negativos quando o modelo for extremamente fraco e a amostra for reduzida. Nesses casos raros, considera-se o poder explicativo nulo.
 - O R² ajustado é a métrica padrão para comparar modelos com números distintos de variáveis explicativas.
 
 | Critério de Comparação | Coeficiente Convencional (R²) | Coeficiente Ajustado (R²aj) |
 |---|---|---|
 | **Definição Matemática** | Proporção `SQM / SQT` | Ponderação `1 - (QMR / QMT)` |
-| **Comportamento com Novos Regressores** | Monotonamente não decrescente | Aumenta só se a variável for relevante |
+| **Comportamento com Novos Regressores** | Monotonamente não decrescente | Pode subir ou cair: sobe só se a nova variável reduzir o QMR (estatística t dela com módulo maior que 1), o que não prova que ela seja relevante |
 | **Faixa de Valores Possíveis** | Sempre entre `0,0` e `1,0` | Pode assumir valores negativos |
-| **Punição por Perda de Graus de Liberdade** | Inexistente na abordagem comum | Efetiva pelo fator `(n - 1)/(n - 2)` |
+| **Punição por Perda de Graus de Liberdade** | Inexistente na abordagem comum | Efetiva pelo fator `(n - 1)/(n - k - 1)` |
 
 > [!exemplo]
 > Um comando regional relacionou o tempo médio de resposta das equipes (Y, em minutos) com a distância média até as ocorrências (X, em km) em 20 cidades do interior. No modelo com intercepto, a soma explicada foi `SQM = 480` e a não explicada, `SQR = 320`, com `glresiduos = n − 2 = 18`.

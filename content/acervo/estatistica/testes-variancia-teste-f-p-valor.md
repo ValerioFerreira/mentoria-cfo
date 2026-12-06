@@ -162,7 +162,7 @@ Sob a hipótese nula de que todas as médias dos grupos são idênticas (H0: mu1
 
 ## O Conceito Moderno de P-Valor
 
-Nas últimas décadas, a estatística computacional e a pesquisa empírica consolidaram o p-valor como o indicador supremo de significância. O p-valor, também designado como nível descritivo amostral ou significância observada, substitui a rigidez mecânica dos pontos críticos fixos.
+Nas últimas décadas, a estatística computacional e a pesquisa empírica consolidaram o p-valor como o indicador mais usado de significância, embora ele não meça o tamanho do efeito nem deva ser, sozinho, a base da conclusão. O p-valor, também designado como nível descritivo amostral ou significância observada, substitui a rigidez mecânica dos pontos críticos fixos.
 
 O p-valor define-se como a probabilidade de obter uma estatística de teste tão extrema ou mais extrema do que a efetivamente observada na amostra, sob a premissa de que a hipótese nula H0 seja verdadeira:
 
@@ -214,7 +214,7 @@ Essa propriedade é explorada com frequência por bancas avaliadoras. Se uma pes
 
 Na elaboração de laudos periciais criminais e relatórios técnicos, a declaração isolada de que a hipótese foi rejeitada revela-se insuficiente. O Ministério Público, juízes e autoridades administrativas exigem a quantificação exata da margem de segurança probatória. A apresentação do p-valor fornece essa transparência analítica.
 
-Um p-valor extremamente reduzido (por exemplo, p = 0,0004) demonstra que a probabilidade de as divergências apuradas decorrerem de mera flutuação aleatória é de apenas quatro em dez mil. Tal constatação confere solidez científica inquestionável à acusação ou à recusa de um lote de equipamentos. Em contrapartida, um p-valor limítrofe (como p = 0,048 em face de alfa = 0,05) alerta o comando de que a decisão de rejeição situa-se na fronteira da incerteza, recomendando a coleta de amostras suplementares para confirmação conclusiva.
+Um p-valor extremamente reduzido (por exemplo, p = 0,0004) significa que, se H0 fosse verdadeira (isto é, se só houvesse flutuação aleatória), a probabilidade de observar divergências tão grandes ou maiores que as apuradas seria de apenas quatro em dez mil. Não é a probabilidade de as divergências se deverem ao acaso nem a de H0 ser verdadeira. Tal constatação é evidência forte contra H0 e sustenta a recusa de um lote de equipamentos, ao lado do tamanho da diferença encontrada. Em contrapartida, um p-valor limítrofe (como p = 0,048 em face de alfa = 0,05) alerta o comando de que a decisão de rejeição situa-se na fronteira da incerteza, recomendando a coleta de amostras suplementares para confirmação conclusiva.
 
 ## Exercício Resolvido: Teste F e P-Valor Passo a Passo
 

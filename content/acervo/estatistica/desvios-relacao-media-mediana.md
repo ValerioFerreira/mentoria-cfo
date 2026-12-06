@@ -69,7 +69,7 @@ A média e a mediana são as referências que minimizam coisas diferentes:
 Calculando com os oito tempos: em relação à média 22, os quadrados dos desvios somam 100 + 64 + 49 + 25 + 4 + 4 + 64 + 484 = 794 e os módulos somam 64. Em relação à mediana 18,5, os quadrados somam 892 e os módulos somam 60. Ou seja, nenhuma outra referência dá soma de quadrados menor que 794 nem soma de módulos menor que 60. É por essa propriedade que a variância usa a média como centro, e que o desvio médio absoluto pode ser calculado em relação à mediana.
 
 > [!bizu]
-> Gravar o par: **média e quadrados**, **mediana e módulos**. A média minimiza a soma dos desvios ao quadrado, e é por isso que a variância é construída em torno dela. A mediana minimiza a soma dos desvios em módulo. E a soma dos desvios sem sinal, em relação à média, vale sempre zero.
+> Gravar o par: **média e quadrados**, **mediana e módulos**. A média minimiza a soma dos desvios ao quadrado, e é por isso que a variância é construída em torno dela. A mediana minimiza a soma dos desvios em módulo. E a soma dos desvios com sinal, em relação à média, vale sempre zero.
 
 ### Efeito de uma constante nos desvios
 

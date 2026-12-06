@@ -83,7 +83,7 @@ Antes de escolher o método, verifique se algum Nox muda. Três sinais ajudam:
 2. Aparecem espécies com elemento em Nox alto, como MnO₄⁻ (Mn +7), Cr₂O₇²⁻ (Cr +6) ou HNO₃ (N +5).
 3. O enunciado fala em agente oxidante, redutor, elétrons ou meio ácido e básico.
 
-Trocas simples de íons, como na neutralização, não mudam Nox. Em Ca(OH)₂ + 2 HCl → CaCl₂ + 2 H₂O, o cálcio segue +2, o cloro segue −1, o oxigênio −2 e o hidrogênio +1. Não há oxidante nem redutor.
+Reações de dupla troca, em que os íons apenas trocam de parceiro, como na neutralização, não mudam Nox. Não confunda com a simples troca (deslocamento), como Zn + CuSO₄ → ZnSO₄ + Cu, que é oxirredução: o zinco vai de 0 a +2 e o cobre de +2 a 0. Em Ca(OH)₂ + 2 HCl → CaCl₂ + 2 H₂O, o cálcio segue +2, o cloro segue −1, o oxigênio −2 e o hidrogênio +1. Não há oxidante nem redutor.
 
 > [!pegadinha] Inventar agente onde não há transferência
 > Alternativas atribuem a uma neutralização a “redução do cloro” ou a “oxidação do cálcio”. Se o Nox é o mesmo antes e depois, não houve redox, por mais que a fórmula em que o átomo está tenha mudado.
@@ -204,7 +204,7 @@ A conferência pelo Nox confirma: o fósforo perde 3 × 5 = 15 elétrons e o nit
 
 ### Quando as tentativas bastam e quando faltam
 
-Nenhum atalho de inspeção é infalível, mas o método misto resolve qualquer equação que já traga todas as substâncias. A ordem recomendada é sempre a mesma: avançar pelas tentativas enquanto houver um elemento definido e só então estabelecer as incógnitas que sobraram. Isso reduz o tamanho do sistema.
+Nenhum atalho de inspeção é infalível, e o método misto resolve a maioria das equações que já trazem todas as substâncias, mas não todas. Quando o mesmo elemento participa de dois processos, como o oxigênio em KMnO₄ + H₂O₂ + H₂SO₄ (o O₂ vem do peróxido, e a decomposição 2 H₂O₂ → 2 H₂O + O₂ pode ser somada a qualquer resposta), a contagem de átomos não basta para fixar os coeficientes: use a variação do Nox ou as semirreações. A ordem recomendada é sempre a mesma: avançar pelas tentativas enquanto houver um elemento definido e só então estabelecer as incógnitas que sobraram. Isso reduz o tamanho do sistema.
 
 Veja a dissolução do zinco em soda: Zn + NaOH + H₂O → Na₂[Zn(OH)₄] + H₂. O zinco aparece uma vez de cada lado e fica com coeficiente 1. O sódio, também em um único reagente e um único produto, tem índice 2 no complexo: são 2 NaOH. Restam a (água) e b (gás hidrogênio). Pelo oxigênio, 2 + a = 4, logo a = 2. Pelo hidrogênio, 2 + 4 = 4 + 2b, logo b = 1. A equação é Zn + 2 NaOH + 2 H₂O → Na₂[Zn(OH)₄] + H₂, e uma única incógnita por elemento bastou.
 

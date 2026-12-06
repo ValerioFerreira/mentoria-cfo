@@ -71,7 +71,7 @@ As ligas são preparadas em duas etapas principais: fusão térmica dos componen
 | Aço inoxidável | Ferro (Fe) | Carbono (C), Cromo (Cr) e Níquel (Ni) | Alta resistência à corrosão química | Ferramentas médicas e tesouras |
 | Bronze | Cobre (Cu) | Estanho (Sn) | Resistência ao atrito e à oxidação | Sinos, engrenagens e medalhas |
 | Latão | Cobre (Cu) | Zinco (Zn) | Maleabilidade e sonoridade acústica | Conexões de mangueiras e instrumentos |
-| Ouro 18 quilates | Ouro (Au: 75%) | Prata (Ag: 12,5%) e Cobre (Cu: 12,5%) | Dureza superior ao ouro puro | Joalheria fina resistente a riscos |
+| Ouro 18 quilates | Ouro (Au: 75%) | Prata (Ag) e Cobre (Cu): 25% no total, em proporções variáveis | Dureza superior ao ouro puro | Joalheria fina resistente a riscos |
 | Amálgama | Prata e estanho | Mercúrio líquido (Hg) | Plasticidade inicial e rápida presa | Restaurações dentárias antigas |
 
 > [!atencao]
@@ -89,10 +89,10 @@ O mar de elétrons deslocalizados confere aos metais um conjunto específico de 
 4. **Ductilidade:** capacidade do material sofrer deformação plástica por tração, transformando-se em fios finos sem se romper. Exemplo: fios de cobre para fiação e palha de aço.
 5. **Maleabilidade:** capacidade de ser conformado sob compressão mecânica em lâminas e folhas extremamente finas. Exemplo: papel alumínio de cozinha e folhas de ouro.
 6. **Tenacidade:** capacidade de absorver grandes quantidades de energia mecânica sob impacto sem se fraturar. Quando martelado, o retículo metálico deforma-se plasticamente sem quebrar.
-7. **Dureza variável:** facilidade com que a superfície do metal é riscada por outro corpo. Metais alcalinos (como sódio e potássio) são moles e cortados com faca, enquanto cromo e tungstênio são duros.
-8. **Altos pontos de fusão e ebulição:** a forte atração do mar de elétrons exige temperaturas elevadas para a fusão (o ferro funde a 1.538 °C e o tungstênio a 3.422 °C). A grande exceção é o mercúrio (Hg), que é líquido a 25 °C (funde a -38,8 °C).
-9. **Elevada densidade:** o empacotamento compacto dos núcleos gera substâncias pesadas, como chumbo (11,3 g/cm³) e ouro (19,3 g/cm³).
-10. **Insolubilidade:** metais não se dissolvem em água nem em solventes orgânicos.
+7. **Dureza variável:** resistência que a superfície do metal oferece a ser riscada por outro corpo. Metais alcalinos (como sódio e potássio) são moles e cortados com faca, enquanto cromo e tungstênio são duros.
+8. **Pontos de fusão e ebulição em geral altos:** a forte atração do mar de elétrons exige temperaturas elevadas para a fusão da maioria dos metais (o ferro funde a 1.538 °C e o tungstênio a 3.422 °C). Há exceções: o mercúrio (Hg) é líquido a 25 °C (funde a -38,8 °C) e os metais alcalinos, de ligação metálica fraca, fundem a temperaturas baixas (sódio a 98 °C, potássio a 64 °C, césio a 28 °C).
+9. **Densidade em geral elevada:** o empacotamento compacto dos núcleos gera substâncias pesadas, como chumbo (11,3 g/cm³) e ouro (19,3 g/cm³). Os alcalinos são a exceção: lítio (0,53 g/cm³), sódio (0,97 g/cm³) e potássio (0,86 g/cm³) flutuam na água enquanto reagem com ela.
+10. **Insolubilidade:** metais não se dissolvem em água nem em solventes orgânicos. Os mais reativos, como os alcalinos, reagem com a água (formando hidróxido e gás hidrogênio), o que é uma transformação química, e não dissolução.
 
 ```mermaid Diferença entre Propriedades de Deformação
 flowchart LR

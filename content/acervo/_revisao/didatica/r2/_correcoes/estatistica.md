@@ -117,3 +117,51 @@
 ## `estatistica/conceitos-fundamentais-somas-quadrados-anova`
 - CORRIGIDO [ALTA] Kruskal-Wallis dado como válido com variâncias heterogêneas — prova: https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/kruskwal.htm — texto, tabela, pegadinha e resumo: dispensa normalidade, mas supõe distribuições de mesma forma e dispersão para comparar posição.
 - CORRIGIDO [MEDIA, era DUVIDA] tendenciosidade como violação da independência e independência definida como covariância nula (contradiz a própria seção) — prova: coerência interna + https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class07-prep-b.pdf — autocorrelação viola independência; tendenciosidade afeta a aleatoriedade; tabela: ausência de autocorrelação é necessária, não suficiente.
+
+## `estatistica/conceitos-fundamentais-teste-hipoteses`
+- CORRIGIDO [ALTA] decisão por IC dizia "probabilidade de obter aquela estimativa pontual sob H0 < alfa" — prova: https://openstax.org/books/introductory-statistics-2e/pages/9-4-rare-events-the-sample-decision-and-conclusion — agora: probabilidade, sob H0, de estimativa tão ou mais afastada que a observada (p-valor bilateral) < alfa. Exemplo resolvido refeito (48,5 ± 0,98 = [47,52; 49,48]) sem erro.
+
+## `estatistica/correlacao-parcial-autocorrelacao`
+- CORRIGIDO [ALTA] autocorrelação nula apresentada como independência — prova: https://www.probabilitycourse.com/chapter5/5_3_1_covariance_correlation.php (Pishro-Nik, Introduction to Probability: não correlacionadas podem ser dependentes) — classificação e linha da tabela: ausência de associação linear, não necessariamente independência (equivale só no caso gaussiano); Gauss-Markov pede erros não correlacionados.
+- DUVIDA [MEDIA] generalizações sobre Gauss-Markov, efeito na variância e relação espúria — sem fonte primária aberta; o texto está aceitável em linhas gerais (autocorrelação positiva tende a subestimar os erros-padrão do MQO). Não mexido.
+
+## `estatistica/desvio-absoluto-medio`
+- CORRIGIDO [ALTA] exemplo das reclamações dizia que o desvio 40 ocorre duas vezes — prova: conta refeita (desvios 40,10,10,0,10,40,10,10,30,40: o 40 aparece 3 vezes; DM = 20) e definição em https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm — agora "três vezes: nos dois meses de 100 reclamações e no de 20". Demais exemplos refeitos (885,7; 4 cm; 8) corretos.
+
+## `estatistica/desvios-relacao-media-mediana`
+- CORRIGIDO [ALTA] bizu dizia que a soma dos desvios "sem sinal" em relação à média vale zero — prova: https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data + contas refeitas (Σ desvios = 0; módulos 64 × 60; quadrados 794 × 892) — agora "com sinal". Resto da seção conferido.
+
+## `estatistica/distribuicao-geometrica-definicao-propriedades-falta-memoria`
+- CORRIGIDO [ALTA] jogo com moeda honesta usava p_B = 1/3 e chegava a 1/18 — prova: conta refeita ((1/2)²·(1/2)²·(1/2) = 1/32; com 1/2 e 1/3 dá 1/18) — agora a moeda honesta dá 1/32 na 3ª jogada de Abel (5º lançamento) e o caso 1/2 × 1/3 fica como variação explícita. Exemplos do rádio (0,1406; 0,4219; 4 e 3,46; 0,5625) e dos teclados conferidos.
+
+## `estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao`
+- CORRIGIDO [ALTA] R² ajustado com fator fixo (n − 1)/(n − 2) num contexto de vários regressores e dito subir "só se a variável for relevante" — prova: https://stats.libretexts.org/Bookshelves/Applied_Statistics/Learning_Statistics_with_R_-_A_tutorial_for_Psychology_Students_and_other_Beginners_(Navarro)/15:_Linear_Regression/15.04:_Quantifying_the_Fit_of_the_Regression_Model — fórmula geral com k regressores (n − k − 1), caso simples k = 1 dá n − 2; tabela: pode subir ou cair, sobe só se a nova variável reduzir o QMR (|t| > 1), o que não prova relevância. Exercícios refeitos (F ≅ 27; n = 11, R² = 0,90, F = 81) corretos.
+- DUVIDA [BAIXA] verossimilhança como produto de probabilidades, eficiência só assintótica, R² sem condição de intercepto — prioridade baixa, sem fonte aberta; não mexido.
+
+## `estatistica/medidas-posicao-notacao-somatorio`
+- CORRIGIDO [ALTA] chamava o σ minúsculo de "letra grega maiúscula" do somatório e usava σ para o símbolo — prova: https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations (notação de somatório com a letra maiúscula Σ) — agora "letra grega Σ (forma maiúscula; σ minúscula é o desvio padrão)" e "Embaixo do Σ". Contas da seção refeitas (40; 350; 1600; 95; 110; 44 × 108; 30) corretas.
+
+## `estatistica/medidas-tendencia-central-esperanca-matematica`
+- CORRIGIDO [ALTA] E(XY) = E(X)E(Y) dito exigir independência e valer "exclusivamente" nesse caso — prova: https://www.probabilitycourse.com/chapter5/5_3_1_covariance_correlation.php (Cov = E[XY] − E[X]E[Y]; variáveis dependentes não correlacionadas) — quadro de atenção, tabela, dois nós de diagrama, objetivo e "Para fixar": independência é suficiente; a condição exata é Cov(X, Y) = 0. (https://online.stat.psu.edu/stat414/Lesson18 recusou o certificado.)
+
+## `estatistica/moda-dados-simples-agrupados-classes`
+- CORRIGIDO [ALTA] moda dita a única medida de posição para dados qualitativos (a mediana serve aos ordinais) — prova: https://stats.libretexts.org/Bookshelves/Applied_Statistics/Social_Data_Analysis:_Qualitative_and_Quantitative_Approaches_(Arthur_and_Clark)/02:_Quantitative_Data_Analysis/2.02:_Univariate_Analysis — definição, linha do quadro-resumo e "Para fixar": única nos nominais; nos ordinais, também a mediana. O exemplo das ocorrências (nominal) ficou como estava.
+
+## `estatistica/outros-graficos-representacoes-estatisticas`
+- CORRIGIDO [ALTA] ramos e folhas: maior concentração dita "no ramo 4", mas os ramos 3 e 4 têm três valores cada — prova: contagem refeita (31, 34, 38 | 42, 42, 47 | 55) e https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs — agora "ramos 3 e 4, com três valores cada", com moda 42, amplitude 24 e mediana 42 explicitadas.
+- DUVIDA [BAIXA] atribuição ao IBGE da distinção barras × colunas e espaços "obrigatórios" — sem fonte primária aberta; prioridade baixa, não mexido.
+
+## `estatistica/percentis`
+- CORRIGIDO [ALTA] quadro do P77 tratava 41,04 (posição do P76) como "erro de digitação" alternativo e citava 148,66 cm sem dados — prova: conta refeita (77·54/100 = 41,58 → 146,864 cm; 76·54/100 = 41,04 → 146,43 cm) e https://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm (posição do percentil p·n) — removidos a "digitação" e o 148,66; o 41,04 virou aviso de não trocar o P77 pelo P76.
+- DUVIDA [ALTA] uso de P10 e P90 "em avaliações de desempenho de cidades brasileiras" e pelo Iphan (§ após a tabela de decis) — sem fonte que o confirme ou desminta; parece invenção. Não mexido: o dono decide se generaliza a frase ("em relatórios de desempenho, para isolar extremos").
+
+## `estatistica/probabilidade-total-bayes`
+- CORRIGIDO [ALTA] "quase metade dos clientes de alto risco são bons pagadores", mas são 9/17 ≈ 52,9% — prova: conta refeita (P(alto) = 0,08 + 0,09 = 0,17; P(inad | alto) = 8/17 ≈ 47,1%; P(bom | alto) = 9/17) — agora "mais da metade (9/17, cerca de 52,9%)". (https://online.stat.psu.edu/stat414/Lesson06.html recusou o certificado; a conta é a prova.)
+
+## `estatistica/representacao-grafica-distribuicoes-frequencias`
+- CORRIGIDO [ALTA] densidade 2 · 10⁻⁴ para 30 elementos em largura 1000 contradizia d = fi/h (= 0,03) e usava total 150 não informado — prova: conta refeita e https://www.itl.nist.gov/div898/handbook/eda/section3/histogra.htm (histograma normalizado com área total 1) — agora d = 30/1000 = 0,03 (área 30 = fi) e, à parte, a densidade relativa 0,2/1000 = 2 · 10⁻⁴ com o total de 150 declarado; "Base * Altura" passou a "Base · Altura".
+- DUVIDA [BAIXA] relação moda–mediana–média dada como fixa e área do polígono sem a condição de classes iguais — prioridade baixa, sem fonte aberta; não mexido.
+
+## `estatistica/testes-variancia-teste-f-p-valor`
+- CORRIGIDO [ALTA] p = 0,0004 lido como "probabilidade de as divergências decorrerem de mera flutuação aleatória" e "solidez inquestionável" — prova: https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf (princípio 2: o p-valor não mede a probabilidade de os dados terem sido produzidos só pelo acaso) — agora: probabilidade, sob H0, de divergências tão ou mais extremas; não é P(acaso) nem P(H0); evidência forte, ao lado do tamanho do efeito. Exercício F refeito (3,60/1,20 = 3,00; 0,025 < p < 0,05) correto.
+- PARCIAL [MEDIA, era DUVIDA] p-valor "indicador supremo" e teste F "prévio obrigatório" — prova: mesmo documento da ASA (princípios 3 e 5) — "supremo" virou "mais usado", sem medir efeito nem decidir sozinho; o "teste prévio obrigatório" de homocedasticidade ficou como está (sem fonte primária aberta nesta execução).

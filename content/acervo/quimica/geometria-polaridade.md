@@ -100,15 +100,15 @@ O afastamento máximo entre duas nuvens ocorre no ângulo de 180°:
 Três nuvens apontam para os vértices de um triângulo plano com ângulos de 120°:
 
 - **Notação AX₃E₀ (Geometria Trigonal Plana):** todos os pares são ligantes. Os átomos ficam no mesmo plano com ângulos de 120°. Exemplos: BF₃, SO₃ e formaldeído.
-- **Notação AX₂E₁ (Geometria Angular):** o centro tem 2 ligantes e 1 par livre. A repulsão do par isolado fecha o ângulo para cerca de 119°. Exemplos: SO₂ e O₃.
+- **Notação AX₂E₁ (Geometria Angular):** o centro tem 2 ligantes e 1 par livre. A repulsão do par isolado fecha o ângulo para menos de 120°. Exemplos: SO₂ (cerca de 119°) e O₃ (cerca de 117°).
 
 ### Espécies com quatro nuvens eletrônicas (m + n = 4)
 
 Quatro nuvens apontam para os vértices de um tetraedro regular com ângulo ideal de 109,5°:
 
 - **Notação AX₄E₀ (Geometria Tetraédrica):** 4 ligantes e nenhum par livre. Os ligantes ocupam os quatro vértices com ângulos de 109,5°. Exemplos: CH₄, CCl₄, SiH₄ e NH₄⁺.
-- **Notação AX₃E₁ (Geometria Piramidal Trigonal):** 3 ligantes e 1 par livre no topo. A repulsão do par comprime os ângulos para cerca de 107°. O centro fica acima da base triangular. Exemplos: NH₃ e PCl₃.
-- **Notação AX₂E₂ (Geometria Angular):** 2 ligantes e 2 pares livres. Dois pares exercem forte repulsão sobre as ligações, fechando o ângulo para 104,5°. O exemplo clássico é a água (H₂O) e o sulfeto de hidrogênio (H₂S).
+- **Notação AX₃E₁ (Geometria Piramidal Trigonal):** 3 ligantes e 1 par livre no topo. A repulsão do par comprime os ângulos para menos de 109,5°: cerca de 107° no NH₃ e cerca de 100° no PCl₃. O centro fica acima da base triangular.
+- **Notação AX₂E₂ (Geometria Angular):** 2 ligantes e 2 pares livres. Dois pares exercem forte repulsão sobre as ligações, fechando o ângulo para 104,5° na água (H₂O), o exemplo clássico. O sulfeto de hidrogênio (H₂S) tem a mesma geometria angular, mas com ângulo de cerca de 92°, porque o enxofre é maior e menos eletronegativo que o oxigênio.
 
 ```mermaid Efeito da Compressão Angular por Pares Livres
 flowchart LR
@@ -137,10 +137,10 @@ Seis nuvens formam um octaedro com ângulos mútuos de 90° e 180°:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2 | 2 | 0 | AX₂E₀ | Linear | Linear | 180° | BeCl₂, CO₂ |
 | 3 | 3 | 0 | AX₃E₀ | Trigonal plana | Trigonal plana | 120° | BF₃, SO₃ |
-| 3 | 2 | 1 | AX₂E₁ | Trigonal plana | Angular | ~119° | SO₂, O₃ |
+| 3 | 2 | 1 | AX₂E₁ | Trigonal plana | Angular | < 120° (SO₂ ≈ 119°, O₃ ≈ 117°) | SO₂, O₃ |
 | 4 | 4 | 0 | AX₄E₀ | Tetraédrica | Tetraédrica | 109,5° | CH₄, CCl₄ |
-| 4 | 3 | 1 | AX₃E₁ | Tetraédrica | Piramidal trigonal | ~107° | NH₃, PCl₃ |
-| 4 | 2 | 2 | AX₂E₂ | Tetraédrica | Angular | 104,5° | H₂O, H₂S |
+| 4 | 3 | 1 | AX₃E₁ | Tetraédrica | Piramidal trigonal | ~107° no NH₃; ~100° no PCl₃ | NH₃, PCl₃ |
+| 4 | 2 | 2 | AX₂E₂ | Tetraédrica | Angular | 104,5° na H₂O; ~92° no H₂S | H₂O, H₂S |
 | 5 | 5 | 0 | AX₅E₀ | Bipiramidal trigonal | Bipiramidal trigonal | 90° e 120° | PCl₅ |
 | 5 | 4 | 1 | AX₄E₁ | Bipiramidal trigonal | Gangorra (Seesaw) | < 90°, < 120° | SF₄ |
 | 5 | 3 | 2 | AX₃E₂ | Bipiramidal trigonal | Forma de T | ~90°, 180° | ClF₃ |

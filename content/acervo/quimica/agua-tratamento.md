@@ -68,7 +68,7 @@ A **água potável** é a que atende ao **padrão de potabilidade** do Ministér
 
 - **Cloro residual livre:** **mínimo de 0,2 mg/L** em qualquer ponto da rede e **máximo de 5 mg/L**;
 - ***Escherichia coli*:** **ausência em 100 mL** (indicador de contaminação fecal);
-- **pH:** recomendado entre **6,0 e 9,0**;
+- **pH:** monitorado na saída do tratamento e na rede; a portaria não fixa uma faixa recomendada para a rede (o intervalo de **6,0 a 9,0** aparece apenas nas tabelas de tempo de contato da desinfecção);
 - **Flúor:** **máximo de 1,5 mg/L**.
 
 > [!atencao]
@@ -76,7 +76,7 @@ A **água potável** é a que atende ao **padrão de potabilidade** do Ministér
 
 ## A água no combate a incêndios
 
-Na atividade de combate a incêndios, a água é o agente extintor mais empregado pela Defesa Civil devido ao seu altíssimo calor específico (1 cal/g·°C) e calor latente de vaporização (540 cal/g). O lançamento de água sob a forma neblinada resfria violentamente os materiais combustíveis, retirando o calor do triângulo do fogo. Ao vaporizar a 100 °C, cada litro de água líquida gera aproximadamente 1.700 litros de vapor. Essa expansão expulsa o ar atmosférico, reduz a concentração local de oxigênio abaixo de 14% e promove a extinção complementar por abafamento da chama.
+Na atividade de combate a incêndios, a água é o agente extintor mais empregado pela Defesa Civil devido ao seu altíssimo calor específico (1 cal/g·°C) e calor latente de vaporização (540 cal/g). O lançamento de água sob a forma neblinada resfria violentamente os materiais combustíveis, retirando o calor do triângulo do fogo. Ao vaporizar a 100 °C, cada litro de água líquida gera aproximadamente 1.700 litros de vapor. Essa expansão expulsa o ar atmosférico, reduz a concentração local de oxigênio a ponto de a chama não se manter e promove a extinção complementar por abafamento da chama.
 
 > [!pegadinha]
 > A água **não** serve para todo incêndio. Sobre **metais reativos** (sódio, potássio, magnésio), ela reage e piora o fogo. Sobre **líquidos inflamáveis menos densos que ela**, a água afunda e espalha o combustível em chamas.
