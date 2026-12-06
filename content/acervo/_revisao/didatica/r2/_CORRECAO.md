@@ -96,7 +96,8 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 | direito-administrativo__f2-01 | 18 | 06/12 | concluído: 11 corrigidos, 3 retiradas, 11 adiados (cobertura), 2 falsos. Para o dono: multa civil na indisponibilidade (ADIs 7156/7236) pode estar desatualizada em prescricao-geral-intercorrente e improbidade-administrativa-base |
 | direito-administrativo__f2-02 | 18 | 06/12 13h | concluído: 11 corrigidos, 14 adiados (cobertura), 2 falsos; Conselho de Disciplina pelo Decreto PE 28.841/2006; comentários das sanções da 14.133 reescritos |
 | informatica__f2-01 | 18 | 06/12 13h | concluído: 44 corrigidos (16 seções com comentários e notas de OUTRA questão, refeitos do enunciado), 2 falsos, 6 adiados (cobertura) |
-| direito-administrativo__f2-03 | 15 (final) | 06/12 13h20 | em andamento |
+| direito-administrativo__f2-03 | 15 (final) | 06/12 13h20 | concluído: 6 corrigidos, 1 parcial, 2 falsos, 6 já feitos na 1ª fila (ARE 803.568; Informativo 1225 nas sanções do art. 12). **Direito Administrativo sem pendência na 2ª fila** |
+| informatica__f2-02 | 7 (final) + navegadores | 06/12 13h50 | em andamento (confere toda questão: comentários de outra questão) |
 | estatistica__f2-01 | 18 | 06/12 | cortado pelo limite de uso: 17 feitas (19 corrigidos, 8 retiradas, 4 falsos); funcao-distribuicao-acumulada-mediana-moda volta à fila |
 
 ## Estado em 06/12/2026, 12h30 (retomada)

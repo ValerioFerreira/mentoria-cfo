@@ -62,7 +62,7 @@ O ressarcimento aplica-se sempre que houver dano efetivo, em qualquer espécie.
 
 As penalidades de enriquecimento ilícito e lesão ao erário são parecidas, com três diferenças: a perda de bens na lesão só ocorre se concorrer a circunstância de acréscimo patrimonial ilícito (do agente ou do terceiro beneficiado, nos termos do art. 12, II); a multa equivale ao acréscimo (art. 9º) ou ao dano (art. 10); e os prazos são de até 14 ou de até 12 anos.
 
-O STF considerou constitucional a limitação das sanções do art. 11 a apenas duas. O argumento é que o art. 37, § 4º, da Constituição prevê as consequências "na forma e gradação previstas em lei", de modo que a definição de quais sanções cabem em cada ato está dentro da liberdade do legislador.
+Nas ADIs 7156 e 7236, o STF considerou constitucional a exclusão da suspensão dos direitos políticos nos atos que só violam princípios, sem enriquecimento ilícito nem dano ao erário; a mesma decisão derrubou a limitação da proibição de contratar ao ente lesado (art. 12, § 4º, adiante). O argumento é que o art. 37, § 4º, da Constituição prevê as consequências "na forma e gradação previstas em lei", de modo que a definição de quais sanções cabem em cada ato está dentro da liberdade do legislador.
 
 ```mermaid Intensidade das sanções por espécie
 flowchart LR

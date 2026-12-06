@@ -139,7 +139,7 @@ A terceira hipótese permite contratar, sem licitação, serviços técnicos esp
 | g | Recuperação de obras de arte e de bens históricos |
 | h | Controle de qualidade, ensaios e testes de campo e de laboratório, monitoramento de obras e do meio ambiente e outros serviços de engenharia desse tipo |
 
-Tem **notória especialização** o profissional ou a empresa cujo prestígio na área, construído com desempenho anterior, estudos, experiência, publicações, estrutura, equipe e outros elementos, leve à conclusão de que o seu trabalho é essencial e comprovadamente adequado ao que o contrato exige (art. 74, § 3º). Não basta ser competente: é preciso um reconhecimento que torne a escolha praticamente única.
+Tem **notória especialização** o profissional ou a empresa cujo prestígio na área, construído com desempenho anterior, estudos, experiência, publicações, estrutura, equipe e outros elementos, leve à conclusão de que o seu trabalho é essencial e, por reconhecimento na área, adequado para atender plenamente ao objeto do contrato (art. 74, § 3º). Não basta ser competente: o reconhecimento na área precisa justificar a escolha daquele profissional ou empresa. A lei não exige que ele seja o único capaz de prestar o serviço.
 
 Nas contratações desse tipo, é **proibido subcontratar** outras empresas ou trocar os profissionais que justificaram a inexigibilidade (art. 74, § 4º). A razão é lógica: contrata-se a especialização de alguém, e permitir que outro execute o serviço esvazia a justificativa.
 

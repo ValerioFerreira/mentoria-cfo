@@ -161,7 +161,7 @@ Segundo, a reforma criou a **prescrição intercorrente**: se, entre dois marcos
 
 ### Ampliação do entendimento
 
-A reforma também beneficiou o réu em outros pontos além da culpa: passou a exigir dolo específico, extinguiu o enquadramento genérico no caput do art. 11 (que agora tem rol taxativo) e revogou os incisos I e II do art. 11. A jurisprudência passou a aplicar a lógica do Tema 1199 a esses casos, desde que não haja condenação transitada em julgado. O STF estendeu o entendimento, por exemplo, ao revogado art. 11, I (ARE 1.484.966), e o STJ, depois de resistir, passou a admitir a aplicação do dolo específico aos processos em curso (REsp 2.107.601).
+A reforma também beneficiou o réu em outros pontos além da culpa: passou a exigir dolo específico, extinguiu o enquadramento genérico no caput do art. 11 (que agora tem rol taxativo) e revogou os incisos I e II do art. 11. A jurisprudência passou a aplicar a lógica do Tema 1199 a esses casos, desde que não haja condenação transitada em julgado. O STF estendeu o entendimento, por exemplo, aos incisos revogados do art. 11 (ARE 803.568 AgR-segundo-EDv-ED), e o STJ, depois de resistir, passou a admitir a aplicação do dolo específico aos processos em curso (REsp 2.107.601).
 
 > [!bizu] Regra de bolso para o tempo da lei
 > Pergunte duas coisas: já transitou em julgado? É prazo de prescrição? Se transitou, a lei benéfica não retroage. Se não transitou, retroage quanto à exigência de dolo. Prazos prescricionais novos nunca retroagem.

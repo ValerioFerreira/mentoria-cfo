@@ -144,7 +144,7 @@ Pense numa região do país isolada por causa do relevo, o que trava seu desenvo
 
 ### Quando pode ser usado
 
-Por ser uma modalidade excepcional, exige **justificativa** e o preenchimento de dois blocos de requisitos (art. 32). O primeiro bloco trata da natureza do objeto, que deve reunir três condições:
+Por ser uma modalidade excepcional, exige **justificativa** e o preenchimento de dois blocos de requisitos (art. 32). A lei não diz se os dois incisos são cumulativos ou alternativos, e a doutrina diverge sobre isso. O primeiro bloco trata da natureza do objeto, que deve reunir três condições:
 
 1. envolver **inovação tecnológica ou técnica**;
 2. não poder ter a necessidade satisfeita sem **adaptar soluções** que já existem no mercado;

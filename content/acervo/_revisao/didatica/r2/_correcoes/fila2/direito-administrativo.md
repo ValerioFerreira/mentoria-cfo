@@ -124,3 +124,50 @@
 - CORRIGIDO [DUVIDA MEDIA] só o inciso I admitiria instauração a pedido — prova: https://www.planalto.gov.br/ccivil_03/leis/1970-1979/L5836.htm (caput do art. 2º: "a pedido ou ex officio" para todo o rol) — o aviso passou a dizer que a ligação do pedido ao inciso I é interpretação; tabela comparativa e bizu ajustados.
 - CORRIGIDO [DUVIDA MEDIA] oitiva do Ministério Público na fase do tribunal — prova: mesma página, arts. 14 a 16 (relator, 5 dias para a defesa, julgamento; não há oitiva do MP) — retirada a oitiva; o item cita o art. 15 e parágrafo único.
 - CORRIGIDO [DUVIDA MEDIA] alteração do Decreto 3.639/1975 pelo Decreto 28.841/2006 — prova: https://legis.alepe.pe.gov.br/?de288412006= (nova redação do art. 3º: afastamento automático nos incisos III e IV do art. 2º e a critério do Comandante-Geral no inciso I) — o texto dizia afastamento sempre automático; art. 3º, título do bloco e pegadinha corrigidos. Fixação não repetia o erro.
+
+## `direito-administrativo/contratacao-direta-formalidades-inexigibilidade-licitacao`
+- CORRIGIDO [DUVIDA MEDIA] "reconhecimento que torne a escolha praticamente única" sem apoio no art. 74, § 3º — prova: art. 74, § 3º, da Lei 14.133/2021 (l14133.clean.txt: "essencial e reconhecidamente adequado à plena satisfação do objeto") — frase trocada: o reconhecimento justifica a escolha, sem exigir que o contratado seja o único capaz; "comprovadamente" virou "por reconhecimento na área". O texto não cita requisitos do STF para advocacia (só o art. 3º-A do Estatuto), nada a mudar nisso.
+
+## `direito-administrativo/deveres-administrativos-poderes-vinculado-discricionario`
+- CORRIGIDO [DUVIDA MEDIA] quadro citava STJ, RMS 28.243/SP sem confirmação — conferido agora: o quadro já está como "[!atencao] Controle judicial do ato discricionário", sem número de julgado (retomada das dúvidas da primeira fila, 06/12/2026); nada mais a mudar.
+
+## `direito-administrativo/dispensa-valor-situacao-licitacao-deserta-fracassada`
+- CORRIGIDO [DUVIDA MEDIA] texto diz que a inabilitação de todos não está no art. 75, III, e a tabela a dava como dispensa possível — conferido agora: a célula da tabela (linha 126) já remete aos "casos expressos" e à ressalva (primeira fila, prova: art. 75, III, l14133.clean.txt); nada mais a mudar.
+
+## `direito-administrativo/duracao-contratos-prorrogacoes`
+- CORRIGIDO [DUVIDA MEDIA] mapa tratava como armadilha a prorrogação até 10 anos do aluguel de equipamentos e programas, que o próprio texto chama de debatida — prova: art. 106, § 2º, e art. 107 (l14133.clean.txt) e https://licitacoesecontratos.tcu.gov.br/5-11-5-duracao/ (o manual só aplica o art. 106, sem dizer se cabe o art. 107) — linha do mapa: "Até 5 anos (art. 106, § 2º); a prorrogação até 10 é debatida", armadilha "Dar como pacífica a prorrogação até 10".
+
+## `direito-administrativo/especies-improbidade-enriquecimento-ilicito-nocoes-art`
+- FALSO [DUVIDA MEDIA] STF teria declarado constitucionais os §§ 3º e 4º do art. 11 (rol taxativo) — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo1225.htm (ADIs 7.156 e 7.236, julgadas em 01/07/2026: "São constitucionais os dispositivos que conferiram caráter taxativo às hipóteses de improbidade" por violação a princípios) — texto certo; nada mudou.
+
+## `direito-administrativo/improbidade-administrativa-base-constitucional-conceito-sujeito`
+- CORRIGIDO [DUVIDA MEDIA] critério do art. 1º, § 8º, e julgados ARE 1.484.966 e REsp 2.107.601 não confirmados — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo1225.htm (art. 1º, § 8º, com interpretação conforme: jurisprudência dos tribunais superiores ou do STF ou, na falta, decisão de mérito transitada de colegiado de segundo grau; salvo dolo ou erro grosseiro) e https://www.mprj.mp.br/documents/20184/7490428/recurso_especial_n2107601_mg.pdf (ementa do REsp 2.107.601/MG, Rel. Gurgel de Faria, que cita o ARE 803.568 AgR-segundo-EDv-ED como o caso em que o STF ampliou o Tema 1.199 ao art. 11) — o critério do § 8º já estava certo; REsp mantido; o ARE 1.484.966 (não localizado) foi trocado pelo ARE 803.568 AgR-segundo-EDv-ED, "aos incisos revogados do art. 11".
+- Informativo 1225 (indisponibilidade alcança a multa civil): conferido; a seção não diz o contrário (só descreve a indisponibilidade como garantia), nada a mudar.
+
+## `direito-administrativo/sancoes-art-12-dosimetria-afastamento-preventivo`
+- PARCIAL [DUVIDA MEDIA] resultado do STF sobre o art. 12, § 10, e validade das duas sanções do art. 11 não confirmados — prova: https://www.stf.jus.br/arquivo/informativo/documento/informativo1225.htm (ADIs 7.156 e 7.236, 01/07/2026: § 10 inconstitucional, suspensão cumprida integralmente após o trânsito; "é constitucional a exclusão da pena de suspensão dos direitos políticos" no art. 11; inconstitucional a limitação da proibição de contratar ao ente lesado) — § 10, § 1º e § 4º já estavam certos; a frase "limitação das sanções do art. 11 a apenas duas" ia além do informativo e passou a dizer o que o STF validou (exclusão da suspensão dos direitos políticos) e o que derrubou (§ 4º).
+- Informativo 1225 (indisponibilidade alcança a multa civil): conferido; a seção e a Fixação não dizem o contrário, nada a mudar.
+
+## `direito-administrativo/modalidades-licitacao-concurso-leilao-dialogo-competitivo`
+- CORRIGIDO [DUVIDA MEDIA] incisos I e II do art. 32 tratados como cumulativos no texto e como alternativos no comentário de tec_4013843 — prova: art. 32, I e II, da Lei 14.133/2021 (l14133.clean.txt: os incisos não têm conectivo entre si; III vetado) — divergência legítima: o texto ganhou a frase "A lei não diz se os dois incisos são cumulativos ou alternativos, e a doutrina diverge sobre isso"; o comentário da questão trocou o "ou" por "(inciso I), e ... (inciso II)", sem tomar partido. Gabarito E mantido.
+
+## `direito-administrativo/orgaos-publicos-conceito-teorias-classificacoes`
+- FALSO [DUVIDA MEDIA] extensão da capacidade judiciária aos órgãos autônomos seria tese doutrinária sem fonte primária — prova: leitura das linhas 101, 108 e 258 e do comentário de tec_3037763 — desde a primeira fila o texto já a atribui só a "parte da doutrina" e mantém como regra os órgãos independentes; não há afirmação a conferir em lei ou julgado; nada mudou.
+
+## `direito-administrativo/extincao-contrato-consequencias-nulidades`
+- CORRIGIDO [DUVIDA MEDIA] art. 139 restrito à culpa do contratado e art. 138, § 2º, aplicado ao interesse público — conferido agora: a primeira fila já ajustou a resolução ("próprias da extinção por ato unilateral"); o art. 139 (linha 147) aparece ligado à extinção por ato unilateral e o § 2º do art. 138 (linha 138) só à culpa exclusiva da Administração (l14133.clean.txt, arts. 138 e 139); nada mais a mudar.
+
+## `direito-administrativo/licitacao-conceito-legislacao-ambito-aplicacao-lei`
+- CORRIGIDO [DUVIDA MEDIA] Decreto 12.807/2025 "para o ano em que foi editado" — conferido agora: linha 216 já diz "de 29/12/2025, ... em vigor desde 1º/1/2026" (retomada das dúvidas da primeira fila, prova https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12807.htm); nada mais a mudar.
+
+## `direito-administrativo/processo-administrativo-estadual-lei-11-781`
+- CORRIGIDO [DUVIDA MEDIA] dilação do art. 24 e prazo do art. 49 como teto total e "igual período" — conferido agora: texto, caso 3, tabelas e Para fixar 9 e 10 já dizem "dilatáveis em até trinta dias" (primeira fila, prova https://legis.alepe.pe.gov.br/?lo117812000=); nada mais a mudar.
+
+## `direito-administrativo/processo-estadual-intimacao-instrucao-decisao-recursos`
+- CORRIGIDO [DUVIDA MEDIA] Fixação mentoria_mcn_direito-administrativo_529_1f9cd8 aplicava a recusa de provas do art. 38, § 2º, federal — conferido agora: a nota D já cita o art. 38 estadual e o art. 30 (só provas ilícitas), primeira fila; gabarito E; nada mais a mudar.
+
+## `direito-administrativo/revisao-fato-principe-formalizacao-ajustes`
+- CORRIGIDO [DUVIDA MEDIA] atraso na liberação do local chamado ora de fato alheio às partes, ora de fato da administração — prova: art. 124, II, "d", e § 2º, da Lei 14.133/2021 (l14133.clean.txt: atraso em desapropriação, desocupação, servidão ou licenciamento "por circunstâncias alheias ao contratado") — linha 35: o atraso entra na revisão como circunstância alheia ao contratado (art. 124, § 2º) e, quando decorre de ato ou omissão da própria Administração, é o fato da administração da tabela.
+
+## `direito-administrativo/teoria-imprevisao-inexecucao-sem-culpa`
+- CORRIGIDO [DUVIDA MEDIA] "entendimento sedimentado" de STJ e TCU sobre IRPJ e CSLL sem julgado — conferido agora: o quadro já ensina a regra do art. 134 e diz que IRPJ e CSLL "em regra" não autorizam a revisão, sem afirmar entendimento sedimentado (retomada das dúvidas da primeira fila); nada mais a mudar.

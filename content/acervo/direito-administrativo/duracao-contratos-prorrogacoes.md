@@ -183,7 +183,7 @@ A banca costuma trocar números (5 por 10, 15 por 35), inverter o papel do inves
 | --- | --- | --- |
 | Regra geral | Duração no edital; créditos a cada exercício; PPA se plurianual | Esquecer o PPA para contrato que ultrapassa o exercício |
 | Serviço contínuo | 5 anos, prorrogável até 10 | Confundir o prazo inicial com o total |
-| Aluguel de equipamentos e programas | Até 5 anos | Estender a prorrogação até 10 sem previsão expressa |
+| Aluguel de equipamentos e programas | Até 5 anos (art. 106, § 2º); a prorrogação até 10 é debatida | Dar como pacífica a prorrogação até 10, sem notar o debate |
 | Dispensas do art. 108 | Até 10 anos | Trocar os incisos |
 | Monopólio | Vigência indeterminada possível | Dizer que é sempre proibida |
 | Receita ou eficiência | 10 anos; 35 com investimento do contratado | Aceitar obra paga pela Administração como investimento |

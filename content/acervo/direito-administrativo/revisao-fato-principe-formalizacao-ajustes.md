@@ -32,7 +32,7 @@ A Lei 14.133/2021 não define revisão, mas a doutrina a entende como a **altera
 
 O primeiro caso é simples. Se o órgão contratou 80 notebooks a 4 mil reais cada (total de 320 mil reais) e decide ampliar 25% da quantidade, o valor deve subir também em 25%. Se pedisse 100 notebooks pelo preço de 80, quebraria a balança. A alteração unilateral é risco da própria Administração e se chama **álea administrativa**: quem muda o contrato arca com o custo dessa mudança.
 
-O segundo caso reúne fatos excepcionais, alheios à vontade das partes: eventos da natureza (enchente histórica), atos de terceiros (bloqueio de uma rodovia por manifestação), mudança de tributos, atraso na liberação do local da obra.
+O segundo caso reúne fatos excepcionais que o contratado não provocou: eventos da natureza (enchente histórica), atos de terceiros (bloqueio de uma rodovia por manifestação), mudança de tributos. Entra aqui também o atraso na desapropriação, desocupação, servidão ou licenciamento ambiental que impede a obra por circunstâncias alheias ao contratado (art. 124, § 2º); quando o atraso na entrega do local decorre de ato ou omissão da própria Administração, a doutrina o chama de fato da administração (tabela abaixo).
 
 ```mermaid Duas portas para a revisão do contrato
 flowchart TD
