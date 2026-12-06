@@ -82,7 +82,7 @@ flowchart TD
 
 ### Subsídio dos Deputados Estaduais
 
-O subsídio dos Deputados Estaduais é fixado por lei de iniciativa da própria Assembleia Legislativa em cada legislatura para a subsequente. O teto máximo constitucional desse subsídio equivale a **75% do subsídio estabelecido para os Deputados Federais** (art. 27, § 2º, da CF/88).
+O subsídio dos Deputados Estaduais é fixado por lei de iniciativa da própria Assembleia Legislativa. O teto máximo constitucional desse subsídio equivale a **75% do subsídio estabelecido para os Deputados Federais** (art. 27, § 2º, da CF/88).
 
 ### Eleição e reeleição da Mesa Diretora
 
@@ -108,7 +108,7 @@ Historicamente, o Governador e o Vice-Governador tomavam posse no dia 1º de jan
 - Essa regra visa a evitar a coincidência de solenidades de posse entre o Governador e o Presidente da República (cuja posse passou para o dia 5 de janeiro).
 - A nova data possui eficácia programada a partir da posse dos eleitos nas eleições gerais de 2026.
 
-```mermaid Linha do tempo das posses executivas a partir de 2026
+```mermaid Linha do tempo das posses executivas a partir de 2027
 flowchart LR
     E["Eleições Gerais em Outubro"] --> P1["5 de Janeiro: Posse do Presidente da República"]
     P1 --> P2["6 de Janeiro: Posse dos Governadores de Estado e DF"]
@@ -236,7 +236,7 @@ flowchart TD
 1. **Auto-organização estadual**: os Estados criam suas próprias Constituições por meio do Poder Constituinte Derivado Decorrente, submetendo-se aos princípios sensíveis, estabelecidos e extensíveis. Emendas estaduais exigem 3/5 da Assembleia.
 2. **Cálculo dos Deputados Estaduais**: até 12 deputados federais, multiplica-se por 3 (ex.: 8 federais geram 24 estaduais). Passando de 12 federais, somam-se 36 fixos ao número de federais que exceder 12 (fórmula prática: bancada federal + 24).
 3. **Limitação na Mesa Diretora**: o STF veda a reeleição consecutiva para o mesmo cargo na Mesa Diretora além de uma única recondução sucessiva, na mesma legislatura ou na seguinte.
-4. **Executivo estadual e posse**: o mandato do Governador dura 4 anos. A EC 111/2021 fixou a data da posse em 6 de janeiro do ano seguinte à eleição, com aplicação a partir de 2026.
+4. **Executivo estadual e posse**: o mandato do Governador dura 4 anos. A EC 111/2021 fixou a data da posse em 6 de janeiro do ano seguinte à eleição, com aplicação a partir das eleições de 2026 (primeira posse nessa data em 6 de janeiro de 2027).
 5. **Subtetos estaduais**: o Governador é o teto do Executivo; os Deputados limitam o Legislativo; e os Desembargadores (90,25% do STF) balizam a Justiça, o MP e a Defensoria. O subteto único opcional não alcança deputados e vereadores.
 6. **Justiça Militar Estadual**: Tribunal de Justiça Militar em segundo grau só pode ser criado se o efetivo militar estadual superar 20 mil homens. Caso contrário, os recursos vão para o Tribunal de Justiça.
 7. **Regiões Metropolitanas**: exigem lei complementar estadual, municípios limítrofes e funções de interesse comum. A participação é compulsória e a governança deve ser compartilhada, sem hegemonia isolada do Estado (ADI 1842).

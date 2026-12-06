@@ -69,7 +69,7 @@ A definição da natureza jurídica do Tribunal de Contas da União desperta ate
 O artigo 73 da Constituição Federal disciplina a arquitetura orgânica do Tribunal de Contas da União. A Corte possui sede na Capital Federal, quadro de servidores próprio e jurisdição contábil estendida por todo o território nacional, compondo-se de **nove Ministros**.
 
 Para ser investido no cargo de Ministro do TCU, o postulante deve atender a critérios constitucionais taxativos (artigo 73, parágrafo 1º):
-1. Idade compreendida na faixa etária entre 35 e 70 anos completos;
+1. Mais de 35 e menos de 70 anos de idade (EC 122/2022);
 2. Idoneidade moral inatacável e reputação ilibada perante a sociedade;
 3. Notório saber jurídico, contábil, econômico e financeiro ou de administração pública;
 4. Mais de dez anos de exercício efetivo de atividade profissional que exija os referidos conhecimentos específicos.
@@ -107,7 +107,7 @@ O artigo 71 da Constituição Federal discrimina as atribuições técnicas do T
 > I - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;
 > II - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público.
 
-No tocante às **contas do Presidente da República** (artigo 71, I), o TCU não dispõe de autorização jurídica para julgá-las em definitivo. A competência da Corte de Contas limita-se à emissão de um **parecer prévio de caráter opinativo**, elaborado no prazo estrito de sessenta dias. Quem detém a competência política e soberana para efetivamente julgar as contas anuais prestadas pelo Presidente da República é o **Congresso Nacional** em sessão conjunta, nos termos do artigo 49, inciso X, da Carta Magna.
+No tocante às **contas do Presidente da República** (artigo 71, I), o TCU não dispõe de autorização jurídica para julgá-las em definitivo. A competência da Corte de Contas limita-se à emissão de um **parecer prévio de caráter opinativo**, elaborado no prazo estrito de sessenta dias. Quem detém a competência política e soberana para efetivamente julgar as contas anuais prestadas pelo Presidente da República é o **Congresso Nacional** em sessão conjunta, nos termos do artigo 49, inciso IX, da Carta Magna.
 
 Em contrapartida, em relação a **todos os demais ordenadores de despesas e gestores públicos** (artigo 71, II), o TCU **julga em caráter definitivo**. Essa competência de julgamento técnico alcança os administradores de órgãos públicos dos três Poderes da União (incluindo Judiciário e Legislativo), dirigentes de autarquias, fundações públicas e estatais, conselhos de fiscalização profissional e quaisquer particulares que causem danos ao patrimônio federal.
 
@@ -129,10 +129,10 @@ As decisões da Corte de Contas que resultem na imputação de débito restitut�
 
 ## Fiscalização de Servidores, Aposentadorias e o Princípio do Contraditório
 
-Dentre as atribuições finalísticas da Corte de Contas, o artigo 71, inciso III, prevê a apreciação da legalidade dos atos de admissão funcional na administração pública e das concessões de aposentadorias, reformas e pensões de servidores estatutários civis e militares.
+Dentre as atribuições finalísticas da Corte de Contas, o artigo 71, inciso III, prevê a apreciação da legalidade dos atos de admissão de pessoal na administração pública e das concessões de aposentadorias, reformas e pensões de servidores estatutários civis e militares.
 
 > [!lei] CF, art. 71, III
-> Apreciar, para fins de registro, a legalidade dos atos de admissão funcional a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório.
+> Apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório.
 
 O registro concedido pelo Tribunal de Contas possui natureza estritamente vinculada ao princípio da legalidade. O Tribunal não avalia o mérito, conveniência ou oportunidade da admissão ou do benefício previdenciário, limitando-se a verificar se os requisitos da legislação foram rigorosamente atendidos. Se identificar irregularidade intransponível, o TCU recusa o registro do ato administrativo, cabendo ao órgão público originário promover as correções formais necessárias ou o retorno do servidor ao serviço ativo.
 
@@ -221,7 +221,7 @@ graph TD
 
 - **Pilares da fiscalização (art. 70):** O controle externo cabe ao Congresso Nacional auxiliado pelo TCU, complementado pelo controle interno integrado em cada Poder e pela participação cidadã via denúncia.
 - **Abrangência do controle:** Avaliação não apenas da legalidade estrita, mas também da legitimidade, economicidade, aplicação regular de subvenções e gestão de renúncias de receitas.
-- **Estrutura do TCU (art. 73):** Composto por nove Ministros (35 a 70 anos), equiparados aos Ministros do STJ. Um terço é indicado pelo Presidente da República e dois terços pelo Congresso Nacional.
+- **Estrutura do TCU (art. 73):** Composto por nove Ministros (mais de 35 e menos de 70 anos), equiparados aos Ministros do STJ. Um terço é indicado pelo Presidente da República e dois terços pelo Congresso Nacional.
 - **Parecer prévio versus julgamento (art. 71, I e II):** O TCU opina sobre as contas do Presidente da República mediante parecer prévio em 60 dias (julgadas pelo Congresso). O TCU julga as contas dos demais ordenadores e administradores.
 - **Registro de aposentadorias (art. 71, III):** Ato complexo. Aplica-se a Súmula Vinculante 3, dispensando contraditório no exame inicial. O STF fixou prazo decadencial de cinco anos para essa apreciação.
 - **Sustação de atos versus contratos (§§ 1º e 2º):** O TCU susta diretamente atos administrativos. A sustação de contratos cabe privativamente ao Congresso Nacional, cabendo ao TCU decidir apenas se houver inércia de noventa dias.

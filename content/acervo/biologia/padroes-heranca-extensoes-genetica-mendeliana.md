@@ -158,7 +158,7 @@ Diferente do sistema ABO, o plasma humano não contém anticorpos anti-Rh natura
 1. A condição ocorre quando uma **mãe Rh-** gera um **feto Rh+** (tendo o pai genótipo Rh+);
 2. Durante o primeiro parto, o contato com o sangue fetal sensibiliza a mãe, induzindo a produção lenta de anticorpos anti-Rh do tipo IgG;
 3. Em uma segunda gestação de feto Rh+, os anticorpos maternos anti-Rh (capazes de atravessar a barreira placentária) ingressam na circulação fetal, provocando destruição massiva de hemácias (hemólise), icterícia grave, anemia profunda e liberação compensatória de hemácias imaturas (eritroblastos);
-4. **Prevenção clínica:** Administra-se injeção de imunoglobulina sintética anti-Rh (anti-D) na mãe Rh- não sensibilizada em até 72 horas após o primeiro parto. Esses anticorpos exógenos destroem rapidamente as hemácias fetais que entraram na circulação materna antes que o sistema imunológico da mulher inicie a resposta imune primária de sensibilização.
+4. **Prevenção clínica:** Administra-se imunoglobulina anti-Rh (anti-D), obtida de plasma humano de doadores, à mãe Rh- não sensibilizada: em geral uma dose por volta da 28ª semana de gestação e outra em até 72 horas após cada parto de bebê Rh+ (também após aborto, gravidez ectópica ou amniocentese). Esses anticorpos exógenos destroem rapidamente as hemácias fetais que entraram na circulação materna antes que o sistema imunológico da mulher inicie a resposta imune primária de sensibilização.
 
 > [!exemplo] Exemplo Prático de Probabilidade no Sistema ABO e Rh
 > Um casal formado por um homem do grupo A heterozigoto e Rh positivo heterozigoto (I^A i Rr) e uma mulher do grupo B heterozigota e Rh negativa (I^B i rr) planeja ter um filho. 
@@ -240,6 +240,6 @@ graph TD
 - **Compensação de dose:** Fêmeas inativam aleatoriamente um cromossomo X em células somáticas, visível como corpúsculo de Barr.
 - **Herança influenciada pelo sexo:** Genes autossômicos cuja relação de dominância é condicionada por hormônios (a calvície atua como dominante em homens e recessiva em mulheres).
 - **Sistema ABO:** Apresenta alelos múltiplos (I^A, I^B, i). Indivíduos do grupo O são doadores universais de hemácias; grupo AB são receptores universais de hemácias.
-- **Eritroblastose fetal:** Ocorre quando mãe Rh- sensibilizada gera feto Rh+. A prevenção exige aplicação de imunoglobulina anti-D em até 72 horas pós-parto.
+- **Eritroblastose fetal:** Ocorre quando mãe Rh- sensibilizada gera feto Rh+. A prevenção usa imunoglobulina anti-D na mãe Rh- não sensibilizada, por volta da 28ª semana e em até 72 horas após cada parto de bebê Rh+.
 - **Ligação gênica (*Linkage*):** Genes no mesmo cromossomo não segregam de forma independente. A taxa de recombinação gerada pelo crossing-over define distâncias genéticas (1% = 1 cM).
 - **Penetrância e expressividade:** Penetrância mede a taxa de indivíduos com o genótipo que expressam o fenótipo; expressividade quantifica o grau de intensidade da manifestação fenotípica.

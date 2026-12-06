@@ -110,16 +110,16 @@ timeline
   Plantas e peixes : Plantas vindas de algas verdes ocupam a terra
   Tetrápodes : Peixes de nadadeiras lobadas originam os anfíbios
   Répteis : Ovo amniótico liberta da água
-  Aves e mamíferos : Diversificação após o fim dos dinossauros
+  Aves e mamíferos : Grande diversificação após o fim dos dinossauros
 ```
 
-1. **Plantas.** Descendem de algas verdes (clorofitas). Ao ocupar a terra, criaram alimento e ar com oxigênio para os animais.
+1. **Plantas.** Descendem de algas verdes (clorofitas). Ao ocupar a terra, ofereceram alimento e abrigo aos animais e reforçaram a produção de oxigênio (que já se acumulava na atmosfera, bem antes, pela fotossíntese de cianobactérias e algas).
 2. **Peixes de nadadeiras lobadas** (sarcopterígios). Têm ossos na base das nadadeiras, que ajudam a sustentar o corpo. O celacanto, vivo hoje, pertence a esse grupo e por isso é chamado de "fóssil vivo".
 3. **Anfíbios.** Foram os primeiros vertebrados a viver em terra firme, mas dependem da água para reproduzir. Atualmente há três ordens: **anuros** (sapos, rãs e pererecas), **ápodes** (cobras-cegas) e **urodelos** (salamandras).
 4. **Répteis.** O **ovo amniótico**, com membranas que protegem o embrião e casca, tornou os animais independentes da água para se reproduzir. Os répteis também têm pele seca e respiração pulmonar, características que permitiram viver longe da água. Eles, incluindo os dinossauros, dominaram a era seguinte.
-5. **Aves e mamíferos.** As aves são uma linhagem de dinossauros com penas. Os mamíferos descendem de uma linhagem que se separou da dos répteis há cerca de 300 milhões de anos, mas só se diversificaram depois que os dinossauros desapareceram, há cerca de 66 milhões de anos, após a queda de um grande asteroide.
+5. **Aves e mamíferos.** As aves são uma linhagem de dinossauros com penas. Os mamíferos descendem de uma linhagem que se separou da dos répteis há cerca de 300 milhões de anos, e surgiram ainda no Mesozoico, mas tiveram sua grande diversificação depois que os dinossauros desapareceram, há cerca de 66 milhões de anos, após a queda de um grande asteroide.
 
-Os primeiros mamíferos eram pequenos, noturnos e tinham olfato e audição muito apurados, o que os protegia dos grandes répteis. Duas inovações ajudaram na sobrevivência: a **endotermia** (produção interna de calor) e a **placenta**. Pela forma de gestação, dividem-se em **marsupiais** e **placentários**; o ser humano é placentário.
+Os primeiros mamíferos eram pequenos, noturnos e tinham olfato e audição muito apurados, o que os protegia dos grandes répteis. Duas inovações ajudaram na sobrevivência: a **endotermia** (produção interna de calor) e a **amamentação** (glândulas mamárias); a **placenta** veio depois, em parte das linhagens. Pela forma de reprodução, os atuais dividem-se em **monotremados** (põem ovos, como o ornitorrinco), **marsupiais** e **placentários**; o ser humano é placentário.
 
 > [!pegadinha]
 > A banca pode afirmar que os anfíbios são independentes da água porque vivem em terra. Eles ocupam o ambiente terrestre, mas **a reprodução e o desenvolvimento** dependem da água. A independência veio com o ovo amniótico, nos répteis.
@@ -178,6 +178,6 @@ O quadro resume as comparações mais cobradas.
 - Espécies crípticas são parecidas, mas distintas; o dimorfismo sexual faz uma espécie parecer duas.
 - Isolamento pré-zigótico impede a fecundação; o pós-zigótico gera híbrido pouco viável ou estéril.
 - Os anfíbios dependem da água para reproduzir; o ovo amniótico libertou os répteis.
-- Aves descendem de dinossauros com penas; mamíferos têm endotermia e placenta, e se diversificaram após os dinossauros.
+- Aves descendem de dinossauros com penas; mamíferos (monotremados, marsupiais e placentários) têm endotermia e glândulas mamárias, e tiveram a grande diversificação após os dinossauros.
 - O *Homo erectus* foi o primeiro a sair da África.
 - O homem não veio do macaco: ambos têm ancestral comum.

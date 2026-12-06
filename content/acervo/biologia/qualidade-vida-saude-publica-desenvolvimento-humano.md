@@ -247,7 +247,7 @@ A estudo de parasitologia e infectologia trata a biologia da tuberculose; aqui, 
 |---|---|---|
 | **Chikungunya** | *Aedes aegypti* e *Ae. albopictus* | **Dor articular intensa** (artralgia), que pode **durar meses** (fase crônica); febre alta |
 | **Zika** | *Aedes aegypti* | Quadro geralmente leve, mas na gestação causa a **síndrome congênita** (microcefalia e outras alterações); associada à síndrome de **Guillain-Barré** |
-| **Dengue** | *Aedes aegypti* | Sinais de alarme (dor abdominal intensa, vômitos persistentes, sangramentos) exigem atendimento imediato; a **dengue hemorrágica** é a forma grave |
+| **Dengue** | *Aedes aegypti* | Sinais de alarme (dor abdominal intensa, vômitos persistentes, sangramentos) exigem atendimento imediato; a forma grave chama-se **dengue grave** (o termo "dengue hemorrágica" foi abandonado pela OMS em 2009, porque o sangramento nem sempre ocorre) |
 | **Febre amarela** | **Silvestre:** mosquitos *Haemagogus* e *Sabethes* (macacos são hospedeiros) · **Urbano:** *Aedes aegypti* | A **vacina** (vírus atenuado) é a única prevenção eficaz; **não há ciclo urbano registrado no Brasil há décadas**, mas o risco é a reurbanização |
 
 Vacinas contra dengue e chikungunya foram aprovadas e incorporadas ao SUS de forma **gradual** (por faixa etária e município) entre 2024 e 2026; o esquema muda com frequência, portanto a regra de prova é o princípio: **o controle do vetor continua sendo a principal medida de prevenção**, e a vacinação complementa.

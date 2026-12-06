@@ -26,15 +26,15 @@ O sistema de controle externo da administração pública brasileira projeta-se 
 
 A proteção da lei orçamentária anual demanda instrumentos rápidos de controle preventivo para evitar desvios e danos irreparáveis aos cofres da União. O artigo 72 da Constituição Federal disciplina a atuação integrada entre a comissão mista permanente de orçamento e o Tribunal de Contas da União.
 
-> [!lei] CF, art. 72, §§ 1º e 2º
-> § 1º Diante de indícios de despesas não autorizadas, ainda sob a forma de investimentos não programados ou de subsídios não aprovados, a Comissão mista permanente referida no art. 166, § 1º, poderá solicitar à autoridade governamental responsável que, no prazo de cinco dias, preste os esclarecimentos necessários.
-> § 2º Não prestados os esclarecimentos, ou considerados estes insuficientes, a Comissão solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias.
+> [!lei] CF, art. 72, caput e § 1º
+> Art. 72. A Comissão mista permanente a que se refere o art. 166, § 1º, diante de indícios de despesas não autorizadas, ainda que sob a forma de investimentos não programados ou de subsídios não aprovados, poderá solicitar à autoridade governamental responsável que, no prazo de cinco dias, preste os esclarecimentos necessários.
+> § 1º Não prestados os esclarecimentos, ou considerados estes insuficientes, a Comissão solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias.
 
 Esse procedimento especial estrutura-se em etapas cronológicas bem delineadas:
 1. **Identificação de indícios de irregularidade:** Constatam-se sinais de despesas sem autorização legal, investimentos não contemplados no orçamento ou incentivos fiscais sem base normativa. Nesse momento, a comissão mista intervém formalmente.
 2. **Pedido inicial de esclarecimentos:** O colegiado parlamentar notifica a autoridade responsável. Esta deve apresentar justificativas e documentos técnicos no prazo de **cinco dias**.
 3. **Atuação do Tribunal de Contas da União:** Se as justificativas não forem apresentadas ou forem julgadas insuficientes, a comissão solicita pronunciamento conclusivo ao TCU. O órgão de controle emite manifestação em até **trinta dias**.
-4. **Proposição de sustação da despesa:** Se o parecer técnico confirmar a ilegalidade do gasto e houver risco de dano grave à economia pública, a comissão propõe ao Congresso Nacional a sustação imediata do desembolso (artigo 72, parágrafo 3º).
+4. **Proposição de sustação da despesa:** Se o parecer técnico confirmar a ilegalidade do gasto e houver risco de dano grave à economia pública, a comissão propõe ao Congresso Nacional a sustação imediata do desembolso (artigo 72, parágrafo 2º).
 
 ```mermaid Fluxo de Fiscalização da CMO e TCU
 flowchart TD
@@ -62,7 +62,10 @@ No campo da repartição tributária federativa, o artigo 161, parágrafo único
 A organização das instituições de controle externo nas unidades federativas rege-se pelo princípio da simetria, consagrado no artigo 75 da Constituição da República de 1988.
 
 > [!lei] CF, art. 75, caput
-> As normas estabelecidas nesta seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios.
+> Os Tribunais de Contas são instituições permanentes, essenciais ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios, vedada sua extinção, criação ou instalação.
+
+> [!atencao] Redação nova (EC 139/2026)
+> A Emenda Constitucional 139, publicada em 6 de maio de 2026, declarou os Tribunais de Contas permanentes e essenciais e vedou sua extinção, criação ou instalação (arts. 75 e 31, § 1º). Antes dela, o art. 75 só mandava aplicar o modelo do TCU aos demais Tribunais de Contas, no que coubesse.
 
 Por força dessa matriz simétrica, os Tribunais de Contas dos Estados (TCEs) e do Distrito Federal (TCDF) reproduzem regionalmente o modelo estrutural federal. Em razão do porte do colegiado, os órgãos estaduais compõem-se de **sete Conselheiros**, diferindo do modelo federal de nove Ministros.
 
@@ -102,7 +105,7 @@ No tocante ao alcance da fiscalização, a Corte estadual audita os três Podere
 A fiscalização dos Municípios brasileiros é disciplinada pelo artigo 31 da Carta Política. A titularidade do controle externo municipal pertence à Câmara Municipal, que atua com o auxílio técnico de um Tribunal de Contas.
 
 > [!lei] CF, art. 31, §§ 1º e 4º
-> § 1º O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município e dos Conselhos ou Tribunais de Contas dos Municípios, onde houver.
+> § 1º O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver, vedada sua extinção, criação ou instalação.
 > § 4º É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais.
 
 O parágrafo 4º do artigo 31 veda terminantemente aos Municípios a criação de novos órgãos de contas. Essa proibição busca impedir a fragmentação burocrática e frear o crescimento de despesas nas cidades brasileiras.

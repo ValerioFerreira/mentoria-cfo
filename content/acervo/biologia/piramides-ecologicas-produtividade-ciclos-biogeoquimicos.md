@@ -62,7 +62,7 @@ Em ecossistemas continentais terrestres (florestas tropicais, cerrados e savanas
 Contudo, em ecossistemas aquáticos marinhos e lacustres, a pirâmide de biomassa pode apresentar-se **invertida**. A biomassa instantânea mensurada do fitoplâncton produtor (diatomáceas e cianobactérias) pode ser inferior à biomassa do zooplâncton herbívoro que dele se alimenta. Essa inversão momentânea sustenta-se graças à altíssima taxa de reprodução e rápido tempo de renovação do fitoplâncton: suas células dividem-se em poucas horas, sustentando um contingente consumidor de ciclo de vida mais longo sem esgotar o estoque produtivo.
 
 > [!exemplo] Inversão de Biomassa em Ambientes Marinhos
-> Em alto-mar, uma coleta momentânea pode indicar 4 g/m² de fitoplâncton sustentando 21 g/m² de zooplâncton. Isso ocorre porque o fitoplâncton renova toda a sua população em menos de 24 horas. Uma biomassa pequena, multiplicada por uma altíssima velocidade de replicação, produz alimento contínuo suficiente para herbívoros maiores.
+> No Canal da Mancha (exemplo clássico, em águas costeiras), uma coleta momentânea indicou 4 g/m² de fitoplâncton sustentando 21 g/m² de zooplâncton. Isso ocorre porque o fitoplâncton renova toda a sua população em menos de 24 horas. Uma biomassa pequena, multiplicada por uma altíssima velocidade de replicação, produz alimento contínuo suficiente para herbívoros maiores.
 
 | Modalidade de Pirâmide | Unidade de Medida Típica | Possibilidade de Inversão | Condição Típica de Inversão |
 | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ A Produtividade Primária Líquida (PPL) define a matéria orgânica real que so
 
 PPL = PPB - R
 
-A PPL expressa a biomassa vegetal efetivamente disponível para o consumo alimentar dos herbívoros da comunidade. Se uma comunidade jovem em crescimento apresenta PPB muito superior a R (PPB > R), a PPL é positiva e o ecossistema acumula biomassa florestal. Em uma floresta clímax madura, como trechos antigos da Amazônia, a respiração total dos organismos empata com a fotossíntese bruta (PPB ≈ R), resultando em PPL próxima de zero: a floresta consome quase tudo o que produz.
+A PPL expressa a biomassa vegetal efetivamente disponível para o consumo alimentar dos herbívoros da comunidade. Em uma comunidade jovem em crescimento, a fotossíntese bruta supera a respiração de todos os organismos (produtores, consumidores e decompositores) e o ecossistema acumula biomassa. Em uma floresta clímax madura, como trechos antigos da Amazônia, a respiração total da comunidade quase empata com a fotossíntese bruta: o saldo líquido do ecossistema fica próximo de zero e a biomassa para de crescer. Atenção: a PPL continua positiva, porque desconta só a respiração dos produtores; o que ela produz é consumido por herbívoros e decompositores.
 
 A Produtividade Secundária Líquida (PSL) representa a taxa de energia química que os consumidores heterótrofos conseguem converter em biomassa corporal nova, após descontarem a energia perdida nas fezes, urina e calor respiratório.
 

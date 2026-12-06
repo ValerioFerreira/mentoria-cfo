@@ -28,7 +28,7 @@ Tudo o que sentimos resulta da estimulação de estruturas sensitivas, que geram
 
 ## O neurônio
 
-O neurônio tem um **corpo celular** com núcleo, vários **dendritos**, que recebem sinais, e um prolongamento longo, o **axônio**, que os conduz. Em muitos axônios, as **células de Schwann** envolvem o prolongamento e formam a **bainha de mielina**, uma camada gordurosa que acelera a condução do impulso. Entre dois trechos mielinizados ficam os **nós de Ranvier**. O contato entre um neurônio e o alvo, outro neurônio ou um músculo, é a **sinapse**: o espaço entre eles, a **fenda sináptica**, recebe os neurotransmissores.
+O neurônio tem um **corpo celular** com núcleo, vários **dendritos**, que recebem sinais, e um prolongamento longo, o **axônio**, que os conduz. Em muitos axônios, células da glia envolvem o prolongamento e formam a **bainha de mielina**, uma camada gordurosa que acelera a condução do impulso: no sistema nervoso periférico, ela é feita pelas **células de Schwann**; no sistema nervoso central, pelos **oligodendrócitos**. Entre dois trechos mielinizados ficam os **nós de Ranvier**. O contato entre um neurônio e o alvo, outro neurônio ou um músculo, é a **sinapse**: o espaço entre eles, a **fenda sináptica**, recebe os neurotransmissores.
 
 ## Divisões do sistema nervoso
 
@@ -96,7 +96,7 @@ A prova costuma pedir o que compõe o SNC e o SNP, a função da bainha de mieli
 
 ### Para fixar
 
-- O neurônio tem dendritos, corpo celular e axônio, e a mielina das células de Schwann acelera o impulso.
+- O neurônio tem dendritos, corpo celular e axônio, e a mielina (células de Schwann no SNP, oligodendrócitos no SNC) acelera o impulso.
 - O SNC é formado por encéfalo e medula; o SNP, por nervos e gânglios.
 - A medula espinhal tem cerca de 45 cm, gera reflexos e retransmite informações.
 - Os 31 pares de nervos espinhais são mistos.

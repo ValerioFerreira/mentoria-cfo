@@ -41,7 +41,7 @@ As principais excretas que o rim retira do sangue são:
 A unidade funcional do rim é o **néfron**, e cada rim tem cerca de um milhão. Ele tem duas partes:
 
 - O **corpúsculo renal**, esférico, formado pelo **glomérulo** (um novelo de capilares) e pela **cápsula de Bowman**, que o envolve. Ali ocorre a **filtração** do sangue.
-- O **túbulo renal**, que se divide em túbulo contorcido proximal, alça de Henle, túbulo contorcido distal e ducto coletor.
+- O **túbulo renal**, que se divide em túbulo contorcido proximal, alça de Henle e túbulo contorcido distal, e desemboca no **ducto coletor**, que recolhe a urina de vários néfrons e, em geral, não é contado como parte do néfron.
 
 A formação da urina tem três processos:
 
@@ -106,7 +106,7 @@ flowchart TD
 
 **Vias urinárias.** A pelve renal se forma pela união dos **cálices** renais, que recolhem a urina dos ductos coletores. O ureter leva a urina à bexiga por peristaltismo, e dois esfíncteres controlam a micção: o interno, involuntário, e o externo, voluntário. A uretra feminina é curta, cerca de 4 cm, o que facilita as infecções urinárias na mulher; a masculina, mais longa, serve também à passagem do sêmen.
 
-**Gametogênese e maturação.** Os gametas se formam por meiose. No homem, a espermatogênese produz continuamente espermatozoides a partir da puberdade. Na mulher, a ovogênese começa antes do nascimento, com a formação dos ovócitos primários, e o número de ovócitos é finito; a cada ciclo, um deles completa a **maturação**. O ovócito maduro é liberado e permanece viável por cerca de 24 horas, enquanto o espermatozoide pode sobreviver até três dias no trato feminino.
+**Gametogênese e maturação.** Os gametas se formam por meiose. No homem, a espermatogênese produz continuamente espermatozoides a partir da puberdade. Na mulher, a ovogênese começa antes do nascimento, com a formação dos ovócitos primários, e o número de ovócitos é finito; a cada ciclo, um deles retoma a **maturação**. Pouco antes da ovulação, ele completa a primeira divisão da meiose; o que é liberado é um **ovócito secundário**, que só completa a meiose se for fecundado. Ele permanece viável por cerca de 24 horas, enquanto o espermatozoide pode sobreviver até três dias no trato feminino.
 
 **Eixo hormonal.** O hipotálamo libera o hormônio liberador de gonadotrofinas (GnRH), que age na hipófise anterior, ou **adenoipófise**, a hipófise anterior (pituitária), estimulando a produção de duas **gonadotrofinas**: o FSH (hormônio folículo-estimulante) e o LH (hormônio **luteinizante**). No homem, o FSH atua na espermatogênese e o LH estimula a produção de testosterona. Na mulher, comandam o ciclo menstrual (amadurecimento do folículo e ovulação).
 

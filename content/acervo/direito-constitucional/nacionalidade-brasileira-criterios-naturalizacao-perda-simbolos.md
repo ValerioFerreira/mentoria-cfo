@@ -25,7 +25,7 @@ Nacionalidade é o vínculo jurídico que liga a pessoa a um Estado e define que
 
 ## Nacionalidade e cidadania não são a mesma coisa
 
-A primeira confusão a desfazer é conceitual. **Nacionalidade** é o vínculo com o Estado, que faz da pessoa um nacional brasileiro. **Cidadania**, no sentido técnico da Constituição, é a capacidade de participar da vida política: votar, ser votado, propor ação popular. Um brasileiro nato que teve os direitos políticos suspensos continua sendo nacional; apenas não exerce a cidadania naquele período. Do mesmo modo, o português equiparado tem direitos de brasileiro, mas não é nacional e não vota aqui.
+A primeira confusão a desfazer é conceitual. **Nacionalidade** é o vínculo com o Estado, que faz da pessoa um nacional brasileiro. **Cidadania**, no sentido técnico da Constituição, é a capacidade de participar da vida política: votar, ser votado, propor ação popular. Um brasileiro nato que teve os direitos políticos suspensos continua sendo nacional; apenas não exerce a cidadania naquele período. Do mesmo modo, o português equiparado tem direitos de brasileiro sem ser nacional, e só exerce direitos políticos aqui se os requerer, nos termos do Tratado.
 
 A nacionalidade se classifica em dois tipos. A **originária** ou primária é atribuída pelo nascimento, por critério definido na Constituição, e não depende de vontade nem de autorização do Estado. A **derivada** ou secundária é adquirida depois, por naturalização, com base na lei e em requerimento do interessado. A distinção importa porque a Constituição trata os dois grupos de modo diferente em pontos específicos, como os cargos privativos e a extradição.
 
@@ -136,7 +136,7 @@ O art. 12, § 2º, proíbe a lei de distinguir entre natos e naturalizados, salv
 
 Duas observações ajudam a fixar. Primeiro, a lista não inclui todos os ministros: só o da Defesa. Segundo, não inclui governador, senador ou deputado, cargos abertos ao naturalizado. O mnemônico que circula usa as iniciais dos cargos, e o ponto de atenção é não incluir "Ministro da Justiça" nem "Presidente de Tribunal de Contas".
 
-Além dos cargos, o naturalizado sofre outras distinções legítimas. Ele pode ser **extraditado** por crime comum cometido antes da naturalização ou por envolvimento com tráfico de drogas, antes ou depois de se naturalizar (art. 5º, LI). Pode perder a nacionalidade se a naturalização for cancelada por fraude. E não pode ocupar cargo que a lei reserve a natos por motivo de segurança nacional.
+Além dos cargos, o naturalizado sofre outras distinções legítimas. Ele pode ser **extraditado** por crime comum cometido antes da naturalização ou por envolvimento com tráfico de drogas, antes ou depois de se naturalizar (art. 5º, LI). Pode perder a nacionalidade se a naturalização for cancelada por fraude. A lei não pode criar outras reservas: só a Constituição distingue natos e naturalizados (art. 12, § 2º).
 
 > [!bizu] Os sete cargos
 > Presidente, Vice, presidente da Câmara, presidente do Senado, ministro do STF, ministro da Defesa e a carreira diplomática, além de oficial das Forças Armadas. Todos os demais cargos são abertos ao naturalizado, salvo restrição legal específica.
@@ -149,12 +149,12 @@ Três consequências precisam ficar claras.
 
 Primeiro, o português **não se torna brasileiro**. Ele continua português, e a equiparação é de direitos, não de nacionalidade.
 
-Segundo, a equiparação **não alcança** os cargos privativos de brasileiro nato nem os direitos políticos. O português equiparado não vota, não pode ser votado e não pode ser ministro do STF. Também não ocupa cargo da carreira diplomática nem oficial das Forças Armadas.
+Segundo, a equiparação **não alcança** os cargos privativos de brasileiro nato: o português equiparado não pode ser ministro do STF. Os direitos políticos podem ser reconhecidos a quem tem três anos de residência habitual e os requer (Tratado, art. 17; Decreto 3.927/2001), com suspensão do exercício em Portugal. Também não ocupa cargo da carreira diplomática nem oficial das Forças Armadas.
 
 Terceiro, a reciprocidade é **condição de eficácia**: se Portugal deixar de tratar brasileiros como iguais, a equiparação pode ser suspensa. O estatuto exige residência permanente e, para participação em determinados atos, o cumprimento de requisitos do tratado.
 
 > [!atencao] Equiparado não é naturalizado
-> A banca escreve: "o português com residência permanente no Brasil adquire a nacionalidade brasileira". Errado. Ele recebe direitos, mantém a nacionalidade portuguesa e não adquire capacidade eleitoral.
+> A banca escreve: "o português com residência permanente no Brasil adquire a nacionalidade brasileira". Errado. Ele recebe direitos e mantém a nacionalidade portuguesa; os direitos políticos exigem três anos de residência e requerimento.
 
 ## Perda da nacionalidade
 
@@ -175,7 +175,7 @@ A segunda causa é **opção**: o brasileiro, nato ou naturalizado, pede express
 | Cancelamento judicial da naturalização | Por atividade nociva ao interesse nacional | Por fraude no processo de naturalização ou atentado contra a ordem constitucional e o Estado Democrático |
 | Pedido expresso do interessado | Não havia previsão | Perda, salvo apatridia |
 
-No pedido expresso, a perda é declaratória, e não automática: depende de declaração da autoridade competente, hoje o Ministério da Justiça, com posterior comunicação. É por isso que ter duas nacionalidades nunca retirou direitos automaticamente. A perda produz efeitos a partir da declaração, e o interessado pode discutir o ato no Judiciário.
+No pedido expresso, a perda é declaratória, e não automática: depende de declaração da autoridade competente, hoje o Ministério da Justiça, com posterior comunicação. É por isso que ter duas nacionalidades nunca retirou direitos automaticamente. A perda produz efeitos a partir da declaração, e o interessado pode discutir o ato no Judiciário. A renúncia por pedido expresso não impede o interessado de readquirir a nacionalidade brasileira originária, nos termos da lei (art. 12, § 5º, EC 131/2023).
 
 > [!pegadinha] Dupla nacionalidade não é perda
 > Depois da EC 131/2023, adquirir outra nacionalidade não faz ninguém perder a brasileira. A assertiva que ainda repete a regra antiga está desatualizada. A única perda por vontade própria é o pedido expresso, e mesmo ele cede diante do risco de apatridia.
@@ -229,7 +229,7 @@ Alguns municípios criaram leis declarando línguas indígenas como cooficiais e
 | Extradição | Nato não é extraditado | Naturalizado pode, nas hipóteses do art. 5º, LI |
 | Naturalização ordinária | Requisitos da lei | País de língua portuguesa: 1 ano e idoneidade |
 | Cargos privativos | Sete cargos | Só o ministro da Defesa está na lista |
-| Português equiparado | Direitos de brasileiro, com ressalvas | Não é nacional e não vota |
+| Português equiparado | Direitos de brasileiro, com ressalvas | Não é nacional; vota só após 3 anos e requerimento |
 | Perda | Fraude ou pedido expresso | EC 131/2023 acabou com a perda por dupla nacionalidade |
 | Símbolos | Bandeira, hino, armas e selo | Estados e municípios têm símbolos próprios |
 
@@ -243,5 +243,5 @@ Alguns municípios criaram leis declarando línguas indígenas como cooficiais e
 - Para originários de país de língua portuguesa, a Constituição pede um ano ininterrupto e idoneidade moral.
 - São privativos de nato: Presidente, Vice, presidentes da Câmara e do Senado, ministro do STF, ministro da Defesa, carreira diplomática e oficial das Forças Armadas.
 - A perda da nacionalidade, após a EC 131/2023, decorre de cancelamento judicial da naturalização ou de pedido expresso, ressalvada a apatridia; dupla nacionalidade não a gera.
-- O português com residência permanente recebe direitos de brasileiro, mas não se naturaliza nem vota; o idioma oficial segue sendo o português, com bandeira, hino, armas e selo como símbolos.
+- O português com residência permanente recebe direitos de brasileiro, mas não se naturaliza; direitos políticos só com três anos de residência e requerimento; o idioma oficial segue sendo o português, com bandeira, hino, armas e selo como símbolos.
 - O brasileiro nato nunca é extraditado; o naturalizado pode ser, por crime anterior ou tráfico de drogas.

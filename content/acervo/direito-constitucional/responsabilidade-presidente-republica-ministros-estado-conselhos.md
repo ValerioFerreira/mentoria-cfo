@@ -116,7 +116,7 @@ O Presidente tem duas garantias especiais, que não são privilégios pessoais, 
 1. **Imunidade à prisão** (art. 86, § 3º): enquanto não houver **sentença condenatória** em infração comum, o Presidente não está sujeito a prisão. Isso inclui a prisão cautelar, como a preventiva ou a temporária.
 2. **Irresponsabilidade penal relativa** (art. 86, § 4º): enquanto dura o mandato, o Presidente **não responde por atos que nada têm a ver com o exercício de suas funções**. Fatos anteriores ao mandato ou sem relação com ele só serão apurados depois que o mandato terminar. A prescrição desses fatos fica suspensa nesse período.
 
-Duas observações são fundamentais. A garantia do § 4º é uma **imunidade temporária** e **formal**, que adia o processo, e não uma isenção definitiva. E ela vale para o Presidente; segundo o STF, não se estende aos governadores, que seguem regras próprias definidas nas constituições estaduais.
+Duas observações são fundamentais. A garantia do § 4º é uma **imunidade temporária** e **formal**, que adia o processo, e não uma isenção definitiva. E ela vale para o Presidente; segundo o STF, não se estende aos governadores. A Constituição estadual também não pode exigir autorização da Assembleia Legislativa para o STJ processar o Governador por crime comum, nem o recebimento da denúncia o afasta automaticamente (ADIs 4764, 4797, 4798 e 5540).
 
 > [!atencao] Atos em razão das funções
 > Os atos **praticados em razão do cargo** podem ser objeto de apuração durante o mandato, mediante a autorização da Câmara. A cláusula do § 4º protege apenas os atos alheios às funções, como um crime comum cometido em fato anterior à posse.
@@ -150,6 +150,9 @@ A **referenda ministerial** é a assinatura do ministro no ato do Presidente. El
 | Presidente | STF | Senado |
 | Vice-Presidente | STF | Senado |
 | Ministros de Estado | STF | STF, salvo se conexos com os do Presidente, caso em que é o Senado |
+| Comandantes da Marinha, do Exército e da Aeronáutica | STF | STF, salvo se conexos com os do Presidente, caso em que é o Senado |
+
+Os Comandantes das três Forças seguem o mesmo regime dos Ministros de Estado (arts. 52, I, e 102, I, "c").
 
 O art. 51, I, cita os Ministros de Estado entre os que dependem da autorização da Câmara, por dois terços. Lido em conjunto com o art. 52, I, o entendimento é que a autorização é necessária quando o crime de responsabilidade do ministro é **conexo** com o do Presidente, caso em que o julgamento é do Senado. Fora disso, o ministro responde diretamente perante o STF.
 

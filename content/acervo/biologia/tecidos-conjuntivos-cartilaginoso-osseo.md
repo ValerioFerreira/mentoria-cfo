@@ -158,7 +158,7 @@ A matriz é sintetizada inicialmente por células jovens chamadas **condroblasto
 
 > [!pegadinha]
 > **Avascularidade da cartilagem:** a cartilagem é um dos raros tecidos conjuntivos **totalmente avasculares**. Não possui vasos sanguíneos, vasos linfáticos ou nervos. Sua nutrição depende da difusão a partir do **pericôndrio** (tecido conjuntivo denso que a reveste).
-> Porém, muita atenção: o pericôndrio está **ausente nas cartilagens articulares** móveis e nas **fibrocartilagens**. Nessas regiões, a nutrição provém exclusivamente do líquido sinovial articular.
+> Porém, muita atenção: o pericôndrio está **ausente nas cartilagens articulares** móveis e nas **fibrocartilagens**. Na cartilagem articular, a nutrição vem do líquido sinovial; na fibrocartilagem (discos intervertebrais, sínfise púbica), que não fica numa cavidade sinovial, vem da difusão a partir do tecido conjuntivo denso e dos vasos vizinhos.
 
 O crescimento cartilaginoso ocorre por duas vias:
 - **Crescimento intersticial:** multiplicação dos condrócitos na profundidade da matriz;
@@ -170,7 +170,7 @@ O crescimento cartilaginoso ocorre por duas vias:
 |---|---|---|---|
 | **Hialina** (a mais comum) | Fibrilas de **colágeno II** e proteoglicanas basófilas | Presente (exceto nas superfícies articulares móveis) | Traqueia, brônquios, septo nasal, laringe e extremidades das costelas |
 | **Elástica** | Colágeno II e rica rede de **fibras elásticas** | Presente | Pavilhão auditivo, conduto auditivo e **epiglote** |
-| **Fibrosa (Fibrocartilagem)** | Feixes densos de **colágeno I** sem substância amorfa | **Ausente** | **Discos intervertebrais**, sínfise púbica e meniscos |
+| **Fibrosa (Fibrocartilagem)** | Feixes densos de **colágeno I** e pouca substância amorfa | **Ausente** | **Discos intervertebrais**, sínfise púbica e meniscos |
 
 ## Tecido ósseo
 

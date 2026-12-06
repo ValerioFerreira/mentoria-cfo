@@ -69,7 +69,10 @@ Para ser Presidente da República, a pessoa precisa ser **brasileira nata** (art
 | Deputado federal, estadual ou distrital, Prefeito, Vice-Prefeito e juiz de paz | 21 anos |
 | Vereador | 18 anos |
 
-Como regra, a idade mínima é verificada na **data da posse**, e não na da eleição (Lei 9.504/1997, art. 11, § 2º).
+A data de aferição da idade depende do cargo (Lei 9.504/1997, art. 11, § 2º, redação da Lei 15.230/2025): **posse** para o Executivo; **data-limite do pedido de registro** para Vereador; **posse presumida** (até 90 dias da eleição da Mesa) para as demais Casas Legislativas.
+
+> [!atencao] Regra alterada em outubro de 2025
+> Até a Lei 15.230/2025 (publicada em 3/10/2025), a idade era aferida na posse para todos os cargos, salvo os 18 anos do Vereador, aferidos na data-limite do registro. Para o Presidente nada mudou: os 35 anos continuam contados na posse.
 
 ### Eleição
 

@@ -188,7 +188,7 @@ flowchart TD
 
 ### Limite percentual da despesa total da Câmara Municipal
 
-Os dispêndios financeiros da Casa Legislativa, compreendendo as verbas de representação dos edis e dispensando as aposentadorias de inativos, ficam subordinados a tetos proporcionais calculados sobre a arrecadação de tributos próprios e repasses constitucionais do exercício antecedente:
+Os dispêndios financeiros da Casa Legislativa, abrangidos os subsídios dos Vereadores e também as despesas com inativos e pensionistas (EC 109/2021, em vigor desde a legislatura iniciada em 2025), ficam subordinados a tetos proporcionais calculados sobre a arrecadação de tributos próprios e repasses constitucionais do exercício antecedente:
 
 | Faixa Populacional do Município | Limite Máximo da Despesa do Legislativo |
 |---|---|
@@ -227,12 +227,12 @@ flowchart TD
     CONT["Fiscalização do Município (art. 31)"] --> EXT["Controle Externo: Câmara Municipal com auxílio do Tribunal de Contas"]
     CONT --> INT["Controle Interno: Sistema estruturado do Poder Executivo"]
     EXT --> PAR["Parecer Prévio do TC sobre Contas do Prefeito: Derrubada por 2/3 da Câmara"]
-    EXT --> JUL["Competência Exclusiva da Câmara para Julgar Contas do Prefeito (STF)"]
+    EXT --> JUL["Câmara julga as contas de governo; TC impõe débito e multa ao Prefeito ordenador (STF)"]
 ```
 
 1. **Exercício do controle externo**: o controle externo é exercido pelo Poder Legislativo municipal, com o auxílio técnico indispensável do Tribunal de Contas do respectivo Estado (ou do Município, onde houver).
 2. **Eficácia do parecer prévio**: o parecer prévio emitido pelo Tribunal de Contas sobre as contas anuais prestadas pelo Prefeito somente deixará de prevalecer se for rejeitado por voto de **dois terços dos vereadores da Câmara** (art. 31, § 2º).
-3. **Julgamento de contas e inelegibilidade (Temas 157 e 835 do STF)**: o Supremo Tribunal Federal firmou tese vinculante assentando que a competência para julgar as contas prestadas pelo Prefeito (sejam as contas anuais de governo, sejam os atos de ordenação de despesas) é **exclusiva da Câmara Municipal**. O parecer técnico do Tribunal de Contas não gera inelegibilidade automática da Lei Complementar nº 64/1990; a desaprovação com efeito eleitoral depende indelevelmente de julgamento político-institucional pela Câmara de Vereadores.
+3. **Julgamento de contas e inelegibilidade (Temas 157 e 835 do STF)**: o Supremo Tribunal Federal firmou tese vinculante assentando que, para fins de inelegibilidade, as contas do Prefeito, de governo ou de gestão, são apreciadas pela **Câmara Municipal**. A ADPF 982 (2025), porém, assentou que o Tribunal de Contas julga as contas do Prefeito que ordena despesas, podendo imputar débito e aplicar sanções não eleitorais, sem ratificação da Câmara. O parecer técnico do Tribunal de Contas não gera inelegibilidade automática da Lei Complementar nº 64/1990; a desaprovação com efeito eleitoral depende indelevelmente de julgamento político-institucional pela Câmara de Vereadores.
 4. **Vedação à criação de novos Tribunais de Contas Municipais**: o art. 31, § 4º, veda terminantemente a instituição de novas cortes municipais de contas. Os únicos Tribunais de Contas de Município existentes no Brasil foram recepcionados porque já haviam sido criados antes de 1988: o TCM de São Paulo e o TCM do Rio de Janeiro. É vedado a qualquer outro município instituir órgão próprio de contas.
 
 > [!bizu]
@@ -289,7 +289,7 @@ A tabela a seguir sistematiza as regras essenciais relativas ao Poder Executivo 
 | **Limite de Despesa** | Despesa global da Câmara entre 7% e 3,5% da receita arrecadada. | Art. 29-A, caput |
 | **Gasto com Folha** | Limite máximo de 70% da receita da Câmara (crime do Presidente). | Art. 29-A, § 1º e § 3º |
 | **Repasse do Duodécimo** | Envio até o dia 20 de cada mês (infração gera crime do Prefeito). | Art. 29-A, § 2º |
-| **Controle de Contas** | Julgamento exclusivo pela Câmara; parecer do TC derrubado por 2/3. | Art. 31, §§ 1º e 2º |
+| **Controle de Contas** | Contas de governo: Câmara (parecer do TC cai por 2/3). Contas de gestão: o TC julga débito e multa (ADPF 982). | Art. 31, §§ 1º e 2º |
 
 ## Mapa da seção
 
@@ -320,5 +320,5 @@ flowchart TD
 6. **Competências municipais (art. 30)**: cabe ao Município legislar sobre interesse local e suplementar normas federais e estaduais. Fixa horário de funcionamento comercial (SV 38), não podendo impor distância mínima entre farmácias (SV 49). As Guardas Municipais integram a segurança pública e exercem policiamento comunitário (ADPF 995).
 7. **Limites de gastos da Câmara (art. 29-A)**: o total das despesas varia de 7% (até 100 mil habitantes) a 3,5% (mais de 8 milhões de habitantes) da receita tributária e transferências do ano anterior. A folha de pagamento não pode superar 70% da receita da Casa (crime de responsabilidade do Presidente da Câmara).
 8. **Repasse do duodécimo**: o Prefeito deve repassar as verbas até o dia 20 de cada mês. Configura crime de responsabilidade repassar a menor, a maior ou com atraso.
-9. **Fiscalização das contas (art. 31)**: o julgamento das contas do Prefeito é privativo da Câmara Municipal (Temas 157 e 835 do STF). O parecer prévio do Tribunal de Contas só cai por decisão de 2/3 dos vereadores. É proibida a criação de novos Tribunais de Contas municipais (art. 31, § 4º).
+9. **Fiscalização das contas (art. 31)**: a Câmara julga as contas anuais do Prefeito (Temas 157 e 835 do STF); quando ele ordena despesas, o Tribunal de Contas pode imputar débito e multa (ADPF 982). O parecer prévio do Tribunal de Contas só cai por decisão de 2/3 dos vereadores. É proibida a criação de novos Tribunais de Contas municipais (art. 31, § 4º).
 10. **Competência criminal sobre o Prefeito**: o Tribunal de Justiça julga crimes comuns estaduais (Súmula 702/STF). O TRF julga desvios de verbas sujeitas a contas federais (Súmula 208/STJ). A Justiça Estadual julga verbas já incorporadas ao patrimônio do Município (Súmula 209/STJ). A extinção do mandato não impede a persecução criminal (Súmula 703/STF). Crimes de responsabilidade são matéria de competência privativa da União (Súmula Vinculante 46).

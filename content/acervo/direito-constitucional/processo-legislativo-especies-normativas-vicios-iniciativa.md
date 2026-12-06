@@ -76,7 +76,7 @@ Algumas ideias organizam todo o tema e servem para resolver questões sobre caso
 - **Separação de Poderes:** os atos de cada Poder devem respeitar a competência dos demais, o que justifica a reserva de iniciativa.
 
 > [!bizu]
-> Decore a lista do art. 59 na ordem: emenda, complementar, ordinária, delegada, medida provisória, decreto legislativo e resolução. Entre elas, **não vão à sanção** a emenda, o decreto legislativo e a resolução: a emenda é promulgada pelas Mesas das duas Casas, e os outros dois, pelo Presidente do Senado, na qualidade de Presidente do Congresso.
+> Decore a lista do art. 59 na ordem: emenda, complementar, ordinária, delegada, medida provisória, decreto legislativo e resolução. Entre elas, **não vão à sanção** a emenda, o decreto legislativo e a resolução: a emenda é promulgada pelas Mesas das duas Casas; o decreto legislativo, pelo Presidente do Senado, que preside o Congresso; e a resolução, pelo Presidente da Casa que a editou (ou do Congresso, nas resoluções do Congresso).
 
 ## Vício de processo e controle preventivo
 

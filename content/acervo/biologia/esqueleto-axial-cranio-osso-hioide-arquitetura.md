@@ -93,7 +93,7 @@ flowchart TD
 ```
 
 > [!atencao] Curvaturas Fisiológicas da Coluna e Alterações Posturais
-> A coluna vertebral apresenta quatro curvas normais no plano sagital. Visto de lado, observam-se duas lordoses voltadas para trás (cervical e lombar) e duas cifoses convexas posteriormente (torácica e sacral). Essas curvaturas são vitais para equilibrar o corpo em marcha ereta. Desvios acentuados configuram patologias:
+> A coluna vertebral apresenta quatro curvas normais no plano sagital. Visto de lado, observam-se duas lordoses, convexas para a frente e côncavas para trás (cervical e lombar), e duas cifoses, convexas para trás e côncavas para a frente (torácica e sacral). Essas curvaturas são vitais para equilibrar o corpo em marcha ereta. Desvios acentuados configuram patologias:
 > - **Hiperlordose:** curvatura lombar anteriorizada em excesso.
 > - **Hipercifose:** aumento da curvatura torácica posterior.
 > - **Escoliose:** desvio lateral anormal da coluna visto por trás em linha reta.

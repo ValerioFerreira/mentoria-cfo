@@ -97,9 +97,9 @@ O **poder regulamentar** é a faculdade de editar decretos e regulamentos que ga
 
 ## Forças Armadas e medidas de defesa
 
-O Presidente exerce o **comando supremo das Forças Armadas**, **nomeia os Comandantes** da Marinha, do Exército e da Aeronáutica, **promove os oficiais-generais** e os nomeia para os cargos que lhes são privativos (XIII). Isso reforça o controle civil sobre as Forças Armadas. Na prática, o Presidente exerce esse comando por meio do **Ministro de Estado da Defesa**, cargo privativo de brasileiro nato, e os três comandantes ficam subordinados a ele. A organização das Forças Armadas é regulada por lei complementar (art. 142, § 1º), e a fixação ou modificação dos efetivos é matéria de iniciativa privativa do Presidente, como visto no capítulo sobre processo legislativo.
+O Presidente exerce o **comando supremo das Forças Armadas**, **nomeia os Comandantes** da Marinha, do Exército e da Aeronáutica, **promove os oficiais-generais** e os nomeia para os cargos que lhes são privativos (XIII). Isso reforça o controle civil sobre as Forças Armadas. Na prática, o Presidente exerce esse comando por meio do **Ministro de Estado da Defesa**, cargo privativo de brasileiro nato, e os três comandantes ficam subordinados a ele. A organização das Forças Armadas é regulada por lei complementar (art. 142, § 1º), e a fixação ou modificação dos efetivos é matéria de iniciativa privativa do Presidente.
 
-Cabe também ao Presidente **decretar o estado de defesa e o estado de sítio** (IX) e **decretar e executar a intervenção federal** (X). Para isso, ele deve ouvir o **Conselho da República** e o **Conselho de Defesa Nacional**, que são órgãos de consulta que ele convoca e preside (XVIII). Esses temas são estudados com detalhes em outro volume, ao tratar da defesa do Estado e das instituições democráticas.
+Cabe também ao Presidente **decretar o estado de defesa e o estado de sítio** (IX) e **decretar e executar a intervenção federal** (X). Para isso, ele deve ouvir o **Conselho da República** e o **Conselho de Defesa Nacional**, que são órgãos de consulta que ele convoca e preside (XVIII). Esses institutos integram a defesa do Estado e das instituições democráticas (arts. 136 a 141). Cabe-lhe também pedir ao Congresso Nacional que decrete calamidade pública em todo o país (XXVIII, incluído pela EC 109/2021).
 
 ## Indulto e comutação
 
@@ -120,7 +120,9 @@ As nomeações do Presidente são de dois tipos: as que **dependem de aprovaçã
 
 | Cargo | Participação do Senado |
 | --- | --- |
-| Ministros do STF e dos Tribunais Superiores | Aprovação por maioria absoluta |
+| Ministros do STF, do STJ e do TST | Aprovação por maioria absoluta |
+| Ministros do Superior Tribunal Militar | Aprovação, sem exigência constitucional de maioria absoluta |
+| Advogados no Tribunal Superior Eleitoral (art. 119, II) | Nenhuma: nomeação a partir de indicação do STF |
 | Procurador-Geral da República | Aprovação por maioria absoluta |
 | Presidente e diretores do banco central | Aprovação |
 | Governadores de Territórios | Aprovação |
@@ -132,7 +134,7 @@ As nomeações do Presidente são de dois tipos: as que **dependem de aprovaçã
 Merece destaque que o **Advogado-Geral da União** é livremente nomeado, enquanto o Procurador-Geral da República depende de aprovação do Senado. Os membros do Conselho da República que são cidadãos são nomeados pelo Presidente, dois deles, e os demais são eleitos pelo Senado e pela Câmara.
 
 > [!bizu]
-> Pense em "quem julga ou fiscaliza precisa passar pelo Senado": ministros dos tribunais superiores, PGR e banco central. Quem trabalha dentro do governo, como ministros de Estado, comandantes e AGU, é de livre nomeação.
+> Pense em "quem julga ou fiscaliza precisa passar pelo Senado": ministros do STF, STJ, TST e STM, PGR e banco central (os advogados do TSE são exceção: não há sabatina). Quem trabalha dentro do governo, como ministros de Estado, comandantes e AGU, é de livre nomeação.
 
 ## Competências delegáveis
 
@@ -170,7 +172,7 @@ A tabela resume as atribuições mais cobradas.
 | Tratado | Assina, o Congresso referenda, o Presidente ratifica e promulga | Referendo por decreto legislativo |
 | Forças Armadas | Comando supremo; nomeia os três comandantes | Sem aprovação do Senado |
 | Indulto | Concede e comuta penas | Delegável aos Ministros, PGR e AGU |
-| Nomeações | STF, tribunais superiores, PGR e banco central passam pelo Senado | AGU e ministros de Estado não |
+| Nomeações | STF, STJ, TST, STM, PGR e banco central passam pelo Senado | AGU e ministros de Estado não |
 | Prestação de contas | Até 60 dias da abertura da sessão legislativa | Contas do exercício anterior |
 | Delegação | Incisos VI, XII e XXV, primeira parte | Só a Ministros, PGR e AGU |
 
@@ -182,7 +184,7 @@ A tabela resume as atribuições mais cobradas.
 - Tratados são assinados pelo Presidente, aprovados por decreto legislativo do Congresso e ratificados pelo Presidente.
 - A guerra e a paz dependem de autorização ou referendo do Congresso.
 - O Presidente exerce o comando supremo das Forças Armadas e nomeia os comandantes.
-- Ministros dos tribunais superiores, PGR, presidente e diretores do banco central dependem de aprovação do Senado.
+- Ministros do STF, STJ, TST e STM, PGR, presidente e diretores do banco central dependem de aprovação do Senado; os advogados do TSE, não.
 - O AGU e os ministros de Estado são de livre nomeação.
 - O Presidente presta ao Congresso as contas do exercício anterior, em 60 dias contados da abertura da sessão legislativa.
 - A graça e a anistia não alcançam os crimes hediondos, a tortura, o tráfico e o terrorismo.

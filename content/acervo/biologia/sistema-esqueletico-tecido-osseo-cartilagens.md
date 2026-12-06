@@ -174,7 +174,7 @@ flowchart TD
 
 - **Paratormônio (PTH):** hormônio hipercalcemiante secretado pelas paratireoides quando os níveis de cálcio no sangue caem. Induz osteoblastos a secretarem fatores que multiplicam osteoclastos, promovendo a liberação de cálcio mineral para a corrente sanguínea. Reduz perdas renais de cálcio na urina e ativa o calcitriol.
 - **Calcitonina:** hormônio hipocalcemiante produzido pelas células parafoliculares da tireoide em resposta à elevação do cálcio sérico. Inibe diretamente a reabsorção osteoclástica e favorece a fixação mineral na matriz.
-- **Calcitriol (Vitamina D Ativa):** esteroide sintetizado na pele e ativado no fígado e rins. Promove a absorção de cálcio e fosfato na mucosa intestinal.
+- **Calcitriol (Vitamina D Ativa):** forma ativa da vitamina D. A pele produz o colecalciferol (vitamina D₃) sob a luz solar; o fígado o converte em calcidiol e os rins convertem o calcidiol em calcitriol. Promove a absorção de cálcio e fosfato na mucosa intestinal.
 
 > [!esquema] Osteoporose e Hormônios Sexuais
 > Estrogênios e testosterona estimulam osteoblastos e induzem a apoptose de osteoclastos, preservando a densidade óssea. Com a redução na menopausa, a destruição óssea passa a superar a síntese, propiciando a **osteoporose**, condição clínica caracterizada por porosidade acentuada e fragilidade a fraturas no colo do fêmur e coluna lombar.
@@ -183,7 +183,7 @@ flowchart TD
 |---|---|---|---|
 | **Paratormônio (PTH)** | Paratireoides | Hipercalcemiante | Estimula a reabsorção mineral por osteoclastos |
 | **Calcitonina** | Células C da Tireoide | Hipocalcemiante | Bloqueia a atividade dos osteoclastos |
-| **Calcitriol** | Pele, Fígado e Rins | Hipercalcemiante | Aumenta a absorção intestinal de cálcio |
+| **Calcitriol** | Rins (a partir da vitamina D₃ da pele, processada no fígado) | Hipercalcemiante | Aumenta a absorção intestinal de cálcio |
 | **Estrogênio** | Ovários | Protetor ósseo | Freia a reabsorção osteoclástica na matriz |
 
 ## Mapa da seção

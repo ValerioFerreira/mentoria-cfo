@@ -27,7 +27,10 @@ O exercício do mandato parlamentar submete-se a restrições éticas e funciona
 As incompatibilidades parlamentares constituem proibições de direito estrito que limitam a liberdade contratual, profissional e política de deputados e senadores. O artigo 54 da Constituição Federal divide essas vedações em dois grupos temporais distintos: impedimentos que incidem desde a expedição do diploma eleitoral e proibições aplicáveis a partir da posse no cargo.
 
 > [!lei] CF, art. 54, I
-> Os Deputados e Senadores não poderão, desde a expedição do diploma, firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes.
+> Os Deputados e Senadores não poderão:
+> I - desde a expedição do diploma:
+> a) firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;
+> b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que sejam demissíveis "ad nutum", nas entidades constantes da alínea anterior;
 
 A partir da **expedição do diploma**, os parlamentares eleitos ficam impedidos de firmar ou manter contrato com a administração direta ou indireta e concessionárias. Admite-se uma única ressalva expressa: contratos que obedeçam a cláusulas uniformes, oferecidas indistintamente a qualquer cidadão (como contas bancárias padrão ou tarifas públicas). Nesse mesmo marco inicial, proíbe-se aceitar ou exercer cargo, função ou emprego remunerado nas referidas entidades públicas, inclusive cargos de livre nomeação e exoneração.
 
@@ -70,6 +73,8 @@ Inserem-se nesse procedimento declaratório:
 2. Perda ou suspensão dos direitos políticos do congressista.
 3. Decretação de perda emanada da Justiça Eleitoral nos termos da legislação eleitoral.
 
+A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato tem os efeitos suspensos até as deliberações finais (art. 55, § 4º).
+
 > [!jurisprudencia] STF: Perda de Mandato por Condenação Criminal
 > A aplicação do art. 55, VI, gerou divergência nas Turmas do STF. A Primeira Turma adotou entendimento de que condenações penais definitivas a regime fechado superiores a 120 dias ensejam perda automática declarada pela Mesa, pois o parlamentar estará impedido de cumprir a frequência mínima do mandato. Em contraste, a Segunda Turma reafirma a necessidade indeclinável de deliberação soberana do Plenário da Casa.
 
@@ -102,6 +107,8 @@ O deputado ou senador não perde a cadeira quando convocado para chefiar minist�
 O Supremo Tribunal Federal pacificou que a investidura de congressista em cargo no Poder Executivo acarreta a **suspensão automática de suas imunidades parlamentares** (tanto materiais quanto formais), já que a proteção constitucional destina-se ao desempenho da atividade legislativa. Contudo, o parlamentar licenciado continua submetido à jurisdição disciplinar de sua Casa de origem, podendo ser processado por quebra de decoro caso cometa atos incompatíveis com a dignidade da representação popular.
 
 Ademais, não perde o mandato quem se licenciar por motivo de saúde devidamente atestado, ou quem obtiver licença para tratar de interesse particular. Na licença por interesse privado, impõe-se a ausência de remuneração pública e o limite máximo improrrogável de **cento e vinte dias** em cada sessão legislativa anual.
+
+Ocorrendo vaga e não havendo suplente, faz-se eleição se faltarem mais de quinze meses para o término do mandato (art. 56, § 2º).
 
 | Modalidade de Afastamento | Remuneração Aplicável | Regime de Imunidades | Situação do Suplente |
 | :--- | :--- | :--- | :--- |

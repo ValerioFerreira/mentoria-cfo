@@ -183,3 +183,50 @@
 - CORRIGIDO [ALTA] Lactato/H⁺ como causa da fadiga aguda — prova: https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen ("more recent research disputes this hypothesis") — frase reescrita: fadiga coincide com o esforço; a tese de que o ácido lático a causa é contestada.
 - CORRIGIDO [BAIXA] Todas as enzimas do Krebs solúveis na matriz — prova: https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle (succinato desidrogenase na membrana interna) — ressalva na etapa 2 e "inteiramente" retirado.
 - Fixação com 2 questões (aviso antigo, não alterado).
+
+## `biologia/tecidos-conjuntivos-cartilaginoso-osseo`
+- CORRIGIDO [ALTA] Fibrocartilagem (discos, sínfise) nutrida pelo líquido sinovial — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints (articulações cartilagíneas sem cavidade sinovial) e https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects (nutrição por difusão pela matriz) — quadro de pegadinha: sinovial só na cartilagem articular; fibrocartilagem por difusão dos tecidos e vasos vizinhos.
+- CORRIGIDO [BAIXA] Fibrocartilagem "sem substância amorfa" — prova: mesma página 4.3 (matriz cartilaginosa com proteoglicanas; fibrocartilagem com feixes de colágeno na matriz) — tabela: "e pouca substância amorfa".
+
+## `biologia/ecologia-paisagem-fragmentacao-dinamica-metapopulacoes`
+- CORRIGIDO [ALTA] "Para fixar" atribuía a Levins a dinâmica fonte-sumidouro — prova: https://en.wikipedia.org/wiki/Source%E2%80%93sink_dynamics (Pulliam 1988 como primeiro modelo completo; Holt 1985 como base; o PDF de Holt da auditoria não abriu como texto) — item reescrito: Levins = extinção × recolonização; fonte/sumidouro = Holt 1985, Pulliam 1988.
+- CORRIGIDO [ALTA, dúvida tratada] Fragmento < 20 ha "sem interior" em conflito com borda de 50–500 m — prova: conta (quadrado de 20 ha ≈ 447 m de lado; borda de 50 m deixa ≈ 12 ha de núcleo; borda ≥ 225 m consome tudo) — frase condicionada ao alcance da borda.
+- Não tratada [BAIXA] fogo como efeito biótico indireto e formato no diagrama de MacArthur-Wilson (dúvida de baixa prioridade).
+
+## `biologia/especiacao-conceito-especie-historia-vida`
+- CORRIGIDO [ALTA] Mamíferos divididos só em marsupiais e placentários — prova: https://openstax.org/books/biology-2e/pages/29-6-mammals ("three major groups of living mammals: monotremes ..., marsupials ..., and placental") — texto e "Para fixar" com os monotremados (põem ovos); placenta deixa de ser inovação dos primeiros mamíferos (amamentação no lugar).
+- CORRIGIDO [MEDIA, dúvida tratada] Mamíferos diversificados "só" após os dinossauros; oxigênio atribuído às plantas terrestres — prova: mesma página ("first began to diversify in the Mesozoic"; nova radiação no Cenozoico) — "grande diversificação" após os dinossauros; oxigênio já acumulado antes por cianobactérias e algas (fato básico, não reaberto em página própria).
+
+## `biologia/esqueleto-axial-cranio-osso-hioide-arquitetura`
+- CORRIGIDO [ALTA] Lordoses "voltadas para trás" (ambíguo/invertido) — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column ("Secondary curves are concave posteriorly"; primárias côncavas anteriormente) — lordoses convexas para a frente e côncavas para trás; cifoses o inverso.
+- Não tratada [BAIXA] fratura do hioide como "confirmação" de pressão externa (dúvida de baixa prioridade; sem fonte aberta).
+
+## `biologia/padroes-heranca-extensoes-genetica-mendeliana`
+- CORRIGIDO [ALTA] Anti-D "sintética" e só após o primeiro parto — prova: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bfc342e-8dc2-9344-0bd3-09c45a06af99 ("prepared from pools of human plasma"; dose ~28 semanas; até 72 h após o parto; aborto, ectópica, amniocentese) — texto e "Para fixar": derivada de plasma humano, dose antenatal e após cada parto de bebê Rh+.
+- Não tratada [BAIXA] penetrância de 65% da polidactilia (dúvida de baixa prioridade, sem fonte aberta).
+- Registro: Fixação com 2 questões (aviso antigo, não alterado).
+
+## `biologia/piramides-ecologicas-produtividade-ciclos-biogeoquimicos`
+- CORRIGIDO [ALTA] PPL da floresta clímax "próxima de zero" — prova: https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems (PPL = PPB menos a respiração dos próprios produtores) — o que zera é o saldo do ecossistema (respiração de toda a comunidade ≈ PPB); PPL segue positiva, consumida por herbívoros e decompositores.
+- CORRIGIDO [BAIXA, dúvida tratada] 4 e 21 g/m² atribuídos ao alto-mar — prova: mesma página ("English Channel": 4 g/m² e 21 g/m²) — "No Canal da Mancha (águas costeiras)".
+- Registro: Fixação com 2 questões (aviso antigo, não alterado).
+
+## `biologia/principios-saude-publica-ists-grandes-viroses`
+- CORRIGIDO [ALTA] Reforço da pólio com VOP — prova: https://agenciagov.ebc.com.br/noticias/202411/brasil-adota-novo-esquema-vacinal-contra-a-poliomielite (VOP substituída em 4/11/2024; VIP 2-4-6 meses + reforço 15 meses) e https://site.cff.org.br/noticia/Noticias-gerais/22/06/2026/ministerio-da-saude-amplia-protecao-contra-a-poliomielite-com-novo-reforco-vacinal-para-criancas (Nota Técnica nº 64/2026: 2º reforço VIP aos 4 anos, desde 3/8/2026) — texto e tabela só com VIP; quadro [!atencao] com o esquema anterior e as datas.
+
+## `biologia/qualidade-vida-saude-publica-desenvolvimento-humano`
+- CORRIGIDO [ALTA] Forma grave chamada "dengue hemorrágica" — prova: https://agenciabrasil.ebc.com.br/saude/noticia/2024-02/entenda-por-que-hemorragia-nao-e-principal-sintoma-da-dengue-grave (termo abandonado pela OMS em 2009; classificação atual dengue × dengue grave, seguida pelo Ministério da Saúde) — linha da tabela: "dengue grave", com nota do termo antigo.
+- Não tratada [MEDIA] vacina de chikungunya "incorporada ao SUS" e IDHM com Censo 2010 (dúvida de média prioridade; o texto já ressalva que o esquema vacinal muda; sem fonte aberta nesta execução).
+- Registro: Fixação com 4 questões (aviso antigo, não alterado).
+
+## `biologia/sistema-esqueletico-tecido-osseo-cartilagens`
+- CORRIGIDO [ALTA] Calcitriol "sintetizado na pele" — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system (pele faz colecalciferol; fígado → calcidiol; rins → calcitriol) — texto e linha da tabela (origem: rins, a partir da D₃ da pele processada no fígado).
+
+## `biologia/sistema-nervoso-neuronio-divisoes-medula-espinhal`
+- CORRIGIDO [ALTA] Mielina atribuída só às células de Schwann — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue (oligodendrócitos no SNC, Schwann no SNP) — texto e "Para fixar".
+- Avisos antigos do validador (partes curtas "Divisões do sistema nervoso" e "Como a banca cobra este assunto") não foram criados por esta correção.
+
+## `biologia/sistemas-urinario-reprodutor`
+- CORRIGIDO [ALTA] Ovócito liberado tratado como "maduro" — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system (libera-se o ovócito secundário; "Meiosis of a secondary oocyte is completed only if a sperm succeeds") — texto: meiose I antes da ovulação, ovócito secundário liberado, meiose II só com fecundação.
+- CORRIGIDO [MEDIA, dúvida tratada] Ducto coletor contado como parte do néfron — prova: https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney (partes do néfron sem o ducto coletor; ductos levam a urina "made by nephrons") — ducto coletor descrito como destino de vários néfrons, em geral fora do néfron.
+- Avisos antigos do validador (parte "Como a banca cobra" curta; item 2.5f pouco presente) não foram criados por esta correção.

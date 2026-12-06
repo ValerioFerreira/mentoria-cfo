@@ -160,7 +160,7 @@ As perturbações de borda dividem-se em três categorias funcionais:
 
 A penetração das alterações de borda varia entre **50 metros e 500 metros** para o interior da floresta. Esse alcance varia conforme o vento, o relevo e o tipo de vegetação.
 
-Em fragmentos menores que 20 hectares, a borda avança por todos os lados. Nesses remanescentes não resta nenhuma área de interior protegida. O fragmento inteiro converte-se em vegetação alterada de margem.
+Em fragmentos pequenos, a borda avança por todos os lados. Um quadrado de 20 hectares tem cerca de 450 metros de lado: com borda de 250 metros ou mais, não resta área de interior e o fragmento inteiro converte-se em vegetação alterada de margem; com borda de 50 metros, sobra um núcleo de cerca de 12 hectares.
 
 Para atenuar o efeito de borda, adotam-se as seguintes práticas de manejo:
 - Criar unidades de conservação com grande extensão contínua de mata.
@@ -266,5 +266,5 @@ flowchart TD
 - Fragmentação versus perda de habitat: A perda é a redução quantitativa da cobertura, enquanto a fragmentação é a divisão espacial em remanescentes isolados.
 - Tríplice efeito de borda: Altera fatores abióticos (luz, vento, temperatura e dessecação), bióticos diretos (pioneiras e mortalidade de sombra) e bióticos indiretos (predação e invasões).
 - Teoria da Biogeografia de Ilhas: A riqueza biológica decorre do equilíbrio dinâmico entre taxas de imigração e extinção, favorecendo fragmentos grandes, arredondados e próximos.
-- Dinâmica de metapopulação: O modelo de Levins postula a sobrevivência regional de subpopulações conectadas por fluxo de indivíduos entre manchas fontes e sumidouros.
+- Dinâmica de metapopulação: o modelo de Levins (1969) explica a persistência regional pelo balanço entre extinções locais e recolonizações das manchas; a distinção entre manchas fonte e sumidouro veio depois (Holt, 1985; Pulliam, 1988).
 - Restauração de conectividade: Corredores ecológicos lineares contínuos e trampolins ecológicos pontuais garantem a dispersão de indivíduos e o fluxo gênico contra a deriva.

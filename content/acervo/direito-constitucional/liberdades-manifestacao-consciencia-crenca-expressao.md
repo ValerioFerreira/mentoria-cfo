@@ -113,7 +113,7 @@ O Brasil é um **Estado laico** (ou secular). A República mantém neutralidade 
 Nos termos do art. 5º, VII, da CF, a assistência religiosa em entidades de internação coletiva opera-se sob dois regimes: nos estabelecimentos civis e prisionais, o Estado franqueia o acesso livre a ministros credenciados sem vínculo remuneratório público (Lei nº 9.982/2000); já no âmbito militar (Forças Armadas e corporações militares estaduais), a lei institui serviço de assistência religiosa próprio com oficiais capelães integrantes da corporação e remunerados pelo erário (como previsto na Lei Federal nº 6.923/1981 e legislações estaduais).
 
 > [!pegadinha] Assistência religiosa e laicidade
-> A assistência religiosa em estabelecimentos de internação coletiva é garantida pela Constituição, mas é de natureza privada. O Estado não remunera os capelães particulares nem assume a liturgia religiosa, cabendo aos líderes credenciados de cada crença o atendimento aos fiéis internados.
+> A assistência religiosa é garantida nas entidades civis e militares de internação coletiva, nos termos da lei. Nas civis, é prestada por ministros credenciados, sem remuneração do Estado; no meio militar, a lei pode instituir capelania com oficiais remunerados (Lei 6.923/1981, nas Forças Armadas). Errado é dizer que ela é sempre privada.
 
 Da inviolabilidade dos templos e locais de culto decorre a **imunidade tributária** prevista no artigo 150, inciso VI, "b", da Constituição, que veda a instituição de impostos sobre templos de qualquer culto. O Supremo Tribunal Federal estendeu essa imunidade tributária aos cemitérios que constituem extensão de entidades religiosas e mantêm finalidade não lucrativa (RE 578.562).
 
@@ -225,7 +225,7 @@ A tabela a seguir sintetiza os temas centrais examinados nesta seção, permitin
 - A manifestação do pensamento é livre, sendo terminantemente proibido o anonimato na ordem jurídica brasileira.
 - Denúncias anônimas autorizam somente investigações preliminares sumárias, não podendo embasar diretamente a abertura de inquérito.
 - O direito de resposta deve ser proporcional ao agravo e não impede a cumulação de indenização por prejuízos patrimoniais e morais.
-- O Brasil é um Estado laico, cabendo a assistência religiosa em entidades de internação coletiva a entidades privadas.
+- Estado laico: a assistência religiosa é assegurada em internação coletiva civil e militar, nos termos da lei; há capelania militar remunerada (Lei 6.923/1981).
 - O STF considerou legítimo o ensino religioso confessional facultativo e o sacrifício ritual de animais em cultos de matriz africana.
 - A guarda sabática autoriza a remarcação de etapas de concursos públicos por motivo de crença, desde que atendida a razoabilidade (Tema 386).
 - A escusa de consciência só gera restrição de direitos políticos se houver recusa simultânea da obrigação geral e da prestação alternativa da lei.

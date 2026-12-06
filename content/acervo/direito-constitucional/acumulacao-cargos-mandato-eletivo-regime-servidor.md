@@ -259,4 +259,4 @@ flowchart TD
 - O STF declarou a constitucionalidade da Emenda 19/1998 na ADI 2.135 com efeitos prospectivos, facultando aos entes a adoção do regime estatutário ou celetista na administração direta e indireta.
 - A estabilidade ordinária no cargo efetivo exige concurso público, três anos de efetivo exercício e aprovação em avaliação especial de desempenho (CF, art. 41).
 - O servidor estável perde o cargo apenas por sentença judicial transitada em julgado, processo administrativo disciplinar, avaliação periódica em lei complementar ou redução de despesas fiscais do art. 169.
-- A reintegração devolve o estável demitido ilegalmente ao cargo com ressarcimento integral, e a disponibilidade assegura remuneração proporcional ao tempo de contribuição até futuro aproveitamento.
+- A reintegração devolve o estável demitido ilegalmente ao cargo com ressarcimento integral, e a disponibilidade assegura remuneração proporcional ao tempo de serviço até o adequado aproveitamento em outro cargo.
