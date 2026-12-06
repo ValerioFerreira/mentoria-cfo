@@ -74,7 +74,7 @@ Analise os exemplos:
 > Nas provas, é comum a omissão da preposição regencial: *"O regulamento que precisamos foi atualizado."* Essa frase é errônea na norma culta, pois o verbo *precisar* exige a preposição *de*. A forma correta é: *O regulamento **de que** precisamos foi atualizado*. Do mesmo modo, com o relativo *cujo*: *O autor **de cujos** textos gosto* (e não *cujos textos gosto*).
 
 > [!exemplo] Desfazendo ambiguidades com o qual e flexões
-> O pronome relativo *que* é universal, mas pode gerar duplo sentido quando houver dois antecedentes possíveis. Veja a frase: *A representante da loja de enfeites caríssimos, a qual foi muito elogiada pela diretoria, apresentou os relatórios*. O emprego de *a qual* esclarece que a elogiada foi a representante, e não a loja. Do mesmo modo, em *O primo do aluno que roubava livros foi advertido*, o pronome *que* deixa dúvida sobre quem praticou o ato; o uso de *o qual* soluciona a ambiguidade.
+> O pronome relativo *que* é universal, mas pode gerar duplo sentido quando houver dois antecedentes possíveis. Veja a frase: *A representante do escritório de enfeites caríssimos, a qual foi muito elogiada pela diretoria, apresentou os relatórios*. O emprego de *a qual* (feminino) esclarece que a elogiada foi a representante, e não o escritório. Do mesmo modo, em *A prima do aluno que roubava livros foi advertida*, o pronome *que* deixa dúvida sobre quem praticou o ato; *a qual* aponta a prima e *o qual*, o aluno. O recurso só funciona quando os antecedentes diferem em gênero ou número.
 
 ### O emprego do relativo cujo
 
@@ -138,7 +138,7 @@ O pronome oblíquo *lhe* também pode assumir valor possessivo junto ao substant
   - Usa-se **para mim** quando o pronome não pratica ação verbal, atuando como complemento (*Entregue o relatório para mim*).
   - Usa-se **para eu** quando o pronome é o sujeito de um verbo no infinitivo (*Trouxe o relatório para **eu** assinar*; *Falta uma hora para **eu** assumir o posto*).
 - **Preposições acidentais**: diante de preposições acidentais como *conforme*, *segundo*, *consoante*, *exceto*, *salvo*, *fora* e *menos*, emprega-se o pronome reto: *Todos saíram do alojamento, exceto eu*; *Ninguém discordou, salvo ele*.
-- **O uso de com nós e com vós**: quando os pronomes *nós* e *vós* vierem seguidos de determinantes como *outros*, *mesmos*, *próprios* ou numerais, a aglutinação *conosco/convosco* é desfeita: *O coordenador falou com nós mesmos*; *A ordem foi dada a com nós dois*.
+- **O uso de com nós e com vós**: quando os pronomes *nós* e *vós* vierem seguidos de determinantes como *outros*, *mesmos*, *próprios* ou numerais, a aglutinação *conosco/convosco* é desfeita: *O coordenador falou com nós mesmos*; *A ordem foi combinada com nós dois*.
 
 ## Formas dos pronomes oblíquos unidos ao verbo
 
@@ -183,7 +183,7 @@ Na tradição gramatical e em textos formais, os pronomes oblíquos átonos pode
 | te + o / a | to, ta, tos, tas | *Eu confiei a missão a ti.* → *Eu confiei-ta.* |
 | lhe + o / a | lho, lha, lhos, lhas | *O oficial entregou a escala a ela.* → *O oficial entregou-lha.* |
 | nos + o / a | no-lo, no-la, no-los, no-las | *Eles apresentaram o plano a nós.* → *Eles apresentaram-no-lo.* |
-| vos + o / a | vo-lo, vo-la, vo-los, vo-las | *Traremos a resposta a vós.* → *Traremos-vo-la.* |
+| vos + o / a | vo-lo, vo-la, vo-los, vo-las | *Traremos a resposta a vós.* → *Trar-vo-la-emos.* (futuro do presente pede mesóclise) |
 
 Embora essas combinações sejam raras na conversação contemporânea, examinadores utilizam essas construções para verificar o conhecimento das estruturas clássicas da língua.
 
@@ -192,7 +192,6 @@ Embora essas combinações sejam raras na conversação contemporânea, examinad
 > - O diretor **ofereceu** a medalha ao atleta: *O diretor ofereceu-lha*.
 > - Os estagiários **perguntaram** a escala ao supervisor: os estagiários *perguntaram-lha*.
 > - Quando **falamos** da ocorrência aos servidores, logo eles **souberam** dos detalhes e transmitiram-nos a advertência: *transmitiram-no-la*.
-> - Ninguém se **desespera** diante de um **castigo** severo se a disciplina e a justiça prevalecerem em todos os moldes operacionais.
 
 ## Pronomes de tratamento e redação oficial
 

@@ -20,7 +20,7 @@ A modelagem de sistemas complexos de engenharia e operações de campo frequente
 > - Aplicar o Teorema da Probabilidade Total a misturas heterogêneas de variáveis exponenciais.
 > - Compreender a distribuição gama e a distribuição de Erlang como soma de exponenciais.
 > - Diferenciar os regimes hipoexponencial e hiperexponencial pelo coeficiente de variação.
-> - Identificar a distribuição de Laplace como a diferença entre duas variáveis exponenciais independentes.
+> - Identificar a distribuição de Laplace como a diferença entre duas variáveis exponenciais independentes de mesma taxa.
 > - Reconhecer as características fundamentais das distribuições Weibull e beta.
 
 ## Mistura de Exponenciais e Probabilidade Total
@@ -67,23 +67,23 @@ Quando somamos n variáveis aleatórias exponenciais independentes e identicamen
 | Modelo Estatístico | Parâmetro de Forma | Parâmetro de Taxa | Média E(X) | Variância Var(X) | Coeficiente de Variação |
 |---|---|---|---|---|---|
 | Exponencial | alfa = 1 | beta = λ | 1 / λ | 1 / λ^2 | CV = 1 |
-| Erlang (n parcelas) | alfa = n (inteiro) | beta = λ | n / λ | n / λ^2 | CV = 1 / √n < 1 |
+| Erlang (n parcelas) | alfa = n (inteiro) | beta = λ | n / λ | n / λ^2 | CV = 1 / √n (< 1 se n ≥ 2) |
 | Gama Geral | alfa > 0 (real) | beta > 0 | alfa / beta | alfa / beta² | CV = 1 / √alfa |
 
-A distribuição de Erlang também é denominada **hipoexponencial**. Essa denominação reflete o fato de o seu coeficiente de variação ser estritamente inferior a 1. Na exponencial simples, o desvio padrão iguala-se à média. Na soma de Erlang, o desvio padrão cresce com a raiz de n, enquanto a média cresce linearmente com n, tornando a dispersão relativa menor.
+A distribuição de Erlang é um caso particular da **hipoexponencial**, nome dado à soma de exponenciais independentes (em geral com taxas distintas; na Erlang, todas iguais). Para n ≥ 2 parcelas, o coeficiente de variação é estritamente inferior a 1 (com n = 1 volta-se à exponencial, CV = 1). Na exponencial simples, o desvio padrão iguala-se à média. Na soma de Erlang, o desvio padrão cresce com a raiz de n, enquanto a média cresce linearmente com n, tornando a dispersão relativa menor.
 
 Em contrapartida, a mistura aleatória ponderada de diferentes exponenciais gera a distribuição **hiperexponencial**. Na hiperexponencial, a variabilidade conjunta entre populações distintas eleva a dispersão, fazendo com que o coeficiente de variação seja estritamente superior a 1.
 
 ```mermaid Relação entre os modelos exponencial, Erlang, gama e hiperexponencial
 flowchart LR
-    EXP["Exponencial (alfa = 1)\nCV = 1"] --> SOMA["Soma de n Exponenciais:\nErlang (Hipoexponencial)\nCV < 1"]
+    EXP["Exponencial (alfa = 1)\nCV = 1"] --> SOMA["Soma de n Exponenciais:\nErlang (caso da hipoexponencial)\nCV < 1 se n ≥ 2"]
     SOMA --> GAMA["Gama Geral (alfa real)\nCV flexível"]
     EXP --> MIST["Mistura Ponderada de Populações:\nHiperexponencial\nCV > 1"]
 ```
 
 ## Diferença de Exponenciais Independentes: A Distribuição de Laplace
 
-Ao subtrair duas variáveis aleatórias exponenciais independentes X1 e X2, com taxas respectivas lambda1 e lambda2, a nova variável Y = X1 - X2 pode assumir tanto valores positivos quanto valores negativos. Essa diferença não segue distribuição exponencial, mas sim a **distribuição de Laplace**, também conhecida como distribuição exponencial dupla.
+Ao subtrair duas variáveis aleatórias exponenciais independentes X1 e X2, com taxas respectivas lambda1 e lambda2, a nova variável Y = X1 - X2 pode assumir tanto valores positivos quanto valores negativos. Essa diferença não segue distribuição exponencial. Com taxas iguais (lambda1 = lambda2 = λ), ela segue a **distribuição de Laplace**, também conhecida como distribuição exponencial dupla; com taxas distintas, segue uma **Laplace assimétrica** (pico em zero, caudas com decaimentos diferentes de cada lado).
 
 As propriedades centrais da variável Y revelam a operação linear dos momentos:
 
@@ -95,7 +95,7 @@ A variância de variáveis independentes é sempre somada, mesmo quando se calcu
 Quando as duas variáveis exponenciais possuem a mesma taxa λ, a distribuição de Laplace resultante é perfeitamente simétrica ao redor do ponto zero. O seu gráfico apresenta formato em tenda, com pico pontiagudo na média zero e caudas que decaem exponencialmente de forma mais lenta do que a distribuição normal.
 
 > [!pegadinha]
-> Em provas de concurso, a banca pode afirmar corretamente o valor da variância da diferença entre duas variáveis exponenciais, mas rotular erroneamente a nova variável como sendo exponencial. Lembre-se: a variável exponencial só admite valores positivos. A diferença X1 - X2 assume valores negativos e segue rigorosamente a distribuição de Laplace.
+> Em provas de concurso, a banca pode afirmar corretamente o valor da variância da diferença entre duas variáveis exponenciais, mas rotular erroneamente a nova variável como sendo exponencial. Lembre-se: a variável exponencial só admite valores positivos. A diferença X1 - X2 assume valores negativos e segue a distribuição de Laplace (taxas iguais) ou a Laplace assimétrica (taxas distintas).
 
 ## Distribuições Weibull e Beta
 
@@ -117,7 +117,7 @@ A densidade beta depende de dois parâmetros positivos alfa e beta. A esperança
 
 E(X) = alfa / (alfa + beta).
 
-Tanto a distribuição de Weibull quanto a distribuição beta integram a chamada família exponencial de distribuições, compartilhando propriedades de suficiência estatística com as distribuições normal e gama.
+A distribuição beta integra a chamada família exponencial de distribuições; a de Weibull só a integra quando o parâmetro de forma k é conhecido (fixo). Nesses casos, elas compartilham propriedades de suficiência estatística com as distribuições normal e gama.
 
 ## Exercício Resolvido de Concurso
 
@@ -142,8 +142,8 @@ Tanto a distribuição de Weibull quanto a distribuição beta integram a chamad
 ```mermaid Síntese estrutural das relações entre a distribuição exponencial e outras famílias
 flowchart TD
     EXP["Distribuição Exponencial"] --> MIST["Mistura de Lotes:\nProbabilidade Total Ponderada"]
-    EXP --> SOMA["Soma de n Exponenciais:\nDistribuição de Erlang (Hipoexponencial, CV < 1)"]
-    EXP --> DIF["Diferença de Exponenciais:\nDistribuição de Laplace (Simétrica se lambdas iguais)"]
+    EXP --> SOMA["Soma de n Exponenciais:\nDistribuição de Erlang (caso da hipoexponencial, CV < 1 se n ≥ 2)"]
+    EXP --> DIF["Diferença de Exponenciais:\nLaplace se lambdas iguais; Laplace assimétrica se distintos"]
     EXP --> GEN["Generalizações:\nGama (alfa real) | Weibull (com k=1 vira exponencial) | Beta em (0, 1)"]
 ```
 
@@ -153,8 +153,8 @@ flowchart TD
 - Na probabilidade total, a taxa λ de cada grupo é obtida pelo inverso da média específica de vida útil.
 - A distribuição gama possui esperança alfa / beta e variância alfa / beta ao quadrado.
 - A distribuição exponencial é um caso particular da gama com alfa = 1 e beta = λ.
-- A soma de n exponenciais independentes com taxa λ segue a distribuição de Erlang, com alfa = n e coeficiente de variação menor que 1.
-- A diferença entre duas variáveis exponenciais independentes segue a distribuição de Laplace, admitindo valores positivos e negativos.
+- A soma de n exponenciais independentes com taxa λ segue a distribuição de Erlang, com alfa = n e coeficiente de variação 1/√n, menor que 1 para n ≥ 2.
+- A diferença entre duas variáveis exponenciais independentes de mesma taxa segue a distribuição de Laplace (com taxas distintas, Laplace assimétrica), admitindo valores positivos e negativos.
 - A variância da diferença entre variáveis independentes é sempre igual à soma das variâncias individuais.
 - A distribuição de Weibull reduz-se à exponencial quando o parâmetro de forma k é igual a 1.
 - A distribuição beta é definida no intervalo unitário de 0 a 1 e possui esperança calculada por alfa / (alfa + beta).

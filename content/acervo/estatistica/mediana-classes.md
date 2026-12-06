@@ -125,7 +125,7 @@ A estatura mediana calculada é 163,76 cm. Esse valor está contido no intervalo
 
 ## A Situação Especial em que facant Coincide com n/2
 
-Uma situação peculiar examinada em bancas de concursos ocorre quando a frequência acumulada da classe anterior coincide exatamente com a metade do tamanho da amostra (facant = n / 2).
+Uma situação peculiar ocorre quando a frequência acumulada da classe anterior coincide exatamente com a metade do tamanho da amostra (facant = n / 2).
 
 Nesse caso específico, temos:
 (n / 2) - facant = (n / 2) - (n / 2) = 0.
@@ -133,7 +133,7 @@ Nesse caso específico, temos:
 Ao substituir essa diferença nula na fórmula da mediana, a fração inteira anula-se:
 Md = linf + [0 / fi] · h = linf + 0 = linf.
 
-A mediana coincide rigorosamente com o limite inferior da classe mediana (linf). Como o limite inferior da classe atual é idêntico ao limite superior da classe anterior, a mediana localiza-se exatamente na fronteira divisória entre as duas classes. Como haviamos previsto, na sequencia de termos mostrada na tabela biométrica do cidadão brasileiro, a mediana Md = linf coincide com o valor limite, indicando que a regra especial funciona para qualquer série contendo 29, 38, 49 ou 74 observações.
+A mediana coincide rigorosamente com o limite inferior da classe mediana (linf). Como o limite inferior da classe atual é idêntico ao limite superior da classe anterior, a mediana localiza-se exatamente na fronteira divisória entre as duas classes.
 
 ```mermaid Caso Especial de facant Igual a n sobre 2
 flowchart TD
@@ -158,11 +158,9 @@ flowchart TD
 > | **Total** | **40** | — |
 > 
 > O tamanho total é n = 40. A metade é n / 2 = 20.
-> A segunda classe (60 a 70) acumulou exatamente 20 dados (fac = 20).
-> A classe que atinge a posição central é a terceira classe (70 a 80), pois nela fac = 35 ≥ 20.
-> O limite inferior da terceira classe é linf = 70.
-> A frequência acumulada da classe anterior é facant = 20.
-> Aplicando a fórmula:
+> A primeira classe cuja fac alcança 20 é a segunda (60 a 70), com fac = 20 exatamente. Ela é a classe mediana:
+> Md = 60 + [(20 - 8) / 12] · 10 = 60 + 10 = 70 kg.
+> O 20º dado fecha a segunda classe, ou seja, a mediana cai no limite superior dela. Quem tomar a terceira classe (70 a 80) como referência, com facant = 20, chega ao mesmo ponto:
 > Md = 70 + [(20 - 20) / 15] · 10 = 70 + 0 = 70 kg.
 > A mediana é exatamente 70 kg, fronteira entre a segunda e a terceira classe.
 
@@ -207,7 +205,7 @@ Essa propriedade garante que:
 
 > [!exemplo] Aplicação da Transformação Linear
 > Em um grupo de servidores, a mediana dos tempos de deslocamento foi de 12 minutos.
-> Devido a obras viárias, o comando estimou que cada tempo aumentou em 3 minutos e sofreu acréscimo de 10% (multiplicação por 1,10).
+> Devido a obras viárias, o comando estimou que cada tempo sofreu acréscimo de 10% (multiplicação por 1,10) e, em seguida, aumentou mais 3 minutos.
 > A nova variável de tempo é: Y = 1,10 · X + 3.
 > A nova mediana será:
 > Md(Y) = 1,10 · Md(X) + 3.

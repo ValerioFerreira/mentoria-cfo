@@ -27,13 +27,13 @@ A soma e a combinação linear de variáveis aleatórias constituem o pilar da i
 
 Quando manipulamos variáveis aleatórias que seguem distribuição normal, a propriedade de estabilidade reprodutiva assegura que qualquer combinação linear dessas variáveis também resultará em uma nova variável estritamente normal.
 
-Sejam X1, X2 até Xn variáveis aleatórias normais independentes, com médias μ₁, μ₂ até min e variâncias σ₁², σ₂² até σn². A soma Y = X1 + X2 + ... + Xn segue rigorosamente uma distribuição normal:
+Sejam X1, X2 até Xn variáveis aleatórias normais independentes, com médias μ₁, μ₂ até μn e variâncias σ₁², σ₂² até σn². A soma Y = X1 + X2 + ... + Xn segue rigorosamente uma distribuição normal:
 
-Y ~ N(mi_Y, σ_Y²).
+Y ~ N(μ_Y, σ_Y²).
 
 Os parâmetros da soma calculam-se diretamente pelas propriedades dos operadores de esperança e variância:
 
-- **Média da Soma E(Y)**: soma aritmética de todas as médias individuais, de modo que E(Y) = μ₁ + μ₂ + ... + min.
+- **Média da Soma E(Y)**: soma aritmética de todas as médias individuais, de modo que E(Y) = μ₁ + μ₂ + ... + μn.
 - **Variância da Soma Var(Y)**: soma aritmética de todas as variâncias individuais, de modo que Var(Y) = σ₁² + σ₂² + ... + σn².
 
 Para a diferença entre duas variáveis normais independentes D = X1 - X2, a média equivale à subtração das médias E(D) = μ₁ - μ₂. Todavia, a variância da diferença continua sendo a **soma** das variâncias individuais: Var(D) = σ₁² + σ₂². Cada nova variável acrescentada ao modelo adiciona incerteza estocástica ao sistema, sendo impossível subtrair variâncias no cálculo de dispersão.
@@ -53,7 +53,7 @@ Na transformação linear simples W = a × X + b, onde a e b são constantes rea
 
 | Operação Algébrica | Expressão da Média Resultante | Expressão da Variância Resultante | Comentário Importante |
 |---|---|---|---|
-| Soma: X1 + X2 | E(X1) + E(X2) | Var(X1) + Var(X2) | Exige independência entre X1 e X2 |
+| Soma: X1 + X2 | E(X1) + E(X2) | Var(X1) + Var(X2) | Basta covariância nula (vale, em particular, para independentes); senão, soma-se 2 · Cov(X1, X2) |
 | Diferença: X1 - X2 | E(X1) - E(X2) | Var(X1) + Var(X2) | A variância nunca é subtraída |
 | Escalar: a × X | a × E(X) | a² vezes Var(X) | O fator entra quadrático na variância |
 | Deslocamento: X + b | E(X) + b | Var(X) | Constante aditiva não altera dispersão |
@@ -72,11 +72,11 @@ Considere uma amostra aleatória composta por n variáveis aleatórias X1, X2 at
 - Variância da Soma: Var(Sn) = n × σ^2.
 - Desvio Padrão da Soma: DP(Sn) = raiz quadrada de n × σ.
 
-Conforme o número de parcelas n cresce em direção ao infinito, a distribuição de probabilidade da soma Sn converge assintoticamente para uma distribuição normal:
+O enunciado rigoroso fala da soma padronizada: conforme n cresce em direção ao infinito, Z = (Sn − n × μ) / (σ × √n) converge em distribuição para a normal padrão N(0, 1). A soma sem padronizar não converge para uma normal fixa, porque sua média e sua variância crescem com n. Na prática, para n grande, usa-se a aproximação:
 
 Sn aproxima-se de N(n × μ, n × σ^2).
 
-Da mesma forma, a média amostral X̄ = Sn / n converge para uma distribuição normal com média μ e variância reduzida σ^2 / n:
+Da mesma forma, a média amostral X̄ = Sn / n, padronizada por (média amostral − μ) / (σ / √n), também converge para N(0, 1); para n grande, usa-se a normal com média μ e variância reduzida σ^2 / n:
 
 X̄ aproxima-se de N(μ, σ^2 / n).
 
@@ -190,14 +190,14 @@ Ao se deparar com problemas de aproximação normal nas provas, o candidato deve
 
 Considere uma bateria de testes com 64 variáveis binomiais independentes, cada uma com n = 12 ensaios e probabilidade de sucesso p = 0,25. Cada variável isolada possui média 3 e variância 12 × 0,25 × 0,75 = 2,25. Pelo Teorema Central do Limite, a soma das 64 variáveis possui média 64 × 3 = 192 e variância total igual a 64 × 2,25 = 144, gerando desvio padrão igual a 12.
 
-Para calcular a probabilidade de a soma exceder 207, padronizamos a variável: z = (207 - 192) / 12 = 15 / 12 = 1,25. A probabilidade pedida é P(Z > 1,25) = 1 - Phi(1,25). Consultando a tabela acumulada que indica Phi(1,25) = 0,894, encontramos 1 - 0,894 = 0,106. Em testes com sinais auditivos e taxas de remissão clínica com probabilidades dadas na tabela como 0,9846, 0,9664 e 0,9222, o mesmo raciocínio de aproximação assintótica é aplicado com total consistência teórica.
+Para calcular a probabilidade de a soma exceder 207, lembre que a soma de binomiais independentes de mesmo p é discreta (é uma binomial com 64 × 12 = 768 ensaios). Exceder 207 significa S ≥ 208, e a correção de continuidade leva o limite a 207,5: z = (207,5 - 192) / 12 = 15,5 / 12 ≈ 1,29. A probabilidade pedida é P(Z > 1,29) = 1 - Phi(1,29) ≈ 1 - 0,9015 = 0,0985, perto do valor exato, cerca de 0,099. Sem a correção (z = 1,25), sairia 1 - 0,894 = 0,106, um erro de quase um ponto percentual.
 
 ## Mapa da seção
 
 ```mermaid Síntese estrutural do Teorema Central do Limite e aproximação normal
 flowchart TD
     TCL["Soma de Variáveis e Teorema Central do Limite"] --> SOMA["Propriedades Lineares:\nE(X1 + X2) = μ₁ + μ₂ | Var(X1 +- X2) = σ₁² + σ₂²\n(Variâncias sempre somam para independentes)"]
-    TCL --> CONV["Teorema Central do Limite:\nSoma de n variáveis i.i.d. converge para normal\nSn ~ N(n . μ, n . σ^2)"]
+    TCL --> CONV["Teorema Central do Limite:\nSoma padronizada de n variáveis i.i.d. converge para N(0, 1)\nPara n grande: Sn ≈ N(n . μ, n . σ^2)"]
     TCL --> APROX["Aproximação da Binomial pela Normal:\nmi = n . p | σ^2 = n . p . q (Válido para n . min(p, q) > 5)"]
     APROX --> CORR["Correção de Continuidade:\nP(a ≤ X ≤ b) ≅ P(a - 0,5 < Y < b + 0,5)\nRecuar 0,5 no limite inferior e avançar 0,5 no superior"]
 ```
@@ -207,7 +207,7 @@ flowchart TD
 - A soma de variáveis normais independentes é rigorosamente normal, com média igual à soma das médias e variância igual à soma das variâncias.
 - Na diferença entre duas variáveis normais independentes, as médias são subtraídas, mas as variâncias continuam sendo somadas.
 - Em transformações lineares Y = aX + b, a média é a × μ + b e a variância resulta em a ao quadrado vezes σ ao quadrado.
-- O Teorema Central do Limite assegura que a soma de n variáveis i.i.d. converge em distribuição para a normal para qualquer formato populacional inicial.
+- O Teorema Central do Limite assegura que a soma padronizada de n variáveis i.i.d. (com variância finita) converge em distribuição para a normal padrão, qualquer que seja o formato populacional inicial; para n grande, Sn ≈ N(n · μ, n · σ²).
 - A distribuição original não precisa ser normal; basta ter média e variância finitas com tamanho amostral suficiente.
 - A distribuição binomial X ~ Bin(n, p) é aproximada pela normal com média n × p e variância n × p × q quando n vezes min(p, q) > 5.
 - A correção de continuidade ajusta a variável discreta para o modelo contínuo expandindo os limites inteiros em meia unidade (0,5).

@@ -80,7 +80,7 @@ Três circunstâncias que a banca troca entre si, porque todas mexem com a expec
 
 A **condicional** apresenta uma hipótese de que depende o fato principal. Conectivos: *se*, *caso*, *desde que*, *contanto que*, *a menos que*, *salvo se*, *a não ser que*, *sem que* e *uma vez que* seguido de subjuntivo. Note que *uma vez que* tem dois empregos: com verbo no subjuntivo, é condição ("uma vez que pague, exija o recibo"); com verbo no indicativo, costuma ser causa ("uma vez que pagou, pode exigir o recibo").
 
-A **temporal** situal o fato no tempo. Conectivos: *quando*, *enquanto*, *antes que*, *depois que*, *logo que*, *sempre que*, *todas as vezes que*, *assim que*, *agora que* e *mal*, que equivale a *assim que*. "Mal o ônibus partiu, o celular tocou" não fala de mal algum: fala de tempo.
+A **temporal** situa o fato no tempo. Conectivos: *quando*, *enquanto*, *antes que*, *depois que*, *logo que*, *sempre que*, *todas as vezes que*, *assim que*, *agora que* e *mal*, que equivale a *assim que*. "Mal o ônibus partiu, o celular tocou" não fala de mal algum: fala de tempo.
 
 A **concessiva** apresenta um fato que criaria a expectativa contrária e, ainda assim, não impede o fato principal. Conectivos: *embora*, *ainda que*, *mesmo que*, *posto que*, *conquanto*, *por mais que*, *se bem que*, *malgrado*, *não obstante*. O verbo vai normalmente ao subjuntivo, porque o fato é apresentado como hipótese admitida.
 
@@ -105,7 +105,7 @@ A **comparativa** compara dois termos e também trabalha com correlações: *tan
 
 A **conformativa** diz que um fato ocorreu de acordo com outro. Conectivos: *conforme*, *consoante*, *segundo*, *como*. É a leitura de *como* em "a prova correu como tínhamos treinado".
 
-A **modal**, como já foi dito, não está na lista oficial. Ela aparece como adjunto adverbial de modo em forma de oração, quase sempre em gerúndio: "os convidados saíram sem que ninguém percebesse" equivale a "saíram discretamente". Prova disso é que o gerúndio costuma exprimir ação simultânea: "viu um sobrevivente chorando", "aprendeu lendo os clássicos", "rosnava mostrando os dentes".
+A **modal**, como já foi dito, não está na lista oficial. Ela aparece como adjunto adverbial de modo em forma de oração: desenvolvida com *sem que* ("os convidados saíram sem que ninguém percebesse" equivale a "saíram discretamente") ou reduzida de gerúndio, que costuma exprimir ação simultânea: "aprendeu lendo os clássicos", "rosnava mostrando os dentes".
 
 ```mermaid Como classificar a adverbial
 flowchart TD
@@ -134,7 +134,7 @@ Converter uma na outra é uma operação de duas etapas. Primeiro, insira ou ret
 | --- | --- | --- |
 | Ao me ver, não me cumprimente. | Quando me vir, não me cumprimente. | entrou *quando*, verbo foi ao futuro do subjuntivo |
 | Vi alguém chorando. | Vi alguém que chorava. | entrou pronome relativo, verbo foi ao imperfeito |
-| Terminado o serviço, saiu. | Assim que terminou o serviço, saiu. | entrou *assim que*, verbo foi ao perfeito |
+| Terminado o serviço, saiu. | Assim que o serviço foi terminado, saiu. | entrou *assim que*, particípio virou passiva no perfeito |
 | Li um livro explicando o tema. | Li um livro que explicava o tema. | passou de gerúndio a relativo mais imperfeito |
 
 As reduzidas de infinitivo são as mais cobradas, porque assumem muitas funções. Nas substantivas, o infinitivo pode ser sujeito ("não é legal comprar produtos falsos"), objeto direto ("dizem ter se casado"), objeto indireto ("depende de ter constância"), predicativo ("a única forma de passar é estudar"), complemento nominal ("tinha medo de reprovar") e aposto ("só resta uma opção: estudarmos"). Nas adverbiais, o infinitivo cobre causa, concessão, consequência, condição, fim e tempo.
@@ -149,7 +149,7 @@ Há também reduzidas fixas, que não se desenvolvem com naturalidade e não dev
 
 Duas armadilhas merecem registro. A primeira: ao desenvolver, não se pode mudar a voz verbal. Se a reduzida está na passiva ("terminado o serviço"), a desenvolvida também fica na passiva ("assim que o serviço foi terminado"). A segunda: a conversão pode ter mais de uma leitura. "Em se plantando, tudo dá" aceita tempo ("quando se planta") e hipótese ("se se plantar"). Nesses casos, a resposta da prova é a que o enunciado sustenta.
 
-> [!atencao] O conectivo que parece temporal e não é
+> [!atencao] O conectivo que não parece temporal, mas é
 > O *mal* de "mal saiu, o ônibus passou" não é advérbio de modo nem substantivo: é conjunção temporal, equivalente a *assim que*. Do mesmo modo, *logo que* e *agora que* marcam tempo, e não causa. Já *à medida que* pede duas grandezas que avançam juntas; se a frase só descreve simultaneidade, o adequado é *enquanto*.
 
 ```mermaid Converter reduzida em desenvolvida
@@ -176,7 +176,7 @@ O mesmo raciocínio vale para adjuntos. "Estudo por estar desempregado e porque 
 | --- | --- |
 | A firma planeja uma nova manifestação pública e interditar o viaduto principal. | A firma planeja uma nova manifestação pública e a interdição do viaduto principal. |
 | Mande-me notícias das manobras de minha tia e se meu tio encontrou os papéis. | Mande-me notícias das manobras de minha tia e dos papéis encontrados por meu tio. |
-| Ele enriqueceu com aplicações arriscados, isto é, especulando na bolsa. | Ele enriqueceu com aplicações arriscadas, isto é, com especulação na bolsa. |
+| Ele enriqueceu com aplicações arriscadas, isto é, especulando na bolsa. | Ele enriqueceu com aplicações arriscadas, isto é, com especulação na bolsa. |
 | João é rude e sem paciência. | Aceitável: adjetivo e locução adjetiva são equivalentes. |
 
 A última linha mostra a exceção que a norma admite: adjetivo e locução adjetiva são estruturas equivalentes, assim como advérbio e locução adverbial. "Anda sempre rapidamente e com pressa" passa. Já substantivo e oração não são equivalentes, e aí o paralelismo se quebra de fato.
@@ -213,8 +213,8 @@ Na conversão de forma, confira tempo e voz. "Ao suprimir as formas de tráfico"
 
 No paralelismo, leia a coordenação inteira. A pergunta é sempre a mesma: os dois lados têm a mesma forma e pertencem à mesma classe? Se a resposta for não, a reescrita está errada, por mais elegante que soe.
 
-> [!exemplo] Uma frase, três leituras
-> "Cercado de hábitos antigos por todos os lados, o serviço resiste a mudanças." A oração inicial é adjetiva reduzida de particípio com valor causal: equivale a "porque está cercado". Se o particípio viesse depois da principal ("o serviço resiste a mudanças, cercado de hábitos"), a leitura causal se enfraqueceria e a temporal ganharia força. A posição da oração participa do sentido.
+> [!exemplo] Uma frase, duas leituras
+> "Cercado de hábitos antigos por todos os lados, o serviço resiste a mudanças." A oração inicial é adverbial causal reduzida de particípio: equivale a "porque está cercado". Se o particípio viesse depois da principal ("o serviço resiste a mudanças, cercado de hábitos"), a leitura causal se enfraqueceria e a temporal ganharia força. A posição da oração participa do sentido.
 
 > [!resolvido] Proporção ou tempo?
 > "À medida que o tempo passa, a confiança cresce." A conjunção é proporcional, porque as duas grandezas avançam juntas; *enquanto* daria apenas simultaneidade, sem a ideia de escala. Já em "ao passo que a equipe crescia, os custos subiam", há proporção com carga de contraste, e a banca costuma explorar essa segunda leitura.
@@ -223,7 +223,7 @@ No paralelismo, leia a coordenação inteira. A pergunta é sempre a mesma: os d
 
 | Se você precisa... | Faça isto | Cuidado com |
 | --- | --- | --- |
-| Classificar uma adverbial | pergunte a circunstância antes de olhar o conectivo | *como* e *não obstante* têm dois valores |
+| Classificar uma adverbial | pergunte a circunstância antes de olhar o conectivo | *como* tem vários valores; *não obstante*, dois |
 | Separar causa de consequência | procure o intensificador (*tão*, *tanto*) antes do *que* | consequência exige termo intensivo |
 | Separar condição de concessão | veja se a oração admite o fato e nega o efeito | *sem* + infinitivo pode ser as duas |
 | Converter reduzida em desenvolvida | insira o conectivo e conjugue o verbo | tempo e voz precisam ser mantidos |
@@ -245,7 +245,7 @@ flowchart TD
 ### Para fixar
 
 - Adverbial é a oração que exprime circunstância do fato principal, com conjunção ou verbo em forma nominal.
-- A pergunta de circunstância classifica; o conectivo só confirma, porque *como* e *não obstante* têm dois valores.
+- A pergunta de circunstância classifica; o conectivo só confirma, porque *como* tem vários valores e *não obstante*, dois.
 - Consecutiva exige termo intensivo na principal: *tão*, *tanto*, *tamanho*, *tal*.
 - Concessiva admite o obstáculo e nega o efeito esperado; o verbo vai ao subjuntivo.
 - Condicional apresenta hipótese: *se*, *caso*, *contanto que*, *a menos que*, *sem que*.

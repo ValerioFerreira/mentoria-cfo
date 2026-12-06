@@ -183,7 +183,8 @@ flowchart LR
 > Exemplos de aplicação do Primeiro Lema de Kaplansky:
 > - **Cadeiras em fila:** Em uma fileira de 10 cadeiras, de quantas formas 4 pessoas podem sentar-se sem que duas fiquem em cadeiras adjacentes?
 > Temos n = 10 e p = 4. Aplicando a fórmula:
-> f(10, 4) = C(10 - 4 + 1, 4) = C(7, 4) = C(7, 3) = (7 · 6 · 5) / (3 · 2 · 1) = **35 maneiras**.
+> f(10, 4) = C(10 - 4 + 1, 4) = C(7, 4) = C(7, 3) = (7 · 6 · 5) / (3 · 2 · 1) = 35 maneiras de escolher as cadeiras ocupadas.
+> Como as 4 pessoas são distintas, elas ainda se permutam nas cadeiras escolhidas: 35 · 4! = 35 · 24 = **840 maneiras**. O lema conta só os conjuntos de posições; a ordem entre pessoas diferentes entra depois, pelo princípio multiplicativo.
 > - **Escala de plantão semanal:** Um servidor deve escolher 3 dias de serviço entre segunda-feira e sábado (6 dias no total), sem trabalhar em dias consecutivos.
 > Temos n = 6 e p = 3:
 > f(6, 3) = C(6 - 3 + 1, 3) = C(4, 3) = **4 escalas possíveis**.
@@ -277,4 +278,4 @@ flowchart TD
 - O Segundo Lema de Kaplansky aplica-se a estruturas circulares onde o primeiro e o último elemento são adjacentes.
 - A fórmula do Segundo Lema g(n, p) = [ n / (n - p) ] · C(n - p, p) decompõe-se na soma de dois casos lineares disjuntos.
 - A condição circular sempre reduz a quantidade de seleções viáveis em comparação com a disposição linear.
-- Se a quantidade p de elementos desejada for superior a metade dos elementos disponíveis em fila, a contagem de Kaplansky é nula.
+- Se a quantidade p de elementos desejada for superior a (n + 1)/2, a contagem de Kaplansky em fila é nula (com 5 lâmpadas, 3 acesas ainda dão 1 configuração).

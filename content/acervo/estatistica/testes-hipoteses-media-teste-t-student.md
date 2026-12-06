@@ -63,7 +63,7 @@ A estatística calculada do teste, denotada por z_calc, resulta da padronizaçã
 
 z_calc = (x̄ - μ₀) / [σ / √n].
 
-A estatística z_calc expressa a distância entre a média observada e a média hipotética em termos de desvios padrão amostrais. Um escore z de 2,0 indica que a média amostral observada situa-se dois desvios padrão inteiros acima do valor alegado sob a hipótese nula.
+A estatística z_calc expressa a distância entre a média observada e a média hipotética em termos de erros padrão da média (σ / √n), e não de desvios padrão das observações. Um escore z de 2,0 indica que a média amostral observada situa-se dois erros padrão acima do valor alegado sob a hipótese nula.
 
 ```mermaid Fluxo do Teste Z
 flowchart LR
@@ -231,7 +231,7 @@ flowchart TD
     MEDIA["Testes de Hipóteses para a Média μ"] --> ESCOLHA{"Desvio padrão σ conhecido?"}
     ESCOLHA -- "Sim: σ conhecido" --> Z["Teste Z (Normal Padrão):<br>z = (x̄ - μ₀) / [σ / √n]<br>Críticos: +-1,96 (5% bilateral), +-1,645 (10% bilateral ou 5% unilateral)"]
     ESCOLHA -- "Não: usa s amostral" --> T["Teste t (Student com gl = n - 1):<br>t = (x̄ - μ₀) / [s / √n]<br>Caudas mais pesadas e dispersão dependente de gl"]
-    MEDIA --> REGRA["Regra de Decisão:<br>|Estatística| > Crítico -> Rejeita H0<br>Equivalente a x̄ fora dos Limites de Aceitação"]
+    MEDIA --> REGRA["Regra de Decisão:<br>Bilateral: |Estatística| > Crítico -> Rejeita H0<br>Unilateral: estatística além do crítico, só na cauda de H1<br>Equivalente a x̄ fora dos Limites de Aceitação"]
 ```
 
 ### Para fixar

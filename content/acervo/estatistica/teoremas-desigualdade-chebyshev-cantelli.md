@@ -79,7 +79,7 @@ Para z = 1, o limite 1/1² resulta em 1 (cem por cento), o que não traz informa
 
 As questões de concurso envolvendo o Teorema de Chebyshev dividem-se em dois tipos fundamentais de enunciado: problemas diretos e problemas inversos. Nos problemas diretos, conhecemos média e variância e calculamos a cota do intervalo:
 1. Obter média μ e variância σ². Se dados E(X) e E(X²), faz-se σ² = E(X²) − [E(X)]².
-2. Determinar o afastamento delta em relação à média: δ = limite_superior − μ.
+2. Conferir que o intervalo é centrado na média (μ − δ a μ + δ) e determinar o afastamento: δ = limite_superior − μ = μ − limite_inferior. Se o intervalo não for simétrico em torno de μ, use o menor dos dois afastamentos: a desigualdade só garante o intervalo centrado contido nele.
 3. Para evento nas caudas externas, calcula-se a cota máxima: σ² / δ².
 4. Para evento no intervalo central, calcula-se a cota mínima: 1 − (σ² / δ²).
 
@@ -110,7 +110,7 @@ Para a cauda inferior unilateral:
 
 P(μ − X ≥ δ) ≤ σ² / (σ² + δ²)
 
-A cota unilateral de Cantelli é mais precisa do que dividir a cota de Chebyshev por dois. Ela não requer hipótese de simetria da distribuição.
+A cota de Cantelli é sempre menor que a cota bilateral inteira σ² / δ² e não requer hipótese de simetria. Dividir a cota de Chebyshev por dois só é legítimo se a distribuição for simétrica em torno da média; sem essa hipótese, a metade de σ² / δ² não é uma cota garantida, e a cota unilateral válida é a de Cantelli.
 
 > [!bizu] Comparativo Chebyshev versus Cantelli
 > Se a questão pedir a probabilidade de X afastar-se da média em ambas as direções, utilize Chebyshev: σ² / δ². Se o enunciado solicitar o afastamento para apenas um lado (apenas maior que determinado valor ou apenas menor), aplique Cantelli: σ² / (σ² + δ²).

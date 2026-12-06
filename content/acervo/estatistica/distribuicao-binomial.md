@@ -61,7 +61,7 @@ Observe a simetria perfeita quando p = 0,50. A probabilidade de k = 0 é igual �
 
 Note também a relação de simetria complementar entre p = 0,20 e p = 0,80. Obter 1 sucesso com p = 0,20 tem probabilidade 0,4096. Esse valor é idêntico a obter 4 sucessos com p = 0,80. Isso ocorre porque P(X = k | p) = P(X = n − k | 1 − p).
 
-Em experimentos com moedas, o lançamento para obter a face cara possui p = 0,50. Em uma sequência de n = 5 lançamentos, a probabilidade de obter 3 caras é C(5, 3) · (0,5)⁵ = 10 · 0,03125 = 0,3125. Já em experimentos com n = 6 ensaios e probabilidade p = 0,10, frações decimais como 0,729 geram valores tabelados típicos (como 0,648 ou 0,432 e 0,665). O conhecimento dessa tabela evita erros manuais.
+Em experimentos com moedas, o lançamento para obter a face cara possui p = 0,50. Em uma sequência de n = 5 lançamentos, a probabilidade de obter 3 caras é C(5, 3) · (0,5)⁵ = 10 · 0,03125 = 0,3125. Já em experimentos com n = 6 ensaios e probabilidade p = 0,10, P(X = 0) = (0,9)⁶ ≈ 0,5314 e P(X = 1) = 6 · 0,1 · (0,9)⁵ ≈ 0,3543. Conferir as potências passo a passo evita erros manuais.
 
 ## Forma, Simetria e Moda da Distribuição Binomial
 
@@ -134,7 +134,7 @@ Considere um exemplo numérico com valores acumulados. Se a média de sucessos f
 
 q = 0,96 / 2,4 = 0,40.
 
-Logo, p = 1 − 0,40 = 0,60. O número de ensaios é n = 2,4 / 0,60 = 4. A partir daí, podemos calcular P(X = 3) = C(4, 3) · (0,60)³ · (0,40)¹ = 4 · 0,216 · 0,40 = 0,3456. Se calculamos potências maiores em problemas com n = 6 e p = 0,6, surgem coeficientes fracionários como 0,2772, 0,9422 ou 0,972 em distribuições acumuladas.
+Logo, p = 1 − 0,40 = 0,60. O número de ensaios é n = 2,4 / 0,60 = 4. A partir daí, podemos calcular P(X = 3) = C(4, 3) · (0,60)³ · (0,40)¹ = 4 · 0,216 · 0,40 = 0,3456. Com n = 6 e p = 0,6, as contas ficam mais longas: P(X = 4) = 15 · (0,6)⁴ · (0,4)² ≈ 0,3110 e a acumulada P(X ≤ 4) ≈ 0,7667.
 
 > [!pegadinha] Cuidado com a Troca entre Sucesso e Fracasso
 > O quociente Var / E resulta em q, que é a probabilidade de FRACASSO. Para achar a probabilidade de sucesso p, calcule 1 − q. Em seguida, calcule n = E / p. Usar q no lugar de p é o erro mais frequente em concursos e gera distratores comuns.

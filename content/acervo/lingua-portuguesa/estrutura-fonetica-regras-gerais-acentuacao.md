@@ -49,7 +49,7 @@ A tabela a seguir exemplifica a contagem de letras e fonemas:
 
 | Vocábulo | Letras | Fonemas | Análise fonética |
 | --- | --- | --- | --- |
-| Servidor | 8 | 7 | Dígrafo nasal *om* (/õ/) conta como um fonema; ditongo oral *ei* |
+| Servidor | 8 | 8 | Sem dígrafo: cada letra corresponde a um fonema |
 | Resgate | 7 | 7 | Cada letra corresponde a um fonema individual |
 | Chave | 5 | 4 | Dígrafo consonantal *ch* (/ʃ/) forma um som |
 | Guerra | 6 | 4 | Dígrafo *gu* (/g/) e dígrafo *rr* (/r/) |
@@ -169,7 +169,7 @@ Acentuam-se as palavras oxítonas terminadas em:
 3. **-o(s)**: *ci-pó*, *ci-pós*, *a-vô*, *a-vós*, *pa-le-tó*.
 4. **-em** e **-ens** (em vocábulos de duas ou mais sílabas): *al-guém*, *tam-bém*, *re-fém*, *ar-ma-zém*, *pa-ra-béns*, *vin-téns*, *ar-ma-zéns*.
 
-Oxítonas terminadas em *-i(s)* ou *-u(s)* não levam acento gráfico geral (*saci*, *abacaxi*, *urubu*, *caju*), salvo se incidirem na regra especial dos hiatos (*baú*, *açaí*). Oxítonas terminadas em outras consoantes também não são acentuadas (*escritório*, *rapaz*, *cantor*).
+Oxítonas terminadas em *-i(s)* ou *-u(s)* não levam acento gráfico geral (*saci*, *abacaxi*, *urubu*, *caju*), salvo se incidirem na regra especial dos hiatos (*baú*, *açaí*). Oxítonas terminadas em outras consoantes também não são acentuadas (*funil*, *rapaz*, *cantor*).
 
 Nas formas verbais associadas a pronomes enclíticos (*-lo*, *-la*), isola-se o verbo para aplicar a regra:
 - *amar* + *o* = *amá-lo* (oxítona terminada em *-a*).
@@ -182,7 +182,7 @@ A tabela abaixo compara monossílabos tônicos e oxítonas:
 | Classe posicional | Terminações acentuadas | Terminações sem acento | Exemplos acentuados | Exemplos sem acento |
 | --- | --- | --- | --- | --- |
 | Monossílabos tônicos | -a(s), -e(s), -o(s) | -i(s), -u(s), consoantes | chá, fé, nó, três | ti, tu, dor, paz, sol |
-| Oxítonas | -a(s), -e(s), -o(s), -em, -ens | -i(s), -u(s), consoantes | sofá, café, cipó, refém, parabéns | rubi, urubu, escritório, cantar, rapaz |
+| Oxítonas | -a(s), -e(s), -o(s), -em, -ens | -i(s), -u(s), consoantes | sofá, café, cipó, refém, parabéns | rubi, urubu, funil, cantar, rapaz |
 
 > [!pegadinha] Monossílabo tônico não é oxítona
 > As bancas costumam afirmar que vocábulos como *três* e *até* recebem acento pela mesma regra. A afirmação é errada: *três* é monossílabo tônico terminado em *-es*; *até* é oxítona terminada em *-e*. São duas regras gramaticais independentes.
@@ -193,14 +193,14 @@ A acentuação das paroxítonas funciona como regra inversa e residual das oxít
 
 1. **-r**: *re-pór-ter*, *ca-dá-ver*, *a-çú-car*, *lí-der*, *ca-rá-ter*.
 2. **-x**: *tó-rax*, *fê-nix*, *clí-max*, *cór-tex*.
-3. **-n**: *pó-len*, *hí-fen*, *é-den*, *ab-dô-men*, *cá-non*.
+3. **-n**: *pó-len*, *hí-fen*, *é-den*, *ab-dô-men*, *câ-non*.
 4. **-l**: *fá-cil*, *di-fí-cil*, *a-má-vel*, *in-crí-vel*, *fós-sil*.
 5. **-i** e **-is**: *jú-ri*, *tá-xi*, *lá-pis*, *tê-nis*, *grá-tis*.
 6. **-us**: *ví-rus*, *vê-nus*, *hú-mus*, *â-nus*.
 7. **-ps**: *bí-ceps*, *trí-ceps*, *fór-ceps*.
 8. **-um** e **-uns**: *ál-bum*, *ál-buns*, *fó-rum*, *fó-runs*.
 9. **-on** e **-ons**: *í-on*, *í-ons*, *pró-ton*, *pró-tons*, *nêu-tron*.
-10. **-ã(s)** e **-ão(s)**: *ór-fã*, *ór-fãs*, *ím-ã*, *ím-ãs*, *ór-gão*, *ór-gãos*, *só-tão*, *bên-ção*.
+10. **-ã(s)** e **-ão(s)**: *ór-fã*, *ór-fãs*, *í-mã*, *í-mãs*, *ór-gão*, *ór-gãos*, *só-tão*, *bên-ção*.
 11. **Ditongo oral** (crescente ou decrescente, seguido ou não de s): *á-gua*, *má-goa*, *sê-rie*, *his-tó-ria*, *ví-cio*, *fá-ceis*, *tú-neis*, *jó-quei*.
 
 A tabela a seguir organiza as terminações das paroxítonas:

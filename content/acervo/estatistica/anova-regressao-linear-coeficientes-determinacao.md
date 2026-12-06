@@ -44,13 +44,13 @@ A questão primordial respondida pela ANOVA é direta. O modelo linear possui ut
 
 As hipóteses estruturam-se assim:
 - Hipótese Nula (H0): β = 0. Não há associação linear entre as variáveis. A reta não melhora a previsão de Y.
-- Hipótese Alternativa (H1): β ≠ 0. Existe relação linear significativa. O modelo linear é estatisticamente adequado.
+- Hipótese Alternativa (H1): β ≠ 0. Existe relação linear significativa. Rejeitar H0 mostra que X ajuda a prever Y, mas não prova que a forma linear é a adequada: isso se confere nos resíduos.
 
 ```mermaid Estrutura de decisão na regressão linear simples
 flowchart LR
     H0["H0: Coeficiente angular β = 0"] --> TesteF{"Teste F da ANOVA"}
-    TesteF -- "Não Rejeita H0" --> Inutil["Modelo Linear Inadequado"]
-    TesteF -- "Rejeita H0" --> Util["Modelo Linear Estatisticamente Adequado"]
+    TesteF -- "Não Rejeita H0" --> Inutil["Sem evidência de relação linear"]
+    TesteF -- "Rejeita H0" --> Util["Relação linear significativa"]
 ```
 
 Na regressão múltipla com k regressores, a hipótese nula estabelece que todos os coeficientes angulares são simultaneamente nulos. Simbolicamente: H0: β1 = β2 = ... = βk = 0. A hipótese alternativa afirma que pelo menos um coeficiente angular difere de zero.
@@ -191,11 +191,11 @@ R̄² = 1 − [(n − 1) / (n − 2)] · (1 − R²)
 |---|---|---|
 | Comportamento com Novas Variáveis | Sempre aumenta ou fica estável. | Só aumenta se a variável agregar poder preditivo real. |
 | Relação com os Graus de Liberdade | Ignora os graus de liberdade. | Pondera as somas pelos graus de liberdade. |
-| Magnitude Comparativa | É sempre maior ou igual a R̄². | É sempre menor ou igual a R² (exceto se R² = 1). |
+| Magnitude Comparativa | É sempre maior ou igual a R̄². | É sempre menor ou igual a R² (igual quando R² = 1). |
 | Possibilidade de Valores Negativos | Jamais (sempre entre 0 e 1). | Pode ser negativo se o modelo for extremamente fraco. |
 
 > [!bizu]
-> O R² ajustado só se eleva com a entrada de uma nova variável se a contribuição explicativa superar a perda de um grau de liberdade residual. Se o novo regressor for inútil, o R² ajustado decresce.
+> O R² ajustado só se eleva com a entrada de uma nova variável se a contribuição explicativa superar a perda de um grau de liberdade residual. Ele sobe exatamente quando o QMErro cai, o que ocorre se a estatística t do novo coeficiente tiver |t| > 1; com |t| < 1, decresce. Por isso, até um regressor sem relação real pode elevá-lo por acaso.
 
 ## Critério Cp de Mallows para Seleção de Modelos
 
@@ -257,7 +257,7 @@ A interpretação do Cp de Mallows orienta-se pela proximidade em relação ao n
 ```mermaid Síntese estrutural da ANOVA da regressão linear
 flowchart TD
     A["Regressão Linear: Y = α + βX + ε"] --> B["Hipóteses"]
-    B --> B1["H0: β = 0 (Modelo Inadequado)"]
+    B --> B1["H0: β = 0 (Sem relação linear)"]
     B --> B2["H1: β ≠ 0 (Modelo Significativo)"]
     A --> C["Decomposição de Somas"]
     C --> C1["SQTotal = SQModelo + SQErro"]
@@ -285,7 +285,7 @@ flowchart TD
 - Os graus de liberdade distribuem-se em k para o modelo, n − k − 1 para o erro e n − 1 para o total.
 - Na regressão linear simples, o modelo possui sempre 1 grau de liberdade, e o erro possui n − 2 graus.
 - A estatística de teste da regressão é calculada por F = QMModelo / QMErro.
-- Rejeitar H0 indica que o modelo linear é estatisticamente significativo ao nível de confiança adotado.
+- Rejeitar H0 indica que o modelo linear é estatisticamente significativo ao nível de significância adotado (não prova que a forma linear é a adequada).
 - O Coeficiente de Determinação R² varia entre 0 e 1, medindo a fração da variância explicada pela reta.
 - Na regressão simples, o módulo da correlação de Pearson é igual à raiz quadrada de R², com o sinal do coeficiente angular b.
 - O R² comum nunca diminui ao incluir variáveis; por isso, usa-se o R² ajustado para comparar modelos com dimensões distintas.

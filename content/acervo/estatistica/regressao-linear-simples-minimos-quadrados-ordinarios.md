@@ -204,7 +204,7 @@ No modelo com intercepto, os resíduos `ei = Yi - Ŷi` obedecem a quatro regras 
 > Considere um modelo tradicional de regressão entre investimentos em segurança (X) e o faturamento de empresas em milhões de reais (Y). A equação estimada resultou em `Ŷ = 357 + 0,643 · X`.
 > Para uma instituição com X = 200, a previsão de faturamento indica `Ŷ = 357 + 0,643 · (200) = 485,6 milhões`.
 > Se o faturamento real observado foi de 499 milhões, o resíduo mede o erro cometido: `ei = Yi - Ŷi = 499 - 485,6 = 13,4 milhões`.
-> Em outra unidade com faturamento de 836 milhões, o cálculo analítico com a parcela `yiabxi = Yi - a - b · Xi` confirma que os desvios positivos e negativos anulam-se no conjunto, reduzindo a incerteza decisória na alocação de recursos.
+> Um resíduo isolado não diz nada sobre a soma: é somando `ei = Yi − a − b · Xi` em todas as unidades da amostra usada no ajuste que os desvios positivos e negativos se anulam (`Σei = 0`).
 
 | Propriedade dos Resíduos | Equação Matemática | Consequência Prática |
 |---|---|---|
@@ -264,12 +264,12 @@ Isolando b, obtém-se o estimador de inclinação para o modelo sem intercepto:
 Observe que no numerador utiliza-se o produto bruto `ΣXY`, e no denominador utiliza-se o quadrado bruto `ΣX²`, sem descontar as médias amostrais!
 
 > [!pegadinha]
-> **Cuidado supremo em provas de concurso:**
+> **Cuidado supremo:**
 > Na regressão linear sem intercepto (reta que passa pela origem):
-> 1. A soma dos resíduos **NÃO É OBRIGATORIAMENTE IGUAL A ZERO** (`Σei ≠ 0`), a não ser no caso raro em que a média `X̄ = 0`.
+> 1. A soma dos resíduos **NÃO É OBRIGATORIAMENTE IGUAL A ZERO**: `Σei = n · (Ȳ − b · X̄)`, que só se anula quando `Ȳ = b · X̄`. A equação normal garante apenas `Σ(Xi · ei) = 0`. Mesmo com `X̄ = 0`, a soma vale `n · Ȳ`.
 > 2. A média dos valores observados **NÃO COINCIDE** necessariamente com a média dos valores estimados: `Ȳ̂ ≠ Ȳ`.
 > 3. O coeficiente de determinação clássico `R²` perde a sua interpretação usual de proporção da variância explicada, podendo assumir valores negativos se calculado pela fórmula padrão.
-> As bancas adoram cobrar se `Σei = 0` na reta pela origem. Lembre-se: sem intercepto, a soma dos resíduos não precisa anular-se!
+> Lembre-se: sem intercepto, a soma dos resíduos não precisa anular-se!
 
 | Característica | Regressão Linear com Intercepto (`Ŷ = a + bX`) | Regressão pela Origem (`Ŷ = bX`) |
 |---|---|---|
