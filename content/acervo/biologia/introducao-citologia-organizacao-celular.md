@@ -74,7 +74,7 @@ As viroses aparecem com grande recorrência em provas de concurso. A tabela a se
 | **Dengue** | DENV 1 a 4 (Vírus envelopado de RNA) | Picada da fêmea do mosquito *Aedes aegypti*. | Febre aguda, cefaleia retro-orbital, manchas avermelhadas e mialgia. | Controle e eliminação de criadouros do vetor e vacinação. |
 | **Febre Amarela** | *Flavivirus* febre amarela (Vírus de RNA) | Mosquitos vetores (*Haemagogus* silvestre e *Aedes* urbano). | Febre súbita, icterícia decorrente de lesão hepática e hemorragias. | Vacinação preventiva com vírus atenuado e combate aos mosquitos. |
 | **Raiva Humana** | *Lyssavirus* (Vírus envelopado de RNA) | Mordedura, arranhadura ou lambedura de mamíferos infectados. | Hidrofobia, espasmos musculares severos, delírios e paralisia. | Vacinação antirrábica profilática e soroterapia imediata pós-exposição. |
-| **Poliomielite** | Poliovírus (Vírus não envelopado de RNA) | Via fecal-oral por água e alimentos contaminados. | Paralisia flácida assimétrica permanente dos membros inferiores. | Vacinação infantil sistemática (vacinas Sabin e Salk). |
+| **Poliomielite** | Poliovírus (Vírus não envelopado de RNA) | Via fecal-oral por água e alimentos contaminados. | Paralisia flácida assimétrica permanente dos membros inferiores. | Vacinação infantil sistemática (no Brasil, desde novembro de 2024, só a vacina inativada injetável, VIP ou Salk; a oral, Sabin, saiu do esquema). |
 | **AIDS (SIDA)** | HIV (Retrovírus de RNA com transcriptase reversa) | Relação sexual desprotegida, transfusão sanguínea e via vertical. | Destruição progressiva de linfócitos T CD4+ e infecções oportunistas. | Uso de preservativos, triagem de hemoderivados e terapia antirretroviral. |
 
 > [!atencao]
@@ -102,14 +102,14 @@ flowchart TD
 
 Os procariontes englobam os organismos pertencentes aos domínios **Bacteria** (eubactérias e cianobactérias) e **Archaea** (arqueobactérias adaptadas a ambientes extremos). Trata-se invariavelmente de seres unicelulares que apresentam grande versatilidade metabólica:
 
-- **Parede celular bacteriana**: revestimento externo rígido localizado sobre a membrana plasmática. Confere formato geométrico à bactéria e resiste à pressão osmótica interna, impedindo a lise da célula em meio hipotônico. Nas bactérias, a parede é composta exclusivamente por **peptidoglicano** (mureína), polímero formado por cadeias de açúcares unidas por pontes peptídicas curtas.
+- **Parede celular bacteriana**: revestimento externo rígido localizado sobre a membrana plasmática. Confere formato geométrico à bactéria e resiste à pressão osmótica interna, impedindo a lise da célula em meio hipotônico. Nas bactérias, a base da parede é o **peptidoglicano** (mureína), polímero formado por cadeias de açúcares unidas por pontes peptídicas curtas. As gram-positivas têm ainda ácidos teicoicos, e as gram-negativas, uma membrana externa com lipopolissacarídeos (LPS). As arqueias, também procariontes, não têm peptidoglicano na parede.
 - **Nucleoide**: região do citosol desprovida de membrana envolvente na qual se concentra o **cromossomo bacteriano único**. O DNA bacteriano é uma molécula circular de fita dupla, desprovida de histonas estruturantes típicas dos eucariontes.
 - **Plasmídeos**: pequenas moléculas circulares acessórias de DNA dupla-fita extracromossômico. Os plasmídeos replicam-se de maneira autônoma e contêm genes que conferem vantagens adaptativas específicas, como resistência múltipla a antibióticos ou produção de toxinas bacterianas. Podem ser transferidos entre bactérias por conjugação ou transformação.
 - **Ribossomos 70S**: únicas organelas citoplasmáticas presentes nos procariontes. São estruturas não membranosas compostas por RNA ribossômico e proteínas, com coeficiente de sedimentação de 70S (formados pelas subunidades 50S maior e 30S menor), responsáveis pela síntese proteica.
 - **Apêndices locomotores e de adesão**: incluem os flagelos bacterianos (formados por filamentos helicoidais da proteína **flagelina**, estruturalmente distintos dos flagelos eucariontes) e as fímbrias ou *pili*, envolvidas na adesão aos tecidos do hospedeiro e na transferência de plasmídeos por conjugação.
 
 > [!pegadinha]
-> **Organelas em bactérias:** as bancas examinadoras costumam elaborar questões indagando qual estrutura celular está presente simultaneamente em bactérias, células vegetais e células animais. Lembre-se: bactérias não possuem mitocôndrias, complexo golgiense, retículo endoplasmático ou lisossomos! A única estrutura presente em procariontes e eucariontes é o **ribossomo**, organela não membranosa responsável pela síntese de proteínas.
+> **Organelas em bactérias:** as bancas examinadoras costumam elaborar questões indagando qual estrutura celular está presente simultaneamente em bactérias, células vegetais e células animais. Lembre-se: bactérias não possuem mitocôndrias, complexo golgiense, retículo endoplasmático ou lisossomos! A única **organela** presente em procariontes e eucariontes é o **ribossomo**, não membranosa e responsável pela síntese de proteínas; além dele, toda célula tem membrana plasmática, citoplasma e DNA.
 
 ### Arquitetura da célula eucarionte
 
@@ -150,7 +150,7 @@ A comparação analítica dos componentes revela os traços distintivos cobrados
 
 > [!esquema]
 > **Síntese dos Domínios Celulares:** memorize as diferenças cruciais para a resolução rápida de itens de prova:
-> - **Procariontes**: sem carioteca, sem organelas membranosas, cromossomo circular no nucleoide, ribossomos 70S e parede de peptidoglicano.
+> - **Procariontes**: sem carioteca, sem organelas membranosas, cromossomo circular no nucleoide, ribossomos 70S e, nas bactérias, parede de peptidoglicano.
 > - **Eucariontes animais**: possuem carioteca, organelas diversas, ribossomos 80S, centríolos e armazenam glicogênio, sem parede de celulose.
 > - **Eucariontes vegetais**: possuem carioteca, organelas diversas, ribossomos 80S, parede de celulose, cloroplastos, vacúolo central e armazenam amido.
 
@@ -167,7 +167,7 @@ flowchart TD
     T2 --> T2B["Genoma de DNA ou RNA cercado por capsídeo proteico"]
 
     CAP --> T3["Tipos de Organização Celular"]
-    T3 --> T3A["Procarionte: nucleoide, ribossomos 70S e parede de peptidoglicano"]
+    T3 --> T3A["Procarionte: nucleoide, ribossomos 70S e parede (peptidoglicano nas bactérias)"]
     T3 --> T3B["Eucarionte: núcleo com carioteca e citoplasma compartimentado"]
     T3 --> T3C["Vegetal vs Animal: parede de celulose, cloroplastos e vacúolo central"]
 ```
@@ -177,7 +177,7 @@ flowchart TD
 1. **Teoria Celular**: consolidada por Schleiden, Schwann e Virchow, estabelece que a célula é a unidade morfológica, funcional e hereditária de todos os seres vivos, derivando sempre de outra célula preexistente.
 2. **Exceção viral**: os vírus são entidades biológicas acelulares destituídas de metabolismo próprio e de ribossomos, sobrevivendo exclusivamente como parasitas intracelulares obrigatórios.
 3. **Morfologia dos vírus**: constituídos por um cerne contendo DNA ou RNA envolvido por uma capa de proteínas denominada capsídeo. Vírus envelopados possuem um folheto lipídico externo com espículas glicoproteicas.
-4. **Células procariontes**: não possuem envoltório nuclear delimitando o material genético. O DNA circular único fica condensado no nucleoide. Apresentam ribossomos 70S e parede celular de peptidoglicano, carecendo de organelas membranosas.
+4. **Células procariontes**: não possuem envoltório nuclear delimitando o material genético. O DNA circular único fica condensado no nucleoide. Apresentam ribossomos 70S e parede celular (de peptidoglicano nas bactérias), carecendo de organelas membranosas.
 5. **Plasmídeos bacterianos**: moléculas circulares acessórias de DNA que conferem propriedades adaptativas vantajosas, a exemplo da resistência a antibióticos, sendo transmitidas por conjugação ou transformação.
 6. **Células eucariontes**: caracterizam-se pelo núcleo verdadeiro delimitado por carioteca e por uma ampla compartimentalização citoplasmática com organelas membranosas e ribossomos 80S.
 7. **Peculiaridades da célula vegetal**: distingue-se da célula animal pela presença de parede celular celulósica, plastos clorofilados para a fotossíntese e um volumoso vacúolo central de suco celular.

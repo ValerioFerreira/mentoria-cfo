@@ -43,11 +43,11 @@ Quanto à função, o músculo pode ser:
 - **Fixador:** sinergista que estabiliza outras articulações para que o agonista atue.
 
 > [!bizu]
-> Para o par bíceps e tríceps, lembre que o nome diz a posição: o **bíceps** fica na frente do braço e **flexiona** o cotovelo; o **tríceps** fica atrás e **estende**. Quando um se contrai, o outro se alonga e trabalha um pouco para controlar o movimento.
+> Para o par bíceps e tríceps, lembre que o nome diz o número de origens (cabeças): duas no bíceps, três no tríceps. O **bíceps** fica na frente do braço e **flexiona** o cotovelo; o **tríceps** fica atrás e **estende**. Quando um se contrai, o outro se alonga e trabalha um pouco para controlar o movimento.
 
 ## Musculatura axial
 
-A musculatura axial corresponde a cerca de **60%** dos músculos do corpo. Seus músculos nascem do esqueleto axial e posicionam a cabeça e a coluna, participam da respiração e movem o quadril. Divide-se em quatro grupos:
+A musculatura axial corresponde a cerca de **60%** dos músculos do corpo. Seus músculos nascem do esqueleto axial e posicionam a cabeça e a coluna, sustentam a parede do abdome e participam da respiração. Os músculos que movem o quadril e a coxa (glúteos, iliopsoas) pertencem à musculatura apendicular. A axial divide-se em quatro grupos:
 
 1. **Cabeça e pescoço:** movem a face, a língua, a laringe, os olhos e a mandíbula. Exemplos: o orbicular da boca e o bucinador (lábios e bochechas), o epicrânio (occipitofrontal e temporoparietal), o masseter (o mais forte da mandíbula), o temporal, os pterigóideos, os constritores da faringe, que ajudam na deglutição, e o esternocleidomastóideo, o maior do pescoço, que liga o esterno e a clavícula ao processo mastoide.
 2. **Coluna vertebral:** em maioria extensores, como o espinal e o longuíssimo, além de pequenos rotadores entre as vértebras.

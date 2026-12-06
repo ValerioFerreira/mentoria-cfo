@@ -37,7 +37,7 @@ Os **receptores sensitivos** captam estímulos internos e externos:
 | Mecanorreceptor | Tato, pressão e posição | Pele, vasos, articulações e músculos |
 | Quimiorreceptor | pH e substâncias do sangue | Carótidas e aorta |
 
-As vias sensitivas passam pelo **tálamo** e cruzam para o lado oposto, de modo que os estímulos do lado direito do corpo são processados no hemisfério esquerdo, e vice-versa. Em algumas situações, a dor é sentida longe da lesão, a **dor referida**: no infarto, é comum a dor no braço esquerdo, e problemas no fígado podem doer no ombro direito. Os **proprioceptores**, um tipo de mecanorreceptor, levam informações de músculos e articulações à medula e ao **cerebelo**, sem passar pelo tálamo, o que permite o equilíbrio e a noção de posição.
+As vias sensitivas passam pelo **tálamo** e cruzam para o lado oposto, de modo que os estímulos do lado direito do corpo são processados no hemisfério esquerdo, e vice-versa. Em algumas situações, a dor é sentida longe da lesão, a **dor referida**: no infarto, é comum a dor no braço esquerdo, e problemas no fígado podem doer no ombro direito. Os **proprioceptores**, um tipo de mecanorreceptor, levam informações de músculos e articulações à medula e ao **cerebelo**, que as usa, sem passar pelo tálamo, para o equilíbrio e a coordenação; a noção consciente de posição segue, como as demais vias, pelo tálamo até o córtex.
 
 ### Divisão eferente
 
@@ -45,7 +45,7 @@ A divisão eferente se subdivide em dois sistemas. O sistema **somático** leva 
 
 ## Sistema nervoso simpático
 
-O simpático é também chamado de **toracolombar**, porque os corpos celulares dos neurônios pré-ganglionares estão na medula entre os níveis **T1 e L2**. Seus axônios pré-ganglionares são **curtos** e terminam nos **gânglios paravertebrais**, uma cadeia ao lado da coluna. Os neurônios que alcançam os órgãos abdominais passam pelos gânglios **colaterais**: celíaco, mesentérico superior e mesentérico inferior. O gânglio celíaco aciona as **glândulas adrenais**, que liberam adrenalina e noradrenalina.
+O simpático é também chamado de **toracolombar**, porque os corpos celulares dos neurônios pré-ganglionares estão na medula entre os níveis **T1 e L2**. Seus axônios pré-ganglionares são **curtos** e terminam nos **gânglios paravertebrais**, uma cadeia ao lado da coluna. Os neurônios que alcançam os órgãos abdominais passam pelos gânglios **colaterais**: celíaco, mesentérico superior e mesentérico inferior. A medula das **glândulas adrenais** é exceção: recebe a fibra pré-ganglionar diretamente, sem gânglio, e libera adrenalina e noradrenalina no sangue.
 
 O simpático prepara o corpo para **luta ou fuga**. Seus efeitos principais são:
 
@@ -100,7 +100,7 @@ O **potencial de ação** é a inversão rápida e transitória dessa carga e é
 1. **Despolarização inicial:** o estímulo abre canais de sódio dependentes de voltagem, quando a membrana atinge o limiar, e o sódio entra.
 2. **Pico:** a entrada de sódio inverte a carga da membrana, que chega a cerca de +30 mV.
 3. **Repolarização:** os canais de sódio se fecham e os de potássio se abrem. O potássio sai, e o interior volta a ficar negativo.
-4. **Hiperpolarização e retorno:** a membrana fica brevemente mais negativa que o repouso, e a bomba de sódio e potássio restabelece as concentrações.
+4. **Hiperpolarização e retorno:** a membrana fica brevemente mais negativa que o repouso e volta a ele quando os canais de potássio se fecham; a bomba de sódio e potássio mantém, a longo prazo, as diferenças de concentração.
 
 A propagação é **contínua** nos axônios sem mielina, em que cada trecho ativa o vizinho, e **saltatória** nos axônios mielinizados, em que o impulso "salta" de um nó de Ranvier a outro. A condução saltatória é **mais rápida** e **gasta menos energia**, porque menos bombas precisam trabalhar.
 

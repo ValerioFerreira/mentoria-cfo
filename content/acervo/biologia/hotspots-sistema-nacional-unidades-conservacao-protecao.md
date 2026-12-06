@@ -174,16 +174,16 @@ O grupo abrange sete categorias:
    - É de **posse e domínio públicos**. Dispõe de Conselho Consultivo.
 4. **Reserva Extrativista (RESEX)**:
    - Destinada a salvaguardar os meios de vida e a cultura de populações tradicionais extrativistas.
-   - É de **posse e domínio públicos**, com uso concedido às comunidades tradicionais. A caça predatória e a mineração industrial são expressamente proibidas. Dispõe de Conselho Deliberativo.
+   - É de **posse e domínio públicos**, com uso concedido às comunidades tradicionais. São proibidas a exploração de recursos minerais e a caça amadorística ou profissional. Dispõe de Conselho Deliberativo.
 5. **Reserva de Fauna (REFAU)**:
    - Área natural com populações animais nativas adequada para estudos sobre manejo econômico sustentável da fauna.
-   - É de **posse e domínio públicos**. A caça esportiva ou amadora é proibida.
+   - É de **posse e domínio públicos**. É proibida a caça amadorística ou profissional.
 6. **Reserva de Desenvolvimento Sustentável (RDS)**:
    - Abriga populações tradicionais que utilizam sistemas sustentáveis de exploração há várias gerações.
    - É de **posse e domínio públicos**. Dispõe de Conselho Deliberativo.
 7. **Reserva Particular do Patrimônio Natural (RPPN)**:
    - Área privada gravada com **perpetuidade** mediante termo averbado no Registro de Imóveis competente.
-   - O proprietário mantém o domínio da terra, permitindo-se apenas pesquisa científica e ecoturismo.
+   - O proprietário mantém o domínio da terra, permitindo-se apenas pesquisa científica e visitação com objetivos turísticos, recreativos e educacionais.
 
 > [!exemplo] RPPN e a Preservação Voluntária Perpétua
 > A RPPN constitui modelo notável de conservação em propriedades privadas. O proprietário rural decide voluntariamente proteger uma área de floresta nativa de sua fazenda. Uma vez averbada no cartório de registro de imóveis, a afetação ecológica torna-se perpétua, vinculando inclusive futuros herdeiros e compradores do imóvel.
@@ -241,7 +241,7 @@ flowchart TD
     B --> B1["Alta riqueza e endemismo com mais de 70% de perda"]
     B --> B2["Mata Atlântica e Cerrado são os hotspots brasileiros"]
     C --> C1["Proteção Integral: ESEC, REBIO, Parque, MONA e RVS"]
-    C --> C2["Uso Sustentável: APA, ARIE, FLONA, RESEX, RDS e RPPN"]
+    C --> C2["Uso Sustentável: APA, ARIE, FLONA, RESEX, REFAU, RDS e RPPN"]
     D --> D1["APPs protegem rios de 30 a 500 m e nascentes com raio de 50 m"]
     D --> D2["Encostas acima de 45 graus e manguezais em toda a extensão"]
 ```

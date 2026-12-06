@@ -44,8 +44,8 @@ titular, embora a arma em si seja transmitida aos herdeiros. A **extinção obje
 objeto: a permissão para banca de jornal cai se a praça deixar de existir, e a interdição de estabelecimento
 perde objeto se o estabelecimento foi desativado.
 
-Há também a **renúncia**, em que o próprio beneficiário abre mão da vantagem, como o servidor que renuncia à
-aposentadoria já concedida para continuar na ativa.
+Há também a **renúncia**, em que o próprio beneficiário abre mão da vantagem, como o particular que abre mão de uma
+permissão de uso que já não lhe interessa.
 
 O segundo grupo é a **retirada**: o Estado encerra o ato antes do esgotamento natural. É aqui que entram as
 cinco figuras que a prova cobra. A tabela compara pelo fato que provoca a retirada.
@@ -144,9 +144,9 @@ desfazimento é nulo, e o prejudicado não consegue exercer defesa.
 **LINDB.** A Lei 13.655/2018 acrescentou regras que valem para todas as esferas e mudaram o jeito de invalidar.
 
 > [!lei] LINDB, art. 21
-> A decisão que decretar, em processo judicial ou administrativo, a invalidação de ato, contrato, ajuste,
-> processo ou norma administrativa deverá indicar de modo expresso suas consequências jurídicas e
-> administrativas.
+> A decisão que, nas esferas administrativa, controladora ou judicial, decretar a invalidação de ato,
+> contrato, ajuste, processo ou norma administrativa deverá indicar de modo expresso suas consequências
+> jurídicas e administrativas.
 
 A mesma lei determina que a decisão indique as condições para regularização, quando cabível, de modo
 proporcional e equânime, sem impor às partes ônus ou perdas anormais ou excessivos. E o art. 24 manda considerar

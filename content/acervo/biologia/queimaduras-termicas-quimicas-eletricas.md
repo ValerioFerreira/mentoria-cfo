@@ -27,7 +27,7 @@ As queimaduras configuram lesões traumáticas agudas decorrentes da exposição
 
 A queimadura representa uma agressão celular complexa que rompe a homeostase do revestimento cutâneo. A pele humana exerce funções indispensáveis de barreira mecânica contra invasões bacterianas, controle da evaporação hídrica e regulação da temperatura corpórea. A destruição desse tegumento provoca desidratação maciça por perda contínua de plasma, além de inflamação sistêmica profunda.
 
-As lesões térmicas decorrem de calor direto por chamas vivas, líquidos superaquecidos (escaldaduras), sólidos incandescentes e vapores inflamáveis. As queimaduras químicas resultam do contato prolongado com ácidos fortes, que provocam necrose de coagulação, ou bases álcalis, que causam necrose de liquefação profunda. As queimaduras elétricas derivam da passagem de corrente pelo corpo, liberando calor interno por efeito Joule ao atravessar tecidos com alta resistência mecânica, como ossos e músculos. O frio extremo também gera queimaduras denominadas geladuras, congelando a água intracelular e destruindo os capilares sanguíneos.
+As lesões térmicas decorrem de calor direto por chamas vivas, líquidos superaquecidos (escaldaduras), sólidos incandescentes e vapores inflamáveis. As queimaduras químicas resultam do contato prolongado com ácidos fortes, que provocam necrose de coagulação, ou bases álcalis, que causam necrose de liquefação profunda. As queimaduras elétricas derivam da passagem de corrente pelo corpo, liberando calor interno por efeito Joule sobretudo onde a resistência elétrica é maior, como ossos e tendões; músculos, vasos e nervos têm baixa resistência e conduzem a corrente, por isso são lesados em profundidade. O frio extremo também gera queimaduras denominadas geladuras, congelando a água intracelular e destruindo os capilares sanguíneos.
 
 ```mermaid Classificação etiológica das queimaduras no atendimento pré-hospitalar
 flowchart TD
@@ -50,7 +50,7 @@ A severidade clínica do paciente queimado depende da interação entre a temper
 
 O dimensionamento da profundidade anatômica das lesões orienta o diagnóstico clínico e o prognóstico funcional de cicatrização:
 
-- **Primeiro Grau (Espessura Superficial)**: atinge exclusivamente as camadas celulares da epiderme. A pele apresenta eritema avermelhado vivo e calor local. Há dor moderada a intensa que melhora ao toque. Não ocorrem flictenas (bolhas). O edema é discreto e a cura completa ocorre em torno de três a seis dias, sem deixar marcas ou cicatrizes anatômicas permanentes. A queimadura solar branda ilustra essa categoria.
+- **Primeiro Grau (Espessura Superficial)**: atinge exclusivamente as camadas celulares da epiderme. A pele apresenta eritema avermelhado vivo e calor local. Há dor moderada a intensa e sensibilidade aumentada ao toque. Não ocorrem flictenas (bolhas). O edema é discreto e a cura completa ocorre em torno de três a seis dias, sem deixar marcas ou cicatrizes anatômicas permanentes. A queimadura solar branda ilustra essa categoria.
 - **Segundo Grau (Espessura Parcial)**: compromete a epiderme e porções variáveis da derme papilar ou reticular. Caracteriza-se pela presença marcante de **flictenas (bolhas)** contendo plasma límpido e restos celulares. O leito subjacente apresenta-se úmido, avermelhado ou rosado e extremamente doloroso ao contato com o ar. Subdivide-se em superficial, que cicatriza em duas semanas preservando anexos pilosos, e profunda, que destrói a maioria das terminações nervosas e requer enxertia cirúrgica.
 - **Terceiro Grau (Espessura Total)**: atinge todas as camadas da pele, destruindo a epiderme, a derme completa e o tecido subcutâneo adjacente. O aspecto visual é coriáceo, seco, rígido e inelástico, formando uma **escara**. A tonalidade varia do branco nacarado ao marrom escuro ou preto carbonizado. As terminações nervosas locais são calcinadas, tornando o centro da ferida insensível à dor ao teste de punctura com agulha.
 - **Quarto Grau (Lesão Estrutural Profunda)**: estende-se além do tecido celular subcutâneo, carbonizando fáscias musculares, massas musculares, tendões, vasos calibrosos e estruturas ósseas esqueléticas. É comum em acidentes elétricos industriais de alta voltagem e exige amputações e debridamentos radicais.
@@ -88,16 +88,17 @@ No atendimento pré-hospitalar a adultos, o cálculo da extensão apoia-se na cl
 | Membros superiores (cada um) | 9% cada (4,5% frente / 4,5% verso) | 9% cada (4,5% frente / 4,5% verso) |
 | Tronco anterior (tórax e abdome) | 18% (9% tórax / 9% abdome) | 18% (9% tórax / 9% abdome) |
 | Tronco posterior (dorso e lombar) | 18% (9% dorso / 9% glúteos) | 18% (9% dorso / 9% glúteos) |
-| Membros inferiores (cada um) | 18% cada (9% frente / 9% verso) | 14% cada (7% frente / 7% verso) |
+| Membros inferiores (cada um) | 18% cada (9% frente / 9% verso) | 13,5% cada (6,75% frente / 6,75% verso) |
 | Genitália e períneo | 1% | 1% |
 
 Para lesões de formatos irregulares ou manchas dispersas sobre a superfície do corpo, o socorrista recorre à **Regra da Palma da Mão**. A área da palma da mão da própria vítima, mantendo-se os dedos estendidos e unidos, equivale a aproximadamente um por cento da sua superfície corporal total.
 
-A gravidade clínica do paciente queimado orienta a regulação médica para centros especializados de queimaduras:
+Só as queimaduras de segundo e terceiro graus entram no cálculo da superfície corporal queimada; o primeiro grau não é somado. A gravidade clínica orienta a regulação médica: pelo Ministério da Saúde, devem ser encaminhados a uma unidade de tratamento de queimaduras os pacientes com:
 
-- **Queimado Leve**: queimaduras de primeiro grau abaixo de vinte por cento; segundo grau abaixo de quinze por cento em adultos; terceiro grau abaixo de dois por cento sem atingir áreas críticas.
-- **Queimado Moderado**: primeiro grau acima de cinquenta por cento; segundo grau entre quinze e vinte e cinco por cento em adultos; terceiro grau entre dois e dez por cento.
-- **Grande Queimado (Grave)**: qualquer queimadura de segundo grau superior a vinte e cinco por cento em adultos; terceiro grau acima de dez por cento; ou qualquer lesão de espessura total em face, mãos, pés, pescoço, períneo ou articulações nobres.
+- **Segundo grau extenso**: acima de vinte por cento da superfície corporal em adultos, ou acima de dez por cento em crianças e em maiores de cinquenta anos.
+- **Terceiro grau**: em qualquer extensão.
+- **Áreas nobres**: lesões em face, olhos, períneo, mãos, pés e grandes articulações.
+- **Mecanismos e situações especiais**: queimadura elétrica, queimadura química, lesão inalatória ou lesão circunferencial de tórax ou de membros.
 
 > [!atencao]
 > A presença de suspeita de queimadura por inalação em vias aéreas qualifica o paciente compulsoriamente como grande queimado grave, independentemente da extensão na pele. Sinais de alarme incluem queimadura de sobrancelhas e vibrissas nasais, rouquidão súbita, tosse produtiva com fuligem carbonácea e histórico de confinamento em incêndio em ambiente fechado. O edema da glote instala-se velozmente, exigindo intubação traqueal precoce antes do fechamento da via aérea.
@@ -108,7 +109,7 @@ O socorrista deve agir com rapidez e precisão para interromper o processo de ag
 
 O primeiro passo consiste em interromper o processo térmico, afastando a vítima da fonte agressora com segurança para a equipe. Se as vestes estiverem pegando fogo, o indivíduo nunca deve correr. A corrida ventila o tecido e alimenta as chamas. A pessoa deve ser orientada a parar, deitar-se no solo e rolar da cabeça aos pés, enquanto os socorristas abafam o fogo com mantas ou casacos limpos. Se a roupa estiver embebida de combustíveis voláteis como gasolina ou álcool, não se deve jogar água sem antes extinguir o fogo por abafamento mecânico.
 
-O resfriamento inicial das queimaduras térmicas deve ser realizado com água corrente limpa em temperatura ambiente (quinze a vinte graus Celsius) por cerca de dez a quinze minutos. O resfriamento imediato estanca a condução de calor para as camadas profundas e alivia a dor. Em queimaduras extensas, a aplicação de água deve ser restrita e pontual para não desencadear hipotermia sistêmica grave.
+O resfriamento inicial das queimaduras térmicas deve ser realizado com água corrente limpa em temperatura ambiente (quinze a vinte graus Celsius) por cerca de vinte minutos. O resfriamento imediato estanca a condução de calor para as camadas profundas e alivia a dor. Em queimaduras extensas, a aplicação de água deve ser restrita e pontual para não desencadear hipotermia sistêmica grave.
 
 > [!bizu]
 > É terminantemente proibido o emprego de água gelada, gelo triturado ou compressas congeladas sobre queimaduras. O frio intenso provoca vasoconstrição arterial reflexa vigorosa, interrompe o fluxo sanguíneo da derme e converte lesões de segundo grau em necroses isquêmicas de terceiro grau, ampliando a destruição celular.
@@ -123,18 +124,18 @@ No atendimento de emergência a queimados, a observância de proibições formai
 
 ```mermaid Resumo de condutas preconizadas e proibidas no manejo de queimaduras
 flowchart TD
-    COND["Condutas no APH de Queimaduras"] --> OK["CONDUTAS CORRETAS:\n- Resfriar com água corrente em temperatura ambiente\n- Proteger com plástico filme estéril ou papel-alumínio\n- Retirar anéis e adornos antes do edema\n- Manter paciente aquecido contra hipotermia"]
+    COND["Condutas no APH de Queimaduras"] --> OK["CONDUTAS CORRETAS:\n- Resfriar com água corrente em temperatura ambiente\n- Proteger com plástico filme ou tecido limpo\n- Retirar anéis e adornos antes do edema\n- Manter paciente aquecido contra hipotermia"]
     COND --> NO["CONDUTAS PROIBIDAS:\n- NUNCA usar gelo ou água gelada\n- NUNCA furar flictenas ou bolhas\n- NUNCA passar pasta de dente, manteiga ou café\n- NUNCA arrancar tecidos fundidos na pele"]
 ```
 
-Na cobertura do paciente, o material de escolha na ambulância de resgate é o plástico filme transparente estéril de PVC ou o papel-alumínio cirúrgico. Esses revestimentos protegem contra contaminantes ambientais, retêm a umidade, evitam a perda de calor corporal e não aderem ao leito queimado, garantindo uma remoção indolor no hospital.
+Na cobertura do paciente, o material de escolha é o plástico filme transparente de PVC ou um tecido limpo, como lençol ou compressa. Esses revestimentos protegem contra contaminantes ambientais, retêm a umidade, evitam a perda de calor corporal e não aderem ao leito queimado, garantindo uma remoção indolor no hospital.
 
-Em queimaduras químicas por substâncias líquidas, o local deve ser lavado continuamente sob água corrente por vinte a trinta minutos. Caso o produto agressivo seja um pó químico seco (como cal virgem), o socorrista deve escovar o pó da pele da vítima **antes** de irrigar com água, visto que muitos compostos reagem com água liberando calor exotérmico severo.
+Em queimaduras químicas por substâncias líquidas, o local deve ser lavado continuamente sob água corrente por, no mínimo, trinta minutos. Caso o produto agressivo seja um pó químico seco (como cal virgem), o socorrista deve escovar o pó da pele da vítima **antes** de irrigar com água, visto que muitos compostos reagem com água liberando calor exotérmico severo.
 
 Nas queimaduras elétricas, a equipe deve confirmar o desligamento da rede antes de tocar no indivíduo. O socorrista deve inspecionar o ponto de entrada da corrente e o ponto de saída no corpo. Essas lesões associam-se habitualmente a fibrilação ventricular fatal, fraturas por contratura muscular violenta e destruição muscular profunda oculta.
 
 > [!exemplo]
-> Em uma fábrica de baterias, um funcionário sofre queimadura por ácido sulfúrico concentrado nos braços. A brigada de socorro retira as roupas contaminadas do operador e posiciona os membros sob chuveiro de emergência com água corrente contínua durante vinte e cinco minutos ininterruptos. Em seguida, os braços são envoltos em plástico filme estéril sem aplicação de pomadas. Essa conduta correta remove o agente químico por diluição mecânica contínua e impede o aprofundamento das lesões teciduais.
+> Em uma fábrica de baterias, um funcionário sofre queimadura por ácido sulfúrico concentrado nos braços. A brigada de socorro retira as roupas contaminadas do operador e posiciona os membros sob chuveiro de emergência com água corrente contínua durante trinta minutos ininterruptos. Em seguida, os braços são envoltos em plástico filme estéril sem aplicação de pomadas. Essa conduta correta remove o agente químico por diluição mecânica contínua e impede o aprofundamento das lesões teciduais.
 
 ## Mapa da seção
 
@@ -142,7 +143,7 @@ Nas queimaduras elétricas, a equipe deve confirmar o desligamento da rede antes
 flowchart TD
     ET["Etiologia das Queimaduras\n(Térmica, química, elétrica e radiante)"] --> PROF["Profundidade:\n1º eritema, 2º bolhas, 3º escara indolor no centro"]
     PROF --> EXT["Extensão e Gravidade:\nRegra dos Nove de Wallace e Regra da Palma"]
-    EXT --> RESF["Resfriamento Correto:\nÁgua em temperatura ambiente por 10 a 15 min"]
+    EXT --> RESF["Resfriamento Correto:\nÁgua em temperatura ambiente por cerca de 20 min"]
     RESF --> VEDA["Proibições Formais:\nSem gelo, sem furar bolhas e sem aplicar pomadas"]
 ```
 
@@ -155,4 +156,4 @@ flowchart TD
 - A presença de queimadura de vias aéreas por inalação classifica compulsoriamente a vítima como grande queimado grave.
 - O resfriamento inicial deve ser realizado exclusivamente com água em temperatura ambiente; o uso de gelo é expressamente contraindicado.
 - É absolutamente proibido romper bolhas, aplicar pasta de dente, café ou manteiga, e puxar roupas sintéticas grudadas na lesão.
-- Queimaduras químicas exigem irrigação com água corrente contínua por vinte a trinta minutos; pós secos devem ser escovados antes da lavagem.
+- Queimaduras químicas exigem irrigação com água corrente contínua por, no mínimo, trinta minutos; pós secos devem ser escovados antes da lavagem.

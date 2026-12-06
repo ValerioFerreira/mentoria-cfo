@@ -101,7 +101,7 @@ A redação original do art. 23, § 5º, dada pela Lei nº 14.230/2021, dispunha
 Contudo, ao julgar em definitivo o mérito das **ADIs 7156 e 7236** em 1º/7/2026, o Plenário do Supremo Tribunal Federal declarou a **inconstitucionalidade da expressão "pela metade"** contida no art. 23, § 5º da LIA:
 - Com a invalidação da regra da metade, uma vez interrompida a prescrição por qualquer dos cinco marcos legais, **o prazo recomeça a correr por inteiro, isto é, por 8 (oito) anos**;
 - Não subsiste mais o prazo intercorrente de quatro anos no ordenamento brasileiro para as ações de improbidade;
-- Além disso, o STF ratificou o **teto total de 20 (vinte) anos** para a prescrição intercorrente, previsto na parte final do art. 23, § 5º: em qualquer hipótese processual, somadas todas as interrupções havidas durante o trâmite da causa, o tempo total da demanda não poderá ultrapassar vinte anos.
+- Além disso, o STF fixou um **prazo máximo de 20 (vinte) anos** de prescrição para as ações de improbidade, tomando como referência o prazo máximo do Código Penal. Esse teto não está escrito no art. 23, § 5º: nasceu do julgamento.
 
 ```mermaid Ciclo dos marcos interruptivos após as ADIs 7156 e 7236
 flowchart TD
@@ -124,16 +124,16 @@ Para pacificar em definitivo a matéria, o Supremo Tribunal Federal fixou teses 
 
 > [!jurisprudencia] STF, Tema 1.199 da Repercussão Geral (ARE 843.989)
 > 1. A configuração dos atos de improbidade dos arts. 9º, 10 e 11 pressupõe a demonstração inequívoca de responsabilidade subjetiva mediante dolo específico, operando-se a revogação integral da modalidade culposa do art. 10.
-> 2. A revogação da modalidade culposa da improbidade administrativa aplica-se retroativamente aos atos praticados sob a vigência do texto anterior, desde que não haja condenação transitada em julgado.
-> 3. O novo regime prescricional instituído pela Lei nº 14.230/2021 é irretroativo, aplicando-se os novos lapsos temporais somente a partir da publicação da referida Lei (26/10/2021).
-> 4. O juízo competente em processos sem trânsito em julgado deve reabrir a instrução probatória para verificar se a conduta anteriormente qualificada como culposa foi praticada com dolo pelo agente.
+> 2. A revogação da modalidade culposa é **irretroativa** (CF, art. 5º, XXXVI): não atinge a coisa julgada nem a execução das penas e seus incidentes.
+> 3. A Lei nº 14.230/2021 aplica-se aos atos culposos praticados na vigência do texto anterior que ainda não tenham condenação transitada em julgado, e o juiz da causa deve examinar se o agente agiu com dolo.
+> 4. As novas regras de prescrição não retroagem: os novos prazos e marcos só contam a partir da publicação da lei (26/10/2021).
 
 A tabela a seguir sistematiza a aplicação prática das diretrizes do Tema 1.199:
 
 | Matéria Controvertida | Regra Firmada pelo STF no Tema 1.199 | Impacto nos Processos em Andamento |
 |---|---|---|
 | **Exigência de Dolo Específico** | O dolo é obrigatório em todas as modalidades (arts. 9º, 10 e 11). Não existe improbidade culposa no Brasil. | Ações em curso fundadas exclusivamente em culpa devem ser extintas ou readequadas pelo autor. |
-| **Retroatividade do Dolo** | A exigência de dolo retroage aos fatos anteriores à lei para ações sem trânsito em julgado. | Permite a absolvição de réus que respondiam por lesão ao erário culposa sem dolo comprovado. |
+| **Atos culposos anteriores** | A nova lei alcança os atos culposos anteriores ainda sem condenação transitada em julgado; o juiz verifica se houve dolo. | Permite a absolvição de réus que respondiam por lesão ao erário culposa sem dolo comprovado. |
 | **Coisa Julgada Material** | Condenações por culpa transitadas em julgado antes da lei permanecem intocáveis. | Não cabe ação rescisória para desconstituir condenação transitada em julgado com base na lei nova. |
 | **Irretroatividade da Prescrição** | O novo regime prescricional não retroage a períodos pretéritos. | A contagem do novo regime prescricional opera-se apenas a partir da publicação da Lei 14.230 (26/10/2021). |
 
@@ -161,7 +161,7 @@ Nas irregularidades que envolvem múltiplos participantes, a legislação e a ju
 > [!lei] Art. 17-C, § 2º, da Lei nº 8.429/1992
 > Na hipótese de litisconsórcio passivo, a condenação ocorrerá no limite da participação e dos benefícios diretos, vedada qualquer solidariedade.
 
-O texto da lei veda **qualquer** solidariedade. No julgamento das ADIs 7156 e 7236, o STF deu interpretação conforme ao dispositivo: a vedação vale para as sanções, mas os corréus continuam respondendo solidariamente pelo ressarcimento do dano ao erário.
+O texto da lei veda **qualquer** solidariedade. No julgamento das ADIs 7156 e 7236, o STF declarou o dispositivo parcialmente inconstitucional: as sanções continuam individualizadas, mas a recomposição do dano ao erário pode ser exigida de forma solidária dos responsáveis, observadas as circunstâncias de cada caso. A solidariedade no ressarcimento vem, portanto, da decisão do STF, e não do texto do § 2º.
 
 ### Solidariedade no ressarcimento do erário
 
@@ -181,7 +181,7 @@ Diferentemente da indenização ressarcitória, a multa civil possui natureza pu
 ```mermaid Obrigações patrimoniais na improbidade
 flowchart TD
   R["Obrigações patrimoniais na improbidade"]
-  R --> A["Ressarcimento integral do erário (Lei 8.429/1992, art. 17-C, § 2º)"]
+  R --> A["Ressarcimento integral do erário (STF, ADIs 7156 e 7236)"]
   R --> B["Multa civil punitiva (art. 12 c/c art. 17-C, § 2º)"]
   A --> A1["Natureza: indenizatória, recomposição civil"]
   A --> A2["Responsabilidade: solidária entre os coautores dolosos"]
@@ -193,7 +193,7 @@ flowchart TD
 
 ## O terceiro particular e a Súmula 634 do STJ
 
-O art. 3º da Lei nº 8.429/1992 estabelece que as cominações legais estendem-se ao particular que induz, concorre dolosamente ou se beneficia diretamente do ato de improbidade praticado com o agente público.
+O art. 3º da Lei nº 8.429/1992 estabelece que as cominações legais estendem-se ao particular que induz ou concorre dolosamente para o ato (a hipótese de quem apenas "se beneficia" saiu do texto em 2021) de improbidade praticado com o agente público.
 
 Contudo, a submissão do particular ao microssistema da improbidade exige a observância de duas diretrizes consolidadas pelo Superior Tribunal de Justiça:
 
@@ -267,7 +267,7 @@ O princípio estabelece que a revogação puramente formal de um preceito legal 
 ## Duplo regime dos agentes políticos e competência
 
 Os agentes políticos submetem-se ao **duplo regime de responsabilização**, conforme pacificado pelo STF no Tema 576 da Repercussão Geral:
-- **Crime de responsabilidade:** apurado perante órgãos políticos institucionais (Câmara Municipal para prefeitos; Assembleia Legislativa para governadores; Congresso Nacional para ministros de Estado);
+- **Crime de responsabilidade:** apurado perante órgãos políticos institucionais (Câmara Municipal para prefeitos; governadores, por tribunal especial de deputados estaduais e desembargadores, depois de a Assembleia Legislativa admitir a acusação, Lei 1.079/1950, arts. 77 e 78; ministros de Estado, pelo STF, ou pelo Senado quando o crime for conexo com o do Presidente, CF, arts. 102, I, c, e 52, I);
 - **Improbidade administrativa:** julgado perante a Justiça de primeiro grau (Varas de Fazenda Pública Estadual ou Varas Federais) com suporte na Lei nº 8.429/1992.
 
 A única autoridade que não se submete à Lei de Improbidade Administrativa é o **Presidente da República**. Conforme fixado na Pet 3240 pelo STF, o Presidente responde exclusivamente por crime de responsabilidade perante o Senado Federal (CF, art. 85, e Lei nº 1.079/1950), não se sujeitando às sanções da Lei nº 8.429/1992 por atos praticados no desempenho do mandato presidencial.
@@ -279,7 +279,7 @@ A única autoridade que não se submete à Lei de Improbidade Administrativa é 
 > **Solução jurídica comentada:**
 > 1. A tese da prescrição intercorrente de quatro anos improcede totalmente. No julgamento das ADIs 7156 e 7236, o STF declarou inconstitucional a expressão "pela metade" do art. 23, § 5º da LIA. Assim, com a publicação da sentença condenatória (2º marco), o prazo prescricional recomeçou a correr por inteiro (oito anos). Logo, em 2026 haviam transcorrido apenas 3 anos, estando a pretensão punitiva plenamente íntegra.
 > 2. O particular que concorreu para o ilícito submete-se ao mesmo regime prescricional do agente público (Súmula 634 do STJ).
-> 3. Quanto às obrigações patrimoniais, o art. 17-C, § 2º, estabelece expressamente a solidariedade entre os coautores dolosos para o ressarcimento do erário. Todavia, a sanção de multa civil é estritamente pessoal e individualizada, sendo vedada a imposição de solidariedade para as penas pecuniárias punitivas.
+> 3. Quanto às obrigações patrimoniais, o STF (ADIs 7156 e 7236) admitiu a solidariedade entre os responsáveis pelo ressarcimento do erário, apesar de o art. 17-C, § 2º, vedar qualquer solidariedade. Todavia, a sanção de multa civil é estritamente pessoal e individualizada, sendo vedada a imposição de solidariedade para as penas pecuniárias punitivas.
 
 ## Mapa da seção
 
@@ -291,7 +291,7 @@ A tabela a seguir compila os temas estruturantes da prescrição, teses vinculan
 | **Suspensão por Inquérito** | Suspende o prazo prescricional por até **180 dias corridos**. | Art. 23, § 1º, da LIA |
 | **Marcos Interruptivos** | Rol taxativo de **cinco marcos** (ajuizamento, sentença e acórdãos de TJ/TRF, STJ e STF). | Art. 23, § 4º, I a V |
 | **Prescrição Intercorrente** | Recomeça por **8 anos** após cada marco (inconstitucional a metade); teto de 20 anos. | STF (ADIs 7156 e 7236) |
-| **Tema 1.199 do STF** | Dolo é obrigatório; retroatividade aos processos em curso; irretroatividade da prescrição. | STF (ARE 843.989) |
+| **Tema 1.199 do STF** | Dolo é obrigatório; a nova lei alcança os atos culposos sem condenação transitada em julgado; irretroatividade da prescrição. | STF (ARE 843.989) |
 | **Tema 897 do STF** | Imprescritibilidade da pretensão de ressarcimento decorrente de improbidade dolosa. | STF (RE 852.475) |
 | **Solidariedade do Dano** | Solidária para o ressarcimento; estritamente individualizada para a multa civil. | Art. 17-C, § 2º, da LIA |
 | **Súmula 634 do STJ** | Prescrição do terceiro particular segue o mesmo regime aplicável ao servidor corréu. | STJ (Súmula 634) |
@@ -305,9 +305,9 @@ A tabela a seguir compila os temas estruturantes da prescrição, teses vinculan
 - O inquérito civil suspende o curso da prescrição pelo prazo máximo de cento e oitenta dias corridos (art. 23, § 1º).
 - A prescrição interrompe-se em cinco marcos taxativos (art. 23, § 4º, I a V), não operando efeito interruptivo a sentença ou acórdão de improcedência.
 - O STF declarou inconstitucional a prescrição intercorrente pela metade nas ADIs 7156 e 7236: interrompido o prazo, ele recomeça por oito anos, com teto de 20 anos.
-- O Tema 1.199 do STF exigiu dolo específico para todos os atos ímprobos, com retroatividade aos processos sem trânsito em julgado e irretroatividade do regime prescricional.
+- O Tema 1.199 do STF exigiu dolo específico para todos os atos ímprobos, com aplicação aos atos culposos ainda sem condenação transitada em julgado e irretroatividade do regime prescricional.
 - O ressarcimento ao erário por ato doloso de improbidade é imprescritível perante o texto constitucional (STF, Tema 897).
-- A responsabilidade pelo ressarcimento do dano é solidária entre os coautores dolosos, mas a multa civil sancionatória é estritamente pessoal e individualizada (Lei nº 8.429/1992, art. 17-C, § 2º).
+- A responsabilidade pelo ressarcimento do dano é solidária entre os coautores dolosos, mas a multa civil sancionatória é estritamente pessoal e individualizada (Lei nº 8.429/1992, art. 17-C, § 2º, conforme as ADIs 7156 e 7236).
 - É inadmissível a propositura de ação de improbidade exclusivamente contra particular, aplicando-se ao terceiro o mesmo regime prescricional do servidor (STJ, Súmula 634).
 - O STF (RE 1.456.118) e o STJ (Informativo 870) admitem a conversão da perda da função pública em cassação de aposentadoria para servidores inativos.
 - O Presidente da República responde privativamente por crimes de responsabilidade no Senado Federal, não respondendo por improbidade na jurisdição ordinária (Pet 3240).

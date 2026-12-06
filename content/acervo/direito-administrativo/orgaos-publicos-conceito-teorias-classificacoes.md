@@ -98,14 +98,14 @@ No ordenamento pátrio, a ausência de personalidade jurídica acarreta a incapa
 
 ### Capacidade processual extraordinária (personalidade judiciária)
 
-Excepcionalmente, a jurisprudência pacífica dos tribunais superiores confere **personalidade judiciária aos órgãos independentes** de estatura constitucional. Reconhece-se que esses órgãos do topo estatal possuem legitimação para impetrar **mandado de segurança** com o propósito estrito de resguardar suas **prerrogativas funcionais e competências institucionais** contra atos abusivos de outros órgãos.
+Excepcionalmente, a jurisprudência pacífica dos tribunais superiores confere **personalidade judiciária** sobretudo aos **órgãos independentes** de estatura constitucional; parte da doutrina a estende aos **órgãos autônomos**. Reconhece-se que esses órgãos do topo estatal possuem legitimação para impetrar **mandado de segurança** com o propósito estrito de resguardar suas **prerrogativas funcionais e competências institucionais** contra atos abusivos de outros órgãos.
 
 > [!jurisprudencia] STJ, Súmula 525
 > O Superior Tribunal de Justiça consolidou a tese de que a Câmara Municipal é desprovida de personalidade jurídica patrimonial, detendo apenas legitimação processual para agir em juízo na defesa estrita de prerrogativas institucionais ligadas à sua autonomia e ao seu funcionamento regular.
 
 Essa legitimação processual extraordinária exige a presença concomitante de requisitos restritos:
 
-1. Tratar-se de órgão independente de escalão constitucional (como mesas diretoras de Câmaras Municipais, Assembleias Legislativas e Tribunais de Contas).
+1. Tratar-se de órgão de cúpula (independente ou, para parte da doutrina, autônomo) (como mesas diretoras de Câmaras Municipais, Assembleias Legislativas e Tribunais de Contas).
 2. A lide versar estritamente sobre a tutela de competências e prerrogativas de sua autonomia orgânica (como o repasse tempestivo do duodécimo orçamentário).
 3. A via processual adotada ser o mandado de segurança.
 
@@ -255,7 +255,7 @@ flowchart TD
 - As teorias do mandato e da representação foram superadas por incompatibilidade com a soberania e a responsabilidade civil do Estado.
 - Atos praticados por funcionário de fato são válidos perante cidadãos de boa-fé, com base na segurança jurídica e na confiança legítima.
 - Em regra, órgãos públicos não possuem capacidade para figurar em juízo como autor ou réu.
-- Órgãos independentes possuem personalidade judiciária extraordinária para impetrar mandado de segurança na defesa de suas prerrogativas.
+- Órgãos independentes (e, para parte da doutrina, também os autônomos) possuem personalidade judiciária extraordinária para impetrar mandado de segurança na defesa de suas prerrogativas.
 - No Poder Executivo, a criação e a extinção de órgãos exigem lei formal de iniciativa privativa do chefe do Executivo.
 - O decreto autônomo pode dispor sobre organização e funcionamento da administração federal, vedada a criação ou extinção de órgãos.
 - Na classificação de Meirelles pela posição estatal, os órgãos são independentes, autônomos, superiores ou subalternos.

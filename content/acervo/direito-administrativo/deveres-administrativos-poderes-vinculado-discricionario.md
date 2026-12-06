@@ -86,7 +86,7 @@ A Lei 8.429/1992 divide os atos de improbidade em três categorias estruturais:
 A Constituição Federal, no art. 37, § 4º, estipula as sanções aplicáveis aos atos de improbidade. Essas sanções possuem natureza política, civil e administrativa, sem prejuízo da responsabilidade penal cabível.
 
 > [!bizu] Sanções constitucionais de improbidade
-> Guarde o mnemônico **M-U-S-P-I-R**: **M**ulta civil, **S**uspensão dos direitos políticos, **P**erda da função pública, **I**ndisponibilidade de bens e **R**essarcimento ao erário. Lembre que a perda dos direitos políticos é vedada na Constituição: a sanção é apenas a sua suspensão temporária.
+> A Constituição (art. 37, § 4º) lista quatro medidas: **suspensão** dos direitos políticos, **perda** da função pública, **indisponibilidade** dos bens e **ressarcimento** ao erário. A multa civil vem da lei (Lei 8.429/1992, art. 12), não do texto constitucional. A perda dos direitos políticos não é sanção de improbidade: o que há é a suspensão temporária.
 
 Para a fiscalização direta da probidade e da moralidade pelos cidadãos, o art. 5º, inciso LXXIII, da Constituição Federal prevê a ação popular. Qualquer cidadão no gozo dos direitos políticos tem legitimidade para propor ação popular com o objetivo de anular ato lesivo ao patrimônio público, à moralidade administrativa e a bens protegidos como o meio ambiente e o patrimônio histórico.
 

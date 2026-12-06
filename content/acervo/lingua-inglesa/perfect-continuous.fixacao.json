@@ -1,50 +1,76 @@
 {
   "secao": "lingua-inglesa/perfect-continuous",
-  "status": "DEVOLVIDO",
-  "autor": "",
-  "notas": "Devolvida em 2026-11-27 (auditoria didática): As 3 questões cobram voz passiva, terceira condicional e question tags. Falta qualquer questão de Present ou Past Perfect Continuous.",
-  "origemFixacao": [
-    "content/material/lingua-inglesa/m03/fixacao.json"
-  ],
+  "status": "PRONTO_PARA_REVISAO",
+  "autor": "AGENTE-ESCRITA-14",
+  "notas": "Fixação refeita em 2026-12-05 após a devolução de 2026-11-27 (as 3 questões anteriores cobravam voz passiva, terceira condicional e question tags). Seção com 951 palavras: mínimo de 3; ficaram 4, todas do banco e APPROVED, nenhuma inédita nova: identificar o present perfect continuous num texto (tec_520266), formar o present perfect continuous com for (mentoria_mcn_lingua-inglesa_149_1b47c2), formar o past perfect continuous (mentoria_mcn_lingua-inglesa_150_9d51e5) e contrastar present perfect simple, present perfect continuous e simple past (mentoria_mcn_lingua-inglesa_211_8e7ac6). A única questão do banco sobre future perfect continuous (mentoria_mcn_lingua-inglesa_210_3bc349) já está na Fixação de lingua-inglesa/perfect-tenses e não foi repetida. O banco local subiu vazio nesta data, então a escolha foi feita, só leitura, no backup da produção de 26/11/2026 (backups/questoes-remoto-20261126-114621): o validador avisa que falta a exportação; rode material-questoes.ts --secao quando o banco local estiver de pé. Não há questão Certo/Errado deste assunto no banco.",
+  "origemFixacao": [],
   "questoes": [
     {
-      "id": "tec_2568098",
+      "id": "tec_520266",
+      "trecho": "lingua-inglesa/a05/s02",
       "gabarito": "C",
-      "comentario": "A banca demanda o julgamento de quatro assertivas morfossintáticas. A assertiva I é verdadeira: 'was designed' é voz passiva no passado simples. A assertiva II é falsa: 'when' é conjunção subordinada temporal e não espacial. A assertiva III é verdadeira: o conectivo 'though' expressa contraste e concessão. A assertiva IV é verdadeira: a estrutura 'If + present simple... will + infinitive' exemplifica com precisão a primeira condicional (*first conditional*). Portanto, I, III e IV estão corretas.",
+      "comentario": "A forma \"have been developing\" tem as três peças do present perfect continuous: have (no presente, concordando com o sujeito plural), been e o verbo com -ing. A expressão \"for 300 million years\" confirma o uso: a ação começou no passado, continua até agora e o foco está na duração. Para classificar um tempo verbal, monte a estrutura peça por peça antes de olhar a explicação da alternativa: só have/has + been + -ing é present perfect continuous; am/is/are + -ing é present continuous; was/were + -ing é past continuous; will be + -ing é future continuous; have/has + particípio sem been + -ing é present perfect simple.",
       "alternativas": {
-        "A": "Incompleta porque a assertiva IV também é plenamente correta ao caracterizar a 'first conditional'.",
-        "B": "Incorreta porque a assertiva II é falsa ('when' denota tempo e não lugar) e a assertiva I é verdadeira.",
-        "C": "Gabarito correto. As afirmações I (voz passiva), III (conjunção concessiva) e IV (primeira condicional) são exatas.",
-        "D": "Incorreta porque inclui a assertiva II, que confunde erradamente marcador de tempo ('when') com lugar ('where').",
-        "E": "Incorreta pois inclui a assertiva II, cuja interpretação sobre a conjunção temporal 'when' é errônea."
-      },
-      "trecho": "lingua-inglesa/c01/s01"
+        "A": "Errada: o present continuous seria \"are developing\", sem have e been; a frase destaca a duração ao longo de milhões de anos.",
+        "B": "Errada: o present perfect simple seria \"have developed\"; aqui há been + -ing, e o foco é a duração, não um passado indefinido.",
+        "C": "Correta: have + been + developing é present perfect continuous, e \"for 300 million years\" marca a duração até o presente.",
+        "D": "Errada: o future continuous seria \"will be developing\", e a frase não fala de evento futuro marcado.",
+        "E": "Errada: o past continuous seria \"were developing\"; a ação descrita continua até o presente, não está encerrada no passado."
+      }
+    },
+    {
+      "id": "mentoria_mcn_lingua-inglesa_149_1b47c2",
+      "trecho": "lingua-inglesa/c01/s01",
+      "gabarito": "A",
+      "comentario": "Duas pistas decidem a lacuna: \"for three hours\" indica duração, e \"she is still working\" mostra que a atividade continua agora. Ação que começou no passado e segue até o presente, com foco em quanto tempo dura, pede o present perfect continuous: has/have + been + -ing. Com sujeito na terceira pessoa do singular (she), o auxiliar é has, e não have. Esse é o tipo de questão em que dois distratores têm a estrutura quase certa: confira sempre a concordância do auxiliar e se o tempo escolhido liga o passado ao presente.",
+      "alternativas": {
+        "A": "Correta: has + been + studying concorda com she e expressa uma ação que começou há três horas e ainda continua.",
+        "B": "Errada: o present continuous mostra a ação em andamento, mas não combina com \"for three hours\" para medir a duração até agora.",
+        "C": "Errada: o past continuous situa a ação num momento do passado e não a liga ao presente, contrariando \"she is still working\".",
+        "D": "Errada: o past perfect pede um ponto de referência no passado, e a frase fala da situação atual.",
+        "E": "Errada: a estrutura é a do tempo certo, mas have não concorda com she; na terceira pessoa do singular, o auxiliar é has."
+      }
+    },
+    {
+      "id": "mentoria_mcn_lingua-inglesa_150_9d51e5",
+      "trecho": "lingua-inglesa/c01/s01",
+      "gabarito": "E",
+      "comentario": "O ponto de referência está no passado: \"When I arrived\". A equipe já estava trabalhando antes da chegada e continuava até esse momento, e \"for two hours\" mede essa duração. Duração de uma ação até um momento do passado pede o past perfect continuous: had + been + -ing, com o mesmo had para todas as pessoas. É o mesmo raciocínio do present perfect continuous, deslocado para trás: no lugar de \"até agora\", \"até aquele momento do passado\". Se o ponto de referência fosse o presente, a forma seria has been working; como a frase fala de uma chegada já ocorrida, o auxiliar vai para had.",
+      "alternativas": {
+        "A": "Errada: o past continuous mostra a ação em andamento na chegada, mas não mede a duração anterior indicada por \"for two hours\".",
+        "B": "Errada: o simple past apresenta um fato concluído e não expressa a duração da ação até o momento da chegada.",
+        "C": "Errada: has been working liga a ação ao presente; aqui o ponto de referência é a chegada, que já ocorreu.",
+        "D": "Errada: have been working tem como referência o presente, e a frase mede a duração até um momento do passado, a chegada.",
+        "E": "Correta: had + been + working expressa a duração da ação (duas horas) até um momento do passado, a chegada."
+      }
+    },
+    {
+      "id": "mentoria_mcn_lingua-inglesa_211_8e7ac6",
+      "trecho": "lingua-inglesa/a05/s02",
+      "gabarito": "A",
+      "comentario": "A questão pede a afirmação INCORRETA, e ela está em A: um marcador de tempo passado encerrado e exato (\"at 4:00 a.m. yesterday morning\") exige o simple past (\"extinguished\"), qualquer que seja a dimensão do fato. O present perfect não convive com marcadores como yesterday, ago, last week ou in 2020. As demais afirmações estão corretas e resumem o contraste da seção: since marca o ponto de início e for a duração; \"This is the third time...\" pede present perfect; e o present perfect continuous destaca a atividade que começou no passado e continua ou deixa marca visível agora, como as mãos ainda sujas de graxa.",
+      "alternativas": {
+        "A": "Correta: é a afirmação incorreta pedida. Com \"yesterday\" e hora exata, usa-se o simple past; o tamanho do fato não muda o tempo verbal.",
+        "B": "Errada: a afirmação está certa, pois since indica o ponto de início (last Friday) e for indicaria a duração do período.",
+        "C": "Errada: a afirmação está certa, pois \"This is the first/second/third time...\" pede present perfect num período ainda em curso.",
+        "D": "Errada: a afirmação está certa, pois o present perfect continuous destaca a atividade desde as sete horas e a marca visível no presente.",
+        "E": "Errada: a afirmação está certa, pois ever no present perfect pergunta por experiências ao longo da vida até agora."
+      }
+    }
+  ],
+  "ineditas": [],
+  "descartes": [
+    {
+      "id": "tec_2568098",
+      "motivo": "outro assunto: voz passiva, conjunções e primeira condicional, temas de outras seções"
     },
     {
       "id": "mentoria_mcn_lingua-inglesa_101_6d97f2",
-      "gabarito": "B",
-      "comentario": "A questão cobra a estrutura da oração condicional de terceiro tipo (*Third Conditional*), que expressa hipóteses irrealizáveis no passado e seus resultados imaginários. A oração subordinada condicional introduzida por 'If' emprega o tempo *Past Perfect* ('If they had left earlier'). Em consonância com a regra normativa, a oração principal correlata deve ser construída obrigatoriamente com o auxiliar 'would have' seguido do particípio passado do verbo ('would have caught').",
-      "alternativas": {
-        "A": "'Caught' é a forma de passado simples, inadequada para a oração principal da terceira condicional.",
-        "B": "Gabarito correto. 'Would have caught' preenche com perfeição a correlação exigida pela terceira condicional.",
-        "C": "'Will catch' é a forma típica da primeira condicional (*First Conditional*), incompatível com o passado.",
-        "D": "'Would catch' compõe a segunda condicional (*Second Conditional*), que exigiria 'If they left' no passado simples.",
-        "E": "'Had caught' repete o tempo *Past Perfect*, que não pode figurar no núcleo da oração principal."
-      },
-      "trecho": "lingua-inglesa/c01/s01"
+      "motivo": "outro assunto: terceira condicional, tema da seção de orações condicionais"
     },
     {
       "id": "mentoria_mcn_lingua-inglesa_104_6c603e",
-      "gabarito": "C",
-      "comentario": "O enunciado examina as regras especiais de formulação de *question tags*. Quando a proposição principal se inicia pela expressão de proposta ou convite 'Let's' (abreviatura de *let us*), a norma culta da língua inglesa prescreve taxativamente a partícula interrogativa 'shall we?' como apêndice confirmatório. Essa fórmula preserva o tom colaborativo e polido exigido pelas convenções gramaticais formais.",
-      "alternativas": {
-        "A": "'Are we' é a tag para orações iniciadas pelo verbo *to be* na negativa ('We aren't late, are we?').",
-        "B": "'Don't we' seria a tag para orações no presente simples afirmativo com verbo pleno ('We agree, don't we?').",
-        "C": "Gabarito correto. Proposições iniciadas por 'Let's' exigem universalmente a tag especial 'shall we?'.",
-        "D": "'Will you' ou 'won't you' são empregadas em imperativos direcionados à segunda pessoa, não com 'Let's'.",
-        "E": "'Let's we' constitui erro morfológico grosseiro inexistente na norma culta da língua inglesa."
-      },
-      "trecho": "lingua-inglesa/c01/s01"
+      "motivo": "outro assunto: question tags com Let's, tema da seção de question tags"
     }
   ]
 }

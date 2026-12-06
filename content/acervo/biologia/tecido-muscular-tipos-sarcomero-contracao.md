@@ -91,17 +91,17 @@ O padrão de organização repetido ao longo da miofibrila é o **sarcômero**, 
   <text x="10" y="20" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">Relaxado</text>
   <line x1="60" y1="30" x2="60" y2="90" stroke="#0e1b2e" stroke-width="3"/>
   <line x1="580" y1="30" x2="580" y2="90" stroke="#0e1b2e" stroke-width="3"/>
-  <line x1="60" y1="45" x2="300" y2="45" stroke="#2563eb" stroke-width="4"/>
-  <line x1="580" y1="45" x2="340" y2="45" stroke="#2563eb" stroke-width="4"/>
+  <line x1="60" y1="45" x2="240" y2="45" stroke="#2563eb" stroke-width="4"/>
+  <line x1="580" y1="45" x2="400" y2="45" stroke="#2563eb" stroke-width="4"/>
   <line x1="180" y1="75" x2="460" y2="75" stroke="#d4301f" stroke-width="8"/>
   <text x="250" y="105" font-family="Public Sans, Arial, sans-serif" font-size="13" fill="#0e1b2e">banda A (miosina)</text>
   <text x="62" y="105" font-family="Public Sans, Arial, sans-serif" font-size="13" fill="#2563eb">banda I</text>
   <text x="10" y="140" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">Contraído</text>
-  <line x1="160" y1="150" x2="160" y2="210" stroke="#0e1b2e" stroke-width="3"/>
-  <line x1="480" y1="150" x2="480" y2="210" stroke="#0e1b2e" stroke-width="3"/>
-  <line x1="160" y1="165" x2="320" y2="165" stroke="#2563eb" stroke-width="4"/>
-  <line x1="480" y1="165" x2="320" y2="165" stroke="#2563eb" stroke-width="4"/>
-  <line x1="190" y1="195" x2="450" y2="195" stroke="#d4301f" stroke-width="8"/>
+  <line x1="140" y1="150" x2="140" y2="210" stroke="#0e1b2e" stroke-width="3"/>
+  <line x1="500" y1="150" x2="500" y2="210" stroke="#0e1b2e" stroke-width="3"/>
+  <line x1="140" y1="165" x2="320" y2="165" stroke="#2563eb" stroke-width="4"/>
+  <line x1="500" y1="165" x2="320" y2="165" stroke="#2563eb" stroke-width="4"/>
+  <line x1="180" y1="195" x2="460" y2="195" stroke="#d4301f" stroke-width="8"/>
 </svg>
 ```
 
@@ -120,7 +120,7 @@ A contração segue a **teoria dos filamentos deslizantes**. A sequência dos ev
 7. Quando o estímulo cessa, bombas de **cálcio-ATPase** devolvem o cálcio ao retículo, e a fibra **relaxa**.
 
 > [!bizu]
-> Guarde a frase: o músculo **puxa, mas não empurra**. Ele só gera tensão ao encurtar, e por isso os músculos trabalham em pares opostos. Outra pista: o ATP é necessário para a contração e para o **relaxamento**, porque desfaz a ligação entre miosina e actina e alimenta as bombas de cálcio.
+> Guarde a frase: o músculo **puxa, mas não empurra**. A tensão que ele gera sempre tende a aproximar suas extremidades, mesmo quando ele se alonga freando uma carga (contração excêntrica) ou não muda de tamanho (isométrica); por isso os músculos trabalham em pares opostos. Outra pista: o ATP é necessário para a contração e para o **relaxamento**, porque desfaz a ligação entre miosina e actina e alimenta as bombas de cálcio.
 
 Quanto mais frequentes os impulsos, maior a força. Uma das extremidades do músculo se prende a um osso que serve de ponto fixo, a **origem**, e a outra, a **inserção**, prende-se ao osso que se move. Se nenhum osso se move, há tensão sem encurtamento, e a contração é **isométrica**.
 

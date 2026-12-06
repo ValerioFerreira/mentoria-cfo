@@ -58,7 +58,7 @@ O potencial de ação desenvolve-se em fases coordenadas:
 
 - **Despolarização**: canais de sódio voltagem-dependentes abrem-se com rapidez. O sódio entra maciçamente na célula a favor do gradiente. O meio intracelular atinge valores positivos de **+30 mV a +40 mV**.
 - **Repolarização**: ao atingir o pico positivo, os canais de sódio inativam-se. Simultaneamente, abrem-se os canais de potássio voltagem-dependentes. O K⁺ sai rapidamente da célula, restaurando a negatividade citoplasmática.
-- **Hiperpolarização e período refratário**: a lentidão no fechamento dos canais de potássio leva a membrana a valores mais negativos que o repouso original (cerca de -80 mV). Durante o período refratário absoluto, novos estímulos não conseguem disparar potenciais. Isso garante a condução unidirecional do impulso.
+- **Hiperpolarização e período refratário**: a lentidão no fechamento dos canais de potássio leva a membrana a valores mais negativos que o repouso original (cerca de -80 mV). Durante o período refratário absoluto, que vai da despolarização até quase o fim da repolarização (canais de Na⁺ inativados), nenhum estímulo dispara novo potencial; na hiperpolarização vigora o período refratário relativo, em que só um estímulo mais forte que o normal consegue disparar. Isso garante a condução unidirecional do impulso.
 
 > [!atencao]
 > **Princípio do Tudo ou Nada:** o potencial de ação não varia de intensidade ou amplitude com a força do estímulo. Desde que o estímulo atinja o limiar de excitação (-55 mV), o pico gerado será invariavelmente de mesma voltagem (+30 mV). O que o sistema nervoso codifica para diferenciar um estímulo fraco de um estímulo doloroso intenso não é a voltagem de cada potencial de ação, mas a **frequência de disparos por segundo** e o número de neurônios recrutados.
@@ -68,12 +68,12 @@ O potencial de ação desenvolve-se em fases coordenadas:
 O impulso nervoso propaga-se ao longo do axônio por dois modos distintos:
 
 - **Condução contínua (axônios amielínicos)**: a despolarização avança ponto a ponto pela membrana axonal. É um processo mais lento (velocidades entre 0,5 e 2 metros por segundo), com maior gasto de ATP.
-- **Condução saltatória (axônios mielinizados)**: a bainha de mielina atua como isolante elétrico lipídico. As trocas iônicas ocorrem exclusivamente nos **nós de Ranvier**. O impulso salta de um nódulo para o seguinte. Atinge velocidades superiores a **100 metros por segundo**, consumindo menos energia.
+- **Condução saltatória (axônios mielinizados)**: a bainha de mielina atua como isolante elétrico lipídico. As trocas iônicas ocorrem exclusivamente nos **nós de Ranvier**. O impulso salta de um nódulo para o seguinte. Nas fibras mais grossas, passa de **100 metros por segundo**, consumindo menos energia.
 
 ```mermaid Comparação da Propagação Axonal
 flowchart TD
     PROP["Propagação do Impulso Nervoso"] --> AMI["Axônio Amielínico: Condução Contínua<br/>Despolarização ponto a ponto, baixa velocidade (0,5 a 2 m/s)"]
-    PROP --> MIE["Axônio Mielinizado: Condução Saltatória<br/>Impulso salta entre os Nós de Ranvier, altíssima velocidade (> 100 m/s)"]
+    PROP --> MIE["Axônio Mielinizado: Condução Saltatória<br/>Impulso salta entre os Nós de Ranvier, alta velocidade (até mais de 100 m/s nas fibras grossas)"]
 ```
 
 ### Sinapses celulares: químicas versus elétricas
@@ -89,7 +89,7 @@ O citoplasma dos eucariontes ocupa todo o espaço entre a membrana plasmática e
 
 O **citosol (ou hialoplasma)** é um colóide aquoso dinâmico que representa mais de metade do volume da célula. Ele contém água, íons inorgânicos, aminoácidos e centenas de enzimas metabólicas ativas. No citosol ocorre a glicólise anaeróbica inicial e a síntese de nucleotídeos e ácidos graxos. 
 
-O citosol alterna entre dois estados físicos fundamentais: o estado **sol** (mais fluido e com grande dispersão molecular) e o estado **gel** (mais viscoso e rico em pontes protéicas). Essa alternância permite a **ciclose**, que é a corrente citoplasmática circular contínua observada com facilidade em células vegetais. A ciclose distribui nutrientes e organelas pelo interior celular sem consumo de estruturas de transporte especializadas.
+O citosol alterna entre dois estados físicos fundamentais: o estado **sol** (mais fluido e com grande dispersão molecular) e o estado **gel** (mais viscoso e rico em pontes protéicas). Essas transições acompanham a **ciclose**, a corrente citoplasmática circular contínua observada com facilidade em células vegetais. A ciclose depende do citoesqueleto: a miosina desliza sobre filamentos de actina, com gasto de ATP, e arrasta nutrientes e organelas pelo interior celular.
 
 ## O citoesqueleto: microfilamentos, microtúbulos e filamentos intermediários
 
@@ -183,7 +183,7 @@ O centrossomo é o centro organizador de microtúbulos nas células animais. Ele
 - **Funções**: orientam o fuso mitótico na divisão celular e originam os corpúsculos basais de cílios e flagelos.
 
 > [!pegadinha]
-> **Centríolos em vegetais superiores:** as bancas examinadoras gostam de afirmar que todas as células vegetais possuem centríolos bem desenvolvidos. Cuidado: as plantas angiospermas e a grande maioria das gimnospermas **não possuem centríolos** nem áster em suas divisões celulares! A mitose nesses vegetais é classificada como **anastral e acêntrica**, embora possuam centrossomos amorfos que polimerizam o fuso regularmente.
+> **Centríolos em vegetais superiores:** as bancas examinadoras gostam de afirmar que todas as células vegetais possuem centríolos bem desenvolvidos. Cuidado: as plantas angiospermas e a grande maioria das gimnospermas **não possuem centríolos** nem áster em suas divisões celulares! A mitose nesses vegetais é classificada como **anastral e acêntrica**: o fuso se forma a partir de centros organizadores de microtúbulos dispersos, sem centrossomo típico.
 
 ### Proteassomos: a usina de reciclagem protéica
 
@@ -213,7 +213,7 @@ flowchart TD
 
 1. **Potencial de repouso**: apresenta voltagem de aproximadamente -70 mV nas células excitáveis, mantido ativamente pela bomba Na⁺/K⁺-ATPase e pela elevada permeabilidade da membrana à saída passiva de íons potássio.
 2. **Fases do potencial de ação**: a despolarização decorre da entrada rápida de sódio por canais voltagem-dependentes até cerca de +30 mV. A repolarização ocorre pela inativação dos canais de sódio e abertura de canais de potássio, que efluem da célula.
-3. **Condução saltatória**: nos axônios mielinizados, a despolarização salta de um nó de Ranvier para outro, acelerando a velocidade do impulso para mais de 100 m/s e reduzindo o consumo de energia celular.
+3. **Condução saltatória**: nos axônios mielinizados, a despolarização salta de um nó de Ranvier para outro, acelerando o impulso (mais de 100 m/s nas fibras mais grossas) e reduzindo o consumo de energia celular.
 4. **Sinapses químicas versus elétricas**: a sinapse química é unidirecional e utiliza neurotransmissores liberados na fenda sináptica após influxo de cálcio. A sinapse elétrica conecta citoplasmas diretamente por junções gap, com propagação imediata e bidirecional.
 5. **Microfilamentos de actina**: formados por polímeros de actina de 7 nm, são responsáveis pela emissão de pseudópodes na motilidade ameboide, sustentação de microvilosidades e formação do anel contrátil na citocinese.
 6. **Microtúbulos de tubulina**: cilindros ocos de 25 nm nucleados a partir do centrossomo, atuam como trilhos para transporte de vesículas, formam o fuso mitótico e compõem o axonema 9+2 de cílios e flagelos.

@@ -84,7 +84,7 @@ flowchart LR
 1. **Leptóteno**: os cromossomos duplicados iniciam sua condensação, surgindo como filamentos delgados com nós mais densos denominados cromômeros.
 2. **Zigóteno**: inicia-se o pareamento íntimo e altamente específico entre os cromossomos homólogos. Esse pareamento gene a gene denomina-se **sinapse cromossômica**. A sinapse é estabilizada por uma estrutura protéica em forma de escada que se monta entre os filamentos, denominada **complexo sinaptonêmico**.
 3. **Paquíteno**: a condensação acentua-se e a sinapse dos homólogos atinge sua plenitude. Cada par associado é denominado **bivalente** ou **tétrade** (por conter quatro cromátides: duas de cada homólogo). É no paquíteno que ocorre o **crossing-over (permutação ou recombinação gênica)**: quebras transversais enzimáticas e trocas recíprocas de fragmentos de DNA entre **cromátides não irmãs** dos homólogos pareados. O crossing-over embaralha os alelos maternos e paternos, criando novas combinações gênicas nos futuros gametas.
-4. **Diplóteno**: o complexo sinaptonêmico desfaz-se parcialmente e os cromossomos homólogos começam a se repelir e se afastar. Permanecem unidos exclusivamente nos pontos em que houve a permuta de segmentos, configurando figuras de cruzamento em "X" denominadas **quiasmas**. Os quiasmas são a prova citológica visível de que o crossing-over ocorreu. Em ovócitos humanos femininos, a meiose é paralisada no diplóteno (estágio de dictióteno) durante o desenvolvimento intrauterino fetal, permanecendo bloqueada até o início da puberdade.
+4. **Diplóteno**: o complexo sinaptonêmico desfaz-se parcialmente e os cromossomos homólogos começam a se repelir e se afastar. Permanecem unidos exclusivamente nos pontos em que houve a permuta de segmentos, configurando figuras de cruzamento em "X" denominadas **quiasmas**. Os quiasmas são a prova citológica visível de que o crossing-over ocorreu. Em ovócitos humanos femininos, a meiose é paralisada no diplóteno (estágio de dictióteno) durante o desenvolvimento intrauterino fetal, permanecendo bloqueada até a puberdade; a partir dela, a cada ciclo, só o ovócito do folículo que vai ovular retoma a meiose, pouco antes da ovulação, sob o pico de LH (os demais seguem bloqueados, alguns por décadas).
 5. **Diacinese**: etapa final da prófase I. A condensação atinge seu ápice e os quiasmas deslizam para as extremidades dos braços cromossômicos, fenômeno denominado **terminalização dos quiasmas**. O nucléolo e a carioteca desintegram-se completamente, liberando as tétrades para interagir com os microtúbulos do fuso.
 
 > [!bizu]
@@ -124,7 +124,7 @@ Os cromossomos duplicados atingem os polos celulares. Em muitos organismos, a ca
 Após a intercinese, as duas células haploides iniciam a Meiose II de forma sincrônica. Esta divisão processa-se de modo idêntico a uma mitose regular:
 
 - **Prófase II**: a carioteca desintegra-se novamente, os cromossomos voltam a se condensar e forma-se o fuso da meiose II perpendicularmente ao eixo da primeira divisão.
-- **Metáfase II**: os 23 cromossomos alinham-se individualmente no plano equatorial da célula (placa metafásica II). Aqui, as fibras do fuso ligam-se aos **dois lados opostos de cada cinetócoro**.
+- **Metáfase II**: os 23 cromossomos alinham-se individualmente no plano equatorial da célula (placa metafásica II). Aqui, cada cromátide-irmã tem o **próprio cinetócoro**, e os dois cinetócoros de cada cromossomo ligam-se a fibras de **polos opostos**.
 - **Anáfase II**: as coesinas centroméricas são degradadas e os **centrômeros dividem-se longitudinalmente**. As **cromátides-irmãs separam-se**, migrando para polos opostos como cromossomos-filhos independentes.
 - **Telófase II e Citocinese II**: os cromossomos desespiralam-se nos polos, a carioteca e os nucléolos reconstituem-se e a citocinese divide o citoplasma.
 
@@ -156,7 +156,7 @@ flowchart TD
 ```
 
 As aneuploidias mais abordadas em provas compreendem:
-- **Síndrome de Down (Trissomia do cromossomo 21)**: presença de três cópias do autossomo 21 (47, XX, +21 ou 47, XY, +21). É a aneuploidia viável mais frequente na espécie humana, associada à hipotonia muscular, prega palmar única, cardiopatias congênitas e déficit cognitivo variável. Sua incidência aumenta significativamente com a idade materna avançada, em decorrência do longo período de bloqueio no diplóteno dos ovócitos primários.
+- **Síndrome de Down (Trissomia do cromossomo 21)**: presença de três cópias do autossomo 21 (47, XX, +21 ou 47, XY, +21). É a trissomia autossômica viável mais frequente na espécie humana, associada à hipotonia muscular, prega palmar única, cardiopatias congênitas e déficit cognitivo variável. Sua incidência aumenta significativamente com a idade materna avançada, em decorrência do longo período de bloqueio no diplóteno dos ovócitos primários.
 - **Síndrome de Turner (Monossomia do X)**: mulher portadora de cariótipo 45, X0. Apresenta baixa estatura, pescoço alado, tórax largo e esterilidade por gônadas em fita.
 - **Síndrome de Klinefelter**: indivíduo do sexo masculino com cariótipo 47, XXY. Caracteriza-se por ginecomastia, atrofia testicular, esterilidade e membros longos.
 

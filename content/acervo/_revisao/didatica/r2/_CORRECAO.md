@@ -1,0 +1,52 @@
+# Correção do acervo e lançamento dos PDFs — estado e retomada
+
+Fonte única de estado desta etapa (a auditoria terminou: ver `_RETOMADA.md`). Quem retomar lê este arquivo e
+`pipeline/briefs/acervo-correcao-auditoria.md`.
+
+## Pedido do dono (05/12/2026)
+"Faça tudo, por ordem de prioridade": corrigir o material a partir da auditoria e lançar os PDFs.
+
+## Ordem de prioridade
+1. **Correção dos ERRO** (403 seções na fila; `pipeline/acervo_correcoes.py --status`). Ordem das disciplinas:
+   biologia (primeiros socorros na frente), direito-administrativo, direito-constitucional, estatistica,
+   lingua-portuguesa, quimica, informatica, direito-penal-militar, lingua-espanhola, legislacoes-pe, fisica, matematica,
+   lingua-inglesa. Dentro da disciplina: seções com vereditos da fase A, depois as com mais ERRO de prioridade ALTA.
+2. Fixações de Inglês devolvidas (`funcoes-comunicativas-registro`, `perfect-continuous`): pedidas à sessão
+   "escritor-fixacoes" em 05/12.
+3. Questões a retirar: os corretores as tiram das Fixações (`descartes`); depois `pipeline/questoes/duvidosas.py` →
+   `web/scripts/questoes-retirar-duvidosas.ts` (local; produção com backup < 24 h e `--confirmo-producao`).
+   As ~235 listadas nas pendências de `_RETOMADA.md` também entram.
+4. Remontar os PDFs afetados (`pipeline/build_material.py --pdf ...`), validador e conferência.
+5. Publicação: testes do site (`npm run typecheck`, `npm run test`, `npm run lint`), commit, mesclar `acervo-secoes` em
+   `main`, deploy, envio ao R2 (`npx tsx scripts/material-r2.ts --acervo`) e `MATERIAL_ACERVO=on` na Vercel.
+6. CFOA: migrar Administração, Raciocínio Lógico, Direito Processual Penal Militar e Direitos Humanos para o acervo
+   (86 trechos sem destino), corrigir, montar os 32 PDFs.
+7. Fase C da auditoria (relatório geral, visões gerais).
+
+## Decisões do coordenador (a confirmar com o dono)
+- Lei nova ou alterada em 2025–2026: o texto ensina a regra vigente hoje e, num `[!atencao]`, a regra anterior e a data
+  da mudança (vale para EC 141/2026, Lei 15.371/2026, Lei 15.230/2025, Lei 15.295/2025, Leis 15.384 e 15.411/2026,
+  CNPE 9/2026 e outras).
+
+## Como retomar
+1. `pipeline/.venv/Scripts/python pipeline/acervo_correcoes.py --status`.
+2. Lote: `... acervo_correcoes.py --pendentes <disc> -n 10` → agente general-purpose com o prompt-modelo abaixo
+   (no máximo 2 ao mesmo tempo, disciplinas diferentes).
+3. Ao terminar: conferir o registro em `_correcoes/<disc>.md` e o validador
+   (`pipeline/.venv/Scripts/python pipeline/acervo_validar.py --all --resumo`), anotar na tabela abaixo.
+
+### Prompt-modelo do corretor
+> Projeto: C:\Users\Administrador\Documents\Projetos\CFO-BM. Você é o CORRETOR do acervo, lote `<disc>__cNN`. Leia e
+> siga pipeline/briefs/acervo-correcao-auditoria.md. Seções do lote, nesta ordem (prefixo <disc>/): <lista>.
+> <Cuidados e fontes da matéria.> Registre cada seção em r2/_correcoes/<disc>.md assim que terminá-la. Seja econômico.
+> Resposta final em até 8 linhas.
+
+## Lotes
+| Lote | Seções | Início | Situação |
+|---|---|---|---|
+| biologia__c01 | 10 (4 de primeiros socorros) | 05/12 | concluído: 32 corrigidos, 1 parcial; engasgo (AHA 2025), regra dos nove, choque neurogênico |
+| biologia__c02 | 10 | 05/12 | concluído: 26 corrigidos, 1 dúvida; tec_701558 retirada (coração ficou com 2 questões) |
+| biologia__c03 | 12 | 05/12 | em andamento |
+| direito-administrativo__c01 | 10 (fase A) | 05/12 | concluído: 16 corrigidos, 2 dúvidas (RMS 28.243; Decreto 12.807/2025) |
+| direito-administrativo__c02 | 13 (11 fase A) | 05/12 | concluído: 22 corrigidos, 1 parcial, 1 falso, 5 dúvidas |
+| direito-administrativo__c03 | 10 | 05/12 | concluído: 46 corrigidos, 2 parciais, 4 dúvidas (lei lida da cópia oficial em pipeline/.cache/leis-oficiais) |

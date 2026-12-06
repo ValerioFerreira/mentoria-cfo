@@ -70,7 +70,7 @@ Os espermatozoides completam a maturação e adquirem motilidade no **epidídimo
 
 A **oogênese** (ou ovogênese) apresenta divisões citoplasmáticas desiguais e dormência celular:
 1. **Período fetal:** oogônias proliferam por mitose no ovário fetal no primeiro trimestre. Por volta do quinto mês intrauterino, tornam-se **ovócitos primários (ovócitos I)** e entram em meiose, parando no estágio de **diplóteno da prófase I**. Nessa fase, permanecem congelados em folículos primordiais até a puberdade;
-2. **Reativação na puberdade:** sob estímulo cíclico do FSH, o ovócito I completa a meiose I antes da ovulação. Distribui quase todo o citoplasma para uma única célula volumosa, o **ovócito secundário (ovócito II)**, descartando o **primeiro corpúsculo polar**;
+2. **Reativação na puberdade:** a cada ciclo, o pico de LH que antecede a ovulação faz o ovócito I retomar e completar a meiose I. Distribui quase todo o citoplasma para uma única célula volumosa, o **ovócito secundário (ovócito II)**, descartando o **primeiro corpúsculo polar**;
 3. **Pausa em metáfase II e ovulação:** o ovócito II inicia a meiose II, mas sofre nova parada em **metáfase II**. É nesse estágio que ocorre a ovulação, com o gameta envolvido pela **zona pelúcida** (glicoproteínas ZP1, ZP2 e ZP3) e pela *corona radiata*;
 4. **Conclusão meiótica:** a meiose II só termina se houver penetração de um espermatozoide, gerando o **óvulo maduro** e o **segundo corpúsculo polar**. Sem fecundação, ele degenera em 24 horas. O folículo rompido torna-se o **corpo lúteo**, secretor de progesterona.
 
@@ -88,7 +88,7 @@ flowchart LR
 
 ### Capacitação espermática e reação acrossômica
 
-No trato feminino, os espermatozoides passam pela **capacitação**: glicoproteínas seminais são removidas, desestabilizando o sarcolema e aumentando a entrada de cálcio.
+No trato feminino, os espermatozoides passam pela **capacitação**: glicoproteínas seminais são removidas, desestabilizando a membrana plasmática do espermatozoide e aumentando a entrada de cálcio.
 
 Ao tocar a zona pelúcida, a proteína ZP3 dispara a **reação acrossômica**:
 - O acrossomo libera enzimas líticas (**hialuronidase** e **acrosina**) que abrem passagem na zona pelúcida;
@@ -159,7 +159,7 @@ Na medicina regenerativa e na biologia celular, as **células-tronco** são cara
 
 1. **Células totipotentes:** possuem capacidade irrestrita de gerar **todos os tecidos somáticos e reprodutivos do corpo, além de todos os anexos extraembrionários e a placenta**. São capazes de se desenvolver em um organismo completo e viável. Compreendem o zigoto e os blastômeros iniciais isolados até a fase de oito células. A separação espontânea desses blastômeros na tuba é a causa biológica dos gêmeos monozigóticos (idênticos);
 2. **Células pluripotentes:** são as células-tronco embrionárias derivadas da massa celular interna (**embrioblasto**) do blastocisto. Conseguem diferenciar-se em qualquer tipo celular derivado dos três folhetos germinativos (ectoderme, mesoderme e endoderme), como neurônios, hepatócitos e cardiomiócitos. Contudo, são **incapazes de formar o trofoblasto e a placenta**, não podendo sozinhas gerar um novo organismo;
-3. **Células multipotentes:** células-tronco adultas presentes em tecidos maduros, dotadas de plasticidade restrita a linhagens de uma mesma família funcional. O exemplo mais notável são as células-tronco hematopoéticas da medula óssea vermelha, que originam hemácias, todas as linhagens de leucócitos e plaquetas, além das células mesenquimais do estroma conjuntivo;
+3. **Células multipotentes:** células-tronco adultas presentes em tecidos maduros, dotadas de plasticidade restrita a linhagens de uma mesma família funcional. O exemplo mais notável são as células-tronco hematopoéticas da medula óssea vermelha, que originam hemácias, todas as linhagens de leucócitos e plaquetas (as células mesenquimais do estroma vêm de outra linhagem, as células-tronco mesenquimais);
 4. **Células unipotentes:** comprometidas de forma irreversível com a produção de um único tipo celular específico, mantendo a capacidade contínua de regeneração tecidual, a exemplo das espermatogônias nos testículos e das células-tronco da camada basal da epiderme.
 
 > [!esquema]

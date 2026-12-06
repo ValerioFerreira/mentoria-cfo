@@ -282,7 +282,7 @@ Hipóteses do inciso III (direito do servidor):
 Além do vencimento, podem ser pagas: **I – indenizações; II – gratificações; III – adicionais.**
 
 - As **indenizações não se incorporam** ao vencimento ou provento **para qualquer efeito**.
-- As **gratificações e os adicionais incorporam-se**, **nos casos e condições indicados em lei**.
+- As **gratificações e os adicionais incorporam-se**, **nos casos e condições indicados em lei** (art. 49, § 2º). Atenção: a Constituição veda incorporar vantagens temporárias ou ligadas a função de confiança ou cargo em comissão (art. 39, § 9º, EC 103/2019).
 - Vantagens **não se acumulam** para concessão de acréscimos ulteriores **sob o mesmo título ou idêntico fundamento** (art. 50): é a vedação ao "efeito cascata".
 
 ### Indenizações (arts. 51 a 60-E)
@@ -394,7 +394,7 @@ Estas licenças estão no **Título VI** (seguridade social), nos arts. 202 a 21
 | **Aborto** atestado por médico oficial | **30 dias** de repouso remunerado |
 | **Paternidade** | **5 dias consecutivos**, pelo nascimento ou adoção de filho |
 | **Amamentação** | **1 hora** de descanso durante a jornada, parcelável em dois períodos de 30 min, até o filho completar **6 meses** |
-| **Adotante / guarda judicial** | **90 dias** (criança até **1 ano**); **30 dias** (criança com mais de 1 ano) |
+| **Adotante / guarda judicial** | Texto do art. 210: **90 dias** (até **1 ano**) e **30 dias** (mais de 1 ano). **STF, Tema 782**: o prazo não pode ser inferior ao da gestante, com as prorrogações, nem variar conforme a idade |
 
 **Acidente em serviço (arts. 211 a 214):** o acidentado é licenciado **com remuneração integral**. É acidente em serviço o **dano físico ou mental** que se relacione, mediata ou imediatamente, com as atribuições do cargo; **equipara-se** o dano por **agressão não provocada** no exercício do cargo e o sofrido **no percurso residência-trabalho**. A **prova do acidente** é feita em **10 dias**, prorrogáveis.
 

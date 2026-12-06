@@ -46,7 +46,7 @@ Na abordagem de campo das lesões osteomusculares, a conduta primária fundament
 
 ### Princípios Universais de Imobilização de Fraturas
 
-A imobilização do foco de fratura impede o deslocamento de pontas ósseas afiadas contra artérias, veias e feixes nervosos adjacentes. Além disso, reduz a dor e previne o choque neurogênico secundário ao sofrimento físico extremo.
+A imobilização do foco de fratura impede o deslocamento de pontas ósseas afiadas contra artérias, veias e feixes nervosos adjacentes. Além disso, reduz a dor e o sangramento no foco da fratura. O choque neurogênico não decorre da dor: resulta de lesão da medula espinal, em geral cervical, e cursa com hipotensão, bradicardia e pele quente e seca.
 
 As regras fundamentais do PHTLS devem ser observadas com absoluto rigor técnico pelo socorrista:
 
@@ -95,15 +95,15 @@ As fraturas de base de crânio acometem ossos profundos da estrutura craniana e 
 flowchart TD
     TCE["Traumatismo Cranioencefálico"] --> CONC["Concussão Cerebral\n(Disfunção funcional sem lesão macroscópica visível)"]
     TCE --> CONT["Contusão Cerebral\n(Laceração tecidual e hemorragia focal no córtex)"]
-    CONC --> SCONC["Perda breve de consciência, amnésia retrógrada e cefaleia"]
+    CONC --> SCONC["Confusão, amnésia e cefaleia\n(perda de consciência breve ou ausente)"]
     CONT --> SCONT["Déficits motores focais, anisocoria e convulsões"]
     TCE --> FBASE["Fratura de Base de Crânio"]
     FBASE --> SFBASE["Sinal do Guaxinim, Sinal de Battle e Otorreia/Rinorreia"]
 ```
 
-Na **concussão cerebral**, ocorre uma perturbação funcional transitória da atividade neural sem sangramentos macroscópicos detectáveis. O indivíduo perde a consciência por períodos breves, recuperando a vigília acompanhado de cefaleia, tonturas, náuseas e amnésia de eventos passados. Na **contusão cerebral**, verifica-se sangramento focal do tecido encefálico por choque da massa cinzenta contra as cristas ósseas internas da caixa craniana, podendo desencadear sonolência progressiva, convulsões e assimetria pupilar.
+Na **concussão cerebral**, ocorre uma perturbação funcional transitória da atividade neural sem sangramentos macroscópicos detectáveis. Pode haver perda breve de consciência, mas a concussão também ocorre sem ela; o quadro inclui confusão, cefaleia, tonturas, náuseas e amnésia de eventos passados. Na **contusão cerebral**, verifica-se sangramento focal do tecido encefálico por choque da massa cinzenta contra as cristas ósseas internas da caixa craniana, podendo desencadear sonolência progressiva, convulsões e assimetria pupilar.
 
-A **anisocoria pupilar**, caracterizada pela desigualdade no diâmetro das pupilas, representa sinal de alarme crítico no paciente com TCE. Ela indica que um hematoma intracraniano em expansão está empurrando o lobo temporal contra a fenda da tenda do cerebelo, comprimindo as fibras parassimpáticas do terceiro par craniano. Essa compressão paralisa a constrição pupilar do lado afetado, produzindo midríase unilateral paralítica.
+A **anisocoria pupilar**, caracterizada pela desigualdade no diâmetro das pupilas, representa sinal de alarme crítico quando surge no paciente com TCE e rebaixamento de consciência. Pequena diferença, de até cerca de um milímetro, pode ser fisiológica e existe em até vinte por cento das pessoas; já a anisocoria nova e acentuada após o trauma sugere que um hematoma intracraniano em expansão está empurrando o lobo temporal contra a fenda da tenda do cerebelo, comprimindo as fibras parassimpáticas do terceiro par craniano. Essa compressão paralisa a constrição pupilar do lado afetado, produzindo midríase unilateral paralítica.
 
 Em estágios de herniação cerebral terminal e compressão do tronco encefálico, o paciente inconsciente assume posturas patológicas características aos estímulos nociceptivos. A **postura de decorticação** caracteriza-se por flexão patológica dos braços contra o tórax com punhos fechados e extensão rígida das pernas, sinalizando lesão hemisférica profunda. A **postura de descerebração** manifesta-se por extensão forçada dos membros superiores com adução e pronação interna das mãos, traduzindo sofrimento grave do mesencéfalo e ponte.
 
@@ -138,7 +138,7 @@ flowchart TD
     FECH --> PARAD["Respiração paradoxal e crepitação costal"]
     ABER --> PNEUMO["Pneumotórax Aberto\n(Entrada contínua de ar no espaço pleural)"]
     PNEUMO --> CURAT["Curativo de Três Pontas\n(Mecanismo valvular: o ar sai na expiração e não entra na inspiração)"]
-    CURAT --> VED["Vedação completa se transporte for imediato"]
+    CURAT --> VED["Se surgirem sinais de pneumotórax hipertensivo,\nlevantar a borda do curativo para o ar sair"]
 ```
 
 No traumatismo torácico aberto com ferimento penetrante de grande diâmetro, a resistência mecânica ao fluxo de ar através da ferida torna-se menor do que a resistência através das vias aéreas naturais da traqueia. A cada movimento inspiratório do diafragma, o ar atmosférico ingressa preferencialmente pela abertura parietal para dentro do espaço pleural, gerando o **pneumotórax aberto** com ruído sibilante e espumoso característico (ferida soprante torácica).
@@ -150,7 +150,7 @@ O acúmulo progressivo de ar atmosférico no espaço intrapleural colapsa o par�
 A abordagem de campo de vítimas com ferimentos torácicos abertos requer ações mecânicas rápidas e decisivas:
 
 - **Curativo de Três Pontas (Válvula Unidirecional)**: consiste na colocação de um plástico estéril impermeável sobre o orifício da lesão, fixando-o com fita adesiva larga em apenas três dos seus quatro lados. Essa disposição atua como válvula de alívio: durante a expiração da vítima, o ar acumulado no espaço pleural empurra o plástico e escapa pelo lado aberto; durante a inspiração, a pressão negativa puxa o plástico contra a pele, selando o orifício e impedindo a entrada de ar externo.
-- **Curativo Oclusivo Completo**: quando preconizado em manuais operacionais para transporte urgente assistido, veda-se integralmente a abertura com compressas estéreis fixadas firmemente com bandagens circulares no tórax, monitorando-se de forma ininterrupta os sinais de desconforto respiratório para descompressão se surgir tensão pleural.
+- **Evitar a vedação completa**: um curativo fechado nos quatro lados impede a saída do ar e pode transformar o pneumotórax aberto em hipertensivo. Se surgirem sinais de tensão (piora da falta de ar, veias do pescoço distendidas, hipotensão), levanta-se a borda do curativo para o ar escapar.
 - **Posicionamento da Vítima**: caso não haja suspeita de trauma associado na coluna vertebral e o paciente encontre-se deitado, a posição lateral de segurança sobre o **lado lesado** pode ser empregada para deixar o hemitórax saudável superior livre para expandir-se sem restrições mecânicas contra o solo.
 
 > [!exemplo]

@@ -8,7 +8,7 @@ edital: ["cfoa:3.1", "geral:1.3", "geral:2.3", "pcpe:1", "pcpe:5.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MAT-07"
-fontes: ["Constituição Federal de 1988, arts. 5º, 37, 41, 100, 175 e 216 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 8.429/1992, art. 11 — https://www.planalto.gov.br/ccivil_03/leis/l8429.htm — consultado em 2026-10-29", "Lei 12.527/2011 — https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm — consultado em 2026-10-29", "STF, Súmula Vinculante 13 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26 — consultado em 2026-10-29", "STF, Tema 392 da Repercussão Geral (RE 652.777) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29"]
+fontes: ["Constituição Federal de 1988, arts. 5º, 37, 41, 100, 175 e 216 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 8.429/1992, art. 11 — https://www.planalto.gov.br/ccivil_03/leis/l8429.htm — consultado em 2026-10-29", "Lei 12.527/2011 — https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm — consultado em 2026-10-29", "STF, Súmula Vinculante 13 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26 — consultado em 2026-10-29", "STF, Tema 483 da Repercussão Geral (RE 652.777) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "direito-administrativo/a00/s02", "partes": "todas"}]
@@ -147,7 +147,7 @@ Na primeira hipótese, a LAI permite classificar a informação em três graus, 
 
 Ponto de intensa repercussão jurisprudencial envolveu a publicação da remuneração de servidores públicos em portais da transparência. O Supremo Tribunal Federal pacificou a controvérsia em sede de repercussão geral, fixando balizas definitivas.
 
-> [!jurisprudencia] STF, Tema 392 da Repercussão Geral
+> [!jurisprudencia] STF, Tema 483 da Repercussão Geral
 > Declara legítima a veiculação em portais oficiais mantidos pela Administração Pública do nome dos servidores e dos montantes correspondentes à remuneração bruta e parcelas pecuniárias recebidas, preservando em sigilo dados privados como endereço residencial e documentos particulares.
 
 O STF esclareceu que o direito da sociedade em fiscalizar os gastos estatais sobrepõe-se ao interesse individual do agente público em manter o salário em segredo. Contudo, dados meramente privados, como endereço residencial, telefone pessoal e número de CPF, não podem ser disponibilizados ao público externo.
@@ -182,7 +182,7 @@ A tabela comparativa abaixo resume as principais características dos quatro pri
 | --- | --- | --- | --- |
 | Impessoalidade | Art. 37, *caput* e § 1º | Isonomia, finalidade pública e vedação à promoção pessoal | Teoria da imputação volitiva e validade dos atos de funcionário de fato |
 | Moralidade | Art. 37, *caput*, e art. 5º, LXXIII | Ética, lealdade, probidade e boa-fé objetiva | Vedação vinculante ao nepotismo (SV 13) e controle por ação popular |
-| Publicidade | Art. 37, *caput*, e art. 5º, XXXIII | Eficácia dos atos e transparência da gestão | Requisito de eficácia; legalidade da divulgação de remuneração (Tema 392) |
+| Publicidade | Art. 37, *caput*, e art. 5º, XXXIII | Eficácia dos atos e transparência da gestão | Requisito de eficácia; legalidade da divulgação de remuneração (Tema 483) |
 | Eficiência | Art. 37, *caput* (EC 19/1998) | Produtividade funcional e qualidade com economicidade | Avaliação de desempenho; impossibilidade de sobrepor-se à legalidade |
 
 ## Mapa da seção
@@ -223,5 +223,5 @@ flowchart TD
 - A Súmula Vinculante 13 do STF proíbe a nomeação de cônjuge, companheiro ou parente até o terceiro grau para cargos em comissão ou funções de confiança, inclusive na modalidade de nepotismo cruzado.
 - Os cargos de natureza política não se submetem automaticamente à Súmula Vinculante 13, salvo se comprovada a falta manifesta de qualificação técnica ou evidente fraude à lei.
 - A publicidade atua como requisito de eficácia dos atos administrativos gerais e onerosos, sendo o sigilo medida restritiva e excepcional (Lei 12.527/2011).
-- É legítima a divulgação nominal da remuneração e vantagens pecuniárias de servidores públicos em portais oficiais de transparência (STF, Tema 392).
+- É legítima a divulgação nominal da remuneração e vantagens pecuniárias de servidores públicos em portais oficiais de transparência (STF, Tema 483).
 - O princípio da eficiência foi incluído pela Emenda Constitucional 19/1998, exigindo atuação célere e econômica, sem jamais autorizar a violação da legalidade ou da moralidade.

@@ -78,7 +78,7 @@ As regras do art. 19 da Lei de Concessões impõem condições rigorosas para re
 - **Responsabilidade solidária** de todas as empresas consorciadas pelas obrigações decorrentes da licitação e do contrato, impedindo que uma consorciada transfira culpas a outra em caso de inadimplemento.
 - **Proibição de participação cruzada**: uma mesma empresa consorciada não pode participar de mais de um consórcio na mesma licitação, nem disputar o certame de forma isolada concorrendo contra seu próprio consórcio.
 
-Após o julgamento e a homologação da licitação, o poder concedente pode exigir a constituição de uma **Sociedade de Propósito Específico (SPE)** antes da celebração do contrato de concessão, conforme prevê o art. 20 da Lei nº 8.987/1995. A SPE é uma sociedade anônima criada com a finalidade exclusiva de explorar aquele serviço concedido, possuindo contabilidade própria, patrimônio segregado e governança corporativa transparente, o que facilita a fiscalização e viabiliza financiamentos estruturados do tipo *project finance*.
+Após o julgamento e a homologação da licitação, o poder concedente pode exigir a constituição de uma **Sociedade de Propósito Específico (SPE)** antes da celebração do contrato de concessão, conforme prevê o art. 20 da Lei nº 8.987/1995. A SPE é uma sociedade (a Lei 8.987/1995 não impõe a forma anônima; na PPP ela pode ser companhia aberta, Lei 11.079/2004, art. 9º, § 2º) criada com a finalidade exclusiva de explorar aquele serviço concedido, possuindo contabilidade própria, patrimônio segregado e governança corporativa transparente, o que facilita a fiscalização e viabiliza financiamentos estruturados do tipo *project finance*.
 
 ```mermaid Formação do consórcio e constituição da SPE
 flowchart LR
@@ -173,9 +173,9 @@ flowchart TD
 
 O art. 2º, § 4º, da Lei nº 11.079/2004 estabelece três proibições expressas de contratação de PPP, que são objeto recorrente de cobrança em provas:
 
-- **Valor do contrato**: é vedada a celebração de parceria público-privada cujo valor do contrato seja **inferior a R$ 10.000.000,00 (dez milhões de reais)** (redação atualizada pela Lei nº 12.766/2012; o piso original era de vinte milhões).
+- **Valor do contrato**: é vedada a celebração de parceria público-privada cujo valor do contrato seja **inferior a R$ 10.000.000,00 (dez milhões de reais)** (redação da Lei nº 13.529/2017; o piso original era de vinte milhões).
 - **Prazo de vigência**: o período de prestação do serviço não pode ser **inferior a 5 (cinco) anos**, nem **superior a 35 (trinta e cinco) anos**, já incluída eventual prorrogação.
-- **Objeto isolado**: é vedado celebrar PPP que tenha por objeto único o fornecimento de mão de obra, a prestação de serviços sem investimentos em ativos ou a mera execução de obra pública desvinculada da operação continuada.
+- **Objeto isolado**: é vedado celebrar PPP que tenha como objeto único o fornecimento de mão de obra, o fornecimento e a instalação de equipamentos ou a execução de obra pública.
 
 > [!pegadinha] Diferença entre concessão comum e concessão patrocinada
 > Na concessão comum regida pela Lei nº 8.987/1995, a contraprestação estatal é inexistente ou meramente residual (como em subsídios de passagens sociais). Quando houver contraprestação pecuniária regular da Administração Pública combinada com a tarifa do usuário, o contrato assume a natureza de **concessão patrocinada** e deve obrigatoriamente submeter-se às regras rígidas da Lei de PPPs (Lei nº 11.079/2004).

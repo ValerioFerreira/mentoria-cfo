@@ -96,15 +96,20 @@ A asfixia mecânica aguda por obstrução de vias aéreas por corpo estranho rep
 - **Obstrução Parcial ou Leve**: o paciente consegue tossir com energia, falar com voz rouca e movimentar ar nos pulmões, apesar do ruído estridente. O socorrista deve apenas acalmar a vítima e estimular a tosse vigorosa autônoma, sem intervir com golpes mecânicos nas costas ou compressões abdominais que possam deslocar o objeto para uma posição mais oclusiva.
 - **Obstrução Total ou Grave**: a vítima não consegue tossir, não emite nenhum som vocal e manifesta o sinal universal de engasgo, levando desesperadamente ambas as mãos à garganta. Em poucos segundos, surge cianose labial progressiva. Sem intervenção imediata, a vítima desmaia e evolui para parada cardíaca hipóxica.
 
-A **manobra de Heimlich** consiste na aplicação de compressões subdiafragmáticas rápidas para forçar a elevação do diafragma, comprimindo o ar residual contido nos pulmões para expelir o corpo estranho como uma rolha:
+Na obstrução grave em adulto ou criança consciente, a diretriz da American Heart Association de 2025 manda **alternar cinco golpes nas costas e cinco compressões abdominais**. Os golpes são dados com a base da mão entre as escápulas, com a vítima inclinada para a frente. As compressões abdominais formam a **manobra de Heimlich**, que consiste na aplicação de compressões subdiafragmáticas rápidas para forçar a elevação do diafragma, comprimindo o ar residual contido nos pulmões para expelir o corpo estranho como uma rolha:
 
 1. O socorrista posiciona-se em pé atrás da vítima adulta consciente, passando os braços ao redor do abdome do indivíduo.
 2. Fecha uma das mãos em punho, posicionando a face plana do polegar entre a cicatriz umbilical e a extremidade inferior do osso esterno (apêndice xifoide).
 3. Envolve o punho fechado com a outra mão e aplica compressões vigorosas com vetor direcionado para dentro e para cima (movimento em formato da letra J).
-4. Repete os ciclos de cinco compressões sucessivas até a expulsão completa do objeto ou até que o paciente perca a consciência.
+4. Alterna cinco compressões abdominais com cinco golpes nas costas até a expulsão completa do objeto ou até que o paciente perca a consciência.
+
+No lactente, alternam-se cinco golpes nas costas e cinco compressões torácicas; compressões abdominais não são indicadas, pelo risco de lesão.
+
+> [!atencao]
+> Até as diretrizes da American Heart Association publicadas em outubro de 2025, o adulto e a criança conscientes com obstrução grave eram atendidos só com compressões abdominais. Desde então, a recomendação é alternar golpes nas costas e compressões abdominais.
 
 > [!exemplo]
-> Em uma confraternização, um servidor engasga-se com alimento sólido, fica mudo e leva as mãos ao pescoço com olhos arregalados. O socorrista posiciona-se atrás dele e executa compressões subdiafragmáticas firmes para dentro e para cima. Na quarta compressão, o alimento é projetado para fora da boca e a respiração espontânea restabelece-se de imediato. Caso o servidor tivesse desfalecido e caído no solo, o socorrista deveria posicioná-lo em decúbito dorsal plano e iniciar de pronto o ciclo de massagem cardíaca da RCP.
+> Em uma confraternização, um servidor engasga-se com alimento sólido, fica mudo e leva as mãos ao pescoço com olhos arregalados. O socorrista inclina-o para a frente e aplica cinco golpes nas costas; em seguida, posiciona-se atrás dele e executa compressões subdiafragmáticas firmes para dentro e para cima. Na quarta compressão, o alimento é projetado para fora da boca e a respiração espontânea restabelece-se de imediato. Caso o servidor tivesse desfalecido e caído no solo, o socorrista deveria posicioná-lo em decúbito dorsal plano e iniciar de pronto o ciclo de massagem cardíaca da RCP.
 
 ## Parada Cardiorrespiratória (PCR) e Ressuscitação Cardiopulmonar (RCP)
 
@@ -114,7 +119,7 @@ O reconhecimento rápido da parada cardiorrespiratória apoia-se em três pilare
 
 1. Ausência de resposta ao estímulo tátil firme nos ombros e verbal em tom alto.
 2. Ausência de respiração espontânea ou presença de respiração agônica ineficaz (gasping).
-3. Ausência de pulso central palpável na artéria carótida em adultos (ou artéria braquial em lactentes).
+3. Ausência de pulso central palpável na artéria carótida em adultos (ou artéria braquial em lactentes). Essa checagem cabe ao profissional de saúde; o socorrista leigo não procura pulso e considera em parada toda vítima que não responde e não respira normalmente.
 
 Constatada a PCR, o socorrista deve imediatamente chamar socorro especializado, solicitar o Desfibrilador Externo Automático (DEA) e iniciar de imediato as compressões torácicas no centro do peito.
 
@@ -146,7 +151,7 @@ O Desfibrilador Externo Automático (DEA) deve ser ligado e acoplado ao tórax d
 flowchart TD
     HEM["Hemorragias\n(Capilar, venosa e arterial)"] --> HEMOST["Controle de Sangramentos:\nPressão direta, curativo e torniquete precoce"]
     HEMOST --> ATLS["Classes ATLS I a IV\n(Hipotensão sistólica surge na Classe III)"]
-    OVACE["Obstrução de Via Aérea"] --> HEIM["Manobra de Heimlich\n(Compressões para dentro e para cima)"]
+    OVACE["Obstrução de Via Aérea"] --> HEIM["Obstrução grave consciente:\n5 golpes nas costas alternados\ncom 5 compressões abdominais"]
     PCR["Parada Cardiorrespiratória"] --> SBV["Suporte Básico de Vida:\nCompressões de 100 a 120/min, profundidade 5 a 6 cm"]
     SBV --> DEA["DEA Precoce:\nDesfibrilação para FV e TV sem pulso"]
 ```
@@ -158,6 +163,6 @@ flowchart TD
 - O torniquete de extremidade é equipamento de primeira escolha em hemorragias arteriais graves e amputações traumáticas no APH militar.
 - A hipotensão arterial na classificação do ATLS surge como manifestação clínica a partir da Classe III de perda volêmica (mais de 1500 mL).
 - Na obstrução leve de via aérea com tosse preservada, a conduta correta é apenas estimular a tosse espontânea sem bater nas costas.
-- A manobra de Heimlich em adultos conscientes consiste em compressões abdominais vigorosas direcionadas para dentro e para cima.
+- Na obstrução grave em adulto consciente, alternam-se cinco golpes nas costas e cinco compressões abdominais (manobra de Heimlich, para dentro e para cima); no lactente, golpes nas costas e compressões torácicas.
 - Se a vítima de engasgo perder a consciência, deve ser deitada no solo e o socorrista inicia de pronto os ciclos de compressão torácica da RCP.
 - A RCP de alta qualidade em adultos requer 100 a 120 compressões por minuto, com 5 a 6 centímetros de profundidade e uso prioritário do DEA.

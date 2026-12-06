@@ -98,8 +98,8 @@ Essa proibição deve constar expressamente do edital (art. 48, parágrafo únic
 
 | Quem não pode ser contratado | Parentesco | Quem é o "alvo" do parentesco |
 | --- | --- | --- |
-| Cônjuge e companheiro | Em qualquer caso | Dirigente do órgão contratante |
-| Parente em linha reta, colateral ou por afinidade, até o 3º grau | Pai, filho, irmão, tio, sobrinho, sogro, cunhado e similares | Agente público da licitação, da fiscalização ou da gestão do contrato |
+| Cônjuge e companheiro | Em qualquer caso | Dirigente do órgão contratante ou agente público da licitação, da fiscalização ou da gestão do contrato |
+| Parente em linha reta, colateral ou por afinidade, até o 3º grau | Pai, filho, irmão, tio, sobrinho, sogro, cunhado e similares | Dirigente do órgão contratante ou agente público da licitação, da fiscalização ou da gestão do contrato |
 
 > [!pegadinha] Nepotismo na lei de licitações: quem sofre a vedação
 > A proibição recai sobre o **contratado**, que não pode empregar esses parentes enquanto o contrato estiver em vigor. Não é a Administração que está proibida de contratá-los: o texto restringe a conduta da empresa contratada. Verifique também o limite do parentesco: **até o terceiro grau**, não até o segundo nem o quarto.

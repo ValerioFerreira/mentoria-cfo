@@ -27,7 +27,7 @@ A biogeografia estuda a distribuição espacial dos seres vivos na Terra. Ela in
 
 A distribuição dos seres vivos é condicionada pela latitude geográfica. Esse fator define a insolação, a temperatura média e o regime pluviométrico. Zonas tropicais equatoriais concentram grandes florestas pluviais e savanas biodiversas. Faixas subtropicais e temperadas abrigam campos e estepes.
 
-No Brasil, o Ministério do Meio Ambiente e o IBGE reconhecem seis biomas continentais: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pantanal e Pampa. Apenas o Pampa situa-se em clima subtropical. Os demais biomas localizam-se em faixas climáticas tropicais.
+No Brasil, o Ministério do Meio Ambiente e o IBGE reconhecem seis biomas continentais: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pantanal e Pampa. O Pampa é o único bioma inteiramente subtropical. A Mata Atlântica, que por lei inclui a Mata de Araucárias (Floresta Ombrófila Mista), estende-se também ao clima subtropical do Sul. Os demais biomas localizam-se em faixas climáticas tropicais.
 
 O geógrafo Aziz Ab'Sáber classificou o país em seis domínios morfoclimáticos. Eles combinam relevo, clima, hidrografia, solos e vegetação:
 
@@ -118,7 +118,7 @@ A queda constante de biomassa foliar forma sobre o chão uma camada superficial 
 > Uma grande árvore amazônica pode bombear e transpirar mais de mil litros de água líquida por dia para a atmosfera. Milhões de árvores operando juntas geram imensas massas de vapor de água chamadas rios voadores. Essas correntes aéreas úmidas chocam-se com os Andes e viajam para o Centro-Oeste e Sudeste do Brasil, alimentando as chuvas que abastecem represas e lavouras agrícolas.
 
 > [!pegadinha] O Mito da Amazônia como "Pulmão do Mundo"
-> Dizer em prova que a Amazônia produz o oxigênio respirado pela humanidade é um erro clássico. A floresta amazônica é uma comunidade clímax estável. Quase todo o oxigênio liberado na fotossíntese é consumido à noite na respiração celular das árvores, dos animais e dos decompositores (PPL ≈ 0). O grande produtor líquido de oxigênio da Terra é o fitoplâncton marinho nos oceanos.
+> Dizer em prova que a Amazônia produz o oxigênio respirado pela humanidade é um erro clássico. A floresta amazônica é uma comunidade clímax estável. Quase todo o oxigênio liberado na fotossíntese é consumido, de dia e à noite, na respiração celular das árvores, dos animais e dos decompositores: a produtividade líquida do ecossistema fica perto de zero. A produtividade primária líquida (PPL), que desconta só a respiração das plantas, continua positiva. O grande produtor líquido de oxigênio da Terra é o fitoplâncton marinho nos oceanos.
 
 ## O Bioma Cerrado: A Savana Brasileira e o Berço das Águas
 
@@ -200,17 +200,17 @@ flowchart TD
     A["Grandes Biomas Brasileiros"] --> B["Serviços Ecossistêmicos: Provisão, Regulação, Suporte e Culturais"]
     A --> C["Amazônia: Clima Equatorial, Serrapilheira e Rios Voadores"]
     A --> D["Cerrado: Savana Tropical, Adaptações ao Fogo e Berço das Águas"]
-    C --> E["Mata de Igapó, Várzea e Terra Firme (PPL ≈ 0 no clímax)"]
+    C --> E["Mata de Igapó, Várzea e Terra Firme (balanço líquido de O₂ ≈ 0 no clímax)"]
     D --> F["Campo Limpo -> Campo Sujo -> Cerrado Stricto Sensu -> Cerradão"]
 ```
 
 ### Para fixar
 
-- O Brasil abriga seis biomas continentais; apenas o Pampa é subtropical, os demais são tropicais.
+- O Brasil abriga seis biomas continentais; o Pampa é o único inteiramente subtropical, e a Mata Atlântica, com a Mata de Araucárias, alcança o clima subtropical do Sul.
 - Os serviços ecossistêmicos dividem-se em provisão, regulação, suporte e culturais.
 - O solo da Amazônia é arenoso e pobre; a fertilidade depende da reciclagem rápida da serrapilheira por fungos.
 - Os rios voadores amazônicos transportam massas colossais de vapor que regulam o clima no Centro-Sul brasileiro.
-- Na Amazônia madura em clímax, a produção de oxigênio equilibra-se com a respiração total da biota (PPL ≈ 0).
+- Na Amazônia madura em clímax, a produção de oxigênio equilibra-se com a respiração total da biota (produtividade líquida do ecossistema ≈ 0; a PPL das plantas segue positiva).
 - O Cerrado é a savana mais rica do mundo e atua como a caixa-d'água das grandes bacias hidrográficas nacionais.
 - A vegetação do Cerrado apresenta casca grossa suberosa, raízes profundas e xilopódios adaptados ao fogo e à seca.
 - O gradiente savânico do Cerrado varia do Campo Limpo (herbáceo) ao Cerradão (formação florestal densa).

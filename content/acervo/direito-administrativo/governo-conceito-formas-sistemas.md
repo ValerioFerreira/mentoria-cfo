@@ -74,7 +74,7 @@ flowchart TD
   F --> I[Expedição de decretos e regulamentos art 84 IV]
 ```
 
-No presidencialismo, o governante é eleito para um **mandato com prazo determinado** (mandato fixo de quatro anos no Brasil, permitida uma única reeleição consecutiva). O Presidente não depende da aprovação permanente da maioria do Congresso Nacional para conservar o seu cargo. Ele somente pode ser destituído de forma excepcional antes do término do mandato mediante condenação formal em processo de impeachment por crime de responsabilidade, julgado pelo Senado Federal com quórum qualificado de dois terços (CF, art. 52, I e parágrafo único).
+No presidencialismo, o governante é eleito para um **mandato com prazo determinado** (mandato fixo de quatro anos no Brasil, permitida uma única reeleição consecutiva). O Presidente não depende da aprovação permanente da maioria do Congresso Nacional para conservar o seu cargo. Antes do término do mandato, ele só perde o cargo por via jurídica, como a condenação em processo de impeachment por crime de responsabilidade, julgado pelo Senado Federal por dois terços (CF, art. 52, I e parágrafo único), ou a condenação por infração penal comum no STF, depois de a Câmara admitir a acusação por dois terços (CF, arts. 86 e 102, I, b).
 
 Os Ministros de Estado são auxiliares diretos do Presidente da República, nomeados e exonerados livremente sob o critério da confiança (*cargos de demissão ad nutum*).
 
@@ -97,7 +97,7 @@ A tabela a seguir confronta os traços essenciais do presidencialismo e do parla
 | Distribuição das chefias | Unificadas na figura do Presidente da República | Separadas entre Chefe de Estado e Primeiro-Ministro |
 | Vínculo entre os Poderes | Independência orgânica e separação equilibrada | Intensa colaboração política e interdependência |
 | Prazo do mandato do Chefe | Mandato com prazo determinado (mandato fixo) | Ausência de prazo fixo; depende da maioria política |
-| Hipótese de destituição | Apenas por impeachment em crime de responsabilidade | Voto de desconfiança ou perda da maioria parlamentar |
+| Hipótese de destituição | Só por via jurídica (impeachment ou condenação por crime comum), nunca por voto de desconfiança | Voto de desconfiança ou perda da maioria parlamentar |
 | Prerrogativa de dissolução | Inexiste dissolução do Parlamento pelo Executivo | O Chefe de Estado pode dissolver o Parlamento |
 | Seleção dos ministros | Escolha discricionária e exoneração livre (*ad nutum*) | Ministros compõem o Gabinete e integram o Parlamento |
 
@@ -205,7 +205,7 @@ mindmap
 
 - O governo define as diretrizes políticas superiores do Estado, enquanto a Administração Pública executa tecnicamente essas diretrizes.
 - No modelo presidencialista, os papéis de liderança soberana externa e de direção governamental interna concentram-se na figura do Presidente da República.
-- O Chefe do Executivo no presidencialismo possui mandato fixo, só podendo ser destituído em caso de impeachment por crime de responsabilidade.
+- O Chefe do Executivo no presidencialismo possui mandato fixo, e não cai por voto de desconfiança; pode perder o cargo por via jurídica, como o impeachment (crime de responsabilidade) ou a condenação por crime comum no STF.
 - O presidencialismo possui legitimidade democrática dual, enquanto o parlamentarismo possui legitimidade monista centrada no Parlamento.
 - No parlamentarismo, as chefias de Estado e de Governo são separadas, podendo o gabinete cair por moção de desconfiança.
 - A República caracteriza-se pela eletividade, temporalidade dos mandatos, representatividade popular e dever de prestar contas.

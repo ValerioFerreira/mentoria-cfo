@@ -1,7 +1,7 @@
 ---
 id: "direito-administrativo/sancoes-administrativas-lei-14-133-2021"
 titulo: "Sanções Administrativas na Lei nº 14.133/2021"
-objetivo: "Identificar as regras de desconsideração da personalidade jurídica no art. 160 e a execução de penalidades pecuniárias no art. 162."
+objetivo: "Identificar as regras de desconsideração da personalidade jurídica no art. 160 e a execução das multas (art. 156, § 8º) e a multa de mora (art. 162)."
 materias: ["direito-administrativo"]
 base: [{"aula": "direito-administrativo/a22", "paginas": "147-159"}]
 edital: ["cfoa:10.7", "geral:11.2", "pcpe:11"]
@@ -12,7 +12,7 @@ fontes: ["Lei nº 14.133/2021 (arts. 155, 156, 160 e 162) — https://www.planal
 notas: "direito-administrativo/a22/s12: Estudo detalhado do poder sancionatório na Lei 14.133/2021: catálogo das doze infrações do art. 155, as quatro espécies de sanções do art. 156 (advertência, multa moratória e compensatória, impedimento por até 3 anos e inidoneidade de 3 a 6 anos), cumulatividade, competência privativa de Secretários e Ministros de Estado, desconsideração da personalidade jurídica (art. 160) e execução de multas (art. 162)."
 costura: "nenhuma"
 origem: [{"trecho": "direito-administrativo/a22/s12", "partes": "todas"}]
-blocos: [{"titulo": "O poder punitivo nas licitações e contratos", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Catálogo de infrações administrativas: artigo 155", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Espécies de sanções administrativas: artigo 156", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Dosimetria e critérios de fixação das penalidades", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Desconsideração da personalidade jurídica: artigo 160", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Execução e cobrança das multas: artigo 162", "trecho": "direito-administrativo/a22/s12"}]
+blocos: [{"titulo": "O poder punitivo nas licitações e contratos", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Catálogo de infrações administrativas: artigo 155", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Espécies de sanções administrativas: artigo 156", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Dosimetria e critérios de fixação das penalidades", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Desconsideração da personalidade jurídica: artigo 160", "trecho": "direito-administrativo/a22/s12"}, {"titulo": "Execução e cobrança das multas: artigo 156, § 8º", "trecho": "direito-administrativo/a22/s12"}]
 ---
 O poder sancionatório constitui uma das expressões mais enérgicas da supremacia do interesse público sobre o privado. Nas contratações públicas, a Administração dispõe de prerrogativas punitivas unilaterais para reprimir comportamentos ilícitos de licitantes e contratados. O regime disciplinar visa assegurar a probidade dos certames e garantir a execução fiel dos objetos pactuados. A Lei nº 14.133/2021 consolidou esse sistema em um catálogo moderno de infrações e sanções.
 
@@ -21,7 +21,7 @@ O poder sancionatório constitui uma das expressões mais enérgicas da supremac
 > - Compreender a dosimetria e as hipóteses de cabimento das quatro sanções administrativas do art. 156.
 > - Distinguir as espécies de multa: moratória por atraso injustificado e compensatória por inexecução.
 > - Comparar os prazos, o alcance espacial e as competências decisórias do impedimento de licitar e da declaração de inidoneidade.
-> - Identificar as regras de desconsideração da personalidade jurídica no art. 160 e a execução de penalidades pecuniárias no art. 162.
+> - Identificar as regras de desconsideração da personalidade jurídica no art. 160 e a execução das multas (art. 156, § 8º) e a multa de mora (art. 162).
 
 ## O poder punitivo nas licitações e contratos
 
@@ -129,7 +129,7 @@ Seus aspectos definidores estruturam-se da seguinte forma:
 - **Infrações que ensejam a sanção:** incide compulsoriamente nas infrações dos incisos VIII a XII do art. 155 (apresentação de documentos falsos, fraudes à licitação ou ao contrato, comportamento inidôneo, frustração do certame e atos lesivos da Lei Anticorrupção). Também pode incidir sobre as condutas dos incisos II a VII quando a gravidade do caso justificar penalidade máxima.
 - **Prazo de duração:** fixado pelo período de **3 (três) a 6 (seis) anos** (art. 156, § 5º).
 - **Âmbito de abrangência territorial:** possui **alcance nacional pleno**. A empresa declarada inidônea fica impedida de licitar e contratar perante **todos os entes federativos** da Administração Pública direta e indireta do Brasil (União, todos os Estados, Distrito Federal e todos os Municípios).
-- **Competência decisória privativa:** a declaração de inidoneidade é de competência exclusiva de Ministro de Estado, Secretário Estadual ou Secretário Municipal (art. 156, § 6º). Essa competência é indelegável a autoridades subalternas.
+- **Competência decisória privativa:** a declaração de inidoneidade é precedida de análise jurídica e, no Poder Executivo, é de competência exclusiva de Ministro de Estado, Secretário Estadual ou Secretário Municipal; em autarquia ou fundação, da autoridade máxima da entidade; nos Poderes Legislativo e Judiciário, no Ministério Público e na Defensoria Pública, de autoridade de nível hierárquico equivalente, na forma de regulamento (art. 156, § 6º, I e II).
 
 A tabela a seguir consolida o confronto definitivo entre impedimento e inidoneidade:
 
@@ -139,12 +139,12 @@ A tabela a seguir consolida o confronto definitivo entre impedimento e inidoneid
 | **Infrações Típicas** | Art. 155, incisos II a VII (sem fraude gravíssima) | Art. 155, incisos VIII a XII (fraudes, falsidades e corrupção) |
 | **Prazo Legal de Duração** | Até **3 (três) anos** (sem piso mínimo previsto) | De **3 (três) a 6 (seis) anos** (piso de 3 e teto de 6 anos) |
 | **Abrangência Espacial** | Apenas no ente federativo aplicador (União, Estado, DF ou Município) | Todos os entes da Federação (União, Estados, DF e Municípios — alcance nacional) |
-| **Autoridade Competente** | Autoridades administrativas designadas em regulamento próprio | Exclusiva de Ministro de Estado, Secretário Estadual ou Municipal |
+| **Autoridade Competente** | Autoridades administrativas designadas em regulamento próprio | No Executivo, exclusiva de Ministro de Estado, Secretário Estadual ou Municipal; em autarquia ou fundação, autoridade máxima da entidade; nos demais Poderes e órgãos, autoridade equivalente |
 
 > [!bizu]
 > Memorize para gabaritar na prova:
 > - **Impedimento:** prazo de **até 3 anos**; alcance apenas no **ente federativo sancionador**.
-> - **Inidoneidade:** prazo de **3 a 6 anos**; alcance em **todo o território nacional** (todos os entes). Competência exclusiva do **Secretário ou Ministro**.
+> - **Inidoneidade:** prazo de **3 a 6 anos**; alcance em **todo o território nacional** (todos os entes). No Executivo, competência exclusiva do **Secretário ou Ministro** (autarquia e fundação: autoridade máxima da entidade).
 
 ## Dosimetria e critérios de fixação das penalidades
 
@@ -156,7 +156,7 @@ A aplicação de sanções não se opera de forma mecânica ou automática. O ar
 4. Os danos reais que da infração provierem para a Administração Pública;
 5. A implantação ou o aperfeiçoamento de programa de integridade (*compliance*), conforme normas e orientações dos órgãos de controle.
 
-A existência de um programa de integridade efetivo atua como circunstância atenuante relevante na dosimetria da pena. Isso estimula as empresas contratadas pelo Estado a adotarem práticas preventivas contra a corrupção e desvios éticos. Em contratações de grande vulto (superiores a duzentos milhões de reais, na forma atualizada pelo Decreto nº 12.807/2025), a implantação de programa de integridade pelo licitante vencedor torna-se obrigatória no prazo de seis meses a contar da celebração do contrato (art. 25, § 4º). Caso a empresa já conte com código de conduta ativo, canais seguros de denúncia e auditorias periódicas, a autoridade sancionadora pode reduzir a sanção pecuniária ou modular o tempo de afastamento das licitações. Em contrapartida, a reincidência em fraudes documentais atua como circunstância agravante de peso, justificando a fixação da penalidade em patamares próximos ao teto legal.
+A existência de um programa de integridade efetivo atua como circunstância atenuante relevante na dosimetria da pena. Isso estimula as empresas contratadas pelo Estado a adotarem práticas preventivas contra a corrupção e desvios éticos. Em contratações de grande vulto (acima de R$ 261.968.421,04 desde 1º de janeiro de 2026, valor atualizado pelo Decreto nº 12.807/2025; o texto original da lei fixava R$ 200 milhões), a implantação de programa de integridade pelo licitante vencedor torna-se obrigatória no prazo de seis meses a contar da celebração do contrato (art. 25, § 4º). Caso a empresa já conte com código de conduta ativo, canais seguros de denúncia e auditorias periódicas, a autoridade sancionadora pode reduzir a sanção pecuniária ou modular o tempo de afastamento das licitações. Em contrapartida, a reincidência em fraudes documentais atua como circunstância agravante de peso, justificando a fixação da penalidade em patamares próximos ao teto legal.
 
 ## Desconsideração da personalidade jurídica: artigo 160
 
@@ -166,7 +166,7 @@ Para aniquilar essa fraude, o art. 160 da Lei nº 14.133/2021 positivou a teoria
 
 ### Requisitos e garantias do contraditório
 
-A desconsideração exige a presença de dolo ou confusão patrimonial manifesta. Ela não pode decorrer de mera presunção. Além disso, a lei assegura formalmente aos sócios administradores e às empresas vinculadas o prévio exercício do contraditório e da ampla defesa antes da extensão dos efeitos punitivos.
+A desconsideração exige que a personalidade jurídica tenha sido usada com abuso do direito para facilitar, encobrir ou dissimular os ilícitos da lei, ou para provocar confusão patrimonial. Ela não pode decorrer de mera presunção. Além disso, a lei exige, em todos os casos, contraditório, ampla defesa e análise jurídica prévia antes da extensão dos efeitos punitivos.
 
 > [!atencao] Contraditório antes da extensão
 > Estender impedimento ou inidoneidade a sócios ou a empresas vinculadas exige demonstrar abuso de direito ou confusão patrimonial, com contraditório e ampla defesa prévios. Suspeita de fraude, sozinha, não basta.
@@ -182,20 +182,22 @@ flowchart TD
     C --> F["Extensão a Empresas Coligadas ou do Mesmo Grupo"]
 ```
 
-## Execução e cobrança das multas: artigo 162
+## Execução e cobrança das multas: artigo 156, § 8º
 
 A aplicação de multa administrativa enseja cobrança imediata pelo Poder Público. O art. 156, § 8º da Lei nº 14.133/2021 disciplina a satisfação do crédito estatal decorrente de penalidades pecuniárias ou de indenizações devidas:
 
 1. **Desconto direto dos pagamentos pendentes:** o valor da multa é retido e compensado imediatamente dos pagamentos devidos pela Administração ao contratado em faturas vigentes.
 2. **Execução da garantia contratual:** inexistindo créditos a pagar ou sendo estes insuficientes, executa-se o montante faltante da garantia prestada no contrato (caução em dinheiro, seguro-garantia ou fiança bancária).
-3. **Cobrança administrativa e judicial:** se o valor da garantia for insuficiente para liquidar a multa, o saldo remanescente será cobrado administrativamente no prazo assinalado pelo órgão. Persistindo o inadimplemento, o valor será inscrito em dívida ativa da Fazenda Pública e executado judicialmente pela Procuradoria competente por meio de Execução Fiscal.
+3. **Cobrança judicial:** se ainda restar diferença, ela será cobrada judicialmente.
+
+O art. 162 trata de outra coisa: a **multa de mora**, aplicada pelo atraso injustificado na execução, na forma do edital ou do contrato. Ela não impede que a Administração a converta em multa compensatória e extinga unilateralmente o contrato, com outras sanções cumuladas (art. 162, parágrafo único).
 
 > [!resolvido]
 > **Questão prática de concurso:**
-> A sociedade empresária Ômega venceu licitação para fornecimento de ambulâncias e viaturas de resgate para a Secretaria de Saúde. Durante a execução, constatou-se que a empresa falsificou os certificados de garantia dos equipamentos de salvamento importados, praticando fraude grave. A comissão processante recomendou a aplicação de declaração de inidoneidade pelo prazo de quatro anos cumulada com multa de vinte por cento do valor do contrato. O Diretor de Logística do órgão militar acolheu o relatório e assinou pessoalmente a portaria de declaração de inidoneidade.
+> A sociedade empresária Ômega venceu licitação para fornecimento de ambulâncias e viaturas de resgate para a Secretaria de Saúde. Durante a execução, constatou-se que a empresa falsificou os certificados de garantia dos equipamentos de salvamento importados, praticando fraude grave. A comissão processante recomendou a aplicação de declaração de inidoneidade pelo prazo de quatro anos cumulada com multa de vinte por cento do valor do contrato. O Diretor de Logística da Secretaria acolheu o relatório e assinou pessoalmente a portaria de declaração de inidoneidade.
 >
 > **Análise jurídica da conduta:**
-> A tipificação da infração está perfeita. Apresentar documentação falsa e fraudar a execução contratual constituem infrações do art. 155, incisos VIII e IX, puníveis com inidoneidade de 3 a 6 anos (art. 156, § 5º) e multa compensatória entre 0,5% e 30% (art. 156, § 3º), perfeitamente cumuláveis (art. 156, § 7º). Contudo, o ato padece de vício de competência insanável. A declaração de inidoneidade é de competência privativa e indelegável de Ministro de Estado, Secretário Estadual ou Secretário Municipal (art. 156, § 6º). No âmbito estadual, somente o Secretário de Estado respectivo possui atribuição legal para assinar a penalidade de inidoneidade, sendo o ato praticado pelo Diretor de Logística nulo por usurpação de competência.
+> A tipificação da infração está perfeita. Apresentar documentação falsa e fraudar a execução contratual constituem infrações do art. 155, incisos VIII e IX, puníveis com inidoneidade de 3 a 6 anos (art. 156, § 5º) e multa compensatória entre 0,5% e 30% (art. 156, § 3º), perfeitamente cumuláveis (art. 156, § 7º). Contudo, o ato padece de vício de competência insanável. No Poder Executivo, a declaração de inidoneidade é de competência exclusiva de Ministro de Estado, Secretário Estadual ou Secretário Municipal (art. 156, § 6º, I). No âmbito estadual, somente o Secretário de Estado respectivo possui atribuição legal para assinar a penalidade de inidoneidade, sendo o ato praticado pelo Diretor de Logística nulo por usurpação de competência.
 
 ## Mapa da seção
 
@@ -206,7 +208,7 @@ A tabela a seguir sintetiza o regime disciplinar e sancionatório da Lei nº 14.
 | **Advertência** | Inexecução parcial leve sem grave dano (art. 155, I). | Imediata (registro cadastral) | Órgão ou entidade sancionadora | Autoridade prevista em regulamento | Pode cumular com multa |
 | **Multa** | Todas as infrações (art. 155, I a XII). Mora ou compensação. | Pagamento em prazo fixado | Pecuniária (0,5% a 30% do contrato) | Autoridade competente para o contrato | Cumula com qualquer das outras três sanções |
 | **Impedimento de Licitar** | Inexecução parcial com grave dano, inexecução total, atrasos (art. 155, II a VII). | Até **3 anos** | Apenas no ente federativo aplicador | Autoridade competente designada | Pode cumular com multa |
-| **Declaração de Inidoneidade** | Falsidades, fraudes, atos lesivos e crimes licitatórios (art. 155, VIII a XII). | De **3 a 6 anos** | **Nacional** (todos os entes e esferas do Brasil) | Exclusiva de Ministro de Estado ou Secretário | Pode cumular com multa |
+| **Declaração de Inidoneidade** | Falsidades, fraudes, atos lesivos e crimes licitatórios (art. 155, VIII a XII). | De **3 a 6 anos** | **Nacional** (todos os entes e esferas do Brasil) | Ministro de Estado ou Secretário (Executivo); autoridade máxima (autarquia e fundação); autoridade equivalente (demais Poderes e órgãos) | Pode cumular com multa |
 
 ### Para fixar
 
@@ -215,7 +217,7 @@ A tabela a seguir sintetiza o regime disciplinar e sancionatório da Lei nº 14.
 - A advertência aplica-se unicamente à inexecução parcial branda quando não houver dano expressivo e for desnecessária sanção mais enérgica.
 - A multa pode incidir em qualquer infração e cumular-se com as demais sanções, variando a modalidade compensatória entre 0,5% e 30% do contrato (art. 156, § 3º).
 - O impedimento de licitar alcança apenas o ente político sancionador pelo prazo máximo de até três anos (art. 156, § 4º).
-- A declaração de inidoneidade possui eficácia em todo o território nacional, com duração de três a seis anos e competência exclusiva de Secretário ou Ministro de Estado.
+- A declaração de inidoneidade possui eficácia em todo o território nacional, com duração de três a seis anos; no Executivo, compete exclusivamente a Secretário ou Ministro de Estado e, em autarquia ou fundação, à autoridade máxima da entidade.
 - A dosimetria da sanção pondera gravidade, atenuantes, agravantes, danos públicos e eventual implantação de programa de integridade (*compliance*).
-- A desconsideração da personalidade jurídica (art. 160) atinge sócios administradores e sucessoras em caso de fraude ou confusão patrimonial.
-- A satisfação da multa (art. 156, § 8º) segue ordem sucessiva: retenção em faturas devidas, execução da garantia e cobrança com inscrição em dívida ativa.
+- A desconsideração da personalidade jurídica (art. 160) atinge administradores, sócios com poderes de administração, sucessora e empresa coligada ou controlada quando houver abuso do direito ou confusão patrimonial, com contraditório, ampla defesa e análise jurídica prévia.
+- A satisfação da multa (art. 156, § 8º) segue ordem sucessiva: perda dos pagamentos devidos, desconto da garantia e cobrança judicial da diferença; o art. 162 trata da multa de mora.

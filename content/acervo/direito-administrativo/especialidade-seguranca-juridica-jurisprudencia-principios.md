@@ -1,14 +1,14 @@
 ---
 id: "direito-administrativo/especialidade-seguranca-juridica-jurisprudencia-principios"
 titulo: "Especialidade, segurança jurídica e jurisprudência dos princípios"
-objetivo: "Dominar os princípios setoriais e as súmulas vinculantes dos tribunais superiores."
+objetivo: "Dominar os princípios setoriais, as súmulas vinculantes do STF e a jurisprudência dos tribunais superiores."
 materias: ["direito-administrativo"]
 base: [{"aula": "direito-administrativo/a00", "paginas": "46-57"}]
 edital: ["cfoa:3.1", "geral:1.3", "geral:2.3", "pcpe:1", "pcpe:5.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MAT-07"
-fontes: ["Constituição Federal de 1988, arts. 5º, 37, 103-A e 175 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 9.784/1999, arts. 2º, 4º, 50 e 54 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm — consultado em 2026-10-29", "Decreto-Lei 4.657/1942 (LINDB), art. 30 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm — consultado em 2026-10-29", "STF, Súmulas Vinculantes 5 e 13 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26 — consultado em 2026-10-29", "STF, Súmula 473 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp — consultado em 2026-10-29", "STJ, Súmula 615 — https://scon.stj.jus.br/SCON/sumstj/ — consultado em 2026-10-29", "STF, RE 581.488/RS, RE 1.067.086/BA (Tema 327), ACO 3072/PR e ADI 975/CE — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29"]
+fontes: ["Constituição Federal de 1988, arts. 5º, 37, 103-A e 175 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 9.784/1999, arts. 2º, 4º, 50 e 54 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm — consultado em 2026-10-29", "Decreto-Lei 4.657/1942 (LINDB), art. 30 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm — consultado em 2026-10-29", "STF, Súmulas Vinculantes 5 e 13 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26 — consultado em 2026-10-29", "STF, Súmula 473 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp — consultado em 2026-10-29", "STJ, Súmula 615 — https://scon.stj.jus.br/SCON/sumstj/ — consultado em 2026-10-29", "STF, RE 581.488/RS, RE 1.067.086/BA (Tema 327), ACO 3072/PR e ADPF 975/CE — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "direito-administrativo/a00/s05", "partes": "todas"}]
@@ -23,7 +23,7 @@ Esta seção encerra o volume com temas de alta incidência nas provas. Vamos es
 > - Diferenciar a segurança jurídica objetiva da proteção à confiança legítima subjetiva.
 > - Identificar a regra que proíbe aplicar retroativamente nova interpretação jurídica.
 > - Distinguir o princípio da boa-fé da tutela da confiança na doutrina administrativista.
-> - Dominar os princípios setoriais e as súmulas vinculantes dos tribunais superiores.
+> - Dominar os princípios setoriais, as súmulas vinculantes do STF e a jurisprudência dos tribunais superiores.
 
 ## Princípio da especialidade na descentralização administrativa
 
@@ -197,7 +197,7 @@ Vejamos os principais precedentes jurisprudenciais:
 4. **Motivação *per relationem* (aliunde)**: o STF e o STJ consideram legítimo fundamentar decisões disciplinares ou concursais mediante concordância expressa com pareceres técnicos anteriores anexados aos autos.
 5. **Diferença de classes no SUS (STF, RE 581.488/RS)**: é constitucional a proibição de pagamento complementar para obter leitos superiores ou médicos diferenciados no SUS, em respeito aos princípios da isonomia e da universalidade do sistema de saúde.
 6. **Cadastros de inadimplência federativa (STF, Tema 327 / RE 1.067.086/BA)**: inscrever entes federados em cadastros restritivos para bloquear transferências voluntárias exige contraditório prévio e julgamento de tomada de contas especial no Tribunal de Contas, ou prévia notificação com prazo de resposta nos casos sem tomada de contas.
-7. **Pensão vitalícia a viúvas de ex-prefeitos (STF, ADI 975/CE)**: é inconstitucional lei municipal que concede pensão a viúvas de ex-prefeitos, violando o princípio republicano, a igualdade, a moralidade e a impessoalidade.
+7. **Pensão vitalícia a viúvas de ex-prefeitos (STF, ADPF 975/CE)**: é inconstitucional lei municipal que concede pensão a viúvas de ex-prefeitos, violando o princípio republicano, a igualdade, a moralidade e a impessoalidade.
 
 > [!bizu] Precedentes que resolvem questões
 > - **PAD sem advogado**: Permitido pela Súmula Vinculante 5 do STF.
@@ -216,7 +216,7 @@ A tabela abaixo organiza esses julgados de alta incidência nos concursos.
 | Súmula 473 | STF | Anula o ato ilegal (*ex tunc*) e revoga o inoportuno (*ex nunc*) | Legalidade, autotutela e segurança jurídica |
 | Súmula 615 | STJ | Gestor sucessor diligente afasta cadastro restritivo | Intranscendência das sanções |
 | RE 581.488/RS | STF | Proibição de pagar quarto superior no SUS | Isonomia e impessoalidade |
-| ADI 975/CE | STF | Pensão vitalícia a viúvas de governantes é nula | Princípio republicano e moralidade |
+| ADPF 975/CE | STF | Pensão vitalícia a viúvas de governantes é nula | Princípio republicano e moralidade |
 
 ## Mapa da seção
 
@@ -245,7 +245,7 @@ flowchart TD
   JUR --> JUR1[SV 5 STF: advogado dispensável no processo disciplinar]
   JUR --> JUR2[SV 13 STF: nepotismo proibido até 3 grau e ressalva política]
   JUR --> JUR3[RE 581488: vedação de diferença de classes no SUS]
-  JUR --> JUR4[ADI 975 CE: inconstitucionalidade de pensões a viúvas de prefeitos]
+  JUR --> JUR4[ADPF 975 CE: inconstitucionalidade de pensões a viúvas de prefeitos]
 ```
 
 ### Para fixar

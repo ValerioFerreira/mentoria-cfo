@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "biologia/a13/s04", "partes": "todas"}]
 blocos: [{"titulo": "Águas Continentais e Dinâmica da Eutrofização", "trecho": "biologia/a13/s04"}, {"titulo": "Contaminantes Críticos da Água e Saúde Pública", "trecho": "biologia/a13/s04"}, {"titulo": "Metodologias de Monitoramento e Saneamento Básico", "trecho": "biologia/a13/s04"}, {"titulo": "Alternativas Renováveis de Produção de Energia", "trecho": "biologia/a13/s04"}]
 ---
-A conservação dos recursos hídricos continentais constitui uma das principais prioridades ambientais contemporâneas. Rios, lagos, represas e aquíferos subterrâneos sofrem pressões crescentes decorrentes do despejo de efluentes domésticos sem tratamento, fertilizantes agrícolas e efluentes industriais. Na rotina operacional da Defesa Civil e da Defesa Civil, a segurança hídrica conecta-se diretamente ao abastecimento de populações e à contenção de desastres químicos em mananciais. Esta seção analisa a ecologia das águas doces, a dinâmica da eutrofização, as técnicas de monitoramento da qualidade da água, o saneamento básico e as alternativas energéticas renováveis.
+A conservação dos recursos hídricos continentais constitui uma das principais prioridades ambientais contemporâneas. Rios, lagos, represas e aquíferos subterrâneos sofrem pressões crescentes decorrentes do despejo de efluentes domésticos sem tratamento, fertilizantes agrícolas e efluentes industriais. Na rotina operacional da Defesa Civil, a segurança hídrica conecta-se diretamente ao abastecimento de populações e à contenção de desastres químicos em mananciais. Esta seção analisa a ecologia das águas doces, a dinâmica da eutrofização, as técnicas de monitoramento da qualidade da água, o saneamento básico e as alternativas energéticas renováveis.
 
 > [!objetivos]
 > - Distinguir ecossistemas de águas continentais lênticas e lóticas.
@@ -123,10 +123,10 @@ A análise divide-se em três eixos de parâmetros laboratoriais:
 
 ### Estações de Tratamento de Água (ETA) e Esgoto (ETE)
 
-O saneamento básico opera por meio de duas infraestruturas fundamentais:
+Pela Lei nº 11.445/2007 (art. 3º, I), o saneamento básico reúne quatro serviços: abastecimento de água potável, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos, e drenagem e manejo das águas pluviais urbanas. Nos dois primeiros, duas infraestruturas são centrais:
 
 - Estação de Tratamento de Água (ETA): transforma água bruta captada na natureza em água potável para consumo humano. Suas etapas sucessivas incluem: coagulação com sulfato de alumínio, floculação mecânica lenta, decantação de flocos pesados, filtração em leitos de areia e carvão antracito, desinfecção por cloração e ajuste final de pH e fluoretação.
-- Estação de Tratamento de Esgoto (ETE): depura o efluente sanitário antes do descarte no corpo receptor. O tratamento primário remove sólidos grosseiros por gradeamento, desarenação e caixas de gordura. O tratamento secundário biológico (lodos ativados ou lagoas de aeração) emprega microrganismos aeróbios para oxidar a matéria orgânica, reduzindo a DBO em mais de 90%.
+- Estação de Tratamento de Esgoto (ETE): depura o efluente sanitário antes do descarte no corpo receptor. O tratamento preliminar remove sólidos grosseiros e areia por gradeamento e desarenação; o primário, em decantadores, retira sólidos sedimentáveis, óleos e graxas. O tratamento secundário biológico (lodos ativados ou lagoas de aeração) emprega microrganismos aeróbios para oxidar a matéria orgânica, reduzindo a DBO em mais de 90%.
 
 > [!esquema] Rota Tecnológica do Tratamento de Água (ETA)
 > 1. Captação de água bruta no manancial superficial.

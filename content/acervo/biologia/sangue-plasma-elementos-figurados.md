@@ -43,14 +43,14 @@ flowchart TD
 
 As funções biológicas do sangue subdividem-se em três eixos principais:
 1. **Transporte:** Carreamento de gases respiratórios (oxigênio dos pulmões aos tecidos e dióxido de carbono dos tecidos aos pulmões), distribuição de nutrientes digeridos (glicose, aminoácidos, ácidos graxos e vitaminas), transporte de hormônios das glândulas endócrinas até seus receptores-alvo e carreamento de resíduos nitrogenados metabólicos (ureia, ácido úrico e creatinina) até os rins para excreção urinária.
-2. **Regulação:** Manutenção da temperatura corporal pela absorção e redistribuição periférica de calor; controle do equilíbrio ácido-base por meio de sistemas tampão (especialmente o sistema bicarbonato-ácido carbônico); e regulação da pressão coloidosmótica intersticial pelas proteínas plasmáticas.
+2. **Regulação:** Manutenção da temperatura corporal pela absorção e redistribuição periférica de calor; controle do equilíbrio ácido-base por meio de sistemas tampão (especialmente o sistema bicarbonato-ácido carbônico); e manutenção da pressão coloidosmótica do plasma pelas proteínas plasmáticas, que retêm água nos vasos.
 3. **Proteção:** Prevenção da perda excessiva de fluido por meio da hemostasia e cascata de coagulação; e defesa ativa contra patógenos invasores mediante fagocitose celular e secreção de anticorpos específicos.
 
 ## Composição do Plasma Sanguíneo
 
 O plasma representa a fração líquida extracelular do sangue, equivalendo a cerca de 55% do volume sanguíneo total. Trata-se de uma solução aquosa amarelada e translúcida composta por três classes de elementos:
 - **Água (aproximadamente 92%):** Atua como solvente biológico universal e dispersante de solutos orgânicos e inorgânicos;
-- **Proteínas Plasmáticas (cerca de 7%):** Moléculas de grande massa molecular, quase inteiramente sintetizadas pelo fígado;
+- **Proteínas Plasmáticas (cerca de 7%):** Moléculas de grande massa molecular, sintetizadas em sua maioria pelo fígado (as imunoglobulinas, ao contrário, são produzidas pelos plasmócitos);
 - **Outros Solutos (cerca de 1%):** Eletrólitos inorgânicos (sódio, potássio, cálcio, magnésio, cloreto e bicarbonato), nutrientes orgânicos absorvidos, gases dissolvidos e produtos terminais do catabolismo celular (ureia, ácido úrico, creatinina e bilirrubina).
 
 | Proteína Plasmática | Proporção Relativa | Funções Principais |
@@ -60,11 +60,11 @@ O plasma representa a fração líquida extracelular do sangue, equivalendo a ce
 | **Fibrinogênio** | Cerca de **4%** do total | Precursor solúvel da rede insolúvel de fibrina essencial para a coagulação sanguínea |
 
 > [!atencao] Pressão Coloidosmótica e o Papel da Albumina
-> A albumina exerce papel preponderante na manutenção da pressão oncótica (coloidosmótica) do plasma. Por ser uma proteína abundante que não atravessa com facilidade as fenestras dos capilares contínuos, ela retém água no interior dos vasos por atração osmótica. Quedas acentuadas na concentração sérica de albumina (em casos de desnutrição proteica grave ou cirrose hepática) provocam escape de líquido para o espaço intersticial, gerando quadros clínicos de edema generalizado (ascite e anasarca).
+> A albumina exerce papel preponderante na manutenção da pressão oncótica (coloidosmótica) do plasma. Por ser uma proteína abundante que não atravessa com facilidade a parede dos capilares (as fendas entre as células endoteliais dos capilares contínuos), ela retém água no interior dos vasos por atração osmótica. Quedas acentuadas na concentração sérica de albumina (em casos de desnutrição proteica grave ou cirrose hepática) provocam escape de líquido para o espaço intersticial, gerando edema (que pode se acumular no abdome, a ascite, ou se generalizar, a anasarca).
 
 ## Elementos Figurados do Sangue: Eritrócitos, Leucócitos e Plaquetas
 
-A porção celular e subcelular do sangue corresponde aos elementos figurados, ocupando cerca de 45% do volume sanguíneo total (porcentagem denominada **hematócrito**). Essa fração divide-se em três linhagens morfofuncionais distintas:
+A porção celular e subcelular do sangue corresponde aos elementos figurados, ocupando cerca de 45% do volume sanguíneo total, quase tudo hemácias (leucócitos e plaquetas somam menos de 1%). O **hematócrito** é o percentual do volume ocupado pelas hemácias. Essa fração divide-se em três linhagens morfofuncionais distintas:
 
 ### Eritrócitos (Hemácias ou Glóbulos Vermelhos)
 

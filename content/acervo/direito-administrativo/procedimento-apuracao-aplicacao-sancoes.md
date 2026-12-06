@@ -69,7 +69,7 @@ A comissão processante deve atender aos seguintes requisitos legais de investid
 | Esfera Governamental | Composição Obrigatória da Comissão | Requisito de Vínculo Funcional |
 |---|---|---|
 | **Administração Direta, Autárquica e Fundacional** | No mínimo **2 (dois) membros** | Servidores públicos com **estabilidade formal** comprovada |
-| **Empresas Públicas e Sociedades de Economia Mista** | No mínimo **2 (dois) membros** | Empregados públicos pertencentes aos quadros permanentes |
+| **Órgão ou entidade cujo quadro não é formado de servidores estatutários (art. 158, § 1º)** | No mínimo **2 (dois) membros** | Empregados públicos dos quadros permanentes, de preferência com no mínimo 3 anos de serviço no órgão ou entidade |
 
 > [!pegadinha]
 > **Cuidado com cargos comissionados:** servidores temporários, terceirizados ou ocupantes exclusivamente de cargos em comissão **não podem** integrar a comissão processante sancionatória do art. 158. A estabilidade no serviço público ou a permanência no emprego estatal constitui exigência legal intransponível. A norma visa resguardar a imparcialidade das decisões punitivas contra pressões políticas indevidas.
@@ -142,7 +142,7 @@ flowchart LR
 
 Nas licitações processadas sob a modalidade pregão ou concorrência eletrônica, vigora a regra da **manifestação imediata da intenção de recorrer**. Ao término do julgamento ou da habilitação, a empresa inconformada deve declarar imediatamente na própria sessão pública sua intenção de interpor recurso.
 
-Se o licitante não registrar imediatamente sua intenção com motivação sucinta:
+Se o licitante não manifestar imediatamente sua intenção de recorrer (a lei não exige motivação nesse momento):
 - Opera-se a preclusão lógica e temporal do direito de recorrer.
 - A autoridade adjudica o objeto licitado ao vencedor sem aguardar prazos recursais adicionais.
 
@@ -150,17 +150,19 @@ Havendo manifestação imediata aceita, abre-se o prazo legal de 3 (três) dias 
 
 ### Inversão de fases e fase recursal única
 
-A Lei nº 14.133/2021 estabeleceu como padrão o julgamento de propostas antes da análise de habilitação (inversão de fases). Quando adotada essa modelagem, os recursos contra o julgamento de propostas e contra os atos de habilitação ou inabilitação serão apreciados em **fase recursal única** ao término do procedimento. Essa sistemática impede a paralisação do certame a cada fase intermediária, conferindo agilidade à contratação.
+A Lei nº 14.133/2021 estabeleceu como padrão o julgamento de propostas antes da análise de habilitação (art. 17). A habilitação só pode vir antes do julgamento por ato motivado e com previsão no edital: é essa exceção que a lei chama de inversão de fases (art. 17, § 1º). Em qualquer das duas ordens, os recursos contra o julgamento de propostas e contra os atos de habilitação ou inabilitação são apreciados em **fase recursal única** (art. 165, § 1º, II), e o prazo das razões começa com a ata de habilitação ou inabilitação ou, havendo inversão, com a ata de julgamento. Essa sistemática impede a paralisação do certame a cada fase intermediária, conferindo agilidade à contratação.
 
 ### Recursos contra sanções administrativas
 
 Quando a decisão atacar a imposição de penalidades disciplinares, aplicam-se regras especiais de prazo e competência:
 - Contra as sanções de **advertência, multa ou impedimento de licitar**: cabe recurso hierárquico no prazo de **15 (quinze) dias úteis** contados da intimação oficial (art. 166).
-- Contra a **declaração de inidoneidade**: cabe **pedido de reconsideração** à própria autoridade ministerial ou secretarial prolatora da decisão, no prazo de **15 (quinze) dias úteis** (art. 167).
+- Contra a **declaração de inidoneidade**: cabe **apenas pedido de reconsideração** à própria autoridade ministerial ou secretarial prolatora da decisão, no prazo de **15 (quinze) dias úteis**, decidido em até **20 (vinte) dias úteis** do recebimento (art. 167).
+
+No recurso contra advertência, multa ou impedimento, a autoridade que aplicou a sanção tem **5 (cinco) dias úteis** para reconsiderar; se mantiver a decisão, a autoridade superior decide em até **20 (vinte) dias úteis** (art. 166, parágrafo único). Os prazos de 3 e 10 dias úteis, a seguir, valem só para os recursos do certame (art. 165).
 
 ### Juízo de retratação e decisão superior
 
-O recurso administrativo será dirigido à própria autoridade que proferiu a decisão recorrida. Essa autoridade dispõe de **3 (três) dias úteis** para exercer o juízo de retratação:
+O recurso administrativo do art. 165 será dirigido à própria autoridade que proferiu a decisão recorrida. Essa autoridade dispõe de **3 (três) dias úteis** para exercer o juízo de retratação:
 - Se reconsiderar sua decisão: o ato viciado é reformado diretamente, dando-se ciência aos interessados.
 - Se mantiver a decisão atacada: encaminhará os autos recursais acompanhados de sua justificativa fundamentada à autoridade superior competente, que deverá proferir decisão final no prazo de **10 (dez) dias úteis** (art. 165, § 2º).
 
@@ -180,26 +182,25 @@ O cronograma a seguir ilustra a contagem da prescrição:
 flowchart LR
     A["Prática da Falha Contratual"] -.-> B["Ciência Inequívoca pelo Órgão Público"]
     B ==> C["Início do Prazo de 5 Anos"]
-    C --> D["Interrupção 1: Instauração do Processo"]
-    D --> E["Interrupção 2: Julgamento Administrativo"]
+    C --> D["Interrupção: Instauração do Processo de Responsabilização"]
+    D --> E["Suspensão: Acordo de Leniência ou Decisão Judicial"]
     E --> F["Consumação da Punição Regular"]
 ```
 
 ### Causas de interrupção e suspensão da prescrição
 
-O curso do prazo quinquenal não corre de modo inexorável. A lei elenca causas formais que afetam a fluência da prescrição:
+O curso do prazo quinquenal não corre de modo inexorável. O art. 158, § 4º, prevê uma causa de interrupção e duas de suspensão:
 
 | Categoria | Causa Legal Concreta | Efeito Prático no Prazo Quinquenal |
 |---|---|---|
-| **Interrupção** | Instauração formal do processo de responsabilização | O prazo de 5 anos é zerado e recomeça a correr por inteiro a partir do ato inaugural. |
-| **Interrupção** | Julgamento do processo administrativo sancionatório | O prazo zera novamente a partir da prolação da decisão punitiva pela autoridade. |
-| **Interrupção** | Atos inequívocos de apuração dos fatos | Despachos decisórios de auditoria ou perícia que demonstrem atividade investigativa concreta reiniciam a contagem. |
-| **Suspensão** | Celebração de acordo de leniência (Lei nº 12.846/2013) | O prazo para de correr enquanto vigorar o acordo de leniência, voltando a fluir de onde parou em caso de descumprimento. |
+| **Interrupção (inciso I)** | Instauração do processo de responsabilização | O prazo de 5 anos é zerado e recomeça a correr por inteiro a partir do ato inaugural. |
+| **Suspensão (inciso II)** | Celebração de acordo de leniência (Lei nº 12.846/2013) | O prazo para de correr enquanto vigorar o acordo, voltando a fluir de onde parou. |
+| **Suspensão (inciso III)** | Decisão judicial que inviabilize a conclusão da apuração administrativa | O prazo fica parado enquanto durar o impedimento judicial. |
 
 > [!atencao]
 > Distinga interrupção de suspensão:
-> - Na **interrupção**, o prazo volta a correr do **zero** (reinicia a contagem dos cinco anos).
-> - Na **suspensão**, o tempo já decorrido é aproveitado, pausando-se o relógio durante a pendência do acordo de leniência.
+> - Na **interrupção**, o prazo volta a correr do **zero** (reinicia a contagem dos cinco anos). A lei só prevê uma: a instauração do processo. O julgamento não interrompe a prescrição.
+> - Na **suspensão**, o tempo já decorrido é aproveitado, pausando-se o relógio durante o acordo de leniência ou a decisão judicial que trava a apuração.
 
 ## Reabilitação do contratado: requisitos e programa de integridade
 
@@ -213,11 +214,11 @@ flowchart TD
     B --> C["Quitação Integral de Todas as Multas Cominadas"]
     C --> D["Decurso do Prazo Mínimo (1 ano para impedimento / 3 anos para inidoneidade)"]
     D --> E["Cumprimento das Condições Fixadas no Ato Punitivo"]
-    E --> F{"Infração Envolveu Fraude ou Corrupção (incisos VIII e XII)?"}
+    E --> F{"Infração do art. 155, VIII (declaração ou documento falso) ou XII (ato lesivo da Lei 12.846)?"}
     F -- Sim --> G["Implantação ou Aperfeiçoamento de Programa de Integridade"]
     F -- Não --> H["Requerimento Formal de Reabilitação"]
     G --> H
-    H --> I["Análise Prévia da Comissão e Decisão da Autoridade"]
+    H --> I["Análise Jurídica Prévia Conclusiva e Decisão da Autoridade"]
     I --> J["Reabilitação Concedida e Baixa nos Cadastros Públicos"]
 ```
 
@@ -231,7 +232,8 @@ Para obter a reabilitação, o interessado deve comprovar cumulativamente o pree
 | **2. Pagamento de Multas** | Quitação plena de todas as multas administrativas aplicadas no caso. | Satisfação integral do crédito estatal decorrente da condenação pecuniária. |
 | **3. Prazo Mínimo** | Transcurso de **1 ano** da aplicação do impedimento, ou de **3 anos** da inidoneidade. | Assegura que o infrator cumpra parcela relevante da penalidade pedagógica. |
 | **4. Condições do Ato** | Cumprimento de outras condições e exigências impostas no ato punitivo. | Atendimento a exigências operacionais ou sanatórias específicas fixadas pela autoridade. |
-| **5. Programa de Integridade** | Implantação de *compliance* efetivo quando a infração envolveu fraude ou corrupção. | Garantia de que a empresa adotou mecanismos internos para prevenir novos ilícitos. |
+| **5. Análise Jurídica Prévia** | Parecer com posicionamento conclusivo sobre o cumprimento dos requisitos (inciso V). | Controle de legalidade antes de devolver ao fornecedor o direito de contratar. |
+| **Condição extra (parágrafo único)** | Implantação ou aperfeiçoamento de programa de integridade, só quando a sanção decorreu do art. 155, VIII (declaração ou documentação falsa) ou XII (ato lesivo da Lei nº 12.846/2013). | Garantia de que a empresa adotou mecanismos internos para prevenir novos ilícitos. |
 
 > [!bizu]
 > Prazos mínimos para pleitear a reabilitação:
@@ -243,17 +245,17 @@ Para obter a reabilitação, o interessado deve comprovar cumulativamente o pree
 
 Para que as sanções produzam eficácia real e impeçam contratações fraudulentas por outros órgãos públicos, a Lei nº 14.133/2021 instituiu um sistema de transparência nacional unificado.
 
-O art. 161 determina que os órgãos e entidades de todos os Poderes e esferas federativas devem registrar tempestivamente os dados sancionatórios nos sistemas integrados. O prazo legal para alimentar os cadastros é de **15 (quinze) dias úteis**, contados da data em que a sanção foi cominada.
+O art. 161 determina que os órgãos e entidades de todos os Poderes e esferas federativas devem informar e manter atualizados os dados das sanções que aplicarem, para publicidade no **CEIS** e no **CNEP**. O prazo legal é de **15 (quinze) dias úteis**, contados da data de aplicação da sanção. O PNCP não é cadastro do art. 161: ele dá acesso ao CEIS e ao CNEP (art. 174, § 3º, V).
 
 A tabela a seguir apresenta os bancos de dados oficiais do controle de sanções:
 
 | Cadastro Oficial | Órgão Gestor Central | Natureza das Informações Registradas | Integração Obrigatória |
 |---|---|---|---|
-| **PNCP (art. 174)** | Comitê Gestor do PNCP | Registro público centralizado de todas as sanções licitatórias do Brasil. | Divulgação obrigatória de advertências, multas, impedimentos e inidoneidades. |
-| **CEIS (art. 161)** | Controladoria-Geral da União (CGU) | Cadastro Nacional de Empresas Inidôneas e Suspensas da Administração Pública. | Alimentado compulsoriamente pelos entes estaduais, distritais e municipais. |
-| **CNEP (art. 161)** | Controladoria-Geral da União (CGU) | Cadastro Nacional de Empresas Punidas com suporte na Lei Anticorrupção (Lei nº 12.846/2013). | Registra sanções pecuniárias e declarações de inidoneidade decorrentes de atos lesivos. |
+| **PNCP (art. 174)** | Comitê Gestor da Rede Nacional de Contratações Públicas | Portal oficial de divulgação centralizada dos atos da lei. | Oferece acesso ao CEIS e ao CNEP (art. 174, § 3º, V). |
+| **CEIS (art. 161)** | Poder Executivo federal | Cadastro Nacional de Empresas Inidôneas e Suspensas. | Alimentado por órgãos e entidades de todos os Poderes e entes federativos. |
+| **CNEP (art. 161)** | Poder Executivo federal | Cadastro Nacional de Empresas Punidas com suporte na Lei Anticorrupção (Lei nº 12.846/2013). | Registra sanções decorrentes de atos lesivos. |
 
-A consulta prévia ao PNCP, ao CEIS e ao CNEP constitui etapa instrutória obrigatória na fase de habilitação de qualquer licitação pública no Brasil. A comissão de contratação deve certificar se o licitante classificado em primeiro lugar não padece de restrição de direito ativa que o impeça de celebrar o contrato almejado.
+Antes de formalizar ou prorrogar o contrato, a Administração deve verificar a regularidade fiscal do contratado, consultar o CEIS e o CNEP e juntar ao processo as certidões negativas de inidoneidade, de impedimento e de débitos trabalhistas (art. 91, § 4º). Assim se certifica que o futuro contratado não tem restrição ativa que o impeça de celebrar o contrato.
 
 > [!resolvido]
 > **Questão prática de prova:**
@@ -262,7 +264,7 @@ A consulta prévia ao PNCP, ao CEIS e ao CNEP constitui etapa instrutória obrig
 > **Solução jurídica comentada:**
 > O pedido de reabilitação deve ser liminarmente indeferido. Embora a Delta tenha ressarcido o dano e pago as multas, ela não cumpriu dois requisitos cumulativos indispensáveis previstos no art. 163 da Lei nº 14.133/2021:
 > 1. Não decorreu o **prazo mínimo de 3 (três) anos** exigido expressamente para a reabilitação de inidoneidade (art. 163, inciso III). Passaram-se apenas dois anos da condenação.
-> 2. Por se tratar de infração gravíssima de fraude e conluio (art. 155, incisos VIII e IX), a lei impõe como condição obrigatória cumulativa a **implantação ou o aperfeiçoamento de programa de integridade** (*compliance*), o qual sequer foi comprovado pela peticionária.
+> 2. O conluio para fraudar o caráter competitivo da licitação é também ato lesivo da Lei nº 12.846/2013 (art. 155, inciso XII). Para a sanção por essa infração, a lei impõe como condição obrigatória a **implantação ou o aperfeiçoamento de programa de integridade** (art. 163, parágrafo único), o qual sequer foi comprovado pela peticionária. Mesmo com tudo cumprido, a decisão ainda dependeria de análise jurídica prévia (art. 163, inciso V).
 
 ## Mapa da seção
 
@@ -271,24 +273,25 @@ A tabela a seguir sintetiza o procedimento sancionatório, impugnações e recur
 | Etapa do Procedimento | Regra Legal Específica | Dispositivo na Lei nº 14.133/2021 |
 |---|---|---|
 | **Defesa Prévia** | Prazo de **15 dias úteis** contados da intimação, na multa e nas sanções de impedimento e inidoneidade. | Arts. 157 e 158 |
-| **Comissão Processante** | Obrigatória para impedimento e inidoneidade: mínimo de **2 servidores estáveis** ou empregados permanentes. | Art. 158, caput |
+| **Comissão Processante** | Obrigatória para impedimento e inidoneidade: mínimo de **2 servidores estáveis** ou, sem quadro estatutário, empregados permanentes. | Art. 158, caput e § 1º |
 | **Instrução e Provas** | Indeferimento motivado de provas protelatórias; alegações finais em **15 dias úteis**. | Art. 158, § 2º |
 | **Parecer Jurídico** | Obrigatório antes da decisão final em processos de declaração de inidoneidade. | Art. 156, § 6º |
 | **Impugnação ao Edital** | Até **3 dias úteis** antes da abertura; resposta em até **3 dias úteis** antes da sessão. | Art. 164 |
-| **Recursos Licitatórios** | Prazo de **3 dias úteis** com manifestação imediata da intenção de recorrer em sessão. | Art. 165, I |
-| **Prescrição da Pretensão** | **5 anos** da ciência da infração; interrompe-se com a instauração e o julgamento. | Art. 158, § 4º |
-| **Reabilitação: Prazos** | Requerimento após **1 ano** (impedimento) ou **3 anos** (inidoneidade). | Art. 163, inciso III |
-| **Alimentação dos Cadastros** | Prazo de **15 dias úteis** para inclusão da sanção no PNCP, CEIS e CNEP. | Art. 161 |
+| **Recursos Licitatórios** | Prazo de **3 dias úteis** com manifestação imediata da intenção de recorrer em sessão (julgamento e habilitação). | Art. 165, I e § 1º |
+| **Recursos contra Sanções** | Recurso em **15 dias úteis** (advertência, multa, impedimento): reconsideração em 5 e decisão em 20 dias úteis; inidoneidade só admite reconsideração, decidida em 20 dias úteis. | Arts. 166 e 167 |
+| **Prescrição da Pretensão** | **5 anos** da ciência da infração; interrompe-se com a instauração; suspende-se com leniência ou decisão judicial. | Art. 158, § 4º |
+| **Reabilitação: Prazos** | Requerimento após **1 ano** (impedimento) ou **3 anos** (inidoneidade), com análise jurídica prévia. | Art. 163, incisos III e V |
+| **Alimentação dos Cadastros** | Prazo de **15 dias úteis** para informar a sanção ao CEIS e ao CNEP. | Art. 161 |
 
 ### Para fixar
 
 - O processo administrativo sancionatório materializa o devido processo legal com contraditório pleno e ampla defesa antes de penalidades.
-- O prazo para apresentação de defesa prévia escrita foi unificado em quinze dias úteis para todas as quatro modalidades de sanção da lei.
+- O prazo de defesa é de quinze dias úteis na multa (art. 157) e no impedimento e na inidoneidade (art. 158); a lei não fixa prazo para a advertência.
 - As sanções de impedimento de licitar e declaração de inidoneidade exigem condução por comissão de no mínimo dois servidores estáveis.
 - A assessoria jurídica emite parecer técnico compulsório sobre o relatório da comissão antes da deliberação sobre inidoneidade.
 - A impugnação ao edital e os pedidos de esclarecimento devem ser protocolados até três dias úteis antes da abertura da sessão pública (art. 164).
 - Os recursos contra julgamento e habilitação possuem prazo de três dias úteis e exigem manifestação imediata da intenção de recorrer sob pena de preclusão.
 - A pretensão punitiva prescreve em cinco anos contados da ciência inequívoca da infração pela Administração Pública (art. 158, § 4º).
-- A reabilitação exige o preenchimento cumulativo de reparação integral do dano, quitação de multas e cumprimento do prazo mínimo de afastamento.
+- A reabilitação exige o preenchimento cumulativo de reparação integral do dano, quitação de multas, prazo mínimo, condições do ato punitivo e análise jurídica prévia.
 - O prazo temporal mínimo para requerer reabilitação é de um ano para impedimento de licitar e de três anos para declaração de inidoneidade.
-- Os órgãos públicos devem registrar as sanções cominadas no PNCP, no CEIS e no CNEP no prazo máximo de quinze dias úteis a contar de sua aplicação.
+- Os órgãos públicos devem informar as sanções aplicadas ao CEIS e ao CNEP no prazo máximo de quinze dias úteis a contar de sua aplicação.

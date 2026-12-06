@@ -50,7 +50,7 @@ flowchart TD
 Os corredores ecológicos são faixas de vegetação que visam mitigar o isolamento provocado pela fragmentação de habitats. No ordenamento jurídico brasileiro, a Lei do Sistema Nacional de Unidades de Conservação (Lei nº 9.985/2000) consagrou uma definição formal:
 
 > [!lei] Lei nº 9.985/2000 (SNUC), art. 2º, XIX
-> "Corredores ecológicos: porções de ecossistemas naturais ou seminaturais, ligando unidades de conservação, que possibilitam o fluxo de genes e o movimento da biota, facilitando a dispersão de espécies e a recolonização de áreas degradadas, bem como a manutenção de populações que demandam para sua sobrevivência áreas com extensão maior do que aquela das unidades individuais."
+> "Corredores ecológicos: porções de ecossistemas naturais ou seminaturais, ligando unidades de conservação, que possibilitam entre elas o fluxo de genes e o movimento da biota, facilitando a dispersão de espécies e a recolonização de áreas degradadas, bem como a manutenção de populações que demandam para sua sobrevivência áreas com extensão maior do que aquela das unidades individuais."
 
 Na ciência ecológica, o conceito é empregado de modo mais abrangente. Ele abarca qualquer faixa de vegetação que restabeleça a ligação biológica entre fragmentos florestais, mesmo fora de unidades de conservação oficiais.
 
@@ -164,7 +164,7 @@ A conservação *ex situ* consiste na manutenção e multiplicação de componen
 - Risco de perda de adaptações ecológicas e de domesticação involuntária em cativeiro.
 
 > [!exemplo] Casos Históricos de Sucesso Ex Situ no Brasil
-> A ararinha-azul (*Cyanopsitta spixii*), ave típica da Caatinga que foi declarada extinta na natureza nos anos 2000 em razão do tráfico, foi reproduzida em cativeiros científicos e reintroduzida em seu habitat original. Outro caso emblemático é o mutum-de-Alagoas (*Pauxi mitu*), cuja população silvestre foi salva graças a plantéis mantidos em cativeiro científico.
+> A ararinha-azul (*Cyanopsitta spixii*), ave típica da Caatinga que foi declarada extinta na natureza nos anos 2000 em razão do tráfico, foi reproduzida em cativeiros científicos e reintroduzida em seu habitat original. Outro caso emblemático é o mutum-de-Alagoas (*Pauxi mitu*): extinto na natureza, sobreviveu apenas em criadouros e, a partir de 2019, aves nascidas em cativeiro foram soltas em Alagoas.
 
 | Parâmetro | Conservação In Situ | Conservação Ex Situ |
 | :--- | :--- | :--- |

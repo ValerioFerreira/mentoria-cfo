@@ -140,7 +140,7 @@ A **frequência respiratória** avalia o intercâmbio de gases nos pulmões. O p
 
 A **pressão arterial** mede a força exercida pelo sangue contra a parede interna dos vasos condutores. A pressão sistólica em repouso varia em torno de 120 milímetros de mercúrio. A pressão diastólica situa-se em torno de 80 milímetros. Pressão sistólica abaixo de 90 milímetros de mercúrio sinaliza colapso circulatório grave e choque descompensado.
 
-O **exame pupilar** fornece dados sobre o tronco cerebral e a oxigenação cerebral. Pupilas de diâmetro idêntico denominam-se isocóricas. Quando ambas se apresentam contraídas, tem-se a miose. Quando ambas estão amplamente dilatadas, define-se a midríase. A anisocoria caracteriza-se por pupilas de tamanhos desiguais, indicando traumatismo craniano com compressão do terceiro par craniano.
+O **exame pupilar** fornece dados sobre o tronco cerebral e a oxigenação cerebral. Pupilas de diâmetro idêntico denominam-se isocóricas. Quando ambas se apresentam contraídas, tem-se a miose. Quando ambas estão amplamente dilatadas, define-se a midríase. A anisocoria caracteriza-se por pupilas de tamanhos desiguais. Diferença pequena, de até cerca de um milímetro, pode ser fisiológica (existe em até vinte por cento das pessoas); anisocoria nova e acentuada após trauma craniano sugere compressão do terceiro par craniano.
 
 > [!exemplo]
 > Uma vítima de colisão frontal apresenta pulso radial rápido e fraco de 128 batimentos por minuto, frequência respiratória de 26 incursões, palidez cutânea e extremidades frias e pegajosas. Esse quadro traduz choque hipovolêmico compensado decorrente de hemorragia interna. A conduta requer aquecimento corporal, oferta de oxigênio e transporte imediato.
@@ -189,8 +189,8 @@ flowchart TD
     CK --> OBST["Obstrutivo\n(Pneumotórax hipertensivo, tamponamento)"]
     HIPO --> SINAL["Sintomas Comuns:\nTaquicardia, hipotensão, palidez, pulso filiforme"]
     CARD --> SINAL
-    DIST --> SINAL
     OBST --> SINAL
+    DIST --> SINALD["Vasodilatação: hipotensão com pele quente;\nno neurogênico, bradicardia e pele quente e seca"]
 ```
 
 No suporte pré-hospitalar, a assistência ao choque envolve o controle imediato de perdas sanguíneas, a imobilização de fraturas em ossos longos e o aquecimento da vítima. Deve-se ofertar oxigênio suplementar e garantir transporte rápido com regulação médica contínua.

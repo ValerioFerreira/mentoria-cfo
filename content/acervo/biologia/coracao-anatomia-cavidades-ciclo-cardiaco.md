@@ -109,7 +109,7 @@ O ciclo cardíaco reúne todos os eventos mecânicos e elétricos de um batiment
 | **Contração Isovolumétrica** | Início da contração ventricular | **Fecham-se (B1)** | **Fechadas** | Pressão sobe rápido sem mudança de volume |
 | **Ejeção Ventricular** | Ventrículos em contração máxima | **Fechadas** | **Abertas** | Sangue é lançado para aorta e artéria pulmonar |
 | **Relaxamento Isovolumétrico**| Início da diástole ventricular | **Fechadas** | **Fecham-se (B2)** | Pressão ventricular despenca sem entrada de sangue |
-| **Enchimento Ventricular**| Câmaras relaxadas | **Abertas** | **Fechadas** | Sangue venoso entra passivamente nos ventrículos |
+| **Enchimento Ventricular**| Câmaras relaxadas | **Abertas** | **Fechadas** | Sangue que chega aos átrios (venoso à direita, arterial à esquerda) entra passivamente nos ventrículos |
 
 > [!esquema] Dinâmica Pressórica e Valvar no Ciclo Cardíaco
 > O sangue sempre se move de onde a pressão está mais alta para onde está mais baixa. As valvas abrem-se e fecham-se por ação passiva desses gradientes de pressão mecânica.
@@ -135,7 +135,7 @@ flowchart TD
 
 - O coração fica no mediastino médio e é envolvido pelo pericárdio.
 - As três camadas da parede cardíaca são epicárdio, miocárdio e endocárdio.
-- Os átrios recebem o sangue venoso e os ventrículos ejetam o sangue nas artérias.
+- Os átrios recebem o sangue que volta ao coração (venoso no direito, arterial no esquerdo) e os ventrículos ejetam o sangue nas artérias.
 - O miocárdio do ventrículo esquerdo é muito mais espesso que o do ventrículo direito.
 - A valva tricúspide fica à direita e a valva mitral fica à esquerda.
 - As valvas semilunares impedem o refluxo das artérias para os ventrículos relaxados.

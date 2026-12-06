@@ -61,7 +61,7 @@ Os órgãos linfoides agrupam-se em dois compartimentos funcionais:
 |---|---|---|---|
 | **Medula Óssea** | Primário | Hematopoiese e maturação de linfócitos B | Situada no interior dos ossos |
 | **Timo** | Primário | Maturação de linfócitos T (timosinas) | Mediastino anterior; sofre involução |
-| **Linfonodos** | Secundário | Filtração da linfa e ativação imune | Rins milimétricos com vasos aferentes/eferentes |
+| **Linfonodos** | Secundário | Filtração da linfa e ativação imune | Pequenos órgãos em forma de feijão, com vasos aferentes/eferentes |
 | **Baço** | Secundário | Hemocaterese e filtração do sangue | Hipocôndrio esquerdo; polpas branca e vermelha |
 | **Tonsilas e MALT** | Secundário | Vigilância em mucosas digestivas e aéreas | Agregados linfoides sem cápsula rígida |
 
@@ -101,7 +101,7 @@ flowchart TD
 ## O Sistema Respiratório Superior
 
 As vias superiores abrangem cavidades nasais, seios paranasais e faringe:
-1. **Cavidades Nasais:** separadas pelo septo nasal. Na parede lateral existem três **conchas nasais (superior, média e inferior)**. Elas formam meatos que criam turbulência no ar. Esse turbilhonamento força o ar de encontro à mucosa vascularizada, aquecendo-o a 37 °C e saturando-o de umidade.
+1. **Cavidades Nasais:** separadas pelo septo nasal. Na parede lateral existem três **conchas nasais (superior, média e inferior)**. Elas formam meatos que criam turbulência no ar. Esse turbilhonamento força o ar de encontro à mucosa vascularizada, aquecendo-o e umedecendo-o. O ar só atinge 37 °C e saturação completa mais abaixo, logo depois da carina, nos primeiros brônquios.
 2. **Epitélio Respiratório e Olfatório:** o topo abriga o epitélio olfatório sensorial. O restante é coberto por epitélio pseudoestratificado ciliado com células caliciformes. O muco aprisiona impurezas e os cílios o direcionam à faringe, onde é deglutido.
 3. **Seios Paranasais:** cavidades nos ossos frontal, maxilar, etmoide e esfenoide. Reduzem o peso ósseo e ampliam a ressonância da voz.
 4. **Faringe:** tubo muscular compartilhado pela respiração e digestão. Divide-se em nasofaringe, orofaringe e laringofaringe.
@@ -117,7 +117,7 @@ As vias inferiores iniciam-se na laringe e terminam nos alvéolos pulmonares.
 
 A **laringe** é uma estrutura cartilaginosa que conecta a faringe à traqueia. Sua maior peça é a **cartilagem tireoide**, que projeta o pomo de Adão. 
 
-A abertura laríngea é a **glote**, protegida superiormente pela **epiglote**. Durante a deglutição, a laringe eleva-se e a epiglote fecha a glote. Essa manobra conduz o alimento ao esôfago e isola a via aérea. Falhas nesse fechamento causam o **engasgo**, gerando tosse reflexa.
+A entrada da laringe (ádito) é protegida pela **epiglote**; mais abaixo fica a **glote**, a abertura entre as pregas vocais. Durante a deglutição, a laringe eleva-se, a epiglote cobre o ádito e as pregas vocais fecham a glote. Essa manobra conduz o alimento ao esôfago e isola a via aérea. Falhas nesse fechamento causam o **engasgo**, gerando tosse reflexa.
 
 No lúmen da laringe encontram-se duas dobras mucosas:
 - **Pregas Vestibulares (Superiores):** falsas cordas vocais que protegem a rima glótica.
@@ -171,7 +171,7 @@ flowchart TD
 - Medula óssea e timo são órgãos primários; linfonodos e baço atuam como órgãos secundários.
 - A polpa vermelha do baço promove a destruição de hemácias velhas e reciclagem de ferro.
 - As conchas nasais formam turbulência para condicionar e umidificar o ar inspirado.
-- A epiglote bloqueia a glote durante a deglutição, evitando o desvio de alimentos para a via aérea.
+- A epiglote cobre a entrada da laringe durante a deglutição, evitando o desvio de alimentos para a via aérea.
 - As pregas vocais inferiores vibram com o ar e executam a produção do som vocal.
 - O brônquio direito é mais curto, largo e vertical, facilitando o alojamento de corpos aspirados.
 - Os pneumócitos tipo II produzem surfactante para evitar o colapso alveolar expiratório.

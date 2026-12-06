@@ -101,13 +101,14 @@ Os genes **Hox**, chamados homeóticos, comandam a formação das partes do corp
 
 ## Teoria moderna da evolução
 
-A **teoria sintética**, também chamada de **neodarwinismo**, une a seleção natural de Darwin com a genética. A seleção não cria variação: ela age sobre a variabilidade que já existe, produzida por três fatores:
+A **teoria sintética**, também chamada de **neodarwinismo**, une a seleção natural de Darwin com a genética. A seleção não cria variação: ela age sobre a variabilidade que já existe, produzida por dois fatores:
 
 1. **Mutação:** alteração aleatória do material genético, fonte de novos alelos.
 2. **Recombinação gênica:** novas combinações de alelos, geradas pela segregação dos cromossomos e pelo *crossing over* na meiose.
-3. **Seleção natural:** filtro que aumenta ou diminui a frequência de cada variante.
 
-Esses são os **fatores evolutivos** que a prova costuma pedir. Um ponto essencial: a evolução ocorre em **populações**, nunca em indivíduos. Um indivíduo não evolui; muda a frequência dos alelos no conjunto.
+Sobre essa variabilidade atuam os fatores que mudam a frequência dos alelos: a **seleção natural**, filtro que aumenta ou diminui a frequência de cada variante; a **deriva genética**, mudança ao acaso, mais forte em populações pequenas; e o **fluxo gênico** (migração), entrada e saída de alelos entre populações.
+
+Mutação, recombinação, seleção natural, deriva genética e fluxo gênico são os **fatores evolutivos** que a prova costuma pedir. Um ponto essencial: a evolução ocorre em **populações**, nunca em indivíduos. Um indivíduo não evolui; muda a frequência dos alelos no conjunto.
 
 ### Tipos de seleção natural
 
@@ -116,7 +117,7 @@ A seleção pode atuar de quatro modos sobre uma característica que varia, como
 | Tipo | O que favorece | Efeito sobre a população |
 | --- | --- | --- |
 | Direcional | Um dos extremos | A característica se desloca para esse extremo |
-| Estabilizadora (balanceadora) | Os valores intermediários | A variação diminui |
+| Estabilizadora | Os valores intermediários | A variação diminui |
 | Disruptiva | Os dois extremos | A população tende a se dividir em dois grupos |
 | Purificadora | Os que não têm mutação nociva | Elimina mutações deletérias |
 
@@ -144,7 +145,7 @@ Na figura, humanos e chimpanzés se separaram a partir de um ancestral que viveu
 
 ### Monofilético, parafilético e polifilético
 
-Um **clado** ou **táxon** é um agrupamento de seres vivos. Ele pode ser de três tipos:
+Um **táxon** é um agrupamento de seres vivos. Ele pode ser de três tipos (só o monofilético é um **clado**):
 
 | Grupo | Composição | Exemplo |
 | --- | --- | --- |
@@ -179,7 +180,7 @@ A tabela reúne os conceitos que mais se confundem neste assunto.
 - Darwin explicou a adaptação pela seleção natural: variação herdável, pressão seletiva e mais descendentes para os mais aptos.
 - Órgãos homólogos têm origem comum (divergência); análogos têm função comum (convergência); vestigiais perderam a função.
 - Genes conservados, como Hox e *Pax-6*, são evidência genética de ancestral comum.
-- Os fatores evolutivos da teoria sintética são mutação, recombinação gênica e seleção natural.
+- Os fatores evolutivos são mutação e recombinação gênica (fontes de variabilidade), seleção natural, deriva genética e fluxo gênico.
 - A evolução ocorre em populações, nunca em indivíduos.
 - As seleções são direcional, estabilizadora, disruptiva e purificadora.
 - Sinapomorfia é novidade evolutiva compartilhada e define clados.

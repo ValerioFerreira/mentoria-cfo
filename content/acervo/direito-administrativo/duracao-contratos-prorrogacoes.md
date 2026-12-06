@@ -25,7 +25,7 @@ Todo contrato administrativo nasce com um prazo ou com um objetivo a cumprir, e 
 
 ## Prazo ou escopo: o que define o fim do contrato
 
-Um contrato pode terminar de duas maneiras. Na primeira, o fator decisivo é o **tempo**: o contrato de limpeza das instalações de uma escola dura, por exemplo, três anos, pois a necessidade se renova todos os dias. Na segunda, o fator decisivo é o **resultado**: o contrato para construir uma escola termina quando a escola fica pronta, seja em dois anos, seja em três. A primeira categoria é a dos contratos por **prazo**, e a segunda é a dos contratos por **escopo**, também chamados de contratos por objeto ou de execução imediata.
+Um contrato pode terminar de duas maneiras. Na primeira, o fator decisivo é o **tempo**: o contrato de limpeza das instalações de uma escola dura, por exemplo, três anos, pois a necessidade se renova todos os dias. Na segunda, o fator decisivo é o **resultado**: o contrato para construir uma escola termina quando a escola fica pronta, seja em dois anos, seja em três. A primeira categoria é a dos contratos por **prazo**, e a segunda é a dos contratos por **escopo**, também chamados de contratos por objeto. Não confunda escopo com "entrega imediata": pela lei, compra imediata é a de entrega em até 30 dias da ordem de fornecimento (art. 6º, X), e o serviço por escopo é o que se presta em período predeterminado, prorrogável pelo prazo necessário à conclusão (art. 6º, XVII).
 
 Existe ainda uma categoria mista. No contrato de fornecimento e prestação de serviço associado, há um resultado a entregar (o equipamento instalado) e um prazo a cumprir (a manutenção por certo período). Os dois fatores aparecem juntos.
 

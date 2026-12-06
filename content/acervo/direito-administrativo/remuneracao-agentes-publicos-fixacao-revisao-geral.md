@@ -122,10 +122,13 @@ flowchart TD
 
 ### O que entra e o que sai do teto
 
-O teto alcança a **soma de tudo** que o agente recebe: vencimento, vantagens pessoais e de qualquer natureza, adicionais, proventos e pensões. Ficam de fora apenas as **parcelas de caráter indenizatório previstas em lei** (art. 37, § 11), como diárias e ajuda de custo. O teto atinge também as estatais, isto é, empresas públicas, sociedades de economia mista e suas controladas, quando dependem de dinheiro do ente público para pagar pessoal ou despesas de custeio (art. 37, § 9º).
+O teto alcança a **soma de tudo** que o agente recebe: vencimento, vantagens pessoais e de qualquer natureza, adicionais, proventos e pensões. Ficam de fora apenas as **parcelas de caráter indenizatório** (art. 37, § 11, na redação da EC 135/2024: expressamente previstas em lei ordinária nacional aprovada pelo Congresso; enquanto ela não for editada, valem as previstas na legislação, conforme o art. 3º da emenda), como diárias e ajuda de custo. O teto atinge também as estatais, isto é, empresas públicas, sociedades de economia mista e suas controladas, quando dependem de dinheiro do ente público para pagar pessoal ou despesas de custeio (art. 37, § 9º).
 
 > [!lei] Art. 37, § 11, da Constituição
-> Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório previstas em lei.
+> Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos.
+
+> [!atencao] Mudança de 2024
+> Até a EC 135/2024 (de 20/12/2024), o § 11 falava só em parcelas indenizatórias "previstas em lei", de qualquer ente. Hoje a lei precisa ser nacional; até ela sair, continuam fora do teto as parcelas indenizatórias já previstas na legislação (art. 3º da emenda).
 
 > [!pegadinha] Nem todo "auxílio" é indenizatório
 > Para ficar fora do teto, a parcela precisa **realmente indenizar** uma despesa e estar **prevista em lei**. Um "auxílio" pago de forma fixa, sem relação com gasto específico, pode ser considerado remuneração disfarçada e entrar no teto.

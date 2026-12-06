@@ -69,7 +69,7 @@ flowchart TD
 
 Os **alelos letais** são mutações que comprometem funções metabólicas ou estruturais vitais. Eles provocam a inviabilidade do embrião ou o óbito precoce do organismo portador antes da maturidade reprodutiva. Esse fenômeno introduz desvios nas proporções fenotípicas observadas na prole viva.
 
-Em animais e humanos, os alelos letais manifestam-se predominantemente sob forma **dominante letal em homozigose**:
+Um alelo **letal recessivo** mata só em homozigose; um **letal dominante** mata também o heterozigoto e só persiste se agir depois da idade reprodutiva (como na doença de Huntington). O caso mais cobrado é o do alelo de efeito visível em heterozigose e **letal em homozigose**:
 - O indivíduo homozigoto recessivo (aa) é fenotipicamente normal e saudável;
 - O heterozigoto (Aa) sobrevive, mas manifesta a alteração anatômica ou fenotípica;
 - O homozigoto dominante (AA) recebe dose dupla do alelo mutado. Esse indivíduo sofre letalidade durante o desenvolvimento embrionário.
@@ -127,10 +127,10 @@ Os **STRs** consagram-se como o padrão-ouro internacional na genética forense 
 
 ## Metodologias Forenses: Do RFLP Clássico à PCR Multiplex
 
-A aplicação do DNA à justiça criminal teve início em 1983 com experimentos pioneiros conduzidos pelo geneticista britânico Sir Alec Jeffreys. Ele descobriu que sondas moleculares hibridizavam com regiões polimórficas de repetição no genoma humano. O processo produzia padrões de bandas em gel de eletroforese semelhantes a códigos de barras individuais. A técnica foi batizada de *DNA Fingerprint*.
+A aplicação do DNA à justiça criminal teve início em 1984 com experimentos pioneiros conduzidos pelo geneticista britânico Sir Alec Jeffreys. Ele descobriu que sondas moleculares hibridizavam com regiões polimórficas de repetição no genoma humano. O processo produzia padrões de bandas em gel de eletroforese semelhantes a códigos de barras individuais. A técnica foi batizada de *DNA Fingerprint*.
 
 > [!bizu] Curiosidade histórica da perícia de DNA
-> A técnica de DNA Fingerprint foi aplicada judicialmente pela primeira vez no caso Narborough (Inglaterra, 1983-1986). A análise pericial permitiu inocentar um jovem suspeito que havia confessado falsamente os crimes. Paralelamente, possibilitou identificar e condenar o verdadeiro homicida em série (Colin Pitchfork) após a triagem em massa do sangue da população masculina da região.
+> A técnica de DNA Fingerprint teve o primeiro uso legal em 1985, num caso de imigração, e a primeira aplicação em investigação criminal no caso Narborough (Inglaterra, crimes de 1983 e 1986). A análise pericial permitiu inocentar um jovem suspeito que havia confessado falsamente os crimes. Paralelamente, possibilitou identificar e condenar o verdadeiro homicida em série (Colin Pitchfork) após a triagem em massa do sangue da população masculina da região.
 
 A técnica pioneira utilizada por Jeffreys baseava-se no **RFLP (Polimorfismo de Comprimento dos Fragmentos de Restrição)** acoplado ao Southern Blotting. O DNA genômico purificado era clivado por enzimas de restrição. Em seguida, era submetido a eletroforese em gel para separar fragmentos por tamanho e transferido para membranas de náilon, sendo revelado com sondas radioativas. Todavia, o método RFLP apresentava severas desvantagens práticas: demandava grandes massas de DNA íntegro (mais de 100 nanogramas) e era incapaz de processar amostras forenses degradadas ou escassas.
 
@@ -178,12 +178,17 @@ flowchart LR
     B --> C["Quantificação Precisa"]
     C --> D["PCR Multiplex"]
     D --> E["Eletroforese Capilar"]
-    E --> F["Perfil Genético (Haplótipo)"]
+    E --> F["Perfil Genético (Genótipo STR)"]
 ```
 
 Na **investigação de paternidade**, compara-se o perfil genético da criança com o de sua mãe biológica e o do suposto pai. Como o filho herda metade de seu genoma nuclear da mãe e metade do pai biológico, excluem-se inicialmente em cada loco os alelos maternos presentes no perfil do filho. O alelo remanescente em cada loco é denominado **alelo paterno obrigatório**. O suposto pai deve obrigatoriamente possuir esse alelo em todos os locos testados. A constatação de exclusões em múltiplos locos (habitualmente três ou mais) exclui categoricamente a paternidade biológica.
 
-No âmbito criminal, o perfil obtido de um vestígio encontrado em cena de crime (sangue, esperma, saliva em bituca de cigarro) é confrontado com o perfil de suspeitos ou inserido em bancos de dados de perfis genéticos. No Brasil, vigora a **Rede Integrada de Bancos de Perfis Genéticos (RIBPG)**, alimentada pelo software CODIS (*Combined DNA Index System*). O sistema congrega perfis de condenados por crimes hediondos ou dolosos graves, restos mortais não identificados e amostras biológicas de familiares de pessoas desaparecidas.
+No âmbito criminal, o perfil obtido de um vestígio encontrado em cena de crime (sangue, esperma, saliva em bituca de cigarro) é confrontado com o perfil de suspeitos ou inserido em bancos de dados de perfis genéticos. No Brasil, vigora a **Rede Integrada de Bancos de Perfis Genéticos (RIBPG)**, alimentada pelo software CODIS (*Combined DNA Index System*). O sistema congrega perfis de vestígios, de pessoas identificadas por lei, restos mortais não identificados e amostras biológicas de familiares de pessoas desaparecidas.
+
+Pela **Lei nº 15.295/2025** (que alterou o art. 9º-A da Lei de Execução Penal e a Lei nº 12.037/2009), a coleta de DNA para o banco é obrigatória: para todo condenado a reclusão em regime inicial fechado, ao ingressar no estabelecimento prisional; e, nos crimes com grave violência contra a pessoa, contra a liberdade sexual, sexuais contra vulnerável, nos crimes de exploração sexual infantil do ECA (arts. 240 a 241-C) e na organização criminosa armada, para o preso em flagrante e para o réu cuja denúncia foi recebida. A amostra serve só à identificação (é vedada a fenotipagem) e é descartada depois de obtido o perfil.
+
+> [!atencao]
+> Antes dessa lei, publicada em 22/12/2025 e em vigor 30 dias depois, a coleta obrigatória alcançava só condenados por crime doloso com violência grave contra a pessoa, contra a vida, contra a liberdade sexual ou sexual contra vulnerável. Editais anteriores a 2026 podem cobrar a regra antiga.
 
 A interpretação probatória da coincidência de perfis apoia-se no cálculo da **Frequência do Perfil Genético na População**. Em decorrência da localização independente dos locos STR, a probabilidade global do perfil genético completo (P) decorre da aplicação da regra do produto das frequências genotípicas de cada loco individual sob as premissas do Equilíbrio de Hardy-Weinberg:
 - Para indivíduos homozigotos em dado loco (frequência p): P = p²;
@@ -205,7 +210,7 @@ A Razão de Verossimilhança corresponde matematicamente ao inverso da frequênc
 | :--- | :--- | :--- |
 | **Teste de Paternidade** | Herança meiótica biparental | Menino herda alelos obrigatórios da mãe e do pai |
 | **Crime com Vítima** | Confronto de perfis de cena e suspeito | Coincidência total em 20 ou mais locos STR |
-| **Rede de Bancos (CODIS)** | Rastreamento automatizado de haplótipos | Cruzamento de perfis de vestígios e apenados |
+| **Rede de Bancos (CODIS)** | Rastreamento automatizado de perfis genéticos | Cruzamento de perfis de vestígios e de pessoas cadastradas por lei |
 | **Amostras Degradadas** | Fragmentos curtos de ácidos nucleicos | Emprego prioritário de miniamplicons ou painéis de SNPs |
 
 ## Mapa da seção
@@ -228,7 +233,7 @@ graph TD
     D --> D3["Amelogenina: produto curto no X e produto longo no Y"]
 
     E --> E1["RFLP pioneiro de Jeffreys substituído por PCR multiplex"]
-    E --> E2["RIBPG e CODIS para confronto de vestígios e apenados"]
+    E --> E2["RIBPG e CODIS para confronto de vestígios e pessoas cadastradas"]
     E --> E3["Razão de Verossimilhança (LR) quantifica o valor da coincidência"]
 ```
 

@@ -51,7 +51,7 @@ A quebra superveniente dessa equação decorre de riscos futuros. Na doutrina ad
 
 | Modalidade de Álea | Conceito Operacional | Efeito Prático no Contrato | Repartição do Encargo |
 |---|---|---|---|
-| **Álea Ordinária (Empresarial)** | Riscos normais, corriqueiros e inerentes à exploração mercantil cotidiana (flutuações normais de mercado, inflação projetada nos índices editalícios, oscilações comuns de fretes e insumos). | Não enseja revisão tarifária ou repactuação de valor. O ajuste financeiro opera-se apenas por reajuste formal em sentido estrito pelos índices oficiais. | Suportada com exclusividade pela empresa contratada como custo do negócio. |
+| **Álea Ordinária (Empresarial)** | Riscos normais, corriqueiros e inerentes à exploração mercantil cotidiana (flutuações normais de mercado, inflação projetada nos índices editalícios, oscilações comuns de fretes e insumos). | Não enseja revisão por reequilíbrio. A variação normal de custos é tratada pelos instrumentos previstos no contrato: reajuste em sentido estrito por índice ou, nos serviços contínuos com dedicação exclusiva ou predominância de mão de obra, repactuação (arts. 92, V, e 135). | Suportada com exclusividade pela empresa contratada como custo do negócio. |
 | **Álea Extraordinária (Extracontratual)** | Eventos futuros imprevistos e imprevisíveis, ou previsíveis de consequências incalculáveis, alheios à conduta das partes, que tornam a prestação excessivamente ruinosa. | Justifica a revisão imediata do contrato para restabelecer a equação financeira originária ou autoriza a rescisão consensual amigável. | Suportada pelo Poder Público mediante aditamento de valor e reequilíbrio econômico. |
 
 > [!lei] Lei 14.133/2021, art. 124, II, d
@@ -65,7 +65,7 @@ A quebra superveniente dessa equação decorre de riscos futuros. Na doutrina ad
 
 A literatura jurídica especializada reconhece quatro vertentes tradicionais de inexecução escusável sem culpa: acontecimentos naturais ou humanos irresistíveis (força maior e caso fortuito), determinações gerais do poder soberano (fato do príncipe), condutas contratuais da própria entidade pública contratante (fato da administração) e obstáculos materiais ocultos no solo (sujeições imprevistas).
 
-Cada uma dessas figuras ostenta pressupostos dogmáticos específicos, fontes de deflagração distintas e efeitos contratuais diferenciados sobre os prazos e a remuneração estipulada. Ao longo das próximas seções, examinaremos pontualmente os requisitos de cada instituto, a jurisprudência consolidada dos Tribunais Superiores e as hipóteses de incidência sob o prisma dos concursos públicos da segurança pública. 
+Cada uma dessas figuras ostenta pressupostos dogmáticos específicos, fontes de deflagração distintas e efeitos contratuais diferenciados sobre os prazos e a remuneração estipulada. Os tópicos a seguir examinam os requisitos de cada instituto e as hipóteses típicas de incidência.
 
 É fundamental ressaltar que a teoria da imprevisão atua como contraponto harmonizador da supremacia do interesse público. Sem essa proteção contra desequilíbrios anormais, os licitantes seriam compelidos a majorar artificialmente seus preços para embutir contingências astronômicas, encarecendo desnecessariamente as compras públicas. Assim, a recomposição financeira justa estimula a concorrência ética e preserva a dignidade econômica dos contratados que cooperam com o Estado na consecução de suas obras e serviços essenciais.
 
@@ -94,6 +94,8 @@ Embora a legislação civil e a Lei nº 14.133/2021 confiram idênticas consequ�
 - **Força maior:** acontecimento irresistível e imprevisível derivado das **forças da natureza** (precipitações pluviométricas catastróficas, ressacas marítimas destruidoras, abalos sísmicos e vendavais anormais).
 - **Caso fortuito:** acontecimento decorrente de **atos humanos imprevisíveis e inevitáveis** de terceiros (greve geral nos transportes rodoviários de carga, conflitos bélicos, tumultos civis generalizados ou bloqueios violentos de rodovias).
 
+Atenção: essa distinção não é pacífica. Parte da doutrina adota a definição inversa (força maior como fato humano e caso fortuito como fato da natureza). Como a lei trata os dois juntos, com os mesmos efeitos (art. 124, II, "d", e art. 137, V), o que importa é reconhecer o evento imprevisível e inevitável, não o rótulo.
+
 Nos contratos de obras, os Tribunais de Contas rejeitam alegações genéricas de chuva. Períodos chuvosos regulares caracterizam riscos normais da construção civil. Trata-se de álea ordinária suportada pelo particular. Para configurar força maior, exige-se índice pluviométrico absolutamente extraordinário. A impossibilidade física dos trabalhos deve ser comprovada por laudos meteorológicos oficiais.
 
 ### Efeitos no vínculo contratual
@@ -119,7 +121,7 @@ Três elementos conjugados definem a configuração do fato do príncipe.
 
 ### Disciplina tributária e o artigo 134 da Lei nº 14.133/2021
 
-A Lei nº 14.133/2021 disciplina os efeitos de novos tributos. Os preços ajustados serão recalculados para majoração ou redução. Isso ocorre sempre que houver criação, alteração ou extinção de tributos supervenientes. Exige-se comprovação cabal do impacto na planilha de custos da contratação.
+A Lei nº 14.133/2021 disciplina os efeitos de novos tributos. Os preços contratados serão alterados, para mais ou para menos, quando, após a apresentação da proposta, houver criação, alteração ou extinção de tributos ou encargos legais, ou nova disposição legal, **com comprovada repercussão** sobre os preços contratados (art. 134). Sem essa prova, não há alteração.
 
 > [!pegadinha]
 > **Tributos diretos não geram fato do príncipe:** o Superior Tribunal de Justiça (STJ) e o Tribunal de Contas da União (TCU) possuem entendimento sedimentado de que a majoração de tributos diretos incidentes sobre a renda ou o lucro empresarial (IRPJ e CSLL) constitui encargo ordinário da atividade econômica privada, não autorizando a revisão do contrato. Apenas os tributos indiretos e as contribuições que gravam diretamente o faturamento ou a circulação da mercadoria e do serviço (ICMS, ISS, IPI, PIS e Cofins) conferem direito ao reequilíbrio econômico-financeiro.
@@ -141,7 +143,7 @@ O fato da administração decorre de ação ou omissão do próprio órgão cont
 Configuram fato da administração diversas situações operacionais recorrentes.
 - **Demora na desocupação ou desapropriação da área:** o ente público assina o contrato para construir um complexo operacional, mas não providencia a liberação desembaraçada do imóvel, impedindo a entrada de operários e máquinas.
 - **Atraso prolongado na aprovação de estudos técnicos:** o fiscal da contratação retém por meses o exame dos projetos complementares entregues pela empresa, inviabilizando as concretagens programadas.
-- **Inadimplemento no pagamento de faturas:** a Administração suspende os repasses financeiros regulares por período superior a 2 (dois) meses, ou impõe repetidas paralisações que superem 90 (noventa) dias, autorizando a empresa a suspender suas obrigações (art. 137, § 2º, inciso IV, da Lei nº 14.133/2021).
+- **Inadimplemento no pagamento e paralisações:** a Administração atrasa os pagamentos por mais de 2 (dois) meses da emissão da nota fiscal (art. 137, § 2º, IV), suspende a execução por ordem escrita por mais de 3 (três) meses (inciso II) ou impõe repetidas suspensões que totalizem 90 (noventa) dias úteis (inciso III). Nesses casos, o contratado pode pedir a extinção ou optar por suspender o cumprimento das suas obrigações até a normalização (art. 137, § 3º, II), salvo calamidade pública, grave perturbação da ordem ou guerra (§ 3º, I).
 - **Alterações unilaterais sucessivas no projeto executivo:** ordens de serviço intempestivas que modificam a concepção básica da engenharia, gerando desmobilização e ociosidade de equipes.
 
 ### Prerrogativas protetivas do contratado
@@ -207,18 +209,18 @@ Constituem exemplos expressos de direitos patrimoniais disponíveis:
 
 ### Regras imperativas da arbitragem na Lei nº 14.133/2021
 
-A utilização da arbitragem perante a Administração Pública submete-se a quatro balizas vinculantes descritas nos arts. 152 a 154:
+A utilização dos meios alternativos perante a Administração Pública submete-se às balizas dos arts. 152 a 154:
 
 | Baliza Legal | Exigência da Lei nº 14.133/2021 | Finalidade e Proteção ao Interesse Público |
 |---|---|---|
-| **Arbitragem de Direito** | A decisão arbitral será fundamentada exclusivamente nas normas jurídicas vigentes (art. 152). Veda-se de forma expressa o julgamento por equidade. | Evita decisões subjetivas e garante a estrita observância da legalidade pública. |
-| **Princípio da Publicidade** | O procedimento arbitral observará a ampla publicidade (art. 152), assegurando transparência perante a sociedade civil e órgãos de controle externo. | Permite o controle social e a fiscalização pelos Tribunais de Contas e Ministério Público. |
-| **Língua Nacional e Foro** | A arbitragem e as audiências devem ser conduzidas em língua portuguesa e sediadas no território brasileiro. | Preserva a soberania nacional e a igualdade processual no litígio. |
-| **Comitês de Disputas** | Os comitês de prevenção (*dispute boards*) atuam durante a execução da obra, emitindo deliberações técnicas rápidas para prevenir a paralisação do canteiro. | Assegura a continuidade dos serviços essenciais e previne a degradação física das estruturas. |
+| **Arbitragem de Direito** | A arbitragem será sempre de direito (art. 152): decide-se pelas normas jurídicas, e não por equidade. | Evita decisões subjetivas e garante a estrita observância da legalidade pública. |
+| **Princípio da Publicidade** | A arbitragem observará o princípio da publicidade (art. 152). | Permite o controle social e a fiscalização pelos Tribunais de Contas e Ministério Público. |
+| **Aditamento dos Contratos** | Os contratos poderão ser aditados para permitir a adoção dos meios alternativos (art. 153). | Permite usar esses meios também em contratos assinados sem a cláusula. |
+| **Escolha de Árbitros e Comitês** | Árbitros, colegiados e membros de comitês são escolhidos por critérios isonômicos, técnicos e transparentes (art. 154). | Garante imparcialidade e controle da escolha. |
 
 > [!resolvido]
 > **Caso prático para fixação de conceitos:**
-> A sociedade empresária Alfa venceu concorrência promovida pela Secretaria de Saúde para construir uma unidade de pronto atendimento. Iniciadas as fundações, os trabalhadores depararam-se com uma linha de alta tensão subterrânea clandestina não cadastrada no projeto básico municipal. A realocação emergencial dos cabos elétricos provocou atraso de quarenta e cinco dias e onerou os custos de maquinário em quinze por cento. A autoridade militar rejeitou o pedido de reequilíbrio econômico-financeiro sob a alegação de que a empresa assumiu todo e qualquer risco construtivo ao assinar o contrato.
+> A sociedade empresária Alfa venceu concorrência promovida pela Secretaria de Saúde para construir uma unidade de pronto atendimento. Iniciadas as fundações, os trabalhadores depararam-se com uma linha de alta tensão subterrânea clandestina não cadastrada no projeto básico municipal. A realocação emergencial dos cabos elétricos provocou atraso de quarenta e cinco dias e onerou os custos de maquinário em quinze por cento. A autoridade administrativa rejeitou o pedido de reequilíbrio econômico-financeiro sob a alegação de que a empresa assumiu todo e qualquer risco construtivo ao assinar o contrato.
 >
 > **Solução comentada:**
 > A negativa da autoridade administrativa é ilegal. O fato descrito enquadra-se no conceito de **interferências imprevistas** (sujeições imprevistas), consubstanciadas em obstáculo material fático oculto preexistente à contratação, mas ignorado escusavelmente pelas partes. Trata-se de hipótese legítima de álea extraordinária que atrai o art. 124, inciso II, alínea "d", da Lei nº 14.133/2021. O contratado faz jus à revisão contratual com recomposição das perdas e prorrogação temporal do cronograma. Caso subsista controvérsia sobre a quantificação do ressarcimento, as partes podem utilizar os meios alternativos de resolução de controvérsias (arts. 151 a 154), mediante mediação ou arbitragem de direito.
@@ -229,9 +231,9 @@ A tabela a seguir compila as categorias centrais de inexecução sem culpa e os 
 
 | Instituto | Causa Primária | Agente Causador | Consequência Típica | Amparo na Lei nº 14.133/2021 |
 |---|---|---|---|---|
-| **Força Maior** | Fenômenos imprevisíveis e irresistíveis da natureza física. | Natureza (chuvas históricas, ressacas marítimas) | Prorrogação do prazo executivo; reposição de perdas; rescisão liberatória. | Arts. 124, II, "d", e 137, § 2º |
-| **Caso Fortuito** | Eventos humanos imprevisíveis e inevitáveis provocados por terceiros. | Terceiros da sociedade (greves gerais, insurreições civis) | Suspensão dos prazos de entrega ou rescisão sem imposição de penalidades. | Arts. 124, II, "d", e 137, § 2º |
-| **Fato do Príncipe** | Determinação estatal imperativa e abstrata de alcance geral. | Estado atuando como Soberano regulador ou tributante | Alteração automática de preços em função de novos tributos ou leis. | Arts. 124, II, "d", e 134 |
+| **Força Maior** | Fenômenos imprevisíveis e irresistíveis da natureza física. | Natureza (chuvas históricas, ressacas marítimas) | Prorrogação do prazo executivo; reposição de perdas; rescisão liberatória. | Arts. 124, II, "d", e 137, V |
+| **Caso Fortuito** | Eventos humanos imprevisíveis e inevitáveis provocados por terceiros. | Terceiros da sociedade (greves gerais, insurreições civis) | Suspensão dos prazos de entrega ou rescisão sem imposição de penalidades. | Arts. 124, II, "d", e 137, V |
+| **Fato do Príncipe** | Determinação estatal imperativa e abstrata de alcance geral. | Estado atuando como Soberano regulador ou tributante | Alteração dos preços por novos tributos, encargos ou leis, se comprovada a repercussão. | Arts. 124, II, "d", e 134 |
 | **Fato da Administração** | Ação ou omissão culposa singular do órgão contratante. | Estado atuando como Parte celebrante do ajuste | Prorrogação do cronograma; indenização por ociosidade; faculdade de rescindir. | Art. 137, § 2º, IV e V, e art. 138, § 2º |
 | **Interferências Imprevistas** | Obstáculos materiais ocultos no solo, preexistentes à licitação. | Condições fáticas ignoradas no projeto preliminar | Celebração de aditivo financeiro e extensão do prazo de entrega da obra. | Art. 124, II, "d" |
 | **Meios Alternativos** | Divergências patrimoniais sobre recomposição econômica e multas. | Partes em litígio no contrato administrativo | Solução autocompositiva ou arbitral rápida, sempre de direito e pública. | Arts. 151 a 154 |

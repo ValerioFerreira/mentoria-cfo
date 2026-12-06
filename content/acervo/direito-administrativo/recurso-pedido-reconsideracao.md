@@ -37,8 +37,7 @@ flowchart TD
     B --> E["Outros Atos (Anulação, Revogação, Pré-qualificação)"]
     C --> F["Efeito Suspensivo Automático por Força de Lei"]
     D --> G["Efeito Suspensivo Legal até Decisão Final"]
-    E --> H["Regra: Efeito Meramente Devolutivo"]
-    H --> I["Exceção: Efeito Suspensivo Ope Judicis se Houver Risco Grave"]
+    E --> H["Efeito Suspensivo Legal até Decisão Final"]
 ```
 
 ### Regra geral e hipóteses com efeito suspensivo automático
@@ -46,7 +45,7 @@ flowchart TD
 A disciplina legal dos efeitos recursais organiza-se em três planos fundamentais:
 1. **Fase de seleção do licitante (habilitação e propostas):** o recurso contra o julgamento de propostas e contra o ato de habilitação ou inabilitação tem **efeito suspensivo automático** (*ope legis*), conforme o caput do art. 168. O certame não avança para as fases seguintes até que as razões e contrarrazões sejam devidamente julgadas pela autoridade superior.
 2. **Processo sancionatório punitivo:** o recurso contra aplicação de sanções administrativas (advertência, multa e impedimento) ou o pedido de reconsideração contra declaração de inidoneidade terá **efeito suspensivo obrigatório** até que sobrevenha a decisão final da autoridade competente (art. 168, caput). Nenhuma penalidade pecuniária é executada e nenhum impedimento cadastral é ativado antes da preclusão administrativa.
-3. **Demais atos administrativos da contratação:** nos recursos contra anulação, revogação ou indeferimento de pré-qualificação, a regra geral é o **efeito meramente devolutivo**. Todavia, a autoridade competente pode conceder efeito suspensivo excepcional de forma motivada quando constatada a plausibilidade do direito e o perigo de dano irreparável.
+3. **Demais atos administrativos da contratação:** nos recursos contra anulação, revogação, pré-qualificação, registro cadastral ou extinção unilateral do contrato, vale a mesma regra. O art. 168 não distingue: todo recurso e todo pedido de reconsideração têm **efeito suspensivo** até a decisão final da autoridade competente.
 
 A tabela a seguir consolida o regime de efeitos recursais:
 
@@ -55,7 +54,7 @@ A tabela a seguir consolida o regime de efeitos recursais:
 | **Julgamento de Propostas** | **Suspensivo Automático** | Art. 168, caput | Impede adjudicação precipitada a proposta inválida ou com sobrepreço. |
 | **Habilitação ou Inabilitação** | **Suspensivo Automático** | Art. 168, caput | Garante isonomia e evita desclassificação indevida de competidores aptos. |
 | **Sanções do Art. 156** | **Suspensivo Obrigatório** | Art. 168, caput | Resguarda o particular contra cobranças e restrições antes do julgamento final. |
-| **Anulação ou Revogação** | **Suspensivo** (regra geral) | Art. 168, caput | Prestigia a ampla defesa e a segurança jurídica até a decisão final da autoridade superior. |
+| **Anulação, Revogação, Pré-qualificação e demais atos** | **Suspensivo** | Art. 168, caput | Prestigia a ampla defesa e a segurança jurídica até a decisão final da autoridade superior. |
 
 > [!pegadinha]
 > **Efeito suspensivo em sanções pecuniárias:** na Lei nº 8.666/1993, os recursos contra multas não possuíam efeito suspensivo automático. A Lei nº 14.133/2021 alterou essa sistemática no caput do art. 168: os recursos contra quaisquer sanções administrativas do art. 156 (inclusive multa pecuniária) possuem efeito suspensivo garantido até a decisão final da instância julgadora.
@@ -101,7 +100,7 @@ A representação cidadã prescinde de formalidades solenes excessivas, bastando
 
 Esse dever de franquear informações abrange também os dados gravados com restrição de publicidade:
 - O acesso a informações classificadas como sigilosas não pode ser sonegado aos auditores do controle externo no desempenho de suas inspeções.
-- Em contrapartida, o auditor ou servidor que tiver contato com esses papéis sigilosos torna-se pessoal e administrativamente corresponsável pela guarda do segredo funcional (art. 169, § 2º). Dessa forma, concilia-se a integridade da fiscalização pública com a proteção aos segredos industriais e de segurança estatal.
+- Em contrapartida, o órgão de controle com o qual a informação sigilosa foi compartilhada torna-se corresponsável pela manutenção do seu sigilo (art. 169, § 2º). Dessa forma, concilia-se a integridade da fiscalização pública com a proteção aos segredos industriais e de segurança estatal.
 
 ## Suspensão cautelar pelos Tribunais de Contas: artigo 171
 
@@ -129,13 +128,14 @@ O regime de cautelares submete-se às seguintes balizas normativas:
 | **Prazo de Julgamento de Mérito** | **25 (vinte e cinco) dias úteis**, contados do recebimento das informações do órgão licitante. | Impede que a suspensão liminar perdure indefinidamente sem análise aprofundada. |
 | **Possibilidade de Prorrogação** | Prorrogável **uma única vez** por igual período de 25 dias úteis. | Atende a perícias de engenharia complexas sem desbordar para a morosidade excessiva. |
 | **Fundamentação Objetiva** | Decisão fundamentada com avaliação expressa da essencialidade do objeto. | Evita a paralisação de serviços públicos vitais para a saúde e a segurança pública. |
-| **Superação da Cautelar** | Prestadas as informações ou expirado o prazo legal sem julgamento, cessa a eficácia restritiva. | Preserva a continuidade da gestão administrativa e a supremacia do interesse público. |
+| **Informações do Órgão** | Intimado da suspensão, o órgão tem **10 dias úteis**, prorrogáveis, para informar as medidas adotadas, prestar informações e apurar responsabilidade (§ 2º). | Dá ao Tribunal os elementos para decidir o mérito. |
+| **Decisão de Mérito** | Define as medidas para sanear o processo licitatório ou determina a sua anulação (§ 3º). | A lei não prevê perda automática da cautelar se o prazo vencer sem julgamento. |
 
 > [!bizu]
 > Prazos da cautelar no Tribunal de Contas para gabaritar na prova:
+> - Informações do órgão: **10 dias úteis**, admitida prorrogação.
 > - Prazo de julgamento definitivo: **25 dias úteis** após as informações.
-> - Prorrogação admitida: **uma única vez por igual período** (mais 25 dias úteis).
-> - Total máximo de suspensão: 50 dias úteis.
+> - Prorrogação admitida: **uma única vez por igual período** (mais 25 dias úteis), num máximo de 50 dias úteis para o mérito.
 
 ## Portal Nacional de Contratações Públicas: artigos 174 e 175
 
@@ -153,7 +153,7 @@ A tabela a seguir discrimina as principais funcionalidades operacionais mantidas
 | **Painel de Consulta de Preços** | Banco de dados analítico de notas fiscais eletrônicas e preços praticados no mercado público. | Fornece parâmetros objetivos e confiáveis para a pesquisa de preços preliminar do certame. |
 | **Registro de Sanções** | Integração direta com os cadastros de fornecedores punidos (CEIS e CNEP). | Impede a habilitação indevida de empresas suspensas ou declaradas inidôneas. |
 
-O PNCP é administrado pelo Comitê Gestor da Rede Nacional de Contratações Públicas, órgão colegiado paritário composto por representantes da União, dos Estados, do Distrito Federal e dos Municípios (art. 174, § 1º).
+O PNCP é administrado pelo Comitê Gestor da Rede Nacional de Contratações Públicas, presidido por representante indicado pelo Presidente da República e composto de 3 representantes da União, 2 dos Estados e do Distrito Federal e 2 dos Municípios (art. 174, § 1º). A composição não é paritária.
 
 ## Regras de transição para municípios pequenos: artigo 176
 
@@ -165,9 +165,9 @@ A tabela seguinte sistematiza as dispensas temporárias asseguradas aos pequenos
 
 | Exigência Ordinária da Lei | Regra Especial de Transição (Art. 176) | Prazo Máximo de Adaptação |
 |---|---|---|
-| **Agentes Públicos e Segregação de Funções** | Cumprimento dispensado das regras sobre gestão por competências e agentes específicos. | Até 6 (seis) anos da data de publicação da lei. |
-| **Licitação Eletrônica Obrigatória** | Autorizada a realização de licitações sob a forma presencial como rito preferencial. | Até 6 (seis) anos da data de publicação da lei. |
-| **Publicação Exclusiva no PNCP** | Autorizada a divulgação em diário oficial local e em quadro de avisos na sede da prefeitura. | Até 6 (seis) anos da data de publicação da lei. |
+| **Agentes Públicos e Segregação de Funções (art. 7º e caput do art. 8º)** | Prazo para cumprir os requisitos de designação dos agentes de contratação. | Até 6 (seis) anos da data de publicação da lei. |
+| **Licitação Eletrônica Obrigatória (art. 17, § 2º)** | Prazo para passar a cumprir a preferência legal pela forma eletrônica. A lei não torna a presencial "rito preferencial". | Até 6 (seis) anos da data de publicação da lei. |
+| **Divulgação em Sítio Eletrônico Oficial** | Enquanto não adotarem o PNCP, publicam em diário oficial (admitido extrato) e deixam a versão física dos documentos nas repartições, sem cobrança além do custo da cópia (parágrafo único). | Até 6 (seis) anos da data de publicação da lei. |
 
 > [!atencao]
 > As prerrogativas transitórias do art. 176 aplicam-se exclusivamente aos municípios de pequeno porte (até vinte mil habitantes). Elas não eximem os gestores locais de observarem os princípios constitucionais fundamentais da moralidade, da publicidade, da impessoalidade e do julgamento objetivo.
@@ -178,7 +178,7 @@ Nas contratações de serviços contínuos com dedicação exclusiva de mão de 
 
 ### Jurisprudência vinculante do Supremo Tribunal Federal
 
-O art. 121, § 1º, da Lei nº 14.133/2021 reproduziu a regra histórica de que a inadimplência do contratado quanto aos encargos trabalhistas e previdenciários não transfere à Administração Pública a responsabilidade pelo seu pagamento.
+O art. 121, § 1º, da Lei nº 14.133/2021 reproduziu a regra histórica de que a inadimplência do contratado quanto aos encargos trabalhistas, fiscais e comerciais não transfere à Administração Pública a responsabilidade pelo seu pagamento. A ressalva está no § 2º: exclusivamente nos serviços contínuos com dedicação exclusiva de mão de obra, a Administração responde **solidariamente pelos encargos previdenciários** e **subsidiariamente pelos trabalhistas**, se comprovada falha na fiscalização.
 
 Contudo, ao julgar a Ação Declaratória de Constitucionalidade nº 16 (ADC 16) e o Recurso Extraordinário nº 760.931 (Tema 246 com repercussão geral), o Supremo Tribunal Federal fixou balizas rigorosas:
 
@@ -192,8 +192,8 @@ Posteriormente, no julgamento do RE 1.298.647 (Tema 1.118), o STF reafirmou que 
 > O Município de Serra Talhada/PE contratou empresa de segurança patrimonial para vigilância de postos de saúde. Ao final de dois anos de contrato, a empresa terceirizada faliu e deixou de pagar salários e aviso prévio a trinta vigilantes. Os trabalhadores ajuizaram reclamação trabalhista em litisconsórcio contra a empresa e contra o Município, requerendo a condenação solidária da Fazenda Municipal com fundamento na proteção social do trabalhador. Em contestação, o Município juntou relatórios mensais dos fiscais de contrato que notificavam a empresa e exigiam comprovantes de FGTS e INSS.
 >
 > **Solução jurídica comentada:**
-> O pedido de responsabilização automática do Município deve ser rejeitado. Conforme pacificado pelo STF no Tema 246 (RE 760.931) e pelo art. 121, § 1º, da Lei nº 14.133/2021:
-> 1. É vedada a condenação solidária da Administração Pública por dívidas trabalhistas de contratados.
+> O pedido de responsabilização automática do Município deve ser rejeitado. Conforme pacificado pelo STF no Tema 246 (RE 760.931) e pelo art. 121, §§ 1º e 2º, da Lei nº 14.133/2021:
+> 1. Não cabe condenação solidária da Administração por dívidas **trabalhistas** de contratados (a solidariedade da lei alcança só os encargos previdenciários).
 > 2. A condenação subsidiária exige a demonstração inequívoca de falha grave na fiscalização contratual (culpa *in vigilando*). Como o Município comprovou que os fiscais fiscalizavam ativamente os recolhimentos tributários e trabalhistas, resta descaracterizada a conduta culposa do ente público, afastando qualquer dever de indenizar os vigilantes.
 
 ## Mapa da seção
@@ -210,16 +210,16 @@ A tabela a seguir compila os temas estruturantes de controle, governança e recu
 | **Cautelar no Tribunal de Contas** | Decisão de mérito em **25 dias úteis** após as informações, prorrogável uma vez por igual período. | Art. 171 |
 | **PNCP: Sítio Oficial** | Publicação obrigatória de editais, atas e contratos como condição indispensável de eficácia. | Arts. 174 e 175 |
 | **Transição para Pequenos Municípios** | Prazo de **6 anos** para municípios até 20.000 habitantes adaptarem eletrônico e PNCP. | Art. 176 |
-| **Responsabilidade Terceirizada** | Subsidiária e dependente de prova de culpa *in vigilando* da fiscalização (STF, Tema 246). | Art. 121, § 1º |
+| **Responsabilidade Terceirizada** | Na dedicação exclusiva de mão de obra: subsidiária nos encargos trabalhistas e solidária nos previdenciários, se comprovada falha na fiscalização (STF, Tema 246). | Art. 121, §§ 1º e 2º |
 
 ### Para fixar
 
 - Os recursos contra propostas e habilitação têm efeito suspensivo automático; os recursos contra sanções possuem efeito suspensivo legal até a decisão final (art. 168).
-- Nos demais atos da contratação, os recursos operam em efeito meramente devolutivo, admitindo-se efeito suspensivo motivado pela autoridade diante de perigo de dano.
+- Nos demais atos da contratação (anulação, revogação, pré-qualificação, extinção unilateral), o recurso também tem efeito suspensivo: o art. 168 não faz exceção.
 - O modelo das três linhas de defesa divide o controle entre agentes da ponta (1ª linha), assessoria jurídica e controle setorial (2ª linha) e controle central e Tribunais de Contas (3ª linha).
 - Simples impropriedades formais sem prejuízo ao erário devem ser sanadas mediante aperfeiçoamento de controles e capacitação, vedada anulação precipitada (art. 169, § 3º).
 - Qualquer cidadão ou licitante pode representar contra irregularidades perante o controle interno ou os Tribunais de Contas (art. 170).
 - A suspensão cautelar deferida por Tribunal de Contas deve ser julgada no mérito em 25 dias úteis após o recebimento das informações, prorrogável uma única vez (art. 171).
 - A publicação no Portal Nacional de Contratações Públicas (PNCP) constitui requisito obrigatório para a eficácia de contratos e termos aditivos (art. 174).
 - Municípios com até 20.000 habitantes contam com prazo de transição de seis anos para adotarem licitações eletrônicas e publicações exclusivas no PNCP (art. 176).
-- A responsabilidade da Administração Pública por dívidas trabalhistas de terceirizados é puramente subsidiária e exige prova robusta de culpa *in vigilando* (STF, Tema 246).
+- A responsabilidade da Administração por dívidas trabalhistas de terceirizados é subsidiária e exige prova de falha na fiscalização (STF, Tema 246); pelos encargos previdenciários, na dedicação exclusiva de mão de obra, ela é solidária (art. 121, § 2º).

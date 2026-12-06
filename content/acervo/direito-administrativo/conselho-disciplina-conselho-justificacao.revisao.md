@@ -12,3 +12,6 @@ Recortada do capítulo aprovado, a seção ficou abaixo da regra: 2 elementos vi
 ## Parecer do revisor — 2026-11-26 — APROVADO (seção)
 
 Correção revisada em 26/11/2026: pedidos do parecer atendidos e validador sem erros. Acréscimos conferidos contra o texto aprovado.
+
+# Correção pós-auditoria — 2026-12-05
+6 achados conferidos: 5 corrigidos, 0 falsos, 1 dúvida. Ver r2/_correcoes/direito-administrativo.md.

@@ -20,7 +20,7 @@ A diversidade biogeográfica brasileira reflete gradientes climáticos e geomorf
 > - Compreender a ecologia da Mata Atlântica, suas fitofisionomias e seu status de hotspot mundial.
 > - Caracterizar a Caatinga como bioma semiárido endêmico do Brasil e suas adaptações xeromórficas.
 > - Analisar a estrutura fisionômica das seis unidades da Caatinga e o índice xerotérmico de Gaussen.
-> - Caracterizar o Pampa como bioma campestre subtropical exclusivo do Rio Grande do Sul.
+> - Caracterizar o Pampa como bioma campestre inteiramente subtropical, exclusivo do Rio Grande do Sul.
 > - Comparar os níveis de degradação, representatividade no SNUC e riscos de desertificação.
 
 ## O Bioma Mata Atlântica: Riqueza e Fragmentação Crítica
@@ -70,7 +70,7 @@ Em termos hidrológicos, o bioma recobre sete das nove grandes bacias hidrográf
 | Parâmetro Ecológico | Mata Atlântica | Caatinga | Pampa |
 | --- | --- | --- | --- |
 | Clima Predominante | Tropical úmido e subtropical | Tropical semiárido | Subtropical temperado |
-| Índice Pluviométrico | 1.200 a mais de 3.000 mm | 500 a 700 mm | 500 a 1.000 mm |
+| Índice Pluviométrico | 1.200 a mais de 3.000 mm | 500 a 700 mm | 1.200 a 2.300 mm |
 | Regime Hídrico | Rios perenes caudalosos | Rios intermitentes temporários | Rios de planície perenes |
 | Situação de Conservação | Restam cerca de 12% (Hotspot) | Cerca de 46% alterada | Restam menos de 40% |
 | Representação no SNUC | Cerca de 8,5% protegida | Cerca de 7,5% protegida | Apenas 0,4% em UCs |
@@ -144,7 +144,7 @@ A degradação atinge cerca de 46% do bioma, motivada pelo corte de lenha para f
 
 O bioma Pampa, também denominado tradicionalmente no plural como Pampas (item 8.5 Pampas dos manuais de ecologia e geografia), ocupa 176.496 quilômetros quadrados, abrangendo cerca de 63% da área territorial do estado do Rio Grande do Sul (cerca de 2% do território nacional). Ele representa o prolongamento setentrional das pradarias do Uruguai e da Argentina.
 
-Trata-se do **único bioma brasileiro de clima subtropical**. As temperaturas médias anuais situam-se entre 10 °C e 23 °C, marcadas por quatro estações do ano bem definidas, invernos rigorosos com geadas frequentes e precipitações bem distribuídas ao longo de todo o ano (entre 500 mm e 1.000 mm).
+Trata-se do **único bioma brasileiro inteiramente de clima subtropical** (a Mata Atlântica também tem trechos subtropicais, como a Mata das Araucárias, mas é predominantemente tropical). As temperaturas médias anuais situam-se entre 10 °C e 23 °C, marcadas por quatro estações do ano bem definidas, invernos rigorosos com geadas frequentes e precipitações bem distribuídas ao longo de todo o ano (médias anuais de cerca de 1.200 mm a 2.300 mm no Rio Grande do Sul).
 
 ```mermaid Estrutura da Vegetação e Fauna do Pampa
 flowchart LR
@@ -178,7 +178,7 @@ O Pampa é o bioma **menos protegido do país no Sistema Nacional de Unidades de
 > [!bizu] Comparativo Síntese para a Prova
 > - **Mata Atlântica:** Litoral, florestas ombrófilas, chuvas orográficas, hotspot com 12% restante e 70% da população brasileira.
 > - **Caatinga:** Semiárido, bioma exclusivamente brasileiro, vegetação xerófila e caducifólia, solos rasos e pedregosos, ameaçado por desertificação (ararinha-azul).
-> - **Pampa:** Único subtropical, restrito ao RS, campos nativos sobre coxilhas, ameaçado por arenização, monocultura de soja e menos protegido no SNUC (0,4%).
+> - **Pampa:** Único inteiramente subtropical, restrito ao RS, campos nativos sobre coxilhas, ameaçado por arenização, monocultura de soja e menos protegido no SNUC (0,4%).
 
 ## Mapa da seção
 
@@ -186,7 +186,7 @@ O Pampa é o bioma **menos protegido do país no Sistema Nacional de Unidades de
 flowchart TD
     A["Biomas do Brasil: Leste, Semiárido e Sul"] --> B["Mata Atlântica: Chuvas Orográficas, Hotspot e 12% Restante"]
     A --> C["Caatinga: Exclusiva do Brasil, Xerofitismo e Solos Rasos"]
-    A --> D["Pampa: Único Subtropical, Coxilhas e Baixa Proteção no SNUC"]
+    A --> D["Pampa: Único Inteiramente Subtropical, Coxilhas e Baixa Proteção no SNUC"]
     B --> E["Formações: Ombrófilas, Estacionais, Mangues e Restingas"]
     C --> F["Adaptações: Queda de folhas, cactos espinhosos e xilopódios"]
     D --> G["Campos de gramíneas ameaçados por soja e arenização"]
@@ -200,5 +200,5 @@ flowchart TD
 - A vegetação da Caatinga é xerófila e caducifólia, perdendo folhas na seca e estocando água em cactos e raízes.
 - O índice xerotérmico de Gaussen mede o número de dias biologicamente secos nas unidades da Caatinga.
 - Mais de 60% das áreas brasileiras vulneráveis à desertificação situam-se no domínio da Caatinga.
-- O Pampa é o único bioma subtropical do país, cobrindo 63% do Rio Grande do Sul com campos e coxilhas.
+- O Pampa é o único bioma inteiramente subtropical do país, cobrindo 63% do Rio Grande do Sul com campos e coxilhas.
 - O Pampa é o bioma menos protegido do Brasil no SNUC, com apenas 0,4% de sua área em unidades de conservação.

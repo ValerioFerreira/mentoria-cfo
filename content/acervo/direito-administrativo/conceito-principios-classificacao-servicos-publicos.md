@@ -93,10 +93,10 @@ A própria Lei nº 8.987/1995 reconhece que a continuidade não é absoluta. O a
 - **Razões de ordem técnica ou de segurança das instalações** (inciso I): manutenção programada, reforma ou expansão da rede. Exige aviso prévio aos usuários.
 - **Inadimplemento do usuário, considerado o interesse da coletividade** (inciso II): corte do fornecimento de serviço mensurável, depois de aviso prévio sobre o débito.
 
-O § 4º do mesmo artigo, incluído pela Lei nº 14.015/2020, limita o corte por inadimplemento: o corte não pode começar em sexta-feira, sábado ou domingo, nem em feriado ou na véspera de feriado; a proibição não alcança a véspera de sexta-feira nem a de fim de semana.
+O § 4º do mesmo artigo, incluído pela Lei nº 14.015/2020, limita o corte por inadimplemento: o corte não pode começar em sexta-feira, sábado ou domingo, nem em feriado ou na véspera de feriado.
 
 > [!pegadinha] Interrupção por inadimplemento não viola a continuidade
-> As bancas costumam afirmar que cortar o serviço por falta de pagamento fere o princípio da continuidade. Isso está errado. Com aviso prévio, o corte é legítimo e está previsto no art. 6º, § 3º, II, da Lei nº 8.987/1995. A armadilha inversa é dizer que o corte vale em qualquer dia: o § 4º proíbe início em fim de semana, feriado e véspera de feriado.
+> As bancas costumam afirmar que cortar o serviço por falta de pagamento fere o princípio da continuidade. Isso está errado. Com aviso prévio, o corte é legítimo e está previsto no art. 6º, § 3º, II, da Lei nº 8.987/1995. A armadilha inversa é dizer que o corte vale em qualquer dia: o § 4º proíbe início na sexta-feira, no sábado, no domingo, em feriado e na véspera de feriado.
 
 ### Princípio da mutabilidade do regime jurídico ou da atualidade
 
@@ -239,4 +239,4 @@ flowchart LR
 - Serviços *uti singuli* atendem a usuários determinados e mensuráveis; são passíveis de remuneração por taxa ou tarifa (CF, art. 145, II).
 - Serviços *uti universi* beneficiam a coletividade indeterminada e são remunerados por impostos gerais, sendo vedada a cobrança de taxa (STF, Súmula Vinculante 41).
 - A taxa de coleta domiciliar de lixo é constitucional (STF, Súmula Vinculante 19) porque o serviço é específico e divisível.
-- A prestação descentralizada por delegação transfere apenas a execução a particulares, por prazo determinado, preservada a responsabilidade civil objetiva (CF, art. 37, § 6º).
+- A prestação descentralizada por delegação transfere apenas a execução a particulares (a concessão tem prazo determinado; a permissão é a título precário), preservada a responsabilidade civil objetiva (CF, art. 37, § 6º).

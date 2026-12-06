@@ -120,17 +120,17 @@ Ademais, com o apoio dos setores jurídico e de controle interno, os entes admin
 
 A moralidade e a economicidade impedem que o dinheiro público financie ostentação. Por isso, os bens de consumo comprados pela Administração devem possuir **qualidade comum**, compatível com a finalidade prática a que se destinam, ficando **proibida a aquisição de artigos de luxo** (Lei 14.133/2021, art. 20, *caput*). Por exemplo, uma secretaria pode comprar canetas esferográficas simples e resistentes para seus servidores, mas jamais canetas de grife adornadas com pedras preciosas. Cada Poder (Executivo, Legislativo e Judiciário) deve editar regulamento próprio fixando os critérios e limites para classificar os bens nas categorias comum e luxo (Lei 14.133/2021, art. 20, §§ 1º e 2º).
 
-Ainda na etapa interna de planejamento, o gestor pode abrir espaço ao controle social mediante dois mecanismos facultativos (Lei 14.133/2021, art. 21, I e II):
-- **Audiência pública (art. 21, I)**: sessão aberta presencial ou virtual (a distância) na qual qualquer interessado pode se manifestar oralmente ou por escrito sobre a futura licitação. Deve ser convocada com **antecedência mínima de 8 (oito) dias úteis**, disponibilizando-se previamente os estudos técnicos e elementos do edital;
-- **Consulta pública (art. 21, II)**: disponibilização da minuta do edital e dos estudos na internet para receber sugestões escritas dos cidadãos e do mercado dentro de um prazo fixado, sem realização de reunião síncrona.
+Ainda na etapa interna de planejamento, o gestor pode abrir espaço ao controle social mediante dois mecanismos facultativos (Lei 14.133/2021, art. 21, *caput* e parágrafo único):
+- **Audiência pública (art. 21, *caput*)**: sessão aberta presencial ou virtual (a distância) na qual qualquer interessado pode se manifestar oralmente ou por escrito sobre a futura licitação. Deve ser convocada com **antecedência mínima de 8 (oito) dias úteis**, disponibilizando-se previamente os estudos técnicos e elementos do edital;
+- **Consulta pública (art. 21, parágrafo único)**: disponibilização da minuta do edital e dos estudos na internet para receber sugestões escritas dos cidadãos e do mercado dentro de um prazo fixado, sem realização de reunião síncrona.
 
 | Instrumento de participação social | Base legal | Dinâmica e prazo na Lei 14.133/2021 |
 |---|---|---|
 | **Audiência pública** | Art. 21, *caput* | Sessão pública presencial ou eletrônica para debates e manifestações. Exige disponibilização prévia dos documentos com **no mínimo 8 dias úteis** de antecedência. |
-| **Consulta pública** | Art. 21, II | Coleta eletrônica de sugestões sobre a minuta do edital durante prazo definido pelo próprio órgão, sem evento presencial/virtual em hora marcada. |
+| **Consulta pública** | Art. 21, parágrafo único | Coleta eletrônica de sugestões sobre a minuta do edital durante prazo definido pelo próprio órgão, sem evento presencial/virtual em hora marcada. |
 
 > [!atencao] Fim da audiência pública obrigatória nas licitações de grande vulto
-> Na antiga Lei 8.666/1993, licitações de "imenso vulto" tornavam obrigatória a audiência pública. Na Lei 14.133/2021, mesmo nas contratações de **grande vulto** (valores acima de R$ 200 milhões no texto original, atualizados anualmente), tanto a audiência pública quanto a consulta pública são **sempre facultativas / discricionárias** ("poderá convocar" — Lei 14.133/2021, arts. 21 e 39).
+> Na antiga Lei 8.666/1993, licitações de "imenso vulto" tornavam obrigatória a audiência pública. Na Lei 14.133/2021, mesmo nas contratações de **grande vulto** (valores acima de R$ 200 milhões no texto original, atualizados anualmente), tanto a audiência pública quanto a consulta pública são **sempre facultativas / discricionárias** ("poderá convocar" e "poderá submeter" — Lei 14.133/2021, art. 21, *caput* e parágrafo único).
 
 ## Valor (orçamento) previamente estimado e orçamento sigiloso
 
@@ -157,8 +157,8 @@ Compare com atenção os detalhes temporais e metodológicos exigidos pela Lei 1
 |---|---|
 | **Bens e serviços em geral (§ 1º, I a V)** | Os 5 parâmetros podem ser usados de forma **combinada ou isolada** (sem ordem de preferência). Na pesquisa direta com **no mínimo 3 fornecedores** (inciso IV), exige-se justificar a escolha deles e os orçamentos devem ter no máximo **6 (seis) meses** antes da divulgação do edital. As contratações similares da Administração (inciso II) admitem ajustes concluídos em **até 1 (um) ano** antes da pesquisa. |
 | **Obras e serviços de engenharia (§ 2º, I a IV)** | Soma-se ao custo o percentual de **BDI** (Benefícios e Despesas Indiretas) e **Encargos Sociais (ES)**, seguindo **ordem sequencial obrigatória**: 1º) **Sicro** (infraestrutura rodoviária/transportes) ou **Sinapi** (construção civil); 2º) mídia especializada/tabelas/sítios; 3º) contratações similares de **até 1 ano**; 4º) notas fiscais eletrônicas. Não há previsão de cotação direta com 3 fornecedores nesse § 2º! |
-| **Municípios sem verba federal (§ 3º)** | Desde que não utilizem recursos da União, os Municípios podem estimar seus custos por sistemas próprios de referência local ou estadual. |
-| **Dispensa e inexigibilidade sem parâmetro prévio (§ 4º)** | Quando inviável usar os §§ 1º a 3º (ex.: contratação direta de artista por inexigibilidade), o futuro contratado comprova que seu preço é compatível com o mercado apresentando **notas fiscais emitidas para outros clientes ao longo de até 1 (um) ano** antes da contratação. |
+| **Estados, DF e Municípios sem verba federal (§ 3º)** | Desde que a contratação não envolva recursos da União, Estados, Distrito Federal e Municípios podem estimar o valor por outros sistemas de custos adotados pelo próprio ente. |
+| **Dispensa e inexigibilidade sem parâmetro prévio (§ 4º)** | Quando inviável usar os §§ 1º a 3º (ex.: contratação direta de artista por inexigibilidade), o futuro contratado comprova previamente que seu preço é compatível com o de contratações semelhantes, apresentando **notas fiscais emitidas para outros contratantes no período de até 1 (um) ano** antes da contratação **ou por outro meio idôneo**. |
 
 ### Orçamento sigiloso: requisitos e proibição no maior desconto
 
@@ -212,7 +212,7 @@ Para estimular a indústria nacional e a sustentabilidade, a Administração pod
 |---|---|---|
 | **Ordem das 7 fases** | Art. 17, *caput* e § 1º | Preparatória → Edital → Propostas/lances → Julgamento → Habilitação → Recursal → Homologação. A habilitação pode anteceder propostas/julgamento por **ato motivado** + **previsão no edital**. |
 | **Testes de conformidade** | Art. 17, §§ 3º e 6º | Amostra e prova de conceito no julgamento cobram-se **só do provisoriamente vencedor**. Certificação **Inmetro** cabe para projetos, conclusão de etapas e material/equipe na habilitação. |
-| **Artigos de luxo e Audiência** | Arts. 20, 21 e 39 | Proibida a compra de itens de luxo (regulamento de cada Poder). Audiência pública é **sempre facultativa** (mesmo no grande vulto) e exige **8 dias úteis** de antecedência na divulgação dos estudos. |
+| **Artigos de luxo e Audiência** | Arts. 20 e 21 | Proibida a compra de itens de luxo (regulamento de cada Poder). Audiência pública é **sempre facultativa** (mesmo no grande vulto) e exige **8 dias úteis** de antecedência na divulgação dos estudos. |
 | **Pesquisa de preços** | Art. 23, §§ 1º a 4º | Bens/serviços: sem ordem entre os 5 parâmetros (fornecedores: mín. 3, até **6 meses**; similares: até **1 ano**). Engenharia: **com ordem** (1º Sicro/Sinapi). Contratação direta: notas de até **1 ano**. |
 | **Orçamento sigiloso** | Art. 24 | Exige justificativa, **não vale contra o controle interno/externo** e é **proibido no critério de maior desconto**. |
 | **Edital, Reajuste e Margem** | Arts. 22, 25 e 26 | Programa de integridade no grande vulto em **6 meses**. Índice de reajuste é **obrigatório em todo contrato** (data-base = **data do orçamento estimado**). Margem de preferência: até **10%** (normal) ou até **20%** (inovação nacional). |

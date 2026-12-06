@@ -65,7 +65,7 @@ As provas exploram com frequência a diferença entre os veículos de divulgaç�
 Vale destacar também o § 3º do art. 54: **depois de homologada a licitação**, o órgão deve disponibilizar no PNCP todas as peças produzidas na fase preparatória que eventualmente não tenham acompanhado o edital na abertura do certame. É nesse momento pós-homologação que o orçamento estimado mantido sob sigilo durante a disputa passa a ficar visível a qualquer cidadão no PNCP.
 
 > [!atencao] Regra transitória para pequenos Municípios (art. 176)
-> Os Municípios com **até 20.000 (vinte mil) habitantes** receberam o prazo de **6 (seis) anos**, contado da publicação da Lei 14.133/2021 (até abril de 2027), para cumprir a obrigatoriedade de licitação eletrônica e de divulgação no PNCP e em sítio oficial (Lei 14.133/2021, art. 176, II e III). Enquanto não aderirem ao PNCP, esses pequenos Municípios devem publicar as informações em diário oficial (admitido o extrato) e manter versão física dos documentos na repartição.
+> Os Municípios com **até 20.000 (vinte mil) habitantes** receberam o prazo de **6 (seis) anos**, contado da publicação da Lei 14.133/2021 (até abril de 2027), para cumprir a obrigatoriedade de licitação eletrônica e as regras de divulgação em sítio eletrônico oficial (Lei 14.133/2021, art. 176, II e III). Enquanto não aderirem ao PNCP, esses pequenos Municípios devem publicar as informações em diário oficial (admitido o extrato) e manter versão física dos documentos na repartição.
 
 ## Prazos mínimos para apresentação de propostas e lances
 
@@ -99,7 +99,7 @@ A tabela a seguir reúne todos os prazos do art. 55 da Lei 14.133/2021 em ordem 
 | **60 dias úteis** | Obras e serviços de engenharia sob o regime de **contratação integrada**, em que o licitante precisa elaborar a proposta a partir apenas do anteprojeto (art. 55, II, "c"). *(Nota: 60 dias úteis é também o prazo da proposta final no diálogo competitivo, art. 32, § 1º, VIII).* |
 
 Duas disposições complementam o estudo do art. 55 (Lei 14.133/2021, art. 55, §§ 1º e 2º):
-1. **Alteração do edital e reabertura de prazo (§ 1º)**: se o edital sofrer modificações após ser publicado, o órgão deverá divulgá-lo novamente pelos mesmos veículos originais e **reabrir integralmente o prazo inicial**, **salvo quando a mudança for meramente formal e não afetar a elaboração das propostas**;
+1. **Alteração do edital e reabertura de prazo (§ 1º)**: se o edital sofrer modificações após ser publicado, o órgão deverá divulgá-lo novamente pelos mesmos veículos originais e **reabrir integralmente o prazo inicial**, **salvo quando a alteração não comprometer a formulação das propostas** (não é preciso que a mudança seja meramente formal);
 2. **Redução pela metade em contratações do SUS conduzidas pelo Ministério da Saúde (§ 2º)**: mediante decisão fundamentada, todos os prazos do art. 55 podem ser **reduzidos até a metade** nas licitações promovidas pelo **Ministério da Saúde** dentro do Sistema Único de Saúde (SUS).
 
 ## Modos de disputa e garantia de proposta
@@ -150,8 +150,8 @@ Observe que defeitos puramente formais ou erros materiais simples que comportem 
 
 > [!bizu] Conexão entre modalidades, procedimentos, fases, desistência, revogação, anulação e recursos administrativos
 > Nas provas sobre a dinâmica procedimental das modalidades licitatórias, lembre-se de como as fases se articulam com a desistência e os recursos administrativos:
-> - **Desistência da proposta e garantia (art. 58, § 3º, e art. 155, V)**: encerrada a fase de apresentação de propostas, o licitante é obrigado a manter sua oferta durante o prazo de validade (salvo fato superveniente devidamente justificado), e a desistência ou recusa injustificada em assinar o contrato acarreta a perda integral da garantia de proposta e sanção administrativa.
-> - **Recursos administrativos, revogação e anulação (art. 165, I)**: cabe recurso administrativo em fase única, no prazo de **3 (três) dias úteis**, contra o julgamento das propostas, a habilitação ou inabilitação e a **anulação ou revogação da licitação**.
+> - **Desistência da proposta e garantia (art. 58, § 3º, e art. 155, V)**: encerrada a fase de apresentação de propostas, o licitante é obrigado a manter sua oferta durante o prazo de validade (salvo fato superveniente devidamente justificado); não mantê-la é infração administrativa (art. 155, V). A execução integral da garantia de proposta, por sua vez, ocorre na recusa em assinar o contrato ou na não apresentação dos documentos para a contratação (art. 58, § 3º).
+> - **Recursos administrativos, revogação e anulação (art. 165, I)**: cabe recurso, no prazo de **3 (três) dias úteis**, contra o julgamento das propostas, a habilitação ou inabilitação e a **anulação ou revogação da licitação**. A apreciação em fase única vale só para os recursos contra julgamento e habilitação (art. 165, § 1º).
 
 ## Mapa da seção
 
@@ -171,4 +171,4 @@ Observe que defeitos puramente formais ou erros materiais simples que comportem 
 - Os prazos mínimos para apresentação de propostas contam-se sempre em dias úteis: 8 ou 15 dias úteis para bens; 10, 25, 35 ou 60 dias úteis para obras e serviços; 15 dias úteis para maior lance; e 35 dias úteis para técnica e preço ou melhor técnica (art. 55).
 - É proibido adotar isoladamente o modo de disputa fechado nos critérios de menor preço ou maior desconto, bem como adotar o modo aberto no critério de técnica e preço (art. 56, §§ 1º e 2º).
 - A garantia de proposta limita-se a 1% do valor estimado da contratação e deve ser restituída aos licitantes no prazo de 10 dias úteis após a assinatura do contrato ou o fracasso do certame (art. 58, §§ 1º e 2º).
-- No julgamento, apenas vícios e desconformidades insanáveis, sobrepreço acima do orçamento estimado ou inexequibilidade não afastada em diligência autorizam a desclassificação da proposta (art. 59, I a V).
+- No julgamento, vícios e desconformidades insanáveis, desrespeito às especificações técnicas do edital, preço acima do orçamento estimado ou inexequível e exequibilidade não demonstrada autorizam a desclassificação da proposta (art. 59, I a V).

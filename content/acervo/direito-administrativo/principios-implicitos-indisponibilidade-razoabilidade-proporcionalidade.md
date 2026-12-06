@@ -8,7 +8,7 @@ edital: ["cfoa:3.1", "geral:1.3", "geral:2.3", "pcpe:1", "pcpe:5.2"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MAT-07"
-fontes: ["Constituição Federal de 1988, art. 37, caput — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 9.784/1999, arts. 2º e 29 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm — consultado em 2026-10-29", "STF, RE 252.885/MG (Rel. Min. Ellen Gracie) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29", "STF, ADI 855/PR (Rel. Min. Sepúlveda Pertence) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29", "STF, RMS 28.208/DF (Rel. Min. Cármen Lúcia) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29"]
+fontes: ["Constituição Federal de 1988, art. 37, caput — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 9.784/1999, arts. 2º e 29 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm — consultado em 2026-10-29", "STF, RE 253.885/MG (Rel. Min. Ellen Gracie) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29", "STF, ADI 855/PR (Rel. Min. Sepúlveda Pertence) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29", "STF, RMS 28.208/DF (Rel. Min. Luiz Fux) — https://portal.stf.jus.br/jurisprudencia/ — consultado em 2026-10-29"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "direito-administrativo/a00/s03", "partes": "todas"}]
@@ -56,7 +56,7 @@ Ponto de destacada relevância em provas consiste nas hipóteses de **atenuaçã
 
 Essa visão rígida foi superada pela jurisprudência moderna. O Supremo Tribunal Federal fixou o entendimento de que a indisponibilidade deve ser compreendida de modo funcional. Quando a celebração de um acordo judicial ou extrajudicial mostrar-se comprovadamente mais vantajosa para o erário e representar o meio mais eficaz de assegurar o interesse coletivo, a transação é plenamente lícita.
 
-> [!jurisprudencia] STF, RE 252.885/MG
+> [!jurisprudencia] STF, RE 253.885/MG
 > Reconhece a viabilidade de flexibilização do princípio da indisponibilidade do interesse público pelo administrador quando a realização de acordos e transações constituir a alternativa mais eficiente, econômica e célere para concretizar o benefício da coletividade, evitando litígios judiciais prolongados e onerosos.
 
 > [!exemplo] Acordo administrativo e indisponibilidade mitigada
@@ -160,7 +160,7 @@ flowchart TD
 
   IND --> IND1[Administrador é mero gestor transitório]
   IND --> IND2[Inalienabilidade relativa dos bens públicos]
-  IND --> IND3[Flexibilização: Acordos e transações RE 252.885]
+  IND --> IND3[Flexibilização: Acordos e transações RE 253.885]
 
   RAZ --> RAZ1[Padrão de bom senso e coerência lógica]
   RAZ --> RAZ2[Vedação a condutas absurdas ou bizarras]
@@ -175,7 +175,7 @@ flowchart TD
 ### Para fixar
 - Os princípios implícitos possuem força normativa plena e idêntica à dos princípios expressos, integrando o bloco de legalidade e juridicidade.
 - A indisponibilidade do interesse público impõe sujeições severas ao administrador, impedindo a renúncia graciosa de direitos ou a alienação arbitrária de bens públicos afetados.
-- O STF admite a celebração de transações e acordos pela Administração quando tal medida for economicamente vantajosa e acelerar o atendimento do interesse público (RE 252.885/MG).
+- O STF admite a celebração de transações e acordos pela Administração quando tal medida for economicamente vantajosa e acelerar o atendimento do interesse público (RE 253.885/MG).
 - A razoabilidade exige congruência lógica, prudência e bom senso na interpretação e aplicação das normas discricionárias.
 - A proporcionalidade veda o excesso de poder e a imposição de sacrifícios superiores aos estritamente necessários para satisfazer o interesse público (Lei 9.784/1999, art. 2º, parágrafo único, VI).
 - O exame da proporcionalidade compõe-se de três subelementos cumulativos: adequação (aptidão do meio), necessidade (menor gravame possível) e proporcionalidade em sentido estrito (equilíbrio custo-benefício).

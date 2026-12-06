@@ -79,7 +79,7 @@ No caso de genes localizados na porção não homóloga do cromossomo X, a aplic
 
 Nas populações naturais reais, as premissas de Hardy-Weinberg quase nunca são integralmente cumpridas. As populações são finitas, ocorrem mutações, há movimentação de indivíduos e a sobrevivência é diferencial. Os agentes que promovem modificações direcionadas ou aleatórias nas frequências dos alelos são denominados **fatores evolutivos**:
 
-1. **Mutação Gênica:** Constitui a **fonte primária originária** de toda a variabilidade genética biológica. Mutações criam alelos inéditos na população. Muito embora a taxa de mutação (designada por µ) seja quantitativamente reduzida por geração (variando entre 10⁻⁸ e 10⁻¹⁰ eventos por loco), a sua ocorrência contínua ao longo de milhões de anos introduz novidades fundamentais para a evolução adaptativa.
+1. **Mutação Gênica:** Constitui a **fonte primária originária** de toda a variabilidade genética biológica. Mutações criam alelos inéditos na população. Muito embora a taxa de mutação (designada por µ) seja quantitativamente reduzida por geração (da ordem de 10⁻⁸ por par de bases em humanos; por loco inteiro, que reúne milhares de pares, a taxa é bem maior), a sua ocorrência contínua ao longo de milhões de anos introduz novidades fundamentais para a evolução adaptativa.
 
 2. **Migração e Fluxo Gênico:** O deslocamento reprodutivo de indivíduos entre populações geográficas distintas transfere alelos de uma comunidade para outra. A entrada de imigrantes traz novos alelos ou altera a proporção das variantes locais. O fluxo gênico atua como força homogeneizadora, diminuindo as diferenças genéticas entre populações que antes estavam isoladas por barreiras ecológicas.
 
@@ -88,7 +88,7 @@ Nas populações naturais reais, as premissas de Hardy-Weinberg quase nunca são
    - **Gargalo Genético (*Bottleneck*):** Ocorre quando uma catástrofe ambiental, epidemia ou predação severa dizima abruptamente a grande maioria dos indivíduos de uma população, restando poucos sobreviventes reprodutores que transmitem um patrimônio gênico empobrecido.
 
 4. **Seleção Natural e Adaptação:** Processo pelo qual indivíduos portadores de variantes fenotípicas favoráveis apresentam maior sucesso reprodutivo em determinado nicho ecológico. A medida de sucesso evolutivo é denominada **aptidão darwiniana (*fitness*)**. A seleção natural é o motor que molda os **padrões anatômicos e fisiológicos dos seres vivos** ao longo do tempo evolutivo:
-   - **Adaptações Fisiológicas:** Alterações na regulação metabólica, osmorregulação, síntese enzimática e transporte de oxigênio (a exemplo da retenção de água em animais de deserto e o aumento do hematócrito em altitudes);
+   - **Adaptações Fisiológicas:** Alterações na regulação metabólica, osmorregulação, síntese enzimática e transporte de oxigênio (a exemplo da retenção de água em animais de deserto). O aumento do hematócrito de quem passa a viver em grande altitude, ao contrário, é aclimatação do próprio indivíduo (mais eritropoetina), e não adaptação moldada pela seleção;
    - **Adaptações Anatômicas:** Estruturas morfológicas homólogas (mesma origem embrionária adaptada a funções distintas, como a asa do morcego e o braço humano) e análogas (estruturas com origens embrionárias distintas que convergiram para a mesma função, como a asa da ave e do inseto por convergência evolutiva);
    - **Modalidades de Seleção:** Direcional (desloca a média fenotípica), estabilizadora (favorece os intermediários) e disruptiva (favorece os extremos, podendo deflagrar especiação).
 
@@ -144,8 +144,8 @@ Impõe-se a compreensão precisa da distinção conceitual entre duas categorias
 - **Organismo Transgênico:** Uma subcategoria especializada de OGM. O transgênico é o organismo que recebeu e integrou estavelmente em seu genoma um ou mais genes funcionais **oriundos de uma espécie diferente** (gene forasteiro ou heterólogo), passando a expressar proteínas inéditas e transmitindo a característica aos descendentes.
 
 A produção de cultivares agrícolas transgênicas utiliza métodos avançados de inserção gênica:
-1. **Biobalística:** Partículas microscópicas de metais pesados inertes (ouro ou tungstênio) são recobertas com o DNA recombinante contendo o gene de interesse e disparadas sob alta pressão de gás hélio contra as células vegetais;
-2. **Vetor Bacteriano (*Agrobacterium tumefaciens*):** Utiliza-se o plasmídeo Ti dessa bactéria do solo, que possui a capacidade natural de transferir segmentos de seu DNA para o núcleo da célula hospedeira vegetal. Essa ferramenta originou plantas transgênicas amplamente cultivadas, como a soja tolerante ao herbicida glifosato e o milho Bt, que expressa a toxina bacteriana da *Bacillus thuringiensis*, conferindo resistência contra lagartas pragas.
+1. **Biobalística:** Partículas microscópicas de metais pesados inertes (ouro ou tungstênio) são recobertas com o DNA recombinante contendo o gene de interesse e disparadas sob alta pressão de gás hélio contra as células vegetais (foi assim que se obteve a soja tolerante ao herbicida glifosato);
+2. **Vetor Bacteriano (*Agrobacterium tumefaciens*):** Utiliza-se o plasmídeo Ti dessa bactéria do solo, que possui a capacidade natural de transferir segmentos de seu DNA para o núcleo da célula hospedeira vegetal. Essa ferramenta originou plantas transgênicas amplamente cultivadas, como o milho Bt, que expressa a toxina bacteriana da *Bacillus thuringiensis*, conferindo resistência contra lagartas pragas.
 
 ```mermaid Fluxo Metodológico da Tecnologia Transgênica
 flowchart TD

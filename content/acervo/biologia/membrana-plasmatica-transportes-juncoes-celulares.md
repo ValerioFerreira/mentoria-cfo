@@ -50,13 +50,13 @@ Os componentes químicos fundamentais da membrana desempenham papéis biológico
 A permeabilidade da bicamada fosfolipídica é diretamente influenciada pela natureza físico-química dos solutos. Moléculas pequenas e apolares (lipossolúveis) dissolvem-se com facilidade na região hidrofóbica das caudas de ácidos graxos, atravessando a membrana sem necessidade de transportadores proteicos.
 
 Esse mecanismo bioquímico explica a ação biológica e a alta toxicidade de diversas substâncias químicas, solventes industriais e drogas de abuso:
-- **Etanol e anestésicos gerais**: o álcool etílico e substâncias anestésicas voláteis (como éter e clorofórmio) possuem considerável lipossolubilidade. Eles se dissolvem na porção lipídica das membranas dos neurônios, desestabilizando o ordenamento dos fosfolipídios e aumentando a fluidez da membrana. Esse fenômeno altera a conformação espacial dos canais iônicos voltagem-dependentes e dos receptores sinápticos (como os receptores GABAérgicos), inibindo a excitabilidade do sistema nervoso central.
+- **Etanol e anestésicos gerais**: o álcool etílico e substâncias anestésicas voláteis (como éter e clorofórmio) possuem considerável lipossolubilidade. Eles atravessam com facilidade as membranas e chegam aos neurônios. A hipótese antiga atribuía o efeito ao aumento da fluidez da bicamada; hoje a evidência favorece a ação direta sobre proteínas de membrana, sobretudo receptores sinápticos como o GABA-A, inibindo a excitabilidade do sistema nervoso central.
 - **Solventes orgânicos e inalantes (cola de sapateiro e tolueno)**: a inalação de hidrocarbonetos aromáticos e solventes industriais provoca a dissolução e desestruturação de componentes lipídicos das membranas neuronais e da bainha de mielina, acarretando morte celular precoce, lesões cerebrais irreversíveis e arritmias cardíacas graves.
 
 ```mermaid Ação de Substâncias Lipossolúveis sobre a Membrana
 flowchart LR
-    SUB["Drogas Lipossolúveis (Álcool, Anestésicos e Solventes)"] --> DIS["Dissolução Direta na Bicamada Lipídica Hidrofóbica"]
-    DIS --> ALT["Aumento Excessivo da Fluidez e Desorganização Estrutural"]
+    SUB["Drogas Lipossolúveis (Álcool, Anestésicos e Solventes)"] --> DIS["Atravessam a Bicamada e Alcançam os Neurônios"]
+    DIS --> ALT["Ação sobre Receptores e Canais (ex.: GABA-A)"]
     ALT --> INIB["Disfunção de Canais Iônicos e Depressão da Atividade Neuronal"]
 ```
 
@@ -112,7 +112,7 @@ O transporte ativo envolve o deslocamento de íons ou moléculas **contra o grad
 - **Transporte ativo primário — Bomba de Sódio e Potássio (Na⁺/K⁺-ATPase)**: enzima transmembrana presente em todas as células do corpo humano. A cada ciclo catalítico, a bomba quebra uma molécula de ATP e transporta ativamente **3 íons sódio (Na⁺) para fora da célula** e **2 íons potássio (K⁺) para dentro da célula**. Esse transporte assimétrico mantém o meio intracelular rico em potássio e o meio extracelular rico em sódio, gerando o gradiente eletroquímico responsável pelo potencial de repouso das membranas e pelo controle do volume hídrico celular.
 
 > [!pegadinha]
-> **Estequiometria da Bomba Na⁺/K⁺:** as questões de concurso formulam pegadinhas invertendo a contagem e a direção dos íons transportados pela bomba. Guarde a regra mnemônica clássica: a bomba **"joga 3 Na⁺ para a RUA (fora)"** e **"põe 2 K⁺ para DENTRO"**! Ambos os íons movem-se contra seus gradientes de concentração químicos e elétricos, razão pela qual o transporte é estritamente ativo e dependente de energia da hidrólise do ATP.
+> **Estequiometria da Bomba Na⁺/K⁺:** as questões de concurso formulam pegadinhas invertendo a contagem e a direção dos íons transportados pela bomba. Guarde a regra mnemônica clássica: a bomba **"joga 3 Na⁺ para a RUA (fora)"** e **"põe 2 K⁺ para DENTRO"**! Ambos os íons movem-se contra seus gradientes de concentração (o Na⁺ também contra o elétrico; o K⁺, ao entrar, é atraído pelo interior negativo), razão pela qual o transporte é estritamente ativo e dependente de energia da hidrólise do ATP.
 
 - **Transporte ativo secundário**: utiliza a energia eletroquímica armazenada no gradiente de íons sódio (criado previamente pelo transporte primário) para impulsionar a entrada de outro composto contra o seu gradiente. Pode ocorrer na modalidade de **simporte** (quando as duas substâncias entram na mesma direção, como o co-transporte de sódio e glicose no epitélio intestinal) ou **antiporte** (quando os solutos movem-se em sentidos opostos, como a troca de sódio por cálcio).
 
@@ -153,7 +153,7 @@ As especializações morfológicas dividem-se em dois grupos funcionais:
 - **Microvilosidades**: dobras e projeções digitiformes microscópicas localizadas na superfície apical de células epiteliais. São sustentadas internamente por feixes longitudinais de microfilamentos de actina. Sua função primária é **ampliar extraordinariamente a área superficial de contato**, otimizando a absorção de nutrientes no epitélio intestinal e a reabsorção de água e sais nos túbulos renais.
 - **Complexo juncional epitelial**:
   - **Junções oclusivas (ou zônula de oclusão)**: localizam-se na porção mais apical da lateral das células. As membranas vizinhas fundem-se por meio de proteínas integrais (ocludinas e claudinas), vedando completamente o espaço intercelular e impedindo a passagem indiscriminada de substâncias entre os compartimentos teciduais.
-  - **Desmossomos (ou mácula de adesão)**: estruturas em forma de placas discóides situadas na face interna da membrana de duas células contíguas. Delas partem filamentos intermediários de queratina (tonofilamentos). Conferem altíssima resistência mecânica à tração e ao atrito, sendo abundantes na epiderme e no músculo cardíaco.
+  - **Desmossomos (ou mácula de adesão)**: estruturas em forma de placas discóides situadas na face interna da membrana de duas células contíguas. Delas partem filamentos intermediários: de queratina (tonofilamentos) nos epitélios e de desmina no músculo cardíaco. Conferem altíssima resistência mecânica à tração e ao atrito, sendo abundantes na epiderme e no músculo cardíaco.
   - **Hemidesmossomos**: possuem estrutura morfológica semelhante à metade de um desmossomo. Contudo, não unem células entre si, mas **ancoram a membrana basal da célula epitelial à lâmina basal e à matriz extracelular** por meio de proteínas integrinas.
   - **Junções comunicantes (gap junctions ou nexos)**: formadas por conjuntos cilíndricos de proteínas transmembrana denominadas **conexinas**, que se alinham formando canais hidrofílicos contínuos entre células adjacentes. Permitem a passagem direta de íons e pequenas moléculas de sinalização (como cálcio e AMP cíclico), promovendo o acoplamento elétrico e metabólico no músculo cardíaco e em certas sinapses.
 
@@ -192,7 +192,7 @@ flowchart TD
 
 1. **Modelo do Mosaico Fluido**: a membrana plasmática é formada por uma bicamada contínua de fosfolipídios anfipáticos na qual estão incrustadas proteínas com mobilidade lateral contínua.
 2. **Glicocálix**: camada de glicídios associada a proteínas e lipídios na face externa da membrana celular, responsável pela proteção mecânica, hidratação e reconhecimento intercelular.
-3. **Compostos lipossolúveis e drogas**: substâncias apolares como álcool, solventes e anestésicos atravessam espontaneamente a bicamada lipídica, desestruturando a fluidez membranar e deprimindo a atividade elétrica dos neurônios.
+3. **Compostos lipossolúveis e drogas**: substâncias apolares como álcool, solventes e anestésicos atravessam espontaneamente a bicamada lipídica e deprimem a atividade elétrica dos neurônios (no álcool e nos anestésicos, sobretudo por ação sobre receptores como o GABA-A).
 4. **Transporte passivo**: ocorre espontaneamente a favor do gradiente de concentração sem consumo de ATP. Divide-se em difusão simples, difusão facilitada por carreadores e osmose.
 5. **Comportamento osmótico**: em meio hipertônico a célula perde água (crenação em hemácias e plasmólise em vegetais). Em meio hipotônico, hemácias sofrem lise, ao passo que células vegetais tornam-se túrgidas sem romper, contidas pela parede celular.
 6. **Bomba de Sódio e Potássio (Na⁺/K⁺-ATPase)**: transporte ativo primário que quebra ATP para expelir 3 íons Na⁺ e internalizar 2 íons K⁺, mantendo os gradientes eletroquímicos vitais da célula.

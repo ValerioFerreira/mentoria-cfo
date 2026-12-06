@@ -50,7 +50,7 @@ flowchart LR
 > [!pegadinha] Cálculo da garantia adicional e mudança em relação à Lei 8.666/1993
 > Cuidado com dois erros comuns em prova:
 > 1. Na antiga Lei 8.666/1993, os cortes na engenharia eram de 70% e 80%; na **Lei 14.133/2021**, eles subiram para **75% (inexequibilidade)** e **85% (garantia adicional)**;
-> 2. A garantia adicional calcula-se pela diferença entre **85% do valor orçado** e a proposta (e não entre 100% do orçado e a proposta!). Se o orçamento é de 100 mil reais (85% = 85 mil reais) e a proposta vencedora foi de 78 mil reais, a garantia adicional será de **7 mil reais** (85 mil − 78 mil).
+> 2. A garantia adicional calcula-se, segundo o manual de licitações do TCU, pela diferença entre **85% do valor orçado** e a proposta. Atenção: a redação do § 5º ("diferença entre este último e o valor da proposta") também admite a leitura pela diferença entre o valor orçado inteiro e a proposta; confira o que a questão pede. Se o orçamento é de 100 mil reais (85% = 85 mil reais) e a proposta vencedora foi de 78 mil reais, a garantia adicional será de **7 mil reais** (85 mil − 78 mil).
 
 ## Critérios de desempate e ordem de preferência
 
@@ -79,7 +79,7 @@ Compare na tabela a seguir a escada completa do desempate e as pegadinhas de pro
 
 ## Negociação e fase de habilitação
 
-Encerrado o julgamento, o agente ou comissão de contratação **poderá negociar condições mais vantajosas com o primeiro colocado** (Lei 14.133/2021, art. 61, *caput*). Se a oferta do líder ainda estiver acima do orçamento estimado e ele se recusar a baixá-la até o teto, será desclassificado. Nessa hipótese, a negociação passa aos **demais licitantes classificados**, exclusivamente pelo sistema eletrônico e respeitada a ordem de classificação (Lei 14.133/2021, art. 61, § 1º). Todo o resultado da negociação é tornado público e juntado aos autos (art. 61, § 2º).
+Encerrado o julgamento, o agente ou comissão de contratação **poderá negociar condições mais vantajosas com o primeiro colocado** (Lei 14.133/2021, art. 61, *caput*). Se a oferta do líder ainda estiver acima do orçamento estimado e ele se recusar a baixá-la até o teto, será desclassificado. Nessa hipótese, a negociação poderá ser feita com os **demais licitantes**, respeitada a ordem de classificação inicialmente estabelecida (Lei 14.133/2021, art. 61, § 1º). A negociação é conduzida pelo agente ou comissão de contratação, na forma de regulamento, e seu resultado é divulgado a todos os licitantes e juntado aos autos (art. 61, § 2º).
 
 Passa-se então à **fase de habilitação**, destinada a conferir os documentos que comprovam a aptidão do licitante para executar o objeto (Lei 14.133/2021, art. 62, *caput*). A habilitação abrange **quatro grupos de qualificações** listados nos incisos I a IV do art. 62 (desdobrando-se o inciso III nas vertentes fiscal, social e trabalhista):
 
@@ -103,7 +103,7 @@ flowchart TD
 > - **Regularidade fiscal sempre após o julgamento (art. 63, III)**: mesmo que ocorra inversão de fases, as certidões de **regularidade fiscal** só são cobradas **após o julgamento das propostas** e unicamente do mais bem classificado.
 > - **Reserva de cargos para PcD e reabilitados (art. 63, IV)**: o licitante deve declarar que cumpre a reserva legal de vagas para pessoas com deficiência e reabilitados da Previdência Social.
 > - **Vedação a documentos novos e exceção de diligência (art. 64, I e II)**: entregues os documentos, não cabe substituí-los nem juntar novos, **salvo em diligência** para: (i) complementar dados sobre documentos já entregues visando apurar **fatos preexistentes à abertura do certame**; ou (ii) **atualizar documentos cujo prazo de validade expirou** após o recebimento das propostas.
-> - **Dispensa de habilitação (art. 70, III)**: pode ser dispensada (total ou parcialmente) nas contratações para **entrega imediata**, nas compras de valor **inferior a 1/4 do limite de dispensa por valor** (art. 75, II) e em produtos para **pesquisa e desenvolvimento (P&D) até R$ 300.000,00** (valor base atualizado).
+> - **Dispensa de habilitação (art. 70, III)**: pode ser dispensada (total ou parcialmente) nas contratações para **entrega imediata**, nas compras de valor **inferior a 1/4 do limite de dispensa por valor** (art. 75, II) e em produtos para **pesquisa e desenvolvimento (P&D) até R$ 392.952,63** (valor vigente desde 1º/1/2026, Decreto nº 12.807/2025; o texto original da lei fixava R$ 300 mil).
 
 ## Encerramento: saneamento, revogação, anulação, adjudicação e homologação
 
@@ -125,9 +125,9 @@ Na Lei 14.133/2021, tanto a **adjudicação** (atribuição formal do objeto ao 
 |---|---|---|
 | **Causa determinante** | Razões de **mérito administrativo** (conveniência e oportunidade) fundadas obrigatoriamente em **fato superveniente comprovado** (§ 2º). | Presença de **ilegalidade insanável** (se o defeito for sanável, a autoridade determina o retorno dos autos para correção — inciso I). |
 | **Competência e iniciativa** | Exclusiva da Administração Pública (autoridade superior). | Administração (**de ofício** ou por **provocação de terceiros**) ou Poder Judiciário. |
-| **Efeitos e contraditório** | Efeitos prospectivos (*ex nunc*); exige **prévia manifestação dos interessados** (§ 3º). | Desconstitui os atos viciados e os dependentes (*ex tunc*, admitida modulação por até 6 meses prorrogável uma vez — art. 148, § 2º), exige **contraditório prévio** (§ 3º) e impõe apurar responsabilidades (§ 1º). |
+| **Efeitos e contraditório** | Efeitos prospectivos (*ex nunc*); exige **prévia manifestação dos interessados** (§ 3º). | Desconstitui os atos viciados e os dependentes (*ex tunc*; a modulação por até 6 meses, prorrogável uma vez, do art. 148, § 2º, é regra da nulidade do **contrato**), exige **contraditório prévio** (§ 3º) e impõe apurar responsabilidades (§ 1º). |
 
-Atenção especial merece o filtro consequencialista do art. 147 da Lei 14.133/2021: mesmo diante de um vício insanável, a suspensão ou a **declaração de nulidade** só será decretada se constituir **medida de interesse público**, após avaliar impactos econômicos, sociais, ambientais e os custos de paralisação e de nova licitação. Se anular causar dano maior ao interesse público do que manter o ajuste, o poder público **optará pela continuidade do contrato**, resolvendo a irregularidade em perdas e danos e punindo quem deu causa ao vício (art. 147, parágrafo único). Caso a nulidade seja efetivamente pronunciada, a Administração continua obrigada a **indenizar o contratado de boa-fé** pelo que ele já executou até a data da declaração (art. 149).
+Atenção especial merece o filtro consequencialista do art. 147 da Lei 14.133/2021: mesmo diante de um vício insanável, a suspensão ou a **declaração de nulidade** só será decretada se constituir **medida de interesse público**, após avaliar impactos econômicos, sociais, ambientais e os custos de paralisação e de nova licitação. Se anular causar dano maior ao interesse público do que manter o ajuste, o poder público **optará pela continuidade do contrato**, resolvendo a irregularidade em perdas e danos e punindo quem deu causa ao vício (art. 147, parágrafo único). Caso a nulidade seja efetivamente pronunciada, a Administração continua obrigada a **indenizar o contratado** pelo que ele executou até a data em que a nulidade for declarada ou tornada eficaz e por outros prejuízos regularmente comprovados, desde que a nulidade não lhe seja imputável, promovendo-se a responsabilização de quem lhe deu causa (art. 149).
 
 ## Mapa da seção
 
@@ -136,7 +136,7 @@ Atenção especial merece o filtro consequencialista do art. 147 da Lei 14.133/2
 | **Inexequibilidade e garantia na engenharia** | Art. 59, §§ 4º e 5º | Proposta **< 75%** do orçado = **inexequível**. Proposta **≥ 75% e < 85%** do orçado = exige **garantia adicional** igual a (85% do orçado − valor da proposta). |
 | **Ordem de desempate** | Art. 60, *caput*, I a IV | 1º) Disputa final → 2º) Desempenho contratual prévio → 3º) Equidade entre homens e mulheres → 4º) Programa de integridade. |
 | **Preferência subsidiária** | Art. 60, § 1º, I a IV | 1º) Sediadas no Estado/DF (mesmo em licitação municipal!) → 2º) Empresas brasileiras → 3º) Investimento em P&D no País → 4º) Mitigação climática (Lei 12.187/2009). |
-| **Habilitação** | Arts. 62 a 70 | Cobrada só do vencedor (salvo inversão). Regularidade fiscal **sempre após o julgamento**. Balanços dos **2 últimos exercícios**. Dispensável em entrega imediata, compras < 1/4 da dispensa e P&D até R$ 300 mil. |
+| **Habilitação** | Arts. 62 a 70 | Cobrada só do vencedor (salvo inversão). Regularidade fiscal **sempre após o julgamento**. Balanços dos **2 últimos exercícios**. Dispensável em entrega imediata, compras < 1/4 da dispensa e P&D até R$ 392.952,63 (2026). |
 | **Encerramento do certame** | Arts. 71 e 147 a 149 | **Adjudicação e homologação** cabem ambas à **autoridade superior**. Revogação exige **fato superveniente comprovado**. Revogação e anulação exigem **contraditório prévio**. |
 
 ### Para fixar
@@ -146,4 +146,4 @@ Atenção especial merece o filtro consequencialista do art. 147 da Lei 14.133/2
 - Na primeira preferência subsidiária de desempate em licitações municipais, o benefício alcança as empresas estabelecidas no território do Estado em que o Município se localiza, e não apenas no território municipal (art. 60, § 1º, I).
 - As certidões de regularidade fiscal são cobradas, em qualquer cenário procedimental, unicamente do concorrente colocado em primeiro lugar e sempre depois de concluído o julgamento das ofertas (art. 63, III).
 - No encerramento da licitação, tanto a adjudicação quanto a homologação competem à autoridade superior, e qualquer decisão de revogação ou anulação exige prévia manifestação dos interessados (art. 71, IV e § 3º).
-- A declaração de nulidade requer análise prévia das consequências econômicas e sociais para verificar se atende ao interesse público, sem eximir a Administração de indenizar o contratado de boa-fé pelo que já executou (arts. 147 e 149).
+- A declaração de nulidade requer análise prévia das consequências econômicas e sociais para verificar se atende ao interesse público, sem eximir a Administração de indenizar o contratado a quem a nulidade não seja imputável pelo que executou até a declaração ou eficácia da nulidade e por outros prejuízos comprovados (arts. 147 e 149).

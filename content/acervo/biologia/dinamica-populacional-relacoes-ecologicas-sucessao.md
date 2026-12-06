@@ -156,7 +156,7 @@ flowchart TD
   - Ruminantes e protozoários/bactérias celulolíticas: microorganismos no rúmen de bois e veados digerem a celulose da forragem vegetal, liberando ácidos graxos voláteis absorvidos pelo animal.
 - **Protocooperação ou mutualismo facultativo (+/+):** relação mútua benéfica em que ambos os parceiros auferem vantagens ecológicas, mas a convivência não é obrigatória: ambos podem viver perfeitamente isolados. Exemplos:
   - O caranguejo-eremita (paguro) e anêmonas-do-mar: a anêmona fixa-se na concha do paguro e o protege de predadores com seus tentáculos urticantes, enquanto ganha transporte e restos de alimento.
-  - Jacaré-do-pantanal e pássaro-palito: a ave retira parasitas e sanguessugas da gengiva do réptil, obtendo alimento enquanto o crocodiliano realiza higiene bucal.
+  - Anu e gado: a ave come os carrapatos do couro dos bois, obtendo alimento enquanto o rebanho se livra dos parasitas.
   - Pássaros polinizadores e flores com néctar.
 - **Comensalismo (+/0):** interação em que uma espécie (comensal) é beneficiada com alimento, enquanto a outra espécie (hospedeira) não sofre benefício nem prejuízo ecológico. Exemplo: peixes-rêmora acoplados ventralmente à pele de tubarões por ventosas dorsais, alimentando-se dos restos de presas abandonados pelo predador sem feri-lo.
 - **Inquilinismo (+/0):** modalidade especializada de comensalismo em que o organismo (inquilino) utiliza o corpo ou a morada de outra espécie como abrigo físico e suporte, sem roubar alimento nem causar dano tecidual. Exemplo: o peixe-agulha (*Fierasfer*), que busca proteção mecânica penetrando no ânus e intestino de pepinos-do-mar (holotúrias).
@@ -185,7 +185,7 @@ flowchart TD
 | Colônia | Intraespecífica | Harmônica (+/+) | Caravela-portuguesa (*Physalia physalis*) |
 | Competição | Intra ou Interespecífica | Desarmônica (-/-) | Leões e hienas disputando a mesma presa |
 | Mutualismo | Interespecífica | Harmônica (+/+) | Líquens (associação obrigatória fungo e alga) |
-| Protocooperação | Interespecífica | Harmônica (+/+) | Jacaré e pássaro-palito limpando a boca |
+| Protocooperação | Interespecífica | Harmônica (+/+) | Anu comendo carrapatos do gado |
 | Comensalismo | Interespecífica | Harmônica (+/0) | Rêmora acoplada na barriga de tubarões |
 | Inquilinismo | Interespecífica | Harmônica (+/0) | Peixe-agulha no ânus do pepino-do-mar |
 | Epifitismo | Interespecífica | Harmônica (+/0) | Orquídeas e bromélias sobre galhos florestais |
@@ -248,7 +248,7 @@ flowchart LR
     
     A -. "Aumentam: Biomassa Total, Diversidade de Espécies e Complexidade de Teias" .-> C
     A -. "Aumentam: Respiração Total da Comunidade (R) e Produtividade Bruta (PPB)" .-> C
-    A -. "Diminui: Produtividade Primária Líquida (PPL tende a ZERO no Clímax)" .-> C
+    A -. "Diminui: Produtividade Líquida da Comunidade (tende a ZERO no Clímax)" .-> C
 ```
 
 Durante a evolução da sucessão ecológica da fase pioneira em direção ao clímax florestal, ocorrem modificações biogeoquímicas regulares e previsíveis:
@@ -257,11 +257,11 @@ Durante a evolução da sucessão ecológica da fase pioneira em direção ao cl
 2. A riqueza e a diversidade de espécies biológicas aumentam, multiplicando o número de nichos ecológicos disponíveis e tornando as teias tróficas muito mais intrincadas e estáveis.
 3. A taxa de Produtividade Primária Bruta (PPB) sobe devido à expansão da área foliar fotossintetizante.
 4. A respiração celular total da comunidade (R) cresce em ritmo acelerado para sustentar a imensa biomassa viva acumulada nos troncos e animais.
-5. A Produtividade Primária Líquida (PPL = PPB - R) cai continuamente até atingir **valores próximos de zero** na comunidade clímax estável. Em uma floresta clímax tropical madura, a fotossíntese bruta praticamente empata com a respiração total de suas árvores, animais e decompositores (PPB ≈ R). Por essa razão biológica sólida, a Amazônia madura não atua como o "pulmão do mundo" emissor líquido de oxigênio, pois consome em sua própria respiração quase todo o oxigênio e a glicose gerados.
+5. A **produtividade líquida da comunidade** (PPB menos a respiração de todos os seres vivos: plantas, animais e decompositores) cai até atingir **valores próximos de zero** na comunidade clímax estável. A Produtividade Primária Líquida (PPL = PPB − respiração das próprias plantas) não zera: ela alimenta os consumidores e decompositores. Em uma floresta clímax tropical madura, a fotossíntese bruta praticamente empata com a respiração total de suas árvores, animais e decompositores (PPB ≈ R). Por essa razão biológica sólida, a Amazônia madura não atua como o "pulmão do mundo" emissor líquido de oxigênio, pois consome em sua própria respiração quase todo o oxigênio e a glicose gerados.
 
 > [!bizu] Resumo das Variações na Sucessão Ecológica
 > - Rumo ao Clímax SOBEM: Biomassa viva, diversidade de espécies, estabilidade da teia trófica e Respiração (R).
-> - Rumo ao Clímax CAEM: Produtividade Líquida (PPL tende a 0) e disponibilidade de nutrientes livres no solo (pois a matéria mineral passa a ficar estocada dentro da biomassa dos seres vivos).
+> - Rumo ao Clímax CAEM: Produtividade líquida da comunidade (tende a 0) e disponibilidade de nutrientes livres no solo (pois a matéria mineral passa a ficar estocada dentro da biomassa dos seres vivos).
 
 ## Mapa da seção
 
@@ -270,7 +270,7 @@ flowchart TD
     A["Dinâmica e Comunidades"] --> B["Crescimento: N+I vs M+E (Curva S e Suporte K)"]
     A --> C["Relações Intraespecíficas: Sociedade e Colônia"]
     A --> D["Relações Interespecíficas: Mutualismo, Comensalismo e Predação"]
-    A --> E["Sucessão: Ecese -> Sere -> Clímax (PPL tende a zero)"]
+    A --> E["Sucessão: Ecese -> Sere -> Clímax (produtividade líquida da comunidade tende a zero)"]
     B --> F["Gause: Nichos idênticos causam exclusão"]
     D --> G["Amensalismo e Antibiose (ex.: Penicilina e Maré Vermelha)"]
 ```
@@ -284,4 +284,4 @@ flowchart TD
 - Sociedades reúnem indivíduos anatomicamente livres com divisão de castas; colônias têm união física direta.
 - O mutualismo obrigatório gera dependência vital (+/+); a protocooperação facultativa não é obrigatória (+/+).
 - No comensalismo (+/0) e no epifitismo (+/0), uma espécie beneficia-se sem prejudicar ou beneficiar a hospedeira.
-- Na sucessão primária para o clímax, aumentam a biomassa e a diversidade, enquanto a PPL cai e tende a zero.
+- Na sucessão primária para o clímax, aumentam a biomassa e a diversidade, enquanto a produtividade líquida da comunidade cai e tende a zero.

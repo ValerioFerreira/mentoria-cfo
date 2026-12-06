@@ -56,7 +56,7 @@ Há uma diferença entre vantagens **permanentes**, que integram o vencimento, e
 O STF sustenta que não existe direito adquirido a regime jurídico: a lei pode modificar a forma de cálculo ou extinguir vantagem para o futuro, desde que preserve o **valor nominal** da remuneração (irredutibilidade). O que não se pode é diminuir o que o servidor já recebe.
 
 > [!pegadinha] "Direito adquirido" não protege a gratificação de função
-> A banca costuma afirmar que o servidor "incorporou" uma gratificação por ter exercido a função por muitos anos. Na ausência de lei que mande incorporar, a resposta é negativa: a vantagem acompanha a função e desaparece com ela.
+> A banca costuma afirmar que o servidor "incorporou" uma gratificação por ter exercido a função por muitos anos. A resposta é negativa: a vantagem acompanha a função, e a Constituição veda incorporá-la à remuneração do cargo efetivo, ainda que por lei (art. 39, § 9º, EC 103/2019).
 
 ## Irredutibilidade de vencimentos e subsídios
 
@@ -187,7 +187,7 @@ flowchart LR
 
 ### Para fixar
 - O efeito cascata é proibido: acréscimo não se calcula sobre acréscimo anterior (art. 37, XIV).
-- Verbas temporárias, ligadas ao trabalho, cessam com a condição e não se incorporam sem lei que mande incorporar.
+- Verbas temporárias, ligadas ao trabalho, cessam com a condição; as temporárias ou de função de confiança e cargo em comissão não podem ser incorporadas (art. 39, § 9º).
 - A irredutibilidade protege o valor nominal e cede ao teto, ao fim do efeito cascata, ao subsídio e aos tributos.
 - As administrações tributárias têm recursos prioritários e atuação integrada, sem vantagem remuneratória constitucional.
 - O art. 39, § 3º lista os direitos do art. 7º aplicáveis aos servidores; FGTS, seguro-desemprego e aviso prévio ficam de fora.

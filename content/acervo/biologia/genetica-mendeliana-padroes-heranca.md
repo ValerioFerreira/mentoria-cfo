@@ -54,7 +54,7 @@ Importa destacar a diferença biológica quanto ao tipo celular atingido. As mut
 | **Silenciosa** | Troca de nucleotídeo sem alterar o aminoácido | Inalterado devido à degeneração do código genético |
 | **Sentido Trocado** | Troca de nucleotídeo que substitui um aminoácido | Pode afetar a função proteica (ex.: anemia falciforme) |
 | **Sem Sentido** | Substituição que cria códon de terminação prematuro | Proteína incompleta e via de regra inativa |
-| **Inserção ou Deleção** | Adição ou perda de bases (deslocamento da leitura) | Modificação completa da cadeia de aminoácidos a jusante |
+| **Inserção ou Deleção** | Adição ou perda de bases; se o número não for múltiplo de três, desloca a leitura | Com deslocamento, muda toda a cadeia a jusante; com múltiplo de três, só ganha ou perde aminoácidos |
 
 ## Noções Introdutórias de Biologia Molecular
 
@@ -83,7 +83,7 @@ Na **clonagem molecular**, fragmentos de DNA contendo genes de interesse são in
 
 ## Os Experimentos e as Leis Fundamentais de Mendel
 
-A genética clássica nasceu dos trabalhos experimentais desenvolvidos pelo monge austríaco Gregor Mendel na década de 1860. Mendel selecionou a ervilha-de-cheiro (*Pisum sativum*) como modelo biológico em razão de seus atributos vantajosos: facilidade de cultivo em canteiros, ciclo de vida curto, produção abundante de descendentes, flores adaptadas à autofecundação e existência de linhagens puras apresentando pares de caracteres qualitativos bem contrastantes (como sementes amarelas versus verdes, ou lisas versus rugosas).
+A genética clássica nasceu dos trabalhos experimentais desenvolvidos pelo monge austríaco Gregor Mendel na década de 1860. Mendel selecionou a ervilha (*Pisum sativum*) como modelo biológico em razão de seus atributos vantajosos: facilidade de cultivo em canteiros, ciclo de vida curto, produção abundante de descendentes, flores adaptadas à autofecundação e existência de linhagens puras apresentando pares de caracteres qualitativos bem contrastantes (como sementes amarelas versus verdes, ou lisas versus rugosas).
 
 Mendel garantiu inicialmente a pureza de suas linhagens parentais (geração P), observando que plantas autofecundadas por sucessivas gerações geravam descendentes invariavelmente idênticos aos pais. Ao cruzar indivíduos puros que exibiam características contrastantes (por exemplo, sementes amarelas com verdes), Mendel obteve uma primeira geração filial (F1) na qual todos os descendentes (híbridos) apresentavam uniformemente apenas uma das características: a cor amarela. Essa característica manifestada foi denominada **dominante**, enquanto a característica mascarada foi classificada como **recessiva**.
 
@@ -161,8 +161,8 @@ A simbologia convencional de um heredograma segue regras universais:
 - As gerações sucessivas são identificadas por **números romanos** (I, II, III), enquanto os indivíduos de cada geração recebem algarismos arábicos (1, 2, 3).
 
 > [!exemplo] Exemplo prático de identificação em heredogramas
-> Considere um casal normal (I-1 e I-2) que gera três filhos: duas meninas normais (II-1 e II-2) e um menino afetado por uma anomalia metabólica (II-3). 
-> Como os pais são fenotipicamente normais e geraram um filho afetado, a característica é necessariamente **recessiva**. Se fosse dominante, obrigatoriamente um dos pais teria que manifestar o traço. Dessa forma, conclui-se com certeza que ambos os progenitores são heterozigotos portadores (Aa x Aa), e a criança afetada possui genótipo homozigoto recessivo (aa).
+> Considere um casal normal (I-1 e I-2) que gera três filhos: um menino normal (II-1), uma menina normal (II-2) e uma menina afetada por uma anomalia metabólica (II-3). 
+> Como os pais são fenotipicamente normais e geraram uma filha afetada, a característica é necessariamente **recessiva**. Se fosse dominante, obrigatoriamente um dos pais teria que manifestar o traço. Como a filha afetada tem pai normal, a herança também não pode ser recessiva ligada ao X (o pai lhe passa seu único X, que é normal); logo, é autossômica. (Se o afetado fosse só um menino, a recessiva ligada ao X continuaria possível.) Dessa forma, conclui-se com certeza que ambos os progenitores são heterozigotos portadores (Aa x Aa), e a criança afetada possui genótipo homozigoto recessivo (aa).
 
 ```mermaid Heredograma de Herança Autossômica Recessiva
 flowchart TD
@@ -170,9 +170,9 @@ flowchart TD
         P1["I-1 (Macho Normal: Aa)"] --- C1["Casamento"]
         C1 --- P2["I-2 (Fêmea Normal: Aa)"]
     end
-    C1 --> F1["II-1 (Fêmea Normal: A_)"]
+    C1 --> F1["II-1 (Macho Normal: A_)"]
     C1 --> F2["II-2 (Fêmea Normal: A_)"]
-    C1 --> F3["II-3 (Macho Afetado: aa)"]
+    C1 --> F3["II-3 (Fêmea Afetada: aa)"]
 ```
 
 O padrão de **herança autossômica recessiva** ocorre quando o gene mutado localiza-se em um dos 22 pares de cromossomos autossomos humanos, atingindo machos e fêmeas em frequências similares. Principais características desse padrão:

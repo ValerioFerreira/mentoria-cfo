@@ -19,7 +19,7 @@ A efetividade da Lei de Improbidade Administrativa depende de medidas cautelares
 > [!objetivos]
 > - Compreender os pressupostos da tutela de indisponibilidade de bens (art. 16) e a interpretação fixada pelo STF nas ADIs 7156 e 7236.
 > - Dominar a ordem legal de preferência de constrição patrimonial (art. 16, § 11) e as impenhorabilidades legais.
-> - Conhecer a competência jurisdicional de primeiro grau no Tema 576 do STF e a prerrogativa do Presidente da República (Pet 3240).
+> - Conhecer a competência jurisdicional de primeiro grau (ADI 2.797 e Pet 3240), a tese do Tema 576 do STF e a prerrogativa do Presidente da República.
 > - Analisar a exigência de trânsito em julgado para a eficácia da perda da função e suspensão de direitos políticos (art. 20), bem como o afastamento preventivo cautelar.
 > - Examinar a abrangência da perda do cargo (art. 12, § 1º), a liquidação e cumprimento da sentença (art. 18), o parcelamento em até 48 vezes (art. 18, § 4º) e as custas e honorários do art. 23-B.
 
@@ -30,13 +30,13 @@ A indisponibilidade de bens representa tutela provisória de urgência de nature
 Historicamente, o Superior Tribunal de Justiça adotava a tese do dano presumido (*periculum in mora* implícito no Tema 701 dos Repetitivos). A Lei nº 14.230/2021 buscou superar essa orientação no art. 16, § 3º, exigindo a evidência concreta de risco ao resultado prático do processo ou de perigo de dano irreversível.
 
 Contudo, ao julgar as **ADIs 7156 e 7236** (concluídas em 1º/7/2026), o Supremo Tribunal Federal conferiu interpretação conforme à Constituição aos §§ 3º, 4º e 10 do art. 16:
-- O STF admitiu a concessão de tutela de evidência e reconheceu que o perigo da demora pode ser presumido em situações excepcionais de comprovada gravidade ou quando demonstrados atos concretos de dissipação iminente do patrimônio;
+- O STF derrubou a exigência de demonstração concreta de risco imediato de prejuízo e, em parte, a vedação de presumir a urgência: a indisponibilidade pode ser decretada com indícios especialmente fortes de irregularidade, mesmo sem demonstração de urgência;
 - A indisponibilidade de bens pode alcançar a garantia do ressarcimento do dano ao erário e também o acréscimo patrimonial decorrente de enriquecimento ilícito.
 
 ```mermaid Requisitos da tutela cautelar de indisponibilidade
 flowchart TD
     A["Pedido Cautelar de Indisponibilidade (art. 16)"] --> B["Fumus Boni Iuris: Probabilidade da Prática de Ato Doloso"]
-    A --> C["Perigo da Demora: Risco Concreto ou Presunção em Casos Graves (STF)"]
+    A --> C["Perigo da Demora: dispensado quando há indícios especialmente fortes (STF)"]
     B --> D{"Demonstrados os Requisitos Legais e Jurisprudenciais?"}
     C --> D
     D -- Sim --> E["Deferimento Liminar da Constrição Patrimonial"]
@@ -81,9 +81,9 @@ A tabela a seguir sistematiza a ordem legal de preferência do art. 16, § 11:
 
 A ação de improbidade administrativa possui natureza jurídica cível e não penal. Por essa razão, a competência jurisdicional não segue as regras do foro especial penal por prerrogativa de função.
 
-### Inexistência de foro por prerrogativa de função: Tema 576 do STF
+### Inexistência de foro por prerrogativa de função na improbidade
 
-O Supremo Tribunal Federal pacificou em definitivo que os agentes políticos respondem à ação de improbidade perante a **Justiça de 1º Grau de Jurisdição** (STF, ADI 2.797 e **Tema 576 da Repercussão Geral** — RE 976.566). Governadores, Prefeitos, Secretários de Estado, Deputados e magistrados não detêm foro privilegiado na esfera de improbidade.
+O Supremo Tribunal Federal pacificou em definitivo que os agentes políticos respondem à ação de improbidade perante a **Justiça de 1º Grau de Jurisdição** (STF, ADI 2.797 e Pet 3240). No **Tema 576 da Repercussão Geral** (RE 976.566), o STF fixou outra tese, complementar: o processo e o julgamento de prefeito por crime de responsabilidade (Decreto-Lei 201/1967) não impedem sua responsabilização por improbidade, em razão da autonomia das instâncias. Governadores, Prefeitos, Secretários de Estado, Deputados e magistrados não detêm foro privilegiado na esfera de improbidade.
 
 A competência de primeiro grau distribui-se segundo o ente prejudicado:
 - **Justiça Federal de 1º Grau:** quando a causa envolver bens, serviços ou interesse da União, de suas autarquias federais ou de empresas públicas da União (CF, art. 109, I);
@@ -121,6 +121,7 @@ A sanção de perda da função pública encontra-se positivada no **art. 12, §
 
 Contudo, no julgamento das **ADIs 7156 e 7236**, o Supremo Tribunal Federal invalidou essa restrição:
 - O STF assentou que a perda da função pública **se estende como regra a todos os vínculos públicos** que o condenado detenha no momento da execução da sentença;
+- Há uma exceção: o juiz pode, justificadamente no caso concreto, deixar de aplicar a perda a uma função pública específica;
 - Não é admissível que um servidor condenado definitivamente por improbidade administrativa grave seja afastado de um cargo e continue exercendo outro cargo público no aparelho estatal;
 - A probidade administrativa é atributo moral indivisível: quem demonstrou inaptidão ética para o serviço público perde a condição de integrar os quadros estatais em qualquer esfera de poder.
 
@@ -148,9 +149,8 @@ A concessão do benefício exige demonstração da incapacidade momentânea de a
 ### Custas e honorários advocatícios: artigo 23-B
 
 As despesas processuais da ação de improbidade regem-se pelo art. 23-B da Lei nº 8.429/1992:
-- **Sem adiantamento de custas:** não há adiantamento de custas, preparo, emolumentos, honorários periciais ou quaisquer despesas pelo autor da ação.
-- **Sem honorários pelo autor vencedor ou vencido:** não haverá condenação do autor ao pagamento de honorários advocatícios, custas e despesas processuais, salvo se comprovada a sua litigância de má-fé (Lei nº 8.429/1992, art. 23-B, § 2º).
-- **Ressarcimento pelo réu condenado:** se a demanda for julgada procedente, o réu condenado ressarcirá as custas e despesas do processo (Lei nº 8.429/1992, art. 23-B, § 1º).
+- **Sem adiantamento de despesas:** nas ações e nos acordos de improbidade, não há adiantamento de custas, preparo, emolumentos, honorários periciais ou quaisquer outras despesas (art. 23-B, caput). A regra vale para o processo, não é benefício só do autor.
+- **Pagamento ao final na procedência:** julgada procedente a ação, as custas e demais despesas processuais são pagas ao final (Lei nº 8.429/1992, art. 23-B, § 1º).
 - **Honorários por má-fé:** haverá condenação em honorários sucumbenciais em caso de improcedência da ação de improbidade se comprovada má-fé (Lei nº 8.429/1992, art. 23-B, § 2º).
 
 > [!resolvido]
@@ -159,7 +159,7 @@ As despesas processuais da ação de improbidade regem-se pelo art. 23-B da Lei 
 >
 > **Solução jurídica comentada:**
 > 1. A decisão cautelar é ilegal em dois pontos: violou a ordem do art. 16, § 11 (que posiciona o bloqueio de contas bancárias em último lugar, após veículos e imóveis), desrespeitou a impenhorabilidade de até 40 salários mínimos em conta ou aplicação financeira (art. 16, § 13) e incluiu a multa civil, vedada expressamente pelo art. 16, § 10.
-> 2. Quanto à perda da função pública, o STF assentou nas ADIs 7156 e 7236 a inconstitucionalidade da limitação da perda funcional ao cargo de origem. A perda da função pública atinge como regra todos os vínculos públicos que o agente mantenha com a administração, alcançando plenamente o cargo docente na execução da condenação.
+> 2. Quanto à perda da função pública, o STF assentou nas ADIs 7156 e 7236 a inconstitucionalidade da limitação da perda funcional ao cargo de origem. A perda da função pública atinge como regra todos os vínculos públicos que o agente mantenha com a administração, alcançando o cargo docente, salvo se o juiz, justificadamente, decidir excetuar essa função específica.
 
 ## Mapa da seção
 
@@ -167,26 +167,26 @@ A tabela a seguir compila os temas estruturantes da tutela cautelar, competênci
 
 | Instituto | Regra Positivada | Dispositivo Legal |
 |---|---|---|
-| **Indisponibilidade: Requisitos** | Exige perigo da demora ou demonstração de risco concreto (ADIs 7156 e 7236). | Art. 16, § 3º |
+| **Indisponibilidade: Requisitos** | Com indícios especialmente fortes de irregularidade, dispensa a demonstração de urgência (ADIs 7156 e 7236). | Art. 16, § 3º |
 | **Limite da Constrição** | Restringe-se ao valor do dano e acréscimo; vedada inclusão de multa civil. | Art. 16, §§ 5º e 10 |
 | **Impenhorabilidade de 40 SM** | Proteção absoluta de até 40 salários mínimos em poupança, conta ou renda fixa. | Art. 16, § 13 |
 | **Ordem de Preferência** | Veículos (1º), imóveis (2º), móveis (3º)... bloqueio bancário em último lugar (8º). | Art. 16, § 11 |
-| **Competência Jurisdicional** | Juízo de 1º grau da Justiça Comum; ausente foro privilegiado (Tema 576). | STF (Tema 576 e ADI 2.797) |
+| **Competência Jurisdicional** | Juízo de 1º grau da Justiça Comum; ausente foro privilegiado (ADI 2.797 e Pet 3240). Tema 576: o processo do prefeito por crime de responsabilidade não impede a ação de improbidade. | STF (ADI 2.797, Pet 3240 e Tema 576) |
 | **Presidente da República** | Responde exclusivamente por crime de responsabilidade no Senado Federal. | STF (Pet 3240) |
 | **Eficácia da Condenação** | Perda da função pública e suspensão de direitos exigem trânsito em julgado. | Art. 20, caput |
 | **Afastamento Preventivo** | Medida cautelar de até 90 dias prorrogável uma vez, com remuneração integral. | Art. 20, §§ 1º e 2º |
-| **Extensão da Perda da Função** | Estende-se como regra aos demais vínculos públicos mantidos pelo condenado. | Art. 12, § 1º, e ADIs 7156/7236 |
+| **Extensão da Perda da Função** | Estende-se como regra aos demais vínculos públicos mantidos pelo condenado; o juiz pode, justificadamente, excetuar função específica. | Art. 12, § 1º, e ADIs 7156/7236 |
 | **Execução pelo MP** | MP executa se o ente lesado não o fizer em 6 meses do trânsito em julgado. | Art. 18, § 2º |
 | **Parcelamento em 48 Vezes** | Possibilidade de quitação em até 48 parcelas mensais corrigidas monetariamente. | Art. 18, § 4º |
-| **Custas e Honorários** | Sem adiantamento de custas e sem honorários sucumbenciais pelo autor, salvo má-fé. | Art. 23-B |
+| **Custas e Honorários** | Sem adiantamento de despesas; na procedência, custas pagas ao final; honorários na improcedência só com má-fé comprovada. | Art. 23-B |
 
 ### Para fixar
 
-- A indisponibilidade de bens exige risco concreto ou dissipação comprovada, admitida tutela de evidência e presunção em casos graves (ADIs 7156 e 7236).
+- A indisponibilidade de bens pode ser decretada com indícios especialmente fortes de irregularidade, mesmo sem demonstração de urgência, depois que o STF derrubou a exigência de risco concreto (ADIs 7156 e 7236).
 - A ordem legal do art. 16, § 11, prioriza veículos e imóveis, deixando o bloqueio de contas em último lugar, sendo impenhoráveis até quarenta salários mínimos e vedada a constrição de multa civil.
-- Os agentes públicos respondem perante a 1ª instância sem foro privilegiado (Tema 576 do STF), salvo o Presidente da República, que responde no Senado por crime de responsabilidade (Pet 3240).
+- Os agentes públicos respondem perante a 1ª instância sem foro privilegiado (STF, ADI 2.797 e Pet 3240), salvo o Presidente da República, que responde no Senado por crime de responsabilidade (Pet 3240).
 - A perda da função pública e a suspensão de direitos políticos dependem do trânsito em julgado (art. 20), mas admite-se afastamento cautelar de 90 dias com remuneração.
-- A perda da função pública estende-se como regra aos demais vínculos públicos exercidos pelo condenado (STF, ADIs 7156 e 7236).
+- A perda da função pública estende-se como regra aos demais vínculos públicos exercidos pelo condenado, podendo o juiz excetuar função específica de forma justificada (STF, ADIs 7156 e 7236).
 - A pessoa jurídica lesada tem preferência para liquidar e executar a condenação em 6 meses, atuando o MP subsidiariamente (art. 18, §§ 1º e 2º).
 - É cabível o desconto dos serviços prestados (art. 18, § 3º) e o parcelamento da condenação em até 48 vezes mensais corrigidas (art. 18, § 4º).
-- O autor da ação não adianta custas nem responde por honorários advocatícios, salvo má-fé comprovada (Lei nº 8.429/1992, art. 23-B).
+- Na ação de improbidade não há adiantamento de despesas; na procedência, as custas são pagas ao final; na improcedência, há honorários só se comprovada má-fé (Lei nº 8.429/1992, art. 23-B).

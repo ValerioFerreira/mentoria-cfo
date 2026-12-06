@@ -228,12 +228,12 @@ As sanções se dividem em dois grupos, conforme a origem do vínculo.
 | Grupo | Origem | Exemplos |
 | --- | --- | --- |
 | Interna | Regime funcional do servidor (estatuto de cada carreira) | Advertência, suspensão, demissão |
-| Externa | Relação geral entre Administração e administrado | Multa de polícia, apreensão de bens, interdição, destruição de coisas |
+| Externa | Relação geral com o administrado (polícia) ou vínculo especial com particular, como o contrato | Multa de polícia, apreensão de bens, interdição, multa contratual |
 
 Na esfera federal, as penalidades disciplinares estão no art. 127 da Lei 8.112/1990: advertência, suspensão,
 demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função
 comissionada. Nos estados e municípios, o estatuto próprio define o catálogo. O importante, para a prova, é que
-a sanção interna nasce do **vínculo funcional** e a externa nasce do **poder de polícia**.
+a sanção interna nasce do **vínculo funcional**; a externa atinge particulares, em regra pelo **poder de polícia**, mas também alcança quem tem vínculo especial, como a empresa contratada (Lei 14.133/2021, arts. 155 e 156).
 
 ### Fundamentos
 
@@ -308,7 +308,7 @@ flowchart TD
 > 2. Verifique se a lei obriga a conceder: vinculado é licença ou admissão; discricionário é autorização ou
 >    permissão.
 > 3. Veja o interesse predominante: particular, autorização; coletivo, permissão.
-> 4. Se a consequência é punição, procure o vínculo: funcional, sanção interna; geral, sanção externa.
+> 4. Se a consequência é punição, procure o vínculo: funcional, sanção interna; particular (relação geral ou contrato), sanção externa.
 
 ## Mapa da seção
 
@@ -324,7 +324,7 @@ flowchart TD
 | Dispensa | Afasta obrigação legal | Confundir com autorização |
 | Renúncia | Abre mão de crédito, exige lei | Tratar como ato livre |
 | Punitivo interno | Vínculo funcional | Aplicar a particular sem vínculo |
-| Punitivo externo | Poder de polícia | Chamar de pena criminal |
+| Punitivo externo | Poder de polícia ou vínculo especial (contrato) | Chamar de pena criminal |
 
 ### Para fixar
 
@@ -335,6 +335,6 @@ flowchart TD
 - A permissão de serviço público é contrato e exige licitação (CF, art. 175; Lei 8.987/1995, art. 2º, IV).
 - Aprovação é discricionária; homologação é vinculada e sempre posterior; visto é só ciência formal.
 - Admissão é vinculada e o Estado presta o serviço; dispensa afasta obrigação legal; renúncia exige lei.
-- Sanção interna decorre do vínculo funcional; sanção externa decorre do poder de polícia.
+- Sanção interna decorre do vínculo funcional; sanção externa atinge particulares, pelo poder de polícia ou por vínculo especial, como o contrato.
 - Toda sanção exige legalidade, contraditório, devido processo, proporcionalidade e motivação.
 - Multa administrativa não é pena criminal e não se aplica sem processo regular.

@@ -40,7 +40,7 @@ Os poluentes atmosféricos dividem-se em duas categorias operacionais:
 1. Poluentes primários: emitidos diretamente pelas fontes geradoras para a atmosfera. Exemplos: monóxido de carbono (CO), dióxido de enxofre (SO2), óxidos de nitrogênio (NO e NO2), material particulado e hidrocarbonetos voláteis provenientes da queima de biomassa e combustíveis fósseis em motores e fábricas.
 2. Poluentes secundários: substâncias tóxicas originadas na própria atmosfera a partir de reações químicas sofridas pelos poluentes primários em contato com a luz solar e a umidade. Exemplos: ozônio troposférico (O3 em baixa altitude), ácido sulfúrico (H2SO4) e ácido nítrico (HNO3).
 
-O monóxido de carbono (CO) constitui um dos poluentes mais letais. Ele liga-se à hemoglobina sanguínea de forma irreversível com afinidade duzentas vezes superior à do oxigênio, formando carboxiemoglobina. Isso impede o transporte respiratório de O2 aos tecidos, culminando em asfixia química silenciosa.
+O monóxido de carbono (CO) constitui um dos poluentes mais letais. Ele liga-se à hemoglobina sanguínea com afinidade cerca de duzentas vezes superior à do oxigênio, formando carboxiemoglobina. A ligação é reversível, mas lenta de desfazer: o tratamento com oxigênio a 100% acelera a eliminação do CO. Isso impede o transporte respiratório de O2 aos tecidos, culminando em asfixia química silenciosa.
 
 > [!atencao] Asfixia Química pelo Monóxido de Carbono
 > Em incêndios confinados atendidos pela Defesa Civil, a inalação de fumaça rica em monóxido de carbono (CO) representa a principal causa imediata de óbito. O gás não possui cor nem odor, mas satura os sítios de ligação da hemoglobina com altíssima afinidade, bloqueando o aporte de oxigênio vital ao cérebro e ao coração.
@@ -138,7 +138,7 @@ graph LR
 O problema contemporâneo reside na intensificação antrópica desmedida desse efeito. O acúmulo acelerado de gases estufa causa o aquecimento global, deflagrando as mudanças climáticas globais:
 
 1. Derretimento acelerado das calotas polares e geleiras continentais, associado à expansão térmica das águas aquecidas, resultando na elevação contínua do nível dos oceanos e inundação de cidades litorâneas.
-2. Acidificação das águas oceânicas por dissolução massiva de CO2 (formando ácido carbônico), o que desestabiliza conchas calcárias e provoca o branqueamento e a mortalidade generalizada de recifes de corais.
+2. Acidificação das águas oceânicas por dissolução massiva de CO2 (formando ácido carbônico), o que dificulta a formação de conchas e esqueletos calcários e enfraquece os recifes de corais. O branqueamento dos corais tem como causa principal o aquecimento da água do mar.
 3. Intensificação de eventos meteorológicos extremos: secas severas e desertificação em regiões semiáridas, alternadas com tempestades convectivas torrenciais que causam enchentes e desmoronamentos em áreas urbanas de risco.
 4. Expansão geográfica de vetores biológicos de doenças tropicais (como mosquitos *Aedes aegypti* transmissores de dengue, zika e febre amarela) para latitudes antes temperadas.
 

@@ -30,7 +30,7 @@ A concentração plasmática habitual oscila entre 150.000 e 400.000 plaquetas p
 
 Quando ocorre ruptura ou lesão do endotélio vascular, as plaquetas entram em contato com fibras de colágeno subendoteliais expostas, deflagrando a **hemostasia primária**:
 1. **Adesão Plaquetária:** As plaquetas aderem ao colágeno com o auxílio do fator de von Willebrand;
-2. **Ativação e Secreção:** As plaquetas alteram drasticamente sua forma esférica, emitindo pseudópodes, e liberam o conteúdo de seus grânulos (ADP, tromboxano A2 e serotonina), que provocam vasoconstrição local e atraem novas plaquetas;
+2. **Ativação e Secreção:** As plaquetas alteram drasticamente sua forma discoide de repouso, emitindo pseudópodes, e liberam o conteúdo de seus grânulos (ADP, tromboxano A2 e serotonina), que provocam vasoconstrição local e atraem novas plaquetas;
 3. **Agregação Plaquetária:** O acúmulo de plaquetas adjacentes forma o **tampão plaquetário primário**, capaz de ocluir rapidamente pequenas brechas vasculares.
 
 | Fase da Hemostasia Primária | Mecanismo Fisiológico | Resultado Funcional |
@@ -90,7 +90,7 @@ flowchart TD
 
 A hemostasia secundária compreende a coagulação sanguínea propriamente dita, consistindo na conversão de uma proteína plasmática solúvel (fibrinogênio) em filamentos insolúveis de **fibrina**, que consolidam e estabilizam o tampão plaquetário inicial.
 
-A coagulação processa-se por meio de uma cascata enzimática complexa que envolve treze fatores proteicos numerados de I a XIII, íons **Cálcio (Ca2+)** e fosfolipídios de membrana. A síntese hepática de diversos fatores de coagulação (notadamente os fatores II, VII, IX e X) depende diretamente da presença de **Vitamina K**.
+A coagulação processa-se por meio de uma cascata enzimática complexa que envolve doze fatores numerados de I a XIII (não existe fator VI, hoje considerado igual ao V), entre eles os íons **Cálcio (Ca2+)**, que são o fator IV, além de fosfolipídios de membrana. A síntese hepática de diversos fatores de coagulação (notadamente os fatores II, VII, IX e X) depende diretamente da presença de **Vitamina K**.
 
 A cascata divide-se didaticamente em duas vias iniciais que convergem para a via comum:
 - **Via Extrínseca:** Ativada rapidamente quando tecidos traumatizados liberam o fator tecidual (tromboplastina tecidual);
@@ -100,11 +100,9 @@ A cascata divide-se didaticamente em duas vias iniciais que convergem para a via
 ```mermaid Cascata Final da Coagulação Sanguínea (Via Comum)
 flowchart TD
     FX["Fator X Ativado (com Cálcio e Fator V)"] --> CAP["Ativador de Protrombina"]
-    CAP --> PRO["Protrombina Inativa (Fator II)"]
-    PRO --> TRO["Trombina Ativa (Enzima Catalítica)"]
-    TRO --> FIB["Fibrinogênio Solúvel (Fator I)"]
-    FIB --> RED["Rede Insolúvel de Fibrina (Fator Ia)"]
-    RED --> COAG["Coágulo Hemostático Estável e Retração"]
+    CAP -->|"converte"| PRO["Protrombina inativa (Fator II)\nem trombina ativa"]
+    PRO -->|"a trombina converte"| FIB["Fibrinogênio solúvel (Fator I)\nem rede insolúvel de fibrina"]
+    FIB --> COAG["Coágulo Hemostático Estável e Retração"]
 ```
 
 > [!esquema] Sequência Final da Coagulação Sanguínea

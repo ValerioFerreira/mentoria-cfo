@@ -98,8 +98,8 @@ O diagrama estrutural abaixo sintetiza as principais interferências mútuas ent
 
 ```mermaid Mecanismos de freios e contrapesos constitucionais
 flowchart LR
-  A[Poder Legislativo] -- Veto Presidencial art 84 V --> B[Poder Executivo]
-  B -- Sabatina e Aprovação de Ministros art 52 III --> A
+  B[Poder Executivo] -- Veto Presidencial art 84 V --> A[Poder Legislativo]
+  A -- Senado sabatina e aprova autoridades art 52 III --> B
   B -- Indicação de Magistrados para Tribunais --> C[Poder Judiciário]
   C -- Controle de Constitucionalidade de Leis --> A
   C -- Controle Judicial de Legalidade dos Atos --> B

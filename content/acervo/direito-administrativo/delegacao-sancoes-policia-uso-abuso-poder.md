@@ -69,7 +69,7 @@ A tabela seguinte sistematiza a possibilidade de delegação do poder de políci
 | Administração direta | Todas as quatro fases do ciclo | Titularidade originária pela Constituição | Vistoria e interdição pelo Corpo de Bombeiros |
 | Autarquias e fundações públicas | Todas as quatro fases do ciclo | Outorga legal formal de direito público | Fiscalização da ANVISA ou do IBAMA |
 | Estatais prestadoras de serviço (Tema 532) | Consentimento, fiscalização e sanção | Capital público, serviço exclusivo não concorrencial | Aplicação de multas por empresa municipal de trânsito |
-| Estatais exploradoras de mercado | Nenhuma fase do ciclo de polícia | Regime concorrencial de direito privado | Vedado a bancos estatais e distribuidoras de energia |
+| Estatais exploradoras de mercado | Nenhuma fase do ciclo de polícia | Regime concorrencial de direito privado | Vedado a bancos estatais |
 | Particulares em geral | Nenhuma fase (apenas suporte material) | Vedada qualquer atividade de império estatal | Instalação técnica e manutenção de radares de trânsito |
 
 ## Sanções de polícia e seus limites jurídicos

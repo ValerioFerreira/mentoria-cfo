@@ -101,7 +101,7 @@ Foi a técnica usada em **Dolly** (nascida em 1996, no Instituto Roslin, na Esc�
 O **art. 5º** da Lei 11.105/2005 **permite**, para fins de **pesquisa e terapia**, o uso de células-tronco embrionárias obtidas de **embriões humanos produzidos por fertilização *in vitro* e não utilizados** no procedimento, desde que:
 
 - os embriões sejam **inviáveis**; **ou**
-- estejam **congelados há 3 anos ou mais** (contados conforme a lei);
+- estejam **congelados há 3 anos ou mais na data da publicação da lei (2005)**, ou, já congelados nessa data, depois de completarem 3 anos de congelamento (embriões congelados depois de 2005 não entram nessa hipótese);
 - haja **consentimento dos genitores** em qualquer caso;
 - os projetos sejam **aprovados por comitês de ética em pesquisa**;
 - é **vedada a comercialização** do material biológico (crime previsto na Lei 9.434/1997).
@@ -195,7 +195,7 @@ Soma-se o **princípio da precaução**: diante de **risco de dano grave** mesmo
 
 **Rotulagem (art. 40):** alimentos e ingredientes que contenham ou sejam produzidos a partir de OGM ou derivados devem trazer essa informação **no rótulo**, conforme o regulamento (no Brasil, usa-se o símbolo **"T"** em fundo amarelo).
 
-**Responsabilidade:** as atividades com OGM são restritas a **entidades de direito público ou privado**, que respondem pelas consequências; é vedada a atuação de pessoa física autônoma. Há infrações administrativas (multas previstas no regulamento, de 2 mil a 1,5 milhão de reais) e crimes (arts. 24 a 29).
+**Responsabilidade:** as atividades com OGM são restritas a **entidades de direito público ou privado**, que respondem pelas consequências; é vedada a atuação de pessoa física autônoma. Há infrações administrativas (multas de 2 mil a 1,5 milhão de reais, art. 22, aplicadas na forma do regulamento) e crimes (arts. 24 a 29).
 
 > [!bizu] Quem faz o quê
 > CTNBio = técnico (analisa o risco); CNBS = político (decide se avocar); órgãos de registro = executam e fiscalizam.
@@ -318,8 +318,13 @@ VI. a gestão deve ser **descentralizada** e contar com a **participação** do 
 ### Objetivos (art. 2º)
 
 I. assegurar às gerações atual e futuras a **disponibilidade de água em padrões de qualidade adequados**;
-II. utilização **racional e integrada**, incluindo o transporte aquaviário, com vistas ao **desenvolvimento sustentável**;
-III. **prevenção e defesa contra eventos hidrológicos críticos** (cheias e secas), naturais ou decorrentes do uso inadequado.
+II. utilização **racional e integrada**, incluindo a **geração de energia elétrica** e o transporte aquaviário, com vistas ao **desenvolvimento sustentável**;
+III. **prevenção e defesa contra eventos hidrológicos críticos** (cheias e secas), naturais ou decorrentes do uso inadequado;
+IV. incentivar e promover a **captação, a preservação e o aproveitamento de águas pluviais** (incluído pela Lei 13.501/2017);
+V. garantir a **segurança hídrica e energética** por meio do incentivo a **obras de acumulação de água** (incluído pela Lei 15.269/2025).
+
+> [!atencao]
+> A Lei 15.269/2025 acrescentou o inciso V e incluiu a geração de energia elétrica no inciso II. Antes dela, o art. 2º tinha quatro objetivos e o inciso II citava só o transporte aquaviário.
 
 ### Instrumentos (art. 5º) — seis
 
@@ -477,7 +482,7 @@ A tabela abaixo reúne, por tema, a ideia que mais cai em prova e a armadilha ma
 
 - Clonagem reprodutiva produz um indivíduo; clonagem terapêutica produz células-tronco embrionárias; ambas dependem de transferência de núcleo.
 - Células-tronco são indiferenciadas, com autorrenovação e capacidade de diferenciação.
-- A Lei 11.105/2005 permite células-tronco de embriões inviáveis ou congelados há três anos ou mais, com consentimento dos genitores; proíbe a clonagem humana e a engenharia genética em células germinativas.
+- A Lei 11.105/2005 permite células-tronco de embriões inviáveis ou congelados há três anos ou mais (congelados até a publicação da lei, em 2005), com consentimento dos genitores; proíbe a clonagem humana e a engenharia genética em células germinativas.
 - Terapia gênica somática não é herdada pelos descendentes.
 - A CTNBio avalia o risco técnico dos transgênicos; o CNBS é órgão de assessoramento superior da Presidência.
 - Serviços ecossistêmicos são de provisão, regulação, suporte e culturais.

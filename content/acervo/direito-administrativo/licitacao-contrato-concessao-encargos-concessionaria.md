@@ -179,7 +179,7 @@ A tabela a seguir evidencia a repartição das atribuições:
 
 ### Regime jurídico dos trabalhadores da concessionária
 
-O parágrafo único do art. 31 deixa expresso que as relações de trabalho entre a concessionária e seus empregados são regidas pela Consolidação das Leis do Trabalho (CLT) e pelo direito privado comum. O ingresso de funcionários na concessionária não exige concurso público (salvo se a concessionária for empresa estatal dependente).
+O parágrafo único do art. 31 deixa expresso que as relações de trabalho entre a concessionária e seus empregados são regidas pela Consolidação das Leis do Trabalho (CLT) e pelo direito privado comum. O ingresso de empregados em concessionária privada não exige concurso público; se a concessionária for empresa pública ou sociedade de economia mista, dependente ou não, o concurso é obrigatório (CF, art. 37, II).
 
 Ademais, não se estabelece nenhuma espécie de vínculo jurídico, funcional ou trabalhista entre os empregados ou terceiros contratados pela concessionária e o poder concedente. Eventuais débitos trabalhistas, previdenciários ou fiscais da delegatária não podem ser cobrados da Administração Pública de forma direta.
 

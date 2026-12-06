@@ -121,7 +121,7 @@ A teoria do risco integral consagra a responsabilidade objetiva em sua forma mai
 
 No ordenamento jurídico brasileiro, a teoria do risco integral é **excepcionalíssima**, incidindo apenas nas hipóteses expressamente fixadas na Constituição Federal e em leis especiais:
 
-1. **Danos nucleares**: o art. 21, inciso XXIII, alínea *c*, da CF/88 estabelece que a responsabilidade civil por danos nucleares independe da existência de culpa, vigorando a teoria do risco integral.
+1. **Danos nucleares**: o art. 21, inciso XXIII, alínea *d*, da CF/88 estabelece que a responsabilidade civil por danos nucleares independe da existência de culpa, vigorando a teoria do risco integral.
 2. **Atentados terroristas contra aeronaves brasileiras**: a Lei Federal nº 10.744/2003 assumiu a responsabilidade da União por danos a bens e pessoas decorrentes de atos de guerra ou atentados terroristas contra aeronaves de matrícula brasileira operadas por empresas nacionais.
 3. **Danos ambientais**: a jurisprudência pacificada do Supremo Tribunal Federal e do Superior Tribunal de Justiça aplica a teoria do risco integral à reparação por degradação ao meio ambiente, com fundamento no art. 225, § 3º, da Carta Magna e no art. 14, § 1º, da Lei nº 6.938/1981.
 
@@ -196,6 +196,6 @@ flowchart TD
 2. **Caso Blanco (1873)**: marco inicial da autonomia do Direito Administrativo, consagrando que a responsabilidade civil do Estado não se rege pelo Código Civil, mas por normas publicistas de direito público.
 3. **Culpa administrativa (*faute du service*)**: modalidade subjetiva que prescinde da identificação do servidor faltoso, exigindo da vítima a comprovação de que o serviço não funcionou, funcionou mal ou funcionou com atraso prejudicial.
 4. **Teoria do risco administrativo**: regra geral da Carta Magna de 1988 (art. 37, § 6º). Responsabilidade objetiva que exige ação estatal, dano patrimonial ou moral e nexo causal, admitindo excludentes e atenuantes de responsabilidade.
-5. **Teoria do risco integral**: não admite excludentes de nexo de causalidade. No Brasil, incide apenas em danos nucleares (art. 21, XXIII, *c*), atentados terroristas contra aeronaves brasileiras (Lei 10.744/2003) e danos ambientais.
+5. **Teoria do risco integral**: não admite excludentes de nexo de causalidade. No Brasil, incide apenas em danos nucleares (art. 21, XXIII, *d*), atentados terroristas contra aeronaves brasileiras (Lei 10.744/2003) e danos ambientais.
 6. **Abrangência do art. 37, § 6º**: vincula pessoas de direito público e pessoas privadas prestadoras de serviços públicos (inclusive concessionárias privadas). Empresas estatais que exploram atividade econômica em sentido estrito respondem pelas regras subjetivas do direito privado comum.
 7. **Oficialidade da conduta**: a responsabilidade objetiva do Estado depende de que o agente público tenha agido nessa qualidade funcional ou a pretexto de exercer as funções públicas.

@@ -204,7 +204,7 @@ O art. 3º lista dois casos que **não se subordinam** ao regime da Lei 14.133/2
 1. os contratos de **operação de crédito**, interna ou externa, e de gestão da dívida pública, o que inclui contratar o agente financeiro e dar a garantia ligada a essas operações;
 2. contratações sujeitas a normas previstas em **legislação própria**.
 
-O primeiro caso é simples: quando a União contrata um financiamento ou refinancia dívida, não faz licitação nos moldes da lei. No segundo, a Administração obedece a norma específica. Um exemplo é a locação em que o poder público é o **inquilino**, regida pela Lei do Inquilinato (Lei 8.245/1991). A locação aparece como objeto no art. 2º, mas o art. 3º, II, afasta a lei quando existe legislação própria. Para a prova, guarde o texto literal dos dois artigos e não tente conciliá-los com exemplos de fora da lei.
+O primeiro caso é simples: quando a União contrata um financiamento ou refinancia dívida, não faz licitação nos moldes da lei. No segundo, a Administração obedece a norma específica. Cuidado: a locação de imóvel em que o poder público é o **inquilino** não é exemplo dessa exclusão. A locação é objeto da Lei 14.133 (art. 2º, III), e a de imóveis deve ser precedida de licitação e avaliação prévia (art. 51), ressalvada a inexigibilidade do art. 74, V.
 
 > [!atencao] Compra x alienação x locação
 > No art. 2º, a alienação é a **venda** de bens pelo poder público. A compra é a **aquisição** pelo poder público. Esses termos aparecem juntos na lei, mas têm sentidos opostos. Troque-os numa alternativa e a questão ficará errada.

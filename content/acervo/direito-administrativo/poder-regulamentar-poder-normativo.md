@@ -199,7 +199,7 @@ A tabela abaixo sintetiza os fundamentos, espécies e controles aplicáveis ao p
 | Decreto de execução | CF, art. 84, IV | Ato secundário infralegal | Não pode inovar nem criar obrigações; competência indelegável | Sustação parlamentar (art. 49, V) e controle de legalidade |
 | Decreto autônomo | CF, art. 84, VI | Ato primário inovador | Proibido criar órgãos e aumentar despesas; cargo vago apenas | Controle concentrado no STF por ADI (CF, art. 102, I, a) |
 | Regulamento autorizado | Lei formal autorizadora | Ato técnico infralegal | Depende de padrões fixados na lei; veda matérias de reserva legal | Exame de conformidade com a lei técnica pelo Judiciário |
-| Sustação legislativa | CF, art. 49, V | Decreto legislativo | Exorbitância regulamentar ou desvio na delegação | Exercício político privativo pelo Congresso sem veto |
+| Sustação legislativa | CF, art. 49, V | Decreto legislativo | Exorbitância regulamentar ou desvio na delegação | Exercício político exclusivo do Congresso, sem veto |
 
 ### Para fixar
 - O poder normativo em sentido amplo alcança todas as autoridades administrativas; o poder regulamentar em sentido estrito é privativo do Chefe do Executivo.
@@ -209,6 +209,6 @@ A tabela abaixo sintetiza os fundamentos, espécies e controles aplicáveis ao p
 - A criação e a extinção de órgãos públicos, bem como a extinção de cargos públicos ocupados, dependem obrigatoriamente de lei formal.
 - As atribuições do decreto autônomo podem ser delegadas exclusivamente a Ministros de Estado, ao Procurador-Geral da República e ao Advogado-Geral da União.
 - O fenômeno da deslegalização autoriza agências e órgãos técnicos a editarem normas operacionais dentro de limites fixados pelo legislador.
-- O Congresso Nacional possui competência privativa para paralisar por decreto legislativo atos normativos que extrapolem a lei (CF, art. 49, V).
+- O Congresso Nacional possui competência exclusiva para paralisar por decreto legislativo atos normativos que extrapolem a lei (CF, art. 49, V).
 - Cabe Ação Direta de Inconstitucionalidade (ADI) perante o STF contra decretos autônomos por configurarem atos normativos primários.
 - A desconformidade entre decreto de execução e lei configura mera crise de legalidade, não admitindo ADI perante o STF por ofensa reflexa à Carta Magna.

@@ -65,7 +65,7 @@ Aplica-se nos 13 casos:
 - **Inassiduidade habitual** (art. 139): faltas sem causa justificada por **60 dias, interpoladamente, durante 12 meses**.
 - **Acumulação ilegal (arts. 133 e 140):** rito **sumário**. O servidor é notificado para **optar em 10 dias**; se silenciar, comissão de **2 estáveis**, indiciação em **3 dias**, defesa em **5 dias**, julgamento em **5 dias**; conclusão em **30 dias** (+ até **15**). Opção até o fim do prazo de defesa = **boa-fé** (vira exoneração do outro cargo); **má-fé** = demissão. O mesmo rito vale para **abandono de cargo** e **inassiduidade habitual**.
 - **Indisponibilidade de bens e ressarcimento ao erário:** demissão ou destituição por **improbidade, aplicação irregular de dinheiros públicos, lesão aos cofres públicos e corrupção** (art. 132, IV, VIII, X e XI) (art. 136).
-- **Incompatibilização:** demissão ou destituição por infringência do art. 117, **IX e XI** impede nova investidura em cargo público federal por **5 anos** (art. 137). Quem for demitido ou destituído por art. 132, **I, IV, VIII, X e XI** **não retorna** ao serviço público federal (art. 137, p. único).
+- **Incompatibilização:** demissão ou destituição por infringência do art. 117, **IX e XI** impede nova investidura em cargo público federal por **5 anos** (art. 137). O art. 137, parágrafo único, proibia sem prazo o retorno de quem fosse demitido ou destituído pelo art. 132, **I, IV, VIII, X e XI**, mas o STF o declarou **inconstitucional** (ADI 2.975); até que lei disponha, aplica-se a esses casos o prazo de **5 anos** do caput.
 
 ### Cassação de aposentadoria ou disponibilidade; destituição (arts. 134 e 135)
 

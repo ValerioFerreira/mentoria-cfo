@@ -97,10 +97,10 @@ Os lisossomos são vesículas esféricas delimitadas por membrana única origina
 - **Manutenção do pH ácido**: as hidrolases ácidas operam com atividade ótima em **pH em torno de 5,0**. Para manter esse microambiente ácido contra o citosol neutro (pH 7,2), a membrana lisossômica possui bombas ativas de prótons (H⁺-ATPase) que bombeiam continuamente H⁺ para o interior da organela com consumo de ATP.
 - **Heterofagia**: digestão de materiais captados do exterior celular por fagocitose ou pinocitose. O lisossomo primário funde-se ao fagossomo, formando o vacúolo digestivo (lisossomo secundário). Os nutrientes simples atravessam a membrana para o citosol, enquanto os restos indigeríveis formam o corpo residual, eliminado por clasmocitose.
 - **Autofagia**: mecanismo de controle de qualidade pelo qual a célula digere suas próprias organelas senescentes ou macromoléculas danificadas para reaproveitar seus constituintes em momentos de escassez energética.
-- **Autólise**: rompimento maciço e simultâneo das membranas lisossômicas, liberando as hidrolases ácidas no citosol e provocando a autodestruição da própria célula. É um processo fisiológico natural (como a regressão da cauda dos girinos durante a metamorfose) ou patológico (como a silicose pulmonar, na qual partículas de sílica inaladas perfuram as membranas dos lisossomos de macrófagos alveolares).
+- **Autólise**: rompimento maciço e simultâneo das membranas lisossômicas, liberando as hidrolases ácidas no citosol e provocando a autodestruição da própria célula. É um processo fisiológico natural (exemplo clássico: a regressão da cauda dos girinos na metamorfose, hoje explicada sobretudo por morte celular programada, com participação dos lisossomos) ou patológico (como a silicose pulmonar, na qual partículas de sílica inaladas perfuram as membranas dos lisossomos de macrófagos alveolares).
 
 > [!bizu]
-> **Segurança contra rompimentos acidentais:** se um único lisossomo se romper acidentalmente dentro da célula, suas enzimas não digerem o citoplasma. As hidrolases ácidas são completamente inativadas no pH neutro (7,2) do citosol. A destruição celular por autólise só ocorre quando inúmeros lisossomos se rompem simultaneamente, acidificando todo o citosol.
+> **Segurança contra rompimentos acidentais:** se um único lisossomo se romper acidentalmente dentro da célula, suas enzimas não digerem o citoplasma. As hidrolases ácidas têm atividade muito baixa no pH neutro (7,2) do citosol. A destruição celular por autólise só ocorre quando inúmeros lisossomos se rompem simultaneamente, acidificando todo o citosol.
 
 ### Peroxissomos e o metabolismo da catalase
 
@@ -135,7 +135,7 @@ As mitocôndrias realizam a respiração celular aeróbica, extraindo a energia 
 - **Matriz mitocondrial**: fluido viscoso interno onde ocorrem o ciclo de Krebs (ciclo do ácido cítrico) e a beta-oxidação de ácidos graxos. Contém o DNA mitocondrial circular (mtDNA), ribossomos 70S, RNA transportador e enzimas ativas.
 
 > [!atencao]
-> **Herança mitocondrial estritamente materna:** durante a fecundação humana, apenas o núcleo do espermatozoide penetra no ovócito secundário. As mitocôndrias do espermatozoide, localizadas na peça intermediária, não entram no óvulo ou são ativamente marcadas por ubiquitina e degradadas no citoplasma do zigoto. Em consequência, **todo o DNA mitocondrial de uma pessoa é herdado exclusivamente de sua mãe biológica**, sendo um marcador genético valioso em estudos de ancestralidade e genética forense.
+> **Herança mitocondrial materna:** durante a fecundação humana, a cabeça e a peça intermediária do espermatozoide entram no ovócito secundário. As mitocôndrias paternas, situadas na peça intermediária, são marcadas por ubiquitina e degradadas no citoplasma do zigoto. Em consequência, **o DNA mitocondrial de uma pessoa é herdado, na prática, da mãe biológica** (a transmissão paterna é raríssima), sendo um marcador genético valioso em estudos de ancestralidade e genética forense.
 
 ### Cloroplastos
 
@@ -204,7 +204,7 @@ As adaptações celulares mais cobradas incluem:
 - **Espermatozoides**: gametas masculinos monofuncionais adaptados à motilidade e fecundação. Sua cabeça aloja o núcleo haploide altamente condensado e o acrossomo; sua peça intermediária contém mitocôndrias espiraladas que fornecem ATP para o batimento flagelar motor da cauda.
 
 > [!exemplo]
-> **Metabolismo Exclusivo das Hemácias:** a anucleação e a perda completa de mitocôndrias pelas hemácias humanas maduras constituem um exemplo de adaptação fisiológica extrema. Sem mitocôndrias, a hemácia não pode realizar o ciclo de Krebs nem a fosforilação oxidativa. Ela depende unicamente da glicólise anaeróbia láctica no citosol para produzir ATP, garantindo que 100% do oxigênio ligado à hemoglobina seja entregue aos tecidos corporais sem consumo pela própria célula transportadora.
+> **Metabolismo Exclusivo das Hemácias:** a anucleação e a perda completa de mitocôndrias pelas hemácias humanas maduras constituem um exemplo de adaptação fisiológica extrema. Sem mitocôndrias, a hemácia não pode realizar o ciclo de Krebs nem a fosforilação oxidativa. Ela depende unicamente da glicólise anaeróbia láctica no citosol para produzir ATP, sem consumir o oxigênio que transporta: todo ele fica disponível para os tecidos (que extraem só parte: o sangue venoso ainda volta com oxigênio ligado à hemoglobina, uma reserva para quando a demanda sobe).
 
 ## Mapa da seção
 
@@ -232,7 +232,7 @@ flowchart TD
 4. **Lisossomos**: vesículas digestivas com hidrolases ácidas em pH 5,0 mantido por bombas de prótons. Realizam heterofagia de partículas ingeridas, autofagia de organelas desgastadas e autólise celular.
 5. **Peroxissomos**: oxidam ácidos graxos gerando peróxido de hidrogênio (H₂O₂), o qual é convertido em água e oxigênio pela enzima catalase.
 6. **Teoria da Endossimbiose**: postula que mitocôndrias e cloroplastos evoluíram de bactérias aeróbias e cianobactérias fagocitadas por eucariontes primitivos, evidenciado por sua dupla membrana, DNA circular, ribossomos 70S e autoduplicação binária.
-7. **DNA mitocondrial**: transmitido por herança estritamente materna, pois as mitocôndrias do espermatozoide não participam da formação do zigoto.
+7. **DNA mitocondrial**: transmitido por herança materna, pois as mitocôndrias do espermatozoide, que entram com a peça intermediária, são degradadas no zigoto.
 8. **Célula vegetal bioenergética**: contém tanto cloroplastos para a produção fotossintética de glicose quanto mitocôndrias para a produção aeróbica de ATP.
 9. **Núcleo e nucléolo**: o núcleo guarda a cromatina (DNA associado a histonas) delimitada pela carioteca com poros seletivos. O nucléolo fabrica as subunidades ribossômicas a partir de rRNA.
 10. **Especializações celulares**: as hemácias maduras são anucleadas e desprovidas de mitocôndrias, gerando energia por glicólise anaeróbia. Fibras musculares esqueléticas e osteoclastos são sincícios multinucleados adaptados à contração e reabsorção óssea.

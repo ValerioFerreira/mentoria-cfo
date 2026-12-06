@@ -61,11 +61,13 @@ O sistema da IUCN avalia o risco de desaparecimento com base na velocidade de de
 | :--- | :--- | :--- |
 | **EX** | Extinta (*Extinct*) | Não resta nenhuma dúvida de que o último indivíduo da espécie morreu |
 | **EW** | Extinta na Natureza (*Extinct in the Wild*) | Sobrevive apenas em cativeiro, zoológicos ou cultivo artificial |
-| **CR** | Criticamente em Perigo (*Critically Endangered*) | Enfrenta risco extremamente elevado de extinção na natureza a curto prazo |
-| **EN** | Em Perigo (*Endangered*) | Apresenta risco muito alto de extinção na natureza a médio prazo |
-| **VU** | Vulnerável (*Vulnerable*) | Apresenta risco elevado de extinção na natureza a longo prazo |
+| **CR** | Criticamente em Perigo (*Critically Endangered*) | Enfrenta risco extremamente elevado de extinção na natureza |
+| **EN** | Em Perigo (*Endangered*) | Apresenta risco muito alto de extinção na natureza |
+| **VU** | Vulnerável (*Vulnerable*) | Apresenta risco elevado de extinção na natureza |
 | **NT** | Quase Ameaçada (*Near Threatened*) | Não preenche os critérios atuais, mas está próxima de ser ameaçada |
 | **LC** | Pouco Preocupante (*Least Concern*) | Espécie abundante e com ampla distribuição geográfica atual |
+| **DD** | Dados Insuficientes (*Data Deficient*) | Não há informação adequada para avaliar o risco de extinção |
+| **NE** | Não Avaliada (*Not Evaluated*) | Ainda não foi avaliada pelos critérios |
 
 ```mermaid Gradiente de Risco da Lista Vermelha IUCN
 flowchart LR
@@ -125,7 +127,7 @@ flowchart TD
 
 | Apêndice CITES | Nível de Ameaça | Regime Comercial Internacional |
 | :--- | :--- | :--- |
-| **Apêndice I** | Espécies sob iminente risco de extinção | Comércio comercial estritamente vedado; permitido apenas para pesquisa científica |
+| **Apêndice I** | Espécies sob iminente risco de extinção | Comércio com fins preferencialmente comerciais vedado; o restante exige licenças de exportação e de importação, e há exceções (intercâmbio científico, espécimes pré-Convenção, criados em cativeiro) |
 | **Apêndice II** | Espécies que podem entrar em risco se o comércio for livre | Comércio autorizado mediante licença prévia e comprovação de manejo não prejudicial |
 | **Apêndice III** | Espécies sob proteção na legislação interna de um país membro | O país requer a cooperação internacional dos demais membros para controlar exportações |
 

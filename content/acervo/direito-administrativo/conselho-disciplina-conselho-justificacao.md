@@ -110,7 +110,7 @@ O **art. 5º** do Decreto Estadual nº 3.639/1975 é campeão absoluto de cobran
   - **Julgamento em última instância pelo Governador (Art. 15):** cabe ao **Governador do Estado**, em **última instância**, no prazo de **20 (vinte) dias** contados da data do recebimento do processo, julgar os recursos interpostos nos processos oriundos dos Conselhos de Disciplina.
 - **Aplicação Subsidiária e Prescrição de 6 Anos (Arts. 16 e 17):**
   - **Subsidiariedade (Art. 16):** aplicam-se subsidiariamente as normas do **Código de Processo Penal Militar (CPPM)**.
-  - **Prescrição (Art. 17 e Parágrafo único):** prescrevem em **6 (seis) anos**, computados da data em que foram praticados, os casos previstos no Decreto nº 3.639/1975. Os casos também previstos no **Código Penal Militar como crime** prescrevem nos **prazos nele estabelecidos**.
+  - **Prescrição (Art. 17 e Parágrafo único):** prescrevem em **6 (seis) anos**, computados da data em que foram praticados, os casos previstos no Decreto nº 3.639/1975. Os casos também previstos no **Código Penal Militar como crime** prescrevem nos **prazos nele estabelecidos**. Em Pernambuco, a Lei Complementar estadual nº 158/2010 (art. 5º) repete os 6 anos contados da data do fato e acrescenta que o prazo é **interrompido com a instauração do Conselho de Disciplina**; os casos tipificados no Código Penal, no Código Penal Militar ou em outra lei penal prescrevem nos prazos dessas normas.
 
 ```mermaid Rito do Conselho de Disciplina e seus prazos
 flowchart TD
@@ -134,7 +134,7 @@ A **Lei Federal nº 5.836/1972** disciplina o processo especial do **Conselho de
 - **Oficial da ativa (*caput*):** o Conselho de Justificação é destinado a julgar, através de processo especial, da incapacidade do **oficial — militar de carreira** — para permanecer na ativa, criando-lhe, ao mesmo tempo, condições para se justificar.
 - **Oficial da inatividade (Parágrafo único):** o Conselho de Justificação pode, também, ser aplicado ao **oficial da reserva remunerada ou reformado**, presumivelmente incapaz de permanecer na situação de inatividade em que se encontra.
 
-### Hipóteses de Submissão: "Ex Officio" ou "A Pedido" (Art. 2º, I a VI)
+### Hipóteses de Submissão: "Ex Officio" ou "A Pedido" (Art. 2º, I a V)
 
 Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial é submetido a Conselho de Justificação, **a pedido ou *"ex officio"***, segundo o **art. 2º da Lei nº 5.836/1972**:
 
@@ -142,12 +142,11 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
    - **a)** procedido incorretamente no desempenho do cargo;
    - **b)** tido conduta irregular; ou
    - **c)** praticado ato que afete a **honra pessoal e o pundonor militar ou o decoro da classe**.
-   - **Atenção:** o inciso I é a **única hipótese** em que o oficial pode requerer a instauração do Conselho de Justificação **a pedido** (para se justificar e limpar sua honra diante da acusação)! Nos incisos II a VI, a submissão ocorre exclusivamente *ex officio*.
+   - **Atenção:** o inciso I é a **única hipótese** em que o oficial pode requerer a instauração do Conselho de Justificação **a pedido** (para se justificar e limpar sua honra diante da acusação)! Nos incisos II a V, a submissão ocorre exclusivamente *ex officio*.
 2. **Inciso II — Considerado não habilitado para o acesso, em caráter provisório**, no momento em que venha a ser objeto de apreciação para ingresso em **Quadro de Acesso (QA)**.
 3. **Inciso III — Afastado do cargo**, na forma do Estatuto dos Militares, por se tornar incompatível com o mesmo ou demonstrar incapacidade no exercício de funções militares a ele inerentes, salvo se o afastamento é decorrência de fatos que motivem sua submissão a processo.
 4. **Inciso IV — Condenado por crime de natureza dolosa**, não previsto na legislação especial concernente à segurança do Estado, em Tribunal civil ou militar, a **pena restritiva de liberdade individual até 2 (dois) anos**, tão logo transite em julgado a sentença.
-5. **Inciso V — Agregado por mais de 2 (dois) anos por ter sido julgado incapaz temporariamente**, mediante homologação de Junta Superior de Saúde, ainda que se trate de moléstia curável. *(Nota: na Lei de Promoção de PE — LC nº 470/2021 — e no Estatuto, essa hipótese articula-se com as regras de reforma e agregação).*
-6. **Inciso VI — Pertencente a partido político ou associação, suspensos ou dissolvidos** por força de disposição legal ou decisão judicial, ou que exerçam atividades prejudiciais ou perigosas à segurança nacional.
+5. **Inciso V — Pertencente a partido político ou associação, suspensos ou dissolvidos** por força de disposição legal ou decisão judicial, ou que exerçam atividades prejudiciais ou perigosas à segurança nacional.
 
 | Hipótese de submissão | Conselho de Disciplina (Decreto 3.639/1975, art. 2º) | Conselho de Justificação (Lei 5.836/1972, art. 2º) |
 |---|---|---|
@@ -155,19 +154,18 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
 | Não habilitação provisória para o Quadro de Acesso | Não existe | Inciso II, de ofício |
 | Afastamento do cargo por incompatibilidade ou incapacidade | Inciso II, de ofício | Inciso III, de ofício |
 | Condenação por crime doloso a pena até 2 anos, transitada em julgado | Inciso III, de ofício | Inciso IV, de ofício |
-| Agregação por mais de 2 anos por incapacidade temporária | Não existe | Inciso V, de ofício |
-| Partido ou associação suspensos, dissolvidos ou de atividade perigosa | Inciso IV, de ofício | Inciso VI, de ofício |
+| Partido ou associação suspensos, dissolvidos ou de atividade perigosa | Inciso IV, de ofício | Inciso V, de ofício |
 
 ### Afastamento Funcional, Nomeação, Composição e Impedimentos (Arts. 3º a 5º da Lei nº 5.836/1972)
 
-- **Afastamento do exercício das funções (Art. 3º):** o oficial da ativa, ao ser submetido a Conselho de Justificação, é afastado do exercício de suas funções: (I) **automaticamente**, nos casos dos incisos II, III, IV, V e VI do art. 2º; e (II) **a critério da autoridade competente**, no caso do inciso I do art. 2º!
-  - *Pegadinha de Prova:* no Conselho de Disciplina (Decreto 3.639/1975, art. 3º), o afastamento da praça da ativa é **sempre automático** em qualquer hipótese. Já no Conselho de Justificação (Lei 5.836/1972, art. 3º), no caso do **inciso I do art. 2º** (acusação de conduta irregular / ofensa à honra, pundonor ou decoro), o afastamento do oficial fica **a critério da autoridade nomeante**; nos incisos II a VI, é automático!
+- **Afastamento do exercício das funções (Art. 3º):** o oficial da ativa, ao ser submetido a Conselho de Justificação, é afastado do exercício de suas funções: (I) **automaticamente**, nos casos dos incisos IV e V do art. 2º; e (II) **a critério da autoridade competente**, no caso do inciso I do art. 2º. Nos incisos II e III, o art. 3º não prevê afastamento.
+  - *Pegadinha de Prova:* no Conselho de Disciplina (Decreto 3.639/1975, art. 3º), o afastamento da praça da ativa é **sempre automático** em qualquer hipótese. Já no Conselho de Justificação (Lei 5.836/1972, art. 3º), no caso do **inciso I do art. 2º** (acusação de conduta irregular / ofensa à honra, pundonor ou decoro), o afastamento do oficial fica **a critério da autoridade nomeante**; nos incisos IV e V, é automático.
 - **Autoridade nomeante e indeferimento do pedido (Art. 4º):** a nomeação do Conselho de Justificação é da competência do Ministro da Força Singular / Comandante da Força (no âmbito estadual de Pernambuco, do **Governador do Estado** ou autoridade delegada, nos termos do art. 47 da Lei nº 6.783/1974). A autoridade pode, com base nos antecedentes do oficial e na natureza ou falta de consistência dos fatos argüidos, considerar desde logo improcedente a acusação e **indeferir o pedido** de nomeação do Conselho de Justificação (§ 1º), publicando o indeferimento oficialmente e transcrevendo-o nos assentamentos do oficial da ativa (§ 2º).
 - **Composição do Conselho de Justificação (Art. 5º e §§ 1º a 3º):**
   - Composto de **3 (três) oficiais da ativa**, de **posto superior ao do justificante**!
   - **Presidente (§ 1º):** o membro mais antigo do Conselho de Justificação, no mínimo um **oficial superior (Major, Tenente-Coronel ou Coronel)**, da ativa; o que lhe seguir em antiguidade é o **interrogante e relator**, e o mais moderno, o **escrivão**.
   - **Impedimentos (§ 2º):** não podem fazer parte do Conselho de Justificação: (a) o oficial que formulou a acusação; (b) os oficiais que tenham entre si, com o acusador ou com o acusado, parentesco consanguíneo ou afim, na linha reta ou **até o 4º grau** de consanguinidade colateral ou de natureza civil; e (c) os oficiais **subalternos (1º e 2º Tenentes)**!
-  - **Quando o justificante é Oficial-General / Coronel do último posto (§ 3º):** quando o justificante for Oficial-General do último posto, os membros serão escolhidos entre Oficiais-Generais da ativa ou da reserva remunerada, mais antigos que o justificante.
+  - **Quando o justificante é Oficial-General do último posto (§ 3º):** quando o justificante for Oficial-General do último posto, os membros serão escolhidos entre Oficiais-Generais da ativa ou da reserva remunerada, mais antigos que o justificante.
 
 > [!bizu] Quadro Comparativo de Ouro: Composição do Conselho de Disciplina vs. C
 > Veja o quadro comparativo a seguir.
@@ -189,13 +187,13 @@ Ao contrário do Conselho de Disciplina (que só cabe *ex officio*), o oficial �
 - **Prazo para conclusão dos trabalhos do Conselho (Art. 11 e Parágrafo único):**
   - **Prazo ordinário:** **30 (trinta) dias**, a contar da data de sua nomeação, inclusive remessa do relatório;
   - **Prorrogação:** a autoridade nomeante, por motivos excepcionais, pode prorrogar **até 20 (vinte) dias**.
-- **Sessão secreta e Relatório (Art. 12):** elaborado pelo escrivão e assinado por todos os membros, decidindo por **maioria de votos** se o justificante é ou não culpado (ou incapaz de permanecer na ativa/inatividade nos casos dos incisos II, IV e V do art. 2º). Voto vencido tem justificação escrita facultada (§ 3º).
+- **Sessão secreta e Relatório (Art. 12):** elaborado pelo escrivão e assinado por todos os membros, decidindo por **maioria de votos** se o justificante é ou não culpado; no caso do inciso II do art. 2º, se está ou não definitivamente não habilitado para o acesso; e, no do inciso IV, se está ou não incapaz de permanecer na ativa ou na inatividade (§ 1º). Voto vencido tem justificação escrita facultada (§ 3º).
 - **Decisão da Autoridade Nomeante em 20 dias (Art. 13, I a V):** dentro de **20 (vinte) dias**, aceitando ou não o julgamento do Conselho (justificando seu despacho), determina:
   - **I —** o **arquivamento** do processo, se considera procedente a justificação;
   - **II —** a aplicação de **pena disciplinar**, se considera transgressão disciplinar a razão pela qual o oficial foi julgado culpado;
   - **III —** na forma do Estatuto, a transferência para a **reserva remunerada**, se o oficial for considerado não habilitado para o acesso em caráter definitivo (inciso II do art. 2º);
   - **IV —** a remessa do processo ao **Auditor competente (Justiça Militar)**, se considera crime a razão pela qual o oficial foi julgado culpado; ou
-  - **V —** a remessa do processo ao **Tribunal competente** (Superior Tribunal Militar — STM — nas Forças Armadas, ou **Tribunal de Justiça do Estado — TJPE** — nos militares estaduais, art. 47, § 2º, da Lei Estadual nº 6.783/1974), se considera que o oficial não está justificado nos casos dos incisos I, III, IV, V e VI do art. 2º.
+  - **V —** a remessa do processo ao **Tribunal competente** (Superior Tribunal Militar — STM — nas Forças Armadas, ou **Tribunal de Justiça do Estado — TJPE** — nos militares estaduais, art. 47, § 2º, da Lei Estadual nº 6.783/1974), (a) se a razão pela qual o oficial foi julgado culpado está prevista nos incisos I, III ou V do art. 2º; ou (b) se, pelo crime do inciso IV, o oficial foi julgado incapaz de permanecer na ativa ou na inatividade.
 - **Julgamento no Tribunal competente (Arts. 14 a 16 da Lei nº 5.836/1972):**
   - Recebidos os autos no Tribunal, são distribuídos a um Relator; abre-se vista por **5 (cinco) dias** para a defesa se manifestar por escrito sobre a decisão do Conselho e ouvir-se o Ministério Público;
   - Caso julgue que o oficial é culpado ou incapaz de permanecer na ativa ou na inatividade, o Tribunal:
