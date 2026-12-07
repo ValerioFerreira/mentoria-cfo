@@ -148,3 +148,13 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
   passaram a "Correta:" só no gabarito (`a40ee648`); `acervo_fixacao_notas.py` = 0; validador 821/0.
 - Abertos: misto__f2-01 (direito-constitucional 13 + quimica 12) e misto__f2-02 (fisica 15 + direito-penal-militar 2).
 - Restam depois: matematica 11, lingua-inglesa 9 (inclui as 2 Fixações devolvidas), legislacoes-pe 9.
+
+## Estado em 07/12/2026, 01h45 (coordenador)
+- **Primeira fila 403/403 e segunda fila 308/308 concluídas.** Validador 821 seções, 0 erro; `acervo_fixacao_notas.py` 0.
+- Fixações de balanceamento-redox e rendimento-pureza completadas com 7 questões do banco (conferidas).
+- 173 Fixações seguem com 1 ou 2 questões (aviso, não erro): reforço é trabalho de escrita, decisão do dono.
+- `_secoes.json` e `_pdfs.json` regerados (CFO BM: 102 PDFs, 765 seções, 0 pendência); questões exportadas da
+  produção (3.333, todas APPROVED). PDFs do CFO BM sendo remontados (`build_material.py --concurso CBMPE_OFICIAL`).
+- `duvidosas.py`: 546 na lista. Simulação na produção: **57 a retirar** (7 respostas de alunos, 2 em caderno aberto),
+  451 já retiradas, 38 ficam por terem figura. Aplicar exige backup < 24 h e OK do dono.
+- Site: `npm run typecheck` OK.
