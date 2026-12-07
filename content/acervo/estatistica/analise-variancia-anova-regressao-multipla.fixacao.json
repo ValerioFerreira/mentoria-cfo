@@ -27,11 +27,11 @@
       "classificacao": "Inédita MentorIA - 2026 - Carreira Militar",
       "enunciado": "Em um modelo de regressão linear múltipla com 3 variáveis explicativas e intercepto, ajustado a 25 observações, a soma de quadrados dos resíduos é 63. Assinale a opção que indica o estimador não viesado da variância dos erros.",
       "alternativas": {
-        "A": "Incorreta. O valor 9,00 surge ao dividir a soma de quadrados por um número incorreto de graus de liberdade do modelo.",
-        "B": "Incorreta. O valor 2,86 resulta caso o candidato aplique divisão pelo total de graus de liberdade do teste de hipóteses.",
+        "A": "Incorreta. 9,00 não resulta de SQR/(n − p) = 63/21 = 3,00; seria dividir 63 por 7, divisor sem relação com os graus de liberdade dos resíduos.",
+        "B": "Incorreta. 2,86 = 63/22 usa n − k = 25 − 3, esquecendo de descontar o intercepto (o certo é n − k − 1 = 21).",
         "C": "Correta. O estimador não viciado é o quadrado médio dos resíduos: s² = SQR / (n - p) = 63 / (25 - 4) = 63 / 21 = 3,00.",
-        "D": "Incorreta. O valor 2,63 decorre de dividir erroneamente a soma dos quadrados pelo total de dados deduzido de um só termo.",
-        "E": "Incorreta. O valor 2,52 representa o Erro Quadrático Médio viciado obtido pela divisão pelo tamanho bruto n = 25 da amostra."
+        "D": "Incorreta. 2,63 = 63/24 divide por n − 1, os graus de liberdade totais, e não pelos dos resíduos.",
+        "E": "Incorreta. 2,52 = 63/25 divide por n: é a estimativa de máxima verossimilhança, viciada (alguns autores a chamam de erro quadrático médio)."
       },
       "gabarito": "C",
       "comentario": "O estimador não viciado da variância populacional dos erros estocásticos sigma² em uma regressão linear múltipla é o Quadrado Médio dos Resíduos (QMR). Sua fórmula divide a soma dos quadrados dos resíduos pelos respectivos graus livres: s² = SQR / (n - p). Como temos k = 3 explicativas e intercepto, p = 4. Substituindo: s² = 63 / (25 - 4) = 63 / 21 = 3,00. Portanto, a resposta correta é a letra C.",

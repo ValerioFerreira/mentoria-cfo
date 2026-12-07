@@ -99,6 +99,8 @@ A soma dos graus livres fecha perfeitamente a partição da variância:
 | **Resíduos (Erro)** | SQR | `n - p` (ou n - k - 1) | `QMR = SQR / (n - p)` |
 | **Total Amostral** | SQT | `n - 1` | `QMT = SQT / (n - 1)` |
 
+Nesta seção, QMT é o quadrado médio **total**. Na ANOVA de comparação de grupos (experimentos), a mesma sigla costuma indicar o quadrado médio dos **tratamentos**: confira sempre o que a tabela chama de QMT.
+
 ## Quadrados Médios e a Estatística F de Snedecor
 
 Os Quadrados Médios representam as estimativas de variância associadas a cada componente da partição.
@@ -121,17 +123,16 @@ A Razão F também pode ser expressa em função do coeficiente de determinaçã
 
 Sob a hipótese nula de coeficientes nulos, a estatística `F*` segue distribuição F de Snedecor com `p - 1` graus no numerador e `n - p` graus no denominador: `F* ~ F(p - 1, n - p)`.
 
-Diferentes **autores** adotam **nomenclaturas** diversas para a ANOVA. O resíduo individual decorre da diferença `yiyi = Yi - Ŷi`. A soma explicada incorpora as contribuições dos termos `b1x1i` e `b2x2i`. A soma explicada pode ser deduzida pela diferença `sqtsqr = SQT - SQR`. Na tabela, os graus livres do modelo são definidos por `glequacao = p - 1`, enquanto o resíduo recebe `glresiduos = n - p`. O limiar tabelado é **consultado** na tabela F como **fcritico**. Cada coeficiente quantifica a variável explicativa **relacionada**, com todo o restante dos regressores **mantido** inalterado.
-
 A regra de decisão adota o critério padrão:
-- Se `F* > F_critico` (ou **fcritico**), rejeita-se H0. O modelo possui significância estatística global.
+- Se `F* > F_critico`, rejeita-se H0. O modelo possui significância estatística global.
 - Se `F* ≤ F_critico`, não se rejeita H0. Não há suporte estatístico para afirmar que os regressores explicam Y.
 
 > [!pegadinha]
 > Fique atento aos denominadores:
 > - O estimador **não viciado** da variância dos erros estocásticos `σ²` é o `QMR = SQR / (n - p)`.
-> - O **Erro Quadrático Médio (EQM)** e a estimativa por Máxima Verossimilhança utilizam o divisor n: `EQM = SQR / n`.
-> Esse estimador divide pelo total de dados sem descontar a perda de graus de liberdade. Ele subestima a verdadeira variância populacional em amostras reduzidas.
+> - A estimativa por Máxima Verossimilhança usa o divisor n: `SQR / n`. Alguns autores a chamam de **Erro Quadrático Médio (EQM)** dos resíduos.
+> Essa estimativa divide pelo total de dados sem descontar a perda de graus de liberdade e subestima a variância dos erros em amostras pequenas.
+> - Atenção à divergência de nomes: nas tabelas de ANOVA e na saída dos programas, o **quadrado médio do erro** (QME, em inglês *MSE*) é o próprio `QMR = SQR / (n - p)`. Confira sempre o divisor que o enunciado usa.
 
 ## Coeficiente de Determinação na Regressão Múltipla
 
@@ -149,7 +150,7 @@ O R² ajustado penaliza a inclusão de regressores desnecessários. Ele só cres
 
 ## Exemplo Numérico Completo da ANOVA
 
-A análise prática de tabelas consolida as relações numéricas fundamentais cobradas em concursos.
+A análise de uma tabela completa consolida as relações numéricas fundamentais.
 
 > [!resolvido]
 > **Questão Prática Resolvida**
@@ -200,8 +201,8 @@ flowchart TD
     C --> H["R²aj = 1 - (QMR / QMT)"]
 
     F --> I{"F* > F_critico(p-1, n-p)?"}
-    I -->|"Sim"| J["Rejeita H0: Ao menos um βi ≠ 0 (Modelo Válido)"]
-    I -->|"Não"| K["Não Rejeita H0: Regressores Conjuntamente Nulos"]
+    I -->|"Sim"| J["Rejeita H0: ao menos um βi ≠ 0 (modelo significativo)"]
+    I -->|"Não"| K["Não rejeita H0: sem evidência de que os regressores expliquem Y"]
 ```
 
 | Elemento Estatístico | Expressão Operacional | Ponto Chave em Provas |
@@ -222,5 +223,5 @@ flowchart TD
 - Os quadrados médios são definidos por `QMM = SQM / (p - 1)` e `QMR = SQR / (n - p)`.
 - A Razão F segue distribuição F de Snedecor com `(p - 1, n - p)` graus de liberdade.
 - O estimador não viesado da variância do erro estocástico é o `QMR = SQR / (n - p)`.
-- O Erro Quadrático Médio `EQM = SQR / n` divide pelo número total de observações, constituindo estimador viciado em amostras finitas.
+- A estimativa de máxima verossimilhança `SQR / n` (que alguns autores chamam de EQM) divide pelo número total de observações e é viciada em amostras finitas; nas tabelas de ANOVA, o quadrado médio do erro é o próprio QMR.
 - O R² ajustado desconta o consumo de graus de liberdade e viabiliza a comparação entre modelos com números diferentes de regressores.

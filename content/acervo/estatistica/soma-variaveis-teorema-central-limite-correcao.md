@@ -60,7 +60,7 @@ Na transformação linear simples W = a × X + b, onde a e b são constantes rea
 | Linear Geral: aX + b | a × E(X) + b | a² vezes Var(X) | A normalidade é plenamente preservada |
 
 > [!pegadinha]
-> Nunca some desvios padrões diretamente. Se X1 tem desvio 3 (variância 9) e X2 tem desvio 4 (variância 16), o desvio da soma X1 + X2 não é 3 + 4 = 7. A variância da soma é 9 + 16 = 25, resultando em desvio padrão igual à raiz quadrada de 25, que vale 5. Além disso, a soma de variâncias requer independência estrita. A expressão X + X é idêntica a 2X, cuja variância é 2² vezes Var(X) = 4 vezes Var(X), e não 2 vezes Var(X).
+> Nunca some desvios padrões diretamente. Se X1 tem desvio 3 (variância 9) e X2 tem desvio 4 (variância 16), o desvio da soma X1 + X2 não é 3 + 4 = 7. A variância da soma é 9 + 16 = 25, resultando em desvio padrão igual à raiz quadrada de 25, que vale 5. Além disso, somar as variâncias exige covariância nula (vale, em particular, para variáveis independentes). A expressão X + X é idêntica a 2X, cuja variância é 2² vezes Var(X) = 4 vezes Var(X), e não 2 vezes Var(X).
 
 ## O Teorema Central do Limite (TCL)
 
@@ -149,7 +149,7 @@ Para aplicar a correção de continuidade sem cometer erros em provas, o candida
 ## Exercício Resolvido de Concurso
 
 > [!resolvido]
-> Em uma blitz de trânsito realizada pelo Setor de Polícia Rodoviária da PMPE, 400 veículos são abordados aleatoriamente. A probabilidade histórica de um condutor apresentar irregularidades na documentação é p = 0,20. Utilizando a aproximação da distribuição normal com correção de continuidade, determine a probabilidade de serem autuados pelo menos 90 veículos irregulares. Sabe-se que P(0 < Z < 1,19) = 0,3830.
+> Em uma blitz de trânsito realizada por uma equipe de fiscalização rodoviária, 400 veículos são abordados aleatoriamente. A probabilidade histórica de um condutor apresentar irregularidades na documentação é p = 0,20. Utilizando a aproximação da distribuição normal com correção de continuidade, determine a probabilidade de serem autuados pelo menos 90 veículos irregulares. Sabe-se que P(0 < Z < 1,19) = 0,3830.
 >
 > **Passo 1: Verificação da viabilidade da aproximação.**
 > Temos n = 400 e p = 0,20. O produto n × p = 400 × 0,20 = 80 e n × q = 400 × 0,80 = 320. Como ambos superam 5 com folga, a aproximação normal é plenamente válida.

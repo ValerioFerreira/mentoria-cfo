@@ -20,20 +20,6 @@
         "E": "Incorreta porque errou o cômputo da probabilidade de retenção de H0 sob o parâmetro alternativo."
       },
       "trecho": "estatistica/a11/s05"
-    },
-    {
-      "id": "tec_1422118",
-      "tipo": "MULTIPLA_ESCOLHA",
-      "gabarito": "B",
-      "comentario": "Em 180 lançamentos de dados honestos, a probabilidade da soma sete é p0 = 6/36 = 1/6, com esperança de 30 ocorrências e desvio padrão de √(180 × 1/6 × 5/6) = √25 = 5. Ocorreram 42 sucessos, gerando z = (42 - 30) / 5 = 12 / 5 = 2,4. O p-valor bicaudal fornecido é 2 × 0,0082 = 0,0164. Como p = 0,0164 é menor que 0,05, rejeita-se H0, concluindo-se que a hipótese de dados honestos é falsa.",
-      "alternativas": {
-        "A": "Incorreta porque p-valor de 0,0164 é inferior a 5%, determinando a rejeição categórica de H0.",
-        "B": "Correta porque conclui que H0 é falsa em razão do p-valor bicaudal reduzido de 0,0164.",
-        "C": "Incorreta porque o teste bilateral exige duplicar a cauda unilateral, resultando em 0,0164.",
-        "D": "Incorreta porque 1/6 representa a probabilidade teórica pontual e não o p-valor do teste.",
-        "E": "Incorreta porque utilizou o p-valor unilateral em um teste de conformidade que é bilateral."
-      },
-      "trecho": "estatistica/a11/s05"
     }
   ],
   "descartes": [
@@ -56,6 +42,10 @@
       "id": "mentoria_mcn_estatistica_310_0475a3",
       "motivo": "Descarte pedagógico: priorizou-se a questão oficial da banca AOCP tec_1422118 para o teste de proporção Z.",
       "trecho": "estatistica/a11/s05"
+    },
+    {
+      "id": "tec_1422118",
+      "motivo": "Retirada do sistema: dúvida de gabarito ou de enunciado (regra de 26/11/2026). O enunciado dá P(Z ≤ 2,4) = 0,0082, quando P(Z ≤ 2,4) ≈ 0,9918 (0,0082 é a cauda P(Z ≥ 2,4)), e não fixa o nível de significância: com valor-p 0,0164, A e B dependem do alfa escolhido (rejeita a 5%, não rejeita a 1%)."
     }
   ]
 }

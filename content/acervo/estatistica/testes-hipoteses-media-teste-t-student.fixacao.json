@@ -13,11 +13,11 @@
       "gabarito": "B",
       "comentario": "Como a variância populacional é desconhecida e estimada pelo desvio padrão amostral s = 2 em amostra de tamanho n = 20, emprega-se o Teste t de Student com gl = n - 1 = 19 graus de liberdade. O erro padrão vale s / √n = 2 / √20 = 2 / 4,472 = 0,447. A estatística t atinge (92 - 83) / 0,447 = 9 / 0,447 = 20,1. Esse valor astronômico supera qualquer valor crítico, rejeitando H0.",
       "alternativas": {
-        "A": "Incorreta porque emprega a distribuição normal Z em vez da distribuição t de Student obrigatória.",
-        "B": "Correta porque seleciona o Teste t com 19 graus de liberdade e rejeita categoricamente H0.",
-        "C": "Incorreta porque indica incorretamente 20 graus de liberdade no teste para uma média.",
-        "D": "Incorreta porque a hipótese nula deve ser terminantemente rejeitada pela magnitude extrema de t.",
-        "E": "Incorreta porque a estatística calculada situa-se muito acima de qualquer limite de não rejeição."
+        "A": "Incorreta. A estatística correta é t = 9/(2/√20) ≈ 20,12, e não 1,4546; com t tão alto, H₀ é rejeitada, ao contrário do que a alternativa conclui.",
+        "B": "Correta. t = (92 − 83)/(2/√20) ≈ 20,12 com 19 graus de liberdade, valor-p praticamente zero; rejeita-se H₀ e conclui-se que o QI médio dos servidores é maior.",
+        "C": "Incorreta. 5,0912 não é o valor de t (≈ 20,12) e a conclusão se contradiz: rejeitar H₀ contra H₁: μ > 83 significa aceitar que a média é maior, não rejeitar.",
+        "D": "Incorreta. 0,9125 não é o valor de t, e a conclusão se contradiz: aceitar H₀ (μ = 83) e, ao mesmo tempo, aceitar que a média é maior.",
+        "E": "Incorreta. 0,8726 não é o valor de t, e com valor-p maior que 0,05 não se rejeitaria H₀; a alternativa conclui o contrário."
       },
       "trecho": "estatistica/a11/s03"
     },
@@ -25,13 +25,13 @@
       "id": "tec_1420217",
       "tipo": "MULTIPLA_ESCOLHA",
       "gabarito": "D",
-      "comentario": "O teste de hipóteses para a média populacional de salários com variância desconhecida demanda a distribuição t de Student. O cálculo da estatística padronizada divide a diferença entre a média observada e a média nula pelo erro padrão amostral s sobre raiz de n. A decisão decorre da comparação com o quantil t crítico correspondente ao nível de significância alfa e graus de liberdade gl = n - 1.",
+      "comentario": "As hipóteses são H₀: μ = 13 contra H₁: μ > 13 (o gerente desconfia que o tempo é maior que o alegado), e o enunciado fornece o valor crítico unilateral 1,64. Com n = 400, o desvio-padrão amostral substitui o populacional e se usa a normal: erro-padrão = 10/√400 = 10/20 = 0,5; z = (14 − 13)/0,5 = 2. Como 2 > 1,64, rejeita-se H₀ ao nível de 5%: a média real do tempo por tarefa é maior que 13 minutos. A alternativa D é a correta.",
       "alternativas": {
-        "A": "Incorreta porque desconsidera o ajuste dos graus de liberdade na distribuição t de Student.",
-        "B": "Incorreta porque formula erroneamente o denominador da estatística do teste sem raiz de n.",
-        "C": "Incorreta porque aplica indevidamente o quantil da distribuição normal padrão Z.",
-        "D": "Correta porque estrutura com precisão o Teste t e aponta a decisão correta pela regra de corte.",
-        "E": "Incorreta porque contradiz a região crítica estabelecida para o nível de significância informado."
+        "A": "Incorreta. O teste compara com 13 minutos, não com 14; a amostra não permite concluir que a média é menor que 14.",
+        "B": "Incorreta. z = 2 > 1,64 leva a rejeitar H₀: μ = 13.",
+        "C": "Incorreta. O teste não compara com 14 minutos; 14 é só a média da amostra.",
+        "D": "Correta. z = (14 − 13)/(10/√400) = 2 > 1,64: rejeita-se H₀ e conclui-se que a média é maior que 13 minutos.",
+        "E": "Incorreta. A média amostral ficou acima de 13 e o teste é significativo nessa direção, não na oposta."
       },
       "trecho": "estatistica/a11/s03"
     },
@@ -39,13 +39,13 @@
       "id": "tec_1423239",
       "tipo": "MULTIPLA_ESCOLHA",
       "gabarito": "A",
-      "comentario": "Em testes industriais de conformidade de peso ou volume médio, a hipótese nula fixa a meta nominal do fabricante. A verificação amostral avalia se a média observada afasta-se significativamente do valor contratual. Sob desvio padrão populacional conhecido, utiliza-se a escala normal Z; sob desvio amostral s, adota-se a tabela t de Student com n menos um graus de liberdade.",
+      "comentario": "O erro-padrão da média mede quanto a média amostral varia de uma amostra para outra e vale σ/√n, em que σ é o desvio-padrão da população e n o tamanho da amostra. Aqui o erro-padrão é 2 e n = 64, então σ/√64 = 2, isto é, σ/8 = 2, e σ = 2 × 8 = 16 produtos. A ideia é inverter a fórmula: desvio-padrão populacional = erro-padrão × √n. A alternativa A é a correta.",
       "alternativas": {
-        "A": "Correta porque aplica adequadamente o procedimento analítico e determina a decisão correta do teste.",
-        "B": "Incorreta porque erra o cálculo do erro padrão da média amostral no denominador.",
-        "C": "Incorreta porque troca a regra de rejeição da cauda da distribuição probabilística.",
-        "D": "Incorreta porque utiliza graus de liberdade incorretos para a consulta tabelada.",
-        "E": "Incorreta porque não rejeita H0 em situação em que a evidência empírica exige rejeição."
+        "A": "Correta. σ = erro-padrão × √n = 2 × 8 = 16.",
+        "B": "Incorreta. 2 é o próprio erro-padrão da média, e não o desvio-padrão da população.",
+        "C": "Incorreta. 0,25 = 2/8 divide o erro-padrão por √n em vez de multiplicar.",
+        "D": "Incorreta. 138 não resulta de σ = 2 × √64 = 16.",
+        "E": "Incorreta. 8 é √64; falta multiplicar pelo erro-padrão 2."
       },
       "trecho": "estatistica/a11/s03"
     }

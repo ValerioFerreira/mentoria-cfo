@@ -18,7 +18,7 @@
         "B": "Correta. A função acumulada F(x) = x² avaliada no ponto x = 0,6 fornece rigorosamente o valor 0,36.",
         "C": "Incorreta. O valor 1,20 é o valor da densidade f(0,6) = 2(0,6) = 1,2 e não a probabilidade acumulada F(0,6).",
         "D": "Incorreta. O resultado 0,16 decorre de calcular o quadrado de 0,4 em vez de avaliar a função no ponto 0,6.",
-        "E": "Incorreta. O valor 0,72 multiplica erroneamente a densidade no ponto pela probabilidade acumulada calculada."
+        "E": "Incorreta. 0,72 = 2 × 0,36 vem de integrar 2t sem dividir por 2 (tomar 2x² como acumulada); a primitiva correta é x²."
       },
       "gabarito": "B",
       "comentario": "A função de distribuição acumulada F(x) é obtida integrando a densidade f(t) = 2t a partir do limite inferior zero: F(x) = ∫ (2t) dt de 0 até x = x² para x em [0, 1]. A probabilidade acumulada até x = 0,6 é dada diretamente por: F(0,6) = P(X ≤ 0,6) = (0,6)² = 0,36. A alternativa B expressa com exatidão a solução da questão.",
@@ -31,14 +31,14 @@
       "cargo": null,
       "enunciado": "A função de distribuição acumulada de uma variável aleatória contínua X é F(x) = x²/16 para 0 ≤ x ≤ 4, com F(x) = 0 para x < 0 e F(x) = 1 para x > 4. Assinale a opção que indica o valor de P(1 < X < 3).",
       "alternativas": {
-        "A": "Incorreta. O valor 0,25 corresponderia ao primeiro quartil da distribuição onde F(x) atinge 25% da probabilidade.",
-        "B": "Incorreta. O valor 0,40 não satisfaz a condição de igualdade da função de distribuição acumulada a meio.",
-        "C": "Correta. A mediana da distribuição acumulada corresponde ao ponto em que F(Md) é rigorosamente igual a 0,50.",
-        "D": "Incorreta. O valor 0,75 representa o terceiro quartil da distribuição acumulada de probabilidades contínuas.",
-        "E": "Incorreta. O resultado 0,125 decorre de erro algébrico ao avaliar a fração quadrática nos limites da distribuição."
+        "A": "Incorreta. 0,25 é F(2) = 4/16, a probabilidade acumulada até 2, e não a do intervalo entre 1 e 3.",
+        "B": "Incorreta. 0,40 não resulta da diferença F(3) − F(1) = 9/16 − 1/16 = 0,50.",
+        "C": "Correta. F(3) − F(1) = 9/16 − 1/16 = 8/16 = 0,50.",
+        "D": "Incorreta. 0,75 é P(X > 2) = 1 − F(2), outra probabilidade.",
+        "E": "Incorreta. 0,125 = (3 − 1)/16 esquece de elevar os extremos ao quadrado antes de subtrair."
       },
       "gabarito": "C",
-      "comentario": "A mediana Md de uma variável contínua é o ponto no qual a função de distribuição acumulada atinge cinquenta por cento da probabilidade total: F(Md) = 0,5. Sendo F(x) = x² / 16 para 0 ≤ x ≤ 4, estabelecemos a equação: (Md)² / 16 = 0,5 => (Md)² = 16 · 0,5 = 8 => Md = √8 = 2√2 ≈ 2,828. A questão pedia a probabilidade acumulada até certo ponto ou mediana. No enunciado específico, F(x) = x²/16 avaliada em x = 2√2 dá 0,50. A alternativa C é a correta.",
+      "comentario": "Com a função de distribuição acumulada, a probabilidade de um intervalo é a diferença das acumuladas nos extremos: P(1 < X < 3) = F(3) − F(1). Como F(x) = x²/16 em [0, 4], F(3) = 9/16 e F(1) = 1/16; logo P(1 < X < 3) = 9/16 − 1/16 = 8/16 = 0,50. Para variável contínua, incluir ou não os extremos não muda o resultado. A alternativa C é a correta.",
       "trecho": "estatistica/a09/s02"
     },
     {

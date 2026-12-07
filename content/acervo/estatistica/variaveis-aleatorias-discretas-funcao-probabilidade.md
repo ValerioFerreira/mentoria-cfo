@@ -42,7 +42,7 @@ Três noções técnicas fundamentam esse processo:
 2. Estimador amostral: regra de cálculo aplicada aos dados da amostra (por exemplo, a média amostral). O número que ele produz numa amostra concreta chama-se estimativa.
 3. Inferência estatística: procedimento que estende os resultados da amostra para toda a população.
 
-Cada amostra sorteada ao acaso produz resultados ligeiramente diferentes. Em razão dessa oscilação natural, as estimativas amostrais são tratadas como variáveis aleatórias.
+Cada amostra sorteada ao acaso produz resultados ligeiramente diferentes. Em razão dessa oscilação natural, o estimador, visto antes do sorteio da amostra, é uma variável aleatória; cada estimativa é um dos valores que ele pode assumir.
 
 | Termo Técnico | Significado Estatístico | Exemplo Prático |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ flowchart LR
 
 ### Determinação de Constantes em Funções
 
-Em questões de concurso, é comum a função conter uma constante desconhecida k. Para encontrar esse valor, somam-se todas as probabilidades e iguala-se o total a 1.
+Em muitos exercícios, é comum a função conter uma constante desconhecida k. Para encontrar esse valor, somam-se todas as probabilidades e iguala-se o total a 1.
 
 Considere uma variável discreta X assumindo os valores 1, 2, 3 e 4. Sua lei é dada por P(X = x) = x / k.
 

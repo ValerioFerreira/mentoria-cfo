@@ -54,7 +54,7 @@ O numerador mede a covariabilidade residual entre X e Y após subtrair a parcela
 ### Interpretação Prática dos Resultados
 
 Comparar a correlação simples `rXY` com a correlação parcial `rXY,Z` revela a dinâmica real:
-1. **Redução Acentuada**: Se `rXY` for alto e `rXY,Z` for próximo de zero, a relação original era puramente **espúria**.
+1. **Redução Acentuada**: Se `rXY` for alto e `rXY,Z` for próximo de zero, a relação passa toda por Z: ou era **espúria** (Z causa X e Y), ou Z é uma variável **mediadora** (X age sobre Y por meio de Z). O número sozinho não distingue os dois casos; quem decide é o conhecimento do fenômeno.
 2. **Manutenção do Valor**: Se `rXZ = 0` e `rYZ = 0`, a correlação parcial iguala-se à correlação simples: `rXY,Z = rXY`.
 3. **Efeito Supressor**: A correlação simples pode ser nula, mas a parcial tornar-se forte após controlar Z.
 
@@ -89,12 +89,12 @@ Em uma série de chamados de emergência registrados por hora, por exemplo, os m
 
 | Tipo de Autocorrelação | Padrão Visual da Série | Significado Operacional | Implicação em Modelos |
 |---|---|---|---|
-| **Positiva Forte** | Curva suave e persistente | Inércia ou sazonalidade climática | Subestima variância dos erros |
-| **Negativa Forte** | Dentes de serra alternados | Alternância periódica forçada | Superestima variância dos erros |
-| **Nula** | Flutuações sem padrão aparente | Ausência de associação linear (não necessariamente independência) | Atende à premissa de erros não correlacionados de Gauss-Markov |
+| **Positiva Forte** | Curva suave e persistente | Inércia ou sazonalidade climática | Erros-padrão de MQO tendem a ficar subestimados (sobretudo se o regressor também tiver autocorrelação positiva) |
+| **Negativa Forte** | Dentes de serra alternados | Alternância periódica forçada | Erros-padrão de MQO podem ficar superestimados (o efeito depende também do regressor) |
+| **Nula** | Flutuações sem padrão aparente | Ausência de associação linear (não necessariamente independência) | Atende à premissa de erros não correlacionados de Gauss-Markov (as demais, como média zero e variância constante, são verificadas à parte) |
 
 > [!atencao]
-> Na regressão linear, os resíduos devem ser mutuamente independentes. A presença de autocorrelação nos resíduos viola as premissas clássicas. Se tivéssemos correlação serial nos erros, os testes t e F perderiam validade estatística.
+> Na regressão linear, a premissa vale para os **erros** do modelo: devem ser não correlacionados (no modelo clássico normal, independentes). Os resíduos ajustados servem para verificar essa premissa, embora nunca sejam exatamente independentes. Autocorrelação clara nos resíduos indica que a premissa foi violada. Se tivéssemos correlação serial nos erros, os testes t e F perderiam validade estatística.
 
 ## Propriedades Algébricas sob Transformações Lineares
 
@@ -125,7 +125,7 @@ O valor absoluto de r nunca se altera: `|r(U, V)| = |r(X, Y)|`.
 
 ## Simplificação de Cálculos por Mudança de Escala e Origem
 
-As bancas de concurso costumam trazer valores grandes para dificultar as contas. O candidato experiente simplifica os dados antes de calcular.
+Enunciados com valores grandes tornam as contas trabalhosas. Vale simplificar os dados antes de calcular.
 
 Considere, por exemplo, os litros de água gastos (X) e o tempo de combate em minutos (Y) de cinco ocorrências:
 - `X = {400, 402, 403, 405, 406}`
@@ -178,7 +178,7 @@ flowchart TD
     B --> B2["Fórmula: (rXY - rXZ·rYZ) / √[(1-rXZ²)(1-rYZ²)]"]
 
     C --> C1["Associação da série com defasagem k"]
-    C --> C2["Testa independência dos resíduos"]
+    C --> C2["Verifica autocorrelação dos resíduos"]
 
     D --> D1["Soma de constante: preserva r"]
     D --> D2["Mesmo sinal multiplicativo: preserva r"]
@@ -196,7 +196,7 @@ flowchart TD
 ### Para fixar
 
 - A correlação parcial mede a associação líquida entre duas variáveis após controlar uma terceira grandeza.
-- A queda acentuada da correlação parcial em relação à simples indica relação originariamente espúria.
+- A queda acentuada da correlação parcial em relação à simples indica relação espúria ou mediada pela variável de controle.
 - Se a variável de controle for não correlacionada com as demais, a correlação parcial iguala-se à simples.
 - A autocorrelação serial avalia a dependência linear de uma mesma série temporal defasada no tempo.
 - A ausência de autocorrelação nos resíduos é pressuposto obrigatório para a validade dos testes da regressão.

@@ -97,7 +97,7 @@ flowchart LR
 
 ## O Teste F de Snedecor para Comparação de Duas Variâncias
 
-A comparação da dispersão entre duas populações normais independentes investiga se ambos os processos possuem variabilidade equivalente. Esse procedimento é o teste prévio de homocedasticidade obrigatório antes de comparar médias amostrais.
+A comparação da dispersão entre duas populações normais independentes investiga se ambos os processos possuem variabilidade equivalente. Esse teste costuma ser usado para decidir se cabe o teste t com variância combinada na comparação de duas médias. Ele não é obrigatório: com variâncias conhecidas, amostras pareadas ou o teste de Welch (que não supõe variâncias iguais), a comparação de médias dispensa o teste F, e muitos autores preferem usar Welch diretamente, porque o teste F é sensível à falta de normalidade.
 
 A hipótese nula estabelece que as variâncias populacionais σ₁² e σ₂² são rigorosamente iguais:
 
@@ -169,8 +169,8 @@ O p-valor define-se como a probabilidade de obter uma estatística de teste tão
 P-Valor = P(Estatística tão ou mais extrema que a observada | H0 é verdadeira).
 
 A regra universal de julgamento por p-valor expressa-se de maneira direta e uniforme para qualquer teste estatístico:
-- Se P-Valor < alfa: rejeita-se terminantemente a hipótese nula H0. O resultado amostral é estatisticamente significante ao nível alfa. Há forte evidência empírica contra a nulidade.
-- Se P-Valor >= alfa: não se rejeita a hipótese nula H0. O teste é classificado como não significante ao nível alfa. Os dados amostrais são perfeitamente compatíveis com a premissa de H0.
+- Se P-Valor < alfa: rejeita-se a hipótese nula H0. O resultado amostral é estatisticamente significante ao nível alfa: há evidência contra H0 nesse nível.
+- Se P-Valor >= alfa: não se rejeita a hipótese nula H0. O teste é classificado como não significante ao nível alfa. Os dados amostrais são compatíveis com H0, o que não prova que H0 seja verdadeira.
 
 ```mermaid Regra de decisão universal pelo p-valor
 flowchart TD
@@ -194,7 +194,7 @@ Nas distribuições simétricas, como a curva normal padrão Z e a distribuiçã
 
 P-Valor_bilateral = 2 × P-Valor_unilateral.
 
-Essa propriedade é explorada com frequência por bancas avaliadoras. Se uma pesquisa unilateral apresentou p-valor de 0,03, o mesmo conjunto de dados submetido a um teste bilateral produzirá p-valor de 0,06. Se o pesquisador fixou o nível de significância alfa em 5% (0,05), ele rejeitaria a hipótese nula no formato unilateral (0,03 < 0,05), mas não rejeitaria H0 no modelo bilateral (0,06 > 0,05).
+Essa propriedade aparece com frequência em exercícios. Se uma pesquisa unilateral apresentou p-valor de 0,03, o mesmo conjunto de dados submetido a um teste bilateral produzirá p-valor de 0,06. Se o pesquisador fixou o nível de significância alfa em 5% (0,05), ele rejeitaria a hipótese nula no formato unilateral (0,03 < 0,05), mas não rejeitaria H0 no modelo bilateral (0,06 > 0,05).
 
 > [!atencao]
 > Cuidado com equívocos conceituais comuns em enunciados de prova:
@@ -204,17 +204,17 @@ Essa propriedade é explorada com frequência por bancas avaliadoras. Se uma pes
 
 | Indicador de P-Valor | Magnitude do Valor | Decisão ao Nível de 5% | Interpretação Pericial |
 |---|---|---|---|
-| p < 0,001 | Extremamente baixo | Rejeição enfática de H0 | Evidência contra H0 é avassaladora |
-| 0,001 <= p < 0,01 | Muito baixo | Rejeita H0 com facilidade | Evidência empírica muito forte |
+| p < 0,001 | Extremamente baixo | Rejeita H0 | Evidência muito forte contra H0 |
+| 0,001 <= p < 0,01 | Muito baixo | Rejeita H0 | Evidência forte contra H0 |
 | 0,01 <= p < 0,05 | Baixo | Rejeita H0 ao nível de 5% | Evidência significante contra a nulidade |
 | 0,05 <= p < 0,10 | Limítrofe | Não rejeita a 5% (rejeitaria a 10%) | Evidência marginal ou inconclusiva |
-| p >= 0,10 | Elevado | Não rejeita H0 | Dados plenamente compatíveis com H0 |
+| p >= 0,10 | Elevado | Não rejeita H0 | Dados compatíveis com H0 (o que não prova H0) |
 
 ## Interpretação Prática do P-Valor em Laudos Periciais
 
 Na elaboração de laudos periciais criminais e relatórios técnicos, a declaração isolada de que a hipótese foi rejeitada revela-se insuficiente. O Ministério Público, juízes e autoridades administrativas exigem a quantificação exata da margem de segurança probatória. A apresentação do p-valor fornece essa transparência analítica.
 
-Um p-valor extremamente reduzido (por exemplo, p = 0,0004) significa que, se H0 fosse verdadeira (isto é, se só houvesse flutuação aleatória), a probabilidade de observar divergências tão grandes ou maiores que as apuradas seria de apenas quatro em dez mil. Não é a probabilidade de as divergências se deverem ao acaso nem a de H0 ser verdadeira. Tal constatação é evidência forte contra H0 e sustenta a recusa de um lote de equipamentos, ao lado do tamanho da diferença encontrada. Em contrapartida, um p-valor limítrofe (como p = 0,048 em face de alfa = 0,05) alerta o comando de que a decisão de rejeição situa-se na fronteira da incerteza, recomendando a coleta de amostras suplementares para confirmação conclusiva.
+Um p-valor extremamente reduzido (por exemplo, p = 0,0004) significa que, se H0 fosse verdadeira (isto é, se só houvesse flutuação aleatória), a probabilidade de observar divergências tão grandes ou maiores que as apuradas seria de apenas quatro em dez mil. Não é a probabilidade de as divergências se deverem ao acaso nem a de H0 ser verdadeira. Tal constatação é evidência forte contra H0 e sustenta a recusa de um lote de equipamentos, ao lado do tamanho da diferença encontrada. Em contrapartida, um p-valor limítrofe (como p = 0,048 em face de alfa = 0,05) alerta que a decisão de rejeição está na fronteira e pede cautela: relate o p-valor e o tamanho da diferença. Coletar mais dados e repetir o teste só porque o resultado ficou limítrofe aumenta a chance de erro tipo I; uma confirmação deve vir de nova amostra, independente e planejada antes.
 
 ## Exercício Resolvido: Teste F e P-Valor Passo a Passo
 

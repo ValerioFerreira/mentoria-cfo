@@ -10,26 +10,26 @@
     {
       "id": "mentoria_mcn_estatistica_298_54e7d0",
       "gabarito": "B",
-      "comentario": "Uma variável aleatória discreta binomial com parâmetros n = 100 e probabilidade de sucesso p = 0,50 apresenta média μ = n × p = 100 × 0,50 = 50 e variância σ ao quadrado = n × p × q = 100 × 0,50 × 0,50 = 25, com desvio padrão igual a 5. Pelo Teorema Central do Limite, ela pode ser aproximada com altíssima fidelidade por uma normal N(50, 25).",
+      "comentario": "Uma binomial com n = 100 e p = 0,5 tem média μ = n · p = 100 · 0,5 = 50 e variância σ² = n · p · q = 100 · 0,5 · 0,5 = 25 (desvio-padrão 5). Como n é grande e p não está perto de 0 nem de 1 (n · p = n · q = 50), a binomial é bem aproximada pela normal com a mesma média e a mesma variância: N(50; 25). A alternativa B é a correta.",
       "alternativas": {
-        "A": "Incorreta ao indicar variância igual a 50 desconsiderando a multiplicação pelo fator q.",
-        "B": "Correta ao apresentar com precisão a média 50 e o desvio padrão 5 da aproximação normal.",
-        "C": "Incorreta ao sugerir que a aproximação normal é inválida para probabilidades iguais a 0,50.",
-        "D": "Incorreta ao calcular o desvio padrão como a raiz quadrada da média em vez da variância.",
-        "E": "Incorreta ao afirmar que a distribuição binomial aproxima-se de um modelo uniforme contínuo."
+        "A": "Incorreta. 0,5 é a probabilidade p, não a média; a média é n · p = 50.",
+        "B": "Correta. Média n · p = 50 e variância n · p · q = 25.",
+        "C": "Incorreta. 100 é o número de ensaios n; a média é n · p = 50.",
+        "D": "Incorreta. A variância 50 esquece o fator q: n · p · q = 100 · 0,5 · 0,5 = 25.",
+        "E": "Incorreta. 5 é o desvio-padrão; na notação N(média; variância), o segundo parâmetro é 25."
       },
       "trecho": "estatistica/a10/s06"
     },
     {
       "id": "mentoria_mcn_estatistica_301_ccb931",
       "gabarito": "B",
-      "comentario": "A aproximação da distribuição binomial pela normal contínua fundamenta-se no Teorema Central do Limite e exige a aplicação da correção de continuidade para ajustar a base das barras discretas de largura unitária. A aproximação atinge qualidade técnica satisfatória quando o tamanho amostral n é suficientemente grande e o produto n × o mínimo entre p e q supera cinco unidades.",
+      "comentario": "A aproximação da binomial pela normal funciona bem quando n é grande e p não está perto de 0 nem de 1; um critério usual é n · p ≥ 5 e n · (1 − p) ≥ 5 (alguns autores pedem 10). A normal aproximadora usa a média n · p e a variância n · p · (1 − p) da binomial, e, por passar de uma variável discreta para uma contínua, recomenda-se a correção de continuidade (somar ou subtrair 0,5). A alternativa B é a correta.",
       "alternativas": {
-        "A": "Incorreta ao afirmar que a correção de continuidade é desnecessária em variáveis discretas.",
-        "B": "Correta ao validar os critérios de aplicabilidade e a necessidade da correção de continuidade.",
-        "C": "Incorreta por exigir que a probabilidade p seja nula para que a convergência normal se verifique.",
-        "D": "Incorreta ao asseverar que a aproximação normal só pode ser realizada para amostras com n menor que dez.",
-        "E": "Incorreta ao indicar que a variância da normal aproximadora é igual ao tamanho amostral n."
+        "A": "Incorreta. p = 0,5 dá a melhor simetria, mas não é exigido; basta que p não esteja perto de 0 nem de 1, com n grande.",
+        "B": "Correta. n grande e p longe de 0 e de 1 fazem n · p e n · (1 − p) grandes o bastante.",
+        "C": "Incorreta. n pequeno com p perto de 0 é o caso em que a binomial é muito assimétrica; ali a aproximação de Poisson é a indicada (com n grande).",
+        "D": "Incorreta. A aproximação troca uma distribuição discreta por uma contínua; os saltos não são preservados, por isso se usa a correção de continuidade.",
+        "E": "Incorreta. A normal aproximadora é definida justamente pela média n · p e pela variância n · p · (1 − p) da binomial."
       },
       "trecho": "estatistica/a10/s06"
     },
@@ -38,11 +38,11 @@
       "gabarito": "D",
       "comentario": "O Teorema Central do Limite estabelece que a soma ou a média amostral de n variáveis aleatórias independentes e identicamente distribuídas tende a uma distribuição normal conforme n cresce, independentemente da distribuição de origem da população, desde que esta possua média e variância finitas. A convergência consagrada pelo teorema opera formalmente em distribuição.",
       "alternativas": {
-        "A": "Incorreta ao exigir que a população original seja obrigatoriamente normal para a validade do teorema.",
-        "B": "Incorreta por afirmar que a variância da média amostral aumenta à medida que a amostra cresce.",
-        "C": "Incorreta ao estabelecer que o teorema só possui validade para variáveis que sigam distribuição de Poisson.",
-        "D": "Correta ao enunciar a convergência assintótica em distribuição da média amostral para a normal.",
-        "E": "Incorreta ao sugerir que o Teorema Central do Limite se aplica apenas a variáveis aleatórias contínuas."
+        "A": "Incorreta. O teorema vale para populações de qualquer forma com variância finita; população normal só torna a média exatamente normal para qualquer n.",
+        "B": "Incorreta. A normalidade é aproximada e vale para n grande; só é exata se a população já for normal.",
+        "C": "Incorreta. A variância da média amostral é σ²/n, que diminui quando n cresce.",
+        "D": "Correta. Para n grande, a média de variáveis independentes e de mesma distribuição (com variância finita) é aproximadamente normal.",
+        "E": "Incorreta. A esperança da média amostral é μ; σ/√n é o seu desvio-padrão (erro-padrão)."
       },
       "trecho": "estatistica/a10/s06"
     }

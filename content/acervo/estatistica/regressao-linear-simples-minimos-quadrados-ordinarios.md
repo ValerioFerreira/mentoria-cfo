@@ -74,8 +74,9 @@ Para que os estimadores obtidos pelo método dos mínimos quadrados possuam prop
 3. **Ausência de Autocorrelação (Não-Correlação Serial)**: Os erros associados a observações distintas são linearmente independentes:
    `Cov(εi, εj | Xi, Xj) = 0` para todo i ≠ j.
    A violação dessa premissa caracteriza a presença de **autocorrelação residual**.
-4. **Exogeneidade Estrita**: A variável explicativa X não é correlacionada com o termo de erro estocástico:
+4. **Exogeneidade (X não correlacionada com o erro)**: A variável explicativa X não é correlacionada com o termo de erro estocástico:
    `Cov(Xi, εi) = 0`
+   Essa é a forma fraca. A **exogeneidade estrita** é mais exigente: pede `E(εi | X1, …, Xn) = 0` para todas as observações, o que já implica a não correlação.
 5. **Normalidade dos Erros**: Para fins de inferência exata em pequenas amostras (testes t e F), supõe-se que os erros sigam distribuição normal:
    `εi ~ Normal(0, σ²)`
 
@@ -86,7 +87,7 @@ Para que os estimadores obtidos pelo método dos mínimos quadrados possuam prop
 |---|---|---|---|
 | Média zero | `E(εi) = 0` | Intercepto absorve o viés sistemático | Viés de especificação |
 | Variância constante | `Var(εi) = σ²` | MQO perde eficiência; testes t/F falham | Heterocedasticidade |
-| Erros não correlacionados | `Cov(εi, εj) = 0 (i≠j)` | Variância dos coeficientes é subestimada | Autocorrelação serial |
+| Erros não correlacionados | `Cov(εi, εj) = 0 (i≠j)` | MQO perde eficiência e os erros-padrão usuais ficam viesados (em geral subestimados com autocorrelação positiva) | Autocorrelação serial |
 | Exogeneidade | `Cov(Xi, εi) = 0` | Coeficientes tornam-se viesados e inconsistentes | Endogeneidade |
 | Normalidade | `εi ~ N(0, σ²)` | Testes t e F não são exatos em amostras curtas | Não-normalidade |
 
@@ -148,7 +149,7 @@ Para resolver exercícios manuais em concursos, utilizam-se duas fórmulas alter
 
 | Variante da Fórmula de b | Expressão Matemática | Quando Utilizar em Prova |
 |---|---|---|
-| **Covariância e Variância** | `b = Cov(X, Y) / Var(X)` | Quando a banca já fornece as variâncias prontas |
+| **Covariância e Variância** | `b = Cov(X, Y) / Var(X)` | Quando o enunciado já fornece as variâncias prontas |
 | **Correlação de Pearson** | `b = r · (sY / sX)` | Quando o coeficiente r e os desvios padrão são conhecidos |
 | **Com Médias Amostrais** | `b = [ΣXY - n·X̄·Ȳ] / [ΣX² - n·(X̄)²]` | Quando as médias amostrais são números inteiros |
 | **Somatórios Brutos** | `b = [n·ΣXY - (ΣX)(ΣY)] / [n·ΣX² - (ΣX)²]` | Quando a questão traz tabela de somatórios da amostra |
@@ -282,7 +283,7 @@ Observe que no numerador utiliza-se o produto bruto `ΣXY`, e no denominador uti
 
 ## Exercício Resolvido Passo a Passo
 
-O domínio prático dos cálculos numéricos de mínimos quadrados é indispensável para aprovação.
+O exercício a seguir percorre todos os cálculos de mínimos quadrados.
 
 > [!resolvido]
 > **Questão (Inédita)**
@@ -357,7 +358,7 @@ flowchart TD
 | **Intercepto a** | `a = Ȳ - b·X̄` | Valor previsto quando X é nulo |
 | **Ponto Médio** | `(X̄, Ȳ) pertence à reta` | A reta sempre intercepta as médias das variáveis |
 | **Soma dos Resíduos** | `Σei = 0` | Resíduos somam zero no modelo com intercepto |
-| **Reta pela Origem** | `b = ΣXY / ΣX²` | Intercepto zero; resíduos NÃO somam zero |
+| **Reta pela Origem** | `b = ΣXY / ΣX²` | Intercepto zero; resíduos não somam, necessariamente, zero |
 
 ### Para fixar
 
@@ -367,7 +368,7 @@ flowchart TD
 - O coeficiente angular b possui o mesmo sinal do coeficiente de correlação r e é calculado por `b = r · (sY / sX)`.
 - O intercepto a é dado por `a = Ȳ - b · X̄`, garantindo que a reta de regressão passe sempre pelo centróide `(X̄, Ȳ)`.
 - No modelo clássico com intercepto, a soma dos resíduos ordinários é estritamente nula: `Σei = 0`.
-- A média dos valores ajustados pela regressão coincide perfeitamente com a média dos valores reais observados: `Ȳ̂ = Ȳ`.
+- No modelo com intercepto, a média dos valores ajustados coincide com a média dos valores observados: `Ȳ̂ = Ȳ`.
 - Os resíduos ordinários são ortogonais à variável explicativa X (`ΣXi · ei = 0`) e aos valores ajustados Ŷ.
 - O estimador não viesado da variância do erro residual consome dois graus de liberdade: `s² = SQR / (n - 2)`.
 - Na regressão pela origem (`Ŷ = b · X`), o coeficiente é `b = ΣXY / ΣX²` e a soma dos resíduos não é obrigatoriamente zero.
