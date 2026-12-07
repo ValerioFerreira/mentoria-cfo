@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Divulgação · PDFs CFO BM</title>
+<style>
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../material/prontidao/fonts/BarlowCondensed-Bold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("../material/prontidao/fonts/BarlowCondensed-ExtraBold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("../material/prontidao/fonts/BarlowCondensed-SemiBold.ttf"); }
+@font-face { font-family: "Public Sans"; font-weight: 100 900; src: url("../material/prontidao/fonts/PublicSans-VF.ttf"); }
+:root {
+  --ink: #0e1b2e; --ink-2: #172a45; --primary: #d4301f; --gold: #e9a90c;
+  --bg: #edf0f4; --surface: #fff; --muted: #5b6778;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #888; font-family: "Public Sans", sans-serif; }
+.art { width: 1080px; height: 1350px; position: relative; overflow: hidden; margin: 0 0 40px; }
+.display { font-family: "Barlow Condensed", sans-serif; line-height: .9; }
+.ia { background: linear-gradient(100deg, var(--primary) 10%, var(--gold) 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand { display: flex; align-items: center; gap: 22px; }
+.brand .tile { width: 96px; height: 96px; background: #fff; border-radius: 22px; display: grid; place-items: center; }
+.brand .tile img { height: 80px; }
+.brand .name { font-family: "Barlow Condensed"; font-weight: 800; font-size: 54px; letter-spacing: .5px; }
+.brand .sub { font-family: "Barlow Condensed"; font-weight: 600; font-size: 24px; letter-spacing: 5px; text-transform: uppercase; opacity: .7; }
+.tape { position: absolute; height: 74px; background: repeating-linear-gradient(-45deg, var(--primary) 0 34px, #fff 34px 68px); }
+.site { font-weight: 600; font-size: 26px; letter-spacing: 1px; }
+
+/* ---------- A · Capa (escuro, fita de prontidão) ---------- */
+#a { background: var(--ink); color: #fff; }
+#a .brand { position: absolute; left: 80px; top: 80px; }
+#a .kicker { position: absolute; left: 80px; top: 420px; font-family: "Barlow Condensed"; font-weight: 700; font-size: 34px; letter-spacing: 10px; color: var(--gold); text-transform: uppercase; }
+#a h1 { position: absolute; left: 76px; top: 470px; font-weight: 800; font-size: 210px; }
+#a h1 small { display: block; font-size: 120px; color: #fff; opacity: .92; }
+#a .tape { left: -60px; width: 1300px; top: 960px; transform: rotate(-7deg); }
+#a .mascot { position: absolute; right: 30px; top: 330px; width: 470px; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); }
+#a .foot { position: absolute; left: 80px; right: 80px; bottom: 80px; display: flex; justify-content: space-between; align-items: center; border-top: 2px solid rgba(255,255,255,.18); padding-top: 34px; }
+#a .chip { font-family: "Barlow Condensed"; font-weight: 700; font-size: 30px; letter-spacing: 4px; text-transform: uppercase; border: 3px solid var(--gold); color: var(--gold); padding: 10px 22px; border-radius: 10px; }
+
+/* ---------- B · Leque de capas (claro) ---------- */
+#b { background: var(--bg); color: var(--ink); }
+#b .brand { position: absolute; left: 80px; top: 80px; }
+#b .brand .tile { box-shadow: 0 6px 20px rgba(14,27,46,.12); }
+#b h1 { position: absolute; left: 80px; top: 225px; font-weight: 800; font-size: 132px; }
+#b h1 .red { color: var(--primary); }
+#b .fan { position: absolute; left: 0; right: 0; top: 560px; height: 620px; }
+#b .fan img { position: absolute; left: 395px; top: 0; width: 290px; border-radius: 8px; box-shadow: 0 24px 50px rgba(14,27,46,.30); transform-origin: 50% 230%; border: 1px solid rgba(14,27,46,.08); }
+#b .fan .l2 { transform: rotate(-25deg); z-index: 1; }
+#b .fan .l1 { transform: rotate(-13deg); z-index: 2; }
+#b .fan .m  { transform: rotate(0deg) translateY(-24px); z-index: 5; box-shadow: 0 34px 70px rgba(14,27,46,.45); }
+#b .fan .r1 { transform: rotate(13deg); z-index: 2; }
+#b .fan .r2 { transform: rotate(25deg); z-index: 1; }
+#b .foot { position: absolute; left: 80px; right: 80px; bottom: 70px; display: flex; justify-content: space-between; align-items: center; }
+#b .pill { background: var(--ink); color: #fff; font-family: "Barlow Condensed"; font-weight: 700; font-size: 38px; letter-spacing: 3px; text-transform: uppercase; padding: 18px 34px; border-radius: 999px; }
+#b .pill b { color: var(--gold); }
+
+/* ---------- C · Número grande (vermelho) ---------- */
+#c { background: var(--primary); color: #fff; }
+#c .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.14) 2px, transparent 2px); background-size: 36px 36px; }
+#c .brand { position: absolute; left: 80px; top: 80px; }
+#c .kick { position: absolute; left: 84px; top: 280px; font-family: "Barlow Condensed"; font-weight: 700; font-size: 40px; letter-spacing: 10px; text-transform: uppercase; color: var(--ink); }
+#c .big { position: absolute; left: 66px; top: 340px; font-weight: 800; font-size: 520px; line-height: .8; letter-spacing: -6px; }
+#c .pdfs { position: absolute; left: 82px; top: 760px; font-weight: 800; font-size: 150px; }
+#c .cfo { position: absolute; left: 82px; top: 920px; font-family: "Barlow Condensed"; font-weight: 700; font-size: 64px; letter-spacing: 4px; background: var(--ink); padding: 8px 26px 4px; border-radius: 10px; text-transform: uppercase; }
+#c .mascot { position: absolute; right: 20px; bottom: 120px; width: 440px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.35)); }
+#c .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; background: var(--ink); display: flex; align-items: center; justify-content: space-between; padding: 0 80px; }
+#c .bar span { font-family: "Barlow Condensed"; font-weight: 700; font-size: 34px; letter-spacing: 5px; text-transform: uppercase; color: var(--gold); }
+</style>
+</head>
+<body>
+
+<section class="art" id="a">
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div><div class="name">Missão Mentor<span class="ia">IA</span></div></div></div>
+  <div class="kicker">Já disponíveis</div>
+  <h1 class="display">PDFs<small style="text-transform:uppercase">do CFO BM</small></h1>
+  <img class="mascot" src="../material/prontidao/mascote/chama/missao-cumprida.png" alt="">
+  <div class="tape"></div>
+  <div class="foot"><span class="chip">Material exclusivo</span><span class="site">missaomentoria.com.br</span></div>
+</section>
+
+<section class="art" id="b">
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div><div class="name">Missão Mentor<span class="ia">IA</span></div></div></div>
+  <h1 class="display"><span style="text-transform:uppercase">Os</span> PDFs <span style="text-transform:uppercase">do</span><br><span class="red">CFO BM</span> <span style="text-transform:uppercase">chegaram</span></h1>
+  <div class="fan">
+    <img class="l2" src="p2.png" alt=""><img class="l1" src="p1.png" alt=""><img class="r2" src="p4.png" alt=""><img class="r1" src="p3.png" alt=""><img class="m" src="c1.png" alt="">
+  </div>
+  <div class="foot"><span class="pill">Já no seu <b>plano</b></span><span class="site">missaomentoria.com.br</span></div>
+</section>
+
+<section class="art" id="c">
+  <div class="grid"></div>
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div><div class="name">Missão Mentor<span style="color:var(--ink)">IA</span></div></div></div>
+  <div class="kick">Já disponíveis</div>
+  <div class="big display">102</div>
+  <div class="pdfs display">PDFs</div>
+  <div class="cfo">CFO BM</div>
+  <img class="mascot" src="../material/prontidao/mascote/chama/missao-cumprida.png" alt="">
+  <div class="bar"><span>Material exclusivo</span><span>missaomentoria.com.br</span></div>
+</section>
+
+</body>
+</html>

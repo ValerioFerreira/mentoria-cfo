@@ -49,6 +49,16 @@ let acervoLoaded = false;
 
 export const acervoEnabled = () => process.env.MATERIAL_ACERVO === "on";
 
+/**
+ * Concursos que já recebem os PDFs do acervo (lançamento por concurso). Os demais seguem com os volumes, mesmo que o
+ * índice traga PDFs para eles (o CFOA e o PCPE ainda têm PDFs não montados). MATERIAL_ACERVO_CONCURSOS sobrepõe a lista.
+ */
+export const ACERVO_CONTESTS_DEFAULT = ["CBMPE_OFICIAL", "CBMPE_COMBO"];
+export function acervoContests(): string[] {
+  const env = process.env.MATERIAL_ACERVO_CONCURSOS?.trim();
+  return env ? env.split(",").map((s) => s.trim()).filter(Boolean) : ACERVO_CONTESTS_DEFAULT;
+}
+
 function loadAcervo() {
   if (acervoLoaded) return;
   acervoLoaded = true;
@@ -70,7 +80,9 @@ function loadAcervo() {
         });
       }
     }
+    const liberados = new Set(acervoContests());
     for (const [k, ids] of Object.entries(raw.concursos)) {
+      if (!liberados.has(k)) continue;
       acervoByContest.set(k, ids.filter((id) => raw.pdfs[id]).map((id) => ({ pdfId: `acervo/${id}`, pdf: raw.pdfs[id] })));
     }
   } catch {

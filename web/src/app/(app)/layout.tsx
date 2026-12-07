@@ -4,7 +4,9 @@ import { AppearanceMenu } from "@/components/appearance-menu";
 import { AppNav, type NavItem } from "@/components/app-nav";
 import { PdfNewsModal } from "@/components/pdf-news-modal";
 import { TimerWidget } from "@/components/timer-widget";
-import { PDF_NOTICE, pdfNoticePending } from "@/lib/notices";
+import { CFO_BM_PDF_NOTICE, PDF_NOTICE, cfoBmPdfNoticePending, pdfNoticePending } from "@/lib/notices";
+import { CfoBmPdfModal } from "@/components/cfo-bm-pdf-modal";
+import { db } from "@/lib/db";
 import { requireUser } from "@/lib/auth/dal";
 import { getTheme } from "@/lib/theme";
 import { getUserContestSubtitle } from "@/lib/user-contest";
@@ -74,6 +76,10 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
   const name = user.name ?? user.email;
   // aviso dos PDFs próprios: uma vez, no primeiro acesso depois da atualização, para quem tem plano do CFOA
   const showPdfNotice = canAccessCore && user.role === "USER" && !user.isPartner && (await pdfNoticePending(user.id));
+  // lançamento dos PDFs do CFO BM (acervo): uma vez, para quem estuda para o CFO BM; não disputa a tela com o aviso acima
+  const showCfoBmNotice =
+    !showPdfNotice && canAccessCore && user.role === "USER" && !user.isPartner && (await cfoBmPdfNoticePending(user.id, user.email));
+  const needsCpf = showCfoBmNotice && !(await db.user.findUnique({ where: { id: user.id }, select: { cpf: true } }))?.cpf;
 
   const who = (
     <div className="space-y-2">
@@ -132,6 +138,7 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
       </div>
       <TimerWidget />
       {showPdfNotice && <PdfNewsModal noticeId={PDF_NOTICE} />}
+      {showCfoBmNotice && <CfoBmPdfModal noticeId={CFO_BM_PDF_NOTICE} needsCpf={needsCpf} />}
     </>
   );
 }
