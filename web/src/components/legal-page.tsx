@@ -70,7 +70,15 @@ export function LegalFooter() {
         </Link>
       </nav>
       <p className="mt-2">
-        {LEGAL.brand} · {LEGAL.companyName} · CNPJ {LEGAL.cnpj}
+        Desenvolvido pela{" "}
+        <a
+          href={LEGAL.developer.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold underline-offset-2 hover:text-text hover:underline"
+        >
+          {LEGAL.developer.name}
+        </a>
       </p>
     </footer>
   );

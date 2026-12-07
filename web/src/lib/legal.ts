@@ -15,6 +15,8 @@ export const LEGAL = {
   minAge: 16,
   /** Prazo de guarda dos dados depois do encerramento da conta ou do fim do acesso, em meses. */
   retentionMonths: 12,
+  /** Crédito do rodapé (empresa que desenvolve o sistema). */
+  developer: { name: "SaferCode Softwares", url: "https://www.safercode.com.br" },
   forum: "Comarca do Recife, Estado de Pernambuco",
   updatedAt: "19 de novembro de 2026",
 } as const;
