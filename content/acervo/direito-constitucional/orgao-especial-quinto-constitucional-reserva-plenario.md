@@ -37,7 +37,7 @@ flowchart LR
     C --- F["Continuidade da tutela<br>Tutela cautelar ininterrupta"]
 ```
 
-Complementando essa sistemática, o art. 93, XV, determina que a distribuição de todos os processos e feitos judiciais seja realizada de forma imediata em todos os graus de jurisdição, impedindo a retenção discricionária de autos nas secretarias de distribuição. Por sua vez, o art. 93, XIV, autoriza que os servidores das secretarias e cartórios pratiquem atos de mero expediente sem caráter decisório por delegação do magistrado titular, tais como juntada de petições, emissão de certidões e remessa de intimações rotineiras.
+Complementando essa sistemática, o art. 93, XV, determina que a distribuição de todos os processos e feitos judiciais seja realizada de forma imediata em todos os graus de jurisdição, impedindo a retenção discricionária de autos nas secretarias de distribuição. Por sua vez, o art. 93, XIV, autoriza que os servidores das secretarias e cartórios pratiquem atos de administração e atos de mero expediente sem caráter decisório por delegação do magistrado titular, tais como juntada de petições, emissão de certidões e remessa de intimações rotineiras.
 
 ## O Órgão Especial nos Tribunais (CF, art. 93, XI)
 

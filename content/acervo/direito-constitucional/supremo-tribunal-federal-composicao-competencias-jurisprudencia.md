@@ -62,8 +62,8 @@ O Presidente do STF é a última autoridade na linha de substituição legal. Ca
 ### Divisão Interna: Plenário e Turmas
 
 O Supremo Tribunal Federal atua colegiadamente por meio de duas instâncias deliberativas:
-- **Tribunal Pleno:** composto pela totalidade dos onze Ministros. Compete-lhe julgar as matérias de maior envergadura constitucional, tais como o controle concentrado abstrato (ADI, ADC, ADO e ADPF), crimes comuns atribuídos aos Chefes de Poder, extradições e a edição de súmulas vinculantes.
-- **Turmas Julgadoras:** o tribunal divide-se em duas Turmas, cada uma integrada por cinco Ministros. O Presidente do Supremo Tribunal Federal não integra nenhuma das Turmas, dedicando-se com exclusividade à direção administrativa da corte e à condução dos trabalhos do Tribunal Pleno. As Turmas julgam a maioria dos recursos extraordinários cíveis e criminais, agravos regimentais e pedidos individuais de habeas corpus.
+- **Tribunal Pleno:** composto pela totalidade dos onze Ministros. Compete-lhe julgar as matérias de maior envergadura constitucional, tais como o controle concentrado abstrato (ADI, ADC, ADO e ADPF), crimes comuns atribuídos aos Chefes de Poder e a edição de súmulas vinculantes.
+- **Turmas Julgadoras:** o tribunal divide-se em duas Turmas, cada uma integrada por cinco Ministros. O Presidente do Supremo Tribunal Federal não integra nenhuma das Turmas, dedicando-se com exclusividade à direção administrativa da corte e à condução dos trabalhos do Tribunal Pleno. As Turmas julgam a maioria dos recursos extraordinários cíveis e criminais, agravos regimentais, pedidos individuais de habeas corpus e, desde a Emenda Regimental 45/2011, as extradições.
 
 ## Competências Originárias do Supremo Tribunal Federal (CF, art. 102, I)
 
@@ -178,7 +178,7 @@ flowchart TD
 
 O Recurso Ordinário Constitucional opera funcionalmente como uma verdadeira apelação direcionada à Suprema Corte em hipóteses restritas:
 1. **Remédios constitucionais denegados (alínea a):** cabe recurso ordinário em ações mandamentais e remédios tutelares julgados em grau originário conclusivo pelas instâncias superiores federais (STJ, TST, TSE ou STM), **quando a decisão for denegatória** do direito. Se o tribunal superior conceder a ordem pleiteada, não caberá recurso ordinário ao STF, admitindo-se tão somente o recurso extraordinário se demonstrada violação direta da Carta Magna.
-2. **Crime Político (alínea b):** as infrações penais políticas tipificadas na lei de segurança do Estado são julgadas em primeiro grau de jurisdição por juízes federais singulares (art. 109, IV da CF/88). Da sentença absolutória ou condenatória proferida pelo juiz federal, cabe recurso ordinário **diretamente para o Supremo Tribunal Federal**, sem passar pela apreciação intermediária do Tribunal Regional Federal.
+2. **Crime Político (alínea b):** as infrações penais políticas são julgadas em primeiro grau de jurisdição por juízes federais singulares (art. 109, IV da CF/88). Da sentença absolutória ou condenatória proferida pelo juiz federal, cabe recurso ordinário **diretamente para o Supremo Tribunal Federal**, sem passar pela apreciação intermediária do Tribunal Regional Federal. A antiga Lei de Segurança Nacional (Lei 7.170/1983) foi revogada pela Lei 14.197/2021, que levou ao Código Penal os crimes contra o Estado Democrático de Direito.
 
 ### Recurso Extraordinário (RE - art. 102, III) e Repercussão Geral
 
@@ -190,7 +190,7 @@ O Recurso Extraordinário é a via processual de controle difuso incidental dest
 
 O art. 102, § 3º, da Carta da República instituiu o requisito indispensável da **repercussão geral** para o conhecimento do recurso extraordinário. O recorrente deve demonstrar, em preliminar formal fundamentada, a existência de questões constitucionais relevantes do ponto de vista econômico, político, social ou jurídico que transcendam os interesses individuais dos litigantes do caso concreto.
 
-O exame da repercussão geral compete com exclusividade ao Supremo Tribunal Federal, através de votação informatizada em plenário virtual. A recusa do recurso pela ausência de repercussão geral somente pode ocorrer mediante o voto qualificado e fundamentado de **dois terços dos membros do STF** (oito Ministros). Reconhecida a repercussão geral de uma matéria, os processos análogos sobrestados em todo o território nacional aguardam a decisão de mérito, que terá eficácia vinculante vertical.
+O exame da repercussão geral compete com exclusividade ao Supremo Tribunal Federal, através de votação informatizada em plenário virtual. A recusa do recurso pela ausência de repercussão geral somente pode ocorrer mediante o voto qualificado e fundamentado de **dois terços dos membros do STF** (oito Ministros). Reconhecida a repercussão geral de uma matéria, o relator pode determinar a suspensão dos processos análogos em todo o território nacional (CPC, art. 1.035, § 5º; para o STF, a suspensão não é automática), que então aguardam a decisão de mérito, que terá eficácia vinculante vertical.
 
 ## Súmula Vinculante e Jurisprudência Temática do STF (art. 103-A)
 

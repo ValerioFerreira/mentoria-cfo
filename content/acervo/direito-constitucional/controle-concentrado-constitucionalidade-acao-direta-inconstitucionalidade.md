@@ -42,7 +42,7 @@ Embora no direito brasileiro o controle concentrado coincida quase sempre com a 
 1. Há controle concentrado e concreto na representação interventiva (ADI interventiva), na qual o tribunal avalia a situação concreta de violação a princípio sensível para requisitar a intervenção federal ou estadual.
 2. Há controle difuso com dimensão abstrata quando um órgão fracionário de tribunal suscita o incidente de inconstitucionalidade perante o Plenário ou Órgão Especial, que decide a constitucionalidade da lei em tese antes do julgamento do recurso.
 
-O processo de controle abstrato não comporta partes em sentido estrito (autor e réu tradicionais), litisconsórcio nem assistência de terceiros. Trata-se de um processo de feição marcadamente objetiva.
+O processo de controle abstrato não comporta partes em sentido estrito (autor e réu tradicionais) nem intervenção de terceiros, como a assistência (art. 7º da Lei nº 9.868/1999); isso não impede que vários legitimados proponham a mesma ação em conjunto. Trata-se de um processo de feição marcadamente objetiva.
 
 > [!pegadinha]
 > Em respeito à separação dos Poderes (art. 2º da Constituição Federal), o Poder Judiciário não controla a **interpretação** que as Casas legislativas dão a normas meramente regimentais no processo legislativo (matéria *interna corporis*), salvo desrespeito às normas constitucionais do processo legislativo (Tema 1120 do STF, RE 1.297.884). Isso não impede a ADI contra o próprio regimento interno quando ele contraria a Constituição: na ADI 3.619, o STF derrubou regras do regimento da Assembleia de São Paulo que condicionavam a criação de CPI à aprovação do Plenário.
@@ -87,7 +87,7 @@ O Supremo Tribunal Federal adota o conceito de bloco de constitucionalidade:
 
 No ordenamento constitucional brasileiro, vigora o postulado de que a validade de uma lei afere-se perante o parâmetro constitucional vigente no momento exato de sua edição e publicação. O direito pátrio rejeita terminantemente a teoria da constitucionalidade superveniente: uma lei que nasceu inconstitucional é portadora de vício de nulidade insanável e não se torna válida pela superveniência de uma emenda constitucional que passe a tolerar a matéria.
 
-Caso ocorra alteração ou revogação superveniente do dispositivo constitucional parâmetro no curso de uma ADI já proposta, o STF consolidou entendimento de que a ação direta continua sendo conhecida e julgada. O Tribunal examina a validade da lei impugnada em confronto com o texto constitucional que vigorava na data de sua propositura, evitando que normas flagrantemente nulas permaneçam no sistema (ADI 145/CE).
+Caso ocorra alteração ou revogação superveniente do dispositivo constitucional parâmetro no curso de uma ADI já proposta, o STF consolidou entendimento de que a ação direta continua sendo conhecida e julgada. Coerente com a contemporaneidade, o Tribunal examina a validade da lei impugnada em confronto com o texto constitucional que vigorava quando ela foi editada, evitando que normas flagrantemente nulas permaneçam no sistema (ADI 145/CE).
 
 ## Objeto de Controle na Ação Direta (Objeto de Controle)
 

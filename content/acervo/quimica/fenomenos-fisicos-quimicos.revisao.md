@@ -36,3 +36,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura parcial (BASE): tabelas, quadros e Para fixar. Conferidos: combustão do etanol balanceada, tabela físico x químico, cal virgem + água, tabela de evidências e falsos alarmes, classificação das cinco transformações (químicas só 2 e 4), pegadinha das evidências. Fixação: gabaritos conferidos com o banco. Sem correções.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achados conferidos: 1 corrigidos, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/quimica.md.

@@ -190,7 +190,7 @@ A relação de complementariedade entre as ações do controle abstrato autoriza
 
 Embora o controle concentrado tenha perfil eminentemente objetivo, certas controvérsias veiculadas em ADPF possuem substrato fático-econômico permeado por disputas judiciais intersubjetivas em massa. O exemplo mais notável ocorreu na discussão sobre as correções monetárias de cadernetas de poupança decorrentes dos planos econômicos pretéritos (Bresser, Verão, Collor I e II).
 
-Após décadas de litígios, as entidades representativas dos poupadores e as instituições bancárias firmaram termo de autocomposição coletiva. O Supremo Tribunal Federal homologou judicialmente o acordo em sede de ADPF. A jurisprudência assentou que o Tribunal pode homologar acordos que componham o conflito material subjacente sem proferir juízo categórico de mérito vinculante que imponha tese jurídica abstrata vencedora.
+Após décadas de litígios, as entidades representativas dos poupadores e as instituições bancárias firmaram termo de autocomposição coletiva. O Supremo Tribunal Federal homologou judicialmente o acordo em sede de ADPF (ADPF 165, 2018). A homologação compôs o conflito material subjacente sem, naquele momento, fixar tese de mérito; o mérito da ADPF 165 só foi julgado em maio de 2025, quando o Plenário declarou constitucionais os planos e manteve o acordo.
 
 ```mermaid Fungibilidade e Autocomposição na ADPF
 flowchart TD
@@ -239,7 +239,7 @@ A estrutura material do controle estadual apresenta contornos definidos:
 > A Constituição Federal não autoriza que os Tribunais de Justiça exerçam controle concentrado abstrato de validade de leis municipais tendo por parâmetro leis orgânicas municipais. O parâmetro exclusivo é a Constituição do respectivo Estado-membro.
 
 > [!jurisprudencia] STF, Súmula 642
-> "Não cabe ação direta de inconstitucionalidade perante o Supremo Tribunal Federal contra lei do Distrito Federal decorrente do exercício de sua competência legislativa municipal."
+> A lei distrital editada no exercício da competência legislativa municipal do Distrito Federal não pode ser impugnada por ação direta de inconstitucionalidade no STF.
 
 ```mermaid Âmbito do Controle Abstrato Local
 flowchart TD

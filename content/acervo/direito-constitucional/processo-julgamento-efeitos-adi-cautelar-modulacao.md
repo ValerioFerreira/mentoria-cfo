@@ -84,7 +84,7 @@ flowchart TD
 1. **Requisitos de admissão**: o relator avalia discricionariamente a presença concomitante de três elementos: a relevância jurídica ou social da matéria debatida, a representatividade institucional do postulante e a demonstração de pertinência temática com a controvérsia.
 2. **Momento processual de ingresso**: o pedido de admissão deve ser formulado até o momento em que o Ministro Relator libera o processo para inclusão em pauta de julgamento do Plenário. Pedidos formulados após a liberação para pauta são considerados intempestivos pelo STF.
 3. **Faculdades processuais**: uma vez admitido, o *amicus curiae* pode juntar documentos técnicos, pareceres doutrinários, apresentar memoriais escritos aos gabinetes dos Ministros e proferir sustentação oral na sessão plenária de julgamento.
-4. **Ausência de legitimidade recursal**: o *amicus curiae* não possui legitimidade para recorrer de nenhuma decisão proferida no controle concentrado. Ele não pode interpor recurso contra a decisão do relator que indefere seu ingresso no processo, não pode recorrer da decisão de mérito e não possui sequer legitimidade para opor embargos de declaração contra o acórdão final.
+4. **Ausência de legitimidade recursal**: o *amicus curiae*, em regra, não tem legitimidade recursal no controle concentrado: não pode recorrer da decisão de mérito nem opor embargos de declaração contra o acórdão final. O recurso contra o indeferimento do ingresso é ponto oscilante: o Plenário afirmou a irrecorribilidade em 2018 (RE 602.584 AgR), mas em 2020 admitiu agravo contra a decisão que negou o ingresso numa ADI (ADI 3.396 AgR).
 
 ## Atuação do Advogado-Geral da União e do Procurador-Geral da República
 
@@ -265,7 +265,7 @@ Em hipótese singular e excepcionalíssima, o Supremo Tribunal Federal aplicou a
 
 Naquelas ações, questionava-se a constitucionalidade de lei estadual do Rio de Janeiro que proibia todas as formas de uso de amianto. A lei federal vigente à época permitia expressamente o amianto da variedade crisotila. Ao analisar a validade da lei estadual, o Plenário do STF concluiu incidentalmente que a própria norma permissiva federal havia se tornado inconstitucional por evolução científica e proteção aos direitos fundamentais à saúde e ao meio ambiente (artigos 196 e 225 da Constituição Federal).
 
-De forma excepcional, a Corte Suprema conferiu eficácia *erga omnes* e efeito vinculante à declaração incidental de inconstitucionalidade da norma federal contida nos motivos da decisão, expurgando a aplicação da lei federal em todo o território nacional. A jurisprudência trata esse julgado como precedente extraordinário motivado pelo consenso científico internacional sobre os riscos mortais do amianto.
+De forma excepcional, a Corte Suprema conferiu eficácia *erga omnes* e efeito vinculante à declaração incidental de inconstitucionalidade da norma federal contida nos motivos da decisão, expurgando a aplicação da lei federal em todo o território nacional. Parte da doutrina descreve o caso como **abstrativização** do controle incidental (efeito vinculante dado a uma declaração feita na fundamentação), e não como adoção geral da transcendência dos motivos. A jurisprudência trata esse julgado como precedente extraordinário motivado pelo consenso científico internacional sobre os riscos mortais do amianto.
 
 ## Mapa da seção
 

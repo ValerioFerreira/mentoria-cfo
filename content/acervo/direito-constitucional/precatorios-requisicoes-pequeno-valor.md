@@ -74,7 +74,7 @@ Se um precatório superar 15% do montante total dos precatórios apresentados no
 Os Estados, o Distrito Federal e os Municípios também estão sujeitos ao plano anual e aos limites percentuais do art. 100, §§ 23 e seguintes, introduzidos pela EC 136/2025. Os percentuais variam de 1% a 5% da receita corrente líquida do exercício anterior, conforme a proporção do estoque de precatórios em mora, com faixas crescentes. A Constituição prevê consequências para a falta de liberação tempestiva dos recursos, incluindo suspensão dos limites e sequestro pelo Presidente do Tribunal de Justiça local até o valor devido. Como são regras recentes e detalhadas, os percentuais devem ser lidos em conjunto com o § 23 vigente, sem transportar os regimes transitórios já encerrados.
 
 > [!atencao]
-> A EC 136/2025 alterou significativamente o regime. Não use como regra atual a antiga afirmação de que credor federal poderia receber acordo direto com renúncia fixa de 40% com base no ADCT; a disciplina aplicável depende da redação vigente e do ente devedor.
+> A EC 136/2025 alterou significativamente o regime. O acordo direto com renúncia de 40% para precatórios federais (art. 107-A, § 3º, do ADCT) foi declarado inconstitucional pelo STF na ADI 7064 (2023) e não vale como regra atual. Não confunda com o art. 100, § 20, que admite acordo direto com redução **máxima** de 40% para o precatório de valor muito alto.
 
 
 ### Atualização do crédito e consectários

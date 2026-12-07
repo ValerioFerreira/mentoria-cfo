@@ -136,7 +136,7 @@ O KMnO₄ ou o K₂Cr₂O₇ em meio ácido concentrado e a quente quebram a dup
 
 ### Anéis e cadeias laterais
 
-Cicloalcanos também podem ser abertos. Anéis de três e quatro carbonos, tensionados, oxidam com mais facilidade. O cicloexano, com ácido nítrico concentrado a quente, abre e forma o **ácido hexanodioico** (ácido adípico), matéria-prima do náilon. O resultado é um diácido, com um grupo COOH em cada ponta.
+Cicloalcanos também podem ser abertos. Anéis de três e quatro carbonos, tensionados, abrem com mais facilidade em reações de adição (com H₂, Br₂ ou HBr), mas resistem a oxidantes brandos como o KMnO₄ diluído; a abertura por oxidação exige condições enérgicas. O cicloexano, com ácido nítrico concentrado a quente, abre e forma o **ácido hexanodioico** (ácido adípico), matéria-prima do náilon. O resultado é um diácido, com um grupo COOH em cada ponta.
 
 A cadeia lateral de um anel aromático também é oxidada pelo permanganato a quente, se o carbono ligado ao anel tiver pelo menos um H. O produto é o ácido benzoico, qualquer que seja o tamanho da cadeia. O terc-butilbenzeno, sem esse H, resiste.
 

@@ -27,7 +27,7 @@ A matéria muda sem parar. O gelo derrete, o papel é rasgado, o combustível qu
 Toda e qualquer alteração observada na matéria recebe cientificamente a denominação de **transformação da matéria** ou **fenômeno**. A classificação fundamental desses eventos apoia-se na integridade das ligações químicas e na formação ou não de novas espécies moleculares:
 
 ### O Fenômeno Físico
-O **fenômeno físico** é aquele que altera unicamente a forma geométrica, o tamanho, a divisão espacial ou o estado físico da matéria, sem produzir qualquer alteração em sua composição química íntima. As moléculas originais permanecem rigorosamente as mesmas antes e depois da transformação:
+O **fenômeno físico** é aquele que altera unicamente a forma geométrica, o tamanho, a divisão espacial ou o estado físico da matéria, sem produzir qualquer alteração em sua composição química íntima. As substâncias originais permanecem as mesmas antes e depois da transformação (sejam moléculas, como a água e o açúcar, sejam íons, como no sal, ou átomos de um metal, como no cobre):
 - **Exemplos cotidianos**: rasgar ou amassar uma folha de papel; quebrar um prato de vidro; triturar pedras de carvão; esticar uma mola elástica; fiação de fibras de algodão para tecidos.
 - **Dissolução física simples**: dissolver açúcar ou sal de cozinha em água pura sem que ocorra reação química. O açúcar pode ser recuperado integralmente evaporando a água da solução.
 - **Condução de calor ou eletricidade**: em condições normais, a passagem de corrente elétrica através de um fio metálico de cobre ou o aquecimento de uma panela de ferro no fogão conduzem energia sem degradar ou alterar as espécies metálicas.

@@ -249,7 +249,7 @@ flowchart TD
 ```
 
 Regras periódicas para a densidade:
-- *Nas famílias:* Aumenta de cima para baixo. Ao descer na coluna, o volume atômico aumenta, mas a massa nuclear cresce muito mais rápido. O resultado líquido é uma substância significativamente mais densa.
+- *Nas famílias:* Aumenta de cima para baixo. Ao descer na coluna, o volume atômico aumenta, mas a massa nuclear cresce muito mais rápido. O resultado líquido é uma substância significativamente mais densa. É uma tendência, com exceções: no Grupo 1, o potássio (0,86 g/cm³) é menos denso que o sódio (0,97 g/cm³).
 - *Nos períodos:* Aumenta das margens em direção ao centro da tabela. Os elementos centrais do 6º período concentram massas elevadas em volumes contraídos.
 
 Os elementos mais densos da natureza estão localizados na base central do bloco d: o ósmio (₇₆Os, d = 22,59 g/cm³) e o irídio (₇₇Ir, d = 22,56 g/cm³). Um decímetro cúbico de ósmio metálico tem massa aproximada de 22,6 quilogramas.

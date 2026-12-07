@@ -49,7 +49,7 @@ A decisão que afasta a lei **não a retira do ordenamento**. A lei continua em 
 
 Essa é a **cláusula de reserva de plenário** (*full bench*), que existe desde 1934. Ela tem alcance restrito aos **tribunais**: um juiz de primeira instância, que decide sozinho, não está sujeito a ela. Seu objetivo é garantir segurança jurídica e o respeito à presunção de constitucionalidade das leis, exigindo um quórum qualificado: a **maioria absoluta** dos membros do tribunal ou, onde houver, do **órgão especial**. O órgão especial existe em tribunais com mais de 25 julgadores, e tem de 11 a 25 membros.
 
-Para o STF, a regra se aplica a qualquer tribunal, inclusive ao próprio STF, que a observa em suas Turmas: uma Turma não pode declarar a inconstitucionalidade de lei sem submetê-la ao Plenário, ressalvadas as exceções.
+A regra alcança todos os tribunais, com uma particularidade no topo do sistema: para o STF, suas próprias Turmas, ao julgar recurso extraordinário, podem reconhecer a inconstitucionalidade de lei sem remeter a questão ao Plenário, porque o recurso extraordinário é a via própria do controle difuso no Tribunal (RE 361.829 ED).
 
 > [!jurisprudencia] STF, Súmula Vinculante 10
 > A súmula considera ofensa ao art. 97 da Constituição a decisão de turma ou câmara que deixa de aplicar uma lei, total ou parcialmente, mesmo sem usar a palavra inconstitucionalidade, quando o fundamento real é a incompatibilidade da lei com a Constituição.
@@ -64,7 +64,7 @@ A reserva de plenário não se aplica:
 - quando se trata de **norma anterior à Constituição**, pois a hipótese é de não recepção (revogação), e não de inconstitucionalidade;
 - à **interpretação conforme** sem declaração de nulidade, em que o tribunal não afasta a norma;
 - aos **juízes de primeira instância**, aos Juizados Especiais e às turmas recursais, que não são tribunais para esse fim;
-- ao exame de **normas de outro ente** que não foram objeto de controle, em situações de simples interpretação da lei.
+- às **Turmas do STF** no julgamento de recurso extraordinário.
 
 > [!pegadinha]
 > Dizer que a reserva de plenário se aplica ao juiz de primeira instância, ou que as turmas de um tribunal podem declarar a inconstitucionalidade por maioria simples. O quórum é de **maioria absoluta dos membros do tribunal ou do órgão especial**, e só os tribunais estão sujeitos à regra. Outra confusão é achar que a reserva vale para a revogação de norma anterior à Constituição: nesse caso, ela não se aplica.

@@ -37,3 +37,6 @@ Correções: 3 frases reescritas (direcionamento), 1 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura parcial (MÉDIA): tabelas, quadros e Para fixar. Conferidos: fórmulas e usos das substâncias do cotidiano, matéria/corpo/objeto, tabela de pureza x simples/composta, alotropia, tabela de sistemas e fases, misturas gasosas monofásicas, solução/coloide/suspensão, pegadinhas (leite, água com gelo, ouro 18 e 24 quilates), exercícios (4 fases e 4 substâncias; 3 simples, 1 composta, 3 elementos, 1 fase). Fixação: gabaritos conferidos com o banco. Corrigido para neutralidade: objetivo que citava 'serviço de bombeiros' passou a 'segurança contra incêndios'. Observação de forma: fórmulas entre crases.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achados conferidos: 0 corrigidos, 1 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/quimica.md.

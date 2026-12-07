@@ -67,7 +67,7 @@ Ocorre **depois** que a lei já entrou no ordenamento, para retirá-la ou afast�
 | Legislativo | **Rejeição de medida provisória** por inconstitucionalidade, e a recusa de conversão |
 | Legislativo | Rejeição de lei delegada em desacordo com a delegação |
 | Executivo | Negativa de cumprimento de lei inconstitucional, tema controvertido, admitido pelo STF em condições restritas |
-| Tribunais de Contas | Segundo a Súmula 347, podem apreciar a constitucionalidade de leis e atos no exercício de suas competências, sem declará-las inconstitucionais |
+| Tribunais de Contas | A Súmula 347 diz que podem apreciar a constitucionalidade das leis e atos do Poder Público no exercício de suas atribuições; o STF hoje a lê de modo restrito (MS 35.410 e 35.824, 2021): o Tribunal de Contas não faz controle abstrato de constitucionalidade |
 
 > [!lei] CF, art. 49, V
 > sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
@@ -127,7 +127,7 @@ A **modulação** está prevista na Lei 9.868/1999: ao declarar a inconstitucion
 
 A **interpretação conforme** só é possível quando a norma é **polissêmica**, isto é, admite mais de um sentido. Se o texto é unívoco, não há o que escolher, e a única saída é declarar a nulidade. Em seu uso, o Tribunal pode dizer que a lei é constitucional "desde que" entendida de certo modo, ou que ela "não abrange" determinada hipótese. Por isso a doutrina distingue a interpretação conforme da **declaração de nulidade parcial sem redução de texto**: na primeira, o Tribunal escolhe uma leitura gramaticalmente possível; na segunda, o Tribunal declara que uma **hipótese de aplicação** da norma é inconstitucional, sem mexer em palavra alguma. Em ambas, o texto da lei permanece.
 
-A declaração **pro tantum** (só na medida em que) é uma variação: a lei é inconstitucional apenas na parte em que alcança determinada situação. Um exemplo é o de uma lei que alcança a terceirização de atividades de modo amplo: o Tribunal pode afirmar que ela é válida, mas não pode ser aplicada para fins que a Constituição proíbe. Já a inconstitucionalidade **sem pronúncia de nulidade** reconhece o vício, mas deixa a lei valer por um período, porque sua simples retirada criaria um vazio pior, como ocorre quando uma lei concede benefício a um grupo e viola a isonomia: se for anulada, ninguém recebe o benefício.
+A declaração **pro tantum** (só na medida em que) é uma variação: a lei é inconstitucional apenas na parte em que alcança determinada situação. Um exemplo é o de uma lei tributária válida para o futuro, declarada inconstitucional apenas na medida em que se aplique a fatos geradores anteriores à sua vigência. Já a inconstitucionalidade **sem pronúncia de nulidade** reconhece o vício, mas deixa a lei valer por um período, porque sua simples retirada criaria um vazio pior, como ocorre quando uma lei concede benefício a um grupo e viola a isonomia: se for anulada, ninguém recebe o benefício.
 
 Por fim, nas chamadas decisões **aditivas**, o Tribunal amplia o alcance da norma para eliminar uma discriminação. A prática é controvertida, porque se aproxima de legislar, e por isso o STF a usa com cautela. A aferição da constitucionalidade em cada técnica depende do exame da lei em face da Constituição, e não de qualquer juízo sobre a conveniência da lei: o STF não decide se a lei é boa ou má, mas se é compatível com a Constituição.
 

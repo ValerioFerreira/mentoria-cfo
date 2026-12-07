@@ -29,7 +29,7 @@ O conceito de átomo foi sendo reconstruído à medida que novas evidências exp
 
 A busca pelo elemento primordial da matéria começou na Grécia Antiga no século V a.C. Os filósofos Leucipo e Demócrito propuseram que a matéria era descontínua. Eles afirmavam que tudo era composto por partículas minúsculas, indivisíveis e eternas. Deram a essas partículas o nome de átomos, que significa indivisível. Para eles, as diferenças entre as substâncias decorriam apenas da forma e do arranjo desses corpúsculos.
 
-Essa ideia foi rejeitada por Aristóteles. Ele defendia que a matéria era contínua e que o vácuo não existia na natureza. Aristóteles propôs que todas as substâncias resultavam da combinação de quatro elementos: terra, água, ar e fogo. Pelo grande prestígio do filósofo, sua visão prevaleceu por mais de dois milênios. Os alquimistas medievais basearam-se nela para tentar transmutar chumbo em ouro. Tanto a proposta atomista quanto a dos quatro elementos eram hipóteses filosóficas sem comprovação experimental.
+Essa ideia foi rejeitada por Aristóteles. Ele defendia que a matéria era contínua e que o vácuo não existia na natureza. Aristóteles adotou e difundiu a teoria dos quatro elementos, proposta antes por Empédocles: todas as substâncias resultariam da combinação de terra, água, ar e fogo. Pelo grande prestígio do filósofo, sua visão prevaleceu por mais de dois milênios. Os alquimistas medievais basearam-se nela para tentar transmutar chumbo em ouro. Tanto a proposta atomista quanto a dos quatro elementos eram hipóteses filosóficas sem comprovação experimental.
 
 ```mermaid Evolução histórica inicial do conceito atômico
 flowchart TD
@@ -60,7 +60,7 @@ O modelo de Dalton teve grande aceitação porque deu uma base física para as l
 
 No final do século XIX, novos experimentos com eletricidade questionaram a indivisibilidade do átomo de Dalton. O físico William Crookes construiu tubos de vidro selados com gases em baixíssima pressão (cerca de 0,01 atm). Ele aplicou uma alta voltagem entre dois eletrodos metálicos no interior do tubo. Sob essa tensão, surgiu um feixe luminoso que partia do polo negativo (cátodo) e viajava até o polo positivo (ânodo). Esse feixe foi chamado de raios catódicos.
 
-Em 1897, Joseph John Thomson investigou as propriedades desse feixe no Laboratório Cavendish:
+Os experimentos com esse feixe, feitos por Crookes e outros (como o da roda de palhetas, de Crookes) e concluídos por Joseph John Thomson em 1897, no Laboratório Cavendish, revelaram suas propriedades:
 - *Propagação retilínea:* Ao colocar um obstáculo metálico diante do feixe, projetou-se uma sombra nítida na parede oposta do tubo. Isso provou que os raios catódicos se propagavam em linha reta.
 - *Presença de massa mecânica:* Ao posicionar uma pequena roda de palhetas na trajetória do feixe, o impacto dos raios fez a roda girar. Isso comprovou que os raios possuíam massa e momento mecânico.
 - *Carga elétrica negativa:* Ao submeter o feixe a campos elétricos e magnéticos, Thomson observou que os raios desviavam-se em direção à placa positiva. Isso confirmou que possuíam carga elétrica negativa.
@@ -86,7 +86,7 @@ Goldstein adaptou o tubo de Crookes usando um cátodo perfurado. Durante a desca
 
 | Característica | Raios Catódicos (Elétrons) | Raios Canais (Cátions gasosos / Prótons) |
 | :--- | :--- | :--- |
-| Origem do feixe | Partem do cátodo negativo | Originam-se na região do ânodo positivo |
+| Origem do feixe | Partem do cátodo negativo | Formam-se no gás do tubo, ionizado pelas colisões, e são acelerados a partir do lado do ânodo |
 | Sentido de propagação | Caminham rumo ao ânodo positivo | Caminham rumo ao cátodo negativo |
 | Carga elétrica | Negativa (-1) | Positiva (+1) |
 | Desvio em campo elétrico | Desviam-se para a placa positiva | Desviam-se para a placa negativa |
