@@ -7,7 +7,8 @@ import { stampPdf } from "../src/lib/material-stamp";
 
 async function main() {
   const id = process.argv[2] ?? "direito-administrativo/m04";
-  const [disc, vol] = id.split("/");
+  const i = id.lastIndexOf("/");
+  const disc = id.slice(0, i), vol = id.slice(i + 1); // aceita também acervo/<disc>/<tema>
   console.log("origem:", r2Config() ? "Cloudflare R2" : "disco (R2 não configurado)");
   const t0 = Date.now();
   const raw = await readMaterialPdf(disc, vol);
