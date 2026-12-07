@@ -142,3 +142,9 @@ registro em `r2/_correcoes/fila2/<disc>.md`. DIDATICA, LACUNA, FORMA e COMO_EU_E
 - 06/12: `pipeline/acervo_fixacao_notas.py` confere em todas as Fixações se a nota "Correta" está só no gabarito (salvo
   "assinale a incorreta") e se o gabarito do arquivo bate com o banco de produção (_pdf.json): 0 ocorrências depois de
   corrigir tec_2853314 (Estatuto da Juventude, notas C/D/E trocadas; conferido no art. 18 da Lei 12.852).
+
+## Retomada em 06/12/2026, 22h (coordenador)
+- Commit do estatistica__f2-02 (concluído, sem commit) e das notas "assinale a incorreta": 31 questões em 28 Fixações
+  passaram a "Correta:" só no gabarito (`a40ee648`); `acervo_fixacao_notas.py` = 0; validador 821/0.
+- Abertos: misto__f2-01 (direito-constitucional 13 + quimica 12) e misto__f2-02 (fisica 15 + direito-penal-militar 2).
+- Restam depois: matematica 11, lingua-inglesa 9 (inclui as 2 Fixações devolvidas), legislacoes-pe 9.
