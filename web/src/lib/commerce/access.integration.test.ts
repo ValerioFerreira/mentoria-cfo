@@ -79,7 +79,7 @@ describe.skipIf(!hasTestDb)("acesso às áreas principais", { timeout: 60_000 },
     await expect(requireUser()).rejects.toThrow("REDIRECT:/pagamentos?status=acesso-expirado");
   });
 
-  it("plano criado por parceiro já nasce ativo; o do aluno comum fica em análise", async () => {
+  it("plano criado por parceiro já nasce ativo; o do aluno comum nasce em análise (e a aprovação automática o libera logo depois)", async () => {
     const { savePlan } = await import("@/lib/plan/persist");
     const { createPartner } = await import("./partners");
     await createPartner({ email: "parceiro2@x.com", username: "parceiro2", password: "senha-inicial-1" }, admin.id);
@@ -87,7 +87,7 @@ describe.skipIf(!hasTestDb)("acesso às áreas principais", { timeout: 60_000 },
     const student = await db.user.create({ data: { email: "aluno@x.com", passwordHash: "x" } });
     const args = {
       input: { startDate: "2026-10-19", examDate: "2027-02-28", hoursPerWeek: 10, subjects: [], contest: "CBMPE_OFICIAL" },
-      result: { params: {}, coverage: {}, warnings: [], weeks: [] },
+      result: { params: { examDate: "2027-02-28" }, coverage: {}, warnings: [], weeks: [] },
       diagnostics: {},
       foreignLanguage: null,
       hoursBand: "MODERADO" as const,

@@ -6,18 +6,18 @@
 //   npx tsx scripts/verify-plans.ts --remoto              # produção (web/.env.remote: REMOTE_DATABASE_URL), somente leitura
 //   npx tsx scripts/verify-plans.ts --remoto --apply      # ativa só os aprovados e grava o relatório de cada plano em params.check
 //   opções: --status PENDING_ANALYSIS|ACTIVE|ALL   --plan <id>   --out <pasta> (padrão: web/reports)
+//   --apply --liberar-todos: ativa também os bloqueados (aprovação automática, 07/12/2026), marcando params.check.autoReleasedDespiteBlock
 //
-// Plano com erro NÃO é ativado (continua em análise, bloqueado) e o motivo vai no relatório (e em params.check com --apply).
+// Plano com erro NÃO é ativado (continua em análise, bloqueado), salvo com --liberar-todos; o motivo vai no relatório (e em params.check com --apply).
+// A conferência é a mesma da aprovação automática do site (src/lib/plan/verify-saved.ts).
 import "dotenv/config";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { PrismaClient, type Contest } from "../src/generated/prisma/client";
-import { comboWeights, isCombo, mergeComboImportance } from "../src/lib/combos";
+import { PrismaClient } from "../src/generated/prisma/client";
 import { dayIndexOf, diffDays } from "../src/lib/planner/dates";
 import { loadCatalog, loadSegments } from "../src/lib/planner/fixtures";
-import type { Known, Level, PlanRequest } from "../src/lib/planner/types";
-import { verifyPlan, type VerifyActivity, type VerifyPlan } from "../src/lib/planner/verify";
+import { checkRecord, findSavedPlans, importanceLoader, loadSummarySet, verifySavedPlan } from "../src/lib/plan/verify-saved";
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -39,103 +39,18 @@ async function main() {
   const status = opt("--status", "PENDING_ANALYSIS")!;
   const planId = opt("--plan");
   const where = planId ? { id: planId } : status === "ALL" ? { status: { in: ["PENDING_ANALYSIS", "ACTIVE"] as ("PENDING_ANALYSIS" | "ACTIVE")[] } } : { status: status as "PENDING_ANALYSIS" | "ACTIVE" };
-  const plans = await db.plan.findMany({
-    where,
-    orderBy: { createdAt: "asc" },
-    include: {
-      user: { select: { email: true, name: true } },
-      subjects: true,
-      weeks: { select: { id: true, index: true, startDate: true, targetMinutes: true } },
-    },
-  });
-  const allActivities = await db.activity.findMany({
-    where: { planId: { in: plans.map((p) => p.id) } },
-    include: { segments: { select: { segmentId: true } }, refs: { include: { refActivity: { select: { key: true } } } } },
-  });
-  const activitiesByPlan = Map.groupBy(allActivities, (a) => a.planId);
-  const catalog = loadCatalog();
-  const segments = loadSegments();
-  const summaries = new Set((await db.analyticSummary.findMany({ select: { segmentId: true } })).map((s) => s.segmentId));
-  const importanceBy = new Map<string, Record<string, number | null>>();
-  const importanceOf = async (c: Contest, priority?: string) => {
-    const key = `${c}|${priority ?? ""}`;
-    if (!importanceBy.has(key)) {
-      if (isCombo(c)) {
-        // combo: união dos editais dos dois concursos-membro, como no assistente
-        const weights = comboWeights(c, priority ?? "");
-        const rows = await db.segmentImportance.findMany({ where: { contest: { in: weights.map((w) => w.contest) } }, select: { segmentId: true, contest: true, appears: true, score: true, expected: true } });
-        const members = weights.map(({ contest, weight }) => {
-          const mine = rows.filter((r) => r.contest === contest);
-          return { weight, importance: Object.fromEntries(mine.map((r) => [r.segmentId, r.appears ? r.score : null])), expected: Object.fromEntries(mine.map((r) => [r.segmentId, r.expected])) };
-        });
-        importanceBy.set(key, mergeComboImportance(members));
-      } else {
-        const rows = await db.segmentImportance.findMany({ where: { contest: c }, select: { segmentId: true, appears: true, score: true } });
-        importanceBy.set(key, Object.fromEntries(rows.map((r) => [r.segmentId, r.appears ? r.score : null])));
-      }
-    }
-    const m = importanceBy.get(key)!;
-    return Object.keys(m).length ? m : undefined; // banco sem notas: não filtra
-  };
+  const plans = await findSavedPlans(db, where);
+  const ctx = { catalog: loadCatalog(), segments: loadSegments(), summaries: await loadSummarySet(db) };
+  const importanceOf = importanceLoader(db);
 
   const lines: string[] = [];
   const results: { id: string; email: string; verdict: string; errors: number; warnings: number }[] = [];
   let released = 0;
   for (const p of plans) {
-    const contest = (p.contest ?? "CBMPE_OFICIAL") as Contest;
+    const contest = p.contest ?? "CBMPE_OFICIAL";
     const params = (p.params as Record<string, unknown>) ?? {};
     const startDate = ymd(p.startDate);
-    const saved = params.request as PlanRequest | undefined;
-    const firstStudy = typeof params.firstStudyDate === "string" ? diffDays(startDate, params.firstStudyDate) : 0;
-    const known: Record<string, Known> = {};
-    for (const s of p.subjects) {
-      const aulas = ((s.diagnostic as Record<string, unknown>)?.aulas ?? {}) as Record<string, number>;
-      for (const [id, v] of Object.entries(aulas)) if (v === 1 || v === 2) known[id] = v as Known;
-    }
-    const rebuilt = !saved;
-    const request: PlanRequest =
-      saved ?? {
-        hoursPerWeek: Number(params.hoursPerWeek ?? 0),
-        turbo: Boolean(params.turbo ?? Number(params.turboAulas ?? 0) > 0),
-        firstDay: firstStudy,
-        contest,
-        subjects: p.subjects.map((s) => ({ id: s.subjectId, level: (s.level ?? 1) as Level })),
-        known,
-        excludedAulas: [],
-      };
-    const weekIndex = new Map(p.weeks.map((w) => [w.id, w.index]));
-    // atividade dispensada pelo aluno na reprogramação (SKIPPED com rescheduledAt) saiu do plano: não entra na conferência
-    const removed = (activitiesByPlan.get(p.id) ?? []).filter((a) => a.status === "SKIPPED" && a.rescheduledAt).map((a) => ({ key: a.key, aulaId: a.aulaId }));
-    const activities: VerifyActivity[] = (activitiesByPlan.get(p.id) ?? []).filter((a) => !(a.status === "SKIPPED" && a.rescheduledAt)).map((a) => ({
-      key: a.key,
-      type: a.type,
-      subjectId: a.subjectId,
-      aulaId: a.aulaId,
-      minutes: a.plannedMinutes,
-      week: weekIndex.get(a.weekId) ?? 0,
-      day: a.dayIndex,
-      scope: a.scope,
-      turbo: a.turbo,
-      segmentIds: a.segments.map((s) => s.segmentId),
-      refKeys: a.refs.map((r) => r.refActivity.key),
-      quizQuestions: a.quizQuestions,
-      hasFixRanges: Array.isArray(a.fixRanges) ? a.fixRanges.length > 0 : a.fixRanges != null,
-      rescheduled: a.rescheduledAt != null,
-    }));
-    const vp: VerifyPlan = {
-      id: p.id,
-      startDate,
-      examDate: ymd(p.examDate),
-      params: params as VerifyPlan["params"],
-      coverage: p.coverage as VerifyPlan["coverage"],
-      request,
-      contest: p.contest,
-      weeks: p.weeks.map((w) => ({ index: w.index, startDate: ymd(w.startDate), targetMinutes: w.targetMinutes })),
-      activities,
-      removed,
-    };
-    const report = verifyPlan(vp, { catalog, segments, importance: await importanceOf(contest, request.combo?.priority), summaries });
-    if (rebuilt) report.warnings.unshift({ code: "SOLICITACAO_RECONSTRUIDA", message: "plano antigo, sem a solicitação original gravada: pedido reconstruído a partir das disciplinas, níveis e anamnese (assuntos desmarcados não são conhecidos)" });
+    const { report, request } = await verifySavedPlan(db, p, ctx, importanceOf);
 
     results.push({ id: p.id, email: p.user.email, verdict: report.verdict, errors: report.errors.length, warnings: report.warnings.length });
     lines.push(`## ${report.verdict === "LIBERAR" ? "✅ LIBERAR" : "⛔ BLOQUEAR"} — ${p.user.name ?? p.user.email} <${p.user.email}>`);
@@ -155,8 +70,9 @@ async function main() {
     lines.push("");
 
     if (flag("--apply")) {
-      const check = { checkedAt: new Date().toISOString(), verdict: report.verdict, errors: report.errors.slice(0, 30), warnings: report.warnings.slice(0, 30), stats: report.stats };
-      const activate = report.verdict === "LIBERAR" && p.status === "PENDING_ANALYSIS";
+      const ok = report.verdict === "LIBERAR";
+      const activate = p.status === "PENDING_ANALYSIS" && (ok || flag("--liberar-todos"));
+      const check = checkRecord(report, activate && !ok ? { autoReleasedDespiteBlock: true } : {});
       await db.plan.update({ where: { id: p.id }, data: { params: { ...params, check } as object, ...(activate ? { status: "ACTIVE" as const } : {}) } });
       if (activate) released++;
     }

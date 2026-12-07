@@ -42,7 +42,7 @@ export function PendingPlanView({
 
     setTimeout(() => {
       setIsChecking(false);
-      setStatusMessage("Seu plano ainda está em elaboração! Assim que for concluído, você receberá um e-mail de aviso.");
+      setStatusMessage("Seu plano ainda está sendo finalizado. Tente de novo em alguns instantes; assim que ficar pronto, você também receberá um e-mail.");
     }, 700);
   };
 
@@ -73,7 +73,7 @@ export function PendingPlanView({
               Olá, {firstName}!
             </h1>
             <p className="mt-4 text-base sm:text-lg leading-relaxed text-on-ink-muted">
-              Estamos analisando suas informações e seu perfil de estudos para preparar um planejamento personalizado para você. Seu plano estará disponível na plataforma em até 24 horas. Você poderá retornar a esta página para acompanhar a disponibilização.
+              Estamos finalizando o seu planejamento personalizado. Em instantes ele estará disponível: toque em “Verificar disponibilidade” para atualizar.
             </p>
           </div>
 
@@ -94,7 +94,7 @@ export function PendingPlanView({
                 Previsão de disponibilização
               </div>
               <p className="mt-1.5 font-display text-base font-bold text-on-ink">
-                Em até 24 horas
+                Em instantes
               </p>
             </div>
           </div>

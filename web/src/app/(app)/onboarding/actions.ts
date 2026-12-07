@@ -10,6 +10,7 @@ import { bandOf, dayIndexOf, generatePlan, mondayOf, PlanInputError } from "@/li
 import { addDays } from "@/lib/planner/dates";
 import { todayISO } from "@/lib/plan-time";
 import { savePlan } from "@/lib/plan/persist";
+import { verifyAndActivate } from "@/lib/plan/auto-verify";
 import { buildPlanInput } from "@/lib/plan/plan-input";
 import { isCombo, isValidPriority } from "@/lib/combos";
 import { contestExamDate } from "@/lib/plan/cycle";
@@ -191,7 +192,7 @@ export async function createPlanAction(input: SelectionInput & { diagnostics: Re
     };
   }
   const lang = parsed.data.subjects.find((s) => s.id === "lingua-inglesa") ? "EN" : parsed.data.subjects.find((s) => s.id === "lingua-espanhola") ? "ES" : null;
-  await savePlan({
+  const planId = await savePlan({
     userId: user.id,
     input: planInput,
     result,
@@ -199,5 +200,7 @@ export async function createPlanAction(input: SelectionInput & { diagnostics: Re
     foreignLanguage: lang,
     hoursBand: bandOf(parsed.data.hoursPerWeek) === "LEVE" ? "LEVE" : bandOf(parsed.data.hoursPerWeek) === "MODERADO" ? "MODERADO" : "AVANCADO",
   });
+  // aprovação automática: confere e libera na hora (sem revisão manual do dono)
+  await verifyAndActivate(planId);
   redirect("/plano");
 }

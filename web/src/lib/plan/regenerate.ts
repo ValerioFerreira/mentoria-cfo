@@ -151,10 +151,9 @@ export async function regeneratePlanForUser(
   const result = generatePlan(planInput);
 
   // 10. Persiste o novo plano arquivando o anterior
-  const targetStatus: "ACTIVE" | "PENDING_ANALYSIS" =
-    options?.activate || plan.status === "ACTIVE"
-      ? "ACTIVE"
-      : "PENDING_ANALYSIS";
+  // aprovação automática (07/12/2026): não há mais revisão manual, o plano refeito já nasce liberado
+  // (`activate` fica na assinatura por compatibilidade com quem chama)
+  const targetStatus = "ACTIVE" as const;
   const newPlanId = await savePlan({
     userId: user.id,
     input: planInput,

@@ -101,6 +101,20 @@ export default async function AdminCadastrosPage() {
     };
   });
 
+  // liberados pela aprovação automática apesar de erros na conferência (últimos 30 dias)
+  const since = daysAgo(30);
+  const alertedRaw = await db.plan.findMany({
+    where: { status: "ACTIVE", createdAt: { gte: since }, params: { path: ["check", "autoReleasedDespiteBlock"], equals: true } },
+    orderBy: { createdAt: "desc" },
+    include: { user: { select: { name: true, email: true } } },
+  });
+  const alertedPlans = alertedRaw.map((p) => {
+    const check = (p.params as { check?: { checkedAt?: string; errors?: { code: string; message: string }[] } } | null)?.check;
+    const codes = new Map<string, string>();
+    for (const e of check?.errors ?? []) if (!codes.has(e.code)) codes.set(e.code, `${e.code}: ${e.message}`);
+    return { id: p.id, userName: p.user.name || p.user.email, userEmail: p.user.email, checkedAt: check?.checkedAt ?? p.createdAt.toISOString(), errors: [...codes.values()] };
+  });
+
   return (
     <div className="space-y-6">
       <Link href="/admin" className="text-sm font-semibold text-muted underline">← Administração</Link>
@@ -110,7 +124,12 @@ export default async function AdminCadastrosPage() {
         description="Aprove ou recuse as solicitações de alunos e libere os planejamentos personalizados solicitados."
       />
 
-      <CadastrosView entries={formatted} pendingPlans={formattedPlans} />
+      <CadastrosView entries={formatted} pendingPlans={formattedPlans} alertedPlans={alertedPlans} />
     </div>
   );
+}
+
+/** Data de N dias atrás (fora do componente: Date.now() direto no render viola a regra de pureza do lint). */
+function daysAgo(n: number): Date {
+  return new Date(Date.now() - n * 86_400_000);
 }

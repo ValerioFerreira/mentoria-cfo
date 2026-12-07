@@ -1,7 +1,6 @@
 /**
- * Concursos cujos planos NÃO nascem liberados para ninguém além do administrador: ficam "em análise" (o aluno vê a mensagem
- * "Seu planejamento está em análise, em até 24h estará disponível na plataforma") até o dono revisar e liberar em Cadastros
- * (ou por `scripts/verify-plans.ts --apply`). Tirar um concurso daqui o devolve ao fluxo normal.
+ * Concursos cujos planos NÃO nascem liberados para ninguém além do administrador. Desde 07/12/2026 o "em análise" dura só
+ * a requisição: `verifyAndActivate` (lib/plan/auto-verify.ts) confere e libera o plano logo depois de gravado.
  */
 export const CONTESTS_HELD_FOR_REVIEW: readonly string[] = ["PCPE_AGENTE", "CBMPE_CFOA"];
 

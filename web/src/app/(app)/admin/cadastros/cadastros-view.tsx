@@ -42,6 +42,15 @@ export interface PendingPlanRow {
   subjectCount: number;
 }
 
+/** Plano liberado pela aprovação automática apesar de a conferência ter apontado erros (params.check.autoReleasedDespiteBlock). */
+export interface AlertedPlanRow {
+  id: string;
+  userName: string;
+  userEmail: string;
+  checkedAt: string;
+  errors: string[];
+}
+
 export interface WaitlistRow {
   id: string;
   name: string;
@@ -96,9 +105,11 @@ type Duration = "UNTIL_EXAM" | "30_DAYS" | "INDEFINITE";
 export function CadastrosView({
   entries,
   pendingPlans = [],
+  alertedPlans = [],
 }: {
   entries: WaitlistRow[];
   pendingPlans?: PendingPlanRow[];
+  alertedPlans?: AlertedPlanRow[];
 }) {
   const [activeTab, setActiveTab] = useState<"PENDING" | "APPROVED" | "REJECTED" | "PLANS">(
     pendingPlans.length > 0 ? "PLANS" : "PENDING"
@@ -939,6 +950,9 @@ export function CadastrosView({
           <SectionTitle id="sec-planos">
             Planejamentos em Análise / Aguardando Liberação ({pendingPlans.length})
           </SectionTitle>
+          <p className="text-xs text-muted">
+            Desde 07/12/2026 os planos são conferidos e liberados automaticamente. Aqui só aparece plano cuja conferência falhou no meio do caminho.
+          </p>
 
           {pendingPlans.length === 0 ? (
             <Card className="p-8 text-center text-sm text-muted">
@@ -985,6 +999,27 @@ export function CadastrosView({
                       </Button>
                     </div>
                   </div>
+                </Card>
+              ))}
+            </div>
+          )}
+          {alertedPlans.length > 0 && (
+            <div className="space-y-3 pt-4">
+              <SectionTitle id="sec-planos-alerta">Liberados com alerta nos últimos 30 dias ({alertedPlans.length})</SectionTitle>
+              {alertedPlans.map((p) => (
+                <Card key={p.id} className="p-5 space-y-2 border border-primary/30">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h4 className="font-display text-lg font-bold uppercase text-text">{p.userName}</h4>
+                    <Badge tone="warn">LIBERADO COM ALERTA</Badge>
+                  </div>
+                  <p className="text-xs text-muted">
+                    {p.userEmail} · conferido em {new Date(p.checkedAt).toLocaleString("pt-BR")} · plano <code>{p.id}</code>
+                  </p>
+                  <ul className="list-disc pl-5 text-xs text-text">
+                    {p.errors.map((e) => (
+                      <li key={e}>{e}</li>
+                    ))}
+                  </ul>
                 </Card>
               ))}
             </div>
