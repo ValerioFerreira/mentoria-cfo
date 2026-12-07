@@ -42,3 +42,4 @@
 ## `quimica/propriedades-periodicas`
 - FALSO [DUVIDA MEDIA] magnésio com "ignição instantânea" em água — o texto atual diz que o magnésio reage pouco com água fria e que o risco é quando está em chamas. Sem mudança.
 - CORRIGIDO [DUVIDA MEDIA] exceções não mencionadas — densidade: acrescentado que é tendência, com a exceção K (0,86 g/cm³) < Na (0,97 g/cm³) (https://pubchem.ncbi.nlm.nih.gov/periodic-table/); a irregularidade do ponto de fusão no Grupo 2 já estava no texto. Eletronegatividade sem mudança.
+- Fixação completada (coordenador, 07/12): quimica/balanceamento-redox +tec_870092, +tec_870126, +tec_736549, +tec_2190827; quimica/rendimento-pureza-excesso +tec_3304330, +tec_2119406, +tec_2119407 (inédita mantida, 1 de 6 = 17%).
