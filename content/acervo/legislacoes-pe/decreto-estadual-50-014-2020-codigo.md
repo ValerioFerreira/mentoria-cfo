@@ -32,7 +32,7 @@ Em 2019, a Lei Federal nº 13.967/2019 alterou o art. 18, inciso VII, do Decreto
 > [!atencao] Regulamentação sem revogação
 > O Decreto Estadual nº 50.014/2020 regulamenta a aplicação da Lei nº 11.817/2000, mas não a revoga. Como ato regulamentador, ele apenas disciplina a execução das sanções disciplinares conforme o ordenamento jurídico vigente.
 
-Em maio de 2022, o Supremo Tribunal Federal julgou a ADI 6595 e declarou inconstitucional a Lei Federal nº 13.967/2019 por vício de iniciativa formal. Além disso, a Lei Federal nº 14.751/2023 ressalvou expressamente as prisões disciplinares militares em seu art. 18, parágrafo único. Não obstante essas alterações federais, o Decreto Estadual nº 50.014/2020 permanece publicado e em vigor em Pernambuco. Nas provas de concurso, adote a literalidade do decreto, salvo quando a questão exigir expressamente a posição do STF.
+Em maio de 2022, o Supremo Tribunal Federal julgou a ADI 6595 e declarou inconstitucional a Lei Federal nº 13.967/2019, por vício formal (a lei, de iniciativa parlamentar, tratou de matéria reservada à iniciativa do chefe do Executivo sobre o regime dos militares) e material (a União foi além das normas gerais e invadiu a autonomia dos Estados para disciplinar seus militares). Além disso, a Lei Federal nº 14.751/2023 ressalvou expressamente as prisões disciplinares militares em seu art. 18, parágrafo único. Não obstante essas alterações federais, o Decreto Estadual nº 50.014/2020 permanece publicado e em vigor em Pernambuco. Nas provas de concurso, adote a literalidade do decreto, salvo quando a questão exigir expressamente a posição do STF.
 
 ## O que o decreto regulamenta nos artigos 1º e 2º
 
@@ -103,7 +103,7 @@ A expressão legal "pelo menos" significa aquele nível ou superior: "pelo menos
 > Na falta **leve**, a medida **substitui** a pena para quem tem bom comportamento e é primário. Na falta **média ou grave**, a medida **soma-se** à pena como reforço ao reincidente específico.
 
 > [!exemplo] Aplicação da medida administrativa alternativa
-> O soldado Henrique, classificado no comportamento Ótimo e sem punições prévias, comete falta leve de atraso à formatura matinal. A autoridade militar aplica de forma alternativa a suspensão de uma folga para serviço interno na OME, afastando a anotação de pena de repreensão ou detenção em seus assentamentos funcionais.
+> O soldado Henrique, classificado no comportamento Ótimo e sem punições prévias, deixa de comunicar ao superior a execução de uma ordem dele recebida, transgressão de natureza leve (art. 168 da Lei nº 11.817/2000, pena de detenção de 6 a 10 dias). A autoridade militar aplica de forma alternativa a suspensão de uma folga para prestação de serviço à OME (art. 28, § 1º, IV), que substitui a pena de detenção. Atenção: chegar atrasado a ato de serviço não serviria de exemplo, porque é transgressão de natureza média (art. 143), e na média a medida só pode somar-se à pena.
 
 O art. 6º, § 2º, estabelece que, embora Oficiais e Aspirantes-a-Oficial não tenham ficha classificada por comportamentos (pois são avaliados por conceito), as disposições sobre medidas administrativas aplicam-se a eles no que couber.
 

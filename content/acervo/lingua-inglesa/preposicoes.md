@@ -164,6 +164,7 @@ No plano posicional estático de proximidade, as preposições indicam posição
 - *Beside, next to, by:* Significam ao lado de, junto a (*The officer stood next to the car*).
 - *Between:* Emprega-se para indicar localização entre dois elementos individualizados (*The squad car was parked between the two ambulances*).
 - *Among (ou Amid):* Emprega-se para indicar localização em meio a um grupo de três ou mais elementos (*The teacher stood among the students*).
+- A regra "dois = *between*, três ou mais = *among*" é uma simplificação: *between* também serve para três ou mais elementos quando cada um é visto separadamente (*a treaty between Brazil, Argentina and Uruguay*); *among* trata o grupo como um conjunto sem membros individualizados.
 
 ```mermaid Preposições de movimento e travessia
 flowchart LR
@@ -230,7 +231,7 @@ flowchart TD
 - *Above* expressa posição mais alta sem contato físico e posições em escalas térmicas; *over* indica cobertura direta, travessia e quantias numéricas.
 - *In* emprega-se para grandes áreas territoriais, meses e anos; *on* para superfícies, vias públicas e dias da semana; *at* para pontos exatos e horários.
 - A locução *on time* expressa pontualidade rigorosa; *in time* indica chegada a tempo antes do encerramento de um prazo.
-- O termo *between* aplica-se à relação entre dois elementos; *among* indica inserção em um conjunto ou grupo numeroso.
+- O termo *between* aplica-se à relação entre elementos individualizados (em geral dois); *among* indica inserção em um conjunto ou grupo numeroso.
 - A preposição *through* indica passagem pelo interior tridimensional de um corpo; *across* expressa travessia sobre superfície bidimensional.
 - Os conectivos concessivos *despite* e *in spite of* possuem significado idêntico e exigem substantivo, pronome ou verbo com terminação em *-ing*.
 - Não existe *despite of*; o verbo depois de preposição vai para a forma em *-ing*.

@@ -101,11 +101,11 @@ Quando há três parcelas, aparecem os três quadrados e os três produtos dois 
   - `144 − 56 = 88`, logo `xy + xz + yz = 44`.
 - Com sinais negativos, a mesma fórmula vale, desde que cada termo leve o seu sinal: `(x − y + z)² = x² + y² + z² − 2xy + 2xz − 2yz`.
 
-### Produtos e Identidades de Warring
-As identidades de Warring ligam a soma e a diferença de cubos a produtos de um binômio por um trinômio. Servem para multiplicar e, lidas ao contrário, para fatorar.
-- **Produto de Warring I (Soma de Cubos)**:
+### Soma e diferença de dois cubos
+Estas identidades ligam a soma e a diferença de dois cubos a produtos de um binômio por um trinômio. Servem para multiplicar e, lidas ao contrário, para fatorar. Alguns materiais de concurso as chamam de "produtos de Warring"; o nome usual nos livros é simplesmente soma e diferença de dois cubos.
+- **Soma de dois cubos**:
   `(x + y)(x² - xy + y²) = x³ + y³`.
-- **Produto de Warring II (Diferença de Cubos)**:
+- **Diferença de dois cubos**:
   `(x - y)(x² + xy + y²) = x³ - y³`.
 
 ```mermaid Resumo de Produtos Notaveis
@@ -115,11 +115,11 @@ flowchart TD
     PN --> DIFQ["Diferenca de Quadrados: (x+y)(x-y) = x² - y²"]
     PN --> CUB["Cubos: (x±y)³ = x³ ± 3x²y + 3xy² ± y³"]
     PN --> TRIN["Tres Termos: (x+y+z)² = x²+y²+z² + 2(xy+xz+yz)"]
-    PN --> WARR["Identidades de Warring: x³±y³ = (x±y)(x²∓xy+y²)"]
+    PN --> WARR["Soma e diferença de cubos: x³±y³ = (x±y)(x²∓xy+y²)"]
 ```
 
 > [!bizu]
-> Em frações, as identidades de Warring permitem cancelar. Em `(x³ − 27)/(x − 3)`, o numerador é `(x − 3)(x² + 3x + 9)`. A fração vale `x² + 3x + 9`, para `x ≠ 3`.
+> Em frações, a soma e a diferença de cubos permitem cancelar. Em `(x³ − 27)/(x − 3)`, o numerador é `(x − 3)(x² + 3x + 9)`. A fração vale `x² + 3x + 9`, para `x ≠ 3`.
 
 ---
 

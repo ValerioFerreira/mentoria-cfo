@@ -64,9 +64,9 @@ Quando o verbo de relato está no **passado** (*said*, *told*, *asked*), o tempo
 | *am going to* | *was going to* | *"I am going to move."* | *He said he was going to move.* |
 | *can* | *could* | *"I can swim."* | *He said he could swim.* |
 | *may* | *might* | *"It may rain."* | *She said it might rain.* |
-| *must*, *have to* | *had to* | *"You must go."* | *He said I had to go.* |
+| *must*, *have to* | *had to* (ou *must* mantido) | *"You must go."* | *He said I had to go.* / *He said I must go.* |
 
-*Would*, *could*, *might*, *should* e *ought to* em geral não mudam. Em português, o *would* do relato costuma ser traduzido pelo futuro do pretérito, também chamado de condicional.
+*Would*, *could*, *might*, *should* e *ought to* em geral não mudam. *Must* de obrigação pode virar *had to* ou ficar como está; *must not* (proibição) e *must* de dedução costumam ficar sem mudança: *"You must not remove your masks."* → *He said we must not remove our masks.* Em português, o *would* do relato costuma ser traduzido pelo futuro do pretérito, também chamado de condicional.
 
 Veja o recuo com tradução, em frases em que o verbo *say* ou *tell* está no passado.
 

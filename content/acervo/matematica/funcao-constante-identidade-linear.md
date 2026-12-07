@@ -47,7 +47,7 @@ A **função constante** atribui a todo x o mesmo número k:
 
     f(x) = k
 
-Ela corresponde a a = 0 em ax + b. O gráfico é uma **reta horizontal**, paralela ao eixo x, na altura k. O domínio é ℝ e a **imagem é o conjunto {k}**, com um único elemento.
+Ela corresponde a a = 0 na expressão ax + b. Por isso não é função do 1º grau: os livros que exigem a ≠ 0 na função afim não a chamam de afim; outros a incluem como caso particular da afim. O gráfico é uma **reta horizontal**, paralela ao eixo x, na altura k. O domínio é ℝ e a **imagem é o conjunto {k}**, com um único elemento.
 
 Uma taxa de inscrição de R$ 80, cobrada de qualquer candidato, independentemente da idade, é um exemplo. A função "idade → taxa" vale sempre 80.
 
@@ -83,6 +83,8 @@ A **bissetriz dos quadrantes pares** é a reta y = −x. Ela é uma função lin
 A **função linear** é a função afim com termo independente nulo:
 
     f(x) = a·x,   com a ≠ 0
+
+Há divergência entre autores: alguns admitem a = 0 (a função nula f(x) = 0 seria então também linear). Aqui se adota a ≠ 0, como na função afim do 1º grau.
 
 O gráfico é uma reta que **sempre passa pela origem** (0, 0). Se a > 0, ela ocupa o 1º e o 3º quadrantes e cresce. Se a < 0, ocupa o 2º e o 4º e decresce. A identidade é o caso particular a = 1.
 
@@ -125,7 +127,7 @@ A tabela abaixo diferencia as três funções.
 | Constante | f(x) = k | Reta horizontal | {k} |
 | Identidade | f(x) = x | Bissetriz do 1º e 3º quadrantes | ℝ |
 | Linear | f(x) = ax, a ≠ 0 | Reta pela origem | ℝ |
-| Afim geral | f(x) = ax + b | Reta que corta (0, b) | ℝ se a ≠ 0 |
+| Afim (1º grau) | f(x) = ax + b, a ≠ 0 | Reta inclinada que corta (0, b) | ℝ |
 
 ### Para fixar
 

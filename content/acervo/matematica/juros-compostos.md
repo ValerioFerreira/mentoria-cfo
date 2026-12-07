@@ -174,7 +174,7 @@ Nos juros simples, o montante cresce em linha reta: M = C(1 + it). Nos compostos
 {"tipo": "funcao", "titulo": "Montante ao longo do prazo", "eixoX": "t", "eixoY": "M", "dominio": [0, 6], "funcoes": [{"expr": "1000*(1+0.1*x)", "rotulo": "simples"}, {"expr": "1000*1.1**x", "rotulo": "composto"}]}
 ```
 
-Há três regiões. Antes de um período, o **simples rende mais**. Em exatamente um período, empatam. Depois, o composto passa à frente e se distancia.
+Há três regiões. Antes de um período, o **simples rende mais**. Em exatamente um período, empatam. Depois, o composto passa à frente e se distancia. Essa comparação supõe que o prazo fracionário seja calculado pela convenção exponencial, (1 + i)ᵗ com t não inteiro, como no gráfico; pela convenção linear, a parte fracionária é capitalizada a juros simples, e os dois regimes empatam em todo prazo até 1 período.
 
 Uma dica de memória: para prazo **menor** que 1 período, o devedor paga mais no regime simples; para prazo **maior** que 1, paga mais no composto.
 
@@ -198,4 +198,4 @@ A tabela reúne as fórmulas.
 - Taxas sucessivas se acumulam pela multiplicação dos fatores.
 - Para achar o capital, divida o montante pelo fator de acumulação.
 - Para achar a taxa, extraia a raiz do fator.
-- Em um período, simples e composto coincidem; abaixo dele o simples rende mais, e acima, o composto.
+- Em um período, simples e composto coincidem; abaixo dele o simples rende mais (na convenção exponencial), e acima, o composto.

@@ -61,7 +61,7 @@ Com dois ou mais possuidores, a posição das marcas muda o sentido:
 - **Conjunta**: a marca vai só no último. *Pedro and Julia's apartment* é um apartamento dos dois.
 - **Separada**: cada nome recebe a marca. *Pedro's and Julia's offices* são os escritórios de um e de outra.
 
-Repare no substantivo: em geral o singular acompanha a posse conjunta e o plural, a separada. Porém a marca no nome é o que define a leitura.
+Repare no substantivo: em geral o singular acompanha a posse conjunta e o plural, a separada. Essa é a regra das gramáticas e a que as questões cobram. No uso real há variação: falantes também escrevem *Pedro's and Julia's apartment* para um apartamento comum, e nesse caso o substantivo no singular desfaz a dúvida. Em prova, siga a regra: marca só no último para posse conjunta, marca em cada nome para posse separada.
 
 ## Casos Especiais e Armadilhas do Caso Genitivo
 

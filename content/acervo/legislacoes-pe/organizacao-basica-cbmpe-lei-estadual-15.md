@@ -167,7 +167,7 @@ A tabela a seguir apresenta os Grupamentos de Bombeiros e suas respectivas espec
 | **Grupamento de Bombeiros de Incêndio** | **GBI** | Prevenção e extinção de incêndios e proteção ao meio ambiente. | Recife e Região Metropolitana. |
 | **Grupamento de Atendimento Pré-Hospitalar** | **GBAPH** | Resgate e primeiros socorros em urgências pré-hospitalares. | Recife e Região Metropolitana. |
 | **Grupamento de Bombeiros Marítimo** | **GBMar** | Salvamento marítimo, praias e prevenção de afogamentos. | Faixa litorânea metropolitana. |
-| **Grupamento de Bombeiros de Salvamento** | **GBS** | Salvamento terrestre, busca em matas, operações em alturas e mergulho. | Recife e Região Metropolitana. |
+| **Grupamento de Bombeiros de Salvamento** | **GBS** | Busca e resgate de pessoas e bens em ambiente fluvial, terrestre e aéreo, operações insulares e proteção ambiental (art. 83, IV). | Recife e Região Metropolitana. |
 | **Grupamentos de Bombeiros do Interior** | **1º ao 7º GB** | Combate a incêndio, resgate pré-hospitalar e salvamento em geral. | Municípios da Zona da Mata, Agreste e Sertão. |
 
 Os Centros de Atividades Técnicas (art. 89) somam **cinco unidades** na letra da lei: **CAT/RMR** (Metropolitana), **CAT/ZM** (Zona da Mata), **CAT/Agreste**, **CAT/Sertão I** (Pajeú, Moxotó e Itaparica) e **CAT/Sertão II** (Sertão Central, Araripe e São Francisco).
@@ -229,7 +229,7 @@ O art. 103 estipulou que a lei entrou em vigor na data de publicação (12 de de
 
 O art. 104 expressamente revogou as legislações anteriores que tratavam da matéria, em especial a Lei nº 12.153/2001 e a Lei nº 12.614/2004.
 
-Por fim, cabe registrar que a Lei Estadual nº 16.277/2017 criou posteriormente novas estruturas na corporação (como a DEIP, o CAC e grupamentos do 8º ao 12º GB), mas sem alterar o texto formal da Lei nº 15.187/2013. Em provas objetivas que cobrem especificamente a Lei nº 15.187, prevalece a literalidade de seus 104 artigos originais.
+Por fim, cabe registrar que a Lei Estadual nº 16.277, de 27 de dezembro de 2017, criou posteriormente novas organizações militares no âmbito do CBMPE, sem alterar o texto da Lei nº 15.187/2013 (os dados da Alepe não registram alteração dessa lei). Em provas objetivas que cobrem especificamente a Lei nº 15.187, prevalece a literalidade de seus 104 artigos originais.
 
 ## Mapa da seção
 

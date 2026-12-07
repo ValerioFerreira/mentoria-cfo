@@ -60,7 +60,7 @@ Os números ordinais indicam posições relativas em sequências, datas históri
 - 1st: **first**
 - 2nd: **second**
 - 3rd: **third**
-- 5th: **fifth** (alteração vocálica de *five*)
+- 5th: **fifth** (o *-ve* de *five* vira *-f-*, como em *twelfth*; na pronúncia, o som da vogal também muda: /faɪv/ → /fɪfθ/)
 - 8th: **eighth** (acréscimo apenas de *-h*)
 - 9th: **ninth** (supressão do *-e* final de *nine*)
 - 12th: **twelfth** (o *-ve* de *twelve* converte-se em *-f-*)
@@ -81,7 +81,7 @@ Em números ordinais compostos, apenas o último algarismo assume a forma ordina
 | **one** | first | 1st | Forma supletiva irregular |
 | **two** | second | 2nd | Forma supletiva irregular |
 | **three** | third | 3rd | Forma supletiva irregular |
-| **five** | fifth | 5th | Mudança vocálica (five -> fifth) |
+| **five** | fifth | 5th | *-ve* vira *-f-* (five → fifth) |
 | **seven** | seventh | 7th | Forma regular com acréscimo de -th |
 | **eight** | eighth | 8th | Não duplica o t (eight + h) |
 | **nine** | ninth | 9th | Perda do e mudo (nine -> ninth) |

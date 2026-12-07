@@ -116,7 +116,7 @@ O Código disciplina quatro instrumentos recursais nominados (Lei Estadual nº 1
 > [!lei] Lei Estadual nº 11.817/2000, art. 51, § 1º
 > Todos os recursos disciplinares têm efeito suspensivo ficando sobrestado o recolhimento do militar até que sejam julgados, em última instância administrativa, todos os recursos ao seu alcance.
 
-Por força do dispositivo legal, nenhum militar ingressará em cumprimento de privação disciplinar antes que ocorra a preclusão administrativa final de seus recursos. Todos os procedimentos recursais tramitam sob rito de urgência, não podendo o julgamento ultrapassar o teto estrito de quinze dias da remessa dos autos instruídos (Lei Estadual nº 11.817/2000, art. 51, § 3º).
+Por força do dispositivo legal, a pena não começa a ser cumprida antes que se esgotem os recursos na via administrativa (desde o Decreto Estadual nº 50.014/2020, a detenção e a prisão já não implicam recolhimento, e a sanção se considera cumprida na publicação do ato punitivo após o exaurimento dos recursos, art. 9º). Todos os procedimentos recursais tramitam sob rito de urgência, não podendo o julgamento ultrapassar o teto estrito de quinze dias da remessa dos autos instruídos (Lei Estadual nº 11.817/2000, art. 51, § 3º).
 
 A tabela abaixo sintetiza os prazos e particularidades dos recursos disciplinares militares:
 
@@ -133,7 +133,7 @@ O julgamento da Revisão Disciplinar cabe privativamente às Comissões Recursai
 
 A **Comissão Permanente de Recursos Administrativos (CPRAD)** é integrada por três Oficiais Superiores da respectiva força estadual, sorteados entre os lotados na área de jurisdição correspondente, para cumprir mandato de seis meses (Lei Estadual nº 11.817/2000, art. 57). Compete à CPRAD julgar revisões contra sanções aplicadas por Comandantes de OME autônomas, dirigentes de órgãos de ensino e instrução e autoridades no exercício de funções delegadas. Podem existir tantas comissões permanentes quantas forem as áreas delimitadas pelo Comandante-Geral.
 
-A **Comissão Especial de Recursos Administrativos (CERAD)** é composta por três Coronéis da corporação militar respectiva (art. 58, com redação dada pela Lei Estadual nº 11.929/2001). Integra o colegiado um Corregedor Auxiliar da Corregedoria Geral, a quem incumbe instalar a sessão, e dois Coronéis sorteados de forma específica para cada recurso distribuído. Compete à CERAD processar e julgar os recursos decorrentes de penalidades infligidas pelas autoridades de cúpula da cadeia disciplinar (Comandantes-Gerais, Subcomandantes e Chefes de Estado-Maior).
+A **Comissão Especial de Recursos Administrativos (CERAD)** é composta por três Coronéis da corporação militar respectiva (art. 58, com redação dada pela Lei Estadual nº 11.929/2001). Integra o colegiado um Corregedor Auxiliar da Corregedoria Geral, a quem incumbe instalar a sessão, e dois Coronéis sorteados de forma específica para cada recurso distribuído. Compete à CERAD julgar os recursos contra penas aplicadas pelas autoridades dos incisos II a IV do art. 10: Comandantes-Gerais, Chefe da Casa Militar, Chefes do Estado-Maior ou Subcomandantes e Subchefe da Casa Militar. (O texto atualizado do art. 58 remete ao "art. 20", evidente erro de remissão ao art. 10.) A lei não atribui expressamente a nenhuma das duas comissões os recursos contra penas das autoridades dos incisos V e VI do art. 10 (Subchefes do Estado-Maior, comandantes de grandes comandos e de área, diretores, corregedores e assistentes).
 
 As comissões recursais rejeitam liminarmente os requerimentos que descumprirem as formalidades legais, sendo o indeferimento publicado de modo motivado em boletim (Lei Estadual nº 11.817/2000, art. 55, § 4º). As normas de funcionamento e rotina das comissões são disciplinadas por meio de Portaria expedida pelo Comandante-Geral, sendo imperativa a oitiva prévia da Secretaria de Defesa Social (Lei Estadual nº 11.817/2000, art. 59).
 
@@ -142,7 +142,7 @@ A tabela a seguir reúne a estrutura e as atribuições das comissões recursais
 | Colegiado recursal | Composição dos membros | Período de investidura | Alçada recursal de julgamento |
 | --- | --- | --- | --- |
 | CPRAD (Permanente) | 3 Oficiais Superiores sorteados | Mandato fixo de 6 meses | Sanções de Comandantes de OME autônomas e de ensino |
-| CERAD (Especial) | 3 Coronéis (1 Corregedor Auxiliar e 2 sorteados) | Designação individual por recurso | Sanções expedidas pelas autoridades de maior hierarquia |
+| CERAD (Especial) | 3 Coronéis (1 Corregedor Auxiliar e 2 sorteados) | Designação individual por recurso | Sanções das autoridades dos incisos II a IV do art. 10 (Comandantes-Gerais, Casa Militar, Chefes do Estado-Maior ou Subcomandantes) |
 
 > [!bizu] Oitiva obrigatória da Secretaria de Defesa Social
 > Lembre-se para a prova: a regulamentação do rito das comissões recursais é feita por Portaria do Comando-Geral após ouvir formalmente a Secretaria de Defesa Social (SDS). As bancas examinadoras adoram substituir a SDS pela Secretaria de Justiça e Direitos Humanos ou pela Procuradoria Geral do Estado para criar alternativas falsas.

@@ -212,7 +212,7 @@ A tabela a seguir reúne, para consulta rápida, conectivos que ligam frases em 
 | **nonetheless / nevertheless** | Contraste (não obstante / apesar disto) | The task was risky; nonetheless, the team persisted. |
 | **whereas** | Contraste (ao passo que) | One unit advanced, whereas the other defended. |
 | **regardless of** | Concessão (independentemente de) | We must act regardless of the cold weather. |
-| **anyway** | Conclusão ou transição (de qualquer forma) | The show ended; anyway, we stayed to clean up. |
+| **anyway** | Mudança ou retomada de assunto; "de qualquer forma", "mesmo assim" (não é conclusão como *therefore*) | It rained all day. Anyway, the drill went well. |
 | **due to / because of** | Relação causal | Roads were closed due to severe landslides. |
 | **as long as / provided that** | Requisito condicional | You may enter provided that you wear a helmet. |
 | **as soon as** | Imediatez temporal | Teams will advance as soon as fog clears. |

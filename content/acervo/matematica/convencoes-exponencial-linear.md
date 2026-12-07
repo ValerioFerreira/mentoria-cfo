@@ -128,7 +128,7 @@ flowchart TD
   B --> D["Linear: (1+i) elevado a n, vezes (1 + i·f)"]
 ```
 
-O credor se beneficia da convenção linear; o devedor, da exponencial. Se o enunciado não disser a convenção, verifique os dados fornecidos: a presença de uma raiz ou de um fator fracionário indica a exponencial.
+O credor se beneficia da convenção linear; o devedor, da exponencial. Se o enunciado não disser a convenção, verifique os dados fornecidos: se o enunciado dá o valor de uma raiz, como (1,02)^(1/2), ou de um fator com expoente fracionário, é sinal de que espera a exponencial, porque a linear não precisa desses valores.
 
 > [!pegadinha]
 > Na convenção linear, o termo i · f multiplica o **montante da parte inteira**, e não o capital original. Somar juros simples de meio mês sobre o capital inicial dá um valor menor que o correto.
@@ -161,7 +161,7 @@ Quando a potência é trabalhosa, a prova traz uma tabela de fatores (1 + i)ⁿ.
 | 4 | 1,0824 | 1,1255 | 1,2155 | 1,3108 |
 | 8 | 1,1717 | 1,2668 | 1,4775 | 1,7182 |
 
-Para usar: converta a taxa para a do período de capitalização, ache a linha do número de períodos e leia o cruzamento. Uma taxa nominal de 12% ao semestre com capitalização bimestral vira 4% ao bimestre. Já 6% ao trimestre capitalizados mensalmente equivalem a 2% ao mês: para 8 meses, o fator é 1,1717. Um capital de R$ 5.000 resulta em 5.000 · 1,1717 = 5.858,50.
+Para usar: converta a taxa para a do período de capitalização, ache a linha do número de períodos e leia o cruzamento. Uma taxa nominal de 12% ao semestre com capitalização bimestral vira 4% ao bimestre. Já 6% ao trimestre com capitalização mensal correspondem a 2% ao mês (taxa proporcional, 6% ÷ 3, que é a taxa efetiva do mês; não é a taxa equivalente): para 8 meses, o fator é 1,1717. Um capital de R$ 5.000 resulta em 5.000 · 1,1717 = 5.858,50.
 
 Se o prazo não está na linha, some expoentes: o fator de n = 6 é o produto do fator de 4 pelo de 2. Para 2%, 1,0824 · 1,0404 ≈ 1,1261. Não some os fatores nem multiplique um fator pelo número de períodos.
 

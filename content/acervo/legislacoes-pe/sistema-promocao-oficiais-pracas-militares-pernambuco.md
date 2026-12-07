@@ -14,7 +14,7 @@ costura: "nenhuma"
 origem: [{"trecho": "legislacoes-pe/c07/s01", "partes": "todas"}]
 blocos: [{"titulo": "Finalidade, planejamento da carreira e critérios de promoção", "trecho": "legislacoes-pe/c07/s01"}, {"titulo": "As seis promoções extraordinárias em detalhe", "trecho": "legislacoes-pe/c07/s01"}, {"titulo": "Requisitos essenciais de acesso, interstício e seleção para o curso de formação do QOA", "trecho": "legislacoes-pe/c07/s01"}, {"titulo": "Documentos essenciais, fichas de avaliação e cálculo da pontuação", "trecho": "legislacoes-pe/c07/s01"}, {"titulo": "Processamento administrativo, órgãos colegiados e quadros de acesso", "trecho": "legislacoes-pe/c07/s01"}]
 ---
-A Lei Complementar Estadual nº 470, de 21 de dezembro de 2021, unificou o Sistema de Promoção de Oficiais e Praças da Polícia Militar de Pernambuco e do Corpo de Bombeiros Militar de Pernambuco. O diploma revogou legislações anteriores e instituiu regras uniformes para disciplinar o fluxo de carreira na ativa. Esta seção trata das normas nucleares da lei: critérios ordinários e extraordinários, cálculos avaliativos e regras específicas de acesso ao oficialato de administração.
+A Lei Complementar Estadual nº 470, de 21 de dezembro de 2021, unificou o Sistema de Promoção de Oficiais e Praças da Polícia Militar de Pernambuco e do Corpo de Bombeiros Militar de Pernambuco. O diploma revogou a Lei nº 6.784/1974 e as Leis Complementares nº 123/2008, 134/2008 e 320/2015 (art. 82), foi alterado pela Lei Complementar nº 505/2022 (que acrescentou o art. 80-A) e instituiu regras uniformes para disciplinar o fluxo de carreira na ativa. Esta seção trata das normas nucleares da lei: critérios ordinários e extraordinários, cálculos avaliativos e regras específicas de acesso ao oficialato de administração.
 
 > [!objetivos]
 > - Distinguir as promoções ordinárias por antiguidade e merecimento e aplicar as proporções legais do art. 7º, inclusive ao Quadro de Oficiais da Administração.
@@ -98,7 +98,7 @@ A **promoção por invalidez permanente** (art. 11) alcança o militar julgado i
 
 ### Promoção decenal e suas vedações
 
-A **promoção decenal** (art. 12) contempla o militar com 10 anos de efetiva permanência no mesmo posto ou graduação, com tempo mínimo legal para passagem para a reserva remunerada:
+A **promoção decenal** (art. 12) se baseia no intervalo de dez anos em cada posto ou graduação, contado da data de ingresso na carreira, e exige os seguintes tempos de efetivo serviço na carreira de oficial ou de praça:
 - A Tenente-Coronel: 30 anos de serviço como oficial;
 - A Major: 20 anos como oficial;
 - A Capitão: 10 anos como oficial;
@@ -109,7 +109,7 @@ A **promoção decenal** (art. 12) contempla o militar com 10 anos de efetiva pe
 A concessão extingue a vaga originária e cria vaga no novo posto ou graduação, sem gerar vacância. Todavia, a norma veda a concessão a determinadas categorias.
 
 > [!pegadinha] Vedação expressa no QOA
-> O art. 12, § 3º, veda expressamente a promoção decenal aos oficiais do Quadro de Oficial da Administração (QOA), Quadro de Oficiais Músicos (QOMus) e Quadro de Capelães (QCPM). Para os demais, a decenal restringe-se estritamente aos postos e graduações previstos nos incisos I e II do art. 12.
+> O art. 12, § 3º, veda expressamente a promoção decenal aos oficiais do Quadro de Oficial da Administração (QOA), Quadro de Oficiais Músicos (QOMus) e Quadro de Capelães (QCPM). Para os demais, a decenal restringe-se aos postos e graduações dos incisos I a VI do art. 12 (Tenente-Coronel, Major, Capitão, 2º Sargento, 3º Sargento e Cabo); por isso não há decenal para Coronel nem para Subtenente ou 1º Sargento, que não estão na lista (isso decorre dos incisos, e não do § 3º).
 
 ### Promoção requerida e ressarcimento de preterição
 
@@ -241,10 +241,12 @@ Os trabalhos preparatórios cabem à Comissão de Promoção de Oficiais (CPO) e
 | --- | --- | --- |
 | Presidente | Comandante-Geral | Subcomandante-Geral |
 | Membros Natos | • Subcomandante-Geral<br>• Chefe do EMG (PMPE) ou Diretor de Pessoal (CBMPE) | • Chefe do EMG (PMPE) ou Diretor de Pessoal (CBMPE)<br>• Secretário da CPP |
-| Membros Efetivos | 4 Coronéis da ativa designados pelo Secretário de Defesa Social | 2 Oficiais Superiores designados pelo Comandante-Geral |
-| Total de Votantes | 7 membros | 5 membros |
+| Membros Efetivos | 4 Coronéis indicados pelo Comandante-Geral e designados pelo Secretário de Defesa Social (sem coronéis suficientes, completa-se com os tenentes-coronéis mais antigos) | 2 Coronéis designados pelo Comandante-Geral |
+| Total de membros (com o presidente) | 7 | 5 |
 | Mandato dos Efetivos | 1 ano, permitida recondução | 1 ano, permitida recondução |
-| Secretário | Oficial designado sem voto | Oficial designado sem voto |
+| Secretário | A lei não prevê secretário entre os membros | Membro nato, designado pelo Comandante-Geral |
+
+A lei não trata de voto de cada membro: deixa as atribuições e o funcionamento das comissões para regulamento (art. 59).
 
 ### Espécies de Quadros de Acesso
 
@@ -298,8 +300,8 @@ flowchart TD
   end
 
   subgraph Colegiados["Comissões e Datas"]
-    CPO[CPO: 7 votos presididos pelo Comandante-Geral]
-    CPP[CPP: 5 votos presididos pelo Subcomandante-Geral]
+    CPO[CPO: 7 membros, presidida pelo Comandante-Geral]
+    CPP[CPP: 5 membros, presidida pelo Subcomandante-Geral]
     DM[Merecimento: 6 de março na Data Magna]
     DA[Antiguidade: fluxo contínuo]
   end
@@ -314,10 +316,10 @@ flowchart TD
 
 - A finalidade básica da promoção militar é o preenchimento seletivo dos claros e a garantia do fluxo contínuo e equilibrado da carreira (arts. 2º e 3º).
 - No Quadro de Oficiais da Administração, o 2º Tenente é promovido só por antiguidade, pela classificação no curso de formação (art. 7º, III e § 2º); 1º Tenente, Capitão e Major seguem a proporção 1:1 (art. 7º, II).
-- A promoção decenal é expressamente vedada aos Coronéis, Subtenentes e oficiais do QOA, QOMus e QCPM (art. 12, § 3º).
+- A promoção decenal é expressamente vedada aos oficiais do QOA, QOMus e QCPM (art. 12, § 3º) e só alcança as promoções a Tenente-Coronel, Major, Capitão, 2º Sargento, 3º Sargento e Cabo (incisos I a VI).
 - A promoção por bravura decorre de ato incomum de coragem em serviço ou folga, sem exigência de claro, interstício ou curso, e exige apuração por Conselho Especial de 3 oficiais superiores (art. 9º).
 - Concorrem à promoção por merecimento apenas os militares posicionados nos 40% mais antigos da respectiva escala (art. 18, I).
 - As vagas para a formação de oficiais do QOA dividem-se em 50% por antiguidade para Subtenentes e 50% por seleção interna de provas para Subtenentes, 1º Sargentos e 2º Sargentos com CAS (art. 23, § 2º).
 - O grau no Quadro de Acesso por Merecimento resulta da média ponderada `FP = [FAF + 3(FAE) + 2(FPO)] / 6` (art. 54).
-- A CPO possui 7 membros votantes sob presidência do Comandante-Geral; a CPP conta com 5 membros votantes sob chefia do Subcomandante-Geral (arts. 60 e 61).
+- A CPO tem 7 membros, com o presidente, sob presidência do Comandante-Geral; a CPP tem 5, sob presidência do Subcomandante-Geral (arts. 60 e 61).
 - As promoções ordinárias por merecimento ocorrem em 6 de março (Data Magna de Pernambuco), enquanto as por antiguidade processam-se em fluxo contínuo com a vacância (arts. 47 a 49).

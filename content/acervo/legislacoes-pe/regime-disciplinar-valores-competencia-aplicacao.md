@@ -105,14 +105,15 @@ A tabela a seguir discrimina as autoridades sancionadoras e seus respectivos âm
 O Governador e o titular da pasta de Defesa Social detêm poder disciplinar irrestrito sobre as forças militares do Estado. No âmbito interno, cada Comandante-Geral responde pelo conjunto dos integrantes da própria instituição. Nos escalões subordinados, o poder de aplicar penalidades restringe-se aos militares submetidos à sua direta linha funcional.
 
 > [!bizu]
-> Oficial que presencia falta em quartel alheio não pode punir o transgressor diretamente. Deve lavrar uma parte disciplinar e encaminhá-la ao comandante funcional do militar infrator.
+> Oficial que presencia falta em quartel alheio não pode punir o transgressor diretamente. Deve comunicá-la, por escrito (ou verbalmente, ratificando por escrito em até 2 dias úteis), ao **seu próprio superior imediato** (art. 11), e tem direito a ser notificado da solução em até 15 dias úteis (§ 3º). Se a situação exigir pronta intervenção, qualquer militar, com ou sem ascendência funcional, pode tomar providências imediatas, inclusive prender o transgressor "em nome da autoridade competente" (a autoridade à qual o infrator se subordina funcionalmente), conforme o § 2º.
 
 ```mermaid Competência para aplicação de sanções disciplinares
 flowchart TD
   A[Governador e Secretário de Defesa Social] -->|Alcançam todos os militares| B[PMPE e CBMPE]
   C[Comandantes-Gerais] -->|Alcançam toda a corporação própria| D[Integrantes da força respectiva]
   E[Comandantes de OME autônomas ou de ensino] -->|Alcançam subordinados funcionais| F[Tropa da unidade e alunos]
-  G[Superior sem subordinação funcional] -->|Encaminha parte disciplinar| E
+  G[Militar sem competência sobre o infrator] -->|Comunica ao seu superior imediato| H[Superior imediato do comunicante]
+  H -->|Leva o fato à autoridade competente| E
 ```
 
 ## Mapa da seção

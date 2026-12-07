@@ -36,3 +36,6 @@ Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generaliza
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: say x tell, tabela de backshift (tempos e modais), casos sem recuo, pronomes e marcadores de tempo/lugar, perguntas (wh, if/whether), ordens (not to) e padrões dos verbos de relato conferidos; exemplos e traduções corretos. Parecer antigo atendido. Corrigido: exemplo inicial convertia 'the training' em 'the course' no relato (tradução dizia treinamento) → 'the training'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-inglesa.md.

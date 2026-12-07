@@ -135,7 +135,7 @@ Em muitos textos, *might* soa um pouco menos provável que *may*, mas a diferen�
 | Possibilidade | *may*, *might*, *could* | *It may be true.* |
 | Quase certeza de que não | *can't* | *It can't be true.* |
 
-*May not* e *might not* significam "talvez não". Já *couldn't* significa impossibilidade: *She might not come* (talvez não venha) é diferente de *She couldn't come* (não pôde vir).
+*May not* e *might not* significam "talvez não". Já *couldn't* não expressa dúvida: no passado, diz que algo não foi possível ou que a pessoa não conseguiu (*She couldn't come*, não pôde vir); em dedução, diz que algo é impossível (*That couldn't be true*, não pode ser verdade). Compare: *She might not come* (talvez não venha) é bem diferente de *She couldn't come* (não pôde vir).
 
 ```mermaid Escolha do modal pela intenção
 flowchart TD

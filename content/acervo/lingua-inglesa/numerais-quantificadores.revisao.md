@@ -36,3 +36,6 @@ Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generaliza
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: cardinais (-teen/-ty, forty, hundred sem plural x hundreds of), notação de milhares/decimais, leitura de decimais e anos, ordinais regulares e irregulares, all/every/each, both/either/neither e concordância por proximidade, too/enough (posição), contáveis x incontáveis e quantificadores, dupla negação e exercício resolvido (gabarito A confere). Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Corrigido na Fixação (questão 227, nota D): 'each não completa of them no plural' (each of them é gramatical) → 'none não é o dual esperado para dois geradores, o que já elimina a sequência'.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-inglesa.md.

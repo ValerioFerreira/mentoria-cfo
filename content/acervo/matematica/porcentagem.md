@@ -102,7 +102,7 @@ flowchart TD
 Exemplos práticos de fixação da base:
 1. *Subgrupos populacionais:* Em um efetivo de 1.600 pessoas, se 40% são homens (640), as mulheres representam 60% (960). Se 35% das mulheres são casadas (mcasadas), calcula-se 35% de 960 = 336, e nunca 35% de 1.600.
 2. *Contratos e investimentos:* Pedro mantém reservas na poupança. Quando um valor é creditado após a aquisição de equipamentos ou pgto de contas, os rendimentos incidem sobre o saldo líquido remanescente.
-3. *Produção cultural e orçamentos:* Na produção de um filme, se o diretor (tdiretor) e os produtores (tprodutores) queriam dividir receitas, a comissão incide sobre a bilheteria bruta, enquanto impostos incidem sobre o lucro líquido.
+3. *Produção cultural e orçamentos:* Na produção de um filme, se o diretor e os produtores dividem receitas, cada percentual incide sobre a base que o enunciado indicar: por exemplo, uma comissão sobre a bilheteria bruta e um imposto sobre o lucro líquido.
 4. *Diferença temporal:* Se uma proposta reduz um tempo de 170 min (2 h e 50 min) em 20% (136 min) e outra o aumenta em 10% (187 min), a diferença entre elas é de 51 min, correspondendo a exatamente 30% da base original de 170 min.
 5. *Multa e juros:* Uma mensalidade de R$ 250,00 com multa de 2% (R$ 5,00) e juros simples de 0,5% ao dia por 10 dias (5% = R$ 12,50) atinge o total de R$ 267,50.
 6. *Corretagem e imposto:* Venda de imóvel por R$ 750 mil, compra por R$ 400 mil e reforma de R$ 160 mil. A corretagem de 5% sobre a venda equivale a R$ 37,5 mil. O lucro líquido é de R$ 152,5 mil, sobre o qual o imposto de 15% resulta em R$ 22.875,00.
@@ -116,7 +116,7 @@ Exemplos práticos de fixação da base:
 | **Imposto (15%)** | Lucro líquido (R$ 152,5 mil) | 0,15 · 152.500 | R$ 22.875,00 |
 
 > [!atencao]
-> Corretagem na venda e imposto no lucro: Taxas de corretagem incidem sobre a venda bruta; impostos incidem sobre o lucro real apurado após as deduções.
+> Corretagem na venda e imposto no lucro: neste exemplo, a corretagem incide sobre o valor bruto da venda e o imposto sobre o lucro apurado depois das deduções. Não é regra geral: use sempre a base que o enunciado indicar para cada percentual.
 
 ## Transformação de fração ordinária em taxa percentual
 

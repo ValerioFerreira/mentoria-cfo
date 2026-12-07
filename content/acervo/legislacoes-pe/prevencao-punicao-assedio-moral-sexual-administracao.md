@@ -31,7 +31,7 @@ A Lei Estadual nº 13.314, de 15 de outubro de 2007, representa um marco na prot
 3. **Lei Estadual nº 18.379/2023:** expandiu toda a norma para abranger expressamente a prevenção e a punição do **assédio sexual**, acrescentando a definição do artigo 2º-C e ajustando os dispositivos de apuração e nulidade.
 4. **Lei Estadual nº 19.086/2025:** incluiu os atos qualificados como *bullying* e *cyberbullying* no rol exemplificativo de condutas caracterizadoras de assédio moral (art. 2º-B, inciso IX).
 
-O artigo 1º consagra a vedação ampla do assédio moral e sexual no setor público estadual. O parágrafo único desse artigo estende expressamente o regime legal às autarquias, fundações públicas, empresas públicas e sociedades de economia mista de Pernambuco. A proteção vincula todos os agentes públicos, alcançando servidores civis, policiais e bombeiros militares, empregados públicos celetistas e ocupantes de cargos em comissão.
+O artigo 1º consagra a vedação ampla do assédio moral e sexual no setor público estadual. O parágrafo único desse artigo estende expressamente o regime legal às autarquias, fundações públicas, empresas públicas e sociedades de economia mista de Pernambuco. A vedação vale em toda a Administração estadual, inclusive nos órgãos em que servem policiais e bombeiros militares. O texto da lei, porém, fala em agente público, servidor e empregado e não cita os militares; e a punição que ela prevê remete ao estatuto dos servidores civis ou às leis trabalhistas (art. 4º). Para o militar estadual, a conduta é apurada pelo regime disciplinar próprio da categoria (no caso de Pernambuco, o Código Disciplinar, Lei nº 11.817/2000), o que decorre do sistema e não está escrito nesta lei.
 
 ## Conceitos de assédio moral e assédio sexual
 

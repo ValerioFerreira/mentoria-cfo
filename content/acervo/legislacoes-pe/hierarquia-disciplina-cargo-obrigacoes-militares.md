@@ -137,8 +137,10 @@ Existem ainda três hipóteses expressas em que a **vacância opera de pleno dir
 | Hipótese de Vacância sem Sucessor | Momento da Configuração | Consequência Funcional |
 | --- | --- | --- |
 | Falecimento | Ocorre no instante comprovado do óbito | Abertura imediata de vaga |
-| Extravio | Paradeiro ignorado por mais de trinta dias | Abertura imediata de vaga |
-| Deserção | Ausência ilegal e injustificada superior a oito dias | Abertura imediata de vaga |
+| Extravio | Declaração oficial de extravio: o militar desaparecido (paradeiro ignorado por mais de oito dias) que continua desaparecido por mais de trinta dias (arts. 83 e 84) | Abertura imediata de vaga |
+| Deserção | Declaração de deserção nos casos da legislação penal militar (art. 82); no Código Penal Militar, ausência sem licença por mais de oito dias (art. 187) | Abertura imediata de vaga |
+
+Os prazos não estão no art. 21: vêm dos arts. 82 a 84 do Estatuto e do Código Penal Militar.
 
 As tarefas que não justificam a criação de vaga permanente em Quadro de Organização são desempenhadas como **encargo**, **incumbência**, **comissão**, **serviço** ou **atividade**, aplicando-se-lhes o regramento do cargo militar no que couber.
 

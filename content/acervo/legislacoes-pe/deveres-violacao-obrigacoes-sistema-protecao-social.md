@@ -85,11 +85,11 @@ Para apurar condutas de extrema gravidade que possam ensejar exclusão definitiv
 | Público Atingido | Oficiais da ativa, da reserva e reformados | Aspirantes-a-Oficial e praças estáveis (ativa, reserva e reforma) |
 | Fato Apurado | Incapacidade ética ou profissional para o oficialato | Incapacidade moral ou funcional para permanecer na praça |
 | Afastamento | Facultativo ou legal, a critério do Comando | Afastamento obrigatório das atividades ordinárias |
-| Julgador Final | **Tribunal de Justiça de Pernambuco** (TJPE) | **Comandante-Geral** da respectiva corporação estadual |
+| Julgador Final | **Tribunal de Justiça de Pernambuco** (TJPE) | **Comandante-Geral** da respectiva corporação estadual, em última instância administrativa; a perda da graduação é decidida pelo Tribunal de Justiça (Lei nº 11.817/2000, art. 30, § 2º) |
 | Penalidade Máxima | Perda do posto e patente e demissão ex officio | Exclusão a bem da disciplina ou reforma administrativa |
 
 > [!pegadinha]
-> A banca examinadora costuma trocar as competências de julgamento: a apreciação do Conselho de Justificação cabe privativamente ao **Tribunal de Justiça de Pernambuco** (TJPE), enquanto a decisão em última instância no Conselho de Disciplina é do **Comandante-Geral**.
+> A banca examinadora costuma trocar as competências de julgamento: a apreciação do Conselho de Justificação cabe privativamente ao **Tribunal de Justiça de Pernambuco** (TJPE), enquanto a decisão em última instância no Conselho de Disciplina é do **Comandante-Geral** (Estatuto, art. 48, § 2º). Cuidado com a perda da graduação: pelo Código Disciplinar (Lei nº 11.817/2000, art. 30, § 2º), cabe ao **Tribunal de Justiça** (ou ao Tribunal de Justiça Militar, onde houver) decidir sobre a perda da graduação dos militares julgados culpados em Conselho de Disciplina.
 
 ## Normas complementares de remuneração e promoção
 

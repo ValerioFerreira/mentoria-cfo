@@ -36,3 +36,6 @@ Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: formação do genitivo (singular, plural em -s, plural irregular, nomes em -s, compostos), posse conjunta x separada, of x genitivo, duplo genitivo, 's = posse/is/has/us e its x it's conferidos; exemplos corretos. Parecer antigo atendido. Sem COSTURA; abertura, objetivos, mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+2 achados conferidos: 2 corrigidos, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-inglesa.md.

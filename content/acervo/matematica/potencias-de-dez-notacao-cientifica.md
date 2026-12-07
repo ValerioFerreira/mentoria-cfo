@@ -9,7 +9,7 @@ prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-79"
 fontes: ["Inmetro. Sistema Internacional de Unidades (SI). Tradução da 9ª edição do BIPM (gov.br/inmetro).", "Iezzi, Gelson et al. Fundamentos de Matemática Elementar. São Paulo: Atual."]
-notas: ""
+notas: "Acima da faixa por causa do parágrafo sobre ordem de grandeza, acrescentado na correção de 06/12/2026 para cumprir o objetivo de comparar ordens."
 costura: "feita"
 origem: [{"trecho": "matematica/a02/s01", "partes": ["Potências de dez e propriedades operatórias", "Notação científica e normalização"]}]
 blocos: [{"titulo": "Potências de dez e propriedades operatórias", "trecho": "matematica/a02/s01"}, {"titulo": "Notação científica e normalização", "trecho": "matematica/a02/s01"}]
@@ -43,10 +43,12 @@ Para normalizar um valor, desloca-se a vírgula até restar um único algarismo 
 
 | Número original | Sentido do deslocamento | Notação científica | Ordem de grandeza |
 | :--- | :--- | :--- | :--- |
-| 542.000.000.000.000.000 | 17 posições para esquerda | 5,42 · 10¹⁷ | Macroscópica |
-| 45.000 | 4 posições para esquerda | 4,5 · 10⁴ | Milhares |
-| 0,000000076 | 8 posições para direita | 7,6 · 10⁻⁸ | Microscópica |
-| 0,0032 | 3 posições para direita | 3,2 · 10⁻³ | Milésimos |
+| 542.000.000.000.000.000 | 17 posições para esquerda | 5,42 · 10¹⁷ | 10¹⁸ |
+| 45.000 | 4 posições para esquerda | 4,5 · 10⁴ | 10⁵ |
+| 0,000000076 | 8 posições para direita | 7,6 · 10⁻⁸ | 10⁻⁷ |
+| 0,0032 | 3 posições para direita | 3,2 · 10⁻³ | 10⁻² |
+
+A **ordem de grandeza** é a potência de dez mais próxima do número. Com o número escrito como A · 10ⁿ, compara-se A com √10 ≈ 3,16 (o ponto médio entre 10⁰ e 10¹ na escala de potências): se A < 3,16, a ordem é 10ⁿ; se A ≥ 3,16, é 10ⁿ⁺¹. Assim, 2,4693 · 10⁴ tem ordem 10⁴, e 4,5 · 10⁴ tem ordem 10⁵. Alguns livros usam 5 como corte em vez de 3,16; se o enunciado indicar o critério, siga-o. Para comparar dois números, compare primeiro as ordens: 10¹⁸ está 14 ordens acima de 10⁴.
 
 Em operações de produto e quociente, multiplicam-se ou dividem-se primeiramente as mantissas e depois ajusta-se a potência de dez para manter a mantissa no intervalo [1, 10). Por exemplo, (4 · 10⁵) · (5 · 10⁴) = 20 · 10⁹ = 2,0 · 10¹⁰. As regras principais da aritmética preservam a coerência básica do cálculo.
 

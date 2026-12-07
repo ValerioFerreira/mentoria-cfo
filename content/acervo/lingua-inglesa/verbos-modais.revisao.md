@@ -52,3 +52,6 @@ Correções: 3 frases reescritas (direcionamento), 6 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: regras de forma dos modais e contrações, must (obrigação, mustn't = proibição, dedução, can't na dedução negativa, must have), can/could (habilidade, was able to, permissão, possibilidade), may/might/could, escala de certeza, should/ought to, have to x mustn't x don't have to, would, will/shall, used to, need/dare (needn't have x didn't need to), had better, modais no passado e exercícios conferidos; exemplos e traduções corretos. Parecer antigo atendido. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 4 questões AOCP resolvidas, gabaritos conferem. Sem correções.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-inglesa.md.

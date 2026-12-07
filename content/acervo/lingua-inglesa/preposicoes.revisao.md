@@ -36,3 +36,6 @@ Correções: 6 frases reescritas (direcionamento), 3 nomes de banca generalizado
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: for x to (sent a letter to/for), above x over (tendências, escalas, altitude, sentido figurado), below x under, in/on/at de lugar e tempo (sem preposição antes de next/last/every; at night x in the night; on time x in time), for/since/during/until/by, movimento (towards, into, enter sem preposição, across x through, along, past), between x among, preposições fixas e despite/in spite of conferidos; exemplos corretos. Parecer antigo atendido (entered the room, above/over suavizados). Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem. Sem correções.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-inglesa.md.

@@ -52,3 +52,6 @@ Correções: 32 frases reescritas (direcionamento), 21 nomes de banca generaliza
 ## Parecer do revisor — 2026-11-25 — APROVADO (seção)
 
 Leitura integral: FANBOYS (nor com inversão), subordinativas por relação, conjunção x preposição (because/because of, although/despite), correlativas e inversão com Not only, as well as, marcadores de discurso e conversa conferidos; exemplos corretos. Parecer antigo atendido. Corrigido: esquema das subordinadas listava 'in order to' (não é conjunção) → 'in order that'. Sem COSTURA; mapa e Para fixar coerentes. Fixação: 3 questões resolvidas, gabaritos conferem.
+
+# Correção pós-auditoria, segunda fila — 2026-12-06
+1 achado conferido: 1 corrigido, 0 retiradas, 0 adiados, 0 falsos, 0 dúvidas. Ver r2/_correcoes/fila2/lingua-inglesa.md.

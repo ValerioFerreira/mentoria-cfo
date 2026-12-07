@@ -65,7 +65,7 @@ O dispositivo divide P por (x − a) usando só os coeficientes. Escreve-se a à
 
 ## Raízes, fatoração e relações de Girard
 
-O **teorema fundamental da álgebra** garante que um polinômio de grau n ≥ 1 tem exatamente n raízes complexas, contando repetições. Disso se tiram consequências úteis:
+O **teorema fundamental da álgebra** garante que um polinômio de grau n ≥ 1 tem exatamente n raízes complexas, contando repetições. Número complexo é o da forma a + b·i, com a e b reais e i a unidade imaginária (i² = −1); os reais são o caso b = 0. Uma quadrática de Δ < 0, como x² − 2x + 2, não tem raiz real, mas tem as raízes complexas 1 + i e 1 − i. Disso se tiram consequências úteis:
 
 - a forma fatorada é P(x) = aₙ(x − r₁)(x − r₂)…(x − rₙ);
 - polinômios de coeficientes reais têm raízes complexas aos pares conjugados, como 1 + i e 1 − i;

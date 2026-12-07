@@ -146,7 +146,7 @@ Graficamente, a curva do montante em regime de juros simples é representada por
 ### O crescimento exponencial na capitalização composta
 Na capitalização composta, o saldo de cada período é multiplicado pelo fator constante (1 + i). Assim, os montantes sucessivos ao término de cada intervalo formam uma **Progressão Geométrica (PG)** de razão q = (1 + i).
 
-Graficamente, a curva do montante composto é representada por uma **curva exponencial côncava para cima**. Essa função cresce de maneira moderada nos primeiros instantes. Contudo, ela acelera intensamente em prazos longos, superando com folga a reta linear simples. Os fatores integrados na fórmula exponencial evidenciam o poder multiplicador da capitalização contínua.
+Graficamente, a curva do montante composto é representada por uma **curva exponencial côncava para cima**. Essa função cresce de maneira moderada nos primeiros instantes. Contudo, ela acelera intensamente em prazos longos, superando com folga a reta linear simples. Os fatores integrados na fórmula exponencial evidenciam o poder multiplicador da capitalização composta. (Capitalização contínua é outra coisa: juros incorporados a cada instante, com fator eᶦᵗ.)
 
 ```mermaid Curvas dos Montantes no Plano Cartesiano
 flowchart LR
@@ -169,7 +169,7 @@ flowchart LR
 
 ## A relação conceitual entre montante simples e composto
 
-Uma das matérias mais exigidas em certames de nível superior para a Defesa Civil é a comparação entre o montante simples (Ms) e o montante composto (Mc) para um mesmo capital aplicado à mesma taxa de juros.
+Um ponto muito cobrado é a comparação entre o montante simples (Ms) e o montante composto (Mc) para um mesmo capital aplicado à mesma taxa de juros.
 
 Logicamente, a relação entre esses montantes subdivide-se em três intervalos temporais rigorosos:
 
@@ -181,6 +181,7 @@ Logicamente, a relação entre esses montantes subdivide-se em três intervalos 
 Quando o prazo de aplicação é uma fração do período básico da taxa (por exemplo, meio mês ou meio ano), ocorre um fenômeno contra-intuitivo:
 - No intervalo entre 0 e 1, a base de cálculo exponencial gera um fator menor do que o fator linear. Por exemplo, a raiz quadrada de 1,21 é 1,10, enquanto a média linear seria 1,105.
 - Em consequência matemática direta, para qualquer tempo entre zero e um, o montante simples é estritamente maior que o montante composto: **Ms > Mc**. A reta gráfica dos juros simples posiciona-se fisicamente acima da curva exponencial nesse trecho inicial.
+- Isso vale quando o prazo fracionário do regime composto é calculado pela **convenção exponencial**, (1 + i)ᵗ, que é a usada no gráfico e nas comparações desta seção. Pela **convenção linear**, a fração do período é capitalizada a juros simples, e os dois montantes empatam em todo 0 < t ≤ 1.
 
 ### Terceiro Caso: Prazos Maiores que a Unidade (t > 1)
 A partir do momento em que o tempo ultrapassa o primeiro período completo (t > 1), o efeito multiplicativo da capitalização composta manifesta-se plenamente:
@@ -201,7 +202,7 @@ flowchart TD
 
 > [!esquema]
 > **Síntese Mnemônica das Três Faixas**
-> - Se t é menor que 1: Ganha o Simples (Ms > Mc).
+> - Se t é menor que 1: Ganha o Simples (Ms > Mc), na convenção exponencial.
 > - Se t é igual a 1: Empate perfeito (Ms = Mc).
 > - Se t é maior que 1: Ganha o Composto (Mc > Ms).
 

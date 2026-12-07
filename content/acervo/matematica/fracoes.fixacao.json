@@ -34,11 +34,11 @@
       "gabarito": "C",
       "comentario": "O encontro simultâneo de três viaturas que cumprem rondas periódicas de 40, 50 e 60 minutos exige o cálculo do MMC entre esses intervalos temporais. Decompondo simultaneamente em primos, obtém-se 2³ · 3 · 5² = 600 minutos, o que equivale a 10 horas completas. Partindo às 6h da manhã, o próximo encontro conjunto dar-se-á às 16h.",
       "alternativas": {
-        "A": "Incorreta, pois 6 horas não permite o retorno simultâneo da viatura de 50 minutos.",
-        "B": "Incorreta, pois 8 horas não atende à divisibilidade por 40 e 50 simultaneamente.",
-        "C": "Correta, pois somando 10 horas de ciclo ao horário inicial das 6h obtém-se 16h.",
-        "D": "Incorreta, extrapola o menor intervalo comum necessário para a coincidência das rondas.",
-        "E": "Incorreta, representa o dobro do tempo mínimo de sincronização entre as viaturas."
+        "A": "Incorreta. 300 minutos não é múltiplo de 40 (300 ÷ 40 = 7,5): a primeira viatura não estaria no posto.",
+        "B": "Incorreta. 450 minutos não é múltiplo de 40 nem de 60 (450 ÷ 60 = 7,5).",
+        "C": "Correta. MMC(40, 50, 60) = 2³ · 3 · 5² = 600 minutos, isto é, 10 horas: o encontro é às 16h.",
+        "D": "Incorreta. 1.200 minutos é múltiplo comum, mas é o dobro do menor (600).",
+        "E": "Incorreta. 150 minutos não é múltiplo de 40 nem de 60."
       },
       "trecho": "matematica/a03/s01"
     },
@@ -68,12 +68,12 @@
       "enunciado": "Considere que um lote de vacinas contra a Influenza chegou à secretaria municipal de saúde e passou por três etapas de distribuição e uso programado. Na primeira etapa, a equipe de imunização separou metade das doses recebidas mais 20 doses para o posto de saúde central. Na segunda etapa, do restante que sobrou, foram separadas a metade mais 15 doses para as equipes de vacinação volante nas escolas municipais. Por fim, na terceira etapa, sobraram exatamente 45 doses, que foram direcionadas do atendimento de livre demanda na própria secretaria. Com base exclusivamente nessas informações, o número total de doses de vacinas que o lote inicial continha quando chegou à secretaria municipal de saúde é:",
       "tipo": "MULTIPLA_ESCOLHA",
       "gabarito": "B",
-      "comentario": "O frasco continha 120 mL. No 1º dia, a criança tomou 1/4 do total: (1/4) · 120 = 30 mL, restando 90 mL no recipiente. No 2º dia, tomou 2/5 do conteúdo restante: (2/5) · 90 = 36 mL. Subtraindo as doses consumidas do volume que havia no frasco (90 - 36), apuram-se 54 mL restantes.",
+      "comentario": "Resolve-se de trás para a frente. Na segunda etapa, saíram a metade do restante R mais 15 doses e sobraram 45: R − (R/2 + 15) = 45, então R/2 = 60 e R = 120 doses depois da primeira etapa. Na primeira etapa, saíram a metade do lote N mais 20 doses e sobraram 120: N − (N/2 + 20) = 120, então N/2 = 140 e N = 280 doses. Conferência: 280 − 160 = 120; 120 − 75 = 45.",
       "alternativas": {
-        "A": "Incorreta, aplicando equivocadamente a segunda fração sobre a capacidade total do frasco.",
-        "B": "Correta, pois restaram 90 mL após o primeiro dia e 54 mL ao final do segundo dia.",
-        "C": "Incorreta, erro na dedução do volume ministrado na segunda etapa de tratamento.",
-        "D": "Incorreta, subestimando o consumo diário de xarope estabelecido no enunciado."
+        "A": "Incorreta. Com 240 doses: 240 − 140 = 100 e 100 − 65 = 35, e não 45 doses ao final.",
+        "B": "Correta. Com 280 doses: 280 − 160 = 120 e 120 − 75 = 45, exatamente as doses que sobraram.",
+        "C": "Incorreta. Com 320 doses: 320 − 180 = 140 e 140 − 85 = 55, e não 45 doses ao final.",
+        "D": "Incorreta. Com 340 doses: 340 − 190 = 150 e 150 − 90 = 60, e não 45 doses ao final."
       },
       "trecho": "matematica/a03/s02"
     },

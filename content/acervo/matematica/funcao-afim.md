@@ -72,22 +72,25 @@ O coeficiente angular mede **quanto f(x) muda quando x aumenta uma unidade**. É
 
 O símbolo Δ (delta) indica variação, valor final menos valor inicial. A ordem deve ser a mesma no numerador e no denominador.
 
-A figura abaixo mostra a "escada" formada por Δx e Δy na reta que passa por (1, 3) e (4, 9).
+A figura abaixo mostra a "escada" formada por Δx e Δy na reta y = 2x + 1, que passa por (1, 3) e (4, 9) e corta o eixo y em 1 (figura em escala: cada unidade de y ocupa um terço da de x).
 
 ```svg Variação horizontal e vertical entre dois pontos da reta
 <svg viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg">
 <rect x="0" y="0" width="600" height="360" fill="#ffffff"/>
 <line x1="60" y1="320" x2="560" y2="320" stroke="#0e1b2e" stroke-width="2"/>
 <line x1="80" y1="340" x2="80" y2="20" stroke="#0e1b2e" stroke-width="2"/>
-<line x1="130" y1="300" x2="520" y2="42" stroke="#2563eb" stroke-width="3"/>
-<line x1="180" y1="267" x2="420" y2="267" stroke="#d9640f" stroke-width="3" stroke-dasharray="7 5"/>
-<line x1="420" y1="267" x2="420" y2="108" stroke="#059669" stroke-width="3" stroke-dasharray="7 5"/>
-<circle cx="180" cy="267" r="6" fill="#d4301f"/>
-<circle cx="420" cy="108" r="6" fill="#d4301f"/>
-<text x="168" y="252" text-anchor="end" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">(1, 3)</text>
-<text x="408" y="94" text-anchor="end" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">(4, 9)</text>
-<text x="300" y="290" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#d9640f">Δx = 4 − 1 = 3</text>
-<text x="434" y="192" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#059669">Δy = 9 − 3 = 6</text>
+<line x1="80" y1="294" x2="480" y2="34" stroke="#2563eb" stroke-width="3"/>
+<line x1="160" y1="242" x2="400" y2="242" stroke="#d9640f" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="400" y1="242" x2="400" y2="86" stroke="#059669" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="80" cy="294" r="5" fill="#2563eb"/>
+<circle cx="160" cy="242" r="6" fill="#d4301f"/>
+<circle cx="400" cy="86" r="6" fill="#d4301f"/>
+<text x="72" y="299" text-anchor="end" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">1</text>
+<text x="66" y="338" text-anchor="end" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">0</text>
+<text x="148" y="228" text-anchor="end" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">(1, 3)</text>
+<text x="388" y="72" text-anchor="end" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">(4, 9)</text>
+<text x="280" y="264" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#d9640f">Δx = 4 − 1 = 3</text>
+<text x="414" y="170" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#059669">Δy = 9 − 3 = 6</text>
 <text x="548" y="342" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">x</text>
 <text x="92" y="32" font-family="Public Sans, Arial, sans-serif" font-size="14" fill="#0e1b2e">y</text>
 </svg>
