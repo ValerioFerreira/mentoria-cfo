@@ -18,7 +18,7 @@
         "B": "Incorreta. O valor 6 N desconsidera a casa decimal proveniente da divisão por 0,09.",
         "C": "Incorreta. O resultado 0,06 N surge de erro ao dividir por 0,9 em vez de 0,09.",
         "D": "Correta. A aplicação direta da Lei de Coulomb resulta com rigor matemático no valor de 0,6 N.",
-        "E": "Incorreta. O valor 0,18 N resulta de manipulação indevida dos fatores numéricos do numerador."
+        "E": "Incorreta. O valor 0,18 N resulta de dividir o numerador pela distância (0,054 / 0,3), sem elevá-la ao quadrado."
       },
       "gabarito": "D",
       "comentario": "A interação eletrostática entre duas cargas puntiformes no vácuo é quantificada pela Lei de Coulomb: F = k · |q1| · |q2| / d². Substituindo os valores fornecidos no Sistema Internacional: F = (9 · 10^9 · 2 · 10^-6 · 3 · 10^-6) / (0,3)². No numerador, temos 9 · 2 · 3 · 10^(9-6-6) = 54 · 10^-3 N·m². No denominador, (0,3)² = 0,09 m² = 9 · 10^-2 m². Efetuando a divisão: F = (54 · 10^-3) / (9 · 10^-2) = 6 · 10^-1 = 0,6 N. A alternativa D é a única que expressa com exatidão a intensidade da força elétrica.",
@@ -48,11 +48,11 @@
       "cargo": null,
       "enunciado": "Uma carga puntiforme de 4 µC, no vácuo, cria campo elétrico em um ponto a 0,6 m de distância. Adote k = 9·10^9 N·m²/C². Assinale a opção que apresenta o módulo do campo elétrico nesse ponto.",
       "alternativas": {
-        "A": "Incorreta. O valor 6,0 · 10^4 N/C decorre de simplificação fracionária incorreta na divisão dos termos.",
+        "A": "Incorreta. O valor 6,0 · 10^4 N/C decorre de esquecer de elevar a distância ao quadrado: 36 · 10^3 / 0,6 = 6,0 · 10^4.",
         "B": "Correta. A aplicação da fórmula do campo elétrico pontual fornece com precisão o valor de 1,0 · 10^5 N/C.",
         "C": "Incorreta. O valor 1,0 · 10^6 N/C comete equívoco de uma ordem de grandeza na potência de dez.",
         "D": "Incorreta. O valor 1,0 · 10^4 N/C resulta de divisão indevida por um fator dez adicional no denominador.",
-        "E": "Incorreta. O valor 2,4 · 10^4 N/C decorre de esquecer de elevar a distância ao quadrado no denominador."
+        "E": "Incorreta. O valor 2,4 · 10^4 N/C não sai da fórmula E = k · |Q| / d²: com d² = 0,36 m², o resultado é 1,0 · 10^5 N/C."
       },
       "gabarito": "B",
       "comentario": "A intensidade do campo elétrico gerado por uma carga puntiforme Q no vácuo a uma distância radial d é dada por E = k · |Q| / d². Substituindo os dados fornecidos: k = 9 · 10^9 N·m²/C², |Q| = 4 µC = 4 · 10^-6 C e d = 0,6 m. Temos E = (9 · 10^9 · 4 · 10^-6) / (0,6)² = (36 · 10^3) / 0,36. Como 36 / 0,36 = 100 = 10^2, obtemos E = 10^2 · 10^3 = 1,0 · 10^5 N/C. A alternativa B expressa o resultado exato.",

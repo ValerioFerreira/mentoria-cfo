@@ -175,3 +175,14 @@ Lote `direito-penal-militar__f2-02` (06/12/2026); mesmas fontes do lote anterior
 - Pontos que ficaram como divergência declarada (sem fonte que resolva): momento consumativo da aliciação (art. 154); combinação do art. 159 com a morte nos arts. 157, § 4º, e 158, § 3º; retroativa entre o fato e a instauração do processo no CPM (art. 125, § 1º).
 - Ressalvas de fonte secundária: Súmula 14 do STM (dspace do STM com erro 500), texto das teses do Tema 1200 (página do STF sem a tese).
 - Validador: 0 erros nas 15 seções; acervo_fixacao_notas.py: 0 ocorrências.
+
+## `direito-penal-militar/extincao-punibilidade-codigo-penal-militar`
+- FALSO [DUVIDA MEDIA] prescrição intercorrente por analogia com o art. 110, § 1º, do CP e Lei 12.234/2010 aplicada ao CPM — prova: CPM art. 125, §§ 1º e 5º (pipeline/.cache/leis-oficiais/leis/cpm.clean.txt, redação da Lei 14.688/2023) — o texto atual já deriva a intercorrente do próprio art. 125, § 1º, diz que não é preciso a analogia e que a Lei 12.234/2010 alterou só o CP (corrigido na primeira fila); a menção ao art. 109, VI, do CP no inciso VII é só comparação de prazo. Nada mudou.
+- Validador: 0 erros.
+
+## `direito-penal-militar/penas-acessorias-efeitos-condenacao-cpm`
+- FALSO [DUVIDA MEDIA] texto das duas teses do Tema 1200 não conferido — prova: https://tesesesumulas.com.br/tese/stf/1200 (tese aprovada em 26/06/2023, ARE 1.320.744, rel. Min. Alexandre de Moraes; página do STF sem a tese, como no lote anterior) e https://juris.damasio.com.br/temas/stf/1200 — a paráfrase do bizu confere com os dois itens (perda da graduação como efeito secundário pelo art. 102 do CPM ou art. 92, I, "b", do CP; competência do TJM/TJ em processo autônomo por representação do MP, "independentemente da natureza do crime"). Ressalva: fonte secundária.
+- Validador: 0 erros.
+
+## Resumo do lote `misto__f2-02` (parte de Direito Penal Militar)
+- 2 seções, 2 achados DUVIDA MEDIA: 2 FALSO. Física registrada em fila2/fisica.md.

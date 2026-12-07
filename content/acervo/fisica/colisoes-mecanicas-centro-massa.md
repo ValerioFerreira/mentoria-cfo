@@ -150,7 +150,7 @@ Q_total = M_total · v_cm
 A quantidade de movimento total de qualquer conjunto de partículas é idêntica à quantidade de movimento de uma única partícula hipotética, cuja massa seja a massa total agregada, deslocando-se com a velocidade do centro de massa. Em sistemas mecanicamente isolados, onde Q_total permanece invariável, a velocidade do centro de massa (v_cm) mantém-se rigorosamente constante.
 
 > [!bizu] O Centro de Massa Ignora Forças Internas
-> Explosões no ar, tiros ou colisões internas não alteram a trajetória parabólica do centro de massa de um projétil sob a ação da gravidade. Enquanto a força externa resultante permanecer constante, o centro de massa prosseguirá em sua órbita imperturbável.
+> Uma explosão no ar é feita só de forças internas: se, antes e depois dela, a única força externa relevante for o peso (resistência do ar desprezível), o centro de massa dos fragmentos continua na mesma parábola do projétil inteiro. A regra vale enquanto nenhum fragmento tocar o solo ou sofrer outra força externa; a partir daí, a trajetória do centro de massa muda.
 
 ## Mapa da seção
 

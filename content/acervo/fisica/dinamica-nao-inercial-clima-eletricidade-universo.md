@@ -188,7 +188,7 @@ Por isso, embora o Sol seja muito mais massivo, a **Lua** (muito mais próxima) 
 
 
 - A Terra passa pelo **periélio** (mais próxima do Sol) por volta de **3 de janeiro**, em pleno verão no Hemisfério Sul, e pelo **afélio** por volta de **4 de julho**: o que prova que a **distância não é a causa** das estações. Ela é de ≈ 147 milhões de km no periélio e ≈ 152 milhões de km no afélio.
-- Perto do **equador** (como o Recife) o Sol incide quase na vertical o ano todo e as estações térmicas são pouco marcadas; muda mais o **regime de chuvas** (estação chuvosa × seca).
+- Perto do **equador** (como o Recife) o Sol do meio-dia fica alto no céu o ano todo (no Recife, a cerca de 8° S, ele passa a pino duas vezes por ano) e as estações térmicas são pouco marcadas; muda mais o **regime de chuvas** (estação chuvosa × seca).
 
 **Ciclos de longo prazo (Milankovitch).** Pequenas variações periódicas da órbita e do eixo da Terra mudam a energia que cada região recebe e estão ligadas às **eras glaciais**:
 - **excentricidade** da órbita (≈ 100 mil anos);
@@ -212,8 +212,9 @@ Por isso, embora o Sol seja muito mais massivo, a **Lua** (muito mais próxima) 
 | Séc. XVI–XVII | **heliocêntrico** (Copérnico, Galileu, Kepler); universo ainda "fixo" |
 | Newton | universo **infinito e estático**, regido pela gravitação |
 | 1915–1917 | Einstein (relatividade geral) obtém equações que preveem universo **dinâmico**; ele introduz uma **constante cosmológica** para mantê-lo estático |
-| 1922–1927 | **Friedmann** e **Lemaître** mostram que o universo pode **expandir**; Lemaître propõe a ideia do "átomo primordial" |
+| 1922–1927 | **Friedmann** e **Lemaître** mostram que o universo pode **expandir** |
 | 1929 | **Hubble** observa que as galáxias se afastam, e que a velocidade de afastamento é proporcional à distância |
+| 1931 | **Lemaître** propõe a ideia do "átomo primordial", origem do modelo do Big Bang |
 | 1948–1950s | Teoria do **estado estacionário** (Hoyle, Bondi, Gold): universo em expansão com criação contínua de matéria; perdeu força |
 | 1965 | **Penzias e Wilson** detectam a **radiação cósmica de fundo** (≈ 2,7 K), "eco" do Big Bang |
 | 1998 | Observações de supernovas indicam **expansão acelerada** (energia escura) |
@@ -283,7 +284,7 @@ Mesmo potencial: Q₁/R₁ = Q₂/R₂ → Q₁ = 2·Q₂. Q₁ + Q₂ = 30 → 
 Consequências do poder das pontas:
 - **Para-raios** (Franklin): a haste pontiaguda no topo do prédio concentra carga e campo, **facilita a descarga** (efeito corona), e conduz a corrente do raio ao solo por cabos de baixa resistência. A haste **não "atrai" raios**; oferece caminho seguro e preferencial. O seu "raio de proteção" é uma região em torno dela.
 - **Descargas indesejadas em pontas:** por isso equipamentos de alta tensão têm formas **arredondadas** (esferas e bordas lisas), e dobras ou pontas em fios provocam perdas por efeito corona.
-- **Eletroscópios e máquinas eletrostáticas** funcionam por pontas que descarregam.
+- **Máquinas eletrostáticas** (como o gerador de Van de Graaff) usam pentes de pontas para transferir carga à correia e dela à esfera. O **eletroscópio de folhas** funciona por outro princípio: as folhas se abrem por repulsão entre cargas de mesmo sinal, e suas partes externas são arredondadas justamente para não perder carga pelas pontas.
 - **"Vento elétrico":** perto de uma ponta, o ar ionizado é repelido e cria um fluxo de ar.
 
 **Ordem de grandeza.** Para uma esfera de raio r em que o ar rompe com E = 3 × 10⁶ V/m, o potencial máximo antes da descarga é V = E·r: **r = 10 cm** → 3 × 10⁵ V; **r = 1 cm** → 3 × 10⁴ V; **r = 1 mm** → 3 × 10³ V. Quanto menor o raio de curvatura, **mais cedo** a descarga ocorre.

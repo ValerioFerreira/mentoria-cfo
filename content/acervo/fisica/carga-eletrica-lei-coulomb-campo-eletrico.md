@@ -46,13 +46,13 @@ A interação entre corpos eletrizados obedece a dois postulados universais da f
 
 O Princípio da Atração e Repulsão estabelece que cargas de mesmo sinal repelem-se. Cargas de sinais opostos atraem-se.
 
-O Princípio da Conservação da Carga afirma que, em sistema isolado, a soma algébrica das cargas permanece constante. Cargas não são criadas nem destruídas, apenas transferidas entre corpos.
+O Princípio da Conservação da Carga afirma que, em sistema isolado, a soma algébrica das cargas permanece constante. Nos processos de eletrização a carga não é criada nem destruída, apenas transferida entre corpos; mesmo quando partículas carregadas surgem ou desaparecem (criação e aniquilação de pares), elas surgem ou somem aos pares de sinais opostos, e a carga líquida não muda.
 
-| Princípio Eletrostático | Enunciado Físico | Aplicação Operacional |
+| Princípio Eletrostático | Enunciado Físico | Onde se aplica |
 |---|---|---|
-| Atração e Repulsão | Sinais iguais repelem-se; sinais opostos atraem-se | Eletrização e aterramento de carcaças |
-| Conservação da Carga | A soma total ΣQ permanece rigorosamente constante | Equilíbrio após contato entre condutores |
-| Quantização da Carga | Q = ± n · e (múltiplo inteiro da carga do elétron) | Balanço iônico e eletrodeposição |
+| Atração e Repulsão | Sinais iguais repelem-se; sinais opostos atraem-se | Sentido da força entre corpos eletrizados (repulsão das folhas do eletroscópio, atração de corpos leves) |
+| Conservação da Carga | A soma total ΣQ permanece constante | Carga final após contato entre condutores |
+| Quantização da Carga | Q = ± n · e (múltiplo inteiro da carga do elétron) | Número de elétrons transferidos: n = Q / e |
 
 > [!bizu] Eletrização por Contato entre Condutores Idênticos
 > Quando dois condutores esféricos idênticos com cargas Q1 e Q2 entram em contato, a carga total divide-se em partes perfeitamente iguais. Ao final do contato, cada esfera assume uma carga final dada pela média aritmética simples: Q' = (Q1 + Q2) / 2. Se houver três condutores idênticos em contato simultâneo, a carga final de cada um é (Q1 + Q2 + Q3) / 3.
@@ -71,13 +71,13 @@ k0 = 9 × 10⁹ N · m² / C²
 flowchart LR
     subgraph Repulsao["Cargas de Mesmo Sinal: Repulsão"]
         Q1["+Q1"] --- |d| Q2["+Q2"]
-        F1["<-- F12"] --- Q1
-        Q2 --- F2["F21 -->"]
+        F1["← F12"] --- Q1
+        Q2 --- F2["F21 →"]
     end
     subgraph Atracao["Cargas de Sinais Opostos: Atração"]
         Q3["+Q3"] --- |d| Q4["−Q4"]
-        Q3 --- F3["F34 -->"]
-        F4["<-- F43"] --- Q4
+        Q3 --- F3["F34 →"]
+        F4["← F43"] --- Q4
     end
     Repulsao --- Atracao
 ```

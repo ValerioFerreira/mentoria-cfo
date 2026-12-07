@@ -37,7 +37,7 @@ Uma **grandeza escalar** fica determinada por um número e uma unidade, como o t
 
 A **distância percorrida** é o comprimento do caminho. O **deslocamento** é o vetor que liga a posição inicial à posição final, sem importar o caminho. Uma pessoa sai do apartamento, caminha 3 km para o leste até uma praça e depois 4 km para o norte até uma oficina, em 1 hora. A distância percorrida é 3 + 4 = **7 km**. O deslocamento é a hipotenusa do triângulo retângulo de catetos 3 e 4: √(9 + 16) = **5 km**.
 
-Daí duas velocidades médias diferentes: a **velocidade escalar média** é a distância percorrida dividida pelo tempo, 7 km/h. A **velocidade vetorial média** é o deslocamento dividido pelo tempo, 5 km/h, na direção do deslocamento. A velocidade vetorial média só tem o mesmo módulo da escalar quando o movimento é retilíneo e sem inversão de sentido.
+Daí duas velocidades médias diferentes: a **velocidade escalar média** é a distância percorrida dividida pelo tempo, 7 km/h. A **velocidade vetorial média** é o deslocamento dividido pelo tempo, 5 km/h, na direção do deslocamento. A velocidade vetorial média só tem o mesmo módulo da escalar quando o movimento é retilíneo e sem inversão de sentido. Atenção à convenção: aqui a velocidade escalar média é a distância percorrida dividida pelo tempo (alguns livros a chamam de rapidez média); na cinemática escalar, muitos autores a definem como Δs/Δt, com o deslocamento escalar medido sobre a trajetória. Os dois valores coincidem quando o móvel não inverte o sentido; leia no enunciado qual é pedida.
 
 ### Velocidade e aceleração vetoriais
 

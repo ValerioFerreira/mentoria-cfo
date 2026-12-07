@@ -35,6 +35,8 @@ Quando uma das três variáveis permanece constante, as outras duas se relaciona
 | Isobárica | Pressão | Charles e Gay-Lussac | V/T = constante |
 | Isovolumétrica (isocórica) | Volume | Charles | p/T = constante |
 
+Os nomes das leis variam entre os livros: muitos textos usam "lei de Charles" para a isobárica e "lei de Gay-Lussac" para a isocórica, ao contrário da tabela. Guie-se pela grandeza constante e pela relação (V/T ou p/T constante), não pelo nome.
+
 Na transformação **isotérmica**, pressão e volume são **inversamente** proporcionais: ao comprimir o gás à metade do volume, sua pressão dobra. Nas transformações **isobárica** e **isovolumétrica**, a grandeza e a temperatura absoluta são **diretamente** proporcionais.
 
 > [!resolvido] Compressão isotérmica

@@ -80,11 +80,13 @@ Uma mola com k = 400 N/m comprimida 0,1 m armazena e pode devolver W = 400 · 0,
 
 ### Força de atrito
 
-O atrito cinético é constante, igual a f = μ · N, e **sempre se opõe** ao deslocamento. Logo, em um percurso de comprimento d:
+O atrito cinético é constante, igual a f = μ · N, e **sempre se opõe ao deslizamento** entre as superfícies. No caso típico, um corpo que desliza sobre um piso parado, isso significa oposição ao deslocamento. Logo, em um percurso de comprimento d:
 
     W_atrito = − μ · N · d
 
 O trabalho é negativo, e depende do caminho: quanto mais longo o trajeto, maior o trabalho dissipado. Por isso o atrito é uma força **dissipativa**. Um bloco de 5 kg que desliza 10 m em superfície horizontal com μ = 0,2 e g = 10 m/s² tem N = 50 N, f = 10 N e W = −10 · 10 = −100 J.
+
+Quando a superfície de apoio também se move, o atrito pode realizar trabalho **positivo** sobre o corpo: numa caixa sobre a carroceria de um caminhão que acelera, é o atrito (estático) que arrasta a caixa para a frente, no mesmo sentido do deslocamento dela em relação ao solo.
 
 | Força | Trabalho | Depende do caminho? |
 | --- | --- | --- |
@@ -94,7 +96,7 @@ O trabalho é negativo, e depende do caminho: quanto mais longo o trajeto, maior
 | Normal e centrípeta | Zero em geral | Perpendiculares ao deslocamento |
 
 > [!pegadinha]
-> Dizer que o trabalho do peso depende da trajetória, ou que um corpo que sobe e desce de volta ao ponto inicial realizou trabalho resultante diferente de zero pelo peso. O trabalho do peso só depende da altura inicial e final. Outra troca frequente é dar sinal positivo ao trabalho do atrito, que é sempre negativo no deslocamento.
+> Dizer que o trabalho do peso depende da trajetória, ou que um corpo que sobe e desce de volta ao ponto inicial realizou trabalho resultante diferente de zero pelo peso. O trabalho do peso só depende da altura inicial e final. Outra troca frequente é dar sinal positivo ao trabalho do atrito num corpo que desliza sobre piso parado: ali ele é sempre negativo. O atrito só realiza trabalho positivo quando o apoio se move e arrasta o corpo (caixa na carroceria que acelera).
 
 ## Teorema da energia cinética
 
@@ -148,7 +150,7 @@ Os padrões mais frequentes são:
 | Gráfico | Área sob F × d | Força na direção do movimento |
 | Peso | ± m·g·h | Positivo na descida |
 | Elástica | k·x²/2 | Não depende do caminho |
-| Atrito | −μ·N·d | Sempre negativo |
+| Atrito | −μ·N·d | Negativo no deslizamento sobre piso parado |
 | Energia cinética | m·v²/2 | Depende de v² |
 | Teorema | W_total = ΔE_c | Soma de todos os trabalhos |
 
@@ -159,6 +161,6 @@ Os padrões mais frequentes são:
 - Em um gráfico de força por posição, o trabalho é a área sob a curva.
 - O trabalho do peso é ± m·g·h e não depende do caminho.
 - O trabalho da força elástica é k·x²/2.
-- O trabalho do atrito cinético é −μ·N·d e depende do caminho.
+- O trabalho do atrito cinético num corpo que desliza sobre piso parado é −μ·N·d e depende do caminho; com o apoio em movimento, o atrito pode realizar trabalho positivo.
 - A energia cinética é m·v²/2.
 - O teorema da energia cinética diz que o trabalho total é igual à variação da energia cinética.

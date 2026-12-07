@@ -58,7 +58,7 @@ A resistência interna equivalente é dividida pelo número n de geradores:
 
 req = r / n
 
-A vantagem da associação em paralelo é dividir a corrente total entre as fontes (cada gerador fornece i / n). Isso reduz perdas térmicas internas e amplia a durabilidade do banco de baterias.
+A vantagem da associação em paralelo é dividir a corrente total entre as fontes (cada gerador fornece i / n). Com corrente menor em cada fonte, a potência dissipada na resistência interna de cada uma (r · i²) cai, e a carga total é repartida entre as baterias, que assim sustentam a mesma corrente por mais tempo.
 
 | Parâmetro de Associação | Geradores em Série (n idênticos) | Geradores em Paralelo (n idênticos) |
 |---|---|---|
@@ -87,9 +87,9 @@ E = U / d
 
 Na representação gráfica de circuitos segundo as normas técnicas, cada componente possui um símbolo padronizado. O gerador elétrico é representado por dois traços paralelos desiguais: o traço mais longo e fino representa o terminal positivo (+), enquanto o traço mais curto e espesso representa o terminal negativo (−).
 
-O capacitor elétrico é desenhado por dois traços paralelos de comprimentos rigorosamente iguais, simbolizando as duas armaduras metálicas planas (ou modelo cilíndrico). Quando o capacitor é polarizado (eletrolítico), indica-se o polo positivo.
+O capacitor elétrico é desenhado por dois traços paralelos de comprimentos rigorosamente iguais, simbolizando as duas armaduras metálicas planas (ou modelo cilíndrico). No capacitor polarizado (eletrolítico), uma das placas costuma ser desenhada curva ou vazada e o terminal positivo é marcado com +, porque ele só pode ser ligado num sentido.
 
-Durante o processo de carregamento, as conclusões principais acerca do comportamento dinâmico indicam que a corrente tende a zero conforme a tensão se iguala à da fonte. A finalidade precípua do capacitor é acumular energia eletrostática, gerando pulsos de alta potência fundamentais em equipamentos de socorro, onde a resistência equivalente (requivalente) controla o tempo característico do circuito.
+Ao ligar um capacitor descarregado a uma fonte através de um resistor, a corrente começa máxima e cai até zero à medida que a tensão no capacitor se aproxima da tensão da fonte; com o capacitor carregado, não há mais corrente naquele ramo. A rapidez desse processo é dada pela constante de tempo τ = R · C (em segundos, com R em ohms e C em farads): depois de um intervalo τ, o capacitor atingiu cerca de 63% da tensão final. A energia acumulada pode ser liberada de uma só vez, em pulso curto e de alta potência, como no desfibrilador e no flash de câmeras.
 
 ## Associação de Capacitores
 

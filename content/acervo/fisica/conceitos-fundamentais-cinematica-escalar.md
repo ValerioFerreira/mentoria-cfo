@@ -175,6 +175,8 @@ Vm = Δs_total / Δt_total
 
 Essa grandeza expressa a velocidade constante hipotética que produziria exatamente o mesmo deslocamento no mesmo tempo total de percurso.
 
+Quando o móvel anda sempre no mesmo sentido, o deslocamento escalar coincide com a distância percorrida, e por isso os exemplos desta seção dividem a distância da viagem pelo tempo. Se há volta, os dois valores se separam: numa ida e volta ao ponto de partida, Δs = 0 e Vm = 0, enquanto a distância percorrida dividida pelo tempo (chamada por alguns autores de rapidez média) é positiva. Leia no enunciado qual das duas é pedida.
+
 > [!bizu]
 > Cálculo em viagens com paradas: Para calcular a velocidade escalar média de uma viagem completa, o intervalo de tempo total Δt deve incluir obrigatoriamente todos os tempos de parada intermediários (paradas para alimentação, abastecimento, troca de pneus ou fiscalizações). Jamais descarte os períodos de repouso ao compor o tempo total da jornada.
 
