@@ -68,7 +68,7 @@ function perDay(h: number) {
 type Preview = Awaited<ReturnType<typeof previewPlan>>;
 type Marks = Record<string, 1 | 2>;
 
-export function Wizard({ subjects, todayIso, initial, defaultExamDate, examDateUndisclosed, blockNames, combo }: { subjects: WizardSubject[]; todayIso: string; initial?: WizardInitial | null; defaultExamDate?: string | null; examDateUndisclosed?: boolean; blockNames?: Partial<Record<"I" | "II" | "III", string>>; combo?: WizardCombo }) {
+export function Wizard({ subjects, todayIso, initial, defaultExamDate, examDateUndisclosed, blockNames, combo, examNote }: { subjects: WizardSubject[]; todayIso: string; initial?: WizardInitial | null; defaultExamDate?: string | null; examDateUndisclosed?: boolean; blockNames?: Partial<Record<"I" | "II" | "III", string>>; combo?: WizardCombo; examNote?: string }) {
   const [step, setStep] = useState(0);
   const [priority, setPriority] = useState<string>(() => (combo?.members.some((m) => m.contest === initial?.priority) ? initial!.priority! : combo?.defaultPriority ?? ""));
   const comboLabels = useMemo(() => Object.fromEntries((combo?.members ?? []).map((m) => [m.contest, m.label])), [combo]);
@@ -266,7 +266,7 @@ export function Wizard({ subjects, todayIso, initial, defaultExamDate, examDateU
             <div>
               <h1 id="t0" className="flex items-center gap-3 font-display text-4xl font-bold uppercase leading-none sm:text-5xl">
                 Quais disciplinas entram na missão?
-                <InfoTip align="start">A prova tem 70 questões. Em Língua Estrangeira você faz Inglês ou Espanhol.</InfoTip>
+                <InfoTip align="start">{examNote ?? "A prova tem 70 questões. Em Língua Estrangeira você faz Inglês ou Espanhol."}</InfoTip>
               </h1>
             </div>
             {combo && (

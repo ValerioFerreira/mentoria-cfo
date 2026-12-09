@@ -50,7 +50,9 @@ interface SegJson {
 }
 interface EditalFile {
   subject: string;
-  items: { id: string; item?: string; title?: string; where?: { aula: string }[] }[];
+  // onlyContests/excludeContests por assunto: o programa de um cargo pode ser menor que o do outro (ex.: Direito
+  // Constitucional dos Soldados × 2º Tenente); somam-se ao filtro do arquivo
+  items: { id: string; item?: string; title?: string; where?: { aula: string }[]; onlyContests?: string[]; excludeContests?: string[] }[];
 }
 interface BizuItemJson { statement: string; isTrue: boolean; explanation: string }
 interface QuestionJson {
@@ -150,7 +152,9 @@ export async function seedStructure() {
     for (const [i, it] of doc.items.entries()) {
       const aulaIds = [...new Set((it.where ?? []).map((w) => w.aula).filter((id) => id.startsWith(`${s.id}/`) && planavel.has(id)))];
       if (aulaIds.length) {
-        allEditalRows.push({ id: `${s.id}/${idPrefix}${it.id}`, subjectId: s.id, code: it.id, title: (it.item ?? it.title ?? "").trim(), aulaIds, sortOrder: i, onlyContests, excludeContests });
+        const only = [...new Set([...onlyContests, ...(it.onlyContests ?? [])])];
+        const exclude = [...new Set([...excludeContests, ...(it.excludeContests ?? [])])];
+        allEditalRows.push({ id: `${s.id}/${idPrefix}${it.id}`, subjectId: s.id, code: it.id, title: (it.item ?? it.title ?? "").trim(), aulaIds, sortOrder: i, onlyContests: only, excludeContests: exclude });
       }
     }
   };

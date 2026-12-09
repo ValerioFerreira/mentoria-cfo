@@ -110,23 +110,25 @@ export const EXAM_CONFIGS: Record<SupportedSimuladoContest, ContestExamConfig> =
     minPercentPerBlock: 30,
     minPercentTotal: 30,
     noZeroInAnyArea: true,
+    // Edital de 29/09/2026 (DOE-PE), Tabela 10.1 — 201 Soldado do Corpo de Bombeiros Militar
     blocks: {
       I: { name: "Bloco I", totalQuestions: 30, minQuestions: 9 },
-      II: { name: "Bloco II", totalQuestions: 20, minQuestions: 6 },
-      III: { name: "Bloco III", totalQuestions: 10, minQuestions: 3 },
+      II: { name: "Bloco II", totalQuestions: 10, minQuestions: 3 },
+      III: { name: "Bloco III", totalQuestions: 20, minQuestions: 6 },
     },
     subjects: [
       // Bloco I (30 questões)
       { subjectId: "lingua-portuguesa", name: "Língua Portuguesa", block: "I", count: 10 },
-      { subjectId: "raciocinio-logico", name: "Raciocínio Lógico", block: "I", count: 10 },
-      { subjectId: "informatica", name: "Informática", block: "I", count: 10 },
-      // Bloco II (20 questões)
-      { subjectId: "historia-pe", name: "História de Pernambuco", block: "II", count: 10 },
-      { subjectId: "atualidades", name: "Atualidades", block: "II", count: 5 },
+      { subjectId: "informatica", name: "Informática", block: "I", count: 5 },
+      { subjectId: "matematica", name: "Matemática", block: "I", count: 10 },
+      { subjectId: "raciocinio-logico", name: "Raciocínio Lógico", block: "I", count: 5 },
+      // Bloco II (10 questões)
+      { subjectId: "fisica", name: "Física", block: "II", count: 5 },
       { subjectId: "biologia", name: "Biologia", block: "II", count: 5 },
-      // Bloco III (10 questões)
-      { subjectId: "direito-constitucional", name: "Direito Constitucional", block: "III", count: 5 },
-      { subjectId: "legislacoes-pe", name: "Legislações Pertinentes aos Militares de PE", block: "III", count: 5 },
+      // Bloco III (20 questões)
+      { subjectId: "direito-constitucional", name: "Direito Constitucional", block: "III", count: 10 },
+      { subjectId: "atualidades", name: "Atualidades", block: "III", count: 5 },
+      { subjectId: "historia-pe", name: "História de Pernambuco", block: "III", count: 5 },
     ],
   },
   PMPE_SOLDADO: {

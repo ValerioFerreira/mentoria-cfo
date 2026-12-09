@@ -617,7 +617,7 @@ Os sete arquivos `content/edital/pcpe/*.json` entregues antes tinham `where` inv
 ## 12. Pacotes combo CBMPE e PMPE (23/10/2026)
 
 - **O que é.** `CBMPE_COMBO` e `PMPE_COMBO`: um plano único para o 2º Tenente e o Soldado da mesma corporação. O aluno escolhe qual concurso é a prioridade; se o tempo não fechar o edital, o prioritário é mais atendido (peso 2:1) e o outro continua no plano, inclusive nas disciplinas que só ele cobra (piso por disciplina do motor).
-- **Decisões do dono.** Preço original R$ 160 (R$ 120 no lançamento, R$ 96 com cupom de parceiro); prioridade com peso fixo, sem escolher intensidade; Soldado CBMPE como está (C13 à parte); sem migração do individual para o combo.
+- **Decisões do dono.** Preço original R$ 160 (R$ 120 no lançamento, R$ 96 com cupom de parceiro); prioridade com peso fixo, sem escolher intensidade; Soldado CBMPE como está (C13 à parte; resolvida em 08/12/2026, §19); sem migração do individual para o combo.
 - **Sobreposição de conteúdo** (trechos com `appears`): CBMPE — comuns 321 (Português, Informática, Biologia, Direito Constitucional, Legislações PE), só Oficial 440, só Soldado 136 (Raciocínio Lógico, Atualidades, História PE). PMPE — comuns 320, só Oficial 244, só Soldado 3 (História PE).
 - **Resultado do motor** (`web/scripts/combo-demo.ts`, nível 0, sem Turbo; cobertura 2º Tenente · Soldado): CBMPE 15 h — prioridade Oficial 40% · 50%, prioridade Soldado 35% · 56%; PMPE 15 h — 53% · 63% contra 49% · 67%. Todos os planos testados (15/25/40 h, com e sem Turbo) passam em `verifyPlan`.
 - **Verificado:** snapshot dos 60 planos individuais idêntico antes e depois (`scripts/plan-snapshot.ts`); migrações aplicadas no banco de desenvolvimento; assistente, `/plano` e Desempenho conferidos no navegador com um usuário local.
@@ -787,3 +787,44 @@ Os sete arquivos `content/edital/pcpe/*.json` entregues antes tinham `where` inv
 - **Estado em 29/11/2026:** 377/821 seções; Direito Administrativo, Direito Constitucional, Informática e Química
   completas. Ponto de retomada, pendências e questões a retirar: `r2/_RETOMADA.md`. **Nenhuma correção foi aplicada ao
   material**; os erros da fase B precisam de segunda conferência.
+
+## 19. Soldado CBMPE pelo edital de 29/09/2026 (divergência C13 resolvida, 08/12/2026)
+
+- **O que o dono viu.** No assistente do combo CBMPE, Matemática aparecia "só no 2º Tenente" e Legislações PE como
+  "comum aos dois". O edital (DOE-PE de 29/09/2026) diz o contrário: Tabela 10.1 (201 Soldado) cobra Matemática e não
+  cobra Legislação Estadual; Tabela 10.2 (401 2º Tenente) cobra as duas.
+- **Causa.** A configuração do Soldado CBMPE nunca tinha sido refeita pelo edital novo (era a do edital antigo). A
+  auditoria de 14/10 apontou a divergência como C13 e ela ficou para decisão; no combo (§12) o dono manteve "Soldado
+  como está". O assistente agrupa as disciplinas do combo pelas questões de cada prova, então herdou o erro.
+- **Tabela 10.1 (60 questões, aplicada agora):** Bloco I (30, mín. 9) Português 10, Informática 5, Matemática 10,
+  Raciocínio Lógico 5; Bloco II (10, mín. 3) Física 5, Biologia 5; Bloco III (20, mín. 6) Direito Constitucional 10,
+  Atualidades 5, História de PE 5. Antes: RL 10, História PE 10, Informática 10, DC 5, Legislações PE, sem Matemática e
+  sem Física. `EXAM_CONFIGS` (`simulado-rules.ts`), `contests.ts`, `content/contests.json`.
+- **Direito Constitucional do Soldado (e do Soldado PMPE, mesmo texto):** só princípios fundamentais, direitos e
+  garantias, organização do Estado, administração pública e militares. Saem para os dois Soldados as aulas a00 (teoria,
+  poder constituinte, eficácia), a07 (partidos), a16 (ordem social), a17 (controle), a18 (CE-PE) e os complementos
+  `dc-ce-pernambuco` e `dc-intertemporal-historico` (`excludeContests`); entra o complemento `dc-principios-fundamentais`
+  (c06, antes só do PCPE). No edital estruturado, os itens de DC ganharam `excludeContests`/`onlyContests` por item (o
+  seed agora junta o filtro do item com o do arquivo) e um item novo "0 · Princípios fundamentais" para os Soldados.
+  Importância: Soldado CBMPE DC 93 → 70 trechos; Matemática 0 → 76; Física 0 → 41; Legislações PE 9 → 0. Os demais
+  concursos ficaram idênticos.
+- **Motor do combo.** Com o edital decidido por aula numa disciplina comum (DC), a parcela de cada aula passou a ser a
+  média ponderada da parcela em cada prova (`aulaShares`, `SelectOptions.comboWeights` em `planner/select.ts`) e a
+  cobertura do combo é a de cada prova (`computeCoverage(..., onlyContest)`), ponderada por peso × questões. Resultado
+  (`combo-demo.ts`, cobertura 2º Tenente · Soldado): CBMPE 15 h 40% · 39% (prioridade Oficial) e 36% · 44% (Soldado);
+  25 h 51% · 52% e 46% · 59%; 40 h 67% · 66% e 58% · 76%. PMPE sem mudança. Todos LIBERAR.
+- **Assistente.** Blocos da prova do próprio concurso para todos os concursos; balão "?" com o total de questões de cada
+  prova; ao trocar de concurso, a data da prova sugerida passa a ser a do concurso novo (havia plano do Soldado com a
+  data do PCPE, 07/03/2027).
+- **Verificado:** snapshot dos planos individuais (Oficial, PMPE Oficial, PCPE) idêntico; typecheck; 610 testes;
+  seed local; assistente conferido no navegador (combo, Soldado e Oficial). PDFs do acervo: CFO BM e combo CBMPE
+  inalterados (102 PDFs, 765 seções).
+- **Planos na produção atingidos** (`web/scripts/planos-edital-auditoria.ts --remoto`, só leitura): 2 Soldado ACTIVE
+  (com Legislações PE, sem Matemática e Física; um com a data do PCPE) e 1 combo CBMPE em análise (disciplinas certas,
+  pesos errados). Nenhum com atividade concluída. Os 16 do Oficial, o CFOA e o PCPE não mudam.
+- **Pendências.** (1) Refazer os 3 planos (com OK do dono). (2) Acervo do Soldado (CFHP BM, não lançado): o índice
+  `content/acervo/_secoes.json` não marca as seções de Matemática e Física para o Soldado (e marca DC demais); regenerar
+  com `acervo_fila.py --gerar` antes de montar os PDFs desse concurso. (3) PMPE, edital ainda não estruturado: o Soldado
+  mapeia Direitos Humanos + Legislação Estadual em Legislações PE; o Oficial não tem Direito Penal, Processo Penal e
+  Processo Penal Militar e põe Direito e Gestão Financeira em Legislações PE; Direito Administrativo do Oficial tem itens
+  sem material (licitações etc.). Decisões do dono.

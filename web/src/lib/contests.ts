@@ -96,15 +96,17 @@ const BASE_CONTEST_SUBJECTS = {
     "legislacoes-pe",
     "lingua-portuguesa",
   ],
+  // Edital de 29/09/2026, Tabela 10.1 (sem Legislações de PE, que só o 2º Tenente cobra)
   CBMPE_SOLDADO: [
     "lingua-portuguesa",
-    "raciocinio-logico",
-    "historia-pe",
-    "atualidades",
     "informatica",
+    "matematica",
+    "raciocinio-logico",
+    "fisica",
     "biologia",
     "direito-constitucional",
-    "legislacoes-pe",
+    "atualidades",
+    "historia-pe",
   ],
   PMPE_SOLDADO: [
     "lingua-portuguesa",

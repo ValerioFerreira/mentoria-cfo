@@ -47,7 +47,8 @@ export default async function OnboardingPage() {
       return {
         id: s.id,
         name: s.name,
-        block: (ownBlocks ? blockOf.get(s.id) : undefined) ?? s.block,
+        // bloco da prova do próprio concurso (o do catálogo é o do 2º Tenente CBMPE; o Soldado e a PMPE agrupam diferente)
+        block: blockOf.get(s.id) ?? s.block,
         examQuestions: weights[s.id] ?? s.examQuestions,
         ...(memberWeights.length
           ? {
@@ -68,19 +69,29 @@ export default async function OnboardingPage() {
   const current = await db.plan.findFirst({
     where: { userId: user.id, status: { in: ["ACTIVE", "ARCHIVED"] } },
     orderBy: { version: "desc" },
-    select: { startDate: true, examDate: true, params: true, subjects: { select: { subjectId: true, diagnostic: true } } },
+    select: { startDate: true, examDate: true, contest: true, params: true, subjects: { select: { subjectId: true, diagnostic: true } } },
   });
   const today = todayISO();
+  // plano anterior de outro concurso (troca de concurso): a data da prova é a do concurso atual, não a do plano antigo
+  const sameContest = !current || (current.contest ?? "CBMPE_OFICIAL") === contest;
   const initial = wizardDefaultsFromPlan(
     current && {
       startDate: current.startDate.toISOString().slice(0, 10),
-      examDate: current.examDate.toISOString().slice(0, 10),
+      examDate: !sameContest && examDate ? examDate : current.examDate.toISOString().slice(0, 10),
       params: current.params,
       subjects: current.subjects,
     },
     subjects.map((s) => ({ id: s.id, languageGroup: s.languageGroup, items: s.items })),
     today,
   );
+  // balão "?" do título: total de questões da prova (no combo, das duas) e a escolha da língua estrangeira
+  const hasLanguage = subjects.some((s) => s.languageGroup);
+  const totalOf = (c: string) => EXAM_CONFIGS[c as SupportedSimuladoContest]?.totalQuestions;
+  const examNote = isCombo(contest)
+    ? `${memberWeights.map((m) => `A prova do ${m.label} tem ${totalOf(m.contest)} questões`).join("; ")}.${hasLanguage ? " Em Língua Estrangeira (só no 2º Tenente) você faz Inglês ou Espanhol." : ""}`
+    : exam
+      ? `A prova tem ${exam.totalQuestions} questões.${hasLanguage ? " Em Língua Estrangeira você faz Inglês ou Espanhol." : ""}`
+      : undefined;
   const combo: WizardCombo | undefined = isCombo(contest)
     ? { members: memberWeights.map((m) => ({ contest: m.contest, label: m.label })), defaultPriority: defaultPriority(contest) }
     : undefined;
@@ -93,6 +104,7 @@ export default async function OnboardingPage() {
       examDateUndisclosed={!examDate}
       blockNames={blockNames}
       combo={combo}
+      examNote={examNote}
     />
   );
 }

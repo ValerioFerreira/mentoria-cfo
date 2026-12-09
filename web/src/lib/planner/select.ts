@@ -63,6 +63,36 @@ export interface SelectOptions {
   contest?: string;
   /** Combo: concursos-membro; a aula entra se valer para qualquer um deles. */
   members?: string[];
+  /**
+   * Combo: peso e questões por disciplina de cada membro. Cada prova reparte as questões dela só pelas aulas do próprio
+   * edital (o programa de uma disciplina comum pode ser menor num dos cargos, como o Direito Constitucional dos Soldados).
+   */
+  comboWeights?: { contest: string; weight: number; examQuestions: Record<string, number> }[];
+}
+
+/** A aula vale para o concurso (filtros por concurso do catálogo). */
+export function aulaAppliesTo(aula: Pick<CatalogAula, "onlyContests" | "excludeContests">, contest: string): boolean {
+  return !(aula.onlyContests && !aula.onlyContests.includes(contest)) && !(aula.excludeContests && aula.excludeContests.includes(contest));
+}
+
+/**
+ * Participação de cada aula na disciplina (soma 1). Num concurso só, é a incidência sobre o total das aulas do edital. No
+ * combo, é a média das participações em cada prova ponderada por peso × questões da disciplina naquela prova; quando os dois
+ * editais têm as mesmas aulas, dá o mesmo resultado.
+ */
+export function aulaShares(aulas: CatalogAula[], subjectId: string, comboWeights?: SelectOptions["comboWeights"]): Map<string, number> {
+  const plain = () => {
+    const total = aulas.reduce((n, a) => n + a.incidence, 0) || 1;
+    return new Map(aulas.map((a) => [a.id, a.incidence / total]));
+  };
+  if (!comboWeights?.length) return plain();
+  const parts = comboWeights.map((m) => {
+    const mine = aulas.filter((a) => aulaAppliesTo(a, m.contest));
+    return { q: m.weight * (m.examQuestions[subjectId] ?? 0), mine: new Set(mine.map((a) => a.id)), total: mine.reduce((n, a) => n + a.incidence, 0) || 1 };
+  });
+  const w = parts.reduce((n, p) => n + (p.mine.size ? p.q : 0), 0);
+  if (w <= 0) return plain();
+  return new Map(aulas.map((a) => [a.id, parts.reduce((n, p) => n + (p.mine.has(a.id) ? (p.q * a.incidence) / p.total : 0), 0) / w]));
 }
 
 /** Determina se a aula pertence ao edital do concurso selecionado (ou se deve entrar no plano). */
@@ -75,8 +105,7 @@ export function isAulaInEdital(
   if (!aula.selectable || excludedAulas.has(aula.id)) return false;
   const contests = opts.members?.length ? opts.members : opts.contest ? [opts.contest] : [];
   if (contests.length) {
-    const applies = (c: string) => !(aula.onlyContests && !aula.onlyContests.includes(c)) && !(aula.excludeContests && aula.excludeContests.includes(c));
-    if (!contests.some(applies)) return false;
+    if (!contests.some((c) => aulaAppliesTo(aula, c))) return false;
   } else if (aula.onlyContests && aula.onlyContests.length > 0) {
     return false;
   }
@@ -113,9 +142,9 @@ export function selectContent(
     covered.set(subject.id, 0);
     const inEditalForSubj = subject.aulas.filter((a) => isAulaInEdital(a, segments, excludedAulas, opts));
     for (const a of inEditalForSubj) inEditalAulas.add(a.id);
-    const totalInc = inEditalForSubj.reduce((n, a) => n + a.incidence, 0) || 1;
+    const shares = aulaShares(inEditalForSubj, subject.id, opts.comboWeights);
     for (const aula of inEditalForSubj) {
-      const share = aula.incidence / totalInc;
+      const share = shares.get(aula.id)!;
       const k = known[aula.id] ?? 0;
       if (k === 2) {
         mastered.add(aula.id);

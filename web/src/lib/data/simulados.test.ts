@@ -38,14 +38,30 @@ describe("Configurações dos Simulados Oficiais CBMPE 2026", () => {
       config.blocks.III!.totalQuestions;
     expect(blockTotal).toBe(60);
 
-    // Mínimo por bloco (30%)
+    // Mínimo por bloco (30%): Bloco I 30, Bloco II 10, Bloco III 20 questões (Tabela 10.1 do edital)
     expect(config.blocks.I.minQuestions).toBe(9);
-    expect(config.blocks.II.minQuestions).toBe(6);
-    expect(config.blocks.III!.minQuestions).toBe(3);
+    expect(config.blocks.II.minQuestions).toBe(3);
+    expect(config.blocks.III!.minQuestions).toBe(6);
 
     // Soma das matérias
     const subjectTotal = config.subjects.reduce((sum, s) => sum + s.count, 0);
     expect(subjectTotal).toBe(60);
+
+    // Disciplinas e questões do edital de 29/09/2026 (sem Legislações de PE, que só o 2º Tenente cobra)
+    expect(Object.fromEntries(config.subjects.map((s) => [s.subjectId, `${s.block}:${s.count}`]))).toEqual({
+      "lingua-portuguesa": "I:10",
+      informatica: "I:5",
+      matematica: "I:10",
+      "raciocinio-logico": "I:5",
+      fisica: "II:5",
+      biologia: "II:5",
+      "direito-constitucional": "III:10",
+      atualidades: "III:5",
+      "historia-pe": "III:5",
+    });
+    for (const b of ["I", "II", "III"] as const) {
+      expect(config.subjects.filter((s) => s.block === b).reduce((n, s) => n + s.count, 0)).toBe(config.blocks[b]!.totalQuestions);
+    }
   });
 
   it("PCPE Agente de Polícia possui exatamente 60 questões em 2 blocos (P1=20, P2=40) e corte de 50%", () => {

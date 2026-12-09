@@ -123,6 +123,7 @@ function generatePlanOnce(input: PlanInput): PlanResult {
       examQuestions: input.examQuestions,
       contest: input.contest,
       members: input.combo?.members.map((m) => m.contest),
+      comboWeights: input.combo?.members.map((m) => ({ contest: m.contest, weight: m.weight, examQuestions: m.examQuestions })),
     });
     // filas por disciplina: ciclos das aulas selecionadas na ordem do curso (e blocos de resumo, no Turbo)
     const streams = chosen.map(({ subject }) => {
@@ -244,19 +245,33 @@ function generatePlanOnce(input: PlanInput): PlanResult {
   };
 }
 
-/** Cobertura do combo: o geral usa o peso combinado (W); cada prova é detalhada com as questões e o total dela. */
+/**
+ * Cobertura do combo: cada prova é medida no próprio edital (uma disciplina comum pode ter programa menor num dos cargos) e
+ * a do plano, em cada disciplina, é a média das duas ponderada por peso × questões (o peso combinado W).
+ */
 function comboCoverage(chosen: SelectedSubject[], sel: ReturnType<typeof selectContent>, known: Record<string, Known>, combo: NonNullable<PlanInput["combo"]>, weightedQuestions: Record<string, number>) {
   const editalTotal = combo.members.reduce((n, m) => n + m.weight * m.totalQuestions, 0);
   const cov = computeCoverage(chosen, sel, known, { examQuestions: weightedQuestions, editalTotal });
-  const contests: ContestCoverage[] = combo.members.map((m) => {
-    const rows = cov.subjects
-      .map((s) => ({ subjectId: s.subjectId, examQuestions: m.examQuestions[s.subjectId] ?? 0, coverage: s.coverage }))
-      .filter((r) => r.examQuestions > 0);
-    const pts = rows.reduce((n, r) => n + r.examQuestions, 0);
-    const covPts = rows.reduce((n, r) => n + r.examQuestions * r.coverage, 0);
-    return { contest: m.contest, weight: m.weight, selected: pts > 0 ? covPts / pts : 0, edital: covPts / m.totalQuestions, subjects: rows };
+  const perMember = combo.members.map((m) => new Map(computeCoverage(chosen, sel, known, undefined, m.contest).subjects.map((s) => [s.subjectId, s])));
+  const subjects = cov.subjects.map((s) => {
+    const parts = combo.members.map((m, i) => ({ q: m.weight * (m.examQuestions[s.subjectId] ?? 0), c: perMember[i].get(s.subjectId)! }));
+    const w = parts.reduce((n, p) => n + p.q, 0);
+    if (w <= 0) return s;
+    return { ...s, coverage: parts.reduce((n, p) => n + p.q * p.c.coverage, 0) / w, depth: parts.reduce((n, p) => n + p.q * p.c.depth, 0) / w };
   });
-  return { ...cov, contests };
+  const pts = subjects.reduce((n, s) => n + s.examQuestions, 0) || 1;
+  const covPts = subjects.reduce((n, s) => n + s.examQuestions * s.coverage, 0);
+  const depthPts = subjects.reduce((n, s) => n + s.examQuestions * s.depth, 0);
+  const summaryPts = subjects.reduce((n, s) => n + s.examQuestions * (s.theoryPagesCovered > 0 ? s.coverage * (s.summaryPages / s.theoryPagesCovered) : 0), 0);
+  const contests: ContestCoverage[] = combo.members.map((m, i) => {
+    const rows = subjects
+      .map((s) => ({ subjectId: s.subjectId, examQuestions: m.examQuestions[s.subjectId] ?? 0, coverage: perMember[i].get(s.subjectId)!.coverage }))
+      .filter((r) => r.examQuestions > 0);
+    const mPts = rows.reduce((n, r) => n + r.examQuestions, 0);
+    const mCov = rows.reduce((n, r) => n + r.examQuestions * r.coverage, 0);
+    return { contest: m.contest, weight: m.weight, selected: mPts > 0 ? mCov / mPts : 0, edital: mCov / m.totalQuestions, subjects: rows };
+  });
+  return { ...cov, subjects, selected: covPts / pts, edital: covPts / editalTotal, depth: depthPts / pts, summaryShare: covPts > 0 ? summaryPts / covPts : 0, contests };
 }
 
 export { EXAM_TOTAL_QUESTIONS };

@@ -1,7 +1,7 @@
 // Relatório de cobertura do plano (transparência: o que entra, o que fica de fora).
 import { allUnits, tierMinutes } from "./blueprint";
 import { EXAM_TOTAL_QUESTIONS, SUMMARY_COVERAGE_WEIGHT } from "./constants";
-import type { Selection, SelectedSubject } from "./select";
+import { aulaAppliesTo, type Selection, type SelectedSubject } from "./select";
 import type { Catalog, Known, SubjectCoverage } from "./types";
 
 const round1 = (n: number) => Math.round(n * 10) / 10;
@@ -19,9 +19,13 @@ export function computeCoverage(
   known: Record<string, Known> = {},
   /** Combo: peso combinado por disciplina (substitui o do catálogo) e total de questões de referência da cobertura do edital. */
   weights?: { examQuestions: Record<string, number>; editalTotal: number },
+  /** Combo: cobertura medida no edital de um só dos concursos-membro (só as aulas que valem para ele). */
+  onlyContest?: string,
 ) {
   const subjects: SubjectCoverage[] = chosen.map(({ subject, level }) => {
-    const inEdital = subject.aulas.filter((a) => a.selectable && (!sel.inEditalAulas || sel.inEditalAulas.has(a.id)));
+    const inEdital = subject.aulas.filter(
+      (a) => a.selectable && (!sel.inEditalAulas || sel.inEditalAulas.has(a.id)) && (!onlyContest || aulaAppliesTo(a, onlyContest)),
+    );
     const totalInc = inEdital.reduce((n, a) => n + a.incidence, 0) || 1;
     let seenInc = 0;
     let depthInc = 0;

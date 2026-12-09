@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { comboInput } from "../../../scripts/combo-demo";
 import { COMBOS, type ComboKey } from "../combos";
 import { generatePlan } from "./index";
+import { aulaAppliesTo, aulaShares } from "./select";
 import { loadCatalog, loadImportance, loadSegments } from "./fixtures";
 import { planFromResult, verifyPlan } from "./verify";
 
@@ -56,25 +57,59 @@ describe("planos combo", () => {
       }
     });
 
-    it(`${combo}: invariante dos dados — uma disciplina comum tem o mesmo edital nos dois concursos`, () => {
-      // a seleção pelo peso combinado (W) só é equivalente a somar o ganho de cada prova se o "aparece" for decidido por disciplina
-      const a = loadImportance(oficial);
-      const b = loadImportance(praca);
-      const subjectsOf = (imp: Record<string, number | null>) => {
-        const m = new Map<string, Set<string>>();
-        for (const [id, v] of Object.entries(imp)) if (v !== null) m.set(id.split("/")[0], (m.get(id.split("/")[0]) ?? new Set()).add(id));
-        return m;
-      };
-      const sa = subjectsOf(a);
-      const sb = subjectsOf(b);
-      for (const [subject, ids] of sa) if (sb.has(subject)) expect(sb.get(subject), subject).toEqual(ids);
+    it(`${combo}: invariante dos dados — numa disciplina comum, o edital de cada concurso é decidido por aula`, () => {
+      // o motor reparte as questões de cada prova pelas aulas que valem para ela (aulaAppliesTo, filtros do catálogo); isso é
+      // exato se, numa disciplina que as duas provas cobram, cada aula aparece inteira ou não aparece em cada concurso
+      const members = comboInput(combo, oficial, 15, 0, false).input.combo!.members;
+      for (const m of members) {
+        const imp = loadImportance(m.contest);
+        for (const s of catalog.subjects) {
+          if (!members.every((x) => (x.examQuestions[s.id] ?? 0) > 0)) continue;
+          for (const a of s.aulas.filter((x) => x.selectable && (segments[x.id] ?? []).length)) {
+            const seen = (segments[a.id] ?? []).map((sg) => imp[sg.id] !== null && imp[sg.id] !== undefined);
+            expect(new Set(seen).size, `${a.id} (${m.contest})`).toBe(1);
+            expect(seen[0], `${a.id} (${m.contest})`).toBe(aulaAppliesTo(a, m.contest));
+          }
+        }
+      }
     });
   }
 
-  it("prioridade no Soldado dá à Informática (10 no Soldado, 5 no Oficial) ao menos o mesmo tempo", () => {
+  it("prioridade no Soldado dá à Matemática (10 no Soldado, 5 no Oficial) ao menos o mesmo tempo", () => {
     const oficial = generatePlan(comboInput("CBMPE_COMBO", "CBMPE_OFICIAL", 15, 0, false).input);
     const praca = generatePlan(comboInput("CBMPE_COMBO", "CBMPE_SOLDADO", 15, 0, false).input);
-    expect(minutesBy(praca, "informatica")).toBeGreaterThanOrEqual(minutesBy(oficial, "informatica"));
+    expect(minutesBy(praca, "matematica")).toBeGreaterThanOrEqual(minutesBy(oficial, "matematica"));
+  });
+
+  it("CBMPE_COMBO: as disciplinas seguem as tabelas 10.1 e 10.2 do edital", () => {
+    const [of, sd] = comboInput("CBMPE_COMBO", "CBMPE_OFICIAL", 15, 0, false).input.combo!.members;
+    const both = Object.keys(of.examQuestions).filter((s) => (sd.examQuestions[s] ?? 0) > 0).sort();
+    expect(both).toEqual(["biologia", "direito-constitucional", "fisica", "informatica", "lingua-portuguesa", "matematica"]);
+    expect(sd.examQuestions["legislacoes-pe"] ?? 0).toBe(0);
+    expect(Object.keys(sd.examQuestions).filter((s) => !(of.examQuestions[s] > 0)).sort()).toEqual(["atualidades", "historia-pe", "raciocinio-logico"]);
+  });
+
+  it("combo: cada prova reparte as questões só pelas aulas do próprio edital (Direito Constitucional do Soldado é menor)", () => {
+    const dc = catalog.subjects.find((s) => s.id === "direito-constitucional")!;
+    const aulas = dc.aulas.filter((a) => a.selectable && (aulaAppliesTo(a, "CBMPE_OFICIAL") || aulaAppliesTo(a, "CBMPE_SOLDADO")));
+    const weights = [
+      { contest: "CBMPE_OFICIAL", weight: 0.5, examQuestions: { "direito-constitucional": 8 } },
+      { contest: "CBMPE_SOLDADO", weight: 1, examQuestions: { "direito-constitucional": 10 } },
+    ];
+    const shares = aulaShares(aulas, "direito-constitucional", weights);
+    const sum = [...shares.values()].reduce((n, x) => n + x, 0);
+    expect(sum).toBeCloseTo(1, 9);
+    const inc = (c: string) => aulas.filter((a) => aulaAppliesTo(a, c)).reduce((n, a) => n + a.incidence, 0);
+    const controle = aulas.find((a) => a.id === "direito-constitucional/a17")!; // controle de constitucionalidade: só no 2º Tenente
+    const principios = aulas.find((a) => a.id === "direito-constitucional/c06")!; // princípios fundamentais: só nos Soldados
+    expect(aulaAppliesTo(controle, "CBMPE_SOLDADO")).toBe(false);
+    expect(aulaAppliesTo(principios, "CBMPE_OFICIAL")).toBe(false);
+    expect(shares.get(controle.id)).toBeCloseTo((4 * controle.incidence) / inc("CBMPE_OFICIAL") / 14, 9);
+    expect(shares.get(principios.id)).toBeCloseTo((10 * principios.incidence) / inc("CBMPE_SOLDADO") / 14, 9);
+    // num concurso só (ou com os mesmos editais), vale a incidência sobre o total
+    const plain = aulaShares(aulas, "direito-constitucional");
+    const total = aulas.reduce((n, a) => n + a.incidence, 0);
+    expect(plain.get(controle.id)).toBeCloseTo(controle.incidence / total, 12);
   });
 
   it("combo com prioridade inválida é recusado", () => {

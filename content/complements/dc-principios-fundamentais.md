@@ -7,12 +7,12 @@ subtitle: Fundamentos da República, separação de Poderes, objetivos fundament
 weight: 0.03
 order: 6
 resolves: dc-principios-fundamentais
-onlyContests: "PCPE_AGENTE"
+onlyContests: "PCPE_AGENTE, CBMPE_SOLDADO, PMPE_SOLDADO"
 ---
 
 ## O que este material cobre e como estudar
 
-Pessoal, o item 1.1 do edital de Noções de Direito Constitucional é **"Princípios fundamentais"**: o Título I da Constituição, que vai do **art. 1º ao art. 4º**. São apenas quatro artigos, mas a banca cobra a **literalidade**, com troca de palavras entre listas parecidas (fundamentos × objetivos × princípios internacionais).
+Pessoal, os **princípios fundamentais** abrem o programa de Direito Constitucional: são o Título I da Constituição, que vai do **art. 1º ao art. 4º**. São apenas quatro artigos, mas a banca cobra a **literalidade**, com troca de palavras entre listas parecidas (fundamentos × objetivos × princípios internacionais).
 
 > **Roteiro:** memorize as **quatro listas** (fundamentos, Poderes, objetivos e princípios das relações internacionais) e treine a distinção entre elas. Depois resolva os itens da seção 6 sem olhar o gabarito.
 
