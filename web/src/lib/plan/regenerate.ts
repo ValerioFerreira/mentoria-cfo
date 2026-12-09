@@ -8,13 +8,26 @@ import { bandOf, dayIndexOf, generatePlan, mondayOf } from "@/lib/planner";
 import { todayISO } from "@/lib/plan-time";
 import { savePlan } from "@/lib/plan/persist";
 import type { Contest } from "@/generated/prisma/client";
-import type { Known, Level, PlanInput } from "@/lib/planner/types";
+import type { Known, Level, PlanInput, PlanResult } from "@/lib/planner/types";
 
 export interface RegenerateResult {
   success: boolean;
   message: string;
   planId?: string;
   version?: number;
+  /** só com `dryRun`: o plano que seria gravado */
+  preview?: { input: PlanInput; result: PlanResult };
+}
+
+export interface RegenerateOptions {
+  activate?: boolean;
+  nextCycle?: boolean;
+  /** correção de edital: disciplinas que saem do plano e que entram (com o nível; sem anamnese) */
+  editSubjects?: { remove?: string[]; add?: { id: string; level: Level }[] };
+  /** data da prova a usar no lugar da gravada no plano (AAAA-MM-DD) */
+  examDate?: string;
+  /** monta o plano e devolve em `preview`, sem gravar nada */
+  dryRun?: boolean;
 }
 
 /**
@@ -28,7 +41,7 @@ export interface RegenerateResult {
  */
 export async function regeneratePlanForUser(
   userEmailOrPlanId: string,
-  options?: { activate?: boolean; nextCycle?: boolean }
+  options?: RegenerateOptions
 ): Promise<RegenerateResult> {
   const isEmail = userEmailOrPlanId.includes("@");
 
@@ -70,11 +83,16 @@ export async function regeneratePlanForUser(
   const hoursPerWeek =
     (params.hoursPerWeek as number) ?? user.profile?.hoursPerWeek ?? 20;
 
-  // 3. Disciplinas e níveis
-  const subjects: { id: string; level: Level }[] = plan.subjects.map((s) => ({
+  // 3. Disciplinas e níveis (com a correção de edital, se pedida)
+  const removed = new Set(options?.editSubjects?.remove ?? []);
+  const keptSubjects = plan.subjects.filter((s) => !removed.has(s.subjectId));
+  const subjects: { id: string; level: Level }[] = keptSubjects.map((s) => ({
     id: s.subjectId,
     level: (s.level ?? 1) as Level,
   }));
+  for (const add of options?.editSubjects?.add ?? []) {
+    if (!subjects.some((s) => s.id === add.id)) subjects.push({ id: add.id, level: add.level });
+  }
 
   if (subjects.length === 0) {
     return {
@@ -87,7 +105,7 @@ export async function regeneratePlanForUser(
   const known: Record<string, Known> = {};
   const diagnostics: Record<string, unknown> = {};
 
-  for (const s of plan.subjects) {
+  for (const s of keptSubjects) {
     const diag = (s.diagnostic as Record<string, unknown>) ?? {};
     diagnostics[s.subjectId] = diag;
     const aulas = diag.aulas as Record<string, number> | undefined;
@@ -109,7 +127,8 @@ export async function regeneratePlanForUser(
   const contestDate =
     (await db.contestSetting.findUnique({ where: { contest }, select: { examDate: true } }))?.examDate?.toISOString().slice(0, 10) ?? null;
   const cycle = prevCycle && !contestDate ? (options?.nextCycle ? prevCycle + 1 : prevCycle) : undefined;
-  const examDateStr = prevCycle && contestDate ? contestDate : plan.examDate.toISOString().slice(0, 10);
+  const examDateStr =
+    options?.examDate ?? (prevCycle && contestDate ? contestDate : plan.examDate.toISOString().slice(0, 10));
 
   // Se a data de início original já passou, inicia na data atual para não perder semanas
   const effectiveStart = originalStartStr < today ? today : originalStartStr;
@@ -149,6 +168,9 @@ export async function regeneratePlanForUser(
 
   // 9. Gera o novo plano com todas as regras atualizadas
   const result = generatePlan(planInput);
+  if (options?.dryRun) {
+    return { success: true, message: "Simulação: nada foi gravado.", preview: { input: planInput, result } };
+  }
 
   // 10. Persiste o novo plano arquivando o anterior
   // aprovação automática (07/12/2026): não há mais revisão manual, o plano refeito já nasce liberado
