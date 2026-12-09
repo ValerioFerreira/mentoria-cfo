@@ -822,7 +822,13 @@ Os sete arquivos `content/edital/pcpe/*.json` entregues antes tinham `where` inv
 - **Planos na produção atingidos** (`web/scripts/planos-edital-auditoria.ts --remoto`, só leitura): 2 Soldado ACTIVE
   (com Legislações PE, sem Matemática e Física; um com a data do PCPE) e 1 combo CBMPE em análise (disciplinas certas,
   pesos errados). Nenhum com atividade concluída. Os 16 do Oficial, o CFOA e o PCPE não mudam.
-- **Pendências.** (1) Refazer os 3 planos (com OK do dono). (2) Acervo do Soldado (CFHP BM, não lançado): o índice
+- **Publicação e correção (08/12/2026, OK do dono).** Só a correção foi para a `main` (`78d705ad`, em cima do que já
+  estava publicado; o seed da Vercel aplicou o edital novo). Os 2 planos do Soldado foram refeitos com
+  `web/scripts/planos-refazer.ts` (Legislações PE fora, Matemática e Física no nível iniciante, prova 28/02/2027):
+  `cmxfh3nch…` (v20, 25 h, cobertura 97%) e `cmxfh3ujh…` (v7, 38 h, 100%), os anteriores arquivados. O combo em análise
+  já tinha sido refeito depois da publicação (`cmxfgzbfc…`, v3, idêntico à simulação). Os três passam em
+  `verify-plans.ts` (LIBERAR) e a auditoria não acusa nada fora do edital.
+- **Pendências.** (1) ~~Refazer os 3 planos~~ (feito). (2) Acervo do Soldado (CFHP BM, não lançado): o índice
   `content/acervo/_secoes.json` não marca as seções de Matemática e Física para o Soldado (e marca DC demais); regenerar
   com `acervo_fila.py --gerar` antes de montar os PDFs desse concurso. (3) PMPE, edital ainda não estruturado: o Soldado
   mapeia Direitos Humanos + Legislação Estadual em Legislações PE; o Oficial não tem Direito Penal, Processo Penal e
