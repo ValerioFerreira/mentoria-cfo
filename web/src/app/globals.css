@@ -628,3 +628,24 @@ body::before {
     filter: invert(0.9) hue-rotate(180deg);
   }
 }
+
+/* ───────── simulado: folha de prova (cara de PDF, em uma coluna) ───────── */
+.paper-sheet {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: var(--sh-lift);
+  padding: 1.5rem 1.1rem;
+}
+@media (min-width: 640px) {
+  .paper-sheet {
+    padding: 2.75rem 3rem;
+  }
+}
+.paper-text {
+  font-family: Georgia, Cambria, "Times New Roman", serif;
+}
+/* pautas da versão definitiva da redação: uma a cada linha de 2rem */
+.essay-lines {
+  background: repeating-linear-gradient(to bottom, transparent 0 calc(2rem - 1px), var(--border) calc(2rem - 1px) 2rem);
+}

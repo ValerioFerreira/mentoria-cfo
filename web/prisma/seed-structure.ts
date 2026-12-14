@@ -218,6 +218,7 @@ export async function seedStructure() {
   await seedItemsBatch();
   await seedSummaries();
   await seedImportance();
+  await seedEssayPrompts();
 
   console.log(`[Seed Structure] Concluído com sucesso!`);
 }
@@ -414,6 +415,33 @@ export async function seedImportance() {
   await db.segmentImportance.deleteMany({});
   for (const c of chunk(rows, 1000)) await db.segmentImportance.createMany({ data: c, skipDuplicates: true });
   console.log(`[Seed Importance] ${rows.length} notas de importância (trecho × concurso).`);
+}
+
+/** Temas de redação dos simulados (content/redacao/temas). O status vem do arquivo: só APPROVED chega aos alunos. */
+export async function seedEssayPrompts() {
+  const dir = path.join(CONTENT, "redacao", "temas");
+  if (!fs.existsSync(dir)) return;
+  interface TemaJson {
+    id: string; titulo: string; eixo?: string; comando: string; status: "DRAFT" | "APPROVED" | "RETIRED";
+    textosMotivadores: { texto: string; fonte?: string }[];
+  }
+  let total = 0;
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
+    const bank = read<{ estilo: "AOCP_DISSERTACAO" | "CEBRASPE_REDACAO"; temas: TemaJson[] }>("redacao", "temas", file);
+    for (const t of bank.temas) {
+      const data = {
+        style: bank.estilo,
+        title: t.titulo,
+        axis: t.eixo ?? null,
+        motivatingTexts: t.textosMotivadores as unknown as object[],
+        command: t.comando,
+        status: t.status,
+      };
+      await db.essayPrompt.upsert({ where: { id: t.id }, create: { id: t.id, ...data }, update: data });
+      total++;
+    }
+  }
+  console.log(`[Seed Structure] ${total} temas de redação.`);
 }
 
 export async function seedAdmin() {

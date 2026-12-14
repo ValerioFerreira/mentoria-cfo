@@ -1,10 +1,11 @@
-import { ClipboardCheck, FileWarning, Flag, Handshake, Ticket, Users, Wallet, type LucideIcon } from "lucide-react";
+import { ClipboardCheck, FileWarning, Flag, Handshake, PenLine, Ticket, Users, Wallet, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Card, PageHeader } from "@/components/ui";
 import { requireAdmin } from "@/lib/auth/dal";
 import { CONTESTS } from "@/lib/contests";
 import { db } from "@/lib/db";
+import { fmtDeadline } from "@/lib/simulado/deadline";
 
 export const metadata: Metadata = { title: "Administração" };
 
@@ -21,6 +22,10 @@ export default async function AdminHomePage() {
     db.contestSetting.count({ where: { examDate: { not: null } } }),
   ]);
   const pendingDates = Math.max(0, CONTESTS.length - datedContests);
+  const [pendingEssays, nextEssay] = await Promise.all([
+    db.simulado.count({ where: { status: "EM_CORRECAO" } }),
+    db.simulado.findFirst({ where: { status: "EM_CORRECAO", dueAt: { not: null } }, orderBy: { dueAt: "asc" }, select: { dueAt: true } }),
+  ]);
 
   const cards: { href: string; title: string; text: string; icon: LucideIcon; stat: string }[] = [
     {
@@ -64,6 +69,13 @@ export default async function AdminHomePage() {
       text: "Aprovação, correção e classificação das questões, por matéria, assunto e banca.",
       icon: ClipboardCheck,
       stat: `${draftQuestions} rascunhos · ${openReports} ${openReports === 1 ? "denúncia" : "denúncias"}`,
+    },
+    {
+      href: "/admin/simulados",
+      title: "Simulados",
+      text: "Redações à espera de correção, prazos, resultados liberados e temas.",
+      icon: PenLine,
+      stat: `${pendingEssays} ${pendingEssays === 1 ? "redação pendente" : "redações pendentes"}${nextEssay?.dueAt ? ` · próxima até ${fmtDeadline(nextEssay.dueAt)}` : ""}`,
     },
     {
       href: "/admin/erros-material",

@@ -4,6 +4,7 @@ import {
   projectExam, quizBySubject, secondsByDay, secondsBySubject, secondsByWeek, secondsThisWeek, streakDays, totalSeconds, weakTopics,
   type QuizRow, type SubjectMeta, type TimeRow,
 } from "@/lib/metrics";
+import { releasedSessionWhere } from "@/lib/simulado/release";
 
 export interface CommunityComparison {
   minQuestions: number;
@@ -33,12 +34,12 @@ export async function getPerformance(userId: string, planStart: Date | null, tot
   const [logs, answers, subjects, sessions, bizu, allCommunityAnswers, allCommunityLogs] = await Promise.all([
     db.timeLog.findMany({ where: { userId }, select: { seconds: true, startedAt: true, activity: { select: { subjectId: true } } } }),
     db.quizAnswer.findMany({
-      where: { session: { userId, finishedAt: { not: null } } },
+      where: { session: { userId, finishedAt: { not: null }, ...releasedSessionWhere } },
       select: { chosenLabel: true, isCorrect: true, secondsSpent: true, question: { select: { subjectId: true, topic: true } }, session: { select: { finishedAt: true } } },
     }),
     db.subject.findMany({ orderBy: { sortOrder: "asc" }, select: { id: true, name: true, block: true, examQuestions: true } }),
     db.quizSession.findMany({
-      where: { userId, finishedAt: { not: null } },
+      where: { userId, finishedAt: { not: null }, ...releasedSessionWhere },
       orderBy: { finishedAt: "desc" },
       take: 24,
       select: {
@@ -56,7 +57,7 @@ export async function getPerformance(userId: string, planStart: Date | null, tot
     db.bizuAnswer.groupBy({ by: ["isCorrect"], where: { userId }, _count: true }),
     // Agregação anônima de respostas finalizadas de todos os usuários
     db.quizAnswer.findMany({
-      where: { session: { finishedAt: { not: null } } },
+      where: { session: { finishedAt: { not: null }, ...releasedSessionWhere } },
       select: { isCorrect: true, question: { select: { subjectId: true } }, session: { select: { userId: true } } },
     }),
     // Agregação anônima de tempo registrado

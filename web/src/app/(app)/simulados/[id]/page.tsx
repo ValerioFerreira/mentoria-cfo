@@ -1,94 +1,93 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
+import { SimuladoPaper, type PaperEssay, type PaperQuestion } from "@/components/simulado-paper";
 import { requireUser } from "@/lib/auth/dal";
 import { db } from "@/lib/db";
-import { SIMULADOS_ENABLED } from "@/lib/data/simulados";
+import { closeExpiredSimulados, simuladoEndsAt } from "@/lib/simulado/close";
+import { simuladosEnabled } from "@/lib/simulado/flags";
+import { examConfig, examSubject } from "@/lib/simulado/score";
 import { canUserAccessCoreFeatures } from "@/lib/system-settings";
-import { SimuladoRunner, type SimuladoQuestionItem } from "@/components/simulado-runner";
+import { isTestUser } from "@/lib/test-user";
 
-export const metadata: Metadata = {
-  title: "Simulado Oficial em Andamento — Missão CBMPE 2026",
-};
+export const metadata: Metadata = { title: "Simulado em andamento" };
 
-export default async function SimuladoSessionPage({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
+const secondsUntil = (date: Date) => Math.max(0, Math.floor((date.getTime() - Date.now()) / 1000));
+
+export default async function SimuladoSessionPage({ params }: { params: Promise<{ id: string }> }) {
   const user = await requireUser();
-  if (!SIMULADOS_ENABLED) {
-    redirect("/simulados");
-  }
-
-  if (!(await canUserAccessCoreFeatures(user.role, user.id))) {
-    redirect("/simulados");
-  }
+  if (!simuladosEnabled() || !(await canUserAccessCoreFeatures(user.role, user.id))) redirect("/simulados");
 
   const { id } = await params;
+  await closeExpiredSimulados(db, user.id);
 
   const session = await db.quizSession.findFirst({
-    where: {
-      id,
-      userId: user.id,
-      kind: "SIMULADO",
-    },
+    where: { id, userId: user.id, kind: "SIMULADO" },
     include: {
+      simulado: { include: { essay: { include: { prompt: true } } } },
       answers: {
         orderBy: { position: "asc" },
-        include: {
+        select: {
+          position: true,
+          chosenLabel: true,
+          flagged: true,
+          // só o que a folha mostra: nunca o gabarito nem o comentário
           question: {
-            include: {
-              options: {
-                orderBy: { label: "asc" },
-                select: {
-                  label: true,
-                  text: true,
-                  // IMPORTANTE: NÃO expor isCorrect para o cliente durante a prova!
-                },
-              },
-              subject: {
-                select: {
-                  name: true,
-                  block: true,
-                },
-              },
+            select: {
+              statement: true,
+              support: true,
+              subjectId: true,
+              options: { orderBy: { label: "asc" }, select: { label: true, text: true } },
             },
           },
         },
       },
     },
   });
+  if (!session?.simulado) notFound();
+  if (session.finishedAt) redirect(`/simulados/resultado/${session.id}`);
 
-  if (!session) notFound();
+  const { contest, essay } = session.simulado;
+  const config = examConfig(contest);
 
-  // Se já foi finalizado, vai para a página de resultado
-  if (session.finishedAt) {
-    redirect(`/simulados/resultado/${session.id}`);
-  }
+  const questions: PaperQuestion[] = session.answers.map((a) => {
+    const meta = examSubject(contest, a.question.subjectId);
+    return {
+      position: a.position,
+      subjectName: meta?.name ?? a.question.subjectId,
+      blockName: (meta && config.blocks[meta.block]?.name) ?? "",
+      statement: a.question.statement,
+      support: a.question.support,
+      options: a.question.options,
+      chosenLabel: a.chosenLabel,
+      flagged: a.flagged,
+    };
+  });
 
-  const questions: SimuladoQuestionItem[] = session.answers.map((a) => ({
-    position: a.position,
-    subjectName: a.question.subject?.name ?? "Disciplina",
-    block: (a.question.subject?.block as "I" | "II" | "III") ?? "I",
-    topic: a.question.topic,
-    statement: a.question.statement,
-    support: a.question.support,
-    options: a.question.options.map((o) => ({
-      label: o.label,
-      text: o.text,
-    })),
-    chosenLabel: a.chosenLabel,
-    flagged: a.flagged,
-  }));
+  const paperEssay: PaperEssay | null =
+    essay && config.essay
+      ? {
+          title: essay.prompt.title,
+          texts: essay.prompt.motivatingTexts as unknown as { texto: string; fonte?: string }[],
+          command: essay.prompt.command,
+          minLines: config.essay.minLines,
+          maxLines: config.essay.maxLines,
+          maxScore: config.essay.maxScore,
+          text: essay.text,
+          draft: essay.draft,
+        }
+      : null;
 
   return (
-    <SimuladoRunner
+    <SimuladoPaper
       sessionId={session.id}
-      title={session.title ?? "Simulado Oficial CBMPE 2026"}
-      startedAtMs={session.startedAt.getTime()}
+      title={session.title ?? "Simulado"}
       limitSeconds={session.limitSeconds}
-      serverNowMs={Date.now()}
+      remainingSeconds={secondsUntil(simuladoEndsAt(session))}
       questions={questions}
+      essay={paperEssay}
+      extraCorrection={
+        session.simulado.extra && paperEssay ? { paid: !!session.simulado.correctionPaidAt, testPay: isTestUser(user.email) } : null
+      }
     />
   );
 }

@@ -3,6 +3,7 @@ import { db } from "@/lib/db";
 import { subjectName } from "@/lib/ui-format";
 import { hideInedita } from "@/lib/quiz/banca";
 import { makeTopicResolver, type TopicItem } from "@/lib/quiz/topic-map";
+import { releasedSessionWhere } from "@/lib/simulado/release";
 import { EXAM_CONFIGS, usesOwnExamBlocks, type SupportedSimuladoContest } from "@/lib/simulado-rules";
 import type { Contest } from "@/generated/prisma/client";
 
@@ -69,7 +70,7 @@ export async function getQuestoesOverview(userId: string, subjectIds: string[], 
     }),
     db.quizAnswer.findMany({
       where: {
-        session: { userId },
+        session: { userId, ...releasedSessionWhere },
         chosenLabel: { not: null },
         question: { subjectId: { in: subjectIds } },
       },

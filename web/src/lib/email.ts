@@ -407,3 +407,30 @@ Equipe MentorIA CBMPE`;
   return sendEmail({ to: params.to, subject, html, text });
 }
 
+/** Aviso de que o simulado (prova e redação) foi corrigido. Sem nota no e-mail. */
+export async function sendSimuladoCorrectedEmail(params: { to: string; name?: string | null; resultUrl: string }) {
+  const greeting = params.name ? `Olá, ${params.name}!` : "Olá!";
+  const subject = "Seu simulado foi corrigido — MentorIA";
+  const text = `${greeting}
+
+A correção do seu simulado está disponível, com a prova, a redação e os assuntos que vale reforçar.
+
+Ver o resultado: ${params.resultUrl}
+
+Equipe MentorIA`;
+  const safeGreeting = greeting.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  const html = `<!DOCTYPE html>
+<html lang="pt-BR">
+<body style="font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f7f7f8; margin: 0; padding: 32px 16px; color: #1c1c1e;">
+  <div style="max-width: 560px; margin: 0 auto; background: #ffffff; border-radius: 16px; border: 1px solid #e5e5ea; padding: 32px;">
+    <h2 style="font-size: 22px; font-weight: 800; color: #c41c1c; text-transform: uppercase; margin: 0 0 20px; text-align: center;">MentorIA</h2>
+    <h1 style="font-size: 20px; margin: 0 0 16px;">${safeGreeting}</h1>
+    <p style="font-size: 15px; line-height: 1.6; color: #3a3a3c;">A correção do seu simulado está disponível, com a prova, a redação e os assuntos que vale reforçar.</p>
+    <div style="text-align: center; margin-top: 24px;">
+      <a href="${params.resultUrl}" style="display: inline-block; background-color: #c41c1c; color: #ffffff; font-weight: 700; text-decoration: none; padding: 14px 28px; border-radius: 10px;">Ver o resultado</a>
+    </div>
+  </div>
+</body>
+</html>`;
+  return sendEmail({ to: params.to, subject, html, text });
+}

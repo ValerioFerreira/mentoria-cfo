@@ -82,7 +82,7 @@ export function resetAccountCheck() {
  * credencial de produção, o titular não pode ser pessoa física (CPF). Assim um token antigo ou trocado nunca recebe
  * dinheiro por engano. Só o resultado positivo é guardado (10 min); qualquer dúvida recusa a cobrança.
  */
-async function assertCompanyAccount() {
+export async function assertCompanyAccount() {
   if (Date.now() < accountOkUntil) return;
   let me: { id: number | string; identification?: { type?: string } };
   try {

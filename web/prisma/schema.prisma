@@ -264,29 +264,29 @@ model Subject {
 }
 
 model Aula {
-  id             String        @id // "dir-administrativo/a00"
-  subjectId      String
-  number         Int
-  title          String
-  shortTitle     String
-  kind           AulaKind      @default(THEORY)
-  source         ContentSource @default(BASE)
-  edital         EditalFit     @default(YES)
-  selectable     Boolean       @default(true) // false: fora do edital ou aula de prática já vinculada a outras
-  totalPages     Int
-  theoryPages    Int
-  segmentCount   Int
-  commentedPages Int           @default(0)
-  listPages      Int           @default(0)
-  commentedRuns  Json // [[ini, fim], ...] páginas da seção de questões comentadas
-  practiceLinks  Json // [{theme, startPage, endPage, sourceAula}] vindos de aulas de prática
-  printedOffset  Int           @default(0) // página impressa = página PDF + offset
-  incidence      Float         @default(0) // proxy de incidência em prova (normalizada na disciplina)
-  note           String?
+  id              String        @id // "dir-administrativo/a00"
+  subjectId       String
+  number          Int
+  title           String
+  shortTitle      String
+  kind            AulaKind      @default(THEORY)
+  source          ContentSource @default(BASE)
+  edital          EditalFit     @default(YES)
+  selectable      Boolean       @default(true) // false: fora do edital ou aula de prática já vinculada a outras
+  totalPages      Int
+  theoryPages     Int
+  segmentCount    Int
+  commentedPages  Int           @default(0)
+  listPages       Int           @default(0)
+  commentedRuns   Json // [[ini, fim], ...] páginas da seção de questões comentadas
+  practiceLinks   Json // [{theme, startPage, endPage, sourceAula}] vindos de aulas de prática
+  printedOffset   Int           @default(0) // página impressa = página PDF + offset
+  incidence       Float         @default(0) // proxy de incidência em prova (normalizada na disciplina)
+  note            String?
   // material autoral (source = AUTHORED): caminho do PDF servido pelo app, ex.: "complementos/leg-pe-decreto-50014.pdf"
-  materialPath   String?
-  onlyContests   String[]      @default([])
-  excludeContests String[]     @default([])
+  materialPath    String?
+  onlyContests    String[]      @default([])
+  excludeContests String[]      @default([])
 
   subject    Subject    @relation(fields: [subjectId], references: [id])
   topics     Topic[]
@@ -301,12 +301,12 @@ model Aula {
 // Assuntos do edital de cada disciplina (content/edital/<disciplina>.json). A anamnese pergunta o que o aluno já estudou
 // por assunto; o planejador traduz as respostas para as aulas que cobrem cada assunto.
 model EditalItem {
-  id        String @id // "lingua-portuguesa/e1", "direito-constitucional/e3.1"
-  subjectId String
-  code      String // numeração no edital: "1", "3.5"
-  title     String
-  aulaIds   Json // aulas da própria disciplina (planejáveis) que tratam do assunto
-  sortOrder Int
+  id              String   @id // "lingua-portuguesa/e1", "direito-constitucional/e3.1"
+  subjectId       String
+  code            String // numeração no edital: "1", "3.5"
+  title           String
+  aulaIds         Json // aulas da própria disciplina (planejáveis) que tratam do assunto
+  sortOrder       Int
   // Concursos a que o assunto se aplica. Vazio em `onlyContests` = todos; `excludeContests` tira concursos que têm o
   // próprio edital da disciplina (ex.: PCPE_AGENTE usa `<disciplina>/p<código>` no lugar dos assuntos padrão).
   onlyContests    String[] @default([])
@@ -530,13 +530,14 @@ model User {
   seenNotices        String[]  @default([])
   createdAt          DateTime  @default(now())
 
-  materialOpens MaterialOpen[]
+  materialOpens    MaterialOpen[]
   sessions         Session[]
   profile          Profile?
   plans            Plan[]
   timeLogs         TimeLog[]
   notes            Note[]
   quizSessions     QuizSession[]
+  simulados        Simulado[]
   bizuAnswers      BizuAnswer[]
   reports          QuestionReport[]
   materialReports  MaterialErrorReport[]
@@ -554,15 +555,15 @@ model User {
 // Categoria e data oficial da prova de cada concurso. Sem categoria: sem preço (revisão administrativa).
 // Sem data: a contratação é registrada, mas o acesso "até a prova" fica pendente.
 model ContestSetting {
-  contest     Contest          @id
-  category    ContestCategory?
-  examDate    DateTime?        @db.Date
+  contest            Contest          @id
+  category           ContestCategory?
+  examDate           DateTime?        @db.Date
   /// Preço original definido para este concurso (centavos); nulo = preço padrão da categoria
   priceCents         Int?
   /// Desconto do site em pontos percentuais (0–100); nulo = desconto padrão de lançamento
   siteDiscountPoints Int?
-  updatedById String?
-  updatedAt   DateTime         @updatedAt
+  updatedById        String?
+  updatedAt          DateTime         @updatedAt
 }
 
 // Contratação de acesso ilimitado até a prova = obrigação financeira. Preço, descontos e regra ficam congelados:
@@ -1124,6 +1125,7 @@ model QuizSession {
   user     User         @relation(fields: [userId], references: [id], onDelete: Cascade)
   activity Activity?    @relation(fields: [activityId], references: [id], onDelete: SetNull)
   answers  QuizAnswer[]
+  simulado Simulado?
 
   @@index([userId, startedAt])
   @@index([userId, kind])
@@ -1145,6 +1147,118 @@ model QuizAnswer {
 
   @@unique([sessionId, position])
   @@index([questionId])
+}
+
+enum SimuladoLevel {
+  FACIL
+  MEDIO
+  DIFICIL
+}
+
+enum SimuladoStatus {
+  EM_ANDAMENTO
+  EM_CORRECAO
+  CORRIGIDO
+}
+
+enum EssayStyle {
+  AOCP_DISSERTACAO
+  CEBRASPE_REDACAO
+}
+
+enum EssayPromptStatus {
+  DRAFT
+  APPROVED
+  RETIRED
+}
+
+/// Simulado semanal. Mesmo id da QuizSession que guarda as respostas.
+model Simulado {
+  id               String         @id
+  userId           String
+  contest          Contest // prova simulada (nunca um combo)
+  planContest      Contest? // concurso do plano, quando é um combo
+  level            SimuladoLevel
+  foreignLang      String?
+  /// sábado (Recife) que abre a semana da cota
+  weekStart        DateTime       @db.Date
+  /// "<userId>:<sábado>" para quem tem cota (impede dois na mesma semana); nulo para administrador
+  quotaKey         String?        @unique
+  blueprint        Json
+  status           SimuladoStatus @default(EM_ANDAMENTO)
+  submittedAt      DateTime?
+  /// prazo de entrega da correção (72 h úteis)
+  dueAt            DateTime?
+  /// quando o aluno passou a ver notas e gabarito
+  releasedAt       DateTime?
+  resultSeenAt     DateTime?
+  /// simulado além do da semana: a correção da redação é paga à parte (lib/simulado/correction-charge.ts)
+  extra            Boolean        @default(false)
+  /// pagamento da correção extra confirmado (só com `extra`)
+  correctionPaidAt DateTime?
+  createdAt        DateTime       @default(now())
+
+  user              User                       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  session           QuizSession                @relation(fields: [id], references: [id], onDelete: Cascade)
+  essay             SimuladoEssay?
+  correctionCharges SimuladoCorrectionCharge[]
+
+  @@index([userId, weekStart])
+  @@index([status, dueAt])
+}
+
+/// Pix da correção de redação de um simulado extra (Mercado Pago da empresa). Fora do livro-caixa das contratações.
+model SimuladoCorrectionCharge {
+  id                String             @id @default(cuid())
+  simuladoId        String
+  amountCents       Int
+  status            OnlineChargeStatus @default(PENDING)
+  providerPaymentId String?            @unique
+  qrCode            String?
+  qrCodeBase64      String?
+  ticketUrl         String?
+  expiresAt         DateTime?
+  paidAt            DateTime?
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+
+  simulado Simulado @relation(fields: [simuladoId], references: [id], onDelete: Cascade)
+
+  @@index([simuladoId, status])
+}
+
+model EssayPrompt {
+  id              String            @id
+  style           EssayStyle
+  title           String
+  axis            String?
+  motivatingTexts Json // [{ texto, fonte }]
+  command         String
+  status          EssayPromptStatus @default(DRAFT)
+  createdAt       DateTime          @default(now())
+
+  essays SimuladoEssay[]
+
+  @@index([style, status])
+}
+
+model SimuladoEssay {
+  id               String    @id @default(cuid())
+  simuladoId       String    @unique
+  promptId         String
+  draft            String    @default("")
+  text             String    @default("")
+  lineCount        Int       @default(0)
+  textHash         String?
+  maxScore         Int
+  score            Float?
+  correction       Json?
+  correctedAt      DateTime?
+  correctorVersion String?
+  updatedAt        DateTime  @updatedAt
+
+  simulado Simulado    @relation(fields: [simuladoId], references: [id], onDelete: Cascade)
+  prompt   EssayPrompt @relation(fields: [promptId], references: [id])
 }
 
 model BizuAnswer {

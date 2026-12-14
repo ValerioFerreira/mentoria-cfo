@@ -2,6 +2,7 @@ import { db } from "@/lib/db";
 import { mpRequest, verifyMercadoPagoSignature } from "@/lib/billing/mercado-pago";
 import { mapMercadoPagoDisputeStatus, mapMercadoPagoPaymentStatus } from "@/lib/billing/status";
 import { syncContractPayment } from "@/lib/commerce/online";
+import { syncCorrectionPayment } from "@/lib/simulado/correction-charge";
 
 type Notification = {
   id?: string | number;
@@ -18,7 +19,7 @@ type MpPayment = {
   currency_id: string;
   external_reference?: string;
   preapproval_id?: string;
-  metadata?: { purchase_id?: string; contract_id?: string; charge_id?: string };
+  metadata?: { purchase_id?: string; contract_id?: string; charge_id?: string; simulado_charge_id?: string };
   date_approved?: string | null;
   // usados só na conciliação das contratações (lib/commerce/online.ts)
   transaction_amount_refunded?: number | string | null;
@@ -71,6 +72,9 @@ async function findPurchase(payment: MpPayment, preapprovalId?: string) {
 
 async function syncPayment(paymentId: string, preapprovalId?: string): Promise<SyncedPayment> {
   const payment = await mpRequest<MpPayment>(`/v1/payments/${encodeURIComponent(paymentId)}`);
+  // correção de redação de simulado extra (R$ 10): libera a entrega da prova
+  const correction = await syncCorrectionPayment(payment);
+  if (correction) return { providerPaymentId: String(payment.id), status: correction.status, statusDetail: correction.detail };
   // modelo atual: pagamento de uma contratação (acesso até a prova) vai para o livro-caixa; o restante é o fluxo antigo
   const contract = await syncContractPayment(payment);
   if (contract) return { providerPaymentId: String(payment.id), status: contract.status, statusDetail: contract.detail };

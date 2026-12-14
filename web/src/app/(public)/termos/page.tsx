@@ -32,6 +32,9 @@ export default function TermosPage() {
         <p>
           A plataforma é independente: não temos vínculo com bancas organizadoras, órgãos ou instituições responsáveis pelos concursos, e o uso do nome de um concurso serve apenas para indicar a qual edital o plano se refere.
         </p>
+        <p>
+          Os simulados são limitados a um por semana, com renovação no sábado e sem acúmulo. A correção das provas com redação é feita em até 72 horas úteis, com auxílio de inteligência artificial. As notas são uma estimativa para o seu estudo e não equivalem à correção de nenhuma banca.
+        </p>
       </LegalSection>
 
       <LegalSection n={2} title="Sem promessa de aprovação">

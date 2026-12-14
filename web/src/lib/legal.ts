@@ -18,5 +18,5 @@ export const LEGAL = {
   /** Crédito do rodapé (empresa que desenvolve o sistema). */
   developer: { name: "SaferCode Softwares", url: "https://www.safercode.com.br" },
   forum: "Comarca do Recife, Estado de Pernambuco",
-  updatedAt: "19 de novembro de 2026",
+  updatedAt: "9 de dezembro de 2026",
 } as const;

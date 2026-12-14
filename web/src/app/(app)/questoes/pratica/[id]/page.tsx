@@ -25,7 +25,7 @@ export default async function PracticeQuizPage({ params }: { params: Promise<{ i
   const { id } = await params;
 
   const session = await db.quizSession.findFirst({
-    where: { id, userId: user.id },
+    where: { id, userId: user.id, kind: { not: "SIMULADO" } }, // simulado tem página própria e gabarito sigiloso
     include: {
       answers: {
         orderBy: { position: "asc" },

@@ -64,7 +64,7 @@ export async function startQuiz(activityId: string): Promise<{ error: string } |
 
 export async function saveAnswer(input: { sessionId: string; position: number; label: string | null; flagged: boolean; secondsDelta: number }) {
   const user = await requireUser();
-  const s = await db.quizSession.findFirst({ where: { id: input.sessionId, userId: user.id, finishedAt: null }, select: { id: true, startedAt: true, limitSeconds: true } });
+  const s = await db.quizSession.findFirst({ where: { id: input.sessionId, userId: user.id, finishedAt: null, kind: { not: "SIMULADO" } }, select: { id: true, startedAt: true, limitSeconds: true } });
   if (!s) return { error: "Caderno encerrado." } as const;
   // respostas após o tempo limite (com tolerância de 10 s) não são aceitas
   if (Date.now() > s.startedAt.getTime() + (s.limitSeconds + 10) * 1000) return { error: "Tempo esgotado." } as const;
@@ -94,7 +94,7 @@ export async function saveAnswer(input: { sessionId: string; position: number; l
 export async function finishQuiz(sessionId: string, auto: boolean) {
   const user = await requireUser();
   const s = await db.quizSession.findFirst({
-    where: { id: sessionId, userId: user.id },
+    where: { id: sessionId, userId: user.id, kind: { not: "SIMULADO" } },
     include: { answers: { include: { question: { include: { options: true } } } } },
   });
   if (!s) throw new Error("Caderno não encontrado.");

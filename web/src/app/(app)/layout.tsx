@@ -1,10 +1,15 @@
 import Link from "next/link";
+import { hasUnseenSimuladoResult } from "@/lib/data/simulados";
+import { simuladosEnabled } from "@/lib/simulado/flags";
 import { LogOut, User as UserIcon } from "lucide-react";
 import { AppearanceMenu } from "@/components/appearance-menu";
 import { AppNav, type NavItem } from "@/components/app-nav";
 import { PdfNewsModal } from "@/components/pdf-news-modal";
 import { TimerWidget } from "@/components/timer-widget";
-import { CFO_BM_PDF_NOTICE, PDF_NOTICE, cfoBmPdfNoticePending, pdfNoticePending } from "@/lib/notices";
+import { CFO_BM_PDF_NOTICE, PDF_NOTICE, REVISAO_SEMANAL_NOTICE, SIMULADOS_NOTICE, cfoBmPdfNoticePending, pdfNoticePending, revisaoSemanalNoticePending, simuladosNoticePending } from "@/lib/notices";
+import { SimuladosModal } from "@/components/simulados-modal";
+import { RevisaoSemanalModal } from "@/components/revisao-semanal-modal";
+import { revisaoSemanalFor } from "@/lib/revisao-semanal";
 import { CfoBmPdfModal } from "@/components/cfo-bm-pdf-modal";
 import { db } from "@/lib/db";
 import { requireUser } from "@/lib/auth/dal";
@@ -25,6 +30,8 @@ const NAV: NavItem[] = [
   { href: "/", label: "Missão de hoje", short: "Hoje", icon: "today" },
   { href: "/semana", label: "Meta semanal", short: "Semana", icon: "week" },
   { href: "/plano", label: "Planejamento", short: "Plano", icon: "plan" },
+  // página temporária do PDF de revisão semanal do CFO BM (só para quem estuda para ele; filtrada abaixo)
+  { href: "/revisao-semanal", label: "Revisão semanal", short: "Revisão", icon: "weekly", dot: true },
   { href: "/questoes", label: "Questões", icon: "quiz" },
   { href: "/simulados", label: "Simulados", icon: "simulado" },
   { href: "/resumos", label: "Meus resumos", short: "Resumos", icon: "notes" },
@@ -56,9 +63,11 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
   }
 
   // Se o aluno comum ainda não tiver acesso liberado, remove Planejamento, Questões e Simulados do menu
+  const showRevisao = await revisaoSemanalFor(user);
+  const baseNav = showRevisao ? NAV : NAV.filter((item) => item.href !== "/revisao-semanal");
   const userNav = canAccessCore
-    ? NAV
-    : NAV.filter(
+    ? baseNav
+    : baseNav.filter(
         (item) =>
           item.href !== "/plano" &&
           item.href !== "/semana" &&
@@ -66,19 +75,29 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
           item.href !== "/simulados"
       );
 
-  const nav: NavItem[] =
+  const newResult = canAccessCore && simuladosEnabled() && (await hasUnseenSimuladoResult(user.id));
+  const nav: NavItem[] = (
     user.role === "ADMIN"
-      ? [...NAV.filter((item) => item.href !== "/pagamentos"), { href: "/admin", label: "Administração", icon: "admin" }]
+      ? [...baseNav.filter((item) => item.href !== "/pagamentos"), { href: "/admin", label: "Administração", icon: "admin" }]
       : user.isPartner
         // parceiro não contrata nem paga: sem "Pagamentos" no menu
         ? [...userNav.filter((item) => item.href !== "/pagamentos"), { href: "/parceria", label: "Minha parceria", icon: "partnership" }]
-        : userNav;
+        : userNav
+  ).map((item) => (item.href === "/simulados" && newResult ? { ...item, dot: true } : item));
   const name = user.name ?? user.email;
   // aviso dos PDFs próprios: uma vez, no primeiro acesso depois da atualização, para quem tem plano do CFOA
   const showPdfNotice = canAccessCore && user.role === "USER" && !user.isPartner && (await pdfNoticePending(user.id));
   // lançamento dos PDFs do CFO BM (acervo): uma vez, para quem estuda para o CFO BM; não disputa a tela com o aviso acima
   const showCfoBmNotice =
     !showPdfNotice && canAccessCore && user.role === "USER" && !user.isPartner && (await cfoBmPdfNoticePending(user.id, user.email));
+  // revisão semanal do CFO BM (peça A): uma vez, no primeiro acesso; não disputa a tela com os avisos acima
+  const showRevisaoNotice =
+    !showPdfNotice && !showCfoBmNotice && showRevisao && canAccessCore && user.role === "USER" && !user.isPartner &&
+    (await revisaoSemanalNoticePending(user));
+  // lançamento dos simulados (peça A): uma vez, no primeiro acesso; um aviso por vez, depois dos anteriores
+  const showSimuladosNotice =
+    !showPdfNotice && !showCfoBmNotice && !showRevisaoNotice && simuladosEnabled() && canAccessCore && user.role === "USER" &&
+    !user.isPartner && (await simuladosNoticePending(user.id));
   const needsCpf = showCfoBmNotice && !(await db.user.findUnique({ where: { id: user.id }, select: { cpf: true } }))?.cpf;
 
   const who = (
@@ -139,6 +158,8 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
       <TimerWidget />
       {showPdfNotice && <PdfNewsModal noticeId={PDF_NOTICE} />}
       {showCfoBmNotice && <CfoBmPdfModal noticeId={CFO_BM_PDF_NOTICE} needsCpf={needsCpf} />}
+      {showRevisaoNotice && <RevisaoSemanalModal noticeId={REVISAO_SEMANAL_NOTICE} />}
+      {showSimuladosNotice && <SimuladosModal noticeId={SIMULADOS_NOTICE} />}
     </>
   );
 }

@@ -27,6 +27,8 @@ const mocks = vi.hoisted(() => ({
 vi.mock("@/lib/db", () => ({ db: mocks.db }));
 // pagamentos de contratações têm teste próprio (lib/commerce/online.integration.test.ts); aqui vale o fluxo antigo
 vi.mock("@/lib/commerce/online", () => ({ syncContractPayment: vi.fn().mockResolvedValue(null) }));
+// cobrança da correção extra dos simulados: não é dela (devolve null), segue para os outros fluxos
+vi.mock("@/lib/simulado/correction-charge", () => ({ syncCorrectionPayment: vi.fn().mockResolvedValue(null) }));
 vi.mock("@/lib/billing/mercado-pago", () => ({
   mpRequest: mocks.mpRequest,
   verifyMercadoPagoSignature: () => mocks.signatureValid,

@@ -1,6 +1,7 @@
 import "server-only";
 import { db } from "@/lib/db";
 import { acervoContests, acervoEnabled } from "@/lib/material";
+import { revisaoSemanalFor } from "@/lib/revisao-semanal";
 import { getUserContest } from "@/lib/user-contest";
 import type { Contest } from "@/generated/prisma/client";
 
@@ -8,7 +9,9 @@ import type { Contest } from "@/generated/prisma/client";
 export const PDF_NOTICE = "pdf-proprio-2026-11";
 export const RESCHEDULE_NOTICE = "reprogramar-2026-11";
 export const CFO_BM_PDF_NOTICE = "pdf-cfo-bm-2026-12";
-export const KNOWN_NOTICES: readonly string[] = [PDF_NOTICE, RESCHEDULE_NOTICE, CFO_BM_PDF_NOTICE];
+export const REVISAO_SEMANAL_NOTICE = "revisao-semanal-cfo-bm-2026-12";
+export const SIMULADOS_NOTICE = "simulados-lancamento-2026-12";
+export const KNOWN_NOTICES: readonly string[] = [PDF_NOTICE, RESCHEDULE_NOTICE, CFO_BM_PDF_NOTICE, REVISAO_SEMANAL_NOTICE, SIMULADOS_NOTICE];
 
 async function noticeSeen(userId: string, id: string): Promise<boolean> {
   const u = await db.user.findUnique({ where: { id: userId }, select: { seenNotices: true } });
@@ -48,4 +51,15 @@ export async function cfoBmPdfNoticePending(userId: string, userEmail: string): 
 /** Aviso da função Reprogramar: uma única vez, na Missão de hoje de quem tem plano ativo (a página já confere o plano). */
 export async function rescheduleNoticePending(userId: string): Promise<boolean> {
   return !(await noticeSeen(userId, RESCHEDULE_NOTICE));
+}
+
+/** Aviso da revisão semanal do CFO BM (peça A): uma vez, no primeiro acesso de quem estuda para o CFO BM. */
+export async function revisaoSemanalNoticePending(user: { id: string; email: string; role: string; isPartner?: boolean }): Promise<boolean> {
+  if (await noticeSeen(user.id, REVISAO_SEMANAL_NOTICE)) return false;
+  return revisaoSemanalFor(user);
+}
+
+/** Aviso do lançamento dos simulados: uma vez, no primeiro acesso de quem pode fazê-los (o layout confere a liberação). */
+export async function simuladosNoticePending(userId: string): Promise<boolean> {
+  return !(await noticeSeen(userId, SIMULADOS_NOTICE));
 }

@@ -2,11 +2,11 @@ import { describe, expect, it } from "vitest";
 import { EXAM_CONFIGS } from "../simulado-rules";
 
 describe("Configurações dos Simulados Oficiais CBMPE 2026", () => {
-  it("CBMPE Oficial (CFO) possui exatamente 70 questões e duração de 270 minutos (4h30min)", () => {
+  it("CBMPE Oficial (CFO) possui exatamente 70 questões e duração de 300 minutos (5h, com redação)", () => {
     const config = EXAM_CONFIGS.CBMPE_OFICIAL;
     expect(config.totalQuestions).toBe(70);
-    expect(config.durationMinutes).toBe(270);
-    expect(config.durationSeconds).toBe(270 * 60);
+    expect(config.durationMinutes).toBe(300);
+    expect(config.durationSeconds).toBe(300 * 60);
 
     // Soma das questões dos blocos
     const blockTotal =
@@ -25,11 +25,11 @@ describe("Configurações dos Simulados Oficiais CBMPE 2026", () => {
     expect(subjectTotal).toBe(70);
   });
 
-  it("CBMPE Soldado (CFSd) possui exatamente 60 questões e duração de 240 minutos (4h00min)", () => {
+  it("CBMPE Soldado (CFSd) possui exatamente 60 questões e duração de 300 minutos (5h, com redação)", () => {
     const config = EXAM_CONFIGS.CBMPE_SOLDADO;
     expect(config.totalQuestions).toBe(60);
-    expect(config.durationMinutes).toBe(240);
-    expect(config.durationSeconds).toBe(240 * 60);
+    expect(config.durationMinutes).toBe(300);
+    expect(config.durationSeconds).toBe(300 * 60);
 
     // Soma das questões dos blocos
     const blockTotal =

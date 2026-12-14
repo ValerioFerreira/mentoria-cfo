@@ -47,6 +47,9 @@ export default function PrivacidadePage() {
             <strong>Estudo:</strong> concurso escolhido, data da prova, horas semanais, idioma estrangeiro, assuntos que você marcou como estudados, planos gerados, atividades concluídas, tempo de estudo lançado, anotações e resumos que você escreve, respostas a questões e simulados e o seu desempenho. Usamos esses dados para montar o plano, mostrar o seu progresso e calibrar as próximas atividades.
           </li>
           <li>
+            <strong>Redação dos simulados:</strong> o texto que você escreve, o rascunho e a correção ficam guardados na sua conta. A correção é feita com auxílio de inteligência artificial e revisada sob nossa responsabilidade; o texto é enviado para essa etapa sem nome, e-mail ou CPF. Não escreva dados pessoais na redação.
+          </li>
+          <li>
             <strong>Contratação e pagamento:</strong> concurso contratado, valor, cupons usados, datas, situação do pagamento e identificadores da transação. Os dados do cartão são digitados direto no ambiente da instituição de pagamento e não chegam a nós. No Pix, recebemos a confirmação do pagamento e as informações que acompanham a transação.
           </li>
           <li>
@@ -85,7 +88,7 @@ export default function PrivacidadePage() {
             <strong>Cookie de aparência:</strong> guarda se você escolheu o tema claro, sépia ou escuro.
           </li>
           <li>
-            <strong>Armazenamento local do navegador:</strong> o cronômetro de estudo funciona só no seu navegador, e os tempos dele não são enviados para nós.
+            <strong>Armazenamento local do navegador:</strong> o cronômetro de estudo funciona só no seu navegador, e os tempos dele não são enviados para nós. Durante um simulado, o que ainda não chegou ao servidor (por falta de conexão) fica guardado no navegador até ser enviado.
           </li>
         </ul>
         <p>
@@ -101,6 +104,7 @@ export default function PrivacidadePage() {
           <li>Provedor de armazenamento privado: PDFs do material.</li>
           <li>Instituição de pagamento: processamento dos pagamentos.</li>
           <li>Provedor de envio de e-mails: mensagens do serviço.</li>
+          <li>Provedor de inteligência artificial: texto da redação dos simulados, sem identificação, para auxiliar a correção.</li>
         </ul>
         <p>Também podemos informar dados a autoridades, quando a lei ou uma ordem judicial exigir.</p>
       </LegalSection>

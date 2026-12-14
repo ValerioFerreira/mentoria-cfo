@@ -1,6 +1,6 @@
 "use client";
 
-import { BadgePercent, CalendarDays, ChartNoAxesColumn, CreditCard, Crosshair, Ellipsis, Handshake, ListChecks, Map as MapIcon, NotebookPen, Send, ShieldCheck, Trophy, Users, Wallet, X, type LucideIcon } from "lucide-react";
+import { BadgePercent, BookOpenCheck, CalendarDays, ChartNoAxesColumn, CreditCard, Crosshair, Ellipsis, Handshake, ListChecks, Map as MapIcon, NotebookPen, Send, ShieldCheck, Trophy, Users, Wallet, X, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
@@ -11,6 +11,7 @@ const ICONS: Record<string, LucideIcon> = {
   today: Crosshair,
   week: CalendarDays,
   plan: MapIcon,
+  weekly: BookOpenCheck,
   quiz: ListChecks,
   simulado: Trophy,
   notes: NotebookPen,
@@ -30,6 +31,17 @@ export interface NavItem {
   icon: keyof typeof ICONS;
   /** rótulo curto da barra inferior (celular); sem ele usa `label` */
   short?: string;
+  /** há novidade nesta página (ponto no menu) */
+  dot?: boolean;
+}
+
+function NewDot() {
+  return (
+    <>
+      <span aria-hidden className="h-2 w-2 shrink-0 rounded-full bg-gold" />
+      <span className="sr-only">(novidade)</span>
+    </>
+  );
 }
 
 function isActive(path: string, href: string) {
@@ -101,6 +113,7 @@ function MoreSheet({ items, user, path, subtitle }: { items: NavItem[]; user: Re
         <span className={`absolute top-0 h-0.5 rounded-b-full bg-primary transition-all duration-300 ${onAccount ? "w-8" : "w-0"}`} />
         <Ellipsis className={`h-5 w-5 ${onAccount ? "text-primary" : ""}`} aria-hidden />
         Mais
+        {items.some((n) => n.dot) && <span className="absolute right-1/2 top-1.5 -mr-4"><NewDot /></span>}
       </button>
       {/* portal: a barra tem backdrop-filter, que prende elementos `fixed` ao seu próprio quadro */}
       {open && createPortal(
@@ -128,6 +141,7 @@ function MoreSheet({ items, user, path, subtitle }: { items: NavItem[]; user: Re
                     <Link key={n.href} href={n.href} aria-current={on ? "page" : undefined} className={`flex min-h-12 items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] font-semibold transition ${on ? "bg-white/10 text-on-ink" : "text-on-ink-muted hover:bg-white/5 hover:text-on-ink"}`}>
                       <Icon className={`h-5 w-5 shrink-0 ${on ? "text-primary" : ""}`} aria-hidden />
                       {n.label}
+                      {n.dot && <NewDot />}
                     </Link>
                   );
                 })}
@@ -193,6 +207,7 @@ export function AppNav({
                 <span className={`absolute left-0 top-1/2 h-5 w-1 -translate-y-1/2 rounded-r-full bg-primary transition-all duration-300 ${on ? "opacity-100" : "h-0 opacity-0"}`} />
                 <Icon className={`h-[18px] w-[18px] transition-transform duration-200 group-hover:scale-110 ${on ? "text-primary" : ""}`} aria-hidden />
                 {n.label}
+                {n.dot && <NewDot />}
               </Link>
             );
           })}
@@ -228,6 +243,7 @@ export function AppNav({
               <span className={`absolute top-0 h-0.5 rounded-b-full bg-primary transition-all duration-300 ${on ? "w-8" : "w-0"}`} />
               <Icon className={`h-5 w-5 ${on ? "text-primary" : ""}`} aria-hidden />
               <span className="max-w-full truncate">{n.short ?? n.label}</span>
+              {n.dot && <span className="absolute right-1/2 top-1.5 -mr-4"><NewDot /></span>}
             </Link>
           );
         })}
