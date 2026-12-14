@@ -30,6 +30,7 @@ ALIASES = {
     "cf": "cf", "cf/88": "cf", "constituição": "cf", "constituição federal": "cf", "carta magna": "cf",
     "cpm": "cpm", "código penal militar": "cpm", "cppm": "cppm", "código de processo penal militar": "cppm",
     "cp": "cp", "código penal": "cp", "cpp": "cpp", "código de processo penal": "cpp", "eca": "l8069", "ctb": "l9503",
+    "adct": "cf#adct",
 }
 NUM2KEY = {}
 for _k, (_url, _desc) in LEIS.items():
@@ -37,7 +38,7 @@ for _k, (_url, _desc) in LEIS.items():
     if m:
         NUM2KEY[(m.group(1).replace(".", ""), m.group(2))] = _k
 
-LAW = (r"(CF/88|CF|Constituição Federal|Constituição|CPPM|CPM|CPP|CP|ECA|CTB|Código de Processo Penal Militar|Código Penal Militar|"
+LAW = (r"(ADCT|CF/88|CF|Constituição Federal|Constituição|CPPM|CPM|CPP|CP|ECA|CTB|Código de Processo Penal Militar|Código Penal Militar|"
        r"Código de Processo Penal|Código Penal|(?:Lei|LC|Decreto|Decreto-Lei)(?: Complementar)?(?: Estadual| Federal)?(?: n[º°o.]*)? ?[\d.]+/\d{4})")
 ART = r"arts?\.\s?(\d+(?:-[A-Z]{1,2})?)"
 FORM1 = re.compile(LAW + r",?\s*" + ART)  # "CF, art. 5º"
@@ -55,11 +56,13 @@ def law_key(ref: str) -> str | None:
     return None
 
 
-def article_start(text: str, num: str) -> str | None:
-    # o ADCT reinicia a numeração: na CF, só o corpo permanente conta
+def article_start(text: str, num: str, adct: bool = False) -> str | None:
+    # o ADCT reinicia a numeração: na CF, só o corpo permanente conta; "art. N do ADCT" procura depois do corte
     cut = text.find("ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS")
     if cut > 0:
-        text = text[:cut]
+        text = text[cut:] if adct else text[:cut]
+    elif adct:
+        return None
     # "Art. 2º" não pode casar com "Art. 2º-C" (artigo acrescentado)
     pat = re.compile(r"Art\.?\s*" + re.escape(num) + r"(º|o|°)?(?![\d])(?!-[A-Za-z]{1,2}\b)[-–.\s]")
     vigente = re.sub(r"\[REVOGADO:[^\]]*\]", " ", text)
@@ -103,7 +106,7 @@ def check(name: str, text: str, show: bool) -> int:
     default_key = default[0][0] if default else None
     seen_spans = {(m.start(), m.end()) for m in FORM1.finditer(text)} | {(m.start(), m.end()) for m in FORM2.finditer(text)}
     for m in BARE.finditer(text):
-        if default_key and not any(a <= m.start() < b for a, b in seen_spans):
+        if default_key and not any(a <= m.start(1) < b for a, b in seen_spans):  # "(art. 5º da Lei X" já foi lido por FORM2
             cites.append(("(norma mais citada)", m.group(1)))
     bad = 0
     unknown = collections.Counter()
@@ -113,10 +116,13 @@ def check(name: str, text: str, show: bool) -> int:
         if not key:
             unknown[law] += 1
             continue
+        adct = key == "cf#adct"
+        if adct:
+            key = "cf"
         if not (LEIS_DIR / f"{key}.clean.txt").exists() and not (LEIS_DIR / f"{key}.htm").exists():
             unknown[f"{law} (não está no cache)"] += 1
             continue
-        start = article_start(load(key), num)
+        start = article_start(load(key), num, adct)
         if start is None:
             bad += 1
             rows.append(f"  INEXISTENTE  {law} art. {num}  (procurado em '{key}')")

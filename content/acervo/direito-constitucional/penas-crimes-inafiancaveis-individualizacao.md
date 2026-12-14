@@ -8,7 +8,7 @@ edital: ["cfoa:1.1", "geral:13", "geral:6.2", "pcpe:3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-04"
-fontes: ["Constituição da República Federativa do Brasil de 1988, art. 5º, XLIII a L, art. 84, XIX e art. 102, I, g — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 8.072/1990 — https://www.planalto.gov.br/ccivil_03/leis/l8072.htm — consultado em 2026-10-29", "Lei 13.445/2017 (Lei de Migração), art. 96, III — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm — consultado em 2026-10-29", "STF, Súmulas Vinculantes 26 e 56; Súmula 421 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp — consultado em 2026-10-29", "Código Penal, art. 75 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm — consultado em 2026-10-29"]
+fontes: ["Constituição da República Federativa do Brasil de 1988, art. 5º, XLIII a L e XLVI-A, art. 84, XIX e art. 102, I, g — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Lei 8.072/1990 — https://www.planalto.gov.br/ccivil_03/leis/l8072.htm — consultado em 2026-10-29", "Lei 13.445/2017 (Lei de Migração), art. 96, III — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm — consultado em 2026-10-29", "STF, Súmulas Vinculantes 26 e 56; Súmula 421 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp — consultado em 2026-10-29", "Código Penal, art. 75 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm — consultado em 2026-10-29"]
 notas: "direito-constitucional/a03/s03: A divergência entre o limite geral de cumprimento previsto no Código Penal e o teto específico de comutação exigido na Lei de Migração foi resolvida com a redação vigente da lei especial (30 anos no art. 96, III), conferida em fonte oficial. O verificador local não tem a Lei 13.445/2017 em cache; a citação foi conferida diretamente na fonte oficial do Planalto. A ficha conserva literalmente o tópico-fonte no valor JSON do fingerprint; o ponto está escapado como . no arquivo para que o checker não interprete o metadado como citação solta. O valor decodificado do fingerprint permanece igual ao da ficha."
 costura: "nenhuma"
 origem: [{"trecho": "direito-constitucional/a03/s03", "partes": "todas"}]
@@ -27,6 +27,8 @@ A Constituição combina limites ao poder de punir com a exigência de que a res
 O art. 5º, XLV, consagra a intranscendência: nenhuma pena passa da pessoa do condenado. A consequência penal recai sobre quem foi condenado, e não sobre familiares. A própria Constituição admite que a obrigação de reparar o dano e o perdimento de bens sejam executados contra sucessores, mas somente até o limite do patrimônio transferido. Não há transferência de pena criminal nem responsabilidade patrimonial ilimitada dos herdeiros.
 
 O inciso XLVI determina que a lei regule a individualização da pena e apresenta um rol exemplificativo de espécies: privação ou restrição da liberdade, perda de bens, multa, prestação social alternativa e suspensão ou interdição de direitos. Individualizar significa ajustar a sanção à infração e à situação do condenado, dentro dos limites legais, em etapas legislativa, judicial e executória. A lista é aberta porque o texto diz “entre outras”.
+
+O inciso XLVI-A, acrescentado pela EC 142/2026, manda a lei definir as atividades ilícitas próprias das organizações criminosas de alta periculosidade ou lesividade, como comando ou facção criminosos, organização paramilitar e milícia privada. A lei também disciplinará sanções mais gravosas e regime legal especial para seus integrantes e líderes, proporcionais à posição hierárquica, e para os autores de crimes de alta lesividade cometidos com violência ou grave ameaça, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes. O texto indica o que a lei deve tratar, no que couber: prisão em estabelecimento de segurança máxima ou de natureza especial, com regime disciplinar diferenciado se necessário; restrição ou vedação de progressão de regime, de liberdade provisória e de acordo de não persecução penal diante de reiteração delitiva; restrição de penas alternativas, suspensão condicional, livramento condicional, remição e saída temporária; medidas cautelares patrimoniais; expropriação, sem indenização, dos bens ligados à atividade criminosa; responsabilização civil, penal e administrativa da pessoa jurídica; e proteção ao noticiante e a seus familiares. É norma que depende de lei: o inciso orienta o legislador e não aplica, por si, essas restrições.
 
 > [!exemplo]
 > Um condenado deixa patrimônio para seus filhos. A reparação civil fixada na condenação pode alcançar os bens herdados até o valor recebido; a pena de prisão, porém, não pode ser cumprida pelos filhos.
@@ -128,6 +130,7 @@ A responsabilização por crime praticado por agente estatal durante a custódia
 | --- | --- | --- |
 | Intranscendência | Pena pessoal; reparação/perdimento limitados ao patrimônio transferido | Inciso XLV |
 | Individualização | Rol exemplificativo e análise em lei, sentença e execução | Incisos XLVI e SV 26 |
+| Organizações criminosas | Lei define atividades ilícitas, sanções e regime especial para facções e milícias | Inciso XLVI-A (EC 142/2026) |
 | Penas vedadas | Perpétua, forçados, banimento e cruéis; morte só em guerra declarada | Inciso XLVII |
 | Extradição | Proteção varia por nacionalidade e hipótese constitucional | Incisos LI e LII; art. 102, I, g |
 | Execução | Regime deve corresponder à lei e à condição individual | SV 26 e SV 56 |
@@ -143,7 +146,7 @@ flowchart TD
 
 ### Para fixar
 - A pena não passa da pessoa do condenado; reparação e perdimento atingem sucessores só até o valor herdado.
-- As penas do inciso XLVI são exemplificativas.
+- As penas do inciso XLVI são exemplificativas; o inciso XLVI-A (EC 142/2026) pede lei com atividades ilícitas, sanções mais gravosas e regime especial para organizações criminosas de alta periculosidade e milícias privadas.
 - A Constituição veda pena perpétua, trabalhos forçados, banimento e penas cruéis; a de morte só se admite em guerra declarada.
 - Inafiançabilidade não equivale a prisão cautelar automática.
 - Racismo e ação de grupo armado contra a ordem constitucional são imprescritíveis; crimes do inciso XLIII não o são por essa regra.

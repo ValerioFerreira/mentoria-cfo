@@ -8,7 +8,7 @@ edital: ["cfoa:1.1", "geral:13", "geral:6.2", "pcpe:3"]
 prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-04"
-fontes: ["Constituição da República Federativa do Brasil de 1988, art. 5º, LXIII a LXXIX e §§ 1º a 4º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Decreto 678/1992 (Convenção Americana sobre Direitos Humanos) — https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm — consultado em 2026-10-29", "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais) — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm — consultado em 2026-10-29", "Decreto 4.388/2002 (Estatuto de Roma) — https://www.planalto.gov.br/ccivil_03/decreto/2002/d4388.htm — consultado em 2026-10-29", "STF, Súmulas Vinculantes 11 e 25, ADI 6.387, ADI 6.649 e ADPF 695 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp — consultado em 2026-10-29"]
+fontes: ["Constituição da República Federativa do Brasil de 1988, art. 5º, LXIII a LXXXI e §§ 1º a 4º; Emenda Constitucional 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-29", "Decreto 678/1992 (Convenção Americana sobre Direitos Humanos) — https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm — consultado em 2026-10-29", "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais) — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm — consultado em 2026-10-29", "Decreto 4.388/2002 (Estatuto de Roma) — https://www.planalto.gov.br/ccivil_03/decreto/2002/d4388.htm — consultado em 2026-10-29", "STF, Súmulas Vinculantes 11 e 25, ADI 6.387, ADI 6.649 e ADPF 695 — https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp — consultado em 2026-10-29"]
 notas: ""
 costura: "nenhuma"
 origem: [{"trecho": "direito-constitucional/a03/s05", "partes": "todas"}]
@@ -62,6 +62,8 @@ O Estado também tem dever de indenizar condenado por erro judiciário e quem pe
 ## Duração razoável e tutela da proteção de dados
 
 A duração razoável do processo (inciso LXXVIII) alcança processos judiciais e administrativos. Não há prazo único aplicável a toda causa; a avaliação pondera complexidade, comportamento das partes, diligência estatal e consequências do atraso. O Poder Público deve dar andamento eficiente e oferecer instrumentos que reduzam demora evitável. A garantia não elimina contraditório nem autoriza decisão apressada sem instrução necessária.
+
+A EC 142/2026 acrescentou dois incisos ao fim do art. 5º. O inciso LXXX assegura às vítimas de infração penal a tutela judicial efetiva, compreendendo os direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei. O inciso LXXXI determina que a pena seja imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. Com eles, o último inciso do art. 5º passa a ser o LXXXI, e não mais o LXXIX (proteção de dados).
 
 A proteção de dados pessoais foi expressamente incluída como direito fundamental pela Emenda Constitucional 115/2022 e alcança também o ambiente digital. Dados pessoais são informações relacionadas a pessoa identificada ou identificável; o tratamento inclui coleta, uso, armazenamento, consulta, compartilhamento e eliminação. A Lei Geral de Proteção de Dados estabelece princípios, bases legais, direitos dos titulares e deveres de segurança. O consentimento é uma das bases, mas não a única; o Poder Público pode tratar dados para finalidade pública prevista em lei, com transparência e salvaguardas.
 
@@ -126,7 +128,7 @@ O Tribunal Penal Internacional atua de forma complementar aos sistemas penais na
 | Processo | Duração razoável judicial e administrativa | Deve conviver com defesa e instrução adequada |
 | Dados | Proteção fundamental inclusive digital | Compartilhamento público exige base e salvaguardas |
 | Tratados | Catálogo de direitos é aberto | Status depende do conteúdo e do rito de incorporação |
-| Dispositivos do art. 5º | LXII a LXVI: preso; LXVII: prisão civil; LXXIV a LXXVII: assistência, indenização e gratuidades; LXXVIII: duração razoável; LXXIX: dados | §§ 1º a 4º: aplicação imediata, catálogo aberto, tratados qualificados e TPI |
+| Dispositivos do art. 5º | LXII a LXVI: preso; LXVII: prisão civil; LXXIV a LXXVII: assistência, indenização e gratuidades; LXXVIII: duração razoável; LXXIX: dados; LXXX e LXXXI: vítimas e rigor da pena (EC 142/2026) | §§ 1º a 4º: aplicação imediata, catálogo aberto, tratados qualificados e TPI |
 
 ### Para fixar
 - O preso deve ser informado sobre o silêncio, pode indicar pessoa para receber notícia da custódia, e a prisão ilegal deve ser relaxada.
@@ -135,7 +137,7 @@ O Tribunal Penal Internacional atua de forma complementar aos sistemas penais na
 - A prisão civil do depositário infiel é ilícita; subsiste a hipótese alimentar.
 - Assistência jurídica integral gratuita depende de insuficiência comprovada; HC e HD são gratuitos para todos.
 - Duração razoável vale nos processos judiciais e administrativos, sem prazo único.
+- Desde a EC 142/2026, o art. 5º vai até o inciso LXXXI: o LXXX protege a vítima de infração penal (tutela judicial efetiva) e o LXXXI exige pena imposta e executada com o rigor necessário.
 - Proteção de dados é direito fundamental expresso desde a EC 115/2022; o compartilhamento pelo Estado requer finalidade legítima, necessidade e segurança.
 - Aplicação imediata (§ 1º) não torna toda norma completa nem dispensa regulamentação.
-- Tratado de direitos humanos só equivale a emenda se aprovado pelo rito qualificado; sem esse rito, tem status supralegal segundo o STF.
-- O Estatuto de Roma enumera quatro categorias de crimes sob a jurisdição do TPI.
+- Tratado de direitos humanos só equivale a emenda se aprovado pelo rito qualificado; sem esse rito, tem status supralegal segundo o STF; o Estatuto de Roma enumera quatro categorias de crimes sob a jurisdição do TPI.

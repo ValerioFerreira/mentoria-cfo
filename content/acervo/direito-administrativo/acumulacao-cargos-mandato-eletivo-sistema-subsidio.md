@@ -161,7 +161,7 @@ O subsídio é **obrigatório** para:
 | --- | --- |
 | Membros de Poder, detentores de mandato eletivo, ministros de Estado, secretários estaduais e municipais | art. 39, § 4º |
 | Carreiras da Advocacia-Geral da União, da Defensoria Pública e das procuradorias dos Estados e do DF | art. 135 |
-| Policiais federais, rodoviários federais, ferroviários federais, policiais civis, penais, **policiais militares e bombeiros militares** | art. 144, § 9º |
+| Policiais federais, rodoviários federais, policiais civis, penais, municipais, **policiais militares e bombeiros militares** | art. 144, § 9º (a EC 142/2026 extinguiu a polícia ferroviária federal e incluiu as polícias municipais) |
 
 Para os demais servidores de carreira, o subsídio é **facultativo** (art. 39, § 8º).
 

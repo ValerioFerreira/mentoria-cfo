@@ -97,7 +97,7 @@ async function gravar(rows: Row[]) {
     const data = {
       subjectId: r.subjectId, aulaId: r.aulaId, segmentId: r.segmentId, editalItemId,
       topic: editalItemId ? titles.get(editalItemId) ?? null : null,
-      support: null, statement: r.statement, explanation: r.explanation, difficulty: 2, pattern: "CEBRASPE",
+      support: null, statement: r.statement, explanation: r.explanation, pattern: "CEBRASPE",
       status: "APPROVED" as const, batch: r.batch, banca: r.banca, kind: (r.kind ?? "CERTO_ERRADO") as "MULTIPLA_ESCOLHA" | "CERTO_ERRADO",
       tecMateria: "Inédita MentorIA", tecAssunto: editalItemId ? titles.get(editalItemId) ?? null : null,
       classifiedBy: "MANUAL" as const, importedAt: new Date(),

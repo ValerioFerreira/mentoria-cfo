@@ -9,7 +9,7 @@ prerequisitos: []
 status: "APROVADO"
 autor: "AGENTE-MATC-28"
 fontes: ["Constituição Federal de 1988 (arts. 21 e 22) — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm — consultado em 2026-10-31", "STF, Súmula Vinculante 46 — https://portal.stf.jus.br — consultado em 2026-10-31", "STF, Súmula Vinculante 2 — https://portal.stf.jus.br — consultado em 2026-10-31", "STF, Súmula Vinculante 38 — https://portal.stf.jus.br — consultado em 2026-10-31"]
-notas: "direito-constitucional/a08/s06: Estudo da competência legislativa privativa da União no art. 22 da CF/88: natureza delegável por lei complementar aos Estados e DF sobre questões específicas (art. 22, parágrafo único), análise sistemática dos trinta incisos por blocos temáticos, jurisprudência vinculante do STF (Súmulas Vinculantes 46, 2 e 38) e temas recorrentes em concursos (trânsito, telecomunicações, consórcios e sorteios, dados pessoais e proteção do consumidor versus direito civil)."
+notas: "direito-constitucional/a08/s06: Estudo da competência legislativa privativa da União no art. 22 da CF/88: natureza delegável por lei complementar aos Estados e DF sobre questões específicas (art. 22, parágrafo único), análise sistemática dos trinta e um incisos por blocos temáticos, jurisprudência vinculante do STF (Súmulas Vinculantes 46, 2 e 38) e temas recorrentes em concursos (trânsito, telecomunicações, consórcios e sorteios, dados pessoais e proteção do consumidor versus direito civil)."
 costura: "nenhuma"
 origem: [{"trecho": "direito-constitucional/a08/s06", "partes": "todas"}]
 blocos: [{"titulo": "Natureza da competência do artigo 22: privativa e delegável", "trecho": "direito-constitucional/a08/s06"}, {"titulo": "Os incisos do artigo 22 organizados por blocos temáticos", "trecho": "direito-constitucional/a08/s06"}, {"titulo": "Jurisprudência vinculante do STF sobre o artigo 22", "trecho": "direito-constitucional/a08/s06"}]
@@ -19,7 +19,7 @@ A repartição constitucional de competências constitui o alicerce estrutural d
 > [!objetivos]
 > - Compreender a natureza jurídica da competência privativa legislativa da União e sua distinção em relação à competência exclusiva (art. 21).
 > - Analisar os requisitos constitucionais da delegação legislativa aos Estados e ao Distrito Federal mediante lei complementar (art. 22, parágrafo único).
-> - Dominar o rol dos trinta incisos do art. 22 organizados por blocos temáticos de maior incidência em provas.
+> - Dominar o rol dos trinta e um incisos do art. 22 organizados por blocos temáticos de maior incidência em provas.
 > - Conhecer a jurisprudência vinculante do STF, com ênfase nas Súmulas Vinculantes 46 e 2, trânsito, telecomunicações e proteção de dados.
 
 ## Natureza da competência do artigo 22: privativa e delegável
@@ -27,7 +27,7 @@ A repartição constitucional de competências constitui o alicerce estrutural d
 No direito constitucional positivo, a precisão terminológica é decisiva para o acerto das questões de concurso. A Constituição de 1988 opera uma distinção categórica entre a competência administrativa exclusiva da União (art. 21) e a competência legislativa privativa da União (art. 22):
 
 1. **Competência exclusiva (art. 21):** possui natureza administrativa ou material. Traduz tarefas operacionais, atos de gestão e serviços públicos de atribuição indelegável do ente central federal (como emitir moeda, declarar guerra e manter relações com Estados estrangeiros).
-2. **Competência privativa (art. 22):** possui natureza legislativa e abstrata. Traduz a prerrogativa de inovar na ordem jurídica mediante a edição de leis federais sobre as matérias elencadas em seus trinta incisos.
+2. **Competência privativa (art. 22):** possui natureza legislativa e abstrata. Traduz a prerrogativa de inovar na ordem jurídica mediante a edição de leis federais sobre as matérias elencadas em seus trinta e um incisos.
 
 A característica marcante da competência privativa é a sua **delegabilidade condicionada**:
 
@@ -57,7 +57,7 @@ A transferência de competência para legislar sobre matérias do art. 22 não o
 
 ## Os incisos do artigo 22 organizados por blocos temáticos
 
-O art. 22 contempla trinta incisos que abrangem as pilares fundamentais da ordem jurídica nacional. Para facilitar a fixação e evitar a simples memorização mecânica, organizamos os ramos normativos em sete blocos estruturais:
+O art. 22 contempla trinta e um incisos que abrangem as pilares fundamentais da ordem jurídica nacional. Para facilitar a fixação e evitar a simples memorização mecânica, organizamos os ramos normativos em sete blocos estruturais:
 
 ### Bloco 1: Ramos fundamentais do Direito (inciso I)
 
@@ -94,11 +94,12 @@ O art. 22, inciso I, reúne os principais ramos jurídicos de competência priva
 - **Sistemas de poupança, captação e garantia da poupança popular (inciso XIX);**
 - **Sistemas de consórcios e sorteios (inciso XX):** títulos de capitalização, loterias e concursos de prognósticos.
 
-### Bloco 4: Forças militares e segurança pública (incisos XXI, XXII e XXVIII)
+### Bloco 4: Forças militares, segurança pública e inteligência (incisos XXI, XXII, XXVIII e XXXI)
 
 - **Normas gerais sobre as Polícias Militares e Corpos de Bombeiros Militares (inciso XXI):** organização, efetivos, material bélico, garantias, convocação, mobilização, inatividade e pensões das corporações militares estaduais;
-- **Competência das polícias da União (inciso XXII):** atribuições institucionais da Polícia Federal, da Polícia Rodoviária Federal e da Polícia Ferroviária Federal;
-- **Defesa e mobilização nacional (inciso XXVIII):** defesa territorial, aeroespacial, marítima e defesa civil nacional.
+- **Competência das polícias da União (inciso XXII):** competência da Polícia Federal e da Polícia Rodoviária Federal; a EC 142/2026 retirou do inciso a Polícia Ferroviária Federal, extinta no art. 144;
+- **Defesa e mobilização nacional (inciso XXVIII):** defesa territorial, aeroespacial, marítima e defesa civil nacional;
+- **Atividade de inteligência (inciso XXXI):** normas gerais, inciso acrescentado pela EC 142/2026.
 
 ### Bloco 5: Mineração, nacionalidade e populações indígenas (incisos XII a XV)
 

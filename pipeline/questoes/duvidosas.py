@@ -36,6 +36,12 @@ MANUAL = {
     "tec_4005360": "Gabarito discutível (Fixação de substantivos: gênero, acervo, 24/11/2026).",
     "tec_1663461": "Gabarito B incorreto: arquivo do Google Drive não abre direto no Office 365 on-line (acervo, 24/11/2026).",
     "tec_2919637": "Gabarito divergente: banco D, Fixação comentada como B; enunciado 'INCORRETA' ambíguo (PDFs do acervo, 26/11/2026).",
+    # EC 142/2026 (3/12/2026): art. 144 sem a polícia ferroviária federal e com as polícias municipais (09/12/2026).
+    "tec_705792": "EC 142/2026: a assertiva III (polícia ferroviária federal) deixou de estar correta; o gabarito C não vale mais.",
+    "tec_841572": "EC 142/2026: o enunciado apresenta como vigente o rol antigo do art. 144 (com a polícia ferroviária federal).",
+    "tec_843242": "EC 142/2026: o rol do art. 144 passou a incluir as polícias municipais e perdeu a ferroviária federal; nenhuma alternativa traz o rol atual.",
+    "tec_2288623": "EC 142/2026: a alternativa D (rol antigo, com a polícia ferroviária federal) deixou de ser correta; a questão pede a incorreta e ficou com duas.",
+    "tec_2921189": "EC 142/2026: a alternativa E (polícia ferroviária federal no art. 144) deixou de ser correta; a questão EXCETO ficou com duas respostas.",
 }
 
 DOUBT = re.compile(
