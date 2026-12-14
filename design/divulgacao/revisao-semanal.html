@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Divulgação · Revisão semanal do CFO BM</title>
+<style>
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("../material/prontidao/fonts/BarlowCondensed-SemiBold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../material/prontidao/fonts/BarlowCondensed-Bold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("../material/prontidao/fonts/BarlowCondensed-ExtraBold.ttf"); }
+@font-face { font-family: "Public Sans"; font-weight: 100 900; src: url("../material/prontidao/fonts/PublicSans-VF.ttf"); }
+:root {
+  --ink: #0e1b2e; --ink-2: #172a45; --primary: #d4301f; --gold: #e9a90c; --gold-soft: #fff4d1;
+  --bg: #edf0f4; --surface: #fff; --muted: #5b6778; --line: #dce2ea;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #888; font-family: "Public Sans", sans-serif; }
+.art { width: 1080px; height: 1350px; position: relative; overflow: hidden; margin: 0 0 40px; }
+.display { font-family: "Barlow Condensed", sans-serif; font-weight: 800; line-height: .9; text-transform: uppercase; }
+.ia { background: linear-gradient(100deg, var(--primary) 10%, var(--gold) 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand { display: flex; align-items: center; gap: 22px; }
+.brand .tile { width: 96px; height: 96px; background: #fff; border-radius: 22px; display: grid; place-items: center; }
+.brand .tile img { height: 80px; }
+.brand .name { font-family: "Barlow Condensed"; font-weight: 800; font-size: 54px; letter-spacing: .5px; }
+.tape { position: absolute; height: 74px; background: repeating-linear-gradient(-45deg, var(--primary) 0 34px, #fff 34px 68px); }
+.site { font-weight: 600; font-size: 26px; letter-spacing: 1px; }
+.kick { font-family: "Barlow Condensed"; font-weight: 700; letter-spacing: 9px; text-transform: uppercase; color: var(--gold); }
+
+/* ---------- A · Capa escura, fita de prontidão ---------- */
+#a { background: var(--ink); color: #fff; }
+#a .brand { position: absolute; left: 80px; top: 80px; }
+#a .kick { position: absolute; left: 82px; top: 300px; font-size: 34px; }
+#a h1 { position: absolute; left: 76px; top: 352px; font-size: 172px; }
+#a h1 .big { display: block; font-size: 236px; color: var(--gold); line-height: .86; white-space: nowrap; margin-top: 10px; }
+#a .sub { position: absolute; left: 82px; top: 900px; width: 600px; font-size: 34px; line-height: 1.3; color: #c6cfda; }
+#a .sub b { color: #fff; }
+#a .mascot { position: absolute; right: 10px; top: 300px; width: 400px; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); }
+#a .tape { left: -60px; width: 1300px; top: 1090px; transform: rotate(-6deg); }
+#a .foot { position: absolute; left: 80px; right: 80px; bottom: 64px; display: flex; justify-content: space-between; align-items: center; }
+#a .chip { font-family: "Barlow Condensed"; font-weight: 700; font-size: 30px; letter-spacing: 4px; text-transform: uppercase; border: 3px solid var(--gold); color: var(--gold); padding: 10px 22px; border-radius: 10px; }
+
+/* ---------- B · Leque de páginas reais (claro) ---------- */
+#b { background: var(--bg); color: var(--ink); }
+#b .brand { position: absolute; left: 80px; top: 80px; }
+#b .brand .tile { box-shadow: 0 6px 20px rgba(14,27,46,.12); }
+#b h1 { position: absolute; left: 80px; top: 230px; font-size: 112px; }
+#b h1 .red { color: var(--primary); }
+#b .fan { position: absolute; left: 0; right: 0; top: 610px; height: 600px; }
+#b .fan img { position: absolute; left: 400px; top: 0; width: 280px; border-radius: 6px; box-shadow: 0 24px 50px rgba(14,27,46,.30); transform-origin: 50% 230%; border: 1px solid rgba(14,27,46,.08); }
+#b .fan .l2 { transform: rotate(-26deg); z-index: 1; }
+#b .fan .l1 { transform: rotate(-13deg); z-index: 2; }
+#b .fan .m  { transform: translateY(-24px); z-index: 5; box-shadow: 0 34px 70px rgba(14,27,46,.45); }
+#b .fan .r1 { transform: rotate(13deg); z-index: 2; }
+#b .fan .r2 { transform: rotate(26deg); z-index: 1; }
+#b .foot { position: absolute; left: 80px; right: 80px; bottom: 70px; display: flex; justify-content: space-between; align-items: center; }
+#b .pill { background: var(--ink); color: #fff; font-family: "Barlow Condensed"; font-weight: 700; font-size: 36px; letter-spacing: 3px; text-transform: uppercase; padding: 18px 34px; border-radius: 999px; }
+#b .pill b { color: var(--gold); }
+
+/* ---------- C · Calendário dos 7 dias ---------- */
+#c { background: #fff; color: var(--ink); }
+#c .top { position: absolute; left: 0; right: 0; top: 0; height: 400px; background: var(--ink); color: #fff; }
+#c .top .brand { position: absolute; left: 80px; top: 70px; }
+#c .top .kick { position: absolute; left: 82px; top: 210px; font-size: 32px; }
+#c .top h1 { position: absolute; left: 78px; top: 258px; font-size: 100px; white-space: nowrap; }
+#c .top .tape { left: -40px; width: 1200px; top: 372px; height: 40px; transform: rotate(-1.2deg); }
+#c .days { position: absolute; left: 70px; right: 70px; top: 480px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+#c .day { border: 2px solid var(--line); border-top: 8px solid var(--primary); border-radius: 14px; padding: 22px 24px 22px; background: #fff; box-shadow: 0 8px 20px rgba(14,27,46,.06); }
+#c .day .dn { white-space: nowrap; font-family: "Barlow Condensed"; font-weight: 800; font-size: 40px; color: var(--primary); text-transform: uppercase; letter-spacing: 1px; line-height: 1; }
+#c .day .ds { margin-top: 8px; font-size: 25px; line-height: 1.35; color: var(--ink); }
+#c .day.last { grid-column: 1 / -1; display: flex; align-items: center; gap: 26px; border-top-color: var(--gold); background: var(--gold-soft); }
+#c .day.last .ds { margin: 0; }
+#c .foot { position: absolute; left: 70px; right: 70px; bottom: 56px; display: flex; justify-content: space-between; align-items: center; }
+#c .foot .note { font-family: "Barlow Condensed"; font-weight: 700; font-size: 34px; letter-spacing: 2px; text-transform: uppercase; }
+#c .foot .note b { color: var(--primary); }
+
+/* ---------- D · Números (vermelho) ---------- */
+#d { background: var(--primary); color: #fff; }
+#d .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.14) 2px, transparent 2px); background-size: 36px 36px; }
+#d .brand { position: absolute; left: 80px; top: 80px; }
+#d .kick { position: absolute; left: 84px; top: 260px; font-size: 38px; color: var(--ink); }
+#d h1 { position: absolute; left: 76px; top: 310px; font-size: 230px; letter-spacing: -2px; }
+#d h1 small { display: block; font-size: 92px; letter-spacing: 1px; }
+#d .stats { position: absolute; left: 80px; right: 80px; top: 700px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+#d .st { background: var(--ink); border-radius: 16px; padding: 26px 26px 22px; }
+#d .st .n { font-family: "Barlow Condensed"; font-weight: 800; font-size: 120px; line-height: .85; color: var(--gold); }
+#d .st .l { font-family: "Barlow Condensed"; font-weight: 700; font-size: 34px; letter-spacing: 3px; text-transform: uppercase; margin-top: 8px; }
+#d .line { position: absolute; left: 84px; top: 1000px; width: 560px; font-size: 32px; line-height: 1.3; }
+#d .mascot { position: absolute; right: 40px; top: 940px; width: 300px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.35)); }
+#d .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; background: var(--ink); display: flex; align-items: center; justify-content: space-between; padding: 0 80px; }
+#d .bar span { font-family: "Barlow Condensed"; font-weight: 700; font-size: 34px; letter-spacing: 5px; text-transform: uppercase; color: var(--gold); }
+
+/* ---------- E · Lupa no mapa (dourado claro) ---------- */
+#e { background: var(--gold-soft); color: var(--ink); }
+#e .stripe { position: absolute; left: 0; top: 0; bottom: 0; width: 26px; background: var(--gold); }
+#e .brand { position: absolute; left: 80px; top: 80px; }
+#e .brand .tile { box-shadow: 0 6px 20px rgba(14,27,46,.12); }
+#e h1 { position: absolute; left: 80px; top: 230px; font-size: 116px; }
+#e h1 .red { color: var(--primary); }
+#e .shot { position: absolute; left: 60px; top: 560px; width: 960px; background: #fff; border-radius: 18px; padding: 18px; box-shadow: 0 30px 60px rgba(14,27,46,.22); transform: rotate(-2deg); }
+#e .shot img { width: 100%; display: block; }
+#e .marks { position: absolute; left: 80px; top: 1010px; display: flex; flex-direction: column; gap: 14px; font-size: 28px; }
+#e .marks span.t { display: inline-block; font-family: "Barlow Condensed"; font-weight: 700; font-size: 26px; letter-spacing: 2px; text-transform: uppercase; padding: 2px 12px; border-radius: 6px; margin-right: 14px; vertical-align: 3px; min-width: 150px; text-align: center; }
+#e .t.cai { background: var(--gold); color: var(--ink); }
+#e .t.peg { background: var(--primary); color: #fff; }
+#e .t.dec { background: var(--ink); color: var(--gold); }
+#e .mascot { position: absolute; right: 60px; top: 960px; width: 250px; filter: drop-shadow(0 20px 26px rgba(14,27,46,.25)); }
+#e .foot { position: absolute; left: 80px; right: 80px; bottom: 56px; display: flex; justify-content: space-between; align-items: center; border-top: 2px solid rgba(14,27,46,.15); padding-top: 26px; }
+#e .foot .k2 { font-family: "Barlow Condensed"; font-weight: 700; font-size: 32px; letter-spacing: 4px; text-transform: uppercase; color: var(--primary); }
+</style>
+</head>
+<body>
+
+<!-- A · capa escura -->
+<section class="art" id="a">
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+  <div class="kick">Revisão semanal · CFO BM</div>
+  <h1 class="display">O edital inteiro<span class="big">em 7 dias</span></h1>
+  <p class="sub"><b>Mapas e resumos</b> de todas as disciplinas num só PDF, para ler na semana e <b>reler toda semana</b> até a prova.</p>
+  <img class="mascot" src="../material/prontidao/mascote/chama/revisao.png" alt="">
+  <div class="tape"></div>
+  <div class="foot"><span class="chip">Novo</span><span class="site">missaomentoria.com.br</span></div>
+</section>
+
+<!-- B · leque de páginas reais -->
+<section class="art" id="b">
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+  <h1 class="display">Leia em 7 dias.<br><span class="red">Releia toda semana.</span></h1>
+  <div class="fan">
+    <img class="l2" src="revisao/p42.png" alt=""><img class="l1" src="revisao/p6.png" alt="">
+    <img class="r2" src="revisao/p202.png" alt=""><img class="r1" src="revisao/p167.png" alt="">
+    <img class="m" src="revisao/capa.png" alt="">
+  </div>
+  <div class="foot"><span class="pill">Revisão semanal do <b>CFO BM</b></span><span class="site">missaomentoria.com.br</span></div>
+</section>
+
+<!-- C · calendário -->
+<section class="art" id="c">
+  <div class="top">
+    <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+      <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+    <div class="kick">Revisão semanal · CFO BM</div>
+    <h1 class="display">Sua semana de revisão</h1>
+    <div class="tape"></div>
+  </div>
+  <div class="days">
+    <div class="day"><div class="dn">Dia 1</div><div class="ds">Constitucional · Matemática · Administrativo · Biologia</div></div>
+    <div class="day"><div class="dn">Dia 2</div><div class="ds">Constitucional · Estatística · Penal Militar · Física</div></div>
+    <div class="day"><div class="dn">Dia 3</div><div class="ds">Legislações PE · Estatística · Português · Química</div></div>
+    <div class="day"><div class="dn">Dia 4</div><div class="ds">Administrativo · Inglês ou Espanhol · Física</div></div>
+    <div class="day"><div class="dn">Dia 5</div><div class="ds">Constitucional · Informática · Biologia</div></div>
+    <div class="day"><div class="dn">Dia 6</div><div class="ds">Administrativo · Informática · Legislações PE</div></div>
+    <div class="day last"><div class="dn">Dia 7</div><div class="ds">Penal Militar · Matemática · Português · Química · e recomeça na semana seguinte</div></div>
+  </div>
+  <div class="foot"><span class="note">Cerca de <b>32 páginas</b> por dia</span><span class="site">missaomentoria.com.br</span></div>
+</section>
+
+<!-- D · números -->
+<section class="art" id="d">
+  <div class="grid"></div>
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div class="name">Missão Mentor<span style="color:var(--ink)">IA</span></div></div>
+  <div class="kick">Revisão semanal · CFO BM</div>
+  <h1 class="display">1 PDF<small>com todo o edital</small></h1>
+  <div class="stats">
+    <div class="st"><div class="n">13</div><div class="l">disciplinas</div></div>
+    <div class="st"><div class="n">102</div><div class="l">temas</div></div>
+    <div class="st"><div class="n">7</div><div class="l">dias por volta</div></div>
+  </div>
+  <p class="line">Mapas mentais e cartões de resumo, com o que mais cai marcado. Leia na semana, releia na próxima.</p>
+  <img class="mascot" src="../material/prontidao/mascote/chama/missao.png" alt="">
+  <div class="bar"><span>Mapas e resumos</span><span>missaomentoria.com.br</span></div>
+</section>
+
+<!-- E · lupa no mapa -->
+<section class="art" id="e">
+  <div class="stripe"></div>
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+  <h1 class="display">Bata o olho no mapa.<br><span class="red">Lembre do resto.</span></h1>
+  <div class="shot"><img src="revisao/mapa.png" alt=""></div>
+  <div class="marks">
+    <div><span class="t cai">Cai</span>o que mais aparece nas provas</div>
+    <div><span class="t peg">Pegadinha</span>o detalhe que costuma ser trocado</div>
+    <div><span class="t dec">Decorar</span>número, prazo ou lista</div>
+  </div>
+  <img class="mascot" src="../material/prontidao/mascote/foco/bizu.png" alt="">
+  <div class="foot"><span class="k2">Revisão semanal · CFO BM</span><span class="site">missaomentoria.com.br</span></div>
+</section>
+
+</body>
+</html>

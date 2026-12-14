@@ -1,0 +1,166 @@
+/* PDF de revisão semanal · estilo 2 Prontidão (A4 retrato, Paged.js + Chromium).
+   Só as fontes e as cores do modelo Prontidão (design/material/prontidao/, paleta de web/src/app/globals.css).
+   Elementos: cabeçalho ink com rótulo dourado e fita refletiva; mapa com nó central ink; cartões com filete vermelho,
+   título em caixa alta, mnemônico em vermelho e selo dourado "CAI MUITO"; quadros com cabeçalho ink e destaque gold-soft;
+   "Não confunda" em primary-soft com filete vermelho; FOCO no máximo uma vez por tema. */
+:root{
+  --p-ink:#0e1b2e; --p-mut:#5b6778; --p-line:#dce2ea; --p-s2:#f3f5f8; --p-s3:#f5f7fa;
+  --p-red:#d4301f; --p-red-s:#fdece9; --p-red-l:#ff7a6b; --p-gold:#e9a90c; --p-gold-t:#8a5a00; --p-gold-s:#fff4d1;
+  --p-on-ink:#f2f5f9; --p-on-ink-m:#9fb0c6;
+  --f-disp:"Barlow Condensed","Noto Sans","Noto Sans Math"; --f-body:"Public Sans","Noto Sans","Noto Sans Math";
+}
+@page{size:210mm 297mm;margin:22mm 14mm 16mm 14mm}
+@page cover{margin:0}
+html{font-size:9.6pt}
+body{margin:0;font-family:var(--f-body),sans-serif;line-height:1.36;color:var(--p-ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:manual}
+*{box-sizing:border-box}
+p{margin:0 0 .45em;orphans:2;widows:2}
+ul,ol{margin:0 0 .45em;padding-left:1.15em}
+li{margin:.08em 0}
+b,strong{font-weight:700}
+.mn{color:var(--p-red);font-family:var(--f-disp);font-weight:800;letter-spacing:.04em;font-size:1.12em}
+.keep{break-inside:avoid}
+
+/* ===== capa ===== */
+.cover{page:cover;break-after:page;height:297mm;width:210mm;background:var(--p-ink);color:#fff;padding:22mm 18mm;display:flex;flex-direction:column;gap:1em;position:relative;overflow:hidden}
+.cover .k{margin-top:auto;font-family:var(--f-disp);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--p-gold);font-size:1.3em}
+.cover h1{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:4.4em;line-height:.92;margin:0}
+.cover .sub{color:#c6cfda;font-size:1.15em;max-width:32em}
+.cover .tape{position:relative;left:-30mm;width:calc(100% + 60mm);height:3.4em;transform:rotate(-5deg);margin:2em 0 1.5em;line-height:0}
+.cover .site{font-size:.9em;color:var(--p-on-ink-m)}
+.tape-svg{display:block;width:100%;height:100%}
+
+/* ===== abertura da disciplina (faixa ink) ===== */
+.disc{break-before:page}
+.disc-hd{background:var(--p-ink);color:#fff;border-radius:2.2mm;padding:.8em 1.1em .9em;margin-bottom:.9em;position:relative;overflow:hidden}
+.disc-hd .lab{font-family:var(--f-disp);font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p-gold);font-size:.95em}
+.disc-hd h1{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:2.5em;line-height:1;margin:.05em 0 0}
+.disc-hd .tp{position:absolute;right:-6mm;bottom:2.2mm;width:62mm;height:4.2mm;transform:rotate(-4deg);line-height:0}
+
+/* ===== tema ===== */
+.tema{break-before:auto}
+.tema-h{display:flex;align-items:baseline;gap:.6em;border-bottom:.18em solid var(--p-red);padding-bottom:.15em;margin:1.1em 0 .6em;break-after:avoid}
+.tema-h h2{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:1.85em;line-height:1;margin:0}
+.tema-h .pg{margin-left:auto;font-family:var(--f-disp);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85em;color:var(--p-mut)}
+.disc .tema:first-of-type .tema-h{margin-top:0}
+
+/* ===== mapa do tema ===== */
+.mapa{border:.08em solid var(--p-line);border-radius:2mm;padding:.7em;margin:0 0 .8em;background:var(--p-s3);break-inside:avoid}
+.mapa .root{display:block;width:max-content;max-width:80%;margin:0 auto .6em;background:var(--p-ink);color:#fff;font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:1.35em;padding:.25em .9em;border-radius:1.6mm;text-align:center}
+.mapa .br{display:grid;grid-template-columns:repeat(3,1fr);gap:.5em}
+.mapa .b{background:#fff;border:.08em solid var(--p-line);border-top:.25em solid var(--p-ink);border-radius:1.4mm;padding:.35em .5em .4em;font-size:.92em}
+.mapa .b .bt{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;font-size:1.12em;line-height:1.05;display:flex;gap:.4em;align-items:baseline}
+.mapa .b .bt .to{margin-left:auto;font-weight:600;font-size:.8em;color:var(--p-red);white-space:nowrap}
+.mapa .b ul{margin:.25em 0 0;padding-left:1em}
+.mapa .b li{margin:.05em 0;line-height:1.25}
+.tag{display:inline-block;font-family:var(--f-disp);font-weight:700;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;padding:0 .35em;border-radius:.25em;vertical-align:.1em;margin-left:.25em;white-space:nowrap}
+.tag.cai{background:var(--p-gold);color:var(--p-ink)}
+.tag.peg{background:var(--p-red);color:#fff}
+.tag.dec{background:var(--p-ink);color:var(--p-gold)}
+
+/* ===== cartões ===== */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:.55em .6em;align-items:start;margin-bottom:.6em}
+.card{background:#fff;border:.08em solid var(--p-line);border-top:.3em solid var(--p-red);border-radius:1.4mm;padding:.45em .65em .5em;break-inside:avoid}
+.card.wide{grid-column:1 / -1}
+.card .ch{display:flex;align-items:baseline;gap:.45em;margin-bottom:.25em}
+.card .ch .no{font-family:var(--f-disp);font-weight:800;color:var(--p-red);font-size:1.15em}
+.card .ch h3{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;font-size:1.18em;line-height:1.05;margin:0;letter-spacing:.01em}
+.card .ch .seal{margin-left:auto;flex:none;font-family:var(--f-disp);font-weight:800;font-size:.72em;letter-spacing:.1em;text-transform:uppercase;color:var(--p-gold-t);background:var(--p-gold-s);border:.1em solid var(--p-gold);border-radius:.3em;padding:.02em .4em}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.card table{width:100%;border-collapse:collapse;font-size:.92em;margin:.25em 0 .1em}
+.card td,.card th{border-bottom:.06em solid var(--p-line);padding:.15em .3em;vertical-align:top;text-align:left}
+.card th{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;font-size:.95em;letter-spacing:.03em}
+
+/* ===== quadro comparativo ===== */
+.quadro{margin:.2em 0 .8em;break-inside:avoid}
+.quadro .qh{background:var(--p-ink);color:#fff;font-family:var(--f-disp);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:1.08em;padding:.25em .6em;border-radius:1.4mm 1.4mm 0 0}
+.quadro table{width:100%;border-collapse:collapse;font-size:.95em;border:.08em solid var(--p-line);border-top:0}
+.quadro th{background:var(--p-s2);font-family:var(--f-disp);font-weight:700;text-transform:uppercase;letter-spacing:.03em;text-align:left;padding:.25em .45em;border-bottom:.08em solid var(--p-line)}
+.quadro td{padding:.25em .45em;border-bottom:.06em solid var(--p-line);vertical-align:top}
+.quadro td:first-child{font-weight:700;background:var(--p-gold-s);width:16%}
+.quadro tr:last-child td{border-bottom:0}
+
+/* ===== não confunda ===== */
+.nc{background:var(--p-red-s);border-left:.35em solid var(--p-red);border-radius:0 1.4mm 1.4mm 0;padding:.5em .75em .5em;margin:.2em 0 .9em;break-inside:avoid}
+.nc .nh{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--p-red);font-size:1.15em;margin-bottom:.2em}
+.nc ul{margin:0;padding-left:1.1em}
+.nc li{margin:.15em 0}
+
+/* ===== FOCO (mascote, no máximo uma vez por tema) ===== */
+.foco{display:grid;grid-template-columns:15mm 1fr;gap:.6em;align-items:center;background:var(--p-gold-s);border:.08em solid var(--p-gold);border-radius:1.6mm;padding:.4em .6em;margin:.2em 0 .8em;break-inside:avoid}
+.foco img{width:15mm;height:auto}
+.foco .fk{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--p-gold-t);font-size:1em}
+.foco p{margin:0}
+
+/* ===== páginas de abertura do PDF (como usar, roteiro, sumário) ===== */
+.front{break-before:page}
+.front h2{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:2em;border-bottom:.18em solid var(--p-red);margin:0 0 .6em;padding-bottom:.1em}
+
+/* ===== fórmulas (exatas): `F = m·a` vira um chip; exemplo resolvido em .ex ===== */
+code{font-family:var(--f-body),sans-serif;font-weight:700;background:var(--p-gold-s);border:1px solid #f1dfa6;border-radius:3px;padding:0 .28em;white-space:nowrap;font-size:1em}
+td code{white-space:normal}
+
+/* cartão largo, quadro e "Não confunda" podem quebrar entre páginas (nunca no meio de uma linha da tabela ou de um item):
+   evita meia página em branco antes de um bloco alto */
+.card.wide,.nc{break-inside:auto}
+tr,li,.card.wide>p{break-inside:avoid}
+.card.wide .ch,.quadro .qh,.nc .nh,thead{break-after:avoid}
+
+/* ===== montagem: parte de disciplina que continua o mesmo dia não abre página nova ===== */
+.disc.cont{break-before:auto;margin-top:1.4em}
+.disc-hd .note{margin-top:.35em;color:var(--p-on-ink-m);font-size:.95em;max-width:75%}
+
+/* ===== como usar, roteiro e sumário ===== */
+.front .lead{font-size:1.12em;line-height:1.45;margin-bottom:.9em}
+.front h3{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:1.3em;margin:1em 0 .35em;color:var(--p-ink)}
+.cu-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7em}
+.cu{background:var(--p-s3);border:.08em solid var(--p-line);border-top:.3em solid var(--p-gold);border-radius:1.4mm;padding:.5em .7em}
+.cu-h{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--p-gold-t);margin-bottom:.2em}
+.cu p{margin:0}
+.cu-steps li{margin:.3em 0}
+.seal-demo{font-family:var(--f-disp);font-weight:800;font-size:.8em;letter-spacing:.1em;text-transform:uppercase;color:var(--p-gold-t);background:var(--p-gold-s);border:.1em solid var(--p-gold);border-radius:.3em;padding:.02em .4em}
+table.rot{width:100%;border-collapse:collapse;font-size:1.05em}
+table.rot th{background:var(--p-ink);color:#fff;font-family:var(--f-disp);font-weight:700;text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:.35em .55em}
+table.rot td{padding:.45em .55em;border-bottom:.08em solid var(--p-line);vertical-align:top}
+table.rot td.dn{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;color:var(--p-red);font-size:1.25em;white-space:nowrap;background:var(--p-gold-s)}
+table.rot td.n{text-align:right;white-space:nowrap}
+.toc{columns:2;column-gap:7mm;font-size:.92em}
+.toc-day{break-after:avoid;font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--p-ink);padding:.15em .5em;border-radius:1mm;margin:.6em 0 .25em}
+.toc-day:first-child{margin-top:0}
+.toc-d,.toc-t{display:flex;gap:.5em;break-inside:avoid}
+.toc-d{font-weight:700;margin-top:.3em;border-bottom:.06em solid var(--p-line)}
+.toc-t{padding-left:.8em;color:#2a3648}
+.toc-d span:first-child,.toc-t span:first-child{flex:1}
+.toc-d span:last-child,.toc-t span:last-child{font-variant-numeric:tabular-nums}
+
+/* ===== avaliação de 14/12/2026 ===== */
+/* faixa de abertura nunca sozinha no pé da página */
+.disc-hd{break-after:avoid;break-inside:avoid}
+.disc-hd + .tema .tema-h,.disc-hd + .tema .mapa{break-before:avoid}
+/* letra + acento combinante (x̄, p̂, r⃗) na fonte que ancora o acento */
+.cmb{font-family:"Noto Sans","Noto Sans Math",sans-serif}
+/* roteiro: onde cada parte começa */
+table.rot .rw{color:var(--p-mut);font-size:.88em;white-space:nowrap}
+.disc.cont.np{break-before:page;margin-top:0}
+/* quadros podem continuar na página seguinte (nunca no meio de uma linha; o cabeçalho da tabela se repete) */
+.quadro{break-inside:auto}
+.quadro tr:first-child,.quadro thead{break-after:avoid}
+/* tema que transbordou poucas linhas para uma página quase vazia: um pouco mais compacto */
+.tema.aperta{font-size:.95em;line-height:1.32}
+
+/* quadro de apoio abaixo do sumário (opção D) */
+.apoio{break-inside:avoid;margin-top:16pt;background:var(--p-ink);color:var(--p-on-ink);border-radius:7pt;overflow:hidden;font-size:9.4pt;line-height:1.45}
+.apoio-tape{height:5pt;background:repeating-linear-gradient(-45deg,var(--p-red) 0 5pt,#fff 5pt 10pt)}
+.apoio-in{display:flex;gap:12pt;padding:12pt 14pt 10pt;align-items:center}
+.apoio-m{width:90pt;margin:0 -12pt -12pt -12pt;align-self:flex-end}
+.apoio-tx{flex:1}
+.apoio-ey{font-family:var(--f-disp);font-weight:700;letter-spacing:.2em;font-size:7pt;color:var(--p-gold);text-transform:uppercase}
+.apoio-h{font-family:var(--f-disp);font-weight:800;font-size:16pt;text-transform:uppercase;line-height:1.02;margin:2pt 0 5pt}
+.apoio-h span{color:var(--p-gold)}
+.apoio-tx p{color:var(--p-on-ink-m);margin:0}
+.apoio-tx p b{color:var(--p-on-ink)}
+.apoio-tx p+p{margin-top:4pt}
+.apoio-sig{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:10pt;color:var(--p-gold);margin-top:5pt}
+.apoio-qr{background:#fff;padding:5pt;border-radius:4pt;line-height:0}
+.apoio-qr svg{width:80pt;height:80pt;display:block}
+.apoio-cap{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;font-size:6.5pt;letter-spacing:.08em;text-align:center;margin-top:4pt}

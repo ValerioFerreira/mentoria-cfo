@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>{{ title }}</title>
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:600;src:url("{{ fonts }}/BarlowCondensed-SemiBold.ttf")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url("{{ fonts }}/BarlowCondensed-Bold.ttf")}
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url("{{ fonts }}/BarlowCondensed-ExtraBold.ttf")}
+@font-face{font-family:"Public Sans";font-weight:100 900;font-style:normal;src:url("{{ fonts }}/PublicSans-VF.ttf")}
+@font-face{font-family:"Public Sans";font-weight:100 900;font-style:italic;src:url("{{ fonts }}/PublicSans-Italic-VF.ttf")}
+@font-face{font-family:"Noto Sans";font-weight:100 900;font-style:normal;src:url("{{ fonts }}/NotoSans-VF.ttf")}
+@font-face{font-family:"Noto Sans Math";src:url("{{ fonts }}/NotoSansMath-Regular.ttf")}
+</style>
+<link rel="stylesheet" href="{{ css }}">
+<style>
+.pagedjs_sheet{position:relative}
+/* cabeçalho ink com rótulo dourado ("Disciplina · Dia N") e fita refletiva; rodapé com o site e a página */
+.xhd{position:absolute;top:0;left:0;right:0;height:13mm;background:#0e1b2e;display:flex;align-items:center;gap:1em;padding:0 14mm;z-index:5;overflow:hidden}
+.xhd .l{font-family:"Barlow Condensed","Noto Sans";font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:9pt;color:#e9a90c;white-space:nowrap}
+.xhd .r{margin-left:auto;font-family:"Barlow Condensed","Noto Sans";font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:8.5pt;color:#9fb0c6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%;margin-right:30mm}
+.xhd .tp{position:absolute;right:-4mm;top:3.6mm;width:34mm;height:4.2mm;transform:rotate(-6deg);line-height:0}
+.xft{position:absolute;left:14mm;right:14mm;bottom:6mm;display:flex;justify-content:space-between;font-family:"Public Sans","Noto Sans";font-size:7.4pt;color:#5b6778;z-index:5}
+.xft b{color:#0e1b2e;font-weight:600}
+</style>
+<script>
+window.PagedConfig = { auto: false };
+window.__errors = []; window.__warns = [];
+</script>
+<script src="{{ vendor }}/paged.polyfill.js"></script>
+</head>
+<body>
+{% if cover %}
+<section class="cover">
+  <div class="k">{{ cover.kicker }}</div>
+  <h1>{{ cover.title }}</h1>
+  <div class="sub">{{ cover.sub }}</div>
+  <div class="tape">{{ tape | safe }}</div>
+  <div class="site">{{ site }}</div>
+</section>
+{% endif %}
+{% for s in front %}
+<section class="front front-{{ loop.index }}" data-label="{{ s.label }}" data-runner="{{ s.title }}">
+  <h2>{{ s.title }}</h2>
+  {{ s.html | safe }}
+</section>
+{% endfor %}
+{% for d in disciplines %}
+<section class="disc{% if d.newday is defined and not d.newday %} cont{% endif %}{% if d.np %} np{% endif %}" id="{{ d.anchor }}">
+  <div class="disc-hd" data-label="{{ d.label }}" data-runner="{{ d.name }}">
+    <div class="lab">{{ d.lab or d.label }}</div>
+    <h1>{{ d.name }}</h1>
+    {% if d.note %}<div class="note">{{ d.note }}</div>{% endif %}
+    <div class="tp">{{ tape | safe }}</div>
+  </div>
+  {% for t in d.themes %}
+  <section class="tema{% if t.aperta %} aperta{% endif %}" id="{{ t.anchor }}" data-label="{{ d.label }}" data-runner="{{ t.title }}">
+    <div class="tema-h"><h2>{{ t.title }}</h2></div>
+    {{ t.html | safe }}
+  </section>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<script>
+const SITE = {{ site | tojson }};
+const TAPE = {{ tape | string | tojson }};
+class Revisao extends Paged.Handler {
+  constructor(chunker, polisher, caller){ super(chunker, polisher, caller); this.label = ""; this.runner = ""; }
+  afterPageLayout(pageEl){
+    if (pageEl.classList.contains("pagedjs_cover_page")) return;
+    // cabeçalho: o último bloco que começa na metade de cima da página (senão, o que continua da anterior);
+    // a disciplina já está no rótulo, o lado direito mostra só o tema
+    const pc = pageEl.querySelector(".pagedjs_page_content");
+    const els = [...pageEl.querySelectorAll(".pagedjs_page_content [data-runner]")];
+    if (els.length) {
+      const top = pc.getBoundingClientRect().top, half = pc.getBoundingClientRect().height / 2;
+      let f = els[0];
+      for (const el of els) if (!el.hasAttribute("data-split-from") && el.getBoundingClientRect().top - top < half) f = el;
+      this.label = f.getAttribute("data-label") || this.label; this.runner = f.getAttribute("data-runner");
+    }
+    // tabela partida: repete o cabeçalho na continuação, se couber na página
+    pageEl.querySelectorAll("table[data-split-from]").forEach(t => {
+      if (t.querySelector("thead")) return;
+      const orig = document.querySelector(`table[data-ref="${t.dataset.splitFrom}"] thead`) ||
+                   document.querySelector(`[data-ref="${t.dataset.splitFrom}"] thead`);
+      if (!orig) return;
+      const th = orig.cloneNode(true); t.insertBefore(th, t.firstChild);
+      const kids = [...pc.querySelectorAll("*")].map(e => e.getBoundingClientRect().bottom);
+      if (Math.max(...kids) > pc.getBoundingClientRect().bottom + 1) th.remove();
+    });
+    const sheet = pageEl.querySelector(".pagedjs_sheet");
+    const hd = document.createElement("div"); hd.className = "xhd";
+    hd.innerHTML = `<span class="l"></span><span class="r"></span><span class="tp">${TAPE}</span>`;
+    hd.querySelector(".l").textContent = this.label; hd.querySelector(".r").textContent = this.runner;
+    sheet.appendChild(hd);
+    const ft = document.createElement("div"); ft.className = "xft";
+    ft.innerHTML = `<span><b></b></span><span class="js-pn"></span>`;
+    ft.querySelector("b").textContent = SITE;
+    sheet.appendChild(ft);
+  }
+  afterRendered(pages){
+    const total = pages.length;
+    const pageOf = (id) => { const el = document.getElementById(id); const p = el && el.closest(".pagedjs_page"); return p ? Number(p.dataset.pageNumber) : null; };
+    document.querySelectorAll(".pagedjs_page").forEach(p => { const s = p.querySelector(".js-pn"); if (s) s.textContent = `${p.dataset.pageNumber} / ${total}`; });
+    document.querySelectorAll("[data-pref]").forEach(el => { const n = pageOf(el.dataset.pref); el.textContent = n == null ? "?" : String(n); });
+    // fim do dia = página anterior à abertura do dia seguinte (ou a última página)
+    document.querySelectorAll("[data-pref-end]").forEach(el => { const id = el.dataset.prefEnd; const n = id ? pageOf(id) : total + 1; el.textContent = n == null ? "?" : String(n - 1); });
+    this.total = total;
+
+  }
+}
+Paged.registerHandlers(Revisao);
+function measure(total){
+  // roda DEPOIS de preview(): no afterRendered o Paged.js ainda pode mover blocos entre páginas
+  const pageOf = (id) => { const el = document.getElementById(id); const p = el && el.closest(".pagedjs_page"); return p ? Number(p.dataset.pageNumber) : null; };
+    const ids = {};
+    document.querySelectorAll(".pagedjs_page [id]").forEach(el => { if (!(el.id in ids)) ids[el.id] = pageOf(el.id); });
+    // altura ocupada por tema (em páginas, fracionária): mede o fim de cada tema na sua última página
+    const AREA = (297 - 22 - 16) * 96 / 25.4;
+    const used = {};
+    // o Paged.js repete o data-ref em cada fragmento do tema (o id fica só no primeiro)
+    const refId = {};
+    document.querySelectorAll(".pagedjs_page .tema[id]").forEach(el => { refId[el.dataset.ref] = el.id; });
+    document.querySelectorAll(".pagedjs_page .tema[data-ref]").forEach(el => {
+      const id = refId[el.dataset.ref]; if (!id) return;
+      const pg = el.closest(".pagedjs_page"); const pc = pg.querySelector(".pagedjs_page_content");
+      const top = pc.getBoundingClientRect().top;
+      // mede pelo conteúdo (filhos com altura): a caixa do fragmento às vezes começa no topo da página
+      const kids = [...el.children].map(c => c.getBoundingClientRect()).filter(r => r.height > 0);
+      if (!kids.length) return;
+      const t0 = kids[0].top, b0 = Math.max(...kids.map(r => r.bottom));  // bloco partido devolve caixa desde o topo: vale o 1º filho
+      (used[id] = used[id] || []).push({ page: Number(pg.dataset.pageNumber), top: (t0 - top) / AREA, bottom: (b0 - top) / AREA });
+    });
+    const temas = {};
+    for (const [id, parts] of Object.entries(used)) temas[id] = Math.round(parts.reduce((s, p) => s + Math.min(1, p.bottom) - Math.max(0, p.top), 0) * 100) / 100;
+    // conferência do layout: faixa de abertura sem conteúdo depois dela na mesma página; páginas quase vazias
+    const orfas = [];
+    document.querySelectorAll(".pagedjs_page .disc-hd").forEach(hd => {
+      const pg = hd.closest(".pagedjs_page"); const disc = hd.closest(".disc");
+      const after = [...pg.querySelectorAll(".tema-h, .mapa, .card")].some(e => e.compareDocumentPosition(hd) & Node.DOCUMENT_POSITION_PRECEDING);
+      const id = disc && (disc.id || (document.querySelector(`.disc[data-ref="${disc.dataset.ref}"][id]`) || {}).id);
+      if (!after && id) orfas.push(id);
+    });
+    const vazias = [];
+    document.querySelectorAll(".pagedjs_page").forEach(pg => {
+      const pc = pg.querySelector(".pagedjs_page_content"); const top = pc.getBoundingClientRect().top;
+      const rs = [...pc.querySelectorAll(".card, .quadro, .nc, .mapa, .foco, p, li, .disc-hd, .tema-h")].map(e => e.getBoundingClientRect()).filter(r => r.height > 0);
+      if (!rs.length) return;
+      const fill = (Math.max(...rs.map(r => r.bottom)) - top) / AREA;
+      const temas = [...new Set([...pg.querySelectorAll(".tema[data-ref]")].map(e => refId[e.dataset.ref]).filter(Boolean))];
+      if (fill < 0.2) vazias.push({ page: Number(pg.dataset.pageNumber), fill: Math.round(fill * 100) / 100, temas });
+    });
+    window.__pages = { total, ids, temas, partes: used, orfas, vazias };
+}
+
+(async () => {
+  try {
+    await document.fonts.ready;
+    await window.PagedPolyfill.preview();
+    measure(document.querySelectorAll(".pagedjs_page").length);
+  } catch (e) {
+    window.__errors.push("render: " + (e && e.stack || e));
+  }
+  window.__done = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,2142 @@
+{
+ "tema": "informatica/seguranca",
+ "itens": 267,
+ "decisoes": [
+  {
+   "n": "F1",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Filtro de pacotes (*stateless*) — Rede e transporte — Analisa cada pacote isoladamente",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F2",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Inspeção de estado (*stateful*) — Rede e transporte — Mantém tabela de sessões",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F3",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Proxy — Aplicação — Intermedeia, filtra conteúdo e faz cache",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F4",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "WAF — Aplicação — Protege aplicações web",
+   "decisao": "OMITIDO",
+   "onde": "WAF: baixa incidência, sem espaço no orçamento (seção não obrigatória)"
+  },
+  {
+   "n": "F5",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "NGFW — Várias, até a aplicação — Inspeção profunda, aplicações, IPS e usuários",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F6",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Firewall pessoal — No próprio computador — Controla portas e programas locais",
+   "decisao": "FUNDIDO",
+   "onde": "F9"
+  },
+  {
+   "n": "F7",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Firewall do Windows — No próprio computador — Perfis domínio, privado e público",
+   "decisao": "OMITIDO",
+   "onde": "perfis do Firewall do Windows: tratado no tema Windows; seção não obrigatória"
+  },
+  {
+   "n": "F8",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "VPN — Túnel entre pontos — Cifra o tráfego pela rede pública",
+   "decisao": "FUNDIDO",
+   "onde": "F14"
+  },
+  {
+   "n": "F9",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Firewall pode ser hardware, software ou os dois, e controla tráfego entre redes segundo regras.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F10",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "O modo restritivo bloqueia o que não é permitido; o permissivo libera o que não é proibido.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F11",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "Firewall não substitui antivírus: bloqueia a propagação de um *worm*, mas não o remove.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F12",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "DMZ isola servidores públicos, e NAT oculta os endereços internos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F13",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "O filtro *stateless* não guarda estado; o *stateful* consulta regras e tabela de sessões.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F14",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "O proxy filtra por conteúdo e faz cache, mas não cifra o tráfego como uma VPN.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F15",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "O WAF protege aplicações web contra injeção SQL e XSS.",
+   "decisao": "OMITIDO",
+   "onde": "WAF: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F16",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "O NGFW inspeciona o conteúdo, identifica aplicações e integra IPS.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F17",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "No Windows, a entrada é bloqueada e a saída é permitida por padrão, e o bloqueio explícito prevalece.",
+   "decisao": "OMITIDO",
+   "onde": "padrões do Firewall do Windows: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F18",
+   "secao": "informatica/firewall-proxy",
+   "obrigatoria": false,
+   "texto": "O perfil de domínio é automático, e o público é o mais restritivo.",
+   "decisao": "OMITIDO",
+   "onde": "padrões do Firewall do Windows: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F19",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Finalidade Central** — Recuperar dados íntegros; não assegura disponibilidade contínua",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F20",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Restauração do Sistema** — Reverte o sistema sem mexer nos arquivos pessoais",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F21",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Bit Archive (Flag A)** — Marcado (1) indica necessidade de backup; desmarcado (0) indica arquivo já resguardado",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F22",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Backup Completo** — Base de tudo; copia todos os dados selecionados e limpa o atributo A",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F23",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Backup Incremental** — Copia novidades desde o último backup e limpa A; criação rápida e restauração lenta",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F24",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Backup Diferencial** — Copia acumulado desde o último completo e NÃO limpa A; restaura com apenas 2 mídias",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F25",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Backup de Cópia** — Não mexe no atributo A; ideal para extrações avulsas sem bagunçar a rotina",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F26",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Backup Diário** — Filtra arquivos pela data do calendário do dia da execução; não altera o bit A",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F27",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Regra 3-2-1** — 3 cópias de segurança em 2 mídias de tipos diferentes com 1 cópia mantida off-site",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F28",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**RTO e RPO** — Métricas de tempo máximo de inatividade tolerável e perda temporal aceitável de dados",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F29",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "**Nuvem e Criptografia** — Resiliência contra desastres prediais e blindagem de dados confidenciais",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F30",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O backup serve à integridade e à recuperação, e a memória RAM, volátil, não serve para guardá-lo.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F31",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "A Restauração do Sistema do Windows não substitui o backup nem recupera arquivos pessoais apagados.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F32",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O atributo de arquivamento (Flag A = 1) indica modificação e necessidade de inclusão em nova cópia de segurança.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F33",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O backup completo copia toda a base de arquivos selecionada e desmarca o atributo de arquivamento.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F34",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O backup incremental copia apenas as novidades diárias e limpa o atributo A, exigindo todas as mídias da cadeia para a restauração.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F35",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O backup diferencial acumula alterações desde o último completo sem desmarcar o atributo A, restaurando com apenas duas mídias.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F36",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O backup de cópia grava todos os arquivos sem alterar o atributo A, sendo ideal para extrações emergenciais sem afetar a rotina.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F37",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "O backup diário utiliza a data de modificação como critério temporal e também preserva inalterado o estado do bit A.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F38",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "A regra corporativa 3-2-1 preconiza 3 cópias em 2 mídias distintas com pelo menos 1 cópia off-site ou em nuvem.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F39",
+   "secao": "informatica/backup",
+   "obrigatoria": true,
+   "texto": "Testes periódicos de restauração em ambiente simulado são indispensáveis para comprovar a eficácia da política de contingência.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F40",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "Antivírus — Previne, detecta, identifica e remove — Também tem função preventiva",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F41",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "Quarentena — Isola e cifra o suspeito — Não é a lixeira e permite restaurar",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F42",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "1ª geração — Compara assinaturas conhecidas — Falha contra ameaça inédita",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F43",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "2ª geração — Heurística e integridade — Pode gerar falso-positivo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F44",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "3ª geração — Intercepta ações em execução — Foca o comportamento",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F45",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "4ª geração e NGAV — Combina técnicas, nuvem e IA — Alcança ataques sem arquivo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F46",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "*Sandbox* — Executa o suspeito em área isolada — Observa sem arriscar o sistema",
+   "decisao": "OMITIDO",
+   "onde": "sandbox: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F47",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "Antispam — Filtra mensagens indesejadas — Não criptografa mensagens",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F48",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "Antispyware — Detecta e remove espiões — Também alcança *adware*",
+   "decisao": "OMITIDO",
+   "onde": "antispyware: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F49",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "A quarentena isola o arquivo suspeito, impede sua execução e admite restauração em caso de falso-positivo.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F50",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "Dois antivírus residentes ao mesmo tempo geram conflito, lentidão e perda de proteção.",
+   "decisao": "OMITIDO",
+   "onde": "conflito de antivírus e segunda opinião: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F51",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "Segunda opinião se obtém com verificador sob demanda ou *online*.",
+   "decisao": "OMITIDO",
+   "onde": "conflito de antivírus e segunda opinião: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F52",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "As assinaturas devem ser atualizadas diariamente, e o programa, mantido na versão mais recente.",
+   "decisao": "OMITIDO",
+   "onde": "atualização diária: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F53",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "A 1ª geração é precisa contra o que já está catalogado e cega para ataques de dia zero.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F54",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "A heurística antecipa ameaças desconhecidas ao custo de mais falsos-positivos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F55",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "A 3ª geração bloqueia ações perigosas em execução, e a 4ª combina várias camadas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F56",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "O NGAV usa análise comportamental e aprendizado de máquina e costuma integrar-se ao EDR.",
+   "decisao": "FUNDIDO",
+   "onde": "F45"
+  },
+  {
+   "n": "F57",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "O antispam filtra mensagens e não as criptografa.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F58",
+   "secao": "informatica/antimalware",
+   "obrigatoria": false,
+   "texto": "O antispyware age por varredura e em tempo real contra programas espiões.",
+   "decisao": "OMITIDO",
+   "onde": "antispyware: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F59",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Mecanismos Criptográficos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F60",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Criptografia Simétrica",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F61",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Criptografia Assimétrica",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F62",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Criptografia Híbrida",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F63",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Chave Única Compartilhada",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F64",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Alta Velocidade de Cifragem",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F65",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Algoritmos: AES, DES, 3DES, RC4",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F66",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Cálculo: n * n-1 / 2 chaves",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F67",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Par de Chaves: Pública e Privada",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F68",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Viabiliza Não Repúdio e Assinatura",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F69",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Algoritmos: RSA, ECC, Diffie-Hellman",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F70",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Cálculo: 2 * n chaves",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F71",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Assimétrica negocia Chave de Sessão",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F72",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Simétrica cifra o fluxo volumoso",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F73",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Aplicações: HTTPS, TLS, SSH",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F74",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "A criptologia reúne a criptografia (concepção de cifras) e a criptoanálise (estudo da quebra de textos cifrados).",
+   "decisao": "OMITIDO",
+   "onde": "criptologia × criptoanálise: baixa incidência, seção não obrigatória"
+  },
+  {
+   "n": "F75",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "A esteganografia camufla a própria existência da mensagem em outro arquivo transportador; a criptografia torna o texto ininteligível.",
+   "decisao": "OMITIDO",
+   "onde": "esteganografia: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F76",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "A cifra de substituição altera o valor do caractere; a cifra de transposição altera apenas a posição dos caracteres.",
+   "decisao": "OMITIDO",
+   "onde": "cifras de substituição e transposição: baixa incidência"
+  },
+  {
+   "n": "F77",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "O princípio de Kerckhoffs estabelece que a segurança reside unicamente no sigilo e comprimento da chave, devendo os algoritmos serem públicos.",
+   "decisao": "OMITIDO",
+   "onde": "princípio de Kerckhoffs: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F78",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "A criptografia simétrica utiliza uma única chave compartilhada, processa em altíssima velocidade (AES), mas exige n * (n - 1) / 2 chaves e não garante não repúdio.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F79",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "O padrão AES opera com blocos de 128 bits e suporta chaves de 128, 192 e 256 bits, superando o legado DES.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F80",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "A criptografia assimétrica utiliza um par de chaves matematicamente correlacionadas (pública e privada) e exige 2 * n chaves.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F81",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "Cifrar com a chave pública do destinatário assegura a confidencialidade da mensagem; cifrar com a chave privada do remetente assegura a autenticidade e o não repúdio.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F82",
+   "secao": "informatica/criptografia",
+   "obrigatoria": false,
+   "texto": "A criptografia híbrida combina os dois modelos: a criptografia assimétrica troca a chave de sessão temporária e a criptografia simétrica cifra todo o tráfego velozmente.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 6"
+  },
+  {
+   "n": "F83",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "Fundamentos dos Malwares",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F84",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "telefonia",
+   "decisao": "OMITIDO",
+   "onde": "phreaking e pirataria: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F85",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "pirataria",
+   "decisao": "OMITIDO",
+   "onde": "phreaking e pirataria: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F86",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "Malware é o termo genérico para softwares criados com o objetivo explícito de causar dano, espionar ou obter acesso indevido.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F87",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "A vulnerabilidade é uma falha interna do sistema; a ameaça é o agente potencial externo; o ataque é a exploração prática da falha.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F88",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "Hackers éticos buscam falhas para aprimorar as defesas; crackers invadem sistemas com propósito ilícito e criminoso.",
+   "decisao": "OMITIDO",
+   "onde": "tipos de atacante e phreaking: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F89",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "Script kiddies são amadores que operam ferramentas alheias prontas; insiders abusam de autorizações funcionais legítimas.",
+   "decisao": "OMITIDO",
+   "onde": "tipos de atacante e phreaking: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F90",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "Phreaking consiste na invasão e manipulação fraudulenta de redes e centrais telefônicas.",
+   "decisao": "OMITIDO",
+   "onde": "tipos de atacante e phreaking: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F91",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "O vírus tradicional requer arquivo hospedeiro e execução explícita do usuário para se propagar.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F92",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "O vírus é constituído por mecanismo de infecção, mecanismo de ativação e carga útil (payload).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F93",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "O ciclo de vida do vírus pode abranger as fases de dormência, propagação, ativação e ação.",
+   "decisao": "OMITIDO",
+   "onde": "estrutura e ciclo de vida do vírus: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F94",
+   "secao": "informatica/malwares-conceitos-virus",
+   "obrigatoria": false,
+   "texto": "Nenhum sistema operacional, incluindo distribuições Linux e o macOS, é dotado de imunidade absoluta contra pragas virtuais.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F95",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "Ameaças Estruturantes à Segurança",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F96",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "autônomo, esgota banda",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F97",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "rede zumbi sob comando C&C",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F98",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "disfarçado de útil",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F99",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "monitoramento silencioso",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F100",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "teclas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F101",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "telas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F102",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "porta clandestina sem senha",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F103",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "ocultação profunda em Modo Núcleo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F104",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O worm é autônomo, não precisa de arquivo hospedeiro e propaga-se sozinho pela rede explorando vulnerabilidades.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F105",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O impacto clássico do worm consiste no esgotamento da largura de banda e lentidão generalizada dos enlaces.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F106",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O bot transforma o computador em zumbi subordinado a comandos remotos emitidos por servidores C&C.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F107",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "Uma botnet é uma malha de milhares de computadores zumbis empregada em ataques maciços de DDoS e disparo de spam.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F108",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O cavalo de Troia disfarça-se de programa útil ou atraente para induzir a vítima a executá-lo voluntariamente.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F109",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O trojan não possui rotinas de autorreplicação e divide-se em downloader, dropper, banker e backdoor.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F110",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O spyware atua silenciosamente na coleta e transmissão clandestina de dados e hábitos do usuário.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F111",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O keylogger grava teclas físicas digitadas; o screenlogger fotografa cliques ao redor da capacitaçãor do mouse.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F112",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O backdoor abre portas clandestinas para assegurar o retorno permanente do atacante contornando autenticações.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F113",
+   "secao": "informatica/worm-bot-trojan-spyware-rootkit",
+   "obrigatoria": false,
+   "texto": "O rootkit é o conjunto de ferramentas que opera em nível de núcleo (kernel) para ocultar processos, arquivos e conexões.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F114",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "Malwares Especiais e Ameaças Avançadas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F115",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "trava dispositivo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F116",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "cifra arquivos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F117",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "teclas físicas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F118",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "fotos de cliques",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F119",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "modo promíscuo de rede",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F120",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "condição específica",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F121",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "aproveita vulnerabilidade",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F122",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "falha desconhecida do fabricante",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F123",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "banners e anúncios comerciais",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F124",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "sequestro de navegadores web",
+   "decisao": "OMITIDO",
+   "onde": "adware e hijacker: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F125",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "O ransomware bloqueia o acesso aos dados ou ao dispositivo para extorquir resgate financeiro da vítima.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F126",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "O ransomware locker trava a interface do equipamento; o ransomware crypto cifra arquivos com algoritmos matemáticos robustos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F127",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "Pagar o resgate de ransomware é contraindicado pelas forças de segurança por incentivar o crime sem garantia de devolução dos dados.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F128",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "A salvaguarda primordial contra ransomware é o backup offline periódico conforme a regra 3-2-1.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F129",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "O keylogger grava teclas digitadas no teclado físico; o screenlogger tira fotos da tela ao redor dos cliques do mouse.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F130",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "O sniffer opera a placa de rede em modo promíscuo para capturar todo o tráfego que trafega no enlace local.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F131",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "A criptografia de ponta a ponta (HTTPS, SSH) anula a utilidade das capturas não autorizadas efetuadas por sniffers.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F132",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "A bomba lógica permanece dormente até que uma condição pré-programada ative a sua carga lesiva.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F133",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "O exploit explora falhas de programação; o zero-day aproveita vulnerabilidades desconhecidas pelos desenvolvedores.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F134",
+   "secao": "informatica/ransomware-keylogger-outros",
+   "obrigatoria": false,
+   "texto": "O hijacker sequestra configurações de navegadores de Internet para auferir lucros publicitários ilegítimos.",
+   "decisao": "OMITIDO",
+   "onde": "hijacker: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F135",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Certificados Digitais e ICP-Brasil",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F136",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Padrão ITU-T X.509 v3",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F137",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Hierarquia ICP-Brasil",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F138",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Séries e Tipos",
+   "decisao": "OMITIDO",
+   "onde": "séries A, S e T: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F139",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Processos de Revogação",
+   "decisao": "OMITIDO",
+   "onde": "revogação (LCR e OCSP): baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F140",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Chave Pública do Titular + Dados Civis",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F141",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Validade + Assinatura da AC Emissora",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F142",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Chave Privada NUNCA consta no certificado",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F143",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Comitê Gestor: Diretrizes Políticas",
+   "decisao": "OMITIDO",
+   "onde": "Comitê Gestor da ICP-Brasil: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F144",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "AC-Raiz / ITI: Topo Soberano Autoassinado",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F145",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Autoridade Certificadora: Emite e Assina",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F146",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Autoridade de Registro: Identifica e Valida",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F147",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Série A: Assinatura e Autenticação",
+   "decisao": "OMITIDO",
+   "onde": "séries A, S e T: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F148",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Série S: Sigilo e Cifragem",
+   "decisao": "OMITIDO",
+   "onde": "séries A, S e T: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F149",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Série T: Carimbo do Tempo",
+   "decisao": "OMITIDO",
+   "onde": "séries A, S e T: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F150",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Tipo A1: Software - Validade 1 Ano",
+   "decisao": "INCLUIDO",
+   "onde": "nc"
+  },
+  {
+   "n": "F151",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Tipo A3: Hardware Token/Smartcard - 1 a 5 Anos",
+   "decisao": "INCLUIDO",
+   "onde": "nc"
+  },
+  {
+   "n": "F152",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "LCR / CRL: Arquivo periódico de cancelamentos",
+   "decisao": "OMITIDO",
+   "onde": "revogação (LCR e OCSP): baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F153",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "OCSP: Consulta online pontual em tempo real",
+   "decisao": "OMITIDO",
+   "onde": "revogação (LCR e OCSP): baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F154",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "O certificado digital vincula com fé pública a chave pública à identidade do titular, seguindo o padrão internacional ITU-T X.509 v3.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F155",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "O certificado contém a chave pública do titular, seus dados cadastrais e a assinatura da AC; jamais contém a chave privada.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F156",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "A ICP-Brasil foi instituída pela MP 2.200-2/2001 sob arquitetura hierárquica estrita de cadeia de confiança.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F157",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "O Instituto Nacional de Tecnologia da Informação (ITI) opera a AC-Raiz, possuindo certificado autoassinado e não emitindo para cidadãos comuns.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F158",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "A Autoridade Certificadora (AC) emite e assina os certificados; a Autoridade de Registro (AR) confere presencialmente os documentos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F159",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "Os certificados dividem-se em Série A (assinatura/autenticação), Série S (sigilo/criptografia) e Série T (carimbo de tempo).",
+   "decisao": "OMITIDO",
+   "onde": "séries A, S e T: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F160",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "O certificado Tipo A1 armazena a chave em software no computador, com prazo de validade estrito de até 1 ano.",
+   "decisao": "INCLUIDO",
+   "onde": "nc"
+  },
+  {
+   "n": "F161",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "O certificado Tipo A3 armazena a chave em hardware seguro inexportável (token USB ou smartcard), com validade de 1 a 5 anos.",
+   "decisao": "INCLUIDO",
+   "onde": "nc"
+  },
+  {
+   "n": "F162",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "A revogação cancela o certificado antes do prazo; ela é verificada pela Lista de Certificados Revogados (LCR) ou pelo protocolo online OCSP.",
+   "decisao": "OMITIDO",
+   "onde": "revogação (LCR e OCSP): baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F163",
+   "secao": "informatica/certificado-digital-icp",
+   "obrigatoria": false,
+   "texto": "O protocolo OCSP possibilita consultas em tempo real sobre a validade do certificado sem exigir o download completo da LCR.",
+   "decisao": "OMITIDO",
+   "onde": "revogação (LCR e OCSP): baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F164",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Ataques e Golpes Cibernéticos",
+   "decisao": "FUNDIDO",
+   "onde": "F165"
+  },
+  {
+   "n": "F165",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Engenharia Social:<br>Manipulação da confiança e boa-fé humana<br>Dumpster diving (lixo corporativo)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F166",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Força Bruta:<br>Tentativa e erro automatizada de senhas<br>Dicionários e pulverização (spraying)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F167",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Negação de Serviço:<br>DoS (máquina única visando disponibilidade)<br>DDoS (rede zumbi com botnets em massa)<br>SYN Flooding (ataque a conexões TCP)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F168",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Falsificação de Identidade:<br>IP Spoofing (adulteração de IP de origem)<br>E-mail Spoofing (falsificação de remetente SMTP)<br>Proteção por SPF, DKIM e DMARC",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F169",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Conceitos Correlatos:<br>Honeypot (armadilha defensiva de monitoramento)<br>Defacement (pichação e desfiguração de sítios)",
+   "decisao": "OMITIDO",
+   "onde": "honeypot e defacement: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F170",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "A engenharia social ataca o fator humano mediante persuasão psicológica por má-fé para obter dados sigilosos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F171",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O ataque de força bruta visa adivinhar senhas por tentativa e erro contínuo e pode produzir negação de serviço.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F172",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O ataque de negação de serviço (DoS) afeta exclusivamente a disponibilidade de um serviço ou servidor.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F173",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O SYN Flooding explora o aperto de mão do TCP enviando tempestades de pacotes SYN com IPs forjados.",
+   "decisao": "OMITIDO",
+   "onde": "SYN flooding: detalhe de baixa incidência"
+  },
+  {
+   "n": "F174",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O DDoS coordena milhões de computadores zumbis organizados em botnets para desferir ataques massivos de saturação.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F175",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O IP Spoofing altera o endereço IP de origem nos pacotes de dados para ocultar o atacante ou burlar filtros de acesso.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F176",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O E-mail Spoofing forja o remetente no protocolo SMTP, gerando notificações de erro de e-mails não enviados.",
+   "decisao": "OMITIDO",
+   "onde": "e-mail spoofing e SPF/DKIM/DMARC: detalhe de baixa incidência"
+  },
+  {
+   "n": "F177",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "Os protocolos SPF, DKIM e DMARC operam em conjunto para validar e proteger os domínios contra e-mail spoofing.",
+   "decisao": "OMITIDO",
+   "onde": "e-mail spoofing e SPF/DKIM/DMARC: detalhe de baixa incidência"
+  },
+  {
+   "n": "F178",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O honeypot é uma armadilha tecnológica propositadamente vulnerável empregada para estudar táticas de criminosos.",
+   "decisao": "OMITIDO",
+   "onde": "honeypot e defacement: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F179",
+   "secao": "informatica/ataques-forca-bruta-dos-spoofing",
+   "obrigatoria": false,
+   "texto": "O defacement consiste na modificação visual hostil e desautorizada da página principal de um sítio na Internet.",
+   "decisao": "OMITIDO",
+   "onde": "honeypot e defacement: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F180",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Ameaças Avançadas e Fraudes Digitais",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F181",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Spear Phishing:<br>Ataque customizado com pesquisa prévia do alvo<br>Diferente de Phishing (massa) e Whaling (executivos)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F182",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Hoax (Boatos Virtuais):<br>Notícias falsas alarmantes em correntes<br>Não rouba senhas; gera desinformação",
+   "decisao": "OMITIDO",
+   "onde": "hoax: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F183",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Man-in-the-Middle:<br>Interceptação clandestina de tráfego entre partes<br>Neutralizado por criptografia e VPN",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F184",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Injeção de SQL (SQLi):<br>Comandos SQL inseridos em formulários sem validação<br>Mitigado por Consultas Parametrizadas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F185",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Defacement:<br>Pichação e alteração visual de sítios web",
+   "decisao": "OMITIDO",
+   "onde": "defacement e fraudes financeiras: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F186",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "Fraudes Financeiras:<br>Furto de Identidade (abertura de contas ilícitas)<br>Antecipação de Recursos (Golpe da Nigéria)",
+   "decisao": "OMITIDO",
+   "onde": "defacement e fraudes financeiras: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F187",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "O spear phishing é a modalidade de phishing hiperdirecionada a um indivíduo ou organização com base em pesquisa prévia.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F188",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "O hoax consiste em um boato alarmante em corrente que não instala vírus nem rouba senhas bancárias diretamente.",
+   "decisao": "OMITIDO",
+   "onde": "hoax: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F189",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "O ataque Man-in-the-Middle intercepta a comunicação entre duas pontas sem o conhecimento dos interlocutores legítimos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F190",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "O defacement é a alteração hostil e desautorizada do conteúdo visual da página principal de um portal web.",
+   "decisao": "OMITIDO",
+   "onde": "defacement: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F191",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "A Injeção de SQL aproveita a falta de validação de entradas para manipular diretamente o banco de dados da aplicação.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F192",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "A defesa primária e indispensável contra SQL Injection reside na implementação de Consultas Parametrizadas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F193",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "O furto de identidade compreende a apropriação de dados cadastrais alheios para abertura de contas e obtenção de crédito.",
+   "decisao": "OMITIDO",
+   "onde": "furto de identidade e antecipação de recursos: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F194",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "A fraude de antecipação de recursos promete premiação ou herança vultosa futura mediante adiantamento imediato de taxas.",
+   "decisao": "OMITIDO",
+   "onde": "furto de identidade e antecipação de recursos: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F195",
+   "secao": "informatica/golpes-mitm-sql-injection",
+   "obrigatoria": false,
+   "texto": "O Golpe da Nigéria é o arquétipo clássico da fraude de antecipação de recursos em ambiente de correio eletrônico.",
+   "decisao": "OMITIDO",
+   "onde": "furto de identidade e antecipação de recursos: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F196",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "Golpes de Engenharia Social",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F197",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "pescaria digital em massa",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F198",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "mensagens de texto SMS em celulares",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F199",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "redireciona para site falso mesmo digitando a URL certa",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F200",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "falsas centrais telefônicas com spoofing",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F201",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "iscas físicas e pen drives com curiosidade",
+   "decisao": "OMITIDO",
+   "onde": "baiting: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F202",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "caça à baleia contra autoridades e diretores",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F203",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O phishing scam utiliza mensagens fraudulentas com páginas clonadas para roubar credenciais confidenciais.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F204",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "Phishing não é uma linhagem de malware, mas sim uma técnica de fraude baseada em engenharia social.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F205",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O smishing é a aplicação do phishing por meio de mensagens de texto SMS em dispositivos móveis.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F206",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O pharming corrompe o serviço de resolução de nomes DNS, redirecionando o internauta mesmo com a URL correta digitada.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F207",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O pharming pode ocorrer por adulteração do arquivo hosts, invasão de modens Wi-Fi ou envenenamento de cache DNS.",
+   "decisao": "OMITIDO",
+   "onde": "vetores do pharming além do DNS e hosts: detalhe de baixa incidência"
+  },
+  {
+   "n": "F208",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O vishing emprega chamadas telefônicas de voz e falsificação de chamador para subtrair senhas bancárias.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F209",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O baiting explora a curiosidade e ganância abandonando mídias contaminadas com etiquetas sugestivas.",
+   "decisao": "OMITIDO",
+   "onde": "baiting: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F210",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "O whaling é a modalidade refinada de phishing focada exclusivamente na alta cúpula diretiva e ordenadores de despesas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F211",
+   "secao": "informatica/phishing-engenharia-social",
+   "obrigatoria": false,
+   "texto": "A conferência de certificados digitais SSL/TLS e a autenticação multifatorial são barreiras fundamentais contra golpes.",
+   "decisao": "OMITIDO",
+   "onde": "defesas contra golpes: seção de nota 9, sem espaço no orçamento"
+  },
+  {
+   "n": "F212",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Ataque Stallings",
+   "decisao": "OMITIDO",
+   "onde": "classificação de Stallings: seção de nota 6, sem espaço no orçamento"
+  },
+  {
+   "n": "F213",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Interrupção: fere Disponibilidade",
+   "decisao": "OMITIDO",
+   "onde": "classificação de Stallings: seção de nota 6, sem espaço no orçamento"
+  },
+  {
+   "n": "F214",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Interceptação: fere Confidencialidade",
+   "decisao": "OMITIDO",
+   "onde": "classificação de Stallings: seção de nota 6, sem espaço no orçamento"
+  },
+  {
+   "n": "F215",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Modificação: fere Integridade",
+   "decisao": "OMITIDO",
+   "onde": "classificação de Stallings: seção de nota 6, sem espaço no orçamento"
+  },
+  {
+   "n": "F216",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Fabricação: fere Autenticidade",
+   "decisao": "OMITIDO",
+   "onde": "classificação de Stallings: seção de nota 6, sem espaço no orçamento"
+  },
+  {
+   "n": "F217",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "A tríade clássica da segurança da informação é composta por Confidencialidade, Integridade e Disponibilidade (CID).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F218",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Confidencialidade garante sigilo contra acessos não autorizados; seu mecanismo tecnológico clássico é a criptografia.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F219",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Confiabilidade diz respeito à robustez operacional e estabilidade temporal, conceito que não se confunde com confidencialidade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F220",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Integridade preserva a exatidão, completeza e fidelidade original das informações, utilizando funções hash e somas de verificação.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F221",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Confidencialidade e integridade são atributos independentes: é plenamente possível violar um mantendo o outro ileso.",
+   "decisao": "OMITIDO",
+   "onde": "independência entre confidencialidade e integridade: seção de nota 6"
+  },
+  {
+   "n": "F222",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Disponibilidade garante acesso contínuo e tempestivo aos usuários autorizados, exigindo nobreaks, clusters redundantes e rotinas de backup.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F223",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "Autenticidade comprova a verdadeira identidade do emissor; quando somada à integridade, produz o efeito jurídico do não repúdio (irretratabilidade).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F224",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "O Hexagrama Parkeriano acrescenta à tríade clássica os princípios de Posse ou Controle e Utilidade.",
+   "decisao": "OMITIDO",
+   "onde": "hexagrama parkeriano: seção de nota 6, baixa incidência"
+  },
+  {
+   "n": "F225",
+   "secao": "informatica/seguranca-principios",
+   "obrigatoria": false,
+   "texto": "A classificação de Stallings mapeia os ataques: Interrupção afeta Disponibilidade, Interceptação afeta Confidencialidade, Modificação afeta Integridade e Fabricação afeta Autenticidade.",
+   "decisao": "OMITIDO",
+   "onde": "classificação de Stallings: seção de nota 6, sem espaço no orçamento"
+  },
+  {
+   "n": "F226",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Segurança da Informação",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F227",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Controles:\\nFísicos | Lógicos | Administrativos\\n(Preventivos, Detectivos, Corretivos)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F228",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Cadeia de Riscos:\\nAtivo possui Vulnerabilidade (interna)\\nAmeaça (externa) realiza Ataque\\nRisco avalia Probabilidade e Impacto\\nIncidente concretiza o dano",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F229",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Segurança da informação protege ativos físicos, eletrônicos e intelectuais contra acessos indevidos e interrupções ilícitas.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F230",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "O Decreto nº 12.572/2025 institui a PNSI (e revogou o 9.637/2018), abrangendo dados, ativos e processos, ambiente físico e eletrônico e pessoas.",
+   "decisao": "OMITIDO",
+   "onde": "controles e terminologia de riscos: seção de nota 1, menor incidência do tema (inclui decreto da PNSI não conferido)"
+  },
+  {
+   "n": "F231",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Controles físicos são obstáculos materiais como portas trancadas, cancelas, catracas, extintores e circuitos de CFTV.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F232",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Controles lógicos operam por software ou hardware com senhas, firewalls, listas de acesso, antivírus e criptografia.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F233",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "O enquadramento em controle físico ou lógico depende exclusivamente do recurso que está sendo protegido na ocorrência.",
+   "decisao": "OMITIDO",
+   "onde": "controles e terminologia de riscos: seção de nota 1, menor incidência do tema (inclui decreto da PNSI não conferido)"
+  },
+  {
+   "n": "F234",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Ativo é o bem de valor a ser protegido; vulnerabilidade é a falha interna pré-existente no ativo ou no processo.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F235",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Ameaça é o fator externo potencial que pode explorar vulnerabilidades para causar danos; risco é a probabilidade combinada com o impacto.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F236",
+   "secao": "informatica/seguranca-conceitos-controles",
+   "obrigatoria": false,
+   "texto": "Ataque é a tentativa executada de explorar a brecha; incidente de segurança é o resultado danoso consumado.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F237",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Hash — Resume a mensagem em tamanho fixo, sem volta — Muda por completo com um bit alterado",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F238",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Assinatura — Hash cifrado com a chave privada do emissor — Garante autenticidade, integridade e não repúdio",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F239",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Verificação — Usa a chave pública do emissor — Compara o hash recebido com o recalculado",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F240",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "MD5 e SHA-1 — Algoritmos antigos — Vulneráveis a colisões",
+   "decisao": "OMITIDO",
+   "onde": "MD5 e SHA-1: detalhe de baixa incidência"
+  },
+  {
+   "n": "F241",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "SHA-256 — Família SHA-2 — Padrão seguro atual",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F242",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Cadeia de custódia — Hash da mídia e da cópia — Prova que a cópia é idêntica",
+   "decisao": "OMITIDO",
+   "onde": "cadeia de custódia: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F243",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "A assinatura digital cifra o resumo hash do documento com a chave privada do emissor.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F244",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Quem verifica usa a chave pública do emissor e compara o hash recebido com o recalculado.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F245",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "A assinatura garante autenticidade, integridade e não repúdio, mas não garante confidencialidade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F246",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "O hash tem tamanho fixo, é determinístico e não permite reconstruir a mensagem.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F247",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Alterar um único bit da entrada muda completamente o hash, o chamado efeito avalanche.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F248",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "MD5 e SHA-1 são considerados inseguros por colisões; SHA-256 é o padrão atual.",
+   "decisao": "FUNDIDO",
+   "onde": "F241"
+  },
+  {
+   "n": "F249",
+   "secao": "informatica/assinatura-digital-hash",
+   "obrigatoria": false,
+   "texto": "Na perícia, hashes iguais da mídia original e da cópia provam que a cópia é idêntica.",
+   "decisao": "OMITIDO",
+   "onde": "cadeia de custódia: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F250",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "Identificação — Quem você diz ser? — Informar o nome de usuário",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F251",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "Autenticação — Prove que é você — Digitar a senha ou usar a digital",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F252",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "Autorização — O que você pode fazer? — Acesso de leitura a uma pasta",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F253",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "A ordem do controle de acesso é identificação, autenticação e autorização.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F254",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "Identificar é declarar quem é; autenticar é provar; autorizar é definir permissões.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F255",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "No controle discricionário, o dono do recurso decide quem acessa.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F256",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "No controle obrigatório, o sistema decide com base em rótulos de sigilo.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F257",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "No controle por papéis, as permissões dependem da função exercida.",
+   "decisao": "INCLUIDO",
+   "onde": "quadro"
+  },
+  {
+   "n": "F258",
+   "secao": "informatica/controle-acesso-classificacao",
+   "obrigatoria": false,
+   "texto": "A classificação da informação define o nível de proteção de cada dado.",
+   "decisao": "OMITIDO",
+   "onde": "modelos de controle de acesso e classificação: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F259",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Conhecimento — O que você sabe? — Senha, PIN, pergunta de segurança",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F260",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Posse — O que você tem? — *Token*, cartão inteligente, celular com código",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F261",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Inerência — O que você é? — Impressão digital, face, íris, voz",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F262",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Os três fatores de autenticação são conhecimento, posse e inerência.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F263",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Senha e PIN são fatores de conhecimento; *token* e cartão inteligente, de posse; biometria, de inerência.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F264",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Autenticação em dois fatores exige fatores de tipos diferentes, e não duas senhas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F265",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Autenticação multifator usa dois ou mais fatores de tipos distintos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 8"
+  },
+  {
+   "n": "F266",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Senhas de uso único (OTP) valem para uma só entrada ou por poucos segundos.",
+   "decisao": "OMITIDO",
+   "onde": "OTP e política de senhas: baixa incidência, sem espaço no orçamento"
+  },
+  {
+   "n": "F267",
+   "secao": "informatica/autenticacao",
+   "obrigatoria": false,
+   "texto": "Senhas longas, sem reaproveitamento entre serviços, dificultam a força bruta.",
+   "decisao": "OMITIDO",
+   "onde": "OTP e política de senhas: baixa incidência, sem espaço no orçamento"
+  }
+ ]
+}

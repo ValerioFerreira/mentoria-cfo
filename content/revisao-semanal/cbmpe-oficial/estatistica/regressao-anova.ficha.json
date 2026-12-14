@@ -1,0 +1,1398 @@
+{
+ "tema": "estatistica/regressao-anova",
+ "itens": 174,
+ "decisoes": [
+  {
+   "n": "F1",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Definição por Covariância** — `r = Cov(X, Y) / (sX · sY)` — Medida pura sem unidades dimensionais",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F2",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Intervalo de Variação** — `-1 ≤ r ≤ +1` — Valores fora do intervalo indicam erro de cálculo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F3",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Correlação Positiva** — `r > 0` — Variáveis aumentam conjuntamente",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F4",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Correlação Negativa** — `r < 0` — Uma variável aumenta enquanto a outra diminui",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F5",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Correlação Nula** — `r = 0` — Ausência de alinhamento linear (pode haver vínculo não-linear)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F6",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Invariância Linear** — `U = aX + b, V = cY + d` — Se `a · c > 0`, r mantém-se; se `a · c < 0`, r inverte sinal",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F7",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Conexão com Regressão** — `b = r · (sY / sX)` — O coeficiente angular b possui o mesmo sinal que r",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F8",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "**Causalidade** — Correlação não prova causa — Cuidado com correlações espúrias e variáveis ocultas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F9",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "O diagrama de dispersão é o gráfico bivariado fundamental para visualizar o padrão da relação entre duas grandezas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F10",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "O Coeficiente de Pearson (r) mede a força e o sentido da associação linear, assumindo valores no intervalo de −1 a +1.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F11",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "Valores de r próximos a +1 indicam associação positiva forte; próximos a −1 indicam associação negativa forte.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F12",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "Um coeficiente r = 0 indica apenas ausência de relação linear, não descartando dependências funcionais curvilíneas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F13",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "O coeficiente de correlação é simétrico: a correlação entre X e Y é idêntica à correlação entre Y e X.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F14",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "A multiplicação de X ou Y por constantes com mesmo sinal preserva r; constantes com sinais opostos invertem o sinal de r.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F15",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "Constantes somadas às variáveis (mudança de origem) não afetam o valor de r sob nenhuma hipótese.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F16",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "O coeficiente angular da reta de regressão b e o coeficiente de correlação r possuem obrigatoriamente o mesmo sinal.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F17",
+   "secao": "estatistica/correlacao-linear-pearson",
+   "obrigatoria": true,
+   "texto": "Correlação estatística mede covariabilidade, não implicando de per si relação de causalidade entre as variáveis.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F18",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Modelo Populacional** — `Yi = α + β·Xi + εi` — Relação linear teórica com termo estocástico",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F19",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Reta Estimada** — `Ŷi = a + b·Xi` — Estimativa amostral ajustada por MQO",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F20",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Inclinação b** — `b = [ΣXY - n·X̄·Ȳ] / [ΣX² - n·X̄²]` — Covariância sobre variância de X",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F21",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Intercepto a** — `a = Ȳ - b·X̄` — Valor previsto quando X é nulo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F22",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Ponto Médio** — `(X̄, Ȳ) pertence à reta` — A reta sempre intercepta as médias das variáveis",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F23",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Soma dos Resíduos** — `Σei = 0` — Resíduos somam zero no modelo com intercepto",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F24",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "**Reta pela Origem** — `b = ΣXY / ΣX²` — Intercepto zero; resíduos não somam, necessariamente, zero",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F25",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "A regressão linear simples modela a relação direcional assimétrica entre uma variável resposta Y e uma explicativa X.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F26",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "O critério do MQO minimiza a soma dos quadrados das distâncias verticais dos pontos observados até a reta ajustada.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F27",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "Os estimadores de MQO são BLUE (Melhores Estimadores Lineares Não Viesados) sob os pressupostos de Gauss-Markov.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F28",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "O coeficiente angular b possui o mesmo sinal do coeficiente de correlação r e é calculado por `b = r · (sY / sX)`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F29",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "O intercepto a é dado por `a = Ȳ - b · X̄`, garantindo que a reta de regressão passe sempre pelo centróide `(X̄, Ȳ)`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F30",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "No modelo clássico com intercepto, a soma dos resíduos ordinários é estritamente nula: `Σei = 0`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F31",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "No modelo com intercepto, a média dos valores ajustados coincide com a média dos valores observados: `Ȳ̂ = Ȳ`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F32",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "Os resíduos ordinários são ortogonais à variável explicativa X (`ΣXi · ei = 0`) e aos valores ajustados Ŷ.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F33",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "O estimador não viesado da variância do erro residual consome dois graus de liberdade: `s² = SQR / (n - 2)`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F34",
+   "secao": "estatistica/regressao-linear-simples-minimos-quadrados-ordinarios",
+   "obrigatoria": true,
+   "texto": "Na regressão pela origem (`Ŷ = b · X`), o coeficiente é `b = ΣXY / ΣX²` e a soma dos resíduos não é obrigatoriamente zero.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F35",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**Decomposição Quadrática** — `SQT = SQM + SQR` — SQT é sempre a soma das duas parcelas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F36",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**Tamanho da Amostra** — `n = GL_Total + 1` — O GL Total é sempre n - 1",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F37",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**Coeficiente de Determinação** — `R² = SQM / SQT` — Na regressão simples com intercepto, `R² = r²`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F38",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**R² Ajustado** — `R²aj = 1 - (QMR / QMT)` — É sempre menor ou igual ao R² comum",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F39",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**Estimador de σ²** — `s² = QMR = SQR / (n - 2)` — Divide pelos graus de liberdade dos resíduos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F40",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**Estatística F (Razão F)** — `F* = QMM / QMR` — Compara variância explicada com variância do erro",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F41",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "**Equivalência t e F** — `F = (t_b)²` — Teste F bilateral coincide com o teste t da inclinação",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F42",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "A Estimativa por Máxima Verossimilhança fornece estimadores de intercepto e inclinação idênticos aos do MQO sob normalidade dos erros.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F43",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "A EMV estima a variância residual dividindo por n, resultando em ligeiro viés que desaparece assintoticamente.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F44",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "A variação total decompõe-se ortogonalmente em Soma do Modelo e Soma dos Resíduos: `SQT = SQM + SQR`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F45",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "Na regressão linear simples com intercepto, a soma do modelo tem 1 grau de liberdade e os resíduos têm `n - 2` graus de liberdade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F46",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "O Coeficiente de Determinação (R²) mede a proporção da variação total explicada pela reta e varia de 0 a 1.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F47",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "Na regressão simples com intercepto, `R² = (r)²`, coincidindo com o quadrado do coeficiente de correlação de Pearson.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F48",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "O R² ajustado penaliza a inclusão de variáveis explicativas adicionais e é sempre menor ou igual ao R² convencional.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F49",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "O Quadrado Médio dos Resíduos `QMR = SQR / (n - 2)` é o estimador não viesado da variância dos erros estocásticos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F50",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "A Estatística F da regressão é calculada pela razão `F* = QMM / QMR` e segue distribuição F de Snedecor sob a hipótese nula `β = 0`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F51",
+   "secao": "estatistica/maxima-verossimilhanca-anova-coeficiente-determinacao",
+   "obrigatoria": true,
+   "texto": "Na regressão simples, a Estatística F da ANOVA é exatamente igual ao quadrado da estatística t da inclinação: `F = (t_b)²`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F52",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "**GL Tratamento** — `k − 1` — Quantidade de parâmetros independentes entre médias",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F53",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "**GL Erro** — `N − k` — Variabilidade independente interna residual",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F54",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "**Quadrado Médio do Erro** — `SQErro / (N − k)` — Estimador não tendencioso da variância residual σ²",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F55",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "**Estatística F** — `QMTrat / QMErro` — Razão de variâncias que testa a igualdade das médias",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F56",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "**Decisão de Rejeição** — `Fcalc > Ftab ou p < α` — Evidência contra a homogeneidade das populações",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F57",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "**Diferença Mínima (DMS)** — `q · √(QMErro / n)` — Limiar do teste de Tukey para separar pares desiguais",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F58",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "Os graus de liberdade satisfazem a identidade: GLTotal = GLTrat + GLErro, com GLTrat = k − 1, GLErro = N − k e GLTotal = N − 1.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F59",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "O Quadrado Médio é o quociente entre a soma de quadrados e seus graus de liberdade (QM = SQ / GL).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F60",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "O Quadrado Médio do Erro (QMErro) é o estimador não viesado da variância dos erros experimentais σ².",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F61",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "A estatística de teste F é dada pela razão F = QMTrat / QMErro.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F62",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "Sob H0, F segue a distribuição de Snedecor com k − 1 graus no numerador e N − k graus no denominador.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F63",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "Rejeita-se H0 quando o F calculado for superior ao F crítico tabelado ou quando o p-valor for menor que α.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F64",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "A rejeição de H0 indica apenas que alguma média difere, exigindo testes complementares de comparações múltiplas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F65",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "O Teste de Tukey compara todos os pares de médias, enquanto o Teste de Dunnett compara tratamentos contra um grupo controle.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F66",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "Em blocos casualizados, a variação total divide-se em tratamento, blocos e erro, decidindo-se as médias por FTrat.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F67",
+   "secao": "estatistica/graus-liberdade-estatistica-f-comparacoes-multiplas",
+   "obrigatoria": true,
+   "texto": "Com repetições desiguais, os graus de liberdade do erro continuam sendo N − k, ponderando-se SQTrat pelo tamanho ni de cada grupo.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F68",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "**Hipótese Nula (H0)** — `β = 0` (simples) ou `β1 = ... = βk = 0` — As variáveis explicativas não exercem efeito linear",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F69",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "**SQ do Modelo** — `Σ(Ŷi − Ȳ)²` — Variabilidade de Y capturada pela reta ajustada",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F70",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "**Estatística F** — `QMModelo / QMErro` — Teste de significância global do ajuste do modelo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F71",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "**Coeficiente R²** — `SQModelo / SQTotal` — Proporção da variância total explicada pelo modelo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F72",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "**R² Ajustado** — `1 − [(n−1)/(n−k−1)] · (1 − R²)` — Coeficiente corrigido contra a inflação de variáveis",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F73",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "**Cp de Mallows** — `(SQErro / QMErroCompleto) − n + 2p` — Critério de seleção: valores próximos de p indicam boa parcimônia",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F74",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "Na ANOVA da regressão, H0 estabelece que todos os coeficientes angulares são nulos, invalidando o uso do modelo linear.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F75",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "A soma de quadrados total decompõe-se perfeitamente em SQTotal = SQModelo + SQErro.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F76",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "Os graus de liberdade distribuem-se em k para o modelo, n − k − 1 para o erro e n − 1 para o total.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F77",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "Na regressão linear simples, o modelo possui sempre 1 grau de liberdade, e o erro possui n − 2 graus.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F78",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "A estatística de teste da regressão é calculada por F = QMModelo / QMErro.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F79",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "Rejeitar H0 indica que o modelo linear é estatisticamente significativo ao nível de significância adotado (não prova que a forma linear é a adequada).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F80",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "O Coeficiente de Determinação R² varia entre 0 e 1, medindo a fração da variância explicada pela reta.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F81",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "Na regressão simples, o módulo da correlação de Pearson é igual à raiz quadrada de R², com o sinal do coeficiente angular b.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F82",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "O R² comum nunca diminui ao incluir variáveis; por isso, usa-se o R² ajustado para comparar modelos com dimensões distintas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F83",
+   "secao": "estatistica/anova-regressao-linear-coeficientes-determinacao",
+   "obrigatoria": true,
+   "texto": "O critério Cp de Mallows auxilia na seleção de variáveis, considerando adequados os modelos em que Cp aproxima-se do número de parâmetros p.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F84",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "**Correlação Parcial** — `rXY,Z = (rXY - rXZ·rYZ) / √[(1-rXZ²)(1-rYZ²)]` — Desconta influência linear da variável Z",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F85",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "**Autocorrelação** — `rk = [Σ(Yt-Ȳ)(Yt-k-Ȳ)] / [Σ(Yt-Ȳ)²]` — Mede dependência temporal com defasagem k",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F86",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "**Soma de Constante** — `r(X + b, Y + d) = r(X, Y)` — Translação pura não altera a correlação",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F87",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "**Mesmo Sinal** — `r(aX, cY) = r(X, Y)` com `a·c > 0` — Mudança de unidade preserva r",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F88",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "**Sinais Contrários** — `r(aX, cY) = -r(X, Y)` com `a·c < 0` — Inverte exclusivamente o sinal algébrico",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F89",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "A correlação parcial mede a associação líquida entre duas variáveis após controlar uma terceira grandeza.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F90",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "A queda acentuada da correlação parcial em relação à simples indica relação espúria ou mediada pela variável de controle.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F91",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "Se a variável de controle for não correlacionada com as demais, a correlação parcial iguala-se à simples.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F92",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "A autocorrelação serial avalia a dependência linear de uma mesma série temporal defasada no tempo.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F93",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "A ausência de autocorrelação nos resíduos é pressuposto obrigatório para a validade dos testes da regressão.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F94",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "Adicionar ou subtrair constantes em X ou Y não modifica o coeficiente de Pearson.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F95",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "Multiplicar as variáveis por constantes com mesmo sinal preserva o valor de r.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F96",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "Multiplicar as variáveis por constantes com sinais opostos inverte o sinal algébrico de r.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F97",
+   "secao": "estatistica/correlacao-parcial-autocorrelacao",
+   "obrigatoria": false,
+   "texto": "A mudança de escala e origem agiliza cálculos manuais sem alterar o resultado final.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F98",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "**Graus de Liberdade do Erro** — `n − k − 1` (na simples: `n − 2`) — Parâmetro de referência da distribuição t de Student",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F99",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "**Erro Padrão de β** — `√(QMErro / Σ(Xi − X̄)²)` — Mede a dispersão amostral da inclinação da reta",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F100",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "**Intervalo de Confiança** — `b ± t(crítico) · sb` — Faixa de plausibilidade do verdadeiro parâmetro β",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F101",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "**Intervalo de Predição** — `Ŷ0 ± t(crítico) · sPred` — Faixa de incerteza de uma observação individual futura",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F102",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "**Estatística t** — `b / sb` — Testa a significância individual da variável regressora",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F103",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "**Identidade F e t** — `F = t²` — Equivalência exata entre teste global e individual na simples",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F104",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "Os coeficientes estimados da reta flutuam amostralmente, exigindo inferência sob a distribuição t de Student com n − 2 graus de liberdade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F105",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "O erro padrão do coeficiente angular é dado por sb = √(QMErro / Σ(Xi − X̄)²), diminuindo quando a dispersão de X aumenta.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F106",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "O erro padrão do intercepto cresce conforme a média da variável explicativa X̄ afasta-se da origem zero.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F107",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "O intervalo de confiança para o coeficiente angular estrutura-se como b ± t · sb; se o zero estiver contido no intervalo, não há efeito linear comprovado.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F108",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "O intervalo de predição individual contém o termo extra \"1 +\" dentro da raiz, sendo substancialmente mais largo do que o intervalo para a resposta média.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F109",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "A incerteza preditiva atinge seu valor mínimo exatamente quando a variável explicativa coincide com a média amostral (X0 = X̄).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F110",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "A estatística t de significância individual calcula-se por t = b / sb e possui rigorosamente o mesmo sinal do coeficiente angular b.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F111",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "O p-valor de um teste unilateral é a metade do p-valor do teste bilateral quando o sinal de t concorda com a hipótese alternativa; com sinal contrário, ele vale 1 menos essa metade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F112",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "Na regressão linear simples, vale a identidade matemática fundamental F = t², gerando conclusões inferenciais idênticas entre o teste global e o teste individual.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F113",
+   "secao": "estatistica/intervalos-confianca-regressao",
+   "obrigatoria": false,
+   "texto": "Na regressão múltipla, o teste F avalia o efeito conjunto de todas as variáveis, enquanto o teste t isola o impacto marginal de cada regressor.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F114",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "**Hipótese Nula H0** — `β1 = β2 = ... = βk = 0` — Testa o conjunto total dos regressores angulares",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F115",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "**Graus do Modelo** — `GL = p - 1 = k` — Igual à quantidade de variáveis explicativas",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F116",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "**Graus dos Resíduos** — `GL = n - p = n - k - 1` — Tamanho amostral deduzido de todos os parâmetros",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F117",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "**Estimador não Viciado de σ²** — `s² = QMR = SQR / (n - p)` — Considera os graus de liberdade residuais corretos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F118",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "**Estatística F Global** — `F* = QMM / QMR` — Compara dispersão do modelo contra ruído residual",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F119",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "Os coeficientes angulares de uma regressão múltipla medem efeitos marginais sob a hipótese de outras variáveis constantes (*ceteris paribus*).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F120",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "O teste global via ANOVA avalia a hipótese nula de que todas as inclinações populacionais são simultaneamente nulas (`H0: β1 = ... = βk = 0`).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F121",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "A hipótese alternativa estabelece que pelo menos um dos coeficientes difere de zero.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F122",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "A decomposição da variância obedece à equação `SQT = SQM + SQR`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F123",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "Os graus de liberdade distribuem-se em `p - 1` para o modelo, `n - p` para os resíduos e `n - 1` para a variação total (sendo p o total de parâmetros incluindo intercepto).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F124",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "Os quadrados médios são definidos por `QMM = SQM / (p - 1)` e `QMR = SQR / (n - p)`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F125",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "A Razão F segue distribuição F de Snedecor com `(p - 1, n - p)` graus de liberdade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F126",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "O estimador não viesado da variância do erro estocástico é o `QMR = SQR / (n - p)`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F127",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "A estimativa de máxima verossimilhança `SQR / n` (que alguns autores chamam de EQM) divide pelo número total de observações e é viciada em amostras finitas; nas tabelas de ANOVA, o quadrado médio do erro é o próprio QMR.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F128",
+   "secao": "estatistica/analise-variancia-anova-regressao-multipla",
+   "obrigatoria": false,
+   "texto": "O R² ajustado desconta o consumo de graus de liberdade e viabiliza a comparação entre modelos com números diferentes de regressores.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F129",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "**Modelo da ANOVA** — `yij = μ + αi + εij` — Decomposição linear em média geral, efeito do tratamento e erro",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F130",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "**Identidade Fundamental** — `SQTotal = SQTrat + SQErro` — Propriedade aditiva exata das somas de quadrados",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F131",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "**SQ do Tratamento** — `n · Σ(x̄i − x̿)²` — Dispersão entre médias dos grupos ponderada pelas repetições",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F132",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "**SQ do Erro** — `ΣΣ(xij − x̄i)²` — Variação residual interna dentro dos próprios tratamentos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F133",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "**Teste Não Paramétrico** — `Kruskal-Wallis` — Alternativa por postos quando falha a normalidade (supõe distribuições de mesma forma)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F134",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "A ANOVA de um fator compara simultaneamente as médias de três ou mais populações independentes.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F135",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "A hipótese nula estabelece que todas as médias populacionais são estritamente iguais entre si.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F136",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "A hipótese alternativa afirma que pelo menos uma média difere das demais.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F137",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "Os pressupostos inegociáveis para a validade do modelo são independência, normalidade e homoscedasticidade dos termos de erro residual.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F138",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "Tamanho amostral mínimo de 30 observações não é pressuposto da ANOVA.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F139",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "Quando as premissas paramétricas falham, o teste não paramétrico indicado é o teste de Kruskal-Wallis, que utiliza postos e segue qui-quadrado com g − 1 graus de liberdade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F140",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "Para comparação de dois grupos independentes sem normalidade, utiliza-se o teste de Mann-Whitney.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F141",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "A decomposição da variância desdobra a variação total em variação entre tratamentos e variação dentro dos grupos: SQTotal = SQTrat + SQErro.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F142",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "A soma de quadrados do tratamento deve obrigatoriamente ser multiplicada pelo número de observações n de cada grupo quando deduzida a partir das médias amostrais.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F143",
+   "secao": "estatistica/conceitos-fundamentais-somas-quadrados-anova",
+   "obrigatoria": false,
+   "texto": "Pelo atalho computacional, utiliza-se a constante de correção C = (Σx)² / N, facilitando os cálculos manuais em concurso.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 7"
+  },
+  {
+   "n": "F144",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "**Equação Matricial** — `y = Xβ + ε` — Estrutura vetorial para n observações e k regressores",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F145",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "**Estimador MQO** — `β̂ = (X'X)⁻¹X'y` — Vetor de parâmetros que minimiza a soma residual",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F146",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "**Matriz de Variâncias** — `Cov(β̂) = σ²(X'X)⁻¹` — Variâncias dos coeficientes na diagonal principal",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F147",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "**Matriz Chapéu (H)** — `H = X(X'X)⁻¹X'` — Operador de projeção ortogonal dos valores preditos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F148",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "**Graus de Liberdade do Erro** — `GL = n - (k + 1)` — Amostra total descontada de todos os parâmetros",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F149",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "A regressão múltipla envolve uma variável resposta Y e duas ou mais variáveis explicativas independentes.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F150",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "Os coeficientes angulares parciais medem o impacto isolado de cada regressor sob a condição de tudo o mais constante (*ceteris paribus*).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F151",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "O número mínimo de observações amostrais deve superar o número de regressores em pelo menos duas unidades: `n ≥ k + 2`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F152",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "A multicolinearidade refere-se à correlação linear forte entre variáveis independentes, tornando as estimativas instáveis ou impossíveis de calcular.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F153",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "Na formulação matricial `y = Xβ + ε`, a matriz de regressores X possui dimensão `n × (k + 1)`, com a primeira coluna formada inteiramente pelo número 1.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F154",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "O estimador clássico de MQO é dado pela relação matricial `β̂ = (X'X)⁻¹ · X'y`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F155",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "A matriz `X'X` só pode ser invertida se o seu determinante for não nulo (`det(X'X) ≠ 0`), o que exige ausência de dependência linear entre as colunas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F156",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "A matriz de covariâncias dos estimadores é `Cov(β̂) = σ² · (X'X)⁻¹`, permitindo calcular o desvio padrão de cada coeficiente.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F157",
+   "secao": "estatistica/regressao-linear-multipla-formulacao-matricial",
+   "obrigatoria": false,
+   "texto": "A Matriz Chapéu `H = X(X'X)⁻¹X'` projeta o vetor y nos valores ajustados `ŷ = H · y`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F158",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Especificação do Modelo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F159",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Subespecificação: Omissão de Variável",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F160",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Superespecificação: Variável Supérflua",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F161",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Forma Funcional Inadequada",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F162",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Estimadores Viesados: E(b) ≠ β",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F163",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Viés persiste mesmo em grandes amostras",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F164",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Estimadores Não Viesados: E(b) = β",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F165",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Variância Maior: Perda de Precisão",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F166",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Linearização via Logaritmos ou Polinômios",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F167",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Especificar o modelo compreende a escolha da forma matemática e das variáveis explicativas adequadas.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F168",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "A forma funcional pode ser identificada por meio de conhecimento teórico e diagramas de dispersão.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F169",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "Modelos não lineares nas variáveis, mas intrinsecamente lineares (como o exponencial e o potência), podem ser linearizados por transformações logarítmicas; os intrinsecamente não lineares não admitem essa transformação.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F170",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "A omissão de variáveis relevantes provoca viés sistemático nos estimadores dos coeficientes remanescentes.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F171",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "O viés da omissão decorre da correlação entre as variáveis incluídas e a variável excluída.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F172",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "A inclusão de variáveis irrelevantes preserva o caráter não viciado dos estimadores pontuais.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F173",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "A inclusão desnecessária inflaciona a variância dos estimadores e reduz a precisão das previsões.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  },
+  {
+   "n": "F174",
+   "secao": "estatistica/problema-especificacao-modelos-regressao",
+   "obrigatoria": false,
+   "texto": "A subespecificação é estatisticamente mais danosa do que a superespecificação.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 5"
+  }
+ ]
+}
