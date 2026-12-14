@@ -1,6 +1,6 @@
 # Temas de redação — revisão do dono
 
-Primeira leva, 08/12/2026: **15 temas AOCP + 10 Cebraspe, todos `DRAFT`**. Nenhum entra em simulado antes da sua aprovação.
+Primeira leva, 08/12/2026: **15 temas AOCP + 10 Cebraspe, todos aprovados pelo dono em 14/12/2026 (`APPROVED`)**.
 
 **Como aprovar:** troque `"status": "DRAFT"` por `"APPROVED"` no tema (ou me diga os números aprovados, recusados e a ajustar). Recusado vira `"RETIRED"`.
 
