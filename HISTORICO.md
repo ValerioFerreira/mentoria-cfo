@@ -834,3 +834,98 @@ Os sete arquivos `content/edital/pcpe/*.json` entregues antes tinham `where` inv
   mapeia Direitos Humanos + Legislação Estadual em Legislações PE; o Oficial não tem Direito Penal, Processo Penal e
   Processo Penal Militar e põe Direito e Gestão Financeira em Legislações PE; Direito Administrativo do Oficial tem itens
   sem material (licitações etc.). Decisões do dono.
+
+## 21. PDF único de revisão semanal do CFO BM (09–13/12/2026)
+
+Produto avulso pedido pelo dono: um PDF A4 com o edital inteiro do CBMPE Oficial em mapas mentais e cartões. O aluno lê tudo em 7 dias e recomeça toda semana até a prova. O estilo é o 2 · Prontidão, o produto é neutro (não cita plano, atividades nem o material-base) e a regra é qualidade acima do tamanho. Plano em `C:\Users\Administrador\.claude\plans\vamos-tentar-fazer-uma-quizzical-pelican-of-05ca5d72-d39f-4c8a-af1f-963a837d40d1.md`.
+
+**Decisões do dono:**
+- PC1 (10/12): 200 páginas lidas.
+- PC2 (10/12): aprovou o piloto (Atos administrativos, Legislações PE e Física) e mandou seguir a produção.
+- 13/12: "Pode passar de 215".
+
+**Ferramentas:**
+- `pipeline/revisao_semanal.py`:
+  - `orcamento`: o orçamento por disciplina e por tema, com o relatório `_orcamento.md`;
+  - `ficha`/`fichas`: a ficha de cada tema, com os itens a decidir (INCLUIDO, FUNDIDO ou OMITIDO);
+  - `leitor <tema> [--corrigir]`: o pacote de questões reais do tema e a correção do leitor-teste.
+- `pipeline/build_revisao.py`:
+  - `--amostra`;
+  - `--disciplinas … --temas … --saida`: mede cada tema em `material-pdf/revisao/_medidas/`;
+  - `--concurso CBMPE_OFICIAL`: a montagem.
+- `pipeline/validate_revisao.py`: esquema, orçamento até 110%, ficha completa, proposições completas, siglas, números ancorados, neutralidade, remissão e emoji.
+- `pipeline/revisao_roteiro.py`: o roteiro dos 7 dias.
+- Briefing de redator e leitor-teste: `pipeline/briefs/revisao-semanal.md`, com as "Lições do piloto".
+- Conteúdo: `content/revisao-semanal/cbmpe-oficial/<disc>/<tema>.md` e `.ficha.json`.
+- Remanejamentos e acréscimos: `_ajustes.json`, sempre com o motivo. O campo `acrescimo` é a soma dos deltas das disciplinas; a vaga `lingua-estrangeira` dá o mesmo delta a Inglês e Espanhol; o teto de trabalho é `MAX_EXTRA_PAGES = 30`.
+
+**Produção:** 13 disciplinas e 102 temas. Cada disciplina passou por redator (subagente), validador e leitor-teste.
+
+O leitor-teste é um agente independente. Ele lê só a página do tema, sem acervo, ficha, lei nem gabarito, responde às questões reais do banco ligadas ao tema e aponta as dúvidas de compreensão. A meta é ≥ 85% de questões respondíveis só pela página e nenhuma dúvida aberta, e todo tema com incidência a cumpriu.
+
+Os blocos de incidência zero ficaram isentos da taxa, mas tiveram as dúvidas resolvidas:
+- Direito Administrativo: licitações, processo administrativo e intervenção na propriedade;
+- Língua Portuguesa: redação oficial e nivelamento.
+
+Na 1ª leitura quase tudo reprovou: siglas sem desdobramento, variáveis sem nome e unidade, termos sem definição, exemplos de língua sem tradução e mapas apontando o cartão errado. As piores taxas:
+
+| Disciplina | 1ª leitura | Páginas a mais |
+|---|---|---|
+| Informática | 30–75% | +6 |
+| Biologia | 21–72% | +4,2 |
+| Química | 67–93% | +1,3 |
+| Língua Portuguesa | 69–100% | +0,85 |
+| Inglês e Espanhol | 56–95% | +1,5 na vaga |
+
+O problema dessas disciplinas é que as bancas cobram pontos muito dispersos.
+
+**Resultado:**
+- PDF: `material-pdf/revisao/cfo-bm.pdf` (fora do git), com 276 páginas no arquivo (capa, "Como usar", roteiro, sumário de 2 páginas e as duas línguas).
+- Leitura: **224 páginas lidas** por aluno (uma língua), cerca de 12,3 h na primeira leitura a 3,3 min/página.
+- Dias: entre 31,3 e 32,8 páginas, dentro de ±3. Cada dia mistura jurídicas, exatas, linguagens e natureza. Disciplina com mais de 13 páginas vira partes, nunca no meio de um tema, com a parte 1 antes da 2. Inglês e Espanhol ficam no mesmo dia e contam uma vez só.
+- O roteiro gravado está em `content/revisao-semanal/cbmpe-oficial/_roteiro.json`.
+
+**Correções de ferramenta no caminho:**
+- `check_citations.py`: passou a entender o ADCT e não lê mais duas vezes "art. X da Lei Y"; antes, a segunda leitura atribuía o artigo à lei mais citada.
+- Cache de leis (`pipeline/leis.py`): ganhou as Leis 8.745, 11.079, 13.460, 9.074, 10.741, 9.868, 9.882 e 7.347, a LINDB e as Leis 11.105, 11.445, 9.433, 12.651 e 9.985.
+- `build_revisao.py`: erro quando o tema pedido em `--temas` é desconhecido.
+- Template: a medida passou a ser tomada depois do `preview()`, e o tema partido entre páginas é medido pelos filhos.
+- Testes: `pipeline/tests/test_revisao_roteiro.py` (novo) e `test_revisao_semanal.py`.
+
+**Dúvidas de conteúdo para revisão humana** (nada disso mudou gabarito no leitor-teste):
+- **DC:**
+  - descanso semanal de dois dias (EC 141/2026), fora do texto porque não foi confirmado;
+  - não conferidos com a lei: Lei 15.371/2026 (licença-paternidade), LC 219/2025, ADI 7881, direitos políticos do português e posse do Governador em 6 de janeiro.
+- **DA:**
+  - ADI 2167 × ADI 1642 (aprovação da Assembleia para dirigentes de autarquia);
+  - Lei estadual 11.781/2000 fora do cache;
+  - prestação direta cobrada por taxa (posição doutrinária).
+- **DPM:**
+  - ADI 7555 (art. 232, § 3º);
+  - pena do art. 290, § 3º;
+  - art. 408 ainda remete ao art. 233, revogado;
+  - Súmula 172 do STJ, Tema 1200 do STF.
+- **LP:** mnemônico "CNA da PRII" no acervo.
+- **Química:** teor de etanol na gasolina (CNPE 9/2025 × 9/2026), deixado de fora.
+- **Informática:** Decreto 12.572/2025; atalhos e caminhos de menu escritos sem o acervo (Ctrl+Shift+→, Editor = F7, Shift+F3 no Impress, Ctrl+Shift+F4 no Writer, grupos das guias), conferidos de memória.
+- **Biologia:**
+  - classes de hemorragia pela 9ª edição do ATLS (a 10ª mudou a redação);
+  - escritos sem o acervo: Agenda 21, EIA/RIMA, valência ecológica, Patau e Edwards, condutas de desmaio, anafilaxia e corpo estranho no olho, vetor da filariose e transmissão da hanseníase.
+- **Acervo:** erros achados no piloto (Legislações PE, Física, óptica) a corrigir à parte, com OK.
+
+**Pendências:**
+- Distribuição: site, R2, venda ou carimbo. Só com OK do dono.
+- Revisão humana das dúvidas acima.
+- Commit, que ainda não foi feito; o trabalho está na branch `simulados`, misturado ao trabalho de outras sessões.
+
+**Avaliação por três revisores e correções (14/12/2026).**
+- Três agentes leram o PDF inteiro, cada um num terço e com uma lente transversal: jurídica, didática, e layout com exatas. Em seguida, criticaram os achados uns dos outros.
+- Resultado: 1 erro crítico (acumulação de cargos do militar estadual, art. 42, § 3º, da CF), 7 importantes (quase todos de layout) e cerca de 30 menores. Nenhuma conta errada e nenhum artigo inexistente.
+- Relatório e correções aplicadas: `content/revisao-semanal/cbmpe-oficial/_avaliacao/2026-12-14.md`; relatórios de cada rodada em `rodadas/`.
+- Correções:
+  - conteúdo e títulos;
+  - selo "Cai muito" recalculado para 33% pelos cartões que responderam questões reais;
+  - Estatística enxugada;
+  - no motor: acentos combinantes, faixa órfã, página quase vazia, quadros que continuam com o cabeçalho repetido, cabeçalho corrido e roteiro com as páginas de cada parte.
+- Montagem: 275 páginas no arquivo, 225 lidas, 0 erro no validador, 97 temas aprovados no leitor-teste mais os 5 isentos.
+- Ficam para o dono: a regra de prazos da Lei PE 11.781/2000, a divergência edital × incidência em processo administrativo e licitações, "a banca" sem nome e a posição do Nivelamento.
