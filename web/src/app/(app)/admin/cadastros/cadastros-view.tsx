@@ -17,7 +17,7 @@ import {
   X,
 } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useState, useTransition } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import { Alert, Badge, Button, Card, SectionTitle } from "@/components/ui";
 import {
   approveRegistration,
@@ -142,6 +142,12 @@ export function CadastrosView({
   const pendingList = entries.filter((e) => e.status === "PENDING");
   const approvedList = entries.filter((e) => e.status === "APPROVED");
   const rejectedList = entries.filter((e) => e.status === "REJECTED");
+
+  // O resultado (e a senha temporária) sai no topo: leva a tela até ele, já que o botão pode estar lá embaixo na lista
+  const statusRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (statusMessage) statusRef.current?.scrollIntoView({ block: "center" });
+  }, [statusMessage]);
 
   // Trava a rolagem do fundo quando qualquer modal estiver aberto
   useEffect(() => {
@@ -303,6 +309,7 @@ export function CadastrosView({
   return (
     <div className="space-y-6">
       {statusMessage && (
+        <div ref={statusRef}>
         <Alert tone={statusMessage.success ? "info" : "danger"}>
           <div className="space-y-2">
             <p className="font-semibold">{statusMessage.message}</p>
@@ -328,6 +335,7 @@ export function CadastrosView({
             )}
           </div>
         </Alert>
+        </div>
       )}
 
       {/* Tabs */}
@@ -400,7 +408,7 @@ export function CadastrosView({
       {/* Modal de Aprovação Inicial */}
       {selectedEntry && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[70] m-0 flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
           role="dialog"
           aria-modal="true"
           aria-labelledby="modal-aprovar-titulo"
@@ -587,7 +595,7 @@ export function CadastrosView({
       {/* Modal de Rejeição */}
       {rejectEntry && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[70] m-0 flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
           role="dialog"
           aria-modal="true"
           aria-labelledby="modal-rejeitar-titulo"
@@ -669,7 +677,7 @@ export function CadastrosView({
       {/* Modal de Renovar / Alterar Validade */}
       {validityEntry && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[70] m-0 flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
           role="dialog"
           aria-modal="true"
           aria-labelledby="modal-validade-titulo"
@@ -854,7 +862,7 @@ export function CadastrosView({
       {/* Modal de Reenviar E-mail com Nova Senha */}
       {resendEntry && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[70] m-0 flex items-center justify-center overflow-y-auto p-3 sm:p-6 bg-ink/80 backdrop-blur-sm animate-in fade-in duration-200"
           role="dialog"
           aria-modal="true"
           aria-labelledby="modal-reenvio-titulo"
@@ -903,9 +911,9 @@ export function CadastrosView({
                 </Alert>
               )}
 
-              <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3.5 text-xs text-amber-200 space-y-1.5">
+              <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3.5 text-xs text-text space-y-1.5">
                 <p className="font-bold flex items-center gap-1.5">
-                  <AlertCircle className="h-4 w-4 shrink-0 text-amber-400" />
+                  <AlertCircle className="h-4 w-4 shrink-0 text-amber-600" />
                   Atenção ao Redefinir a Senha:
                 </p>
                 <p className="text-[12px] leading-relaxed">
