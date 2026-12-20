@@ -30,6 +30,8 @@ import {
   type ValidityOption,
 } from "@/lib/admin/cadastros-actions";
 
+import { EmailModal } from "./email-modal";
+
 export interface PendingPlanRow {
   id: string;
   userId: string;
@@ -132,6 +134,9 @@ export function CadastrosView({
 
   // Modal de Reenvio de E-mail com Nova Senha
   const [resendEntry, setResendEntry] = useState<WaitlistRow | null>(null);
+
+  // Modal de Alteração de E-mail
+  const [emailEntry, setEmailEntry] = useState<WaitlistRow | null>(null);
 
   // Feedback geral, erro interno de modais e clipboard
   const [statusMessage, setStatusMessage] = useState<AdminActionResult | null>(null);
@@ -952,6 +957,17 @@ export function CadastrosView({
         </div>
       )}
 
+      {emailEntry && (
+        <EmailModal
+          entry={{ id: emailEntry.id, name: emailEntry.name, email: emailEntry.email, approved: emailEntry.status === "APPROVED" }}
+          onClose={() => setEmailEntry(null)}
+          onDone={(res) => {
+            setStatusMessage(res);
+            setEmailEntry(null);
+          }}
+        />
+      )}
+
       {/* Listagem */}
       {activeTab === "PLANS" ? (
         <section className="space-y-3" aria-labelledby="sec-planos">
@@ -1072,7 +1088,21 @@ export function CadastrosView({
                       </div>
 
                       <p className="text-xs text-muted flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <span>E-mail: <strong className="text-text">{e.email}</strong></span>
+                        <span>
+                          E-mail: <strong className="text-text">{e.email}</strong>{" "}
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setStatusMessage(null);
+                              setEmailEntry(e);
+                            }}
+                            disabled={isPending}
+                            aria-label={`Alterar e-mail de ${e.name}`}
+                            className="cursor-pointer font-semibold text-primary underline"
+                          >
+                            Alterar
+                          </button>
+                        </span>
                         <span>·</span>
                         <span>Usuário: <strong className="text-text">@{e.username}</strong></span>
                         <span>·</span>

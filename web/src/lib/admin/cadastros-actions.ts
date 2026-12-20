@@ -5,6 +5,7 @@ import { db } from "@/lib/db";
 import { requireAdmin } from "@/lib/auth/dal";
 import { hashPassword } from "@/lib/auth/password";
 import { approveWaitlistEntry } from "./approve-core";
+import { changeCustomerEmail } from "./change-email-core";
 import { generateTemporaryPassword, sendResendCredentialsEmail } from "@/lib/email";
 import { regeneratePlanForUser } from "@/lib/plan/regenerate";
 import { cancelContract } from "@/lib/commerce/contracts";
@@ -169,6 +170,24 @@ export async function updateAccessValidity(
     success: true,
     message: `Validade de ${entry.name} atualizada com sucesso: ${label}.`,
   };
+}
+
+/** Troca o e-mail do cadastro (conta, inscrição e contratação) e, se pedido, envia nova senha temporária ao endereço novo. */
+export async function changeRegistrationEmail(entryId: string, newEmail: string, sendCredentials: boolean): Promise<AdminActionResult> {
+  const admin = await requireAdmin();
+  let changed: Awaited<ReturnType<typeof changeCustomerEmail>>;
+  try {
+    changed = await changeCustomerEmail({ entryId, newEmail, actorId: admin.id });
+  } catch (err) {
+    if (err instanceof CommerceError) return { success: false, message: err.message };
+    console.error("Erro ao alterar e-mail do cadastro:", err instanceof Error ? err.message : "erro desconhecido");
+    return { success: false, message: "Não foi possível alterar o e-mail. Tente novamente." };
+  }
+  revalidatePath("/admin/cadastros");
+  const done = `E-mail de ${changed.name} alterado para ${changed.email}.`;
+  if (!sendCredentials || !changed.hasUser) return { success: true, message: done };
+  const sent = await resendTemporaryPassword(entryId);
+  return { ...sent, message: `${done} ${sent.message}` };
 }
 
 export async function resendTemporaryPassword(entryId: string): Promise<AdminActionResult> {

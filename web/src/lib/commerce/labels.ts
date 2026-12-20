@@ -38,6 +38,7 @@ export const AUDIT_LABEL: Record<string, string> = {
   ACCESS_REVIEW_NEEDED: "Estorno total: revisar acesso",
   OVERPAYMENT_DETECTED: "Pagamento excedente sinalizado",
   ACCESS_GRANTED: "Acesso liberado (até a prova, ou sem prazo se a data ainda não saiu)",
+  CUSTOMER_EMAIL_CHANGED: "E-mail do cadastro alterado",
   ACCESS_DEADLINE_SET: "Prazo do acesso definido pela data da prova",
   CONTEST_SETTING_UPDATED: "Concurso (categoria, data, preço) alterado",
   PARTNER_CREATED: "Parceiro cadastrado",
