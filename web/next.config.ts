@@ -6,6 +6,14 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/*": ["content/material/index.json", "content/acervo/_pdfs-index.json", "content/directive/anchors.json", "src/assets/fonts/*.ttf"],
   },
+  // /resumos passou a ser a página pública dos PDFs grátis (22/12/2026); o "Meus resumos" do aluno foi para /meus-resumos.
+  // Os PDFs continuam em /resumos-gratis/<arquivo>.pdf (links já divulgados).
+  async redirects() {
+    return [
+      { source: "/resumos-gratis", destination: "/resumos", permanent: false },
+      { source: "/resumos/:disciplina", destination: "/meus-resumos/:disciplina", permanent: false },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

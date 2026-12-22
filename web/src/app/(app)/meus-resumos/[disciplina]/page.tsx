@@ -8,12 +8,12 @@ import { requireUser } from "@/lib/auth/dal";
 import { getSubjectSummaries } from "@/lib/data/summaries";
 import { SUBJECT_NAME, subjectName } from "@/lib/ui-format";
 
-export async function generateMetadata({ params }: PageProps<"/resumos/[disciplina]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/meus-resumos/[disciplina]">): Promise<Metadata> {
   const { disciplina } = await params;
   return { title: SUBJECT_NAME[disciplina] ? `Resumos · ${SUBJECT_NAME[disciplina]}` : "Meus resumos" };
 }
 
-export default async function SubjectSummariesPage({ params }: PageProps<"/resumos/[disciplina]">) {
+export default async function SubjectSummariesPage({ params }: PageProps<"/meus-resumos/[disciplina]">) {
   const user = await requireUser();
   const { disciplina } = await params;
   if (!SUBJECT_NAME[disciplina]) notFound();
@@ -22,7 +22,7 @@ export default async function SubjectSummariesPage({ params }: PageProps<"/resum
 
   return (
     <div className="mx-auto max-w-3xl space-y-7">
-      <Link href="/resumos" className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted transition hover:text-text">
+      <Link href="/meus-resumos" className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted transition hover:text-text">
         <ArrowLeft className="h-4 w-4" aria-hidden />
         Meus resumos
       </Link>

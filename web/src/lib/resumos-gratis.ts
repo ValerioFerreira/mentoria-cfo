@@ -1,6 +1,6 @@
 /**
  * PDFs de revisão semanal gratuitos (mapas e resumos do edital inteiro, lidos em 7 dias e relidos toda semana), servidos na
- * página pública /resumos-gratis sem cadastro, sem carimbo e sem CPF (livre reprodução, decisão do dono).
+ * página pública /resumos (PDFs em /resumos-gratis/<arquivo>.pdf) sem cadastro, sem carimbo e sem CPF (livre reprodução, decisão do dono).
  * Gerados por pipeline/build_revisao.py --concurso <K> em material-pdf/revisao/<arquivo>.pdf; na produção, no R2 com a
  * chave material/revisao/<arquivo>.pdf (web/scripts/material-r2.ts --revisao).
  * Ao remontar um PDF: reenvie-o ao R2 e atualize aqui o tamanho e a versão (a versão troca o endereço e fura o cache).

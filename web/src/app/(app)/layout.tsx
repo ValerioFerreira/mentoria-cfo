@@ -34,7 +34,7 @@ const NAV: NavItem[] = [
   { href: "/revisao-semanal", label: "Revisão semanal", short: "Revisão", icon: "weekly", dot: true },
   { href: "/questoes", label: "Questões", icon: "quiz" },
   { href: "/simulados", label: "Simulados", icon: "simulado" },
-  { href: "/resumos", label: "Meus resumos", short: "Resumos", icon: "notes" },
+  { href: "/meus-resumos", label: "Meus resumos", short: "Resumos", icon: "notes" },
   { href: "/desempenho", label: "Desempenho", icon: "perf" },
   { href: "/pagamentos", label: "Pagamentos", icon: "billing" },
 ];

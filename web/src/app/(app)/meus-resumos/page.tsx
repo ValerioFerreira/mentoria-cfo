@@ -58,7 +58,7 @@ export default async function SummariesPage() {
             return (
               <li key={s.id} className="rise" style={{ "--i": Math.min(i, 12) } as CSSProperties}>
                 <Link
-                  href={`/resumos/${s.id}`}
+                  href={`/meus-resumos/${s.id}`}
                   className="card-hover group relative flex h-full items-center gap-4 overflow-hidden rounded-2xl border border-border bg-surface p-4 pl-6 shadow-card"
                 >
                   <span className="absolute inset-y-0 left-0 w-1.5" style={{ background: BLOCK_COLOR[s.block as "I" | "II" | "III"] }} aria-hidden />
