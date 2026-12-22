@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_revisao import CONTENT, SLUG, RevisaoError, load_medidas, load_theme  # noqa: E402
+from revisao_semanal import reuse, temas_spec, theme_file  # noqa: E402
 from revisao_semanal import DECISOES, ficha_items, theme_ids  # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -45,7 +46,7 @@ FORBIDDEN = [
 ]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-⛿✀-➿\U0001F000-\U0001F2FF]")
 WARN_PATTERNS = [
-    (r"\b(Instituto )?AOCP\b|\bCBMPE\b|\bCFO\b", "cita banca/concurso (o PDF deve servir sem contexto; confira)"),
+    (r"\b(Instituto )?AOCP\b|\bCBMPE\b|\bCFO\b|\bCebraspe\b|\bCESPE\b|\bPCPE\b|\bPMPE\b", "cita banca/concurso (o PDF deve servir sem contexto; confira)"),
 ]
 ORPHAN = re.compile(r"(?m)^\s*[-*]?\s*\*?\*?[A-ZÁ-Úa-zá-ú ]{2,30}\*?\*?:\s*\**\d+[\w%]*\**\.?\s*$")
 
@@ -76,13 +77,31 @@ def budget_for(contest: str, tid: str) -> float | None:
     return t["paginas"] if t else None
 
 
+def variant_origin(contest: str, tid: str) -> tuple[str, str] | None:
+    """Variante própria de um tema reaproveitado: o concurso tem arquivo com o mesmo id do tema do _temas.json/_reuso.json
+    (corte ou troca de cartões só para ele, sem mexer na origem, que serve aos PDFs já publicados). Seções e ficha são as
+    da origem; devolve (concurso, tema) de origem, já resolvido até o arquivo com seções."""
+    origin = reuse(contest).get(tid)
+    if not origin or not (CONTENT / SLUG.get(contest, contest.lower()) / f"{tid}.md").exists():
+        return None
+    spec = temas_spec(contest)
+    otid = next((t["reuso"].get("tema", tid) for t in spec["temas"] if t["id"] == tid), tid) if spec else tid
+    while otid in reuse(origin) and not (CONTENT / SLUG.get(origin, origin.lower()) / f"{otid}.md").exists():
+        nxt = reuse(origin)[otid]
+        sp = temas_spec(origin)
+        otid = next((t["reuso"].get("tema", otid) for t in sp["temas"] if t["id"] == otid), otid) if sp else otid
+        origin = nxt
+    return origin, otid
+
+
 def check_ficha(contest: str, tid: str, cards: int) -> tuple[list[str], list[str], dict]:
     errs, warns = [], []
     f = CONTENT / SLUG.get(contest, contest.lower()) / f"{tid}.ficha.json"
     if not f.exists():
-        return [f"falta {f.name} (rode revisao_semanal.py fichas {tid.split('/')[0]})"], [], {}
+        return [f"falta {f.name} (rode revisao_semanal.py fichas {tid.split('/')[0]}; variante: copie a ficha da origem e ajuste)"], [], {}
     data = json.loads(f.read_text(encoding="utf-8"))
-    current = ficha_items(tid, contest)
+    vo = variant_origin(contest, tid)
+    current = ficha_items(vo[1], vo[0]) if vo else ficha_items(tid, contest)
     dec = data.get("decisoes", [])
     if len(dec) != len(current):
         errs.append(f"ficha com {len(dec)} itens; a ficha atual tem {len(current)} (refaça o esqueleto e as decisões)")
@@ -101,7 +120,10 @@ def check_ficha(contest: str, tid: str, cards: int) -> tuple[list[str], list[str
         count[k] += 1
         onde = str(d.get("onde") or "").strip()
         if k == "OMITIDO":
-            if c["obrigatoria"]:
+            if c["obrigatoria"] and vo and "fora do edital" in onde.lower():
+                # variante: a seção é obrigatória no concurso de origem, mas o cartão saiu por estar fora do edital deste
+                warns.append(f"{n}: OMITIDO na variante, fora do edital ({c['secao']})")
+            elif c["obrigatoria"]:
                 errs.append(f"{n}: OMITIDO em seção obrigatória ({c['secao']})")
             if len(onde) < 8:
                 errs.append(f"{n}: OMITIDO sem motivo em 'onde'")
@@ -127,16 +149,17 @@ def validate_theme(contest: str, tid: str) -> tuple[list[str], list[str], dict]:
     except RevisaoError as e:
         return [str(e)], [], {}
     errs += th.errors
-    meta, body = th.meta, strip_fm((CONTENT / SLUG.get(contest, contest.lower()) / f"{tid}.md").read_text(encoding="utf-8"))
+    meta, body = th.meta, strip_fm(theme_file(contest, tid).read_text(encoding="utf-8"))
     for k in ("tema", "titulo", "disciplina", "paginas", "secoes"):
         if k not in meta:
             errs.append(f"front matter sem '{k}'")
-    if meta.get("tema") and meta["tema"] != tid:
+    vo = variant_origin(contest, tid)
+    if meta.get("tema") and meta["tema"] not in (tid, vo and vo[1]):
         errs.append(f"tema no front matter ({meta['tema']}) difere do arquivo ({tid})")
     orc = budget_for(contest, tid)
     if orc is not None and meta.get("paginas") != orc:
         errs.append(f"paginas = {meta.get('paginas')} no front matter; o orçamento do tema é {orc}")
-    want = {it["secao"] for it in ficha_items(tid, contest)}
+    want = {it["secao"] for it in (ficha_items(vo[1], vo[0]) if vo else ficha_items(tid, contest))}
     if meta.get("secoes") is not None and set(meta["secoes"]) != want:
         falta, sobra = sorted(want - set(meta["secoes"])), sorted(set(meta["secoes"]) - want)
         errs.append(f"secoes difere do tema (falta {falta}, sobra {sobra})")
@@ -155,6 +178,8 @@ def validate_theme(contest: str, tid: str) -> tuple[list[str], list[str], dict]:
         sem = sorted(set(range(1, th.cards + 1)) - refs)
         if sem:
             warns.append(f"cartões fora do mapa: {sem}")
+    for mm in re.finditer(r"(?m)^### (\d+)[.)]\s", body):  # a montagem já numera (auditoria do PCPE, 22/12/2026)
+        errs.append(f"título de cartão com número próprio (sai \"{mm.group(1)} {mm.group(1)}.\" no PDF): “{mm.group(0).strip()}”")
     if not re.search(r"(?m)^### Não confunda\s*$", body):
         errs.append("falta '### Não confunda'")
     if th.cards < 3:
@@ -189,7 +214,7 @@ def validate_theme(contest: str, tid: str) -> tuple[list[str], list[str], dict]:
     warns += fw
 
     # tamanho
-    med = load_medidas().get(tid)
+    med = load_medidas(contest).get(tid)
     info = {"cartoes": th.cards, "orcamento": orc, "medida": med and med["paginas"], **{k.lower(): v for k, v in count.items()}}
     if orc is not None:
         if not med:
@@ -216,7 +241,11 @@ def main() -> None:
     if not tids:
         raise SystemExit("informe <disc>, <disc>/<tema> ou --all")
     n_err = 0
+    reused = reuse(a.concurso)
     for tid in tids:
+        if tid in reused and not (base / f"{tid}.md").exists():
+            print(f"= {tid}: reaproveitado de {reused[tid]} (valide lá: --concurso {reused[tid]})")
+            continue
         if not (base / f"{tid}.md").exists():
             print(f"✗ {tid}: falta o arquivo")
             n_err += 1

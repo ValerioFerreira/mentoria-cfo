@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 5 · Quadro de missões · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: var(--ink); color: var(--on-ink); background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 32px 32px; }
+.top .btn-ghost { color: var(--on-ink); }
+.hero { text-align: center; padding: 40px 0 30px; position: relative; }
+.hero h1 { font-size: clamp(46px, 7vw, 92px); margin: 14px 0; }
+.hero h1 em { font-style: normal; color: var(--gold); }
+.hero p { color: var(--on-ink-muted); font-size: 19px; max-width: 34em; margin: 0 auto; }
+.hero .flame { width: 150px; margin: 0 auto 6px; animation: bob 3s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-8px); } }
+
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+.mission { background: var(--ink-2); border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 14px; position: relative; overflow: hidden; transition: border-color .2s ease, transform .2s ease; }
+.mission:hover { border-color: var(--gold); transform: translateY(-3px); }
+.mission::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: repeating-linear-gradient(-45deg, var(--primary) 0 9px, #fff 9px 18px); }
+.mission .lbl { font-family: var(--disp); font-weight: 700; letter-spacing: .18em; font-size: 13px; color: var(--on-ink-muted); text-transform: uppercase; margin-top: 6px; }
+.mission h2 { font-family: var(--disp); font-weight: 800; font-size: 54px; line-height: .9; color: var(--gold); }
+.mission .org { font-size: 14px; color: #c6cfda; min-height: 3em; }
+.ring { display: flex; align-items: center; gap: 14px; }
+.ring svg { width: 74px; height: 74px; flex: none; }
+.ring div { font-size: 14px; color: #c6cfda; line-height: 1.4; }
+.ring b { color: #fff; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.week span { height: 30px; border-radius: 6px; background: rgba(233,169,12,.18); border: 1px solid rgba(233,169,12,.35); display: grid; place-items: center; font: 700 11px/1 "Public Sans"; color: var(--gold); }
+.mission .btn { margin-top: auto; }
+
+.recruit { margin: 50px 0 20px; display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; background: var(--surface); color: var(--text); border-radius: 22px; padding: 32px 36px; position: relative; }
+.recruit h2 { font-size: clamp(32px, 4vw, 48px); }
+.recruit p { color: var(--muted); margin-top: 8px; max-width: 36em; }
+.recruit .list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.recruit .list span { background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; }
+.recruit .acts { display: grid; gap: 8px; text-align: center; }
+.recruit img { position: absolute; right: 30px; top: -78px; width: 110px; }
+footer.legal { color: var(--on-ink-muted); }
+.stick { display: none; }
+@media (max-width: 900px) {
+  .board { grid-template-columns: 1fr; }
+  .recruit { grid-template-columns: 1fr; } .recruit img { display: none; }
+  .stick { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; gap: 10px; padding: 10px 14px; background: var(--ink); border-top: 1px solid rgba(255,255,255,.15); }
+  .stick .btn { flex: 1; } .stick .btn-ghost { color: var(--on-ink); }
+  body { padding-bottom: 70px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+    <nav><a class="btn btn-ghost" href="/login">Entrar</a><a class="btn btn-gold" href="/concursos">Criar conta</a></nav>
+  </div>
+
+  <header class="hero">
+    <img class="flame" src="../../material/prontidao/mascote/chama/revisao.png" alt="">
+    <div class="kick">Quadro de missões · grátis</div>
+    <h1 class="disp">Sua revisão <em>da semana</em></h1>
+    <p>Escolha a sua missão e baixe o PDF: o edital inteiro em mapas e resumos, dividido em 7 dias de leitura. Sem cadastro, sem custo.</p>
+  </header>
+
+  <section class="board" aria-label="PDFs para baixar">
+    <article class="mission">
+      <div class="lbl">Missão 01 · Bombeiros</div>
+      <h2>CFO BM</h2>
+      <div class="org">Curso de Formação de Oficiais · Corpo de Bombeiros Militar de Pernambuco</div>
+      <div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="#e9a90c" stroke-width="4" stroke-dasharray="94.2" stroke-dashoffset="0" transform="rotate(-90 18 18)"/><text x="18" y="21.5" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="11" fill="#fff">100%</text></svg>
+        <div><b>13</b> disciplinas · <b>102</b> temas<br>271 páginas · 8,7 MB</div></div>
+      <div class="week"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+      <a class="btn btn-gold" href="#">Baixar o PDF</a>
+    </article>
+    <article class="mission">
+      <div class="lbl">Missão 02 · Bombeiros</div>
+      <h2>CFOA BM</h2>
+      <div class="org">Curso de Formação de Oficiais de Administração · Corpo de Bombeiros Militar de Pernambuco</div>
+      <div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="#e9a90c" stroke-width="4" stroke-dasharray="94.2" stroke-dashoffset="0" transform="rotate(-90 18 18)"/><text x="18" y="21.5" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="11" fill="#fff">100%</text></svg>
+        <div><b>9</b> disciplinas · <b>46</b> temas<br>137 páginas · 4,5 MB</div></div>
+      <div class="week"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+      <a class="btn btn-gold" href="#">Baixar o PDF</a>
+    </article>
+    <article class="mission">
+      <div class="lbl">Missão 03 · Polícia Militar</div>
+      <h2>CFO PM</h2>
+      <div class="org">Curso de Formação de Oficiais · Polícia Militar de Pernambuco</div>
+      <div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="#e9a90c" stroke-width="4" stroke-dasharray="94.2" stroke-dashoffset="0" transform="rotate(-90 18 18)"/><text x="18" y="21.5" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="11" fill="#fff">100%</text></svg>
+        <div><b>13</b> disciplinas · <b>85</b> temas<br>256 páginas · 8,0 MB</div></div>
+      <div class="week"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+      <a class="btn btn-gold" href="#">Baixar o PDF</a>
+    </article>
+  </section>
+
+  <section class="recruit">
+    <img src="../../material/prontidao/mascote/chama/missao-cumprida.png" alt="">
+    <div>
+      <h2 class="disp">Aliste-se no MentorIA</h2>
+      <p>A revisão mostra o edital; o MentorIA leva você por ele. Crie sua conta e receba o plano de estudos do seu concurso.</p>
+      <div class="list"><span>Plano dia a dia</span><span>Questões comentadas</span><span>Resumos analíticos</span><span>Desempenho × aprovados</span></div>
+    </div>
+    <div class="acts"><a class="btn btn-primary btn-lg" href="/concursos">Criar minha conta</a><span class="note">Já tem conta? <a href="/login">Entrar</a></span></div>
+  </section>
+
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</div>
+<div class="stick"><a class="btn btn-ghost" href="#">Baixar PDF</a><a class="btn btn-gold" href="/concursos">Criar conta</a></div>
+<a class="modelo-tag" href="index.html">Modelo 5 · Quadro de missões ↩</a>
+</body>
+</html>

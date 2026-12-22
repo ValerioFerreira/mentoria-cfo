@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 1 · Vitrine · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.hero { background: var(--ink); color: var(--on-ink); position: relative; overflow: hidden; padding-bottom: 120px; }
+.hero .top .btn-ghost { color: var(--on-ink); }
+.hero h1 { font-size: clamp(48px, 8vw, 96px); margin: 48px 0 18px; max-width: 16ch; }
+.hero h1 em { font-style: normal; color: var(--gold); display: block; }
+.hero p.lead { font-size: clamp(17px, 2vw, 20px); color: #c6cfda; max-width: 38em; }
+.hero p.lead b { color: #fff; }
+.hero .mascot { position: absolute; right: max(20px, calc(50% - 560px)); top: 110px; width: min(300px, 30vw); filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); }
+.hero .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.hero .chips span { border: 2px solid rgba(233,169,12,.6); color: var(--gold); border-radius: 999px; padding: 6px 14px; font-family: var(--disp); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 14px; }
+.hero .tape { position: absolute; left: -40px; right: -40px; bottom: 40px; height: 34px; transform: rotate(-2deg); background: repeating-linear-gradient(-45deg, var(--primary) 0 22px, #fff 22px 44px); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: -70px; position: relative; z-index: 2; }
+.card { background: var(--surface); border-radius: 18px; box-shadow: 0 18px 40px -18px rgba(14,27,46,.35); overflow: hidden; display: flex; flex-direction: column; transition: transform .2s ease; }
+.card:hover { transform: translateY(-4px); }
+.card .cover { background: var(--ink-2); padding: 22px 22px 0; display: flex; justify-content: center; }
+.card .cover img { width: 62%; border-radius: 6px 6px 0 0; box-shadow: 0 -6px 30px rgba(0,0,0,.4); }
+.card .body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.card .badge { align-self: flex-start; background: var(--gold); color: var(--ink); font-family: var(--disp); font-weight: 800; font-size: 22px; padding: 2px 10px; border-radius: 6px; }
+.card h3 { font-size: 17px; line-height: 1.3; }
+.card .btn { margin-top: auto; width: 100%; }
+
+.cta { margin: 60px auto 20px; background: var(--surface); border-radius: 22px; padding: 34px; display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; border: 2px solid var(--border); }
+.cta img { width: 120px; }
+.cta h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 6px; }
+.cta ul { list-style: none; display: grid; gap: 4px; color: var(--muted); }
+.cta ul li::before { content: "✓ "; color: var(--ok); font-weight: 800; }
+.cta .acts { display: grid; gap: 10px; text-align: center; }
+@media (max-width: 760px) { .card .cover img { width: 44%; } .cta { grid-template-columns: 1fr; text-align: center; } .cta img { margin: 0 auto; } .cta ul { justify-items: center; } .hero .mascot { display: none; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+      <nav><a class="btn btn-ghost" href="/login">Entrar</a><a class="btn btn-primary" href="/concursos">Criar conta</a></nav>
+    </div>
+    <div class="kick">Revisão semanal · PDF gratuito</div>
+    <h1 class="disp">O edital inteiro <em>em 7 dias</em></h1>
+    <p class="lead"><b>Mapas e resumos</b> de todas as disciplinas num só PDF, para ler na semana e <b>reler toda semana</b> até a prova. Escolha o seu concurso e baixe. Não precisa de cadastro.</p>
+    <div class="chips"><span>Sem login</span><span>Sem custo</span><span>Pode compartilhar</span></div>
+  </div>
+  <img class="mascot" src="../../material/prontidao/mascote/chama/revisao.png" alt="">
+  <div class="tape"></div>
+</header>
+
+<main class="wrap">
+  <section class="cards" aria-label="PDFs para baixar">
+    <article class="card">
+      <div class="cover"><img src="img/capa-cfo-bm.jpg" alt="Capa do PDF do CFO BM"></div>
+      <div class="body">
+        <span class="badge">CFO BM</span>
+        <h3>Curso de Formação de Oficiais · Corpo de Bombeiros Militar de Pernambuco</h3>
+        <div class="meta"><span><b>13</b> disciplinas</span><span><b>102</b> temas</span><span><b>271</b> páginas</span><span>PDF · 8,7 MB</span></div>
+        <a class="btn btn-primary" href="#">Baixar grátis</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="cover"><img src="img/capa-cfoa.jpg" alt="Capa do PDF do CFOA BM"></div>
+      <div class="body">
+        <span class="badge">CFOA BM</span>
+        <h3>Curso de Formação de Oficiais de Administração · Corpo de Bombeiros Militar de Pernambuco</h3>
+        <div class="meta"><span><b>9</b> disciplinas</span><span><b>46</b> temas</span><span><b>137</b> páginas</span><span>PDF · 4,5 MB</span></div>
+        <a class="btn btn-primary" href="#">Baixar grátis</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="cover"><img src="img/capa-cfo-pm.jpg" alt="Capa do PDF do CFO PM"></div>
+      <div class="body">
+        <span class="badge">CFO PM</span>
+        <h3>Curso de Formação de Oficiais · Polícia Militar de Pernambuco</h3>
+        <div class="meta"><span><b>13</b> disciplinas</span><span><b>85</b> temas</span><span><b>256</b> páginas</span><span>PDF · 8,0 MB</span></div>
+        <a class="btn btn-primary" href="#">Baixar grátis</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="cta">
+    <img src="../../material/prontidao/mascote/foco/missao.png" alt="">
+    <div>
+      <h2 class="disp">Quer ir além da revisão?</h2>
+      <ul>
+        <li>Plano de estudos montado dia a dia para o seu tempo</li>
+        <li>Questões da banca com comentário em cada alternativa</li>
+        <li>Resumos, bizus e acompanhamento do seu desempenho</li>
+      </ul>
+    </div>
+    <div class="acts">
+      <a class="btn btn-primary btn-lg" href="/concursos">Criar minha conta</a>
+      <span class="note">Já tem conta? <a href="/login">Entrar</a></span>
+    </div>
+  </section>
+
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</main>
+<a class="modelo-tag" href="index.html">Modelo 1 · Vitrine ↩</a>
+</body>
+</html>

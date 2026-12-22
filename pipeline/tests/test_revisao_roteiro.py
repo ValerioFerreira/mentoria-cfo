@@ -45,3 +45,18 @@ def test_roteiro_real_equilibrado_e_em_ordem():
         lst.sort()
         assert all(a[1] < b[1] for a, b in zip(lst, lst[1:]))  # parte 1 antes da parte 2
     assert set(FAMILIES) >= {d for d, _ in discs}
+
+
+def test_roteiro_gravado_e_mantido_enquanto_vale():
+    from revisao_roteiro import keep_saved
+    discs = [("direito-administrativo", [("da1", 10), ("da2", 10)]), ("matematica", [("m1", 8)])]
+    saved = {"dias": [{"partes": [{"disciplina": "direito-administrativo", "parte": 1, "de": 1, "temas": ["da1", "da2"]}]}]
+             + [{"partes": [{"disciplina": "matematica", "parte": 1, "de": 1, "temas": ["m1"]}]}] + [{"partes": []}] * 5}
+    assert keep_saved(saved, discs) is None  # dias fora da tolerância: planeja de novo
+    days = [[("direito-administrativo", 1, 2, ["da1"])], [("direito-administrativo", 2, 2, ["da2"])], [("matematica", 1, 1, ["m1"])]]
+    discs7 = discs + [(f"x{i}", [(f"x{i}t", 9.4)]) for i in range(4)]
+    saved = {"dias": [{"partes": [{"disciplina": d, "parte": i, "de": n, "temas": t} for d, i, n, t in dd]} for dd in days]
+             + [{"partes": [{"disciplina": f"x{i}", "parte": 1, "de": 1, "temas": [f"x{i}t"]}]} for i in range(4)]}
+    kept = keep_saved(saved, discs7)
+    assert kept is not None and [p.disc for p in kept[0]] == ["direito-administrativo"]
+    assert keep_saved(saved, discs7[:-1]) is None  # tema que saiu do PDF: planeja de novo

@@ -37,6 +37,7 @@ import re
 import sys
 from collections import defaultdict
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -48,9 +49,15 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 OUT_ROOT = CONTENT_DIR / "revisao-semanal"
-SLUG = {"CBMPE_OFICIAL": "cbmpe-oficial"}
+SLUG = {"CBMPE_OFICIAL": "cbmpe-oficial", "CBMPE_CFOA": "cbmpe-cfoa", "PMPE_OFICIAL": "pmpe-oficial",
+        "CBMPE_SOLDADO": "cbmpe-soldado", "PMPE_SOLDADO": "pmpe-soldado", "PCPE_AGENTE": "pcpe-agente"}
 MIN_PER_PAGE = 3.3  # leitura de revisão: mapa + cartões densos
 DEFAULT_PAGES = 200  # páginas lidas por aluno (uma língua estrangeira), sem capa/como usar/roteiro/sumário
+# total por concurso; CBMPE_CFOA = PROPOSTA de 14/12/2026: o menor total em que toda matéria recebe o necessário na
+# densidade do CFO BM, com os temas reaproveitados presos às páginas de origem;
+# aprovada pelo dono em 14/12/2026 ("Aprovo as 112")
+# CFHP (Soldados, 21/12/2026): o dono aprovou ~125 (BM) e ~105 (PM) com os temas prontos reaproveitados inteiros
+PAGES_BY_CONTEST = {"CBMPE_OFICIAL": 200.0, "CBMPE_CFOA": 112.0, "PMPE_OFICIAL": 205.0, "CBMPE_SOLDADO": 128.0, "PMPE_SOLDADO": 96.0, "PCPE_AGENTE": 180.0}  # PCPE (22/12/2026): proposta, sem aprovação do dono (175,98 lidas depois dos cortes da auditoria); CFHP BM: dono aceitou 134 lidas (21/12/2026); 128 e 96 depois dos cortes da auditoria do CFHP (21/12)
 CAPACITY = 50  # conceitos por página no padrão de suficiência (medido na amostra; ver CALIBRATION)
 CALIBRATION = {"tema": "direito-administrativo/atos-administrativos", "conceitos": 200, "paginas": 4.03, "conceitosPorPagina": 49.6}
 CONDENSE_MAX = 0.35  # teto: o PDF não passa de 35% das palavras das seções-fonte da disciplina
@@ -60,7 +67,8 @@ FRONT_PAGES = 6  # capa, como usar, roteiro dos 7 dias, sumário (aprox.)
 W_QUESTIONS, W_CONCEPTS = 0.55, 0.45
 W_THEME_INC, W_THEME_CONC = 0.6, 0.4
 THEME_FIXED = 0.4  # mapa do tema
-FLOOR_PAGES = 9.0
+FLOOR_PAGES = 9.0  # piso no total de 200 páginas (CFO BM); escala com o total (FLOOR_SHARE)
+FLOOR_SHARE = FLOOR_PAGES / DEFAULT_PAGES
 MANDATORY_SCORE = 50
 LANG_SLOT = ("lingua-inglesa", "lingua-espanhola")
 
@@ -79,6 +87,23 @@ NATURE = {
     "biologia": ("descritiva", 0.95, "estrutura → função em quadros; processos em sequência"),
     "lingua-inglesa": ("língua estrangeira", 0.85, "vocabulário e falsos cognatos em quadro, padrões com exemplo, roteiro de leitura"),
     "lingua-espanhola": ("língua estrangeira", 0.85, "vocabulário e falsos cognatos (heterosemánticos) em quadro, padrões com exemplo, roteiro de leitura"),
+    # CFOA (14/12/2026)
+    "direito-processual-penal-militar": ("lei seca", 1.10, "procedimento em sequência, prazos, competências e exceções do CPPM em quadro"),
+    "direitos-humanos": ("lei seca + doutrina", 1.05, "tratados com ano, estrutura e artigos-chave; gerações e características em quadro"),
+    "administracao": ("teoria e autores", 0.95, "autor → ideia central em quadro; modelos comparados lado a lado"),
+    "raciocinio-logico": ("exatas", 1.10, "regra ou tabela + quando usar + exemplo resolvido curto"),
+    # CFO PM (19/12/2026)
+    "direito-penal": ("lei seca + doutrina", 1.10, "institutos com a diferença entre si, tipos penais com núcleo, pena e exceção"),
+    "direito-processual-penal": ("lei seca + doutrina", 1.10, "procedimentos em sequência, prazos, competências e recursos em quadro"),
+    "direitos-garantias": ("lei seca", 1.10, "tratado ou lei com ano, o que define, direitos-chave, órgão e prazos em quadro"),
+    # CFHP (21/12/2026)
+    "historia-pe": ("descritiva", 0.95, "fatos com data, lugar, protagonistas, causa e consequência; linha do tempo e quadros comparativos"),
+    "atualidades": ("descritiva", 0.95, "fato com data, atores, números e por que importa; quadros comparativos"),
+    "dh-legislacao-extravagante": ("lei seca", 1.10, "lei com ano, o que define, condutas e penas, prazos e atuação policial em quadro"),
+    # Agente PCPE (22/12/2026)
+    "contabilidade-geral": ("exatas + normas", 1.10, "conceito + lançamento (débito/crédito) com exemplo numérico curto; estruturas e grupos em quadro; CPC com o que define"),
+    "legislacao-pcpe": ("lei seca", 1.15, "prazos, competências, penas disciplinares e requisitos em quadro; artigo sempre com o de quê"),
+    "legislacao-penal-especial": ("lei seca", 1.10, "lei com ano, condutas, penas, regras processuais e exceções em quadro"),
 }
 NAMES = {
     "legislacoes-pe": "Legislações PE", "direito-constitucional": "Direito Constitucional",
@@ -86,6 +111,14 @@ NAMES = {
     "lingua-portuguesa": "Língua Portuguesa", "informatica": "Informática", "matematica": "Matemática",
     "estatistica": "Estatística", "fisica": "Física", "quimica": "Química", "biologia": "Biologia",
     "lingua-inglesa": "Língua Inglesa", "lingua-espanhola": "Língua Espanhola",
+    "direito-processual-penal-militar": "Direito Processual Penal Militar", "direitos-humanos": "Direitos Humanos",
+    "administracao": "Administração", "raciocinio-logico": "Raciocínio Lógico",
+    "direito-penal": "Direito Penal", "direito-processual-penal": "Direito Processual Penal",
+    "direitos-garantias": "Direitos e Garantias Fundamentais",
+    "historia-pe": "História de Pernambuco", "atualidades": "Atualidades",
+    "dh-legislacao-extravagante": "Direitos Humanos e Legislação Extravagante",
+    "contabilidade-geral": "Contabilidade Geral", "legislacao-pcpe": "Legislação Estadual",
+    "legislacao-penal-especial": "Legislação Penal Extravagante",
 }
 
 
@@ -138,7 +171,94 @@ def banca(body: str) -> str:
 
 # ---------------------------------------------------------------- dados do concurso
 
+TEMAS_FILE = "_temas.json"
+REVISAO_QUESTOES = Path(__file__).parent / ".cache" / "revisao" / "questoes"  # web/scripts/revisao-questoes.ts
+
+
+def temas_spec(contest: str) -> dict | None:
+    """_temas.json: lista própria de temas do concurso cujo edital não está (todo) no acervo de seções (CFO PM: o edital
+    oficial cobra Direito Penal, Processo Penal e tratados que o acervo não tem). Cada tema é reaproveitado de outro
+    concurso ("reuso": {"concurso", "tema"}) ou novo, com "secoes": id de seção do acervo, "resumo:<trecho>" (resumo
+    analítico nosso) ou {"id": "lei:<nome>", "titulo", "itens": [...], "peso", "obrigatoria"} (texto legal do cache)."""
+    f = contest_dir(contest) / TEMAS_FILE
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+@lru_cache(maxsize=None)
+def summary_body(trecho: str) -> tuple[str, str]:
+    """(título, texto) do resumo analítico de um trecho."""
+    f = CONTENT_DIR / "summaries" / f"{trecho.rsplit('/', 1)[0]}.json"
+    s = next((s for s in json.loads(f.read_text(encoding="utf-8"))["segments"] if s["id"] == trecho), None)
+    if not s:
+        raise SystemExit(f"resumo:{trecho}: trecho sem resumo em {f}")
+    return s["fingerprint"]["startTopic"], s["analytic"]
+
+
+def source_items(sec: dict) -> tuple[list[str], list[str], str]:
+    """(linhas do mapa, itens para fixar, texto-fonte) de uma seção do tema, seja qual for a fonte."""
+    sid = sec["id"]
+    if sid.startswith("lei:"):
+        return [], list(sec["itens"]), ""
+    if sid.startswith("resumo:"):
+        body = summary_body(sid[len("resumo:"):])[1]
+        heads = [h.strip() for h in re.findall(r"(?m)^### (.+)$", body) if h.strip() != "Para fixar"]
+        return heads, para_fixar(body), body
+    rs = read_section(sid)
+    body = rs[1] if rs else ""
+    return mapa_linhas(body), para_fixar(body), body
+
+
+def law_concepts(item: str) -> int:
+    """Conceitos reunidos num item de `lei:`: ele descreve um ponto do edital inteiro, não uma proposição como o "Para
+    fixar"; cada parte separada por ponto e vírgula, vírgula, dois-pontos ou × conta um conceito."""
+    return len([p for p in re.split(r"[;,:×]", re.sub(r"\([^)]*\)", "", item)) if p.strip()])
+
+
+def own_data(contest: str, spec: dict) -> dict:
+    """contest_data a partir do _temas.json. Incidência das seções novas: questões da disciplina na prova × parcela do peso;
+    peso = `expected` do trecho no concurso indicado em "pesoDe" (resumo) ou o declarado (lei). Obrigatória = nota ≥ 50
+    (percentil do peso entre as seções novas da disciplina) ou declarada."""
+    contests = json.loads((CONTENT_DIR / "contests.json").read_text(encoding="utf-8"))
+    exam = {**contests[contest]["exam"], **spec.get("questoes", {})}
+    imp, idx = importance(), load_index()
+    themes = []
+    for k, t in enumerate(spec["temas"]):
+        disc, secs = t["id"].split("/")[0], []
+        for raw in t.get("secoes", []):
+            s = {"id": raw} if isinstance(raw, str) else dict(raw)
+            sid = s["id"]
+            mapa, fix, body = source_items(s)
+            tre = [sid[len("resumo:"):]] if sid.startswith("resumo:") else idx.get(sid, {}).get("trechos", [])
+            exp = lambda c: sum((imp.get(x, {}).get("contests", {}).get(c, {}).get("expected") or 0) for x in tre)  # noqa: E731
+            base = exp(contest) or exp(spec.get("pesoDe", ""))
+            s.update(titulo=s.get("titulo") or (summary_body(tre[0])[0] if sid.startswith("resumo:") else idx.get(sid, {}).get("titulo", sid)),
+                     trechos=tre, fixar=sum(map(law_concepts, fix)) if sid.startswith("lei:") else len(fix), mapa=len(mapa),
+                     palavras=len(body.split()), peso=float(s.get("peso") or base or 0))
+            secs.append(s)
+        themes.append({"id": t["id"], "disciplina": disc, "titulo": t.get("titulo", t["id"]), "ordem": k, "secoes": secs,
+                       "reuso": t.get("reuso"), "questoesExtra": t.get("questoes", {})})
+    by_disc: dict[str, list[dict]] = defaultdict(list)
+    for th in themes:
+        by_disc[th["disciplina"]] += th["secoes"]
+    for disc, secs in by_disc.items():
+        known = [s["peso"] for s in secs if s["peso"]]
+        mean = sum(known) / len(known) if known else 1.0
+        for s in secs:
+            s["peso"] = s["peso"] or mean
+        tot = sum(s["peso"] for s in secs) or 1.0
+        rank = sorted(s["peso"] for s in secs)
+        for s in secs:
+            s["incidencia"] = round(exam.get(disc, 0) * s["peso"] / tot, 4)
+            s["score"] = max(1, round(100 * sum(x <= s["peso"] for x in rank) / len(rank)))
+            if "obrigatoria" in s:
+                s["score"] = max(s["score"], MANDATORY_SCORE) if s["obrigatoria"] else min(s["score"], MANDATORY_SCORE - 1)
+    return {"themes": themes, "exam": exam, "total": contests[contest]["totalQuestions"]}
+
+
 def contest_data(contest: str) -> dict:
+    spec = temas_spec(contest)
+    if spec:
+        return own_data(contest, spec)
     pdfs = json.loads((ACERVO_DIR / "_pdfs.json").read_text(encoding="utf-8"))
     contests = json.loads((CONTENT_DIR / "contests.json").read_text(encoding="utf-8"))
     if contest not in pdfs["concursos"]:
@@ -169,6 +289,78 @@ def contest_data(contest: str) -> dict:
     return {"themes": themes, "exam": contests[contest]["exam"], "total": contests[contest]["totalQuestions"]}
 
 
+# ---------------------------------------------------------------- reaproveitamento entre concursos
+
+REUSE_FILE = "_reuso.json"
+REUSE_CEIL = 1.8  # teto dos temas novos num concurso com reaproveitamento (× o necessário na densidade de referência)
+
+
+def contest_dir(contest: str) -> Path:
+    return OUT_ROOT / SLUG.get(contest, contest.lower())
+
+
+def reuse(contest: str) -> dict[str, str]:
+    """{tema: concurso de origem} dos temas reaproveitados de outro concurso (_reuso.json): o tema tem exatamente as
+    mesmas seções lá, já passou pelo leitor-teste e é lido da pasta de origem (sem cópia: a correção vale para os dois)."""
+    spec = temas_spec(contest)
+    if spec:
+        return {t["id"]: t["reuso"]["concurso"] for t in spec["temas"] if t.get("reuso")}
+    f = contest_dir(contest) / REUSE_FILE
+    if not f.exists():
+        return {}
+    r = json.loads(f.read_text(encoding="utf-8"))
+    return {t: r["origem"] for t in r.get("temas", [])}
+
+
+def theme_file(contest: str, tid: str, ext: str = ".md") -> Path:
+    """Arquivo do tema no concurso; tema reaproveitado sem arquivo próprio vem da pasta do concurso de origem."""
+    own = contest_dir(contest) / f"{tid}{ext}"
+    origin = reuse(contest).get(tid)
+    if own.exists() or not origin:
+        return own
+    spec = temas_spec(contest)  # no _temas.json o tema pode ter outro id na origem (ex.: ECA em Direitos e Garantias)
+    src = next((t["reuso"].get("tema", tid) for t in spec["temas"] if t["id"] == tid), tid) if spec else tid
+    return theme_file(origin, src, ext)
+
+
+def write_reuse(contest: str, origin: str) -> dict:
+    """Temas do concurso com o MESMO id (= mesmas seções no _pdfs.json) e texto pronto no concurso de origem."""
+    mine = [t["id"] for t in contest_data(contest)["themes"]]
+    theirs = {t["id"] for t in contest_data(origin)["themes"]}
+    temas = [t for t in mine if t in theirs and (contest_dir(origin) / f"{t}.md").exists()]
+    out = {"origem": origin, "geradoEm": date.today().isoformat(),
+           "regra": "mesmo id de tema = mesmas seções do acervo; texto aprovado no leitor-teste do concurso de origem",
+           "temas": temas}
+    contest_dir(contest).mkdir(parents=True, exist_ok=True)
+    (contest_dir(contest) / REUSE_FILE).write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return out
+
+
+def reused_pages(contest: str) -> dict[str, float]:
+    """Páginas fixas dos temas reaproveitados = o orçamento com que foram escritos (front matter `paginas`)."""
+    from validate_material import parse_front_matter
+    out = {}
+    for tid in reuse(contest):
+        f = theme_file(contest, tid)
+        if not f.exists():  # tema ainda em escrita no concurso de origem: vale o orçamento gravado lá
+            out[tid] = origin_budget(reuse(contest)[tid], f)
+            continue
+        meta, _, _ = parse_front_matter(f.read_text(encoding="utf-8").replace("\r\n", "\n"))
+        out[tid] = float(meta.get("paginas") or 0)
+    return out
+
+
+def origin_budget(origin: str, f: Path) -> float:
+    """Páginas do tema no _orcamento.json do concurso de origem (o arquivo do tema ainda não existe)."""
+    tid = "/".join(f.with_suffix("").parts[-2:])
+    orc = json.loads((contest_dir(origin) / "_orcamento.json").read_text(encoding="utf-8"))
+    for d in orc["disciplinas"].values():
+        for t in d.get("temas_orc", []):
+            if t["id"] == tid:
+                return float(t["paginas"])
+    raise SystemExit(f"{tid}: sem arquivo e sem orçamento em {origin}")
+
+
 # ---------------------------------------------------------------- orçamento
 
 def allocate(weights: dict[str, float], total: float, step: float = 0.5, floor: dict[str, float] | None = None,
@@ -182,13 +374,12 @@ def allocate(weights: dict[str, float], total: float, step: float = 0.5, floor: 
     out = {k: 0 for k in weights}
     while True:  # fixa no teto (antes) ou no piso quem passaria dele; o resto vai pela proporção
         left = units - sum(out[k] for k in weights if k not in free_w)
-        if not free_w:  # todos presos: a sobra volta a quem está no piso, pelo peso
+        if not free_w:  # todos presos: a sobra vai, pelo peso, por cima do piso de quem ainda não está no teto
             free_w = {k: weights[k] for k in weights if k not in hi or out[k] < hi[k]}
-            for k in free_w:
-                left += out[k]
-                out[k] = 0
+            extra = left
+            left += sum(out[k] for k in free_w)
             sw = sum(free_w.values()) or 1.0
-            raw = {k: left * w / sw for k, w in free_w.items()}
+            raw = {k: out[k] + extra * w / sw for k, w in free_w.items()}
             break
         sw = sum(free_w.values()) or 1.0
         raw = {k: left * w / sw for k, w in free_w.items()}
@@ -211,11 +402,17 @@ def cover_weight(s: dict) -> float:
     return (s["fixar"] + s["mapa"]) * (1.0 if s["score"] >= MANDATORY_SCORE else OPTIONAL_SHARE)
 
 
-def budget(contest: str = "CBMPE_OFICIAL", pages: float = DEFAULT_PAGES) -> dict:
+def budget(contest: str = "CBMPE_OFICIAL", pages: float | None = None) -> dict:
+    pages = pages or PAGES_BY_CONTEST.get(contest, DEFAULT_PAGES)
+    floor_pages = round(FLOOR_SHARE * pages * 2) / 2
+    fixed = reused_pages(contest)
     data = contest_data(contest)
     by_disc: dict[str, list[dict]] = defaultdict(list)
     for th in data["themes"]:
         by_disc[th["disciplina"]].append(th)
+    own = temas_spec(contest) is not None
+    # no _temas.json o reaproveitado vem sem seções: as páginas de origem dão os conceitos (capacidade de referência)
+    whole = {d: round(sum(fixed[t["id"]] for t in ths), 2) for d, ths in by_disc.items() if own and all(t["id"] in fixed for t in ths)}
     disc = {}
     for d, ths in by_disc.items():
         secs = [s for th in ths for s in th["secoes"]]
@@ -227,6 +424,12 @@ def budget(contest: str = "CBMPE_OFICIAL", pages: float = DEFAULT_PAGES) -> dict
                    "obrigatorias": len(obr), "palavrasFonte": sum(s["palavras"] for s in secs),
                    "teto": math.floor(sum(s["palavras"] for s in secs) * CONDENSE_MAX / WORDS_PER_PAGE * 2) / 2,
                    "necessarias": round(cob * NATURE[d][1] / CAPACITY + THEME_FIXED * len(ths), 1)}
+        if own:
+            fx = sum(fixed.get(t["id"], 0) for t in ths)
+            novos = [t for t in ths if t["id"] not in fixed]
+            cfx = sum(max(fixed[t["id"]] - THEME_FIXED, 0) for t in ths if t["id"] in fixed) * CAPACITY / NATURE[d][1]
+            disc[d].update(cobrir=round(cob + cfx), conceitos=disc[d]["conceitos"] + round(cfx), teto=999.0, paginasReaproveitadas=round(fx, 2),
+                           necessarias=round(fx + cob * NATURE[d][1] / CAPACITY + THEME_FIXED * len(novos), 1))
     # a vaga da língua estrangeira: o aluno lê uma das duas; a vaga usa a mais exigente das duas
     slots = [d for d in disc if d not in LANG_SLOT]
     langs = [d for d in LANG_SLOT if d in disc]
@@ -245,7 +448,32 @@ def budget(contest: str = "CBMPE_OFICIAL", pages: float = DEFAULT_PAGES) -> dict
         weights[s] = (W_QUESTIONS * qs + W_CONCEPTS * cs) * nat[1]
         why[s] = {"parcelaQuestoes": round(qs, 4), "parcelaCobrir": round(cs, 4), "natureza": nat[0], "fator": nat[1],
                   "peso": round(weights[s], 4)}
-    alloc = allocate(weights, pages, 0.5, {s: FLOOR_PAGES for s in slots}, {s: val(s, "teto") for s in slots})
+    # Concurso com temas reaproveitados: a disciplina recebe ao menos as páginas reaproveitadas + o necessário dos temas
+    # novos na densidade de referência (CAPACITY) e no máximo REUSE_CEIL × esse necessário; sem reaproveitamento, a regra
+    # de sempre (piso geral e teto de condensação).
+    def need(s: str) -> float:
+        ds = langs if s == "lingua-estrangeira" else [s]
+        return max(sum(fixed[t["id"]] if t["id"] in fixed else
+                       sum(cover_weight(x) for x in t["secoes"]) * NATURE[d][1] / CAPACITY + THEME_FIXED for t in by_disc[d])
+                   for d in ds)
+
+    def floor_of(s: str) -> float:
+        return max(floor_pages, math.ceil(need(s) * 2) / 2) if fixed else floor_pages
+
+    def ceil_of(s: str) -> float:
+        if not fixed:
+            return val(s, "teto")
+        ds = langs if s == "lingua-estrangeira" else [s]
+        fx = max(sum(fixed.get(t["id"], 0) for t in by_disc[d]) for d in ds)
+        return max(floor_of(s), min(val(s, "teto"), math.floor((fx + (need(s) - fx) * REUSE_CEIL) * 2) / 2))
+    # disciplina toda reaproveitada (_temas.json) fica com as páginas de origem, fora do rateio; o resto divide o que sobra
+    prontas = {s: max(whole[d] for d in (langs if s == "lingua-estrangeira" else [s])) for s in slots
+               if all(d in whole for d in (langs if s == "lingua-estrangeira" else [s]))}
+    livres = [s for s in slots if s not in prontas]
+    if own:  # sem piso geral: a disciplina recebe ao menos o reaproveitado + o necessário dos temas novos
+        floor_pages = 0.0
+    resto = round((pages - sum(prontas.values())) * 2) / 2
+    alloc = {**prontas, **allocate({s: weights[s] for s in livres}, resto, 0.5, {s: floor_of(s) for s in livres}, {s: ceil_of(s) for s in livres})}
     calc = dict(alloc)
     for s, dv in disc_adjustments(contest).items():  # remanejamento manual entre disciplinas (soma zero)
         if s not in alloc:
@@ -256,20 +484,25 @@ def budget(contest: str = "CBMPE_OFICIAL", pages: float = DEFAULT_PAGES) -> dict
         for d in (langs if s == "lingua-estrangeira" else [s]):
             out_disc[d] = {**disc[d], "nome": NAMES.get(d, d), "paginas": p, "minutos": round(p * MIN_PER_PAGE),
                            "vaga": s, **why[s], **({"paginasCalculadas": calc[s]} if calc[s] != p else {}), "natureza": NATURE[d][0], "fator": NATURE[d][1], "pagina": NATURE[d][2],
-                           "temas_orc": themes_for(by_disc[d], contest, d, calc[s], p)}
+                           "temas_orc": themes_for(by_disc[d], contest, d, calc[s], p, fixed)}
     lidas = sum(v["paginas"] for d, v in out_disc.items() if d != "lingua-espanhola")
     nec = sum(v["necessarias"] for d, v in out_disc.items() if d != "lingua-espanhola")
     arquivo = sum(v["paginas"] for v in out_disc.values()) + FRONT_PAGES
     return {"concurso": contest, "geradoEm": date.today().isoformat(), "paginasLidas": lidas, "paginasArquivo": arquivo,
             "horasLeitura": round(lidas * MIN_PER_PAGE / 60, 1), "minPorPagina": MIN_PER_PAGE, "necessariasEstimadas": round(nec),
-            "calibracao": CALIBRATION,
+            "calibracao": CALIBRATION, "reaproveitados": {t: {"origem": o, "paginas": fixed[t]} for t, o in reuse(contest).items()},
             "regras": {"pesoQuestoes": W_QUESTIONS, "pesoConceitos": W_CONCEPTS, "fracaoNaoObrigatoria": OPTIONAL_SHARE,
                        "capacidadeConceitosPorPagina": CAPACITY, "temaIncidencia": W_THEME_INC, "temaConceitos": W_THEME_CONC,
-                       "mapaDoTema": THEME_FIXED, "pisoDisciplina": FLOOR_PAGES, "tetoCondensacao": CONDENSE_MAX, "palavrasPorPagina": WORDS_PER_PAGE, "secaoObrigatoria": MANDATORY_SCORE},
+                       "mapaDoTema": THEME_FIXED, "pisoDisciplina": floor_pages, "tetoCondensacao": CONDENSE_MAX, "palavrasPorPagina": WORDS_PER_PAGE, "secaoObrigatoria": MANDATORY_SCORE},
             "disciplinas": dict(sorted(out_disc.items(), key=lambda kv: -kv[1]["paginas"]))}
 
 
-def budget_themes(ths: list[dict], pages: float) -> list[dict]:
+def budget_themes(ths: list[dict], pages: float, fixed: dict[str, float] | None = None) -> list[dict]:
+    """Reparte as páginas da disciplina entre os temas; os reaproveitados (`fixed`) mantêm as páginas de origem e os
+    demais dividem o resto pela regra de sempre."""
+    fixed = {t["id"]: fixed[t["id"]] for t in ths if fixed and t["id"] in fixed}
+    pages_free = pages - sum(fixed.values())
+    all_ths, ths = ths, [t for t in ths if t["id"] not in fixed]
     inc_t = sum(s["incidencia"] for th in ths for s in th["secoes"]) or 1.0
     cob_t = sum(cover_weight(s) for th in ths for s in th["secoes"]) or 1.0
     w = {}
@@ -277,34 +510,36 @@ def budget_themes(ths: list[dict], pages: float) -> list[dict]:
         inc = sum(s["incidencia"] for s in th["secoes"])
         cob = sum(cover_weight(s) for s in th["secoes"])
         w[th["id"]] = W_THEME_INC * inc / inc_t + W_THEME_CONC * cob / cob_t
-    free = max(pages - THEME_FIXED * len(ths), 0.5 * len(ths))
-    al = allocate(w, free * 2, 0.5)  # meias páginas sobre o dobro = quartos de página
+    free = max(pages_free - THEME_FIXED * len(ths), 0.5 * len(ths))
+    al = allocate(w, free * 2, 0.5) if ths else {}  # meias páginas sobre o dobro = quartos de página
     out = []
-    for th in sorted(ths, key=lambda t: t["ordem"]):
+    for th in sorted(all_ths, key=lambda t: t["ordem"]):
         inc = sum(s["incidencia"] for s in th["secoes"])
         cob = sum(cover_weight(s) for s in th["secoes"])
         con = sum(s["fixar"] + s["mapa"] for s in th["secoes"])
-        p = round(THEME_FIXED + al[th["id"]] / 2, 2)
+        p = fixed[th["id"]] if th["id"] in fixed else round(THEME_FIXED + al[th["id"]] / 2, 2)
         out.append({"id": th["id"], "titulo": th["titulo"], "paginas": p, "incidencia": round(inc, 3),
                     "parcelaIncidencia": round(inc / inc_t, 3), "conceitos": con, "cobrir": round(cob),
                     "parcelaCobrir": round(cob / cob_t, 3), "secoes": len(th["secoes"]),
                     "obrigatorias": [s["id"] for s in th["secoes"] if s["score"] >= MANDATORY_SCORE],
-                    "cobrirPorPagina": round(cob / p, 1) if p else None})
+                    "cobrirPorPagina": round(cob / p, 1) if p else None, **({"reaproveitado": True} if th["id"] in fixed else {})})
     diff = round(pages - sum(t["paginas"] for t in out), 2)  # sobra do arredondamento em quartos
-    if diff and out:
-        big = max(out, key=lambda t: t["paginas"])
+    novos = [t for t in out if not t.get("reaproveitado")]
+    if diff and novos:
+        big = max(novos, key=lambda t: t["paginas"])
         big["paginas"] = round(big["paginas"] + diff, 2)
     return out
 
 
-def themes_for(ths: list[dict], contest: str, disc: str, calculated: float, final: float) -> list[dict]:
+def themes_for(ths: list[dict], contest: str, disc: str, calculated: float, final: float,
+               fixed: dict[str, float] | None = None) -> list[dict]:
     """Disciplina remanejada SEM ajuste de tema: os temas são repartidos de novo sobre o total final (temas ainda não
     escritos). Com ajuste de tema: parte do cálculo original e os deltas dos temas somam o remanejamento."""
     f = OUT_ROOT / SLUG.get(contest, contest.lower()) / "_ajustes.json"
     has_theme = f.exists() and any(t.split("/")[0] == disc for t in json.loads(f.read_text(encoding="utf-8")).get("temas", {}))
     if final != calculated and not has_theme:
-        return budget_themes(ths, final)
-    return apply_adjustments(budget_themes(ths, calculated), contest, disc, round(final - calculated, 2))
+        return budget_themes(ths, final, fixed)
+    return apply_adjustments(budget_themes(ths, calculated, fixed), contest, disc, round(final - calculated, 2))
 
 
 MAX_EXTRA_PAGES = 30.0  # PC1: ~215 páginas; o dono liberou passar de 215 em 13/12/2026 (teto de trabalho ~230)
@@ -386,7 +621,9 @@ def budget_md(b: dict) -> str:
         L.append(f"| {v['nome']}{alt}{aj} | {v['paginas']:g} | {v['minutos']} | {v['necessarias']:g} | {v['questoes']} | "
                  f"{v['parcelaQuestoes']:.1%} | {v['conceitos']} ({v['conceitosObrigatorios']}) | {v['cobrir']} | {v['parcelaCobrir']:.1%} | "
                  f"{v['natureza']} (×{v['fator']:g}) | {v['temas']} | {v['secoes']} ({v['obrigatorias']}) |")
-    L += ["", "*Língua Inglesa e Língua Espanhola dividem uma vaga (o aluno lê só a sua); a vaga usa a mais exigente das duas.*", ""]
+    if any(v["vaga"] == "lingua-estrangeira" for v in b["disciplinas"].values()):
+        L += ["", "*Língua Inglesa e Língua Espanhola dividem uma vaga (o aluno lê só a sua); a vaga usa a mais exigente das duas.*"]
+    L.append("")
     for d, v in b["disciplinas"].items():
         L += [f"## {v['nome']} — {v['paginas']:g} págs. (~{v['minutos']} min)", "",
               f"Justificativa: {v['questoes']} questões ({v['parcelaQuestoes']:.1%} da prova); {v['conceitos']} conceitos, "
@@ -422,8 +659,7 @@ def ficha(pid: str, contest: str = "CBMPE_OFICIAL") -> str:
          f"Seções com nota ≥ {MANDATORY_SCORE} não admitem OMITIDO.", ""]
     n = 0
     for s in sorted(th["secoes"], key=lambda s: -s["incidencia"]):
-        rs = read_section(s["id"])
-        body = rs[1] if rs else ""
+        mapa, fix, body = source_items(s)
         tag = " · **OBRIGATÓRIA**" if s["score"] >= MANDATORY_SCORE else ""
         L += [f"## {s['titulo']} (`{s['id']}`)", "",
               f"Nota {s['score']} · incidência {s['incidencia']:.3f} questão · {s['palavras']} palavras{tag}", ""]
@@ -431,12 +667,12 @@ def ficha(pid: str, contest: str = "CBMPE_OFICIAL") -> str:
         if bc:
             L += ["**Como a banca cobra:** " + " ".join(bc.split()), ""]
         L.append("**Mapa da seção**")
-        for m in mapa_linhas(body):
+        for m in mapa:
             n += 1
             L.append(f"- [F{n}] {m}")
         L.append("")
         L.append("**Para fixar**")
-        for f in para_fixar(body):
+        for f in fix:
             n += 1
             L.append(f"- [F{n}] {f}")
         L.append("")
@@ -449,9 +685,8 @@ def ficha_items(pid: str, contest: str = "CBMPE_OFICIAL") -> list[dict]:
     th = next(t for t in data["themes"] if t["id"] == pid)
     out, n = [], 0
     for s in sorted(th["secoes"], key=lambda s: -s["incidencia"]):
-        rs = read_section(s["id"])
-        body = rs[1] if rs else ""
-        for tipo, items in (("mapa", mapa_linhas(body)), ("fixar", para_fixar(body))):
+        mapa, fix, _ = source_items(s)
+        for tipo, items in (("mapa", mapa), ("fixar", fix)):
             for t in items:
                 n += 1
                 out.append({"n": f"F{n}", "secao": s["id"], "tipo": tipo, "texto": t, "obrigatoria": s["score"] >= MANDATORY_SCORE})
@@ -469,7 +704,7 @@ def theme_ids(disc: str, contest: str = "CBMPE_OFICIAL") -> list[str]:
 def write_fichas(disc: str, contest: str = "CBMPE_OFICIAL") -> list[str]:
     FICHAS_CACHE.mkdir(parents=True, exist_ok=True)
     out = []
-    for pid in theme_ids(disc, contest):
+    for pid in [t for t in theme_ids(disc, contest) if t not in reuse(contest)]:
         (FICHAS_CACHE / (pid.replace("/", "__") + ".md")).write_text(ficha(pid, contest), encoding="utf-8")
         sk = OUT_ROOT / SLUG.get(contest, contest.lower()) / f"{pid}.ficha.json"
         if not sk.exists():
@@ -487,6 +722,32 @@ QUESTOES_PDF = Path(__file__).parent / ".cache" / "acervo" / "questoes" / "_pdf.
 READER_MIN = 0.85
 
 
+def own_questions(pid: str, contest: str, cap: int, seen: set[str]) -> list[dict]:
+    """Questões do banco de um tema do _temas.json: as dos trechos dos resumos e as de "questoes" ({"trechos": [...],
+    "regex": "..."}); múltipla escolha real antes (AOCP primeiro), no máximo ceil(cap / fontes) + 1 por trecho."""
+    th = next(t for t in contest_data(contest)["themes"] if t["id"] == pid)
+    extra = th.get("questoesExtra") or {}
+    tre = [s["id"][len("resumo:"):] for s in th["secoes"] if s["id"].startswith("resumo:")] + extra.get("trechos", [])
+    rx = re.compile(extra["regex"], re.I) if extra.get("regex") else None
+    fora = set(extra.get("fora", []))  # questões de outro assunto que o trecho ou a regex puxou
+    pool = []
+    for f in sorted(REVISAO_QUESTOES.glob("*.json")):
+        pool += json.loads(f.read_text(encoding="utf-8"))
+    def rank(q: dict) -> tuple:
+        b = q["banca"].upper()
+        return (2 if "MENTORIA" in b else 0 if "AOCP" in b else 1, q["tipo"] != "MULTIPLA_ESCOLHA", -(q["ano"] or 0), q["id"])
+    groups: dict[str, list[dict]] = defaultdict(list)
+    for q in pool:
+        if q["temFigura"] or q["id"] in seen or q["id"] in fora:
+            continue
+        if q["trecho"] in tre:
+            groups[q["trecho"]].append(q)
+        elif rx and rx.search(" ".join([q["enunciado"], q["textoBase"] or "", q["assunto"] or ""])):
+            groups["regex"].append(q)
+    per = math.ceil(cap / max(len(groups), 1)) + 1
+    return [q for g in sorted(groups) for q in sorted(groups[g], key=rank)[:per * (3 if g == "regex" else 1)]]
+
+
 def leitor_pack(pid: str, cap: int = 40, contest: str = "CBMPE_OFICIAL") -> dict:
     bank = {q["id"]: q for q in json.loads(QUESTOES_PDF.read_text(encoding="utf-8"))["questoes"]}
     ids: list[str] = []
@@ -495,6 +756,8 @@ def leitor_pack(pid: str, cap: int = 40, contest: str = "CBMPE_OFICIAL") -> dict
         if f.exists():
             ids += [x["id"] for x in json.loads(f.read_text(encoding="utf-8")).get("questoes", [])]
     qs = [bank[i] for i in dict.fromkeys(ids) if i in bank and not bank[i].get("temFigura") and bank[i].get("status") == "APPROVED"]
+    if temas_spec(contest):
+        qs += own_questions(pid, contest, cap, {q["id"] for q in qs})
     if len(qs) > cap:  # amostra determinística espalhada pelas seções
         step = len(qs) / cap
         qs = [qs[int(k * step)] for k in range(cap)]
@@ -525,6 +788,9 @@ def leitor_corrigir(pid: str) -> dict:
         raise SystemExit(f"falta {rf}")
     r = json.loads(rf.read_text(encoding="utf-8"))
     resp = {x["id"]: x for x in r.get("respostas", [])}
+    # questão de outro assunto que o trecho ou a regex puxou (o leitor marca "foraDoTema"): sai da nota (anexo do CFHP)
+    fora = [q for q in gab if (resp.get(q) or {}).get("foraDoTema")]
+    gab = {q: g for q, g in gab.items() if q not in fora}
     ok, falhas = 0, []
     for qid, g in gab.items():
         x = resp.get(qid)
@@ -535,7 +801,7 @@ def leitor_corrigir(pid: str) -> dict:
                            "respondivel": bool(x and x.get("respondivel")), "falta": x and x.get("falta")})
     abertas = [c for c in r.get("compreensao", []) if not c.get("resolvida")]
     taxa = ok / len(gab) if gab else 0
-    return {"tema": pid, "questoes": len(gab), "certasPelaPagina": ok, "taxa": round(taxa, 3),
+    return {"tema": pid, "questoes": len(gab), "foraDoTema": fora, "certasPelaPagina": ok, "taxa": round(taxa, 3),
             "aprovado": taxa >= READER_MIN and not abertas, "duvidasAbertas": abertas, "falhas": falhas}
 
 
@@ -544,7 +810,10 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     o = sub.add_parser("orcamento")
     o.add_argument("--concurso", default="CBMPE_OFICIAL")
-    o.add_argument("--paginas", type=float, default=DEFAULT_PAGES)
+    o.add_argument("--paginas", type=float, default=None, help="total de páginas lidas (padrão: PAGES_BY_CONTEST)")
+    ru = sub.add_parser("reuso", help="grava _reuso.json: temas com as mesmas seções e texto pronto em outro concurso")
+    ru.add_argument("--concurso", required=True)
+    ru.add_argument("--de", default="CBMPE_OFICIAL")
     f = sub.add_parser("ficha")
     f.add_argument("tema")
     f.add_argument("--concurso", default="CBMPE_OFICIAL")
@@ -558,6 +827,12 @@ def main() -> None:
     lt.add_argument("--corrigir", action="store_true")
     lt.add_argument("--concurso", default="CBMPE_OFICIAL")
     a = ap.parse_args()
+    if a.cmd == "reuso":
+        r = write_reuse(a.concurso, a.de)
+        print(f"{len(r['temas'])} temas reaproveitados de {a.de}:")
+        for t in r["temas"]:
+            print("  " + t)
+        return
     if a.cmd == "leitor":
         r = leitor_corrigir(a.tema) if a.corrigir else leitor_pack(a.tema, a.max, a.concurso)
         print(json.dumps(r, ensure_ascii=False, indent=1))

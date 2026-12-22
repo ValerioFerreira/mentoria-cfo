@@ -19,13 +19,23 @@ from dataclasses import dataclass, field
 DAYS = 7
 MAX_PART = 13.0  # páginas por disciplina num mesmo dia (acima disso, a disciplina é dividida)
 TOLERANCE = 3.0
+PART_SHARE = 0.6  # parte de disciplina de no máximo 60% da média do dia (o teto MAX_PART vale nos PDFs longos)
 FAMILIES = {
     "direito-constitucional": "juridica", "direito-administrativo": "juridica", "legislacoes-pe": "juridica",
     "direito-penal-militar": "juridica", "lingua-portuguesa": "linguagens", "lingua-inglesa": "linguagens",
     "lingua-espanhola": "linguagens", "matematica": "exatas", "estatistica": "exatas", "informatica": "exatas",
     "fisica": "natureza", "quimica": "natureza", "biologia": "natureza",
+    # CFOA
+    "direito-processual-penal-militar": "juridica", "direitos-humanos": "juridica", "raciocinio-logico": "exatas",
+    "administracao": "gestao",
+    # CFO PM
+    "direito-penal": "juridica", "direito-processual-penal": "juridica", "direitos-garantias": "juridica",
+    # CFHP
+    "historia-pe": "humanas", "atualidades": "humanas", "dh-legislacao-extravagante": "juridica",
+    # Agente PCPE
+    "contabilidade-geral": "gestao", "legislacao-pcpe": "juridica", "legislacao-penal-especial": "juridica",
 }
-FAMILY_ORDER = ["juridica", "exatas", "linguagens", "natureza"]
+FAMILY_ORDER = ["juridica", "exatas", "gestao", "linguagens", "natureza", "humanas"]
 ALTERNATIVES = [("lingua-inglesa", "lingua-espanhola")]  # o aluno lê uma das duas
 
 
@@ -128,7 +138,9 @@ def plan_days(discs: list[tuple[str, list[tuple[str, float]]]], days: int = DAYS
               iters: int = 40000) -> list[list[Part]]:
     """discs: [(disc, [(tema, páginas), ...]), ...] na ordem do PDF. Devolve os dias, cada um com as partes já
     ordenadas (famílias alternadas) e as partes de cada disciplina em ordem crescente de dia."""
-    parts = make_parts(discs)
+    total = sum(p for _, ts in discs for _, p in ts)
+    # PDF curto (dia de ~14 págs., CFHP 21/12/2026): partes menores, senão uma parte sozinha já desequilibra o dia
+    parts = make_parts(discs, min(MAX_PART, max(6.0, PART_SHARE * total / days)))
     target = sum(p.pages for p in parts) / days
     rng = random.Random(seed)
     # início: maior primeiro, no dia mais leve que não tenha a disciplina nem (se possível) a família
@@ -178,3 +190,35 @@ def plan_days(discs: list[tuple[str, list[tuple[str, float]]]], days: int = DAYS
 
 def day_load(day: list[Part]) -> float:
     return round(sum(p.pages for p in day), 2)
+
+
+def keep_saved(saved: dict | None, discs: list[tuple[str, list[tuple[str, float]]]]) -> list[list[Part]] | None:
+    """Roteiro gravado (_roteiro.json) refeito com as páginas atuais, se ainda vale: as partes de cada disciplina cobrem
+    exatamente os temas dela, na ordem, e todo dia fica a ± TOLERANCE da média. Sem isso, None (planeje de novo).
+    Evita que o roteiro mude a cada montagem só porque as medidas da montagem anterior variaram uma fração de página."""
+    if not saved or not saved.get("dias"):
+        return None
+    pages = {t: p for _, ths in discs for t, p in ths}
+    order = {d: [t for t, _ in ths] for d, ths in discs}
+    got: dict[str, list[str]] = {}
+    days: list[list[Part]] = []
+    for dia in saved["dias"]:
+        d: list[Part] = []
+        for x in dia["partes"]:
+            if any(t not in pages for t in x["temas"]):
+                return None
+            part = Part(x["disciplina"], x["parte"], x["de"], [(t, pages[t]) for t in x["temas"]])
+            got.setdefault(x["disciplina"], []).extend(x["temas"])
+            if x.get("alternativa") and d and d[-1].alt == [] and d[-1].disc != part.disc and \
+                    any(part.disc in pair and d[-1].disc in pair for pair in ALTERNATIVES):
+                d[-1].alt = [part]
+            else:
+                d.append(part)
+        days.append(d)
+    if got != {k: v for k, v in order.items() if v} or len(days) != DAYS:
+        return None
+    target = sum(day_load(d) for d in days) / len(days)
+    if any(abs(day_load(d) - target) > TOLERANCE for d in days):
+        return None
+    return days
+

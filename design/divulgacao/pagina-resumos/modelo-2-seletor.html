@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 2 · Escolha o concurso · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: var(--surface-2); }
+.head { text-align: center; padding: 30px 0 10px; }
+.head h1 { font-size: clamp(40px, 6vw, 68px); margin: 10px 0 12px; }
+.head h1 span { color: var(--primary); }
+.head p { color: var(--muted); font-size: 18px; max-width: 34em; margin: 0 auto; }
+.head .kick { color: var(--gold-text); }
+
+.tabs { display: inline-flex; gap: 6px; background: var(--surface); border: 2px solid var(--border); border-radius: 16px; padding: 6px; margin: 30px auto 0; }
+.tabs-wrap { text-align: center; }
+.tabs button { font-family: var(--disp); font-weight: 800; font-size: 24px; letter-spacing: .5px; padding: 8px 22px; border-radius: 11px; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--ink); color: var(--gold); }
+
+.panel { display: none; grid-template-columns: 1.05fr 1fr; gap: 36px; align-items: center; background: var(--surface); border-radius: 24px; padding: 36px; margin-top: 22px; box-shadow: 0 24px 50px -30px rgba(14,27,46,.4); }
+.panel.on { display: grid; animation: in .35s ease both; }
+@keyframes in { from { opacity: 0; transform: translateY(8px); } }
+.stack { position: relative; height: 420px; }
+.stack img { position: absolute; width: 56%; border-radius: 6px; box-shadow: 0 18px 40px -10px rgba(14,27,46,.45); border: 1px solid var(--border); }
+.stack img:nth-child(1) { left: 0; top: 30px; transform: rotate(-6deg); }
+.stack img:nth-child(2) { left: 22%; top: 10px; transform: rotate(2deg); z-index: 2; }
+.stack img:nth-child(3) { right: 0; top: 50px; transform: rotate(7deg); }
+.panel h2 { font-size: 46px; }
+.panel h2 small { display: block; font-family: "Public Sans"; text-transform: none; font-weight: 500; font-size: 16px; color: var(--muted); margin-top: 8px; line-height: 1.35; }
+.nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0; }
+.nums div { background: var(--surface-2); border-radius: 12px; padding: 12px; text-align: center; }
+.nums b { display: block; font-family: var(--disp); font-weight: 800; font-size: 40px; line-height: 1; color: var(--primary); }
+.nums span { font-size: 13px; color: var(--muted); }
+.days { display: flex; gap: 6px; margin-bottom: 22px; }
+.days span { flex: 1; text-align: center; font-family: var(--disp); font-weight: 700; font-size: 15px; padding: 6px 0; border-radius: 8px; background: var(--gold-soft); color: var(--gold-text); }
+.panel .btn { width: 100%; }
+
+.join { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; margin: 34px 0 10px; padding: 26px 30px; border-radius: 20px; background: var(--ink); color: var(--on-ink); position: relative; overflow: hidden; }
+.join h3 { font-family: var(--disp); font-weight: 800; text-transform: uppercase; font-size: 32px; line-height: 1; }
+.join p { color: var(--on-ink-muted); margin-top: 6px; }
+.join .tape { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; }
+.join .btn-ghost { color: var(--on-ink); }
+.join .acts { display: flex; gap: 10px; flex-wrap: wrap; }
+@media (max-width: 820px) { .panel { grid-template-columns: 1fr; padding: 22px; } .stack { height: 300px; } .join { grid-template-columns: 1fr; } .tabs button { font-size: 19px; padding: 8px 12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+    <nav><a class="btn btn-ghost" href="/login">Entrar</a></nav>
+  </div>
+
+  <header class="head">
+    <div class="kick">Material gratuito · sem cadastro</div>
+    <h1 class="disp">Revisão semanal <span>em PDF</span></h1>
+    <p>O edital inteiro em mapas e resumos, lido em 7 dias e relido toda semana. Escolha o seu concurso.</p>
+  </header>
+
+  <div class="tabs-wrap"><div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="bm">CFO BM</button>
+    <button role="tab" aria-selected="false" data-t="cfoa">CFOA BM</button>
+    <button role="tab" aria-selected="false" data-t="pm">CFO PM</button>
+  </div></div>
+
+  <section class="panel on" id="bm">
+    <div class="stack"><img src="img/cfo-bm-p41.jpg" alt=""><img src="img/capa-cfo-bm.jpg" alt="Capa do PDF do CFO BM"><img src="img/cfo-bm-p9.jpg" alt=""></div>
+    <div>
+      <h2 class="disp">CFO BM<small>Curso de Formação de Oficiais · Corpo de Bombeiros Militar de Pernambuco</small></h2>
+      <div class="nums"><div><b>13</b><span>disciplinas</span></div><div><b>102</b><span>temas</span></div><div><b>271</b><span>páginas</span></div></div>
+      <div class="days"><span>D1</span><span>D2</span><span>D3</span><span>D4</span><span>D5</span><span>D6</span><span>D7</span></div>
+      <a class="btn btn-primary btn-lg" href="#">Baixar o PDF do CFO BM (8,7 MB)</a>
+    </div>
+  </section>
+  <section class="panel" id="cfoa">
+    <div class="stack"><img src="img/cfoa-p41.jpg" alt=""><img src="img/capa-cfoa.jpg" alt="Capa do PDF do CFOA BM"><img src="img/cfoa-p9.jpg" alt=""></div>
+    <div>
+      <h2 class="disp">CFOA BM<small>Curso de Formação de Oficiais de Administração · Corpo de Bombeiros Militar de Pernambuco</small></h2>
+      <div class="nums"><div><b>9</b><span>disciplinas</span></div><div><b>46</b><span>temas</span></div><div><b>137</b><span>páginas</span></div></div>
+      <div class="days"><span>D1</span><span>D2</span><span>D3</span><span>D4</span><span>D5</span><span>D6</span><span>D7</span></div>
+      <a class="btn btn-primary btn-lg" href="#">Baixar o PDF do CFOA BM (4,5 MB)</a>
+    </div>
+  </section>
+  <section class="panel" id="pm">
+    <div class="stack"><img src="img/pm-p41.jpg" alt=""><img src="img/capa-cfo-pm.jpg" alt="Capa do PDF do CFO PM"><img src="img/pm-p101.jpg" alt=""></div>
+    <div>
+      <h2 class="disp">CFO PM<small>Curso de Formação de Oficiais · Polícia Militar de Pernambuco</small></h2>
+      <div class="nums"><div><b>13</b><span>disciplinas</span></div><div><b>85</b><span>temas</span></div><div><b>256</b><span>páginas</span></div></div>
+      <div class="days"><span>D1</span><span>D2</span><span>D3</span><span>D4</span><span>D5</span><span>D6</span><span>D7</span></div>
+      <a class="btn btn-primary btn-lg" href="#">Baixar o PDF do CFO PM (8,0 MB)</a>
+    </div>
+  </section>
+
+  <section class="join">
+    <div>
+      <h3>Do resumo ao plano de estudos completo</h3>
+      <p>No MentorIA você recebe um cronograma dia a dia, questões comentadas da banca e o seu desempenho por disciplina.</p>
+    </div>
+    <div class="acts"><a class="btn btn-gold btn-lg" href="/concursos">Criar conta</a><a class="btn btn-ghost btn-lg" href="/como-funciona">Como funciona</a></div>
+    <div class="tape"></div>
+  </section>
+
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</div>
+<a class="modelo-tag" href="index.html">Modelo 2 · Escolha o concurso ↩</a>
+<script>
+document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+  document.querySelectorAll(".panel").forEach((p) => p.classList.toggle("on", p.id === b.dataset.t));
+}));
+</script>
+</body>
+</html>

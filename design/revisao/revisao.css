@@ -27,6 +27,10 @@ b,strong{font-weight:700}
 .cover h1{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:4.4em;line-height:.92;margin:0}
 .cover .sub{color:#c6cfda;font-size:1.15em;max-width:32em}
 .cover .tape{position:relative;left:-30mm;width:calc(100% + 60mm);height:3.4em;transform:rotate(-5deg);margin:2em 0 1.5em;line-height:0}
+.cover .contest{margin-top:auto;margin-bottom:1.2em;font-size:1.3em;display:flex;align-items:center;gap:.9em;align-self:flex-start;border:2px solid var(--p-gold);border-radius:3mm;padding:.45em 1em .45em .5em}
+.cover .contest b{font-family:var(--f-disp);font-weight:800;letter-spacing:.04em;font-size:2.3em;line-height:1;background:var(--p-gold);color:var(--p-ink);padding:.12em .35em;border-radius:2mm}
+.cover .contest + .k{margin-top:0}
+.cover .contest span{font-size:1em;color:#e8edf3;max-width:17em;line-height:1.25}
 .cover .site{font-size:.9em;color:var(--p-on-ink-m)}
 .tape-svg{display:block;width:100%;height:100%}
 
@@ -34,7 +38,7 @@ b,strong{font-weight:700}
 .disc{break-before:page}
 .disc-hd{background:var(--p-ink);color:#fff;border-radius:2.2mm;padding:.8em 1.1em .9em;margin-bottom:.9em;position:relative;overflow:hidden}
 .disc-hd .lab{font-family:var(--f-disp);font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p-gold);font-size:.95em}
-.disc-hd h1{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:2.5em;line-height:1;margin:.05em 0 0}
+.disc-hd h1{font-family:var(--f-disp);font-weight:800;text-transform:uppercase;font-size:2.5em;line-height:1;margin:.05em 0 0;padding-right:52mm}  /* a fita (62 mm, no canto) não cobre o fim do título longo */
 .disc-hd .tp{position:absolute;right:-6mm;bottom:2.2mm;width:62mm;height:4.2mm;transform:rotate(-4deg);line-height:0}
 
 /* ===== tema ===== */
@@ -126,7 +130,8 @@ table.rot td.dn{font-family:var(--f-disp);font-weight:800;text-transform:upperca
 table.rot td.n{text-align:right;white-space:nowrap}
 .toc{columns:2;column-gap:7mm;font-size:.92em}
 .toc-day{break-after:avoid;font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--p-ink);padding:.15em .5em;border-radius:1mm;margin:.6em 0 .25em}
-.toc-day:first-child{margin-top:0}
+.toc-day:first-child,.toc-keep:first-child .toc-day{margin-top:0}
+.toc-keep{break-inside:avoid}
 .toc-d,.toc-t{display:flex;gap:.5em;break-inside:avoid}
 .toc-d{font-weight:700;margin-top:.3em;border-bottom:.06em solid var(--p-line)}
 .toc-t{padding-left:.8em;color:#2a3648}
@@ -164,3 +169,17 @@ table.rot .rw{color:var(--p-mut);font-size:.88em;white-space:nowrap}
 .apoio-qr{background:#fff;padding:5pt;border-radius:4pt;line-height:0}
 .apoio-qr svg{width:80pt;height:80pt;display:block}
 .apoio-cap{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;font-size:6.5pt;letter-spacing:.08em;text-align:center;margin-top:4pt}
+/* tema que perdeu um bloco na virada da página (falha do Paged.js): espaçamento um pouco maior muda a quebra */
+.tema.folga{line-height:1.4}
+.tema.novapag{break-before:page}
+.quadro.inteiro,.nc.inteiro,.mapa.inteiro,.card.wide.inteiro{break-inside:avoid}
+.quadro.inteiro tr,.nc.inteiro li{break-inside:auto}
+
+/* roteiro logo abaixo do "Como usar" (avaliação de 16/12: págs. 2 e 3 com muito branco) */
+.front.segue{break-before:auto;margin-top:1.4em}
+.apoio.novapag{break-before:page;margin-top:0}
+.toc-folha{display:grid;grid-template-columns:1fr 1fr;column-gap:7mm;font-size:.92em;align-items:start}
+.toc-folha+.toc-folha{break-before:page}
+.toc-col{min-width:0}
+.toc-col .toc-day:first-child,.toc-keep:first-child .toc-day{margin-top:0}
+.toc-keep{break-inside:avoid}

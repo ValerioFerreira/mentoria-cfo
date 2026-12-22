@@ -140,7 +140,7 @@ Rol (dados ordenados) de n = 10: 2, 4, 4, 5, 7, 8, 9, 10, 11, 20. **Média** = 8
 Quando os resultados formam um contínuo (segmento, área, intervalo de tempo), `P(A) = medida de A / medida do espaço amostral` (comprimento, área ou tempo). Em uma dimensão é a distribuição uniforme contínua: ponto sorteado em [0, 10] cai entre 2 e 5 com P = 3/10. Em área: dardo que atinge ao acaso um alvo circular de raio 10 cai no centro de raio 2 com P = π·2²/(π·10²) = 4%. Figuras semelhantes com razão de lados k têm razão de áreas k² (lado pela metade, área 1/4). Ponto sorteado num quadrado de lado 2 cai no círculo inscrito (raio 1) com P = π/4 ≈ 78,5%. Probabilidade **zero não é impossibilidade**: acertar exatamente o ponto 4 tem P = 0, mas pode ocorrer. **Problema do encontro**: duas pessoas chegam ao acaso num intervalo de duração T e cada uma espera t: `P(encontro) = 1 − ((T − t)/T)²`. T = 60 min e t = 15 min → 1 − (45/60)² = 1 − 0,5625 = 0,4375.
 
 ### Quadro: tipos de amostragem
-| Técnica | Como sorteia | Quando a banca descreve |
+| Técnica | Como sorteia | Como aparece no enunciado |
 |---|---|---|
 | aleatória simples | sorteio entre todos | lista completa, todos com a mesma chance |
 | sistemática | um a cada k = N/n, a partir de um início sorteado | "a cada 20 fichas da fila" |

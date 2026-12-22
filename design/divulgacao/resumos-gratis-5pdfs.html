@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Divulgação · Os cinco PDFs de revisão grátis</title>
+<!-- 21/12/2026: três exemplos (A, B, C) de arte para divulgar os cinco PDFs da página /resumos-gratis.
+     Mesma linguagem das peças do CFO BM, CFOA e CFO PM. Sem brasão nem logotipo de corporação: só os nomes dos cursos.
+     Imagens: capas e Foco recortado para fundo escuro em pagina-resumos/img; Chamas do material. -->
+<style>
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("../material/prontidao/fonts/BarlowCondensed-SemiBold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../material/prontidao/fonts/BarlowCondensed-Bold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("../material/prontidao/fonts/BarlowCondensed-ExtraBold.ttf"); }
+@font-face { font-family: "Public Sans"; font-weight: 100 900; src: url("../material/prontidao/fonts/PublicSans-VF.ttf"); }
+:root { --ink: #0e1b2e; --ink-2: #172a45; --primary: #d4301f; --gold: #e9a90c; --gold-soft: #fff4d1; --bg: #edf0f4; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #888; font-family: "Public Sans", sans-serif; }
+.art { width: 1080px; height: 1350px; position: relative; overflow: hidden; margin: 0 0 40px; }
+.display { font-family: "Barlow Condensed", sans-serif; font-weight: 800; line-height: .9; text-transform: uppercase; }
+.ia { background: linear-gradient(100deg, var(--primary) 10%, var(--gold) 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand { display: flex; align-items: center; gap: 22px; }
+.brand .tile { width: 96px; height: 96px; background: #fff; border-radius: 22px; display: grid; place-items: center; }
+.brand .tile img { height: 80px; }
+.brand .name { font-family: "Barlow Condensed"; font-weight: 800; font-size: 54px; letter-spacing: .5px; }
+.tape { position: absolute; background: repeating-linear-gradient(-45deg, var(--primary) 0 34px, #fff 34px 68px); }
+.site { font-weight: 700; font-size: 28px; letter-spacing: .5px; }
+.kick { font-family: "Barlow Condensed"; font-weight: 700; letter-spacing: 9px; text-transform: uppercase; color: var(--gold); }
+.chip { font-family: "Barlow Condensed"; font-weight: 700; font-size: 30px; letter-spacing: 4px; text-transform: uppercase; border: 3px solid var(--gold); color: var(--gold); padding: 10px 22px; border-radius: 10px; background: var(--ink); }
+.foot { position: absolute; left: 80px; right: 80px; bottom: 50px; display: flex; justify-content: space-between; align-items: center; }
+
+/* A · leque de capas */
+#a { background: radial-gradient(900px 700px at 80% 20%, #1d3557 0, var(--ink) 70%); color: #fff; }
+#a .brand { position: absolute; left: 80px; top: 70px; }
+#a .kick { position: absolute; left: 84px; top: 222px; font-size: 28px; letter-spacing: 7px; }
+#a h1 { position: absolute; left: 76px; top: 268px; }
+#a h1 .n { display: block; font-size: 236px; color: var(--gold); line-height: .82; }
+#a h1 .w { display: block; font-size: 150px; line-height: .9; }
+#a .sub { position: absolute; left: 84px; top: 650px; font-size: 40px; color: #c6cfda; }
+#a h1 .lc { text-transform: none; }
+#a a { color: inherit; text-decoration: none; }
+#a .band { position: absolute; left: -80px; right: -80px; top: 790px; height: 236px; background: var(--primary); transform: rotate(-1.5deg); box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+#a .cta { position: absolute; left: 50%; transform: translateX(-50%); bottom: 34px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+#a .cta .btn { white-space: nowrap; font-family: "Barlow Condensed"; font-weight: 800; font-size: 46px; text-transform: uppercase; letter-spacing: 1px; background: var(--gold); color: var(--ink); padding: 6px 34px 8px; border-radius: 14px; box-shadow: 0 14px 30px rgba(0,0,0,.4); }
+#a .cta .url { white-space: nowrap; font-weight: 700; font-size: 28px; color: #c6cfda; letter-spacing: .5px; }
+#a .sub b { color: #fff; }
+#a .mascot { position: absolute; right: 26px; top: 236px; height: 410px; filter: drop-shadow(0 0 40px rgba(233,169,12,.25)) drop-shadow(0 30px 40px rgba(0,0,0,.5)); }
+#a .fan { position: absolute; left: 0; right: 0; top: 748px; height: 380px; }
+#a .fan a { position: absolute; top: 0; left: 50%; width: 222px; transform-origin: 50% 120%; }
+#a .fan img { display: block; width: 100%; border-radius: 10px; box-shadow: 0 28px 50px rgba(0,0,0,.55); border: 3px solid rgba(255,255,255,.18); }
+#a .tags { position: absolute; left: 60px; right: 60px; top: 1088px; z-index: 6; display: flex; justify-content: center; gap: 14px; }
+#a .tags a { font-family: "Barlow Condensed"; font-weight: 800; font-size: 36px; background: var(--gold); color: var(--ink); padding: 6px 18px; border-radius: 10px; text-transform: uppercase; }
+#a .tape { left: -60px; width: 1300px; top: 1170px; height: 28px; transform: rotate(-2deg); }
+
+/* B · vitrine como a página */
+#b { background: var(--bg); color: var(--ink); }
+#b .head { position: absolute; left: 0; right: 0; top: 0; height: 470px; background: var(--ink); color: #fff; }
+#b .brand { position: absolute; left: 70px; top: 56px; }
+#b h1 { position: absolute; left: 66px; top: 196px; font-size: 110px; }
+#b h1 em { display: block; font-style: normal; color: var(--gold); font-size: 88px; margin-top: 6px; }
+#b .mascot { position: absolute; right: 40px; top: 90px; height: 320px; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); }
+#b .tape { left: -60px; width: 1300px; top: 440px; height: 50px; transform: rotate(-2deg); z-index: 2; }
+#b .grid { position: absolute; left: 60px; right: 60px; top: 540px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 52px 30px; }
+#b .card { position: relative; background: var(--ink-2); border-radius: 24px; height: 318px; display: grid; place-items: end center; box-shadow: 0 18px 36px rgba(14,27,46,.22); }
+#b .card img { width: 186px; border-radius: 8px 8px 0 0; box-shadow: 0 -6px 24px rgba(0,0,0,.35); }
+#b .card .t { position: absolute; top: -26px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: "Barlow Condensed"; font-weight: 800; font-size: 40px; text-transform: uppercase; background: var(--gold); color: var(--ink); padding: 2px 20px; border-radius: 12px; border: 4px solid var(--bg); }
+#b .cta { background: var(--primary); color: #fff; place-items: center; text-align: center; padding: 20px; align-content: center; gap: 6px; }
+#b .cta .big { font-family: "Barlow Condensed"; font-weight: 800; font-size: 82px; line-height: .9; text-transform: uppercase; }
+#b .cta .small { font-weight: 700; font-size: 25px; color: var(--gold-soft); }
+#b .foot { color: var(--ink); }
+#b .foot .chip { background: var(--ink); }
+
+/* C · lista de concursos em fundo vermelho */
+#c { background: var(--primary); color: #fff; }
+#c::before { content: ""; position: absolute; inset: 0; background: radial-gradient(800px 600px at 15% 10%, rgba(255,255,255,.14), transparent 60%); }
+#c .brand { position: absolute; left: 70px; top: 60px; }
+#c .brand .tile { box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+#c .brand .name { background: var(--ink); padding: 6px 22px 8px; border-radius: 16px; }
+#c .five { position: absolute; left: 56px; top: 150px; font-size: 560px; color: var(--gold-soft); line-height: .8; text-shadow: 0 20px 40px rgba(0,0,0,.25); }
+#c .words { position: absolute; left: 380px; top: 230px; }
+#c .words .w { font-size: 150px; line-height: .86; display: block; }
+#c .words .s { display: block; margin-top: 18px; font-family: "Barlow Condensed"; font-weight: 800; font-size: 50px; text-transform: uppercase; color: var(--ink); letter-spacing: 1px; }
+#c .mascot { position: absolute; right: 36px; top: 150px; height: 330px; filter: drop-shadow(0 24px 30px rgba(0,0,0,.35)); }
+#c .list { position: absolute; left: 70px; right: 70px; top: 650px; display: grid; gap: 14px; }
+#c .row { display: flex; align-items: center; gap: 24px; background: var(--ink); border-radius: 18px; height: 92px; padding: 0 28px 0 18px; box-shadow: 0 14px 28px rgba(0,0,0,.25); }
+#c .row img { height: 74px; border-radius: 4px; }
+#c .row .t { font-family: "Barlow Condensed"; font-weight: 800; font-size: 54px; text-transform: uppercase; width: 220px; color: var(--gold); }
+#c .row .d { font-size: 27px; color: #c6cfda; flex: 1; }
+#c .row .g { font-family: "Barlow Condensed"; font-weight: 800; font-size: 34px; text-transform: uppercase; color: var(--ink); background: var(--gold); padding: 4px 16px; border-radius: 10px; }
+#c .tape { left: -60px; width: 1300px; top: 1190px; height: 34px; transform: rotate(-2deg); background: repeating-linear-gradient(-45deg, var(--ink) 0 34px, #fff 34px 68px); }
+#c .foot .chip { border-color: #fff; color: #fff; background: transparent; }
+</style>
+</head>
+<body>
+
+<section class="art" id="a">
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+  <div class="kick">Revisão semanal</div>
+  <h1 class="display"><span class="n">5 PDF<span class="lc">s</span></span><span class="w">grátis</span></h1>
+  <img class="mascot" src="pagina-resumos/img/foco-missao-cumprida.png" alt="">
+  <p class="sub"><b>Resumão para fechar o edital em 7 dias!</b></p>
+  <div class="band"></div>
+  <div class="fan">
+    <a href="https://www.missaomentoria.com.br/resumos-gratis/cfhp-pm.pdf" style="transform: translateX(-50%) translateX(-350px) rotate(-16deg); z-index:1"><img src="pagina-resumos/img/capa-cfhp-pm.jpg" alt="Capa do PDF CFHP-PM"></a>
+    <a href="https://www.missaomentoria.com.br/resumos-gratis/cfoa.pdf" style="transform: translateX(-50%) translateX(-176px) rotate(-8deg); z-index:2"><img src="pagina-resumos/img/capa-cfoa.jpg" alt="Capa do PDF CFOA"></a>
+    <a href="https://www.missaomentoria.com.br/resumos-gratis/cfo-bm.pdf" style="transform: translateX(-50%) translateY(-18px); z-index:5"><img src="pagina-resumos/img/capa-cfo-bm.jpg" alt="Capa do PDF CFO-BM"></a>
+    <a href="https://www.missaomentoria.com.br/resumos-gratis/cfo-pm.pdf" style="transform: translateX(-50%) translateX(176px) rotate(8deg); z-index:2"><img src="pagina-resumos/img/capa-cfo-pm.jpg" alt="Capa do PDF CFO-PM"></a>
+    <a href="https://www.missaomentoria.com.br/resumos-gratis/cfhp-bm.pdf" style="transform: translateX(-50%) translateX(350px) rotate(16deg); z-index:1"><img src="pagina-resumos/img/capa-cfhp-bm.jpg" alt="Capa do PDF CFHP-BM"></a>
+  </div>
+  <div class="tags"><a href="https://www.missaomentoria.com.br/resumos-gratis/cfo-bm.pdf">CFO BM</a><a href="https://www.missaomentoria.com.br/resumos-gratis/cfoa.pdf">CFOA BM</a><a href="https://www.missaomentoria.com.br/resumos-gratis/cfo-pm.pdf">CFO PM</a><a href="https://www.missaomentoria.com.br/resumos-gratis/cfhp-bm.pdf">CFHP BM</a><a href="https://www.missaomentoria.com.br/resumos-gratis/cfhp-pm.pdf">CFHP PM</a></div>
+  <div class="tape"></div>
+  <a class="cta" href="https://www.missaomentoria.com.br/resumos"><span class="btn">Acesse o site e baixe o seu!</span><span class="url">missaomentoria.com.br/resumos</span></a>
+</section>
+
+<section class="art" id="b">
+  <div class="head">
+    <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+      <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+    <h1 class="display">Resumos grátis<em>o edital em 7 dias</em></h1>
+    <img class="mascot" src="../material/prontidao/mascote/chama/revisao.png" alt="">
+  </div>
+  <div class="tape"></div>
+  <div class="grid">
+    <div class="card"><span class="t">CFO BM</span><img src="pagina-resumos/img/capa-cfo-bm.jpg" alt=""></div>
+    <div class="card"><span class="t">CFOA BM</span><img src="pagina-resumos/img/capa-cfoa.jpg" alt=""></div>
+    <div class="card"><span class="t">CFO PM</span><img src="pagina-resumos/img/capa-cfo-pm.jpg" alt=""></div>
+    <div class="card"><span class="t">CFHP BM</span><img src="pagina-resumos/img/capa-cfhp-bm.jpg" alt=""></div>
+    <div class="card"><span class="t">CFHP PM</span><img src="pagina-resumos/img/capa-cfhp-pm.jpg" alt=""></div>
+    <div class="card cta"><div class="big">Baixe<br>grátis</div><div class="small">PDF · sem cadastro</div></div>
+  </div>
+  <div class="foot"><span class="chip">5 PDFs</span><span class="site">missaomentoria.com.br/resumos-gratis</span></div>
+</section>
+
+<section class="art" id="c">
+  <div class="brand"><div class="tile"><img src="../material/prontidao/logo/logo-mascote.png" alt=""></div>
+    <div class="name">Missão Mentor<span class="ia">IA</span></div></div>
+  <div class="five display">5</div>
+  <div class="words display"><span class="w">PDFs</span><span class="w">grátis</span><span class="s">O edital inteiro em 7 dias</span></div>
+  <img class="mascot" src="../material/prontidao/mascote/chama/missao-cumprida.png" alt="">
+  <div class="list">
+    <div class="row"><img src="pagina-resumos/img/capa-cfo-bm.jpg" alt=""><span class="t">CFO BM</span><span class="d">Oficial · Bombeiro Militar</span><span class="g">Grátis</span></div>
+    <div class="row"><img src="pagina-resumos/img/capa-cfoa.jpg" alt=""><span class="t">CFOA BM</span><span class="d">Oficial de Administração · Bombeiro Militar</span><span class="g">Grátis</span></div>
+    <div class="row"><img src="pagina-resumos/img/capa-cfo-pm.jpg" alt=""><span class="t">CFO PM</span><span class="d">Oficial · Polícia Militar</span><span class="g">Grátis</span></div>
+    <div class="row"><img src="pagina-resumos/img/capa-cfhp-bm.jpg" alt=""><span class="t">CFHP BM</span><span class="d">Soldado · Bombeiro Militar</span><span class="g">Grátis</span></div>
+    <div class="row"><img src="pagina-resumos/img/capa-cfhp-pm.jpg" alt=""><span class="t">CFHP PM</span><span class="d">Soldado · Polícia Militar</span><span class="g">Grátis</span></div>
+  </div>
+  <div class="tape"></div>
+  <div class="foot"><span class="chip">Sem cadastro</span><span class="site">missaomentoria.com.br/resumos-gratis</span></div>
+</section>
+
+</body>
+</html>

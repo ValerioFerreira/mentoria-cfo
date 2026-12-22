@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 1C · Topo que vira convite · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="v1.css">
+<style>
+.bar { position: fixed; z-index: 30; top: 12px; left: 50%; transform: translate(-50%, -160%); opacity: 0;
+  display: flex; align-items: center; gap: 14px; padding: 8px 8px 8px 12px; border-radius: 18px;
+  background: rgba(255,255,255,.78); backdrop-filter: blur(16px) saturate(1.5); -webkit-backdrop-filter: blur(16px) saturate(1.5);
+  border: 1px solid rgba(14,27,46,.08); box-shadow: 0 16px 40px -16px rgba(14,27,46,.45);
+  transition: transform .6s cubic-bezier(.16,1,.3,1), opacity .35s ease; width: min(760px, calc(100% - 24px)); }
+.bar.on { transform: translate(-50%, 0); opacity: 1; }
+.bar .tile { width: 38px; height: 38px; background: #fff; border-radius: 10px; display: grid; place-items: center; flex: none; }
+.bar .tile img { height: 30px; }
+.bar b { font-family: var(--disp); font-weight: 800; text-transform: uppercase; font-size: 22px; flex: 1; line-height: 1; }
+.bar b span { color: var(--primary); }
+.bar .btn { border-radius: 12px; }
+.bar .prog { position: absolute; left: 14px; right: 14px; bottom: 3px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--primary), var(--gold)); transform-origin: left; transform: scaleX(var(--p, 0)); }
+/* topo: o título encolhe e some conforme a rolagem (variável --s de 0 a 1, posta pelo JS) */
+.hero .in-hero { transform: translateY(calc(var(--s, 0) * -40px)) scale(calc(1 - var(--s, 0) * .08)); opacity: calc(1 - var(--s, 0) * 1.2); transform-origin: left top; }
+.hero .mascot { translate: 0 calc(var(--s, 0) * 60px); }
+/* cartões "pousam" como folhas: começam girados e se endireitam */
+.card.reveal { transform: translateY(90px) rotate(var(--r, 0deg)) scale(.94); }
+.card.reveal.in { transform: none; }
+.card .btn svg { transition: transform .3s ease; }
+.card .btn:hover svg { transform: translateY(3px); }
+@media (max-width: 560px) { .bar b { font-size: 17px; } .bar .tile, .bar .btn-ghost { display: none; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+      <nav><a class="btn btn-ghost" href="/login">Entrar</a><a class="btn btn-primary" href="/concursos">Criar conta</a></nav>
+    </div>
+    <div class="in-hero">
+      <div class="kick">PDF grátis · sem cadastro</div>
+      <h1 class="disp">O edital inteiro <em>em 7 dias</em></h1>
+      <p class="lead">Mapas e resumos para reler toda semana.</p>
+      <a class="scroll-hint" href="#pdfs"><i></i> Escolha o seu concurso</a>
+    </div>
+  </div>
+  <img class="mascot" src="../../material/prontidao/mascote/chama/revisao.png" alt="">
+  <div class="tape"></div>
+</header>
+<div class="bar" id="bar" aria-label="Convite">
+  <span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span>
+  <b>Quer ir além <span>da revisão?</span></b>
+  <a class="btn btn-ghost" href="/login">Entrar</a>
+  <a class="btn btn-primary" href="/concursos">Criar conta</a>
+  <i class="prog"></i>
+</div>
+<main class="wrap" id="pdfs">
+  <section class="cards" aria-label="PDFs para baixar">
+    <article class="card reveal" style="--i:0;--r:-7deg">
+      <div class="cover"><img src="img/capa-cfo-bm.jpg" alt="Capa do PDF do CFO BM"></div>
+      <div class="body">
+        <div class="name"><span class="badge">CFO BM</span><span class="org">Bombeiros · Oficiais</span></div>
+        <div class="nums"><b>13</b> disciplinas · <b>102</b> temas · PDF 8,7 MB</div>
+        <a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg>Baixar grátis</a>
+      </div>
+    </article>
+    <article class="card reveal" style="--i:1;--r:3deg">
+      <div class="cover"><img src="img/capa-cfoa.jpg" alt="Capa do PDF do CFOA BM"></div>
+      <div class="body">
+        <div class="name"><span class="badge">CFOA BM</span><span class="org">Bombeiros · Administração</span></div>
+        <div class="nums"><b>9</b> disciplinas · <b>46</b> temas · PDF 4,5 MB</div>
+        <a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg>Baixar grátis</a>
+      </div>
+    </article>
+    <article class="card reveal" style="--i:2;--r:8deg">
+      <div class="cover"><img src="img/capa-cfo-pm.jpg" alt="Capa do PDF do CFO PM"></div>
+      <div class="body">
+        <div class="name"><span class="badge">CFO PM</span><span class="org">Polícia Militar · Oficiais</span></div>
+        <div class="nums"><b>13</b> disciplinas · <b>85</b> temas · PDF 8,0 MB</div>
+        <a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg>Baixar grátis</a>
+      </div>
+    </article>
+  </section>
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</main>
+<a class="modelo-tag" href="index.html">1C · Topo que vira convite ↩</a>
+<script>
+// Revelação ao rolar (IntersectionObserver): .reveal ganha .in ao entrar na tela, uma vez só.
+(() => {
+  const els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    els.forEach((e) => e.classList.add("in"));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+  els.forEach((e) => io.observe(e));
+})();
+</script>
+<script>
+// rolagem: o título do topo encolhe (--s), a barra-convite desce quando o topo sai e mostra o progresso da página (--p)
+(() => {
+  const hero = document.querySelector(".hero"), bar = document.getElementById("bar"), reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let tick = false;
+  const upd = () => {
+    tick = false;
+    const h = hero.offsetHeight, y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    if (!reduce) hero.style.setProperty("--s", Math.min(1, y / (h * .8)).toFixed(3));
+    bar.classList.toggle("on", y > h * .45);
+    bar.style.setProperty("--p", max > 0 ? (y / max).toFixed(3) : 1);
+  };
+  addEventListener("scroll", () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+  upd();
+})();
+</script>
+</body>
+</html>

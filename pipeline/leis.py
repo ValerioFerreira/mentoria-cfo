@@ -89,6 +89,27 @@ LEIS: dict[str, tuple[str, str]] = {
     "l7960": (P + "leis/l7960.htm", "Lei 7.960/1989 (prisão temporária)"),
     "l12830": (P + "_ato2011-2014/2013/lei/l12830.htm", "Lei 12.830/2013 (investigação criminal pelo delegado)"),
     "l6404": (P + "leis/l6404consol.htm", "Lei 6.404/1976 (sociedades por ações)"),
+    # CFO PM (revisão semanal, 19/12/2026)
+    "pe11781": (A + "tiponorma=1&numero=11781&complemento=0&ano=2000&tipo=&url=", "Lei PE 11.781/2000 (processo administrativo estadual)"),
+    "l15358": (P + "_ato2023-2026/2026/lei/l15358.htm", "Lei 15.358/2026 (Marco Legal do Combate ao Crime Organizado)"),
+    "l13060": (P + "_ato2011-2014/2014/lei/l13060.htm", "Lei 13.060/2014 (instrumentos de menor potencial ofensivo)"),
+    "d12341": (P + "_ato2023-2026/2024/decreto/d12341.htm", "Decreto 12.341/2024 (uso da força)"),
+    "l13146": (P + "_ato2015-2018/2015/lei/l13146.htm", "Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)"),
+    "l13709": (P + "_ato2015-2018/2018/lei/l13709.htm", "Lei 13.709/2018 (LGPD)"),
+    "l7210": (P + "leis/l7210.htm", "Lei 7.210/1984 (Lei de Execução Penal)"),
+    "l13869": (P + "_ato2019-2022/2019/lei/l13869.htm", "Lei 13.869/2019 (abuso de autoridade)"),
+    "l9296": (P + "leis/l9296.htm", "Lei 9.296/1996 (interceptação telefônica)"),
+    "l12037": (P + "_ato2007-2010/2009/lei/l12037.htm", "Lei 12.037/2009 (identificação criminal)"),
+    "l15272": (P + "_ato2023-2026/2025/lei/l15272.htm", "Lei 15.272/2025 (prisão preventiva e audiência de custódia)"),
+    "dl3365": (P + "decreto-lei/del3365.htm", "Decreto-Lei 3.365/1941 (desapropriação)"),
+    "dl25": (P + "decreto-lei/del0025.htm", "Decreto-Lei 25/1937 (tombamento)"),
+    "d678": (P + "decreto/d0678.htm", "Decreto 678/1992 (Pacto de San José da Costa Rica)"),
+    "d592": (P + "decreto/1990-1994/d0592.htm", "Decreto 592/1992 (Pacto Internacional sobre Direitos Civis e Políticos)"),
+    "d40": (P + "decreto/1990-1994/d0040.htm", "Decreto 40/1991 (Convenção da ONU contra a Tortura)"),
+    "d98386": (P + "decreto/1980-1989/d98386.htm", "Decreto 98.386/1989 (Convenção Interamericana contra a Tortura)"),
+    "d3956": (P + "decreto/2001/d3956.htm", "Decreto 3.956/2001 (Convenção da Guatemala)"),
+    "d65810": (P + "decreto/1950-1969/d65810.html", "Decreto 65.810/1969 (discriminação racial)"),
+    "d99710": (P + "decreto/1990-1994/d99710.htm", "Decreto 99.710/1990 (Convenção sobre os Direitos da Criança)"),
     "pe6783": (A + "tiponorma=1&numero=6783&complemento=0&ano=1974&tipo=&url=", "Lei PE 6.783/1974 (Estatuto dos Militares de PE)"),
     "pe11817": (A + "tiponorma=1&numero=11817&complemento=0&ano=2000&tipo=&url=", "Lei PE 11.817/2000 (Código Disciplinar dos Militares de PE)"),
     "pe13314": (A + "tiponorma=1&numero=13314&complemento=0&ano=2007&tipo=&url=", "Lei PE 13.314/2007 (assédio moral e sexual)"),
@@ -156,7 +177,8 @@ def baixar(names: list[str]) -> int:
             continue
         text = clean_html(_decode(b))
         num = re.search(r"(\d[\d.]*)/(\d{4})", desc)
-        ok = len(re.findall(r"Art\.? ?\d", text)) >= 3
+        # tratados promulgados por decreto escrevem "ARTIGO 1" ou "Artigo I"
+        ok = len(re.findall(r"(?i)\bart(?:\.|igo)? ?(?:\d|[ivxl]+\b)", text)) >= 3
         if num and "alepe" in url:
             ok = ok and num.group(1).replace(".", "") in text.replace(".", "")[:20000]
         if not ok:
@@ -181,13 +203,13 @@ def lista() -> int:
 def art(name: str, nums: list[str]) -> int:
     t = load(name)
     for n in nums:
-        pat = re.compile(r"Art\.? ?" + re.escape(n) + r"(º|o|°)?(?![\d])[-–.\s]")
+        pat = re.compile(r"(?:Art\.?|A(?:rtigo|RTIGO)) ?" + re.escape(n) + r"(º|o|°)?(?![\d])[-–.\s]")
         hits = [m.start() for m in pat.finditer(t)]
         if not hits:
             print(f"== art. {n}: não achado")
             continue
         for h in hits:
-            end = re.search(r"\n ?Art\.? ?\d", t[h + 5:])
+            end = re.search(r"\n ?Art\.? ?\d|\bA(?:rtigo|RTIGO) (?:\d+|[IVXL]+)\b", t[h + 5:])
             print(f"== {name} art. {n}\n{t[h: h + 5 + (end.start() if end else 3000)].strip()}\n")
     return 0
 

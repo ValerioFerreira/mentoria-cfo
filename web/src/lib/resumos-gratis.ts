@@ -19,10 +19,11 @@ export const RESUMOS_GRATIS: readonly ResumoGratis[] = [
   { arquivo: "cfo-pm", titulo: "CFO PM", tamanho: "8,1 MB", versao: "20261221", capa: "/divulgacao/resumos/capa-cfo-pm.jpg" },
   { arquivo: "cfhp-bm", titulo: "CFHP BM", tamanho: "5,9 MB", versao: "20261221", capa: "/divulgacao/resumos/capa-cfhp-bm.jpg" },
   { arquivo: "cfhp-pm", titulo: "CFHP PM", tamanho: "4,4 MB", versao: "20261221", capa: "/divulgacao/resumos/capa-cfhp-pm.jpg" },
+  { arquivo: "agente-pcpe", titulo: "Agente PCPE", tamanho: "6,3 MB", versao: "20261222", capa: "/divulgacao/resumos/capa-agente-pcpe.jpg" },
 ];
 
 /** Concursos que ainda vão ganhar o PDF (cartão "Em breve"). */
-export const RESUMOS_EM_BREVE: readonly string[] = ["Agente PCPE"];
+export const RESUMOS_EM_BREVE: readonly string[] = [];
 
 export function resumoHref(r: ResumoGratis): string {
   return `/resumos-gratis/${r.arquivo}.pdf?v=${r.versao}`;

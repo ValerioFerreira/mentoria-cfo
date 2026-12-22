@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 4 · Como funciona · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: var(--surface); }
+.hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 40px 0 50px; }
+.hero h1 { font-size: clamp(44px, 6.5vw, 82px); margin: 12px 0 16px; }
+.hero h1 span { background: var(--gold); color: var(--ink); padding: 0 .12em; }
+.hero p { font-size: 19px; color: var(--muted); max-width: 30em; }
+.hero .acts { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.hero .kick { color: var(--gold-text); }
+.spread { position: relative; height: 440px; }
+.spread img { position: absolute; width: 60%; border-radius: 6px; border: 1px solid var(--border); box-shadow: 0 20px 50px -20px rgba(14,27,46,.45); }
+.spread img:nth-of-type(1) { left: 0; top: 0; }
+.spread img:nth-of-type(2) { right: 0; top: 60px; }
+.spread .pin { position: absolute; z-index: 2; background: var(--primary); color: #fff; font-weight: 700; font-size: 13px; padding: 6px 10px; border-radius: 8px; box-shadow: 0 6px 16px rgba(0,0,0,.2); }
+
+.steps { background: var(--surface-2); padding: 56px 0; border-block: 1px solid var(--border); }
+.steps h2, .dl h2 { font-size: clamp(32px, 4vw, 46px); margin-bottom: 26px; }
+.steps ol { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: s; }
+.steps li { background: var(--surface); border-radius: 16px; padding: 24px; border: 1px solid var(--border); counter-increment: s; }
+.steps li::before { content: counter(s); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: var(--gold); font-family: var(--disp); font-weight: 800; font-size: 24px; margin-bottom: 14px; }
+.steps li b { display: block; font-size: 18px; margin-bottom: 6px; }
+.steps li p { color: var(--muted); font-size: 15px; }
+
+.dl { padding: 56px 0 20px; }
+.list { display: grid; gap: 14px; }
+.item { display: grid; grid-template-columns: 90px 1fr auto; gap: 22px; align-items: center; border: 2px solid var(--border); border-radius: 16px; padding: 16px 20px; transition: border-color .15s ease; }
+.item:hover { border-color: var(--gold); }
+.item img { width: 90px; border-radius: 4px; }
+.item h3 { font-family: var(--disp); font-weight: 800; font-size: 30px; text-transform: uppercase; line-height: 1; }
+.item h3 small { font-family: "Public Sans"; font-weight: 500; text-transform: none; font-size: 15px; color: var(--muted); margin-left: 8px; }
+.item .meta { margin-top: 8px; }
+
+.invite { display: grid; grid-template-columns: 220px 1fr; gap: 30px; align-items: center; margin: 50px 0 20px; background: var(--ink); color: var(--on-ink); border-radius: 24px; padding: 34px 40px; position: relative; overflow: hidden; }
+.invite img { width: 200px; }
+.invite h2 { font-size: clamp(32px, 4vw, 48px); }
+.invite p { color: var(--on-ink-muted); margin: 10px 0 20px; max-width: 34em; }
+.invite .btn-ghost { color: var(--on-ink); margin-left: 8px; }
+.invite .tape { position: absolute; top: 0; left: 0; right: 0; height: 10px; }
+@media (max-width: 860px) { .hero, .invite { grid-template-columns: 1fr; } .spread { height: 320px; } .steps ol { grid-template-columns: 1fr; } .item { grid-template-columns: 64px 1fr; } .item img { width: 64px; } .item .btn { grid-column: 1 / -1; } .invite img { width: 130px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+    <nav><a class="btn btn-ghost" href="/login">Entrar</a><a class="btn btn-primary" href="/concursos">Criar conta</a></nav>
+  </div>
+  <section class="hero">
+    <div>
+      <div class="kick">Revisão semanal gratuita</div>
+      <h1 class="disp">Releia o edital <span>toda semana</span></h1>
+      <p>Mapas para ver o assunto de uma vez e cartões com o que mais cai. Um PDF por concurso, de graça e sem cadastro.</p>
+      <div class="acts"><a class="btn btn-primary btn-lg" href="#baixar">Escolher meu PDF</a><a class="btn btn-ghost btn-lg" href="#como">Como usar</a></div>
+    </div>
+    <div class="spread">
+      <img src="img/pm-p8.jpg" alt="Página de mapa do PDF">
+      <img src="img/pm-p12.jpg" alt="Página de cartões do PDF">
+      <span class="pin" style="left:6%;top:16%">Mapa do tema</span>
+      <span class="pin" style="right:6%;top:58%">Cartões com o que cai</span>
+    </div>
+  </section>
+</div>
+
+<section class="steps" id="como"><div class="wrap">
+  <h2 class="disp">Como usar em 3 passos</h2>
+  <ol>
+    <li><b>Baixe o PDF do seu concurso</b><p>Todas as disciplinas do edital num arquivo só, para ler no celular, no computador ou impresso.</p></li>
+    <li><b>Leia um dia por vez</b><p>O roteiro divide o edital em 7 dias de leitura parecidos. Cada dia diz onde começa e onde termina.</p></li>
+    <li><b>Recomece na semana seguinte</b><p>Reler toda semana fixa o conteúdo até a prova. Os mapas mostram de relance o que você já domina.</p></li>
+  </ol>
+</div></section>
+
+<div class="wrap">
+  <section class="dl" id="baixar">
+    <h2 class="disp">Escolha o seu concurso</h2>
+    <div class="list">
+      <div class="item"><img src="img/capa-cfo-bm.jpg" alt=""><div><h3>CFO BM <small>Corpo de Bombeiros Militar de Pernambuco</small></h3><div class="meta"><span><b>13</b> disciplinas</span><span><b>102</b> temas</span><span><b>271</b> páginas</span><span>8,7 MB</span></div></div><a class="btn btn-primary" href="#">Baixar grátis</a></div>
+      <div class="item"><img src="img/capa-cfoa.jpg" alt=""><div><h3>CFOA BM <small>Oficiais de Administração · Bombeiros de Pernambuco</small></h3><div class="meta"><span><b>9</b> disciplinas</span><span><b>46</b> temas</span><span><b>137</b> páginas</span><span>4,5 MB</span></div></div><a class="btn btn-primary" href="#">Baixar grátis</a></div>
+      <div class="item"><img src="img/capa-cfo-pm.jpg" alt=""><div><h3>CFO PM <small>Polícia Militar de Pernambuco</small></h3><div class="meta"><span><b>13</b> disciplinas</span><span><b>85</b> temas</span><span><b>256</b> páginas</span><span>8,0 MB</span></div></div><a class="btn btn-primary" href="#">Baixar grátis</a></div>
+    </div>
+  </section>
+
+  <section class="invite">
+    <div class="tape"></div>
+    <img src="../../material/prontidao/mascote/chama/missao.png" alt="">
+    <div>
+      <h2 class="disp">A revisão é só uma parte da missão</h2>
+      <p>No MentorIA, o seu plano de estudos é montado para as horas que você tem, com teoria, revisão, fixação e questões da banca comentadas, dia a dia.</p>
+      <a class="btn btn-gold btn-lg" href="/concursos">Quero meu plano</a><a class="btn btn-ghost btn-lg" href="/como-funciona">Como funciona</a>
+    </div>
+  </section>
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</div>
+<a class="modelo-tag" href="index.html">Modelo 4 · Como funciona ↩</a>
+</body>
+</html>

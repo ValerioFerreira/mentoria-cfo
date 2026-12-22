@@ -5,7 +5,7 @@
 //   npx tsx scripts/material-r2.ts                        # envia o que faltar ou diferir
 //   npx tsx scripts/material-r2.ts --only direito-administrativo/m04
 //   npx tsx scripts/material-r2.ts --acervo [--verificar] [--only fisica/optica]   # PDFs do acervo (content/acervo/_pdfs-index.json)
-//   npx tsx scripts/material-r2.ts --revisao [--verificar] [--only revisao/cfo-pm]   # PDFs de revisão semanal (material-pdf/revisao/{cfo-bm,cfoa,cfo-pm,cfhp-bm,cfhp-pm}.pdf)
+//   npx tsx scripts/material-r2.ts --revisao [--verificar] [--only revisao/cfo-pm]   # PDFs de revisão semanal (material-pdf/revisao/{cfo-bm,cfoa,cfo-pm,cfhp-bm,cfhp-pm,agente-pcpe}.pdf)
 import "dotenv/config";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -51,7 +51,7 @@ async function main() {
   const cfg = r2Config();
   if (!cfg) throw new Error("R2 não configurado: preencha R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY e R2_BUCKET em web/.env");
   const pdfs = revisao
-    ? ["cfo-bm", "cfoa", "cfo-pm", "cfhp-bm", "cfhp-pm"]
+    ? ["cfo-bm", "cfoa", "cfo-pm", "cfhp-bm", "cfhp-pm", "agente-pcpe"]
         .map((vol) => ({ disc: "revisao", vol, file: path.join(DIR, "revisao", `${vol}.pdf`) }))
         .filter((p) => existsSync(p.file) && (!only || `${p.disc}/${p.vol}` === only))
     : acervo ? acervoPdfs() : localPdfs();

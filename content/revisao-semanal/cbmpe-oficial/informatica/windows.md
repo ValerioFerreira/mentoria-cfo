@@ -34,7 +34,7 @@ Windows 11
 ### Prompt de Comando (cmd) !wide
 | Comando | Faz |
 |---|---|
-| `dir` / `cd` / `md` / `rd` | lista o conteúdo / muda de pasta (`cd ..` sobe um nível) / cria pasta / remove pasta **vazia**; `rd /s` remove a pasta **com todo o conteúdo** (o antigo `deltree` não existe mais) |
+| `dir` / `cd` / `md` / `rd` | lista o conteúdo / muda de pasta (`cd ..` sobe um nível) / cria pasta (`md` ou `mkdir`, mesmo comando) / remove pasta **vazia**; `rd /s` remove a pasta **com todo o conteúdo** (o antigo `deltree` não existe mais) |
 | `copy` / `xcopy` / `robocopy` | copia arquivos / copia pastas e subpastas / cópia robusta (espelhamento, *backup*) |
 | `move` / `ren` / `del` | move / renomeia (sem mudar de pasta) / apaga **arquivos** (não pastas) **sem passar pela Lixeira** |
 | `ipconfig /all` | configuração de rede: IP, MAC (endereço físico da placa), DNS; `/flushdns` limpa o cache de nomes |
@@ -42,7 +42,7 @@ Windows 11
 | `nslookup` / `netstat` | consulta o DNS (nome → IP) / lista conexões e portas em uso |
 | `tasklist` / `taskkill` | lista processos / encerra processo (`taskkill /im notepad.exe /f`) |
 | `chkdsk` / `sfc /scannow` | verifica o disco (`/f` corrige) / verifica e repara arquivos do sistema (como administrador) |
-| `cls` / `exit` | limpa a tela / fecha o prompt (`md` e `mkdir` são o mesmo comando) |
+| `cls` / `exit` | limpa a tela / fecha o prompt |
 | Executar (`Win+R`) | `taskmgr` Gerenciador de Tarefas · `control` Painel de Controle · `taskschd.msc` Agendador de Tarefas · `devmgmt.msc` Gerenciador de Dispositivos · `services.msc` Serviços · `regedit` Registro · `cleanmgr` Limpeza de Disco · `dfrgui` Desfragmentar |
 
 `comando /?` mostra a ajuda. **Redirecionamento**: `>` grava a saída num arquivo **substituindo** o conteúdo (`dir > lista.txt`); `>>` **acrescenta** ao final; a barra vertical (*pipe*) envia a saída de um comando para outro; `&&` roda o segundo só se o primeiro der certo.

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 1A · Barra-convite · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="v1.css">
+<style>
+.dock { position: fixed; z-index: 30; left: 50%; bottom: 22px; transform: translate(-50%, 140%); opacity: 0;
+  display: flex; align-items: center; gap: 16px; padding: 10px 10px 10px 14px; border-radius: 999px;
+  background: rgba(14,27,46,.82); color: var(--on-ink); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(255,255,255,.14); box-shadow: 0 20px 50px -12px rgba(0,0,0,.55);
+  transition: transform .7s cubic-bezier(.16,1,.3,1), opacity .4s ease; width: max-content; max-width: calc(100% - 24px); }
+.dock.on { transform: translate(-50%, 0); opacity: 1; }
+.dock img { width: 46px; height: 46px; object-fit: contain; margin-top: -14px; animation: bob 3s ease-in-out infinite; }
+.dock b { font-family: var(--disp); font-weight: 800; text-transform: uppercase; font-size: 22px; letter-spacing: .3px; white-space: nowrap; }
+.dock .btn { border-radius: 999px; }
+.dock .x { background: none; border: 0; color: var(--on-ink-muted); font-size: 22px; line-height: 1; cursor: pointer; padding: 6px 8px; }
+.dock .btn { position: relative; overflow: hidden; }
+.dock .btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.45) 50%, transparent 70%); transform: translateX(-120%); animation: shine 3.2s ease-in-out 1.2s infinite; }
+@keyframes shine { 35%, 100% { transform: translateX(120%); } }
+main { padding-bottom: 110px; }
+@media (max-width: 560px) { .dock { gap: 10px; left: 12px; right: 12px; width: auto; transform: translateY(140%); } .dock.on { transform: none; } .dock b { font-size: 18px; white-space: normal; line-height: 1; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+      <nav><a class="btn btn-ghost" href="/login">Entrar</a><a class="btn btn-primary" href="/concursos">Criar conta</a></nav>
+    </div>
+    <div class="in-hero">
+      <div class="kick">PDF grátis · sem cadastro</div>
+      <h1 class="disp">O edital inteiro <em>em 7 dias</em></h1>
+      <p class="lead">Mapas e resumos para reler toda semana.</p>
+      <a class="scroll-hint" href="#pdfs"><i></i> Escolha o seu concurso</a>
+    </div>
+  </div>
+  <img class="mascot" src="../../material/prontidao/mascote/chama/revisao.png" alt="">
+  <div class="tape"></div>
+</header>
+<main class="wrap" id="pdfs">
+  <section class="cards" aria-label="PDFs para baixar">
+    <article class="card reveal" style="--i:0">
+      <div class="cover"><img src="img/capa-cfo-bm.jpg" alt="Capa do PDF do CFO BM"></div>
+      <div class="body">
+        <div class="name"><span class="badge">CFO BM</span><span class="org">Bombeiros · Oficiais</span></div>
+        <div class="nums"><b>13</b> disciplinas · <b>102</b> temas · PDF 8,7 MB</div>
+        <a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg>Baixar grátis</a>
+      </div>
+    </article>
+    <article class="card reveal" style="--i:1">
+      <div class="cover"><img src="img/capa-cfoa.jpg" alt="Capa do PDF do CFOA BM"></div>
+      <div class="body">
+        <div class="name"><span class="badge">CFOA BM</span><span class="org">Bombeiros · Administração</span></div>
+        <div class="nums"><b>9</b> disciplinas · <b>46</b> temas · PDF 4,5 MB</div>
+        <a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg>Baixar grátis</a>
+      </div>
+    </article>
+    <article class="card reveal" style="--i:2">
+      <div class="cover"><img src="img/capa-cfo-pm.jpg" alt="Capa do PDF do CFO PM"></div>
+      <div class="body">
+        <div class="name"><span class="badge">CFO PM</span><span class="org">Polícia Militar · Oficiais</span></div>
+        <div class="nums"><b>13</b> disciplinas · <b>85</b> temas · PDF 8,0 MB</div>
+        <a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg>Baixar grátis</a>
+      </div>
+    </article>
+  </section>
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</main>
+<aside class="dock" id="dock" aria-label="Convite">
+  <img src="../../material/prontidao/mascote/chama/missao.png" alt="">
+  <b>Quer ir além da revisão?</b>
+  <a class="btn btn-gold" href="/concursos">Criar conta</a>
+  <button class="x" type="button" aria-label="Fechar">×</button>
+</aside>
+<a class="modelo-tag" href="index.html">1A · Barra-convite ↩</a>
+<script>
+// Revelação ao rolar (IntersectionObserver): .reveal ganha .in ao entrar na tela, uma vez só.
+(() => {
+  const els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    els.forEach((e) => e.classList.add("in"));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+  els.forEach((e) => io.observe(e));
+})();
+</script>
+<script>
+// a barra aparece quando o topo sai da tela e fica até o fim; × fecha (só nesta visita)
+(() => {
+  const dock = document.getElementById("dock"), hero = document.querySelector(".hero");
+  let closed = false;
+  new IntersectionObserver(([e]) => { if (!closed) dock.classList.toggle("on", !e.isIntersecting || e.intersectionRatio < .45); }, { threshold: [0, .45, 1] }).observe(hero);
+  dock.querySelector(".x").addEventListener("click", () => { closed = true; dock.classList.remove("on"); });
+})();
+</script>
+</body>
+</html>

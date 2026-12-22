@@ -211,3 +211,52 @@ def test_leitor_corrigir_conta_so_respondivel_e_certa(tmp_path, monkeypatch):
     r = rs.leitor_corrigir("d/t")
     assert r["certasPelaPagina"] == 2 and r["taxa"] == 0.5 and not r["aprovado"]
     assert [f["id"] for f in r["falhas"]] == ["q2", "q3"] and r["duvidasAbertas"] == []
+
+
+def test_allocate_piso_vale_mesmo_quando_todos_ficam_presos():
+    # caso do CFOA: quase todos presos ao piso; a sobra vai por cima do piso, sem zerar ninguém
+    out = allocate({"a": 5.0, "b": 1.0, "c": 1.0}, 20, 0.5, floor={"a": 6, "b": 6, "c": 6}, ceil={"a": 7, "b": 7, "c": 7})
+    assert sum(out.values()) == 20
+    assert all(6 <= v <= 7 for v in out.values())
+
+
+@needs_index
+def test_cfoa_reaproveita_temas_do_cfo_bm_com_as_paginas_de_origem():
+    from revisao_semanal import reuse, reused_pages
+    if not reuse("CBMPE_CFOA"):
+        pytest.skip("sem _reuso.json do CFOA")
+    b = budget("CBMPE_CFOA")
+    fixed = reused_pages("CBMPE_CFOA")
+    for d, v in b["disciplinas"].items():
+        assert v["paginas"] >= b["regras"]["pisoDisciplina"]
+        for t in v["temas_orc"]:
+            assert t["paginas"] > 0, t["id"]
+            if t["id"] in fixed:
+                assert t.get("reaproveitado") and t["paginas"] == fixed[t["id"]]
+        assert abs(sum(t["paginas"] for t in v["temas_orc"]) - v["paginas"]) < 1e-6
+
+
+# ---------------------------------------------------------------- lista própria de temas (_temas.json, CFO PM)
+
+@needs_index
+def test_cfo_pm_usa_a_lista_de_temas_do_edital_oficial():
+    from revisao_semanal import contest_data, reuse, reused_pages, temas_spec
+    spec = temas_spec("PMPE_OFICIAL")
+    b = budget("PMPE_OFICIAL")
+    temas = {t["id"]: t for v in b["disciplinas"].values() for t in v["temas_orc"]}
+    assert set(temas) == {t["id"] for t in spec["temas"]}
+    # 205 págs. aprovadas pelo dono em 19/12/2026; até 210 desde 20/12/2026 (acréscimo só para temas reprovados no leitor-teste)
+    assert 204.5 < b["paginasLidas"] <= 210
+    # o edital da PMPE cobra Penal, Processo Penal, Processo Penal Militar e tratados; não cobra o Código Disciplinar
+    assert {"direito-penal", "direito-processual-penal", "direito-processual-penal-militar", "direitos-garantias"} <= set(b["disciplinas"])
+    assert "legislacoes-pe" not in b["disciplinas"]
+    for tid, pages in reused_pages("PMPE_OFICIAL").items():
+        assert temas[tid]["paginas"] == pages
+    novos = [t for t in contest_data("PMPE_OFICIAL")["themes"] if t["id"] not in reuse("PMPE_OFICIAL")]
+    assert len(novos) == 22 and all(t["secoes"] for t in novos)
+
+
+def test_conceitos_de_um_item_de_lei_contam_as_partes():
+    from revisao_semanal import law_concepts
+    assert law_concepts("Reabilitação: prazo de 2 anos, requisitos e efeitos") == 3
+    assert law_concepts("Regras (art. 27, 28 e 29); exceções") == 2  # vírgula dentro de parênteses não conta

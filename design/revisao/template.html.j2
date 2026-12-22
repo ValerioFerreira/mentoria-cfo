@@ -32,6 +32,7 @@ window.__errors = []; window.__warns = [];
 <body>
 {% if cover %}
 <section class="cover">
+  {% if cover.contest %}<div class="contest"><b>{{ cover.contest }}</b><span>{{ cover.contest_sub }}</span></div>{% endif %}
   <div class="k">{{ cover.kicker }}</div>
   <h1>{{ cover.title }}</h1>
   <div class="sub">{{ cover.sub }}</div>
@@ -40,7 +41,7 @@ window.__errors = []; window.__warns = [];
 </section>
 {% endif %}
 {% for s in front %}
-<section class="front front-{{ loop.index }}" data-label="{{ s.label }}" data-runner="{{ s.title }}">
+<section class="front front-{{ loop.index }}{% if s.segue %} segue{% endif %}" data-label="{{ s.label }}" data-runner="{{ s.title }}">
   <h2>{{ s.title }}</h2>
   {{ s.html | safe }}
 </section>
@@ -54,7 +55,7 @@ window.__errors = []; window.__warns = [];
     <div class="tp">{{ tape | safe }}</div>
   </div>
   {% for t in d.themes %}
-  <section class="tema{% if t.aperta %} aperta{% endif %}" id="{{ t.anchor }}" data-label="{{ d.label }}" data-runner="{{ t.title }}">
+  <section class="tema{% if t.aperta %} aperta{% endif %}{% if t.folga %} folga{% endif %}{% if t.novapag %} novapag{% endif %}" id="{{ t.anchor }}" data-label="{{ d.label }}" data-runner="{{ t.curto }}">
     <div class="tema-h"><h2>{{ t.title }}</h2></div>
     {{ t.html | safe }}
   </section>
@@ -94,6 +95,11 @@ class Revisao extends Paged.Handler {
     hd.innerHTML = `<span class="l"></span><span class="r"></span><span class="tp">${TAPE}</span>`;
     hd.querySelector(".l").textContent = this.label; hd.querySelector(".r").textContent = this.runner;
     sheet.appendChild(hd);
+    const rr = hd.querySelector(".r");  // título longo: corta na palavra, nunca no meio dela
+    if (rr.scrollWidth > rr.clientWidth + 1) {
+      const ws = (this.runner || "").split(" ");
+      while (ws.length > 1 && rr.scrollWidth > rr.clientWidth + 1) { ws.pop(); rr.textContent = ws.join(" ").replace(/[,;:·–-]+$/, "") + "…"; }
+    }
     const ft = document.createElement("div"); ft.className = "xft";
     ft.innerHTML = `<span><b></b></span><span class="js-pn"></span>`;
     ft.querySelector("b").textContent = SITE;
@@ -101,19 +107,30 @@ class Revisao extends Paged.Handler {
   }
   afterRendered(pages){
     const total = pages.length;
-    const pageOf = (id) => { const el = document.getElementById(id); const p = el && el.closest(".pagedjs_page"); return p ? Number(p.dataset.pageNumber) : null; };
     document.querySelectorAll(".pagedjs_page").forEach(p => { const s = p.querySelector(".js-pn"); if (s) s.textContent = `${p.dataset.pageNumber} / ${total}`; });
-    document.querySelectorAll("[data-pref]").forEach(el => { const n = pageOf(el.dataset.pref); el.textContent = n == null ? "?" : String(n); });
-    // fim do dia = página anterior à abertura do dia seguinte (ou a última página)
-    document.querySelectorAll("[data-pref-end]").forEach(el => { const id = el.dataset.prefEnd; const n = id ? pageOf(id) : total + 1; el.textContent = n == null ? "?" : String(n - 1); });
     this.total = total;
-
   }
 }
 Paged.registerHandlers(Revisao);
+// página em que o bloco COMEÇA de fato: o Paged.js deixa a caixa vazia do tema (com o id) no pé da página anterior
+// quando o título não cabe; vale a página do primeiro título/abertura visível entre os fragmentos do bloco
+function pageOf(id){
+  const el = document.getElementById(id); if (!el) return null;
+  const frags = el.dataset.ref ? [...document.querySelectorAll(`.pagedjs_page [data-ref="${el.dataset.ref}"]`)] : [el];
+  for (const f of frags) {
+    const h = [...f.querySelectorAll(":scope > .tema-h, :scope > .disc-hd, :scope > h2, :scope > .tema > .tema-h")]
+      .find(e => e.getBoundingClientRect().height > 0);
+    if (h) return Number(h.closest(".pagedjs_page").dataset.pageNumber);
+  }
+  const p = el.closest(".pagedjs_page"); return p ? Number(p.dataset.pageNumber) : null;
+}
+function fillRefs(total){
+  // roda DEPOIS de preview(), junto da medida: no afterRendered o Paged.js ainda pode mover blocos entre páginas
+  document.querySelectorAll("[data-pref]").forEach(el => { const n = pageOf(el.dataset.pref); el.textContent = n == null ? "?" : String(n); });
+  // fim do dia = página anterior à abertura do dia seguinte (ou a última página)
+  document.querySelectorAll("[data-pref-end]").forEach(el => { const id = el.dataset.prefEnd; const n = id ? pageOf(id) : total + 1; el.textContent = n == null ? "?" : String(n - 1); });
+}
 function measure(total){
-  // roda DEPOIS de preview(): no afterRendered o Paged.js ainda pode mover blocos entre páginas
-  const pageOf = (id) => { const el = document.getElementById(id); const p = el && el.closest(".pagedjs_page"); return p ? Number(p.dataset.pageNumber) : null; };
     const ids = {};
     document.querySelectorAll(".pagedjs_page [id]").forEach(el => { if (!(el.id in ids)) ids[el.id] = pageOf(el.id); });
     // altura ocupada por tema (em páginas, fracionária): mede o fim de cada tema na sua última página
@@ -151,14 +168,30 @@ function measure(total){
       const temas = [...new Set([...pg.querySelectorAll(".tema[data-ref]")].map(e => refId[e.dataset.ref]).filter(Boolean))];
       if (fill < 0.2) vazias.push({ page: Number(pg.dataset.pageNumber), fill: Math.round(fill * 100) / 100, temas });
     });
-    window.__pages = { total, ids, temas, partes: used, orfas, vazias };
+    // título de quadro, de cartão largo ou cabeçalho de tabela sozinho no pé da página (o resto do bloco foi para a
+    // seguinte): o Paged.js ignora break-after:avoid; o build manda o bloco inteiro para a página seguinte
+    const orfasBlocos = [];
+    document.querySelectorAll(".pagedjs_page .quadro .qh, .pagedjs_page .card.wide .ch, .pagedjs_page thead").forEach(h => {
+      if (!(h.getBoundingClientRect().height > 0)) return;
+      const blk = h.closest(".quadro, .card"); const tema = h.closest(".tema[data-ref]");
+      if (!blk || !tema) return;
+      let resto;
+      if (h.tagName === "THEAD") resto = [...(h.closest("table") || blk).querySelectorAll("tbody tr")];
+      else resto = [...blk.querySelectorAll("*")].filter(e => (e.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_PRECEDING) && !h.contains(e) && !e.contains(h));
+      if (resto.some(e => e.getBoundingClientRect().height > 0 && (e.textContent || "").trim())) return;
+      const id = refId[tema.dataset.ref]; if (!id) return;
+      orfasBlocos.push({ tema: id, texto: (blk.querySelector(".qh, .ch") || h).textContent.trim().slice(0, 80) });
+    });
+    window.__pages = { total, ids, temas, partes: used, orfas, vazias, orfasBlocos };
 }
 
 (async () => {
   try {
     await document.fonts.ready;
     await window.PagedPolyfill.preview();
-    measure(document.querySelectorAll(".pagedjs_page").length);
+    const total = document.querySelectorAll(".pagedjs_page").length;
+    fillRefs(total);
+    measure(total);
   } catch (e) {
     window.__errors.push("render: " + (e && e.stack || e));
   }

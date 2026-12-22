@@ -124,3 +124,101 @@ Grave `pipeline/.cache/revisao/leitor/<disc>__<tema>.respostas.json`:
 ```
 Não abra o arquivo `.gabarito.json`. A correção é `revisao_semanal.py leitor <disc>/<tema> --corrigir` (meta: certa e
 respondível pela página em ≥ 85% e 0 dúvida de compreensão aberta).
+
+---
+
+# Anexo — PDF de revisão do CFOA (2º Tenente CFOA CBMPE, a partir de 14/12/2026)
+
+Mesmo produto, mesmo padrão e mesmas regras acima; muda só o concurso. **Toda ferramenta leva `--concurso CBMPE_CFOA`**
+(orçamento, fichas, medição, validação, leitor) e os arquivos ficam em `content/revisao-semanal/cbmpe-cfoa/<disc>/<tema>.md`.
+
+- **Temas reaproveitados** (`cbmpe-cfoa/_reuso.json`): os 16 temas com exatamente as mesmas seções no CFO BM são lidos da
+  pasta `cbmpe-oficial` (já passaram pelo leitor-teste) e têm as páginas presas às de lá. **Não os copie nem os edite**
+  por aqui; correção neles vale para os dois PDFs e passa pelo fluxo do CFO BM (`--concurso CBMPE_OFICIAL`).
+- **Temas com sufixo `~hash`** (ex.: `direito-constitucional/defesa-estado-ordem-social~6869c5`): o CFOA cobra só parte
+  das seções do tema do CFO BM de mesmo nome. Parta do texto de lá como base, corte o que está fora das seções da ficha
+  e ajuste ao orçamento. Os cartões, quadros e "Não confunda" mantidos continuam sob as mesmas regras (sigla desdobrada,
+  os dois lados, número com contexto).
+- **Matérias novas** (seções migradas dos volumes do CFOA em 14/12/2026): Direito Processual Penal Militar (CPPM,
+  `cppm` no cache de leis: procedimento em sequência, prazos e competências em quadro), Direitos Humanos (DUDH, CEDAW
+  `d4377`, CDPD `d6949`, PNDH-3 `d7037`, CF), Administração (autor → ideia central em quadro; modelos lado a lado) e
+  Raciocínio Lógico (exatas: regra ou tabela-verdade + quando usar + exemplo resolvido curto). Algumas seções delas ainda
+  dizem "capítulo anterior/seguinte": **não reproduza remissão**, escreva o conceito por inteiro.
+- **Direito Administrativo do CFOA** cobra licitações (Lei 14.133/2021, `l14133`), improbidade (Lei 8.429/1992, `l8429`)
+  e processo administrativo (Lei 9.784/1999), que no CFO BM eram de incidência zero: aqui têm questões e passam pelo
+  leitor-teste como os demais.
+- **Legislações PE do CFOA** tem os próprios temas (Código Disciplinar e Código de Ética; Estatuto e carreira;
+  sindicância, investigação preliminar e normas da Administração estadual). Lei estadual fora do cache
+  (ex.: Lei 11.781/2000): escreva só o que a seção do acervo sustenta e relate.
+- Comandos: `revisao_semanal.py fichas <disc> --concurso CBMPE_CFOA`; `build_revisao.py --concurso CBMPE_CFOA
+  --disciplinas <disc> --temas <disc>/<tema> --saida _<seu-id>`; `validate_revisao.py <disc>/<tema> --concurso CBMPE_CFOA`;
+  `check_citations.py content/revisao-semanal/cbmpe-cfoa/<disc>/<tema>.md --lista`;
+  `revisao_semanal.py leitor <disc>/<tema> --concurso CBMPE_CFOA [--corrigir]`. Montagem final:
+  `build_revisao.py --concurso CBMPE_CFOA` → `material-pdf/revisao/cfoa.pdf`.
+
+
+---
+
+# Anexo — PDF de revisão do CFO PM (2º Tenente da PMPE, a partir de 19/12/2026)
+
+Mesmo produto, mesmo padrão e mesmas regras; muda o concurso. **Toda ferramenta leva `--concurso PMPE_OFICIAL`** e os
+arquivos ficam em `content/revisao-semanal/pmpe-oficial/<disc>/<tema>.md`. O dono aprovou 205 páginas em 19/12/2026.
+
+- **Temas e fontes em `pmpe-oficial/_temas.json`** (o mapa do sistema não cobre o edital oficial da PMPE). 63 temas vêm
+  prontos do CFO BM e do CFOA (`reuso`): **não os copie nem os edite**. Os novos têm três tipos de fonte:
+  - seção do acervo (`<disc>/<slug>` → `content/acervo/<disc>/<slug>.md`);
+  - `resumo:<disc>/<aNN>/<sNN>`: resumo analítico nosso, em `content/summaries/<disc>/<aNN>.json` (`segments[].analytic`).
+    Pode estar desatualizado: confira na lei todo prazo, pena e artigo antes de escrever;
+  - `lei:<nome>`: não há texto nosso. Cada item da ficha descreve **um ponto do edital que reúne vários conceitos**; escreva
+    com as suas palavras a partir do texto legal em cache e cubra todas as partes do item.
+- **No front matter**, `secoes` leva os mesmos ids da ficha, com o prefixo (`resumo:…`, `lei:…`).
+- **Consulta às leis** (nunca leia a lei inteira): `pipeline/.venv/Scripts/python pipeline/leis.py lista | art <lei> 24 25 |
+  buscar <lei> "expressão"`. Nomes: cp, cpp, cpm, cppm, cf, pe6123, pe6783, pe11781, l15358 (crime organizado, 2026), l15272,
+  l12850, l9296, l12037, l9099, l8072, l11343, l10826, l9503, l14751, l13060, d12341, l13146, l10741, l13709, l12527,
+  dl4657 (LINDB), dl3365, dl25, d592 (Pacto de direitos civis), d678 (Pacto de San José), d40, d98386, d3956, d65810, d99710.
+  Textos soltos: `pipeline/.cache/leis_extra/` (Lei 4.132/1962 e Resolução 36/55 da ONU).
+- **Vigência**: escreva pela redação vigente no cache. Onde mudança recente (leis de 2024 a 2026) altera resposta de questão
+  antiga, diga a regra atual; se couber, "antes era X". Relate toda divergência entre o resumo e a lei.
+- **Súmula e jurisprudência** não estão no cache: use as que a ficha, o resumo ou a seção trazem e as consolidadas de que
+  você tem certeza do número e do teor; na dúvida, escreva a regra sem o número e relate.
+- **Tratados**: nome do tratado, decreto brasileiro, o que protege, órgão de monitoramento (composição, mandato, como se
+  aciona) e a diferença para o tratado parecido. Cite "art. 4º da Convenção Americana", nunca só "art. 4º".
+- **Neutralidade**: o leitor estuda para um concurso policial, mas o texto continua sem citar concurso, banca ou cargo.
+- Nos temas sem questões suficientes no banco, um **revisor contra a lei** confere cada afirmação além do leitor-teste.
+
+# Anexo — PDFs de revisão do CFHP BM e CFHP PM (Soldados, 21/12/2026)
+
+Mesmo produto; `--concurso CBMPE_SOLDADO` (pasta `cbmpe-soldado/`) ou `--concurso PMPE_SOLDADO` (`pmpe-soldado/`). Temas e fontes em
+`_temas.json`. Para História de Pernambuco e Atualidades não há acervo nem lei: cada item `lei:` da ficha é um ponto do edital,
+escrito a partir de fontes públicas confiáveis (duas fontes por fato; nada copiado; nunca `docs/`). Atualidades: todo número
+que muda leva data; depois do redator, um **checador de fatos independente** confere cada afirmação antes do leitor-teste.
+O banco mistura assuntos nas provas desses temas: o leitor marca `foraDoTema` e a nota sai sem essas questões.
+
+# Anexo — PDF de revisão do Agente PCPE (Agente de Polícia da Polícia Civil de PE, 22/12/2026)
+
+Mesmo produto, mesmo padrão; **toda ferramenta leva `--concurso PCPE_AGENTE`** e os arquivos ficam em
+`content/revisao-semanal/pcpe-agente/<disc>/<tema>.md`. Prova de 60 questões de múltipla escolha (5 opções), mas o banco do
+leitor-teste é quase todo certo/errado: a página tem de sustentar a assertiva exata (número, prazo, exceção, palavra absoluta).
+
+- **Temas e fontes em `pcpe-agente/_temas.json`**: 61 temas vêm prontos do CFO BM, CFOA BM, CFO PM e CFHP (`reuso`; corrija
+  na origem). Os 14 novos usam seção do acervo ou `resumo:<disc>/<aNN>/<sNN>` (resumo analítico nosso em
+  `content/summaries/<disc>/<aNN>.json`, campo `segments[].analytic`). O resumo pode estar desatualizado: confira na lei todo
+  prazo, pena, percentual e artigo antes de escrever e relate a divergência.
+- **Leis no cache** (`leis.py art|buscar`): `l6404` (Lei das S.A.: demonstrações, reservas, dividendos), `pe6425` (Estatuto do
+  Policial Civil), `pe6123` (Estatuto do Servidor de PE), `pelc137`, `pelc317`, `l11340` (Maria da Penha), `l9099` (Juizados),
+  `cf`. A Constituição de PE e os Pronunciamentos do CPC **não** estão no cache: escreva só o que a seção do acervo ou o resumo
+  sustenta e relate.
+- **Contabilidade Geral** (10 das 60 questões): natureza "exatas + normas". Todo fato com o **lançamento** (D — conta /
+  C — conta, valor) e um **exemplo numérico curto**; grupos do balanço e estrutura da DRE em quadro; cada CPC com número e o
+  que define; percentuais da Lei 6.404/1976 com o artigo.
+- **Raciocínio Lógico (conjuntos e matrizes)**: fonte nos resumos `raciocinio-logico/c01` e `c02` e nos complementos nossos
+  `content/complements/rl-operacoes-conjuntos.md` e `rl-matrizes-determinantes.md`.
+- **Estatística `variaveis-distribuicoes~5df3b9`**: o PCPE cobra só 2 das 23 seções do tema do CFO BM; parta do texto de
+  `cbmpe-oficial/estatistica/variaveis-distribuicoes.md` e mantenha só variável aleatória discreta / função de probabilidade e
+  distribuição uniforme contínua (com esperança e variância de cada uma, se a seção trouxer).
+- **Neutralidade**: o leitor estuda para concurso policial, mas o texto não cita concurso, banca nem cargo.
+
+## Auditoria do PDF do Agente (22/12/2026): variantes e medida
+- **Variante de tema reaproveitado:** quando um tema pronto precisa mudar só para um concurso (corte fora do edital, troca de cartão, neutralidade), NÃO edite a origem: copie o `.md` e o `.ficha.json` para a pasta do concurso com o mesmo id do `_temas.json` e edite a cópia. Front matter: `paginas` novo, `titulo` pode mudar, `tema` e `secoes` como na origem. Ficha: `onde` renumerado; item de cartão cortado = OMITIDO com "fora do edital do <concurso> (variante): <motivo>" (o validador aceita como aviso). Rode `orcamento` depois: as páginas da variante viram as páginas fixas do tema. Leitor-teste de variante: gere o pacote com o concurso de ORIGEM (`leitor <tema> --concurso <origem>`; as questões vêm das seções de lá) e o leitor lê a página da variante; questões de assunto cortado = `foraDoTema`.
+- **Medida:** sempre com `--disciplinas`; sem ela o `build_revisao.py` monta o PDF inteiro do concurso e regrava `_roteiro.json`.
+- **Título de cartão** sem número ("### Conceito", não "### 1. Conceito"): a montagem numera.

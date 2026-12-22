@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo 1B · Cartão-convite · Resumos grátis do MentorIA</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="v1.css">
+<style>
+/* cartões: só o título (etiqueta encavalada na borda de cima) e o botão */
+.cards { grid-template-columns: repeat(4, 1fr); column-gap: 20px; row-gap: 56px; margin-top: -60px; }
+.card { overflow: visible; position: relative; padding-top: 0; }
+.card .title { position: absolute; z-index: 3; top: 0; left: 50%; transform: translate(-50%, -55%); white-space: nowrap;
+  font-family: var(--disp); font-weight: 800; text-transform: uppercase; font-size: 30px; line-height: 1; letter-spacing: .3px;
+  background: var(--gold); color: var(--ink); padding: 9px 18px 8px; border-radius: 12px;
+  box-shadow: 0 10px 22px -8px rgba(14,27,46,.55), 0 0 0 4px var(--surface); }
+.card .cover { border-radius: 20px 20px 0 0; padding: 40px 22px 0; height: 250px; align-items: flex-start; }
+.card .cover img, .card .ph { width: 158px; flex: none; }
+.card .body { padding: 18px; }
+/* capa provisória (concurso ainda sem PDF) */
+.ph { aspect-ratio: 210 / 297; background: var(--ink); border-radius: 6px 6px 0 0; box-shadow: 0 -6px 30px rgba(0,0,0,.4); position: relative; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 0 10% 34%; }
+.ph-b { align-self: flex-start; background: var(--gold); color: var(--ink); font-family: var(--disp); font-weight: 800; font-size: 11px; padding: 2px 5px; border-radius: 3px; }
+.ph-t { font-family: var(--disp); font-weight: 800; text-transform: uppercase; color: #fff; font-size: 13px; line-height: 1; }
+.ph i { position: absolute; left: -10%; right: -10%; bottom: 18%; height: 12px; transform: rotate(-4deg); background: repeating-linear-gradient(-45deg, var(--primary) 0 8px, #fff 8px 16px); }
+.card.soon .title { background: var(--surface); color: var(--ink); box-shadow: 0 10px 22px -8px rgba(14,27,46,.45), 0 0 0 2px var(--gold) inset, 0 0 0 4px var(--surface); }
+.card.soon .cover { filter: grayscale(.55); }
+.card .btn { padding-top: 9px; padding-bottom: 9px; }
+.card .btn .lbl { display: grid; line-height: 1.15; text-align: left; }
+.card .btn .lbl small { font-size: 12px; font-weight: 600; opacity: .85; }
+.card .btn svg { width: 22px; height: 22px; }
+.btn-soon { width: 100%; background: var(--surface-2); color: var(--muted); border: 2px dashed var(--border); cursor: default; }
+.btn-soon:hover { transform: none; }
+
+/* convite: cartão alto na 4ª coluna, ocupando as duas fileiras */
+.invite { grid-column: 4; grid-row: 1 / span 2; position: relative; border-radius: 20px; padding: 2px; isolation: isolate; }
+.invite::before { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1;
+  background: conic-gradient(from var(--a, 0deg), var(--gold), var(--primary), var(--gold), var(--primary), var(--gold)); animation: spin 5s linear infinite; }
+@property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes spin { to { --a: 360deg; } }
+.invite .in-card { height: 100%; border-radius: 18px; background: radial-gradient(120% 70% at 50% 30%, #243b5e 0%, var(--ink) 65%); color: var(--on-ink);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 28px 22px; gap: 16px; }
+.invite img { width: 78%; filter: drop-shadow(0 18px 26px rgba(0,0,0,.5)); animation: bob 3.4s ease-in-out infinite; }
+.invite h2 { font-size: 48px; }
+.invite h2 em { font-style: normal; color: var(--gold); display: block; }
+.invite p { color: var(--on-ink-muted); font-size: 15px; }
+.invite .btn { width: 100%; }
+.invite.reveal { transform: translateY(46px) scale(.92) rotate(1.5deg); }
+.invite.reveal.in { transform: none; }
+.invite.in .in-card { animation: glow 1.6s ease 1.1s 2; }
+@keyframes glow { 50% { box-shadow: 0 0 0 10px rgba(233,169,12,.25); } }
+
+/* segundo mascote do topo: Foco · Missão cumprida (recorte próprio para fundo escuro, img/foco-missao-cumprida.png), entre o título e o mascote da direita, maior que ele; os dois parados */
+.hero .mascot, .hero .mascot-2 { animation: none; }
+.hero .mascot-2 { position: absolute; top: 58px; height: min(470px, 40vw); width: auto;
+  right: calc(max(20px, 50% - 560px) + min(300px, 30vw) + 24px);
+  filter: drop-shadow(0 0 30px rgba(233,169,12,.22)) drop-shadow(0 30px 40px rgba(0,0,0,.5)); }
+@media (max-width: 1060px) { .hero .mascot-2 { display: none; } }
+
+@media (max-width: 1080px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .invite { grid-column: 1 / -1; grid-row: 2; }
+  .invite .in-card { flex-direction: row; justify-content: space-between; text-align: left; padding: 18px 24px; }
+  .invite img { width: 110px; } .invite h2 { font-size: 38px; } .invite .btn { width: auto; }
+}
+@media (max-width: 640px) {
+  .cards { grid-template-columns: 1fr; margin-top: -50px; }
+  .invite { grid-column: auto; grid-row: 2; }
+  .invite .in-card { flex-wrap: wrap; justify-content: center; text-align: center; }
+  .invite .btn { width: 100%; }
+  .card .cover { height: 230px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#"><span class="tile"><img src="../../material/prontidao/logo/logo-mascote.png" alt=""></span><b>Missão Mentor<span class="ia">IA</span></b></a>
+      <nav><a class="btn btn-ghost" href="/login">Entrar</a></nav>
+    </div>
+    <div class="in-hero">
+      <div class="kick">PDF grátis · sem cadastro</div>
+      <h1 class="disp">O edital<br> inteiro <em>em 7 dias</em></h1>
+      <p class="lead">Mapas e resumos para reler toda semana.</p>
+      <a class="scroll-hint" href="#pdfs"><i></i> Escolha o seu concurso</a>
+    </div>
+  </div>
+  <img class="mascot-2" src="img/foco-missao-cumprida.png" alt="">
+  <img class="mascot" src="../../material/prontidao/mascote/chama/revisao.png" alt="">
+  <div class="tape"></div>
+</header>
+<main class="wrap" id="pdfs">
+  <section class="cards" aria-label="PDFs para baixar e convite">
+    <article class="card reveal" style="--i:0">
+      <h2 class="title">CFO BM</h2>
+      <div class="cover"><img src="img/capa-cfo-bm.jpg" alt="Capa do PDF do CFO BM"></div>
+      <div class="body"><a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg><span class="lbl">Baixar grátis<small>PDF · 8,8 MB</small></span></a></div>
+    </article>
+    <article class="card reveal" style="--i:1">
+      <h2 class="title">CFOA BM</h2>
+      <div class="cover"><img src="img/capa-cfoa.jpg" alt="Capa do PDF do CFOA BM"></div>
+      <div class="body"><a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg><span class="lbl">Baixar grátis<small>PDF · 4,5 MB</small></span></a></div>
+    </article>
+    <article class="card reveal" style="--i:2">
+      <h2 class="title">CFO PM</h2>
+      <div class="cover"><img src="img/capa-cfo-pm.jpg" alt="Capa do PDF do CFO PM"></div>
+      <div class="body"><a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg><span class="lbl">Baixar grátis<small>PDF · 8,1 MB</small></span></a></div>
+    </article>
+    <article class="invite reveal" style="--i:3">
+      <div class="in-card">
+        <img src="../../material/prontidao/mascote/chama/missao.png" alt="">
+        <h2 class="disp">Quer ir <em>além?</em></h2>
+        <p>Plano diário e questões comentadas.</p>
+        <a class="btn btn-gold btn-lg" href="/concursos">Criar conta</a>
+      </div>
+    </article>
+    <article class="card reveal" style="--i:0">
+      <h2 class="title">CFHP BM</h2>
+      <div class="cover"><img src="img/capa-cfhp-bm.jpg" alt="Capa do PDF do CFHP BM"></div>
+      <div class="body"><a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg><span class="lbl">Baixar grátis<small>PDF · 5,9 MB</small></span></a></div>
+    </article>
+    <article class="card reveal" style="--i:1">
+      <h2 class="title">CFHP PM</h2>
+      <div class="cover"><img src="img/capa-cfhp-pm.jpg" alt="Capa do PDF do CFHP PM"></div>
+      <div class="body"><a class="btn btn-primary btn-lg" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg><span class="lbl">Baixar grátis<small>PDF · 4,4 MB</small></span></a></div>
+    </article>
+    <article class="card soon reveal" style="--i:2">
+      <h2 class="title">Agente PCPE</h2>
+      <div class="cover"><div class="ph" aria-hidden="true"><span class="ph-b">Agente PCPE</span><span class="ph-t">Mapas e resumos do edital</span><i></i></div></div>
+      <div class="body"><span class="btn btn-soon btn-lg" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Em breve</span></div>
+    </article>
+  </section>
+  <footer class="legal"><span>© MentorIA · missaomentoria.com.br</span><nav><a href="/termos">Termos de Uso</a><a href="/privacidade">Privacidade</a></nav></footer>
+</main>
+<a class="modelo-tag" href="index.html">1B · Cartão-convite ↩</a>
+<script>
+// Revelação ao rolar (IntersectionObserver): .reveal ganha .in ao entrar na tela, uma vez só.
+(() => {
+  const els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    els.forEach((e) => e.classList.add("in"));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+  els.forEach((e) => io.observe(e));
+})();
+</script>
+</body>
+</html>

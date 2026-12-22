@@ -1,0 +1,58 @@
+/* Base comum aos 5 modelos da página pública dos PDFs de revisão (rascunho de design, 20/12/2026).
+   Cores e fontes do site (web/src/app/globals.css); no site, a página usará os mesmos tokens do Tailwind. */
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("../../material/prontidao/fonts/BarlowCondensed-SemiBold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../../material/prontidao/fonts/BarlowCondensed-Bold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("../../material/prontidao/fonts/BarlowCondensed-ExtraBold.ttf"); }
+@font-face { font-family: "Public Sans"; font-weight: 100 900; src: url("../../material/prontidao/fonts/PublicSans-VF.ttf"); }
+:root {
+  --bg: #edf0f4; --surface: #fff; --surface-2: #f5f7fa; --text: #0e1b2e; --muted: #5b6778; --border: #dce2ea;
+  --primary: #d4301f; --primary-hover: #b72618; --primary-soft: #fdece9;
+  --gold: #e9a90c; --gold-text: #8a5a00; --gold-soft: #fff4d1;
+  --ink: #0e1b2e; --ink-2: #172a45; --on-ink: #f2f5f9; --on-ink-muted: #9fb0c6; --ok: #15803d;
+  --disp: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Public Sans", system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.disp { font-family: var(--disp); font-weight: 800; text-transform: uppercase; line-height: .92; letter-spacing: .2px; }
+.kick { font-family: var(--disp); font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-size: 15px; }
+.ia { background: linear-gradient(100deg, var(--primary) 10%, var(--gold) 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.tape { height: 14px; background: repeating-linear-gradient(-45deg, var(--primary) 0 12px, #fff 12px 24px); }
+
+/* topo */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand .tile { width: 40px; height: 40px; background: #fff; border-radius: 10px; display: grid; place-items: center; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+.brand .tile img { height: 32px; }
+.brand b { font-family: var(--disp); font-weight: 800; font-size: 24px; letter-spacing: .3px; }
+.top nav { display: flex; gap: 10px; align-items: center; }
+
+/* botões */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 15px; text-decoration: none;
+  border-radius: 10px; padding: 11px 18px; border: 2px solid transparent; cursor: pointer; transition: transform .15s ease, background .15s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-gold { background: var(--gold); color: var(--ink); }
+.btn-ghost { border-color: currentColor; background: transparent; }
+.btn-lg { font-size: 17px; padding: 14px 24px; border-radius: 12px; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+.meta b { color: var(--text); }
+.note { font-size: 13px; color: var(--muted); }
+footer.legal { padding: 28px 0 40px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+footer.legal nav { display: flex; gap: 16px; }
+
+/* faixa que identifica o modelo (só no rascunho) */
+.modelo-tag { position: fixed; z-index: 50; right: 14px; bottom: 14px; background: #111; color: #fff; font: 700 12px/1 "Public Sans", sans-serif;
+  padding: 8px 12px; border-radius: 999px; opacity: .85; text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+.brand b { white-space: nowrap; }
+@media (max-width: 520px) {
+  .brand b { font-size: 19px; } .brand .tile { width: 34px; height: 34px; } .brand .tile img { height: 27px; }
+  .top nav { gap: 6px; } .top .btn { padding: 8px 11px; font-size: 14px; }
+}

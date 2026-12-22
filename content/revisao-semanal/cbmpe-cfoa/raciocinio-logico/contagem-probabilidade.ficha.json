@@ -1,0 +1,742 @@
+{
+ "tema": "raciocinio-logico/contagem-probabilidade",
+ "itens": 92,
+ "decisoes": [
+  {
+   "n": "F1",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Complementar da união — P(A' ∩ B') = 1 − P(A ∪ B) — Manter \"ou\" ao negar",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F2",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Complementar da interseção — P(A' ∪ B') = 1 − P(A ∩ B) — Manter \"e\" ao negar",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F3",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Axiomas — P(A) ≥ 0, P(U) = 1, soma para excludentes — Aplicar o terceiro a eventos que se sobrepõem",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F4",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Diferença — P(A − B) = P(A) − P(A ∩ B) — Subtrair P(B) inteiro",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F5",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Probabilidade zero — Impossível implica zero, mas não o inverso — Inverter a implicação",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F6",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Distribuição em tabela — A soma das probabilidades é 1 — Esquecer um valor da tabela",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F7",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Condicional — P(E dado H) = P(E ∩ H) / P(H) — Dividir pelo total geral",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F8",
+   "secao": "raciocinio-logico/complementar-uniao-axiomas-probabilidade-condicional",
+   "obrigatoria": true,
+   "texto": "Ordem — P(E dado H) é diferente de P(H dado E) — Trocar os eventos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F9",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "**Permutação com Repetição** — Ordena todos os `n` elementos, havendo repetidos — `P(n; a, b...) = n! ÷ (a! × b!...)`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F10",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "**Permutação Circular** — Disposição em roda/mesa redonda (sem início) — `PCn = (n − 1)!`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F11",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "**Elementos Ordenados** — `k` elementos devem seguir uma ordem relativa — `n! ÷ k!`",
+   "decisao": "OMITIDO",
+   "onde": "permutação com ordem relativa fixa: caso raro de seção não obrigatória (nota 48); cortado para caber no orçamento"
+  },
+  {
+   "n": "F12",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "**Desarranjo (`Dn`)** — Nenhum elemento ocupa sua posição original — `D2 = 1` · `D3 = 2` · `D4 = 9` · `D5 = 44`",
+   "decisao": "OMITIDO",
+   "onde": "desarranjo: valores tabelados raramente cobrados (seção nota 48); fora do orçamento"
+  },
+  {
+   "n": "F13",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "**Arranjo Simples** — Escolhe `k` entre `n` distintos; **ordem importa** — `A(n, k) = n! ÷ (n − k)!` (`k` fatores)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F14",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "**Arranjo com Reposição** — Escolhe `k` entre `n` podendo repetir; **ordem importa** — `AR(n, k) = n^k`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F15",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "Na **Permutação com Repetição**, divide-se `n!` pelos fatoriais das quantidades de elementos repetidos (`P(n; a, b) = n! ÷ (a! × b!)`), pois a troca entre elementos idênticos não gera ordenação nova (ex.: `BANANA` tem `6! ÷ (3! × 2!) = 60` anagramas).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F16",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "Na **Permutação Circular (`PCn = (n − 1)!`)**, fixa-se um elemento como referência para eliminar rotações equivalentes (ex.: 5 amigos em mesa circular = `4! = 24` modos).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F17",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "Quando um problema circular envolve **duas etapas** (como sentar 3 meninos e 3 meninas alternados), apenas a primeira etapa é circular (`2!`), enquanto a segunda usa permutação simples (`3!`), totalizando `2! × 3! = 12`.",
+   "decisao": "OMITIDO",
+   "onde": "caso circular em duas etapas: variação rara (seção nota 48); fora do orçamento"
+  },
+  {
+   "n": "F18",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "Na **Permutação com Elementos Ordenados**, se `k` elementos precisam aparecer em determinada ordem relativa (não necessariamente consecutivos), divide-se `n!` por `k!` (`n! ÷ k!`).",
+   "decisao": "OMITIDO",
+   "onde": "permutação com ordem relativa fixa: caso raro de seção não obrigatória (nota 48); cortado para caber no orçamento"
+  },
+  {
+   "n": "F19",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "Na **Permutação Caótica ou Desarranjo (`Dn`)**, nenhum elemento permanece em sua posição original, valendo **`D2 = 1`**, **`D3 = 2`**, **`D4 = 9`** e **`D5 = 44`**.",
+   "decisao": "OMITIDO",
+   "onde": "desarranjo: valores tabelados raramente cobrados (seção nota 48); fora do orçamento"
+  },
+  {
+   "n": "F20",
+   "secao": "raciocinio-logico/permutacoes-especiais-desarranjo-arranjos",
+   "obrigatoria": false,
+   "texto": "No **Arranjo Simples (`A(n, k) = n! ÷ (n − k)!`)**, escolhem-se `k` elementos entre `n` distintos em situações nas quais **a ordem da escolha importa** (como cargos distintos de supervisor, coordenador e técnico, prêmios diferentes ou senhas); se houver reposição, o total é **`n^k`**.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F21",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "Frequência relativa — f = n / N, que tende à probabilidade — Aplicá-la como valor exato",
+   "decisao": "OMITIDO",
+   "onde": "frequência relativa é aproximação experimental, pouco cobrada (seção nota 46); fora do orçamento"
+  },
+  {
+   "n": "F22",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "Excludentes — A ∩ B = ∅ — Confundir com independentes",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F23",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "Exaustivos — A ∪ B = U — Confundir com complementares",
+   "decisao": "OMITIDO",
+   "onde": "eventos exaustivos: conceito auxiliar pouco cobrado (nota 46); fora do orçamento"
+  },
+  {
+   "n": "F24",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "Complementares — Excludentes e exaustivos — Esquecer uma das condições",
+   "decisao": "FUNDIDO",
+   "onde": "F27"
+  },
+  {
+   "n": "F25",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "União de dois eventos — P(A) + P(B) − P(A ∩ B) — Não subtrair a interseção",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F26",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "União de três eventos — Soma, menos duplas, mais tripla — Esquecer de somar a interseção tripla",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F27",
+   "secao": "raciocinio-logico/frequencia-relativa-uniao-eventos-evento-complementar",
+   "obrigatoria": false,
+   "texto": "Complementar — P(A') = 1 − P(A) — Trocar \"pelo menos um\" por \"exatamente um\"",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F28",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "**Torneio Eliminatório** — Mata-mata com `N` competidores e 1 campeão — `Jogos = N − 1`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F29",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "**Fatorial e Simplificação** — Produto de `1` a `n` (`0! = 1`, `1! = 1`) — Abrir o maior fatorial até cortar com o menor",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F30",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "**Permutação Simples** — Trocar de lugar todos os `n` elementos distintos — `Pn = n!`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F31",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "**Posições Fixas / Extremos** — Travar elementos em lugares específicos — `(n − p)!` (fixos) ou `p! × (n − p)!` (ordem livre)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F32",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "**Ordem Alternada** — Intercalar meninas e meninos na fila — `(k + 1)! × k!` (tamanhos `k+1` e `k`) ou `2 × k! × k!` (`k` e `k`)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F33",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "**Elementos Juntos** — Manter `j` elementos lado a lado — `(n − j + 1)! × j!` (ordem livre) ou `(n − j + 1)!` (fixa)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F34",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "Em um **torneio eliminatório** com `N` competidores, cada partida elimina um jogador; por isso, o total de jogos até o único campeão é sempre **`N − 1`** (ex.: 987 contendores realizam 986 jogos).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F35",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "O **fatorial (`n!`)** representa o produto dos naturais de `n` até `1`, valendo **`0! = 1`** e **`1! = 1`**; na ausência de parêntesis, calcula-se o fatorial antes da divisão ou multiplicação.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F36",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "A **Permutação Simples (`Pn = n!`)** calcula de quantas maneiras podemos ordenar (trocar de lugar) `n` elementos distintos em uma fila, ranking ou anagrama.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F37",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "Se **`p` elementos estiverem fixos** em posições determinadas, permutamos os demais (`(n − p)!`); se puderem trocar de lugar entre si (como nas posições extremas), multiplicamos por `p!`.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F38",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "Para organizar dois grupos em **ordem alternada**, usamos `(k + 1)! × k!` quando um grupo tem um elemento a mais (4 meninas e 3 meninos = `4! × 3! = 144`) e `2 × k! × k!` quando têm o mesmo tamanho.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F39",
+   "secao": "raciocinio-logico/contagem-jogos-fatorial-permutacoes-simples",
+   "obrigatoria": false,
+   "texto": "Quando **`j` elementos devem permanecer juntos**, tratamos o grupo como um elemento único (`(n − j + 1)!`) e multiplicamos por `j!` se puderem trocar de posição entre si dentro do bloco.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F40",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "**Combinação Simples** — Escolher `k` entre `n` distintos; **ordem não importa** — `C(n, k) = n! ÷ [(n − k)! × k!]`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F41",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "**Restrição \"Pelo menos 1\"** — Comissões com ao menos 1 elemento de certo grupo — `Total C(n, k) − Casos sem nenhum elemento do grupo`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F42",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "**Combinação Complementar** — Simplificar `C(n, k)` quando `k` é próximo de `n` — `C(n, k) = C(n, n − k)` (ex.: `C(9, 7) = C(9, 2) = 36`)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F43",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "**Teorema das Linhas (Pascal)** — Soma de todas as combinações de `0` a `n` — `C(n, 0) + C(n, 1) + ... + C(n, n) = 2^n`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F44",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "**Combinação Completa** — Escolher `p` itens entre `n` tipos (com repetição) — `CR(n, p) = C(n − 1 + p, p)` (`n − 1` barras e `p` itens)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F45",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "**Soluções Inteiras (`≥ 0`)** — Equação `x1 + x2 + ... + xn = p` com inteiros `≥ 0` — `C(n − 1 + p, p)` (se `≥ 1`, subtraia 1 de cada variável antes)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F46",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "Na **Combinação Simples (`C(n, k) = n! ÷ [(n − k)! × k!]`)**, selecionam-se `k` elementos dentre `n` distintos em problemas nos quais **a ordem da escolha não importa** (como comissões, grupos de estudo, equipes e trios).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F47",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "Quando a escolha envolve **vários subgrupos simultâneos** (como escolher 2 guitarristas e 1 baterista), multiplicam-se as combinações de cada subgrupo pelo Princípio Multiplicativo.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F48",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "Nas questões que pedem comissões com **\"pelo menos um\"** integrante de determinada categoria, o caminho mais rápido é subtrair do total sem restrição o número de comissões que não possuem nenhum integrante daquela categoria.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F49",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "Pelas propriedades dos **números binomiais e do Triângulo de Pascal**, valem `C(n, 0) = C(n, n) = 1`, `C(n, 1) = n`, a simetria complementar `C(n, k) = C(n, n − k)` e o **Teorema das Linhas** (`C(n, 0) + ... + C(n, n) = 2^n`).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F50",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "A **Combinação Completa (`CR(n, p) = C(n − 1 + p, p)`)** conta de quantos modos podemos escolher `p` objetos dentre `n` tipos disponíveis permitindo repetição, ou distribuir `p` objetos idênticos entre `n` destinatários distintos.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F51",
+   "secao": "raciocinio-logico/combinacoes-triangulo-pascal-solucoes-inteiras",
+   "obrigatoria": false,
+   "texto": "O número de **soluções inteiras não negativas (`≥ 0`)** da equação `x1 + x2 + ... + xn = p` é dado por `CR(n, p) = C(n − 1 + p, p)`; caso o enunciado exija soluções **inteiras positivas (`≥ 1`)**, entrega-se previamente `1` unidade a cada variável e aplica-se a fórmula ao saldo restante.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 2"
+  },
+  {
+   "n": "F52",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Experimento aleatório — Resultado incerto, repetível, com padrão — Aplicar a fenômenos não repetíveis",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F53",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Espaço amostral — Conjunto de todos os resultados — Esquecer a ordem dos pares",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F54",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Evento — Subconjunto do espaço amostral — Confundir evento com resultado",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F55",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Tipos de evento — Simples, impossível e certo — Trocar 0 e n(U)",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F56",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Definição clássica — n(A) / n(U), com equiprobabilidade — Usar com moeda viciada",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F57",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Intervalo — 0 ≤ P(A) ≤ 1 — Aceitar probabilidade maior que 1",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F58",
+   "secao": "raciocinio-logico/espaco-amostral-eventos-definicao-classica-probabilidade",
+   "obrigatoria": false,
+   "texto": "Combinatória — Mesmo critério de ordem nos dois lados — Misturar C e A",
+   "decisao": "OMITIDO",
+   "onde": "critério de ordem igual no numerador e no denominador: dica de método (nota 39); fora do orçamento"
+  },
+  {
+   "n": "F59",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Independência de três eventos — Pares e terno devem satisfazer o produto — Concluir de um único produto",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F60",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Dois a dois — Não garante independência mútua — Generalizar a regra",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F61",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Transitividade — A independente de B e B de C não implica A de C — Assumir a transitividade",
+   "decisao": "OMITIDO",
+   "onde": "não transitividade da independência: detalhe raro (seção nota 39); fora do orçamento"
+  },
+  {
+   "n": "F62",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Probabilidade total — Soma de P(grupo) × P(evento dado grupo) — Esquecer um grupo",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F63",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Pesos dos grupos — Devem somar 100% — Pesos que não fecham",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F64",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Bayes — Contribuição do grupo dividida pela probabilidade total — Trocar os eventos",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F65",
+   "secao": "raciocinio-logico/independencia-tres-eventos-probabilidade-total-bayes",
+   "obrigatoria": false,
+   "texto": "Conferência — As probabilidades de Bayes somam 1 — Não conferir",
+   "decisao": "OMITIDO",
+   "onde": "conferência da soma de Bayes: dica de método (nota 39); fora do orçamento"
+  },
+  {
+   "n": "F66",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "**Partição Ordenada** — Repartir `n` elementos em grupos **distinguíveis** (`p1 + ... + pm = n`) — `n! ÷ (p1! × p2! × ... × pm!)`",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F67",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "**Partição Não Ordenada** — Repartir `n = m × p` elementos em `m` grupos **equivalentes** de tamanho `p` — `n! ÷ [ m! × (p!)^m ]`",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F68",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "**1º Lema de Kaplansky** — Escolher `p` entre `n` em **fila** sem elementos consecutivos — `f(n, p) = C(n − p + 1, p)`",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F69",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "**2º Lema de Kaplansky** — Escolher `p` entre `n` em **círculo** sem elementos vizinhos — `g(n, p) = [ n ÷ (n − p) ] × C(n − p, p)`",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F70",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "**Particionar** um conjunto de `n` elementos consiste em dividi-lo integralmente em subconjuntos cuja soma de elementos recompõe o total `n`, sendo que a ordem interna dentro de cada subconjunto nunca importa.",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F71",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "Na **Partição Ordenada**, os subconjuntos são distinguíveis entre si (por terem tamanhos diferentes ou por assumirem funções, turnos ou departamentos distintos), calculando-se **`n! ÷ (p1! × p2! × ... × pm!)`** (ex.: 10 pessoas divididas em grupos distintos de 1, 2 e 7 = `10! ÷ (1! × 2! × 7!) = 360`).",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F72",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "Na **Partição Não Ordenada**, os `m` subconjuntos possuem o mesmo tamanho `p` e são equivalentes entre si, devendo-se dividir a partição ordenada por **`m!`**: **`n! ÷ [ m! × (p!)^m ]`** (ex.: 6 pessoas em 3 duplas equivalentes = `90 ÷ 3! = 15`).",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F73",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "Pelo **Primeiro Lema de Kaplansky**, o número de modos de selecionar `p` elementos não consecutivos dentre `n` dispostos em **fila** é **`f(n, p) = C(n − p + 1, p)`** (ex.: escolher 2 dias não vizinhos entre 6 dias de segunda a sábado = `C(5, 2) = 10`).",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F74",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "Para achar o total de configurações de **lâmpadas em fila** sem duas vizinhas acesas, aplica-se o 1º Lema de Kaplansky para cada quantidade possível de lâmpadas acesas (`p = 0, 1, 2...`) e somam-se os resultados pelo princípio aditivo.",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F75",
+   "secao": "raciocinio-logico/particoes-conjuntos-lemas-kaplansky",
+   "obrigatoria": false,
+   "texto": "Pelo **Segundo Lema de Kaplansky**, quando os `n` elementos estão dispostos em **círculo** (onde o 1º e o último são vizinhos, como fatias de pizza ou cadeiras em mesa redonda), o total de escolhas de `p` elementos sem vizinhos é **`g(n, p) = [ n ÷ (n − p) ] × C(n − p, p)`**.",
+   "decisao": "OMITIDO",
+   "onde": "partições e lemas de Kaplansky: fórmulas específicas de seção de nota 38; não cabem no orçamento de 1,4 página"
+  },
+  {
+   "n": "F76",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "**Princípio Multiplicativo** — Etapas que ocorrem juntas (**E**) — `Total = p1 × p2 × ... × pk`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F77",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "**Divisores e Tabelas (`L × C`)** — Contar divisores de `N` ou tabelas retangulares — Fatorar `N` → multiplicar `(expoente + 1)`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F78",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "**Princípio Aditivo** — Alternativas excludentes (**OU**) — `Total = m + n`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F79",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "**Casa dos Pombos** — Garantir no mínimo `k` iguais entre `m` casas — `Pior cenário + 1 = m × (k − 1) + 1`",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F80",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "A **análise combinatória** conta possibilidades em conjuntos finitos sem listar cada caso, servindo de base para a estatística e a probabilidade.",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F81",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "Pelo **Princípio Multiplicativo (E)**, etapas sucessivas ou concomitantes têm suas possibilidades multiplicadas (`m × n`).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F82",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "Para pintar os **4 vértices de um quadrado** com 5 cores sem repetir cor nos vértices opostos, multiplicamos as duas diagonais: `5 × 4 × 5 × 4 = 400`.",
+   "decisao": "FUNDIDO",
+   "onde": "F81"
+  },
+  {
+   "n": "F83",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "Para achar a **quantidade de divisores naturais** (e o total de tabelas retangulares `linhas × colunas`), fatora-se o número em primos, soma-se `1` a cada expoente e multiplicam-se os resultados (`216 = 2³ × 3³` tem `4 × 4 = 16` divisores).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F84",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "Pelo **Princípio Aditivo (OU)**, alternativas mutuamente exclusivas têm suas possibilidades somadas (`m + n`).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F85",
+   "secao": "raciocinio-logico/principios-contagem-divisores-casa-pombos",
+   "obrigatoria": false,
+   "texto": "Pelo **Princípio da Casa dos Pombos**, para garantir pelo menos `k` elementos na mesma categoria, calcula-se o **pior cenário** e soma-se `1` (ex.: `13` pessoas garantem dois aniversariantes no mesmo mês).",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 1"
+  },
+  {
+   "n": "F86",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Teorema da multiplicação — P(A ∩ B) = P(A) × P(B dado A) — Esquecer de condicionar a segunda etapa",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F87",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Sem reposição — O universo muda a cada retirada — Manter o denominador",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F88",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Árvore — Multiplica nos ramos, soma entre caminhos — Somar dentro de um mesmo caminho",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F89",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Independência — Saber A não altera B — Confundir com excludência",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F90",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Regra do produto — P(A ∩ B) = P(A) × P(B), nos dois sentidos — Usar sem verificar a independência",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  },
+  {
+   "n": "F91",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Pelo menos um — 1 menos o produto dos complementares — Multiplicar as probabilidades de sucesso",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 3"
+  },
+  {
+   "n": "F92",
+   "secao": "raciocinio-logico/teorema-multiplicacao-independencia-eventos",
+   "obrigatoria": false,
+   "texto": "Excludentes — Probabilidade da interseção igual a zero — Chamar de independentes",
+   "decisao": "INCLUIDO",
+   "onde": "cartão 4"
+  }
+ ]
+}

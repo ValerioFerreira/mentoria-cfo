@@ -1,0 +1,41 @@
+/* Base das 3 variações do modelo 1 (vitrine). Animações só com transform/opacity; respeitam prefers-reduced-motion. */
+.hero { background: var(--ink); color: var(--on-ink); position: relative; overflow: hidden; padding-bottom: 130px; }
+.hero .top .btn-ghost { color: var(--on-ink); }
+.hero .in-hero { padding: 40px 0 0; max-width: 640px; }
+.hero h1 { font-size: clamp(52px, 8.4vw, 104px); margin: 14px 0 16px; }
+.hero h1 em { font-style: normal; color: var(--gold); display: block; }
+.hero p.lead { font-size: clamp(17px, 2vw, 21px); color: #c6cfda; }
+.hero .mascot { position: absolute; right: max(20px, calc(50% - 560px)); top: 96px; width: min(300px, 30vw); filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); animation: bob 4s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-10px) rotate(1.5deg); } }
+.hero .tape { position: absolute; left: -40px; right: -40px; bottom: 46px; height: 34px; transform: rotate(-2deg); background: repeating-linear-gradient(-45deg, var(--primary) 0 22px, #fff 22px 44px); }
+.scroll-hint { display: inline-flex; align-items: center; gap: 8px; margin-top: 30px; color: var(--on-ink-muted); font-size: 14px; text-decoration: none; }
+.scroll-hint i { width: 22px; height: 34px; border: 2px solid currentColor; border-radius: 12px; position: relative; }
+.scroll-hint i::after { content: ""; position: absolute; left: 50%; top: 6px; width: 4px; height: 7px; margin-left: -2px; border-radius: 2px; background: var(--gold); animation: wheel 1.6s ease-in-out infinite; }
+@keyframes wheel { 60% { transform: translateY(10px); opacity: 0; } 61% { transform: none; opacity: 0; } }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: -80px; position: relative; z-index: 2; }
+.card { background: var(--surface); border-radius: 20px; box-shadow: 0 18px 40px -18px rgba(14,27,46,.35); overflow: hidden; display: flex; flex-direction: column; }
+.card .cover { background: var(--ink-2); padding: 22px 22px 0; display: flex; justify-content: center; overflow: hidden; }
+.card .cover img { width: 58%; border-radius: 6px 6px 0 0; box-shadow: 0 -6px 30px rgba(0,0,0,.4); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.card:hover .cover img { transform: translateY(-8px) scale(1.03); }
+.card .body { padding: 18px 22px 22px; display: grid; gap: 10px; }
+.card .name { display: flex; align-items: baseline; gap: 10px; }
+.card .badge { white-space: nowrap; flex: none; background: var(--gold); color: var(--ink); font-family: var(--disp); font-weight: 800; font-size: 26px; line-height: 1; padding: 4px 10px; border-radius: 7px; }
+.card .org { color: var(--muted); font-size: 14px; font-weight: 600; }
+.card .nums { font-size: 14px; color: var(--muted); }
+.card .nums b { color: var(--text); }
+.card .btn { width: 100%; }
+
+/* revelação ao rolar: o JS põe .in quando o elemento entra na tela; --i escalona */
+.reveal { opacity: 0; transform: translateY(46px) scale(.96); filter: blur(6px);
+  transition: opacity .7s ease, transform .9s cubic-bezier(.16,1,.3,1), filter .7s ease; transition-delay: calc(var(--i, 0) * 120ms); }
+.reveal.in { opacity: 1; transform: none; filter: none; }
+
+footer.legal { margin-top: 30px; }
+@media (max-width: 860px) {
+  .cards { grid-template-columns: 1fr; margin-top: -70px; }
+  .card .cover img { width: 42%; }
+  .hero .mascot { width: 120px; top: auto; bottom: 96px; right: 16px; }
+  .hero .in-hero { padding-top: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; filter: none; } }
